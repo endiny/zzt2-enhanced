@@ -1,0 +1,144 @@
+{
+  "status": "candidate_accepted_for_static_graphic_integration_runtime_pending",
+  "manual_review": {
+    "labels": 3,
+    "JP_original_image_seen": true,
+    "EN_candidate_image_seen": true,
+    "meaning": "All3 correct; profile retains student/part-time job/male/22 without waiter/college-year/name leakage.",
+    "subtitle": "Frozen Memories is projecttranslation, notclaimedofficial.",
+    "visual": "NativeFONTALL readable at provided nativeatlas preview; actualconsumer/fade/runtime remainspending."
+  },
+  "archives": [
+    {
+      "archive": "AREA01/M1_00_00_I00.DAT",
+      "original_sha256": "fdcd9f6bd8b5d78ff545f992163dc9963cba28c229a140bae6aed25a14df07bb",
+      "candidate_sha256": "784ad10ef15327ae1b8bc4fedfe1f10c822c5b6f1d8c02f980f3dcd5b9689661",
+      "member_sha256": "b224b1fec367a859b90479e2c33bd37aa4a0cadc980411fb81dbbd2fc492d5fa",
+      "header_FAT_outside_payload_exact": true,
+      "payload_sha256": "618b4cb59a457834b406f7fa7d35bbaa5e587e031711049aa30607639e18483c",
+      "bytes": 41504,
+      "bands": [
+        {
+          "name": "title",
+          "ink_bounds": [
+            8,
+            26,
+            360,
+            48
+          ]
+        },
+        {
+          "name": "subtitle",
+          "ink_bounds": [
+            147,
+            79,
+            361,
+            95
+          ]
+        },
+        {
+          "name": "profile",
+          "ink_bounds": [
+            68,
+            195,
+            347,
+            208
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "AREA01/M1_01_00_I00.DAT",
+      "original_sha256": "88c20006bcf23387982e18fbeb5daade1b157417dd7eca9a8432bfc649cb9900",
+      "candidate_sha256": "e6a6a6a0424df76b3a1da6a0b7b8b087370677ee88ffc551f4ae7216119c18bc",
+      "member_sha256": "b224b1fec367a859b90479e2c33bd37aa4a0cadc980411fb81dbbd2fc492d5fa",
+      "header_FAT_outside_payload_exact": true,
+      "payload_sha256": "618b4cb59a457834b406f7fa7d35bbaa5e587e031711049aa30607639e18483c",
+      "bytes": 41504,
+      "bands": [
+        {
+          "name": "title",
+          "ink_bounds": [
+            8,
+            26,
+            360,
+            48
+          ]
+        },
+        {
+          "name": "subtitle",
+          "ink_bounds": [
+            147,
+            79,
+            361,
+            95
+          ]
+        },
+        {
+          "name": "profile",
+          "ink_bounds": [
+            68,
+            195,
+            347,
+            208
+          ]
+        }
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "unit": "graphics/title_card::TITLE",
+      "text": "Zettai Zetsumei Toshi 2",
+      "x": 8,
+      "y": 18,
+      "width": 353,
+      "height": 30,
+      "target_sha256": "48cba60c39e58530610455bd6ccabc53ac3ab3f6ae4e73d87a21cf00a5ef9111"
+    },
+    {
+      "unit": "graphics/title_card::SUBTITLE",
+      "text": "- Frozen Memories -",
+      "x": 147,
+      "y": 73,
+      "width": 215,
+      "height": 22,
+      "target_sha256": "fb7df27bdb0373059606cc1537008f1c2b0cf49eeb72aa470426dcd7427cea15"
+    },
+    {
+      "unit": "graphics/title_card::PROFILE",
+      "text": "Student with a Part-Time Job (Male, 22)",
+      "x": 68,
+      "y": 194,
+      "width": 280,
+      "height": 14,
+      "target_sha256": "c837256999604909a313be99f8ffa1db2a3442df39d15286cc6ca265de8258a4"
+    }
+  ],
+  "PNG_payload_RGBA_exact": true,
+  "negative_checks": [
+    "wrong archive SHA rejected",
+    "wrong member SHA rejected",
+    "graphics unit rejected from textbank"
+  ],
+  "files_sha256": {
+    "scripts\\prepare_title_card.py": "13e96805cb39ee822d8ac670591ea3c4b32fdf51b6529ab3a6a59077d0839a5e",
+    "scripts\\prepare_opening_title_probe.py": "90c133f187a4f25171e33053e9279bf6825ffa7725fa874aa9c85152199df48a",
+    "scripts\\en_catalog.py": "fbc8040db901efdb00cb03e3287c39818cfb5f3d8b96f2e46874baf7fad16cff",
+    "scripts\\build_chapter1.py": "7e0b11fa9dd1d609b61c8c5985a6bb791baec4f436a05f1156e6f61b996c9a47",
+    "translation\\graphics\\title-card.json": "305661eb35f1eff351867ed35bae23fc439d447d077ced22403f3db690f49325",
+    "translation\\catalogs\\en\\graphics\\title_card.po": "15f95c45bcfc8f7e84d82528d353ac941aaa332f300db611025af6c024e69811",
+    "assets\\graphics\\title_card\\title_card.png": "2b55e48ef0656a0f0e1b77f8e58c55462dab9b4b6ff464920b67b14ea360a1c6"
+  },
+  "code_review": {
+    "renderer": "POread+sourcefontlock, TIM2shape+payloadonlyreplacement, headercrop104bound, wholeatlas224bound, palettealpha preserved.",
+    "catalog": "3graphics-bindingunits validated as lockedraster sources; runtimebankexplicitrejectsgraphicunit before locatorresolve.",
+    "builder": "Only image+CLUTsubspans patched under title_card_patch=fontall_v1; independent candidate bytes matchreport."
+  },
+  "pending": [
+    "ISOreadback afterbuild",
+    "Actualruntimeblackcard/fade/displaypath",
+    "No timingapproval from descriptorcrop geometry"
+  ],
+  "ISO_written": false
+}

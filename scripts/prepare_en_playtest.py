@@ -158,8 +158,9 @@ def main():
         recipe[section].append(instruction)
     recipe.update(name='english_full_prepared_PO_playtest', allow_unverified_layout=True,
                   scope='All structurally compatible prepared PO fields, including native button glyphs; experimental pixel layout, runtime/timing unverified.')
-    if current.get('warm_menu_patch'):
-        recipe['warm_menu_patch'] = current['warm_menu_patch']
+    for patch in ('warm_menu_patch', 'title_card_patch'):
+        if current.get(patch):
+            recipe[patch] = current[patch]
     catalog.dump(OUTPUT, recipe)
     assessment_report = dict(original_entries=original_entries, additions=len(keys),
                              total_entries=original_entries+len(keys),

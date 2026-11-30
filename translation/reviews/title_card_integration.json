@@ -1,0 +1,57 @@
+{
+  "status": "two_title_card_archives_built_and_readback_passed",
+  "PO_catalog": "translation/catalogs/en/graphics/title_card.po",
+  "graphic_PO_units": 3,
+  "text_bank_entries": 9510,
+  "output_iso": "C:\\Users\\Endiny\\workspace\\zzt2\\build\\ZZT2_JP_English_Intro_Probe.iso",
+  "output_sha256": "89f1da531f976316985572ded2559073542a0f44e5801db3ce3bb64dde117094",
+  "iso_bytes": 2315741184,
+  "ELF_unchanged_from_runtime_fixes": true,
+  "full_tests_passed": 241,
+  "checks": [
+    {
+      "file": "AREA01/M1_00_00_I00.DAT",
+      "whole_archive_readback_equal_including_existing_opening_patches": true,
+      "payload_sha256": "618b4cb59a457834b406f7fa7d35bbaa5e587e031711049aa30607639e18483c"
+    },
+    {
+      "file": "AREA01/M1_01_00_I00.DAT",
+      "whole_archive_readback_equal_including_existing_opening_patches": true,
+      "payload_sha256": "618b4cb59a457834b406f7fa7d35bbaa5e587e031711049aa30607639e18483c"
+    }
+  ],
+  "placements": [
+    {
+      "unit": "graphics/title_card::TITLE",
+      "text": "Zettai Zetsumei Toshi 2",
+      "x": 8,
+      "y": 18,
+      "width": 353,
+      "height": 30,
+      "target_sha256": "48cba60c39e58530610455bd6ccabc53ac3ab3f6ae4e73d87a21cf00a5ef9111"
+    },
+    {
+      "unit": "graphics/title_card::SUBTITLE",
+      "text": "- Frozen Memories -",
+      "x": 147,
+      "y": 73,
+      "width": 215,
+      "height": 22,
+      "target_sha256": "fb7df27bdb0373059606cc1537008f1c2b0cf49eeb72aa470426dcd7427cea15"
+    },
+    {
+      "unit": "graphics/title_card::PROFILE",
+      "text": "Student with a Part-Time Job (Male, 22)",
+      "x": 68,
+      "y": 194,
+      "width": 280,
+      "height": 14,
+      "target_sha256": "c837256999604909a313be99f8ffa1db2a3442df39d15286cc6ca265de8258a4"
+    }
+  ],
+  "independent_review": "translation/reviews/en-title-card-review/candidate_receipt.json",
+  "runtime_verified": false,
+  "ELF_sha256": "976343498fc7a5320036ba9c2f512964d9497602329a954296e974ac041a8ee1",
+  "bank_bytes": 352984,
+  "heap_start": "0x8bc180"
+}

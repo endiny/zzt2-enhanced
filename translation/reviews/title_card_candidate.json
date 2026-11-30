@@ -1,0 +1,61 @@
+{
+  "archives": [
+    {
+      "file": "AREA01/M1_00_00_I00.DAT",
+      "original_sha256": "fdcd9f6bd8b5d78ff545f992163dc9963cba28c229a140bae6aed25a14df07bb",
+      "candidate_sha256": "784ad10ef15327ae1b8bc4fedfe1f10c822c5b6f1d8c02f980f3dcd5b9689661",
+      "member": "TEX/12651.TM2",
+      "offset": 336608,
+      "start": 64,
+      "end": 41568,
+      "bytes": 41504,
+      "replacement_payload_sha256": "618b4cb59a457834b406f7fa7d35bbaa5e587e031711049aa30607639e18483c",
+      "native_header_and_FAT_preserved": true
+    },
+    {
+      "file": "AREA01/M1_01_00_I00.DAT",
+      "original_sha256": "88c20006bcf23387982e18fbeb5daade1b157417dd7eca9a8432bfc649cb9900",
+      "candidate_sha256": "e6a6a6a0424df76b3a1da6a0b7b8b087370677ee88ffc551f4ae7216119c18bc",
+      "member": "TEX/12651.TM2",
+      "offset": 15632,
+      "start": 64,
+      "end": 41568,
+      "bytes": 41504,
+      "replacement_payload_sha256": "618b4cb59a457834b406f7fa7d35bbaa5e587e031711049aa30607639e18483c",
+      "native_header_and_FAT_preserved": true
+    }
+  ],
+  "placements": [
+    {
+      "unit": "graphics/title_card::TITLE",
+      "text": "Zettai Zetsumei Toshi 2",
+      "x": 8,
+      "y": 18,
+      "width": 353,
+      "height": 30,
+      "target_sha256": "48cba60c39e58530610455bd6ccabc53ac3ab3f6ae4e73d87a21cf00a5ef9111"
+    },
+    {
+      "unit": "graphics/title_card::SUBTITLE",
+      "text": "- Frozen Memories -",
+      "x": 147,
+      "y": 73,
+      "width": 215,
+      "height": 22,
+      "target_sha256": "fb7df27bdb0373059606cc1537008f1c2b0cf49eeb72aa470426dcd7427cea15"
+    },
+    {
+      "unit": "graphics/title_card::PROFILE",
+      "text": "Student with a Part-Time Job (Male, 22)",
+      "x": 68,
+      "y": 194,
+      "width": 280,
+      "height": 14,
+      "target_sha256": "c837256999604909a313be99f8ffa1db2a3442df39d15286cc6ca265de8258a4"
+    }
+  ],
+  "transparent_background": true,
+  "outside_payloads_unchanged": true,
+  "font_sha256": "133363ddda33aca917f74c9d4f0fa081459e8ca9b5a0874c718f143070d52d0a",
+  "runtime_verified": false
+}

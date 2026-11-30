@@ -27,7 +27,11 @@ class OpeningTitleTests(unittest.TestCase):
         member=next(r for r in manifest['archives']['ROOT'] if r['path']==report['source'])
         base=next(r['offset'] for r in manifest['disc'] if r['path']=='ROOT.DAT')+member['offset']
         path=ROOT/'extracted/jp/archives/ROOT'/report['source'];original=path.read_bytes();rebuilt=bytearray(original)
-        extra=[p for p in self.on[4] if base<=p[0]<base+len(original)];self.assertEqual(len(extra),3)
+        # Other active graphic patches may share this archive. Reconstruct only
+        # the three spans introduced by enabling the opening-title package.
+        previous={p[0]:p for p in self.off[4]}
+        extra=[p for p in self.on[4] if base<=p[0]<base+len(original) and previous.get(p[0])!=p]
+        self.assertEqual(len(extra),3)
         for at,old,new in extra:
             p=at-base;self.assertEqual(rebuilt[p:p+len(old)],old);rebuilt[p:p+len(new)]=new
         self.assertEqual(bytes(rebuilt),candidate)

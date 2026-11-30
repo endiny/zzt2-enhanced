@@ -93,6 +93,24 @@ compile и build работают без старыхbuild/analysis. Обнов�
 
 ## Ограничения и параллельная работа
 
+### PO для текста внутри графики
+
+Чёрная карточка заголовка добавила три graphic units в
+translation/catalogs/en/graphics/title_card.po. Теперь всего9599units/134PO,
+но в resident bank по-прежнему9510text entries. У graphic unit нет текстового
+selector: graphics_binding закрепляет SHA двух JP archives и TIM2members;
+JP является проверенной визуальной транскрипцией. check --resolve сверяет
+эти байты, а bank compile явно отвергает graphic unit. materialize не
+создаёт фиктивную legacy-карточку для source=None.
+
+prepare_title_card.py читает только msgstr PO и native FONTALL, параметры
+размещения — translation/graphics/title-card.json. Два payload заменяются
+с title_card_patch:fontall_v1; прежние opening patches сохраняются в той же
+первой DAT. Генератор общего кандидата переносит этот flag. Конкретные
+подписи/альфа/crops/границы и переполнения проверены четырьмя новыми tests,
+вся серия241passed. НовыйISO/байтовая квитанция — title_card_integration.json.
+Показ в игре и fade отдельно pending.
+
 ### Исправления кадров: смешанный CP932 и графическое WARM меню
 
 Текущий ISO содержит все 9510 подготовленных уникальных pointer fields.

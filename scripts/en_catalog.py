@@ -426,10 +426,27 @@ def validate(catalogs=CATALOGS, resolve=False):
                 encoding.append(key)
         if resolver and unit.get('selector'):
             resolver.resolve(unit['file'], unit['jp'], unit['selector'])
+        if resolver and unit.get('graphics_binding'):
+            validate_graphic_binding(unit)
     return dict(units=len(rows), catalogs=len({u['catalog'] for u in index['units'].values()}),
         changed=changed, fuzzy=fuzzy, encoding_blockers=encoding, historical_command_exceptions=command_exceptions,
         unresolved_bindings=index['unresolved_binding_units'], bindings_resolved=resolve,
-        source_cards=len(index['sources']), runtime_verified=False, iso_written=False)
+        source_cards=len(index['sources']), graphic_units=sum(bool(u.get('graphics_binding')) for u in index['units'].values()),
+        runtime_verified=False, iso_written=False)
+
+
+def validate_graphic_binding(unit):
+    """Image-transcribed JP is reviewed visually; source rasters are byte-locked."""
+    from extract import archive_entries
+    for binding in unit['graphics_binding']:
+        path = inside(ROOT / 'extracted/jp/archives/ROOT', binding['archive'])
+        raw = path.read_bytes()
+        if sha(raw) != binding['archive_sha256']:
+            raise ValueError('Graphic source archive changed')
+        member = next(row for row in archive_entries(path, path) if row['path'] == binding['member'])
+        data = raw[member['offset']:member['offset']+member['size']]
+        if sha(data) != binding['member_sha256']:
+            raise ValueError('Graphic source member changed')
 
 
 def compile_current(catalogs=CATALOGS, recipe_path=None):
@@ -451,6 +468,8 @@ def compile_current(catalogs=CATALOGS, recipe_path=None):
     for section in ('entries', 'executable_entries'):
         for instruction in recipe[section]:
             key = instruction['unit']; row = rows[key]; unit = index['units'][key]
+            if unit.get('graphics_binding'):
+                raise ValueError('Graphic PO unit requires texture renderer, not text bank: ' + key)
             if instruction['file'] != unit['file'] or instruction['selector'] != unit['selector']:
                 raise ValueError('Recipe locator differs from its catalog unit: ' + key)
             if 'fuzzy' in row.flags:

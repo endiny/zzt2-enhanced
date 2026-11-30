@@ -1,0 +1,34 @@
+{
+  "language": "en",
+  "font": "FONTALL",
+  "member": "TEX/12651.TM2",
+  "archives": [
+    "AREA01/M1_00_00_I00.DAT",
+    "AREA01/M1_01_00_I00.DAT"
+  ],
+  "width": 370,
+  "height": 224,
+  "lines": [
+    {
+      "unit": "graphics/title_card::TITLE",
+      "size": 30,
+      "y": 18,
+      "align": "center"
+    },
+    {
+      "unit": "graphics/title_card::SUBTITLE",
+      "size": 22,
+      "y": 73,
+      "align": "right",
+      "right": 362
+    },
+    {
+      "unit": "graphics/title_card::PROFILE",
+      "size": 14,
+      "y": 194,
+      "align": "right",
+      "right": 348
+    }
+  ],
+  "status": "integrated_runtime_pending"
+}

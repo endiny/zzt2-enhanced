@@ -19,6 +19,7 @@ from default_names_patch import MODE as DEFAULT_NAMES_MODE, helper_code as name_
 from prepare_inventory_menu_buttons import prepare_archives as prepare_menu_archives
 from prepare_map_graphics_probe import prepare_map_archives
 from prepare_opening_title_probe import prepare_opening_titles
+from prepare_title_card import prepare_title_card
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -74,6 +75,8 @@ def root_elf_record(stream):
 
 
 def prepare(spec):
+    if spec.get('title_card_patch') not in (None, 'fontall_v1'):
+        raise ValueError('Unknown title-card patch')
     if spec.get('warm_menu_patch') not in (None, 'us_payloads_v1'):
         raise ValueError('Unknown warm menu graphics patch')
     if spec.get('opening_titles_patch') not in (None,'fontall_v1'):
@@ -218,6 +221,20 @@ def prepare(spec):
                 if hashlib.sha256(new).hexdigest()!=payload['replacement_payload_sha256']:
                     raise ValueError('Warm menu payload differs')
                 patches.append((disc['ROOT.DAT']['offset']+member['offset']+start,old,new))
+    title_card_assets=None
+    if spec.get('title_card_patch')=='fontall_v1':
+        title_files,title_card_assets=prepare_title_card()
+        members_by_path={r['path']:r for r in manifest['archives']['ROOT']}
+        for asset in title_card_assets['archives']:
+            file=asset['file'];member=members_by_path[file]
+            original=(ROOT/'extracted/jp/archives/ROOT'/file).read_bytes()
+            if hashlib.sha256(original).hexdigest()!=asset['original_sha256'] or len(title_files[file])!=member['size']:
+                raise ValueError('Title-card archive source differs')
+            start=asset['offset']+asset['start'];end=asset['offset']+asset['end']
+            old,new=original[start:end],title_files[file][start:end]
+            if hashlib.sha256(new).hexdigest()!=asset['replacement_payload_sha256']:
+                raise ValueError('Title-card payload differs')
+            patches.append((disc['ROOT.DAT']['offset']+member['offset']+start,old,new))
     for entry in all_entries:
         raw=encode_text(entry['target_en'])
         at=addresses[raw]-BANK_VA
@@ -232,6 +249,7 @@ def prepare(spec):
                 map_graphics_patch=spec.get('map_graphics_patch'),map_graphic_assets=map_assets,
                 opening_titles_patch=spec.get('opening_titles_patch'),opening_title_assets=opening_assets,
                 warm_menu_patch=spec.get('warm_menu_patch'),warm_menu_assets=warm_assets,
+                title_card_patch=spec.get('title_card_patch'),title_card_assets=title_card_assets,
                 engine_patches=[*news,*choices,*spacing,*color_scroll,*names,*map_engine,*warm_uv],runtime_verified=False)
     return manifest,bank,changed_elf,overlays,patches,report
 

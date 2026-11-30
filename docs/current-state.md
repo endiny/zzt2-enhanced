@@ -1,9 +1,35 @@
 # Текущее состояние проекта
 
+## 29.11.2026 — английская чёрная карточка заголовка
+
+По новому кадру переведены главный title, subtitle и нижняя подпись роли/
+пола/возраста. Все три поля находятся в одном TEX/12651.TM2, 370×224,
+повторённом в AREA01/M1_00_00_I00.DAT и AREA01/M1_01_00_I00.DAT. Обе копии
+включены в текущий EN ISO; сохранены headers/FAT, прозрачность, размеры
+и прежние sprite crops 104/224. Сценические скрипты не менялись; полный
+runtime timing trace не объявлен доказанным.
+
+Единственный рабочий EN — translation/catalogs/en/graphics/title_card.po:
+Zettai Zetsumei Toshi 2; - Frozen Memories -; Student with a Part-Time Job
+(Male, 22). Не используется Part-Time Student и не импортируются waiter/
+college senior с другого экрана выбора персонажа. Теперь 9599 units /134PO,
+из них три graphic units с byte-locked image bindings; в банке прежние9510.
+Графические units не разрешено компилировать как указатели текстового банка.
+
+Генератор prepare_title_card.py читает PO и использует родной FONTALL;
+layout находится в translation/graphics/title-card.json. Active flag:
+title_card_patch:fontall_v1. Превью assets/graphics/title_card/title_card.png.
+241 тест прошёл, обе целые записанные DAT сверены с композицией новых титров
+и трёх прежних opening patches. ELF/банк остались точными; heap0x8bc180.
+После освобождения ISO пользователем сборка заменена без копии:
+SHA89f1da531f976316985572ded2559073542a0f44e5801db3ce3bb64dde117094,
+2315741184 байта. Квитанция translation/reviews/title_card_integration.json.
+Реальный показ и fade ещё требуют плейтеста; X01 в целом не завершён.
+
 ## 29.11.2026 — исправления плейтеста: ISO 9510, нативные глифы и WARM
 
 По присланным кадрам исправлены все текущие случаи. Текущий EN ISO заменён:
-9510 записей, bank 352984 / heap 0x8bc200, 2315741184 байта, SHA256
+9510 записей, bank 352984 / heap 0x8bc180, 2315741184 байта, SHA256
 `19f9bfe68a1e33ad31a49e4508183d3e15cd6bd847e9b0600553f0428aae8f6b`.
 237 тестов прошли; прочитаны все 9510 указателей и target+NUL из ISO,
 отдельно проверены две WARM image/CLUT области и две UV-поправки.
