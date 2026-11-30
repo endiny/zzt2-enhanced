@@ -49273,12 +49273,22 @@
       "kind": "choice",
       "layout_mode": "playtest_unverified",
       "playtest_layout": {
-        "method": "pixel_words",
+        "method": "whitespace_snapshot",
+        "normalized_sha256": "e2adef65256afd0011008ff97f184c95048838e69f515aff0380dd25a6d9a5cc",
+        "spaces": [
+          " ",
+          " ",
+          " ",
+          " ",
+          " "
+        ],
+        "leading": false,
+        "trailing": false,
         "width_pixels": 480,
         "quad_width": 24,
         "step_x": 24,
-        "row_limit_estimate": 3,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
+        "row_limit_estimate": 1,
+        "basis": "user-confirmed patients-fixed state: one visible row; fresh ISO window height runtime pending"
       },
       "translation_sources": [
         "translation/catalogs/en/segments/S01/unmarked.po"
