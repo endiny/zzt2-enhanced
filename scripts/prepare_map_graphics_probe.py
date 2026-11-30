@@ -33,13 +33,18 @@ def pack(d,grid):
     return bytes(result)
 
 def prepare_map_archives(output=None,preview_directory=None):
+    from map_header_graphics import labels, prepare_header
     spec=json.loads((ROOT/'translation/graphics/map-probe.json').read_text(encoding='utf-8'))
+    header_text=labels()
     out=output;pre=preview_directory
     if out is not None:out.mkdir(parents=True,exist_ok=True)
     if pre is not None:pre.mkdir(parents=True,exist_ok=True)
     fp=ROOT/'extracted/jp/archives/ROOT/FONT';font=(fp/'FONTALL.DAT').read_bytes();tbl=(fp/'FONTALL.TBL').read_bytes()
     fm=json.loads((ROOT/'manifests/jp.json').read_text(encoding='utf-8'))
     for name,data in [('FONTALL.DAT',font),('FONTALL.TBL',tbl)]:
+        assert sha(data)==next(x['sha256'] for x in fm['archives']['ROOT'] if x['path']=='FONT/'+name)
+    header_font=(fp/'FONT_IMENU.DAT').read_bytes();header_table=(fp/'FONT_IMENU.TBL').read_bytes()
+    for name,data in [('FONT_IMENU.DAT',header_font),('FONT_IMENU.TBL',header_table)]:
         assert sha(data)==next(x['sha256'] for x in fm['archives']['ROOT'] if x['path']=='FONT/'+name)
     glyph_log=[]
     def draw(grid,label,color_indices,palette=None):
@@ -75,7 +80,14 @@ def prepare_map_archives(output=None,preview_directory=None):
         for n in spec['members']:
             name=f'TEX/{n}.TM2';a,b=je[name],ue[name];old=jp[a['offset']:a['offset']+a['size']];donor=us[b['offset']:b['offset']+b['size']]
             info,_=decode(old)
-            if n==12522:
+            if n in (12521,12554):
+                key='DISASTER_INFO' if n==12521 else 'TMN_NEWS'
+                layout=spec['headers'][key]
+                if layout['font']=='FONTALL':selected_font,selected_table=font,tbl
+                elif layout['font']=='FONT_IMENU':selected_font,selected_table=header_font,header_table
+                else:raise ValueError('Unknown map header font')
+                new=prepare_header(old,n,header_text[key],selected_font,selected_table,layout)
+            elif n==12522:
                 di,_=decode(donor);assert info==di and len(old)==len(donor)
                 start=64;end=start+info['image_bytes']+info['palette_bytes']
                 new=old[:start]+donor[start:end]+old[end:]
@@ -155,7 +167,7 @@ def prepare_map_archives(output=None,preview_directory=None):
                 generator_sha256=sha(Path(__file__).read_bytes()),
                 raster_resampling='exact area coverage of original2bpp glyphs; premultiplied RGBA nearest palette color',
                 archives=results,sprite_coordinate_patches=patches,date_renderer_patches=renderer_patches,
-                font_sha256=sha(font),font_table_sha256=sha(tbl),glyph_layout=glyph_log,
+                font_sha256=sha(font),font_table_sha256=sha(tbl),header_font_sha256=sha(header_font),header_font_table_sha256=sha(header_table),header_text=header_text,glyph_layout=glyph_log,
                 iso_written=False,active_spec_changed=False,string_elements_changed=False,runtime_verified=False,
                 limitations=['Only first district slot translated; other eight remain JP.',
                             'Rain/Flood/Snow and card use native FONTALL; remaining12535 states reuse US.',

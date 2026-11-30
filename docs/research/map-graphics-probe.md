@@ -1,5 +1,109 @@
 # Игровой EN-прототип графики карты
 
+## Revision7 включена в ISO после принятия state
+
+30.11.2026 пользователь: «норм, пересобирай образ». Это принятие внешнего
+вида последнего state, а не свежего запуска ISO. По команде образ заменён
+по прежнему пути `build/ZZT2_JP_English_Intro_Probe.iso` без дополнительной
+копии: 2315741184 байта, 9510 bank entries, bank 352872, heap 0x8BC100.
+SHA256 `fedbab023d68e6ad0fc634c862137027de5e3ca975e7c422c6682f17131c0000`.
+В этой попытке файл был доступен; прежний PermissionError относится к
+предыдущей попытке, описанной ниже.
+
+Новые12521/12554 включены в обе GLOBAL/INFO. Независимый readback сравнил
+две целые DAT с кандидатами и все14TIM2; новые12521/12554 также совпали
+с EE-копиями из проверенного state. Три записи0x335080/0x3350A0/0x3350E0
+получили подготовленные PO и whitespace snapshots, остальные9507compiled
+entries равны прежней сборке. Native headers, CLUT и FAT сохранены.
+RU ISO/report/spec совпадают с SHA до сборки. Check/preflight и5финальных
+map integration tests прошли; ранее полный EN-набор250tests прошёл.
+Сборщик сверил каждый байт ISO и appended ELF. Свежего игрового запуска
+после сборки не было. Квитанция `translation/reviews/map_headers_integration.json`.
+Далее — плейтест нового ISO. Обычная команда повторения:
+`python -X utf8 scripts/build.py --lang en --target iso`.
+
+После записи `python -X utf8 scripts/check_en_iso_text.py` отдельно
+проверил все9510указателей иtargets+NUL: passed,7776уникальных строк.
+SHA результата совпадает с отчётом сборки; readback включён в квитанцию.
+
+## Revision7: Disaster Info увеличен22→24
+
+По игровому кадру пользователь попросил немного увеличить надпись.
+FONTALL теперь24(родная сетка глифа), без утолщения; x17/y8 и поворот
+сохранены. Обновлён тот же `build/non-fit-text-map-fixed.p2s`, SHA256
+`6185a62ca218277e81e38a2644ae34507dcadc3a11584fb876b8486085af7999`.
+Кrevision6изменены только1534байтаEE и1534GS внутри12521; TMN и текст
+сохранены. Полная сверка36352texels,CRC,whitelist и остальныхZIP-членов
+прошла. Превью `build/disaster-info-24-preview.png`. ISO прежний;
+следующий шаг — проверка размера24в игре.
+
+## Revision6: Disaster Info обычным FONTALL
+
+Пользователь одобрил превью `build/disaster-info-regular-preview.png` и
+попросил заменить сейв. В `build/non-fit-text-map-fixed.p2s` заголовок12521
+теперь используетFONTALL22без утолщения, с прежними x17/y8 и поворотом.
+TMN Breaking News остаётсяFONT_IMENU14bold1. Генератор читает отдельный
+font из каждого header-layout; revision6 вmap-probe.json.
+НовыйSHAstate `246c4fcb4ea0a24c45aff24da00645f6b6f55e519c36309b7866d810dda49bd3`.
+По сравнению с предыдущей пробой изменены ровно1768байтEE и1768байтGS,
+все внутри12521; остальные данныеZIP и исправления текста совпадают.
+Декодированная нативная картинка побайтно совпала с одобреннымPNG-превью.
+Повторены полная сверкаtexels,CRC,whitelist и5map integration tests.
+ISO не пересобирался. Следующий шаг — просмотр новой копии в игре.
+Ниже — историяrevision5.
+
+## 30.11.2026 — заголовки карты бедствия, сначала проба в state
+
+По новому кадру переведены оставшиеся `災害情報` → **Disaster Info** и
+`TMNニュース速報` → **TMN Breaking News**. Последний вариант выбран пользователем
+после обсуждения News/Newsflash; Breaking News сохраняет значение `速報`.
+US Flood Watch для вертикальной подписи не используется: он сужает JP.
+Тексты находятся только в `translation/catalogs/en/graphics/map_headers.po`;
+два graphic units закрепляют SHA обеих JP-копий GLOBAL/INFO и двух TIM2.
+Теперь 9601 units /135 PO, из них5 graphic units, текстовых bank entries9510.
+
+Ручное размещение: `translation/graphics/map-probe.json`, revision5.
+Добавлены12521(48×224,8bpp) и12554(320×80,4bpp): теперь7TIM2 наDAT.
+Надписи используют нативный **FONT_IMENU**, усреднение покрытия и утолщение
+на1пиксель; исходные headers, CLUT, размеры, фон/рамки вне областей надписей
+и прежние5TIM2 сохраняются. Вертикально повёрнута целая Disaster Info.
+Генератор `scripts/map_header_graphics.py` проверяет fit перед записью.
+
+Три сообщения TMN из прежней state-пробы перенесены в PO G03-C и явные
+whitespace snapshots текущего рецепта. Прежний playtest_unverified сохранён:
+28ASCII×2 — консервативная проба по кадрам, не измеренный consumer-профиль.
+Сравнение compiled spec: меняются ровно эти3из9510записей, остальные
+**9507** записей целиком равны предыдущему spec.
+Банк кандидата352872,heap0x8BC100. Новый ISO **не записан**: попытка открыть
+занятый PCSX2 образ завершилась PermissionError до truncate; SHA старого ISO
+повторно подтверждён `c4ef107c87688f6b5e78fdf22f09c712915cc3216095c61b18b9a8b3dc6fdc79`.
+Пользователь уточнил порядок: сначала игровой тест state. Сборку не повторять
+до проверки пробы. Полный EN-набор250tests,check иpreflight прошли;
+это файловые проверки, не принятие изображения в игре.
+
+### Пробный сейвстейт
+
+`build/non-fit-text-map-fixed.p2s` создан из `build/non-fit-text-fixed.p2s`:
+все прежние исправления текста сохранены. Новый state имеет SHA256
+`1c46aa233cba16fc0e248e730411150009451672c8a62ea245599237e02a8acd`.
+Изменены4108байт EE и4180байт GS; оригинальные state/ISO не менялись.
+Повторение: `python -X utf8 scripts/patch_map_savestate.py build/non-fit-text-fixed.p2s build/non-fit-text-map-fixed.p2s`.
+
+В EE найдены целые исходные TIM2:12521VA0x10A00C0,12554VA0x10F03C0.
+В GS.bin9формата VRAM начинается с425байта, имеет4MiB, после неё84байта.
+Адреса текстур внутри GS.bin:0x36D4A9 и0x39E2A9. PSMT8/PSMT4 перестановки
+адресных битов сверены с таблицами
+[PCSX2 GSTables.cpp](https://github.com/PCSX2/pcsx2/blob/master/pcsx2/GS/GSTables.cpp),
+порядок сериализации — с
+[GSState::Freeze](https://github.com/PCSX2/pcsx2/blob/master/pcsx2/GS/GSState.cpp).
+Для12521проверены все10752исходных и новых texels,для12554все25600.
+Ложное частичное совпадение первого блока12521отвергнуто полным сравнением.
+CLUT и GS-регистры не меняются; whitelist проверяет каждую разницу EE/GS.
+Все прочие ZIP-члены и CRC сверены, включая исходную миниатюру.
+Квитанция `translation/reviews/map_headers_savestate_probe.json`.
+Следующий шаг — загрузить новую копию и проверить обе надписи в движении;
+runtime_verified остаётся false до этого теста.
+
 ## Revision4: дополнительный сдвиг3px
 
 Пользователь отменил живой подбор и попросил ещё3px вверх. Flood originY3→0,

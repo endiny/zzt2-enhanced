@@ -42,12 +42,12 @@ class MapGraphicsTests(unittest.TestCase):
         members={r['path']:r for r in manifest['archives']['ROOT']};candidates,_=prepare_map_archives()
         old={p[0]:p for p in self.disabled[4]};new={p[0]:p for p in self.enabled[4]}
         self.assertTrue(all(new[k]==v for k,v in old.items()))
-        self.assertEqual(len(new)-len(old),10)
+        self.assertEqual(len(new)-len(old),14)
         for file,expected in candidates.items():
             _,original_data,entries=original('jp',file);rebuilt=bytearray(original_data)
             base=root+members[file]['offset']
             patches=[p for k,p in new.items() if k not in old and base<=k<base+len(rebuilt)]
-            self.assertEqual(len(patches),5)
+            self.assertEqual(len(patches),7)
             for at,before,after in patches:
                 pos=at-base;self.assertEqual(rebuilt[pos:pos+len(before)],before);rebuilt[pos:pos+len(after)]=after
             self.assertEqual(bytes(rebuilt),expected)
@@ -59,6 +59,27 @@ class MapGraphicsTests(unittest.TestCase):
     def test_unknown_strategy_rejected(self):
         spec=copy.deepcopy(self.spec);spec['map_graphics_patch']='whole_us_dat'
         with self.assertRaisesRegex(ValueError,'Unknown map graphics'):prepare(spec)
+
+    def test_new_headers_keep_native_palette_and_pixels_outside_label_regions(self):
+        candidates,_=prepare_map_archives()
+        from map_header_graphics import prepare_header
+        font=(ROOT/'extracted/jp/archives/ROOT/FONT/FONTALL.DAT').read_bytes()
+        table=(ROOT/'extracted/jp/archives/ROOT/FONT/FONTALL.TBL').read_bytes()
+        for archive,changed in candidates.items():
+            _,source,entries=original('jp',archive)
+            for n in (12521,12554):
+                e=entries[f'TEX/{n}.TM2'];start=e['offset'];size=e['size']
+                old=source[start:start+size];new=changed[start:start+size]
+                image_bytes=struct.unpack_from('<I',old,24)[0]
+                self.assertEqual(new[:64],old[:64])
+                self.assertEqual(new[64+image_bytes:],old[64+image_bytes:])
+                if n==12521:
+                    # Bottom tear, edges and original background below label remain exact.
+                    self.assertEqual(new[64+48*200:],old[64+48*200:])
+                else:
+                    self.assertEqual(new[64+320*18//2:],old[64+320*18//2:])
+                with self.assertRaisesRegex(ValueError,'exceeds native texture'):
+                    prepare_header(old,n,'Very long label '*50,font,table,dict(x=10,y=2,size=22))
 
     def test_date_code_prints_each_complete_date_once_without_substring_copy(self):
         elf=self.enabled[2];report=self.enabled[-1]['bank'];bank_start=report['bank_file_offset'];bank_va=report['bank_va']

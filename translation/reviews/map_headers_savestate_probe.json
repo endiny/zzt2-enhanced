@@ -1,0 +1,36 @@
+{
+  "source": "build\\non-fit-text-fixed.p2s",
+  "source_sha256": "32a918af3a22d24dbbd71c89924c1ea79c046d707405332c0e7cb58fdbd3a782",
+  "output": "build\\non-fit-text-map-fixed.p2s",
+  "output_sha256": "6185a62ca218277e81e38a2644ae34507dcadc3a11584fb876b8486085af7999",
+  "textures": [
+    {
+      "member": "TEX/12521.TM2",
+      "width": 48,
+      "height": 224,
+      "bits": 8,
+      "gs_file_base": "0x36d4a9",
+      "ee_addresses": [
+        "0x10a00c0"
+      ],
+      "all_source_and_target_texels_verified": 10752,
+      "header_and_palette_unchanged": true
+    },
+    {
+      "member": "TEX/12554.TM2",
+      "width": 320,
+      "height": 80,
+      "bits": 4,
+      "gs_file_base": "0x39e2a9",
+      "ee_addresses": [
+        "0x10f03c0"
+      ],
+      "all_source_and_target_texels_verified": 25600,
+      "header_and_palette_unchanged": true
+    }
+  ],
+  "changed_ee_bytes": 3997,
+  "changed_gs_bytes": 4069,
+  "zip_crc_and_all_members_verified": true,
+  "runtime_verified": false
+}

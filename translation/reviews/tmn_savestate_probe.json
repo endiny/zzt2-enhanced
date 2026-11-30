@@ -1,0 +1,42 @@
+{
+  "source": "build\\non-fit-text.p2s",
+  "output": "build\\non-fit-text-fixed.p2s",
+  "source_sha256": "ade6e81fb2223fbbfaf42b4a557648b0b0035ba80fb5010028720fa7e2399061",
+  "output_sha256": "32a918af3a22d24dbbd71c89924c1ea79c046d707405332c0e7cb58fdbd3a782",
+  "changed_ram_bytes": 99,
+  "changes": [
+    {
+      "address": "0x8b0860",
+      "old": "The rain is still showing no sign of\nstopping,",
+      "new": "The rain is still showing no\nsign of stopping,",
+      "line_lengths": [
+        28,
+        17
+      ],
+      "glyphs_checked": 45
+    },
+    {
+      "address": "0x8b0890",
+      "old": "and the breach in the Haneshiro\nRiver's banks continues to widen.",
+      "new": "and the Haneshiro River's\nbreach continues to widen.",
+      "line_lengths": [
+        25,
+        26
+      ],
+      "glyphs_checked": 51
+    },
+    {
+      "address": "0x8b0910",
+      "old": "We will bring you further\ninformation as it becomes available.",
+      "new": "We will bring further news\nas it becomes available.",
+      "line_lengths": [
+        26,
+        24
+      ],
+      "glyphs_checked": 50
+    }
+  ],
+  "model": "Conservative 28 ASCII columns; 300x42 step21 estimate, not captured runtime arguments",
+  "verified": "ZIP CRC; all other members identical; original MIPS LF/clip/advance",
+  "runtime_verified": false
+}

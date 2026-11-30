@@ -210576,6 +210576,60 @@
           "member_sha256": "5b4c090065f8137c73831b76da4ca8d5b633698f4828455c316089ef04003cc0"
         }
       ]
+    },
+    "graphics/map_headers::DISASTER_INFO": {
+      "source": null,
+      "path": [],
+      "catalog": "graphics/map_headers.po",
+      "file": "TEX/12521.TM2",
+      "local_id": "DISASTER_INFO",
+      "jp": "災害情報",
+      "original_target_sha256": "6ebf9b2fd81c5371fe3cb0fd4b94c2f2fc26f0c3887ac1176643bf25f6eba619",
+      "original_status": "JP_visual_transcription",
+      "runtime_verified": false,
+      "selector": null,
+      "profile": "graphic_map_header_12521",
+      "graphics_binding": [
+        {
+          "archive": "TTBL/GLOBAL.DAT",
+          "archive_sha256": "62f2df1a3f1b3253b0bba4c59279c1191a3bc2df4158e27308c5a695c122b218",
+          "member": "TEX/12521.TM2",
+          "member_sha256": "402415868bf065c715fc9a0b6066a5c80951b89cd3b665247006cb8e8b6ee3a5"
+        },
+        {
+          "archive": "TTBL/INFO.DAT",
+          "archive_sha256": "62f2df1a3f1b3253b0bba4c59279c1191a3bc2df4158e27308c5a695c122b218",
+          "member": "TEX/12521.TM2",
+          "member_sha256": "402415868bf065c715fc9a0b6066a5c80951b89cd3b665247006cb8e8b6ee3a5"
+        }
+      ]
+    },
+    "graphics/map_headers::TMN_NEWS": {
+      "source": null,
+      "path": [],
+      "catalog": "graphics/map_headers.po",
+      "file": "TEX/12554.TM2",
+      "local_id": "TMN_NEWS",
+      "jp": "TMNニュース速報",
+      "original_target_sha256": "b5bc33c96fc741dfe6f25a7ad14347c86b70cdae14dee68c13a22020cd725ed1",
+      "original_status": "JP_visual_transcription",
+      "runtime_verified": false,
+      "selector": null,
+      "profile": "graphic_map_header_12554",
+      "graphics_binding": [
+        {
+          "archive": "TTBL/GLOBAL.DAT",
+          "archive_sha256": "62f2df1a3f1b3253b0bba4c59279c1191a3bc2df4158e27308c5a695c122b218",
+          "member": "TEX/12554.TM2",
+          "member_sha256": "febc869b643d57d24223abb5d5048c7b2ba50e699517a6bbe1934e67d0064d7a"
+        },
+        {
+          "archive": "TTBL/INFO.DAT",
+          "archive_sha256": "62f2df1a3f1b3253b0bba4c59279c1191a3bc2df4158e27308c5a695c122b218",
+          "member": "TEX/12554.TM2",
+          "member_sha256": "febc869b643d57d24223abb5d5048c7b2ba50e699517a6bbe1934e67d0064d7a"
+        }
+      ]
     }
   },
   "source_lock": {
