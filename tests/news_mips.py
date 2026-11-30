@@ -81,6 +81,9 @@ class Machine:
                     r[rd] = (r[rt] & 0xffffffff) >> (r[rs] & 31)
                 elif fn == 8:
                     delayed = r[rs]
+                elif fn == 9:  # JALR: native text controller callbacks
+                    delayed = r[rs]
+                    r[rd] = pc + 8
                 elif fn in (0x21, 0x2d):
                     r[rd] = signed(r[rs] + r[rt])
                 elif fn == 0x23:

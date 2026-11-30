@@ -541,6 +541,21 @@ def compile_current(catalogs=CATALOGS, recipe_path=None):
         if profile_id is None:
             continue
         profile = profiles[profile_id]
+        if 'native_ascii_grid' in profile:
+            required = set(profile['required_units'])
+            assigned = {key for key in active_keys if index['units'][key].get('profile') == profile_id}
+            if assigned != required:
+                raise ValueError('Automatic cue profile requires its exact cue set: ' + profile_id)
+            geometry = profile['native_ascii_grid']
+            for key in required:
+                lines = compiled_targets[key].split('\n')
+                if len(lines) > geometry['rows'] or any(
+                    not line or any(not 32 <= ord(c) < 127 for c in line)
+                    or COMMANDS.search(line) or len(line) > geometry['visible_bytes']
+                    or (len(line)-1)*(geometry['step_x']//2)+geometry['quad_width'] > geometry['viewport_width']
+                    for line in lines
+                ):
+                    raise ValueError('Automatic cue exceeds native ASCII grid: ' + key)
         for key, expected in profile.get('approved_targets_sha256', {}).items():
             if sha(compiled_targets[key].encode('utf-8')) != expected:
                 raise ValueError('Layout group evidence does not approve this exact target: ' + key)

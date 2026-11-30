@@ -1,0 +1,197 @@
+{
+  "issue": 2,
+  "profile": "wall_report_native42_2",
+  "runtime_verified": true,
+  "changes": [
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F4B0",
+      "jp": "今後もこの豪雨は続くとみられ、増水による\n被害の拡大が懸念されています",
+      "previous_en": "The heavy rain is expected to continue, and there are concerns that rising water levels will cause further damage.",
+      "target_en": "Heavy rain is expected to continue; rising waters may cause further damage.",
+      "reason_ru": "Ожидаемое продолжение ливня и опасение дальнейшего ущерба из-за роста воды сохранены; may передаёт опасение, без добавления нового события."
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F4D0",
+      "jp": "被害は富坂市西部を中心に広がっており、\n濁流による建物の倒壊が頻発しております",
+      "previous_en": "The damage is spreading mainly through western Tomisaka, where raging floodwaters are causing frequent building collapses.",
+      "target_en": "Damage spreads mainly in western Tomisaka; raging floods frequently topple buildings.",
+      "reason_ru": "Сохранены распространение ущерба преимущественно на западе города, бурный поток и частые обрушения; topple buildings заменяет более длинную номинализацию."
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F4F0",
+      "jp": "羽代川より西側の地域では緊急避難命令が\n発令され、住民の避難が始まっています",
+      "previous_en": "An emergency evacuation order has been issued for areas west of the Haneshiro River, and residents have begun evacuating.",
+      "target_en": "Residents west of the Haneshiro River have begun evacuating under emergency orders.",
+      "reason_ru": "Сохранены западный берег реки, начало эвакуации жителей и обязательный экстренный приказ; orders относится к evacuating в том же предложении."
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F510",
+      "jp": "また避難中の事故により、\n以下の方が危篤状態におかれています",
+      "previous_en": "The following people are also in critical condition after accidents during the evacuation.",
+      "target_en": "Accidents during evacuation have left the following people in critical condition.",
+      "reason_ru": "Перестроено без потери причины, времени происшествий и критического состояния перечисляемых далее людей."
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F590",
+      "jp": "警察庁より市民の方へ警戒を呼びかける\nお知らせが届いております",
+      "previous_en": "We have received a notice from the National Police Agency urging residents to be on alert.",
+      "target_en": "We have a National Police Agency notice urging residents to be on alert.",
+      "reason_ru": "We have a notice передаёт получение сообщения; ведомство, адресаты и призыв к бдительности сохранены."
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F5B0",
+      "jp": "韮沢区韮沢署付近の陥没事故に乗じて、\n殺人事件の容疑者が逃亡中とのことです",
+      "previous_en": "A murder suspect reportedly remains at large after taking advantage of a ground collapse near Nirasawa Police Station in Nirasawa District to escape.",
+      "target_en": "A murder suspect has fled using a cave-in by Nirasawa Police Stn., Nirasawa Ward.",
+      "reason_ru": "Сохранены подозрение в убийстве, бегство с использованием провала грунта и место у названного полицейского участка в одноимённом районе. Stn. = Station; Ward передаёт 区. Репортажное とのことです выражено контекстом сообщения диктора, без отдельного reportedly; has fled передаёт состояние после побега. Это явная редакционная компрессия ради исходного показа, а не удаление обстоятельств."
+    }
+  ],
+  "compiled_delta": [
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F470",
+      "fields": [
+        "max_line_length",
+        "target_en",
+        "max_lines"
+      ],
+      "rows_before": 2,
+      "rows_after": 2
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F490",
+      "fields": [
+        "max_line_length",
+        "target_en",
+        "max_lines"
+      ],
+      "rows_before": 2,
+      "rows_after": 1
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F4B0",
+      "fields": [
+        "max_line_length",
+        "target_en",
+        "max_lines"
+      ],
+      "rows_before": 3,
+      "rows_after": 2
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F4D0",
+      "fields": [
+        "max_line_length",
+        "target_en",
+        "max_lines"
+      ],
+      "rows_before": 4,
+      "rows_after": 2
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F4F0",
+      "fields": [
+        "max_line_length",
+        "target_en",
+        "max_lines"
+      ],
+      "rows_before": 4,
+      "rows_after": 2
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F510",
+      "fields": [
+        "max_line_length",
+        "target_en",
+        "max_lines"
+      ],
+      "rows_before": 3,
+      "rows_after": 2
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F530",
+      "fields": [
+        "max_line_length",
+        "max_lines"
+      ],
+      "rows_before": 2,
+      "rows_after": 2
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F550",
+      "fields": [
+        "max_line_length",
+        "max_lines"
+      ],
+      "rows_before": 2,
+      "rows_after": 2
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F570",
+      "fields": [
+        "max_line_length",
+        "max_lines"
+      ],
+      "rows_before": 1,
+      "rows_after": 1
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F590",
+      "fields": [
+        "max_line_length",
+        "target_en",
+        "max_lines"
+      ],
+      "rows_before": 3,
+      "rows_after": 2
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F5B0",
+      "fields": [
+        "max_line_length",
+        "target_en",
+        "max_lines"
+      ],
+      "rows_before": 4,
+      "rows_after": 2
+    },
+    {
+      "unit": "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F5D0",
+      "fields": [
+        "max_line_length",
+        "target_en",
+        "max_lines"
+      ],
+      "rows_before": 3,
+      "rows_after": 2
+    }
+  ],
+  "unrelated_compiled_entries_changed": 0,
+  "iso_sha256": "c4ef107c87688f6b5e78fdf22f09c712915cc3216095c61b18b9a8b3dc6fdc79",
+  "iso_bytes": 2315741184,
+  "bank_bytes": 352776,
+  "heap_start": "0x8bc100",
+  "iso_text_readback": {
+    "status": "all_ISO_text_pointers_and_targets_passed",
+    "entries": 9510,
+    "pointers": 9510,
+    "unique_pointer_fields": 9510,
+    "unique_target_strings": 7774,
+    "output_sha256": "c4ef107c87688f6b5e78fdf22f09c712915cc3216095c61b18b9a8b3dc6fdc79",
+    "iso_bytes": 2315741184,
+    "runtime_verified": false
+  },
+  "validation": {
+    "en_tests_passed": 249,
+    "wall_report_focused_tests": 6,
+    "catalog_tests": 34,
+    "preflight_passed": true,
+    "iso_text_pointers_checked": 9510,
+    "runtime_verified": true
+  },
+  "runtime_evidence": {
+    "date": "2026-11-30",
+    "source": "user_playtest_confirmation",
+    "statement_ru": "отлично работает",
+    "scope": "Первый репортаж; не распространять на другие автоматические сцены."
+  }
+}

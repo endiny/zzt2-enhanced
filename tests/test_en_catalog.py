@@ -249,6 +249,38 @@ class CatalogTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, 'glyph quad exceeds panel'):
                         catalog.compile_current(self.catalogs)
 
+    def test_automatic_grid_rejects_extra_page_native_symbol_and_wide_quad(self):
+        recipe = catalog.read(catalog.RECIPE)
+        recipe['entries'][0]['layout_mode'] = 'profile'
+        catalog.dump(catalog.RECIPE, recipe)
+        profile = self.profiles[self.index['units'][self.key]['profile']]
+        profile.update(columns=42, rows=2, imenu=False, required_units=[self.key],
+            native_ascii_grid=dict(visible_bytes=42, rows=2, step_x=25,
+                                   quad_width=24, viewport_width=525))
+        for text, viewport, fits in [('A'*42+' '+'B'*42,525,True),
+                                      ('A'*42+' '+'B'*42+' tail',525,False),
+                                      ('A ○',525,False), ('A'*42,515,False)]:
+            profile['native_ascii_grid']['viewport_width'] = viewport
+            catalog.dump(catalog.PROFILES, self.profiles)
+            catalog.sync_metadata(self.catalogs)
+            self.po = catalog.polib.pofile(str(self.path), encoding='utf-8')
+            self.po[0].msgstr = text
+            self.save()
+            with self.subTest(text=text, viewport=viewport):
+                if fits:
+                    catalog.compile_current(self.catalogs)
+                else:
+                    with self.assertRaises(ValueError):
+                        catalog.compile_current(self.catalogs)
+
+    def test_automatic_grid_requires_the_complete_cue_set(self):
+        profile = self.profiles[self.index['units'][self.key]['profile']]
+        profile.update(required_units=[self.key, 'missing-cue'], native_ascii_grid={})
+        catalog.dump(catalog.PROFILES, self.profiles)
+        catalog.sync_metadata(self.catalogs)
+        with self.assertRaisesRegex(ValueError, 'exact cue set'):
+            catalog.compile_current(self.catalogs)
+
     def test_group_hash_covers_member_assigned_another_profile(self):
         recipe = catalog.read(catalog.RECIPE)
         spec, _ = catalog.compile_current(self.catalogs)
