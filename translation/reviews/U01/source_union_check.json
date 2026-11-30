@@ -1,0 +1,79 @@
+{
+  "segment": "U01",
+  "reviewer": "independent C",
+  "counts": {
+    "new_local": 134,
+    "existing_authority": 41,
+    "total_fresh": 175
+  },
+  "fresh_tables": [
+    {
+      "file": "TITLE.BIN",
+      "edition": "jp",
+      "structural_count": 26,
+      "full_unique_scope": true,
+      "sha256": "1271044e6b10386f2a8b4714913932421438c3da2877492bc5df8bc93894ba97"
+    },
+    {
+      "file": "OPTION.BIN",
+      "edition": "jp",
+      "structural_count": 9,
+      "full_unique_scope": true,
+      "sha256": "3af8e981fd7e1b1a34bccc882a4bc7d6b71ef11c780899da547c89920a57139a"
+    },
+    {
+      "file": "MCMENU.BIN",
+      "edition": "jp",
+      "structural_count": 140,
+      "full_unique_scope": true,
+      "sha256": "204a23d89de79064fb7bed133023c565831b288742a7bf20e7732daa51ceb214"
+    },
+    {
+      "file": "TITLE.BIN",
+      "edition": "undub",
+      "structural_count": 26,
+      "full_unique_scope": true,
+      "sha256": "b1d18f7ce710cb3c92703c373fcb0838b1752b5e1b91edcfc75e0b9c090b864c"
+    },
+    {
+      "file": "OPTION.BIN",
+      "edition": "undub",
+      "structural_count": 9,
+      "full_unique_scope": true,
+      "sha256": "8ae4aa0e1d3a0b30578f3cf963f3f9b2f4f50f35de10b150459c1c89a3c031c2"
+    },
+    {
+      "file": "MCMENU.BIN",
+      "edition": "undub",
+      "structural_count": 140,
+      "full_unique_scope": true,
+      "sha256": "381bbe13694d8fd7a62f1ea436d1440ed397b1f929f6d50e0783c123bd93e75f"
+    }
+  ],
+  "pair_basis": "All175JP/US/EN manually read by fullUIgroup/table sequence; original pointer/metadata verified. 40existingmemorycardUSrefs use exactstoredpointer; existingTITLEprofile uses uniqueactualUSprofile plus completeTITLEgroupcontext. Not universal offsets or sourceoffsetalone.",
+  "source_check": {
+    "segment": "U01",
+    "mes": 0,
+    "unmarked": 134,
+    "resolved_choice_calls": 0,
+    "unresolved_choice_calls": [],
+    "items": 0,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 0,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "external_prepared_mes": 0,
+    "external_prepared_unmarked": 41,
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "runtime_verified": false
+}

@@ -1,0 +1,98 @@
+{
+  "segment": "S09",
+  "reviewer": "/root/author_s03",
+  "date": "2026-11-28",
+  "status": "all_five_findings_resolved_independently_rechecked",
+  "checks": {
+    "new_target_changes": 5,
+    "unchanged_other_targets": 294,
+    "all_299_jp_and_us_unchanged": true,
+    "coverage_unchanged": true
+  },
+  "rechecked": [
+    {
+      "key": "M2_03_00.BIN:MES_02_03_00_000_EVE",
+      "jp": "こ、ここまで来れば……！",
+      "before": "If I've made it this far...!",
+      "after": "N-now that I've made it this far...!",
+      "finding": "S09-EN-01",
+      "independent_jp_recheck": "accepted",
+      "reason_ru": "Запинка и оборванная надежда сохранены. Now that передаёт достигнутый этап без добавления места укрытия, конкретного преследователя или обещанной безопасности."
+    },
+    {
+      "key": "M2_03_00.BIN:MES_02_03_00_169_EVE",
+      "jp": "鋭利な刃物による失血死だ",
+      "before": "He bled to death from a bladed weapon.",
+      "after": "Blood loss caused by a sharp blade.",
+      "finding": "S09-JP-04",
+      "independent_jp_recheck": "accepted",
+      "reason_ru": "Короткий ответ на вопрос о причине смерти сохраняет смерть от потери крови и острое лезвие. Не добавлены stabbing или множественные раны."
+    },
+    {
+      "key": "M2_03_00.BIN:MES_02_03_00_177_EVE",
+      "jp": "連行に抵抗する凶悪犯を、\nやむをえず射殺…　ま、よくある話だ…",
+      "before": "Had to shoot a dangerous criminal who resisted being taken in...\nWell, it happens all the time...",
+      "after": "Had to shoot dead a dangerous criminal who resisted being taken in...\nWell, it happens all the time...",
+      "finding": "S09-JP-02",
+      "independent_jp_recheck": "accepted",
+      "reason_ru": "Shoot dead явно восстанавливает射殺. Оборванное циничное оправдание вынужденностью и сопротивлением конвоированию сохранено."
+    },
+    {
+      "key": "M2_04_00.BIN:MES_02_04_00_408_EVE",
+      "jp": "でも、君は身に覚えがないんだよね？",
+      "before": "But you don't remember doing anything like that, right?",
+      "after": "But you don't know anything about it, right?",
+      "finding": "S09-JP-01",
+      "independent_jp_recheck": "accepted",
+      "reason_ru": "Хороший US в данном контексте верно передаёт отрицание осведомлённости/причастности, без предположения о забытом поступке."
+    },
+    {
+      "key": "M2_04_00.BIN:record@0x0005E5E0",
+      "jp": "いつも見る側のレジね",
+      "before": "I'm usually on the other side of the register.",
+      "after": "This is the side of a register I'm used to seeing.",
+      "finding": "S09-JP-03",
+      "independent_jp_recheck": "accepted",
+      "reason_ru": "Описана привычно видимая сторона; неподтверждённое other удалено. Не объявлена конкретная геометрия кассы или роль cashier/customer."
+    }
+  ],
+  "current_snapshot_sha256": {
+    "scene.json": "043bfda8742e5f6fe39c6103a522f436312cb27d9e881e0edef8c5a22fed8391",
+    "unmarked.json": "78eca79690114cab4315441d11846c04b728bdb70b9312c9b0bdfe4d77b0ae58",
+    "items.json": "c8ade2533ce546effa02d04800bcbbe9093eb9f78b3fbed8595363044d10c784",
+    "manifest.json": "a778cce20d9094f6afcd72e05ed6bec4ab6ac9e81bd0cb8a2b2ab2b48280bb2c",
+    "coordinator_edits.json": "90355f61f579bd9fa9c69056a29254eabe35c1a373450f3481db16b384a2437c"
+  },
+  "source_validation": {
+    "segment": "S09",
+    "mes": 189,
+    "unmarked": 102,
+    "resolved_choice_calls": 10,
+    "unresolved_choice_calls": [],
+    "items": 4,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 22,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "meaning_status": "full_independent_review_plus_changed_key_recheck_complete",
+  "english_editorial_status": "full_prior_read_plus_five_edits_rechecked",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "iso_written": false,
+  "limitations_ru": [
+    "Исходная полная рецензия299ключей и44externalполей сохраняется вreview.json с исходнымSHA;новыйSHA запечатан здесь.",
+    "Текстовое одобрение не подтверждает выдачи/use/read,новыеофициальныероманизации,окна,ветви илиплейтест.",
+    "Авторскиецели,ISO,extracted,RU/build этимрецензентомнеменялись."
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "segment": "S12",
+  "scope": "Three new model candidates,sixfields; two existing item dependencies and two related read candidates.",
+  "items": [
+    {
+      "key": "ITEM_0551",
+      "item_id": 551,
+      "global_table_index": 120,
+      "category": 1,
+      "model": "item_0551_other_j_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2955848,
+      "jp": {
+        "name": "ゴーグル",
+        "description": "吹雪の中で視界を保持させる\n高級なゴーグル"
+      },
+      "source_en": {
+        "name": "Goggles ",
+        "description": "A pair of expensive goggles that helps\nmaintain sight in snowstorms."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2957768,
+      "fields": {
+        "name": {
+          "offset": 3559360,
+          "pointer_offset": 2955864,
+          "source_en_offset": 3564336,
+          "source_en_pointer_offset": 2957784,
+          "jp_raw_hex": "8353815b834f838b",
+          "source_en_raw_hex": "476f67676c657320"
+        },
+        "description": {
+          "offset": 3559376,
+          "pointer_offset": 2955868,
+          "source_en_offset": 3564352,
+          "source_en_pointer_offset": 2957788,
+          "jp_raw_hex": "908190e182cc928682c58e8b8a4582f095db8e9d82b382b982e90a8d828b8982c88353815b834f838b",
+          "source_en_raw_hex": "412070616972206f6620657870656e7369766520676f67676c657320746861742068656c70730a6d61696e7461696e20736967687420696e20736e6f7773746f726d732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0551",
+        "item_id": 551,
+        "jp": {
+          "index": 120,
+          "item_id": 551,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2955848,
+          "name": {
+            "offset": 3559360,
+            "text": "ゴーグル",
+            "raw_hex": "8353815b834f838b",
+            "pointer_offset": 2955864
+          },
+          "description": {
+            "offset": 3559376,
+            "text": "吹雪の中で視界を保持させる\n高級なゴーグル",
+            "raw_hex": "908190e182cc928682c58e8b8a4582f095db8e9d82b382b982e90a8d828b8982c88353815b834f838b",
+            "pointer_offset": 2955868
+          },
+          "model": {
+            "offset": 3559424,
+            "text": "item_0551_other_j_pl01_map.imd",
+            "raw_hex": "6974656d5f303535315f6f746865725f6a5f706c30315f6d61702e696d64",
+            "pointer_offset": 2955892
+          }
+        },
+        "source_en": {
+          "index": 120,
+          "item_id": 551,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2957768,
+          "name": {
+            "offset": 3564336,
+            "text": "Goggles ",
+            "raw_hex": "476f67676c657320",
+            "pointer_offset": 2957784
+          },
+          "description": {
+            "offset": 3564352,
+            "text": "A pair of expensive goggles that helps\nmaintain sight in snowstorms.",
+            "raw_hex": "412070616972206f6620657870656e7369766520676f67676c657320746861742068656c70730a6d61696e7461696e20736967687420696e20736e6f7773746f726d732e",
+            "pointer_offset": 2957788
+          },
+          "model": {
+            "offset": 3564432,
+            "text": "item_0551_other_j_pl01_map.imd",
+            "raw_hex": "6974656d5f303535315f6f746865725f6a5f706c30315f6d61702e696d64",
+            "pointer_offset": 2957812
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Goggles",
+        "description": "High-quality goggles that help maintain\nvisibility in blizzards."
+      },
+      "reason": "Восстановлены качество и назначение видимости в метели; хороший US сохранён по смыслу.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M2_08_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Model presence is not pickup/use proof.",
+        "Actual list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0229",
+      "item_id": 229,
+      "global_table_index": 269,
+      "category": 11,
+      "model": "ITEM_0229_DAM_PAMPHLET.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2967172,
+      "jp": {
+        "name": "パンフレット",
+        "description": "奥富ダムの観光案内パンフレット"
+      },
+      "source_en": {
+        "name": "Dam Brochure",
+        "description": "A tourist guide for Cascade Dam."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2969092,
+      "fields": {
+        "name": {
+          "offset": 3572256,
+          "pointer_offset": 2967188,
+          "source_en_offset": 3579328,
+          "source_en_pointer_offset": 2969108,
+          "jp_raw_hex": "837083938374838c83628367",
+          "source_en_raw_hex": "44616d2042726f6368757265"
+        },
+        "description": {
+          "offset": 3572272,
+          "pointer_offset": 2967192,
+          "source_en_offset": 3579344,
+          "source_en_pointer_offset": 2969112,
+          "jp_raw_hex": "899c9578835f838082cc8acf8cf588c493e0837083938374838c83628367",
+          "source_en_raw_hex": "4120746f757269737420677569646520666f7220436173636164652044616d2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0229",
+        "item_id": 229,
+        "jp": {
+          "index": 269,
+          "item_id": 229,
+          "category": 11,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2967172,
+          "name": {
+            "offset": 3572256,
+            "text": "パンフレット",
+            "raw_hex": "837083938374838c83628367",
+            "pointer_offset": 2967188
+          },
+          "description": {
+            "offset": 3572272,
+            "text": "奥富ダムの観光案内パンフレット",
+            "raw_hex": "899c9578835f838082cc8acf8cf588c493e0837083938374838c83628367",
+            "pointer_offset": 2967192
+          },
+          "model": {
+            "offset": 3572304,
+            "text": "ITEM_0229_DAM_PAMPHLET.imd",
+            "raw_hex": "4954454d5f303232395f44414d5f50414d50484c45542e696d64",
+            "pointer_offset": 2967216
+          }
+        },
+        "source_en": {
+          "index": 269,
+          "item_id": 229,
+          "category": 11,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2969092,
+          "name": {
+            "offset": 3579328,
+            "text": "Dam Brochure",
+            "raw_hex": "44616d2042726f6368757265",
+            "pointer_offset": 2969108
+          },
+          "description": {
+            "offset": 3579344,
+            "text": "A tourist guide for Cascade Dam.",
+            "raw_hex": "4120746f757269737420677569646520666f7220436173636164652044616d2e",
+            "pointer_offset": 2969112
+          },
+          "model": {
+            "offset": 3579392,
+            "text": "ITEM_0229_DAM_PAMPHLET.imd",
+            "raw_hex": "4954454d5f303232395f44414d5f50414d50484c45542e696d64",
+            "pointer_offset": 2969136
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Dam Brochure",
+        "description": "A tourist guide to Okutomi Dam."
+      },
+      "reason": "Хорошее имя US соответствует контексту описания; Okutomi вместо Cascade.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M2_08_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Model presence is not pickup/use proof.",
+        "Actual list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0428",
+      "item_id": 428,
+      "global_table_index": 313,
+      "category": 14,
+      "model": "ITEM_0428_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2970516,
+      "jp": {
+        "name": "ダムコンパス",
+        "description": "奥富ダムとその周辺の地形を模したコンパス"
+      },
+      "source_en": {
+        "name": "Dam Compass",
+        "description": "A compass created to resemble the \nterrain surrounding the Cascade Dam."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2972436,
+      "fields": {
+        "name": {
+          "offset": 3577400,
+          "pointer_offset": 2970532,
+          "source_en_offset": 3584488,
+          "source_en_pointer_offset": 2972452,
+          "jp_raw_hex": "835f83808352839383708358",
+          "source_en_raw_hex": "44616d20436f6d70617373"
+        },
+        "description": {
+          "offset": 3577424,
+          "pointer_offset": 2970536,
+          "source_en_offset": 3584512,
+          "source_en_pointer_offset": 2972456,
+          "jp_raw_hex": "899c9578835f838082c682bb82cc8efc95d382cc926e8c6082f096cd82b582bd8352839383708358",
+          "source_en_raw_hex": "4120636f6d70617373206372656174656420746f20726573656d626c6520746865200a7465727261696e20737572726f756e64696e672074686520436173636164652044616d2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0428",
+        "item_id": 428,
+        "jp": {
+          "index": 313,
+          "item_id": 428,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2970516,
+          "name": {
+            "offset": 3577400,
+            "text": "ダムコンパス",
+            "raw_hex": "835f83808352839383708358",
+            "pointer_offset": 2970532
+          },
+          "description": {
+            "offset": 3577424,
+            "text": "奥富ダムとその周辺の地形を模したコンパス",
+            "raw_hex": "899c9578835f838082c682bb82cc8efc95d382cc926e8c6082f096cd82b582bd8352839383708358",
+            "pointer_offset": 2970536
+          },
+          "model": {
+            "offset": 3577472,
+            "text": "ITEM_0428_COMPASS.imd",
+            "raw_hex": "4954454d5f303432385f434f4d504153532e696d64",
+            "pointer_offset": 2970560
+          }
+        },
+        "source_en": {
+          "index": 313,
+          "item_id": 428,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2972436,
+          "name": {
+            "offset": 3584488,
+            "text": "Dam Compass",
+            "raw_hex": "44616d20436f6d70617373",
+            "pointer_offset": 2972452
+          },
+          "description": {
+            "offset": 3584512,
+            "text": "A compass created to resemble the \nterrain surrounding the Cascade Dam.",
+            "raw_hex": "4120636f6d70617373206372656174656420746f20726573656d626c6520746865200a7465727261696e20737572726f756e64696e672074686520436173636164652044616d2e",
+            "pointer_offset": 2972456
+          },
+          "model": {
+            "offset": 3584592,
+            "text": "ITEM_0428_COMPASS.imd",
+            "raw_hex": "4954454d5f303432385f434f4d504153532e696d64",
+            "pointer_offset": 2972480
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Dam Compass",
+        "description": "A compass modeled after Okutomi Dam\nand the surrounding terrain."
+      },
+      "reason": "JP включает саму дамбу, не только местность US. Okutomi вместо Cascade.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M2_08_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Model presence is not pickup/use proof.",
+        "Actual list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0264",
+      "item_id": 264,
+      "global_table_index": 274,
+      "category": 11,
+      "model": "ITEM_9999_UNKNOWN.imd",
+      "record_offset": 2967552,
+      "jp": {
+        "name": "[PIL,2]兄の手紙",
+        "description": "[PIL,2]聡からの手紙"
+      },
+      "source_en": {
+        "name": "David's Letter",
+        "description": "A letter from David [PIL,2]."
+      },
+      "target_en": {
+        "name": "Letter from [PIL,2]'s Older Brother",
+        "description": "A letter from [PIL,2] Satoshi."
+      },
+      "fields": {
+        "name": {
+          "offset": 3572752,
+          "pointer_offset": 2967568,
+          "jp_raw_hex": "5b50494c2c325d8c5a82cc8ee88e86",
+          "source_en_offset": 3579840,
+          "source_en_pointer_offset": 2969488,
+          "source_en_raw_hex": "44617669642773204c6574746572"
+        },
+        "description": {
+          "offset": 3572768,
+          "pointer_offset": 2967572,
+          "jp_raw_hex": "5b50494c2c325d918f82a982e782cc8ee88e86",
+          "source_en_offset": 3579856,
+          "source_en_pointer_offset": 2969492,
+          "source_en_raw_hex": "41206c65747465722066726f6d204461766964205b50494c2c325d2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0264",
+        "item_id": 264,
+        "jp": {
+          "index": 274,
+          "item_id": 264,
+          "category": 11,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2967552,
+          "name": {
+            "offset": 3572752,
+            "text": "[PIL,2]兄の手紙",
+            "raw_hex": "5b50494c2c325d8c5a82cc8ee88e86",
+            "pointer_offset": 2967568
+          },
+          "description": {
+            "offset": 3572768,
+            "text": "[PIL,2]聡からの手紙",
+            "raw_hex": "5b50494c2c325d918f82a982e782cc8ee88e86",
+            "pointer_offset": 2967572
+          },
+          "model": {
+            "offset": 3569760,
+            "text": "ITEM_9999_UNKNOWN.imd",
+            "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+            "pointer_offset": 2967596
+          }
+        },
+        "source_en": {
+          "index": 274,
+          "item_id": 264,
+          "category": 11,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2969472,
+          "name": {
+            "offset": 3579840,
+            "text": "David's Letter",
+            "raw_hex": "44617669642773204c6574746572",
+            "pointer_offset": 2969488
+          },
+          "description": {
+            "offset": 3579856,
+            "text": "A letter from David [PIL,2].",
+            "raw_hex": "41206c65747465722066726f6d204461766964205b50494c2c325d2e",
+            "pointer_offset": 2969492
+          },
+          "model": {
+            "offset": 3575984,
+            "text": "ITEM_9999_UNKNOWN.imd",
+            "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+            "pointer_offset": 2969516
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "model_status": "document_definition_link_candidate",
+      "source_document_keys": [
+        "ITEM_0264:read"
+      ],
+      "availability_status": "static_document_definition_candidate",
+      "model_files": [],
+      "item_binding_questions": [
+        "Direct item definition/association matches this document record; generic/absent model is not evidence of scene acquisition. Item grant/runtime selected node and full dispatch still unconfirmed."
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "JP_and_US_compared_by_coordinator_pending_independent_review",
+      "runtime_verified": false,
+      "reason": "Correct item ID from original definition link, not thematic association. Full dynamic command and older-brother role preserved; correct US message-card description retained."
+    }
+  ],
+  "documents": [
+    {
+      "key": "ITEM_0229:read",
+      "item_id": 229,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "source_record_key": "SLPS_256.06:record@0x002CD290",
+      "record_offset": 2937488,
+      "offset": 3540480,
+      "pointer_offsets": [
+        2937492
+      ],
+      "jp": "富坂市が世界に誇る迫力の建造物\n奥富ダム\n\n富坂市を一望できる\n豊かな自然に囲まれた奥富ダムでは、\n皆さまの来訪を\n心よりお待ちしております",
+      "jp_raw_hex": "95788de28e7382aa90a28a4582c98cd682e9949797cd82cc8c9a91a295a80a899c9578835f83800a0a95788de28e7382f088ea965d82c582ab82e90a964c82a982c88ea9915282c988cd82dc82ea82bd899c9578835f838082c582cd81410a8a4682b382dc82cc9788964b82f00a905382e682e882a891d282bf82b582c482a882e882dc82b7",
+      "record_flags": 16842751,
+      "target_en": "Okutomi Dam\n\nAn impressive structure that Tomisaka proudly presents to the world.\n\nSurrounded by rich natural beauty, Okutomi Dam offers a panoramic view of Tomisaka.\n\nWe look forward to welcoming you.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "reason": "Восстановлены название, гордость города, впечатляющее сооружение, природа, панорама и приглашение. Без US Cascade. Полный текст, без скрытого сокращения.",
+      "item_binding_status": "matching_content_and_title_needs_read_dispatch_confirmation",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_text_needs_native_paging",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0264:read",
+      "item_id": 264,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "source_record_key": "SLPS_256.06:record@0x002CD2B0",
+      "record_offset": 2937520,
+      "offset": 3540624,
+      "pointer_offsets": [
+        2937524
+      ],
+      "jp": "もし、このディスクを見つけたのが…\n[PIF,2]、お前だったら…\n\nこの手紙を見た時には、僕はもう\nこの世にはいないかもしれない\n\nだから…　すまない　お前にどうしても\n頼みたいことがあるんだ\n\n僕は悪魔の研究に\n力を貸してしまったんだ\n\nこのディスクには、その悪魔の力から\n世界を救う方法が記してある\n\nこのディスクを、同僚の根岸という男に\n渡してほしい　頼んだよ\n\n追伸\n\n[PIF,2]、お前に贈ったオルゴール\nその曲は　気に入ってくれたかい？\n\nお前の幸せを祈っているよ\n\n　　　　　　　　　　　　聡より",
+      "jp_raw_hex": "82e082b5814182b182cc836683428358834e82f08ca982c282af82bd82cc82aa81630a5b5049462c325d814182a8914f82be82c182bd82e781630a0a82b182cc8ee88e8682f08ca982bd8e9e82c982cd8141966c82cd82e082a40a82b182cc90a282c982cd82a282c882a282a982e082b582ea82c882a20a0a82be82a982e78163814082b782dc82c882a2814082a8914f82c982c782a482b582c482e00a978a82dd82bd82a282b182c682aa82a082e982f182be0a0a966c82cd88ab968282cc8ca48b8682c90a97cd82f091dd82b582c482b582dc82c182bd82f182be0a0a82b182cc836683428358834e82c982cd814182bb82cc88ab968282cc97cd82a982e70a90a28a4582f08b7e82a495fb964082aa8b4c82b582c482a082e90a0a82b182cc836683428358834e82f0814193af97bb82cc8daa8add82c682a282a4926a82c90a936e82b582c482d982b582a28140978a82f182be82e60a0a92c7904c0a0a5b5049462c325d814182a8914f82c991a182c182bd8349838b8353815b838b0a82bb82cc8bc882cd81408b4382c993fc82c182c482ad82ea82bd82a982a281480a0a82a8914f82cc8d4b82b982f08b4682c182c482a282e982e60a0a814081408140814081408140814081408140814081408140918f82e682e8",
+      "record_flags": 16842751,
+      "target_en": "If you're the one who found this disc, [PIF,2]...\n\nBy the time you read this letter,\nI may no longer be in this world.\n\nSo... I'm sorry, but there's something\nI really need to ask you to do.\n\nI helped with diabolical research.\n\nThis disc contains a way to save the world\nfrom that evil power.\n\nPlease give this disc to a colleague of mine,\na man named Negishi. I'm counting on you.\n\nP.S.\n\n[PIF,2], the music box I gave you...\nDid you like its tune?\n\nI wish you happiness.\n\nFrom Satoshi",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "reason": "Полное письмо сверено со всеми соответствующими MES091–112. JP written僕/spoken俺 не создаёт другого английского факта. Сохранены PIF, возможная смерть, мировая угроза, коллега Negishi, именно мелодия и подпись Satoshi; US trusted friend/thousands/David не добавлены. S12-E01: Тяжёлая английская условная конструкция отредактирована естественно; сохранены условие, уже найденный диск, обращение и незавершённость. Письмо исправляется совместно.",
+      "item_binding_status": "matching_content_and_title_needs_read_dispatch_confirmation",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_text_needs_native_paging",
+      "runtime_verified": false,
+      "binding_status": "static_item_definition_to_document_record_confirmed_acquisition_and_runtime_pending",
+      "historical_key_alias": {
+        "old_key": "ITEM_0145:read",
+        "source": "translation/segments/S12/items.json",
+        "record_offset": 2937520
+      }
+    }
+  ],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0504",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0145",
+      "source": "translation/segments/S07/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    }
+  ],
+  "binding_correction_source": "translation/plan/document_binding_correction_journal.json"
+}

@@ -1,0 +1,1719 @@
+{
+  "schema_version": 1,
+  "scope": "Начальный набор предметов первой локации и кандидаты общей главы1; не полное покрытие главы и не доказательство доступности всех записей. Columbia сохранена как JP-контент с неустановленной доступностью.",
+  "source_catalog": "analysis/items/global_catalog.json",
+  "source_command": "python -X utf8 scripts/catalog_items.py --check-manual",
+  "items": [
+    {
+      "key": "ITEM_0200",
+      "item_id": 200,
+      "global_table_index": 200,
+      "category": 3,
+      "model": "ITEM_0200_CONTACT_LENSES.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2961928,
+      "jp": {
+        "name": "コンタクトレンズ",
+        "description": "オーダーメイドを感じさせる\nハードタイプのコンタクトレンズ"
+      },
+      "source_en": {
+        "name": "Contact Lens",
+        "description": "A hard-type contact lens."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2963848,
+      "fields": {
+        "name": {
+          "offset": 3567088,
+          "pointer_offset": 2961944,
+          "source_en_offset": 3573128,
+          "source_en_pointer_offset": 2963864
+        },
+        "description": {
+          "offset": 3567120,
+          "pointer_offset": 2961948,
+          "source_en_offset": 3573152,
+          "source_en_pointer_offset": 2963868
+        }
+      },
+      "target_en": {
+        "name": "Contact Lens",
+        "description": "A hard contact lens that looks custom-made."
+      },
+      "reason": "US опускает впечатление индивидуального заказа; восстановлено感じさせる без утверждения доказанного изготовления на заказ.",
+      "availability_status": "scene_text_present",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 982000,
+          "jp": "すいません\nコンタクトレンズ落としちゃって",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0201",
+      "item_id": 201,
+      "global_table_index": 201,
+      "category": 3,
+      "model": "ITEM_0201_BREAK_CONTACT_LENSES.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2962004,
+      "jp": {
+        "name": "割れたコンタクト",
+        "description": "無残に砕けたコンタクトレンズ"
+      },
+      "source_en": {
+        "name": "Cracked Lens",
+        "description": "A broken contact lens. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2963924,
+      "fields": {
+        "name": {
+          "offset": 3567216,
+          "pointer_offset": 2962020,
+          "source_en_offset": 3573216,
+          "source_en_pointer_offset": 2963940
+        },
+        "description": {
+          "offset": 3567248,
+          "pointer_offset": 2962024,
+          "source_en_offset": 3573232,
+          "source_en_pointer_offset": 2963944
+        }
+      },
+      "target_en": {
+        "name": "Cracked Contact",
+        "description": "A badly shattered contact lens."
+      },
+      "reason": "割れた и無残に砕けた: не только трещина, а разбитая линза; связанная ветвь поиска линзы.",
+      "availability_status": "related_state_candidate",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 982000,
+          "jp": "すいません\nコンタクトレンズ落としちゃって",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0084",
+      "item_id": 84,
+      "global_table_index": 246,
+      "category": 11,
+      "model": "ITEM_0084_PHOTO_FUJIMIYA.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2965424,
+      "jp": {
+        "name": "藤宮の写真",
+        "description": "藤宮の写真"
+      },
+      "source_en": {
+        "name": "Stephanie Photo",
+        "description": "A photograph of Stephanie McMurrough."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2967344,
+      "fields": {
+        "name": {
+          "offset": 3570776,
+          "pointer_offset": 2965440,
+          "source_en_offset": 3577280,
+          "source_en_pointer_offset": 2967360
+        },
+        "description": {
+          "offset": 3570776,
+          "pointer_offset": 2965444,
+          "source_en_offset": 3577296,
+          "source_en_pointer_offset": 2967364
+        }
+      },
+      "target_en": {
+        "name": "Fujimiya's Photo",
+        "description": "A photograph of Fujimiya."
+      },
+      "reason": "Восстановлена японская фамилия; имя Haruka не добавлено в название, где JP его не называет.",
+      "availability_status": "acquisition_text_present",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1004848,
+          "jp": "あっ　藤宮さんの写真だ…",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1004912,
+          "jp": "[C,11]藤宮春香の写真[C,15]を手に入れた",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked_name_proposed",
+        "description": "meaning_checked_name_proposed"
+      }
+    },
+    {
+      "key": "ITEM_0085",
+      "item_id": 85,
+      "global_table_index": 247,
+      "category": 11,
+      "model": "ITEM_0085_PHOTO_CHEFF.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2965500,
+      "jp": {
+        "name": "料理長の写真",
+        "description": "料理長の写真"
+      },
+      "source_en": {
+        "name": "Chef Photo",
+        "description": "A photograph of the Head Chef. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2967420,
+      "fields": {
+        "name": {
+          "offset": 3535216,
+          "pointer_offset": 2965516,
+          "source_en_offset": 3577376,
+          "source_en_pointer_offset": 2967436
+        },
+        "description": {
+          "offset": 3535216,
+          "pointer_offset": 2965520,
+          "source_en_offset": 3577392,
+          "source_en_pointer_offset": 2967440
+        }
+      },
+      "target_en": {
+        "name": "Head Chef's Photo",
+        "description": "A photograph of the Head Chef."
+      },
+      "reason": "Сохранено соответствующее JP описание US; уточнён естественный притяжательный заголовок.",
+      "availability_status": "examine_text_present",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1004624,
+          "jp": "[C,11]料理長の写真[C,15]が挟まっている…",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0087",
+      "item_id": 87,
+      "global_table_index": 249,
+      "category": 11,
+      "model": "ITEM_0087_PAPER_RECIPE.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2965652,
+      "jp": {
+        "name": "イタリアンレシピ",
+        "description": "イタリアンレシピ"
+      },
+      "source_en": {
+        "name": "Italian Recipe ",
+        "description": "An Italian recipe. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2967572,
+      "fields": {
+        "name": {
+          "offset": 3570912,
+          "pointer_offset": 2965668,
+          "source_en_offset": 3577536,
+          "source_en_pointer_offset": 2967588
+        },
+        "description": {
+          "offset": 3570912,
+          "pointer_offset": 2965672,
+          "source_en_offset": 3577552,
+          "source_en_pointer_offset": 2967592
+        }
+      },
+      "target_en": {
+        "name": "Italian Recipe",
+        "description": "An Italian recipe."
+      },
+      "reason": "Сохранён корректный US. Читаемое содержание переведено отдельно по JP.",
+      "availability_status": "discovery_text_present",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1004560,
+          "jp": "[C,11]イタリアンのレシピ[C,15]を見つけた",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0039",
+      "item_id": 39,
+      "global_table_index": 352,
+      "category": 15,
+      "model": "item_0039_mizusasi_tray_obj.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2973480,
+      "jp": {
+        "name": "コップと水差し",
+        "description": "田辺知事に頼まれた水"
+      },
+      "source_en": {
+        "name": "Water Pitcher",
+        "description": "Water requested by Mayor Goldstein."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2975400,
+      "fields": {
+        "name": {
+          "offset": 3582256,
+          "pointer_offset": 2973496,
+          "source_en_offset": 3589008,
+          "source_en_pointer_offset": 2975416
+        },
+        "description": {
+          "offset": 3582272,
+          "pointer_offset": 2973500,
+          "source_en_offset": 3589024,
+          "source_en_pointer_offset": 2975420
+        }
+      },
+      "target_en": {
+        "name": "Glass & Pitcher",
+        "description": "The water Governor Tanabe requested."
+      },
+      "reason": "В названии JP есть и стакан, и кувшин. В описании восстановлены фамилия и должность губернатора вместо Mayor Goldstein.",
+      "availability_status": "quest_text_present",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1003776,
+          "jp": "早く知事に水を持っていかないと",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1006280,
+          "jp": "水差しを置く",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked_name_proposed"
+      }
+    },
+    {
+      "key": "ITEM_0042",
+      "item_id": 42,
+      "global_table_index": 353,
+      "category": 15,
+      "model": "ITEM_0042_MAP_1_1_0.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2973556,
+      "jp": {
+        "name": "会場周辺の地図",
+        "description": "パーティー会場周辺の地図"
+      },
+      "source_en": {
+        "name": "Banquet Hall Map",
+        "description": "A banquet hall area map."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2975476,
+      "fields": {
+        "name": {
+          "offset": 3582336,
+          "pointer_offset": 2973572,
+          "source_en_offset": 3589104,
+          "source_en_pointer_offset": 2975492
+        },
+        "description": {
+          "offset": 3582352,
+          "pointer_offset": 2973576,
+          "source_en_offset": 3589136,
+          "source_en_pointer_offset": 2975496
+        }
+      },
+      "target_en": {
+        "name": "Banquet Area Map",
+        "description": "A map of the area around the banquet hall."
+      },
+      "reason": "会場周辺: территория вокруг зала; US Banquet Hall Map менее точно передаёт границы.",
+      "availability_status": "location_named_item_availability_unconfirmed",
+      "evidence": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0089",
+      "item_id": 89,
+      "global_table_index": 357,
+      "category": 15,
+      "model": "ITEM_0089_WAITRESS_UNIFORM.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2973860,
+      "jp": {
+        "name": "ウエイトレス制服",
+        "description": "ウエイトレスが着る制服一式"
+      },
+      "source_en": {
+        "name": "Waitress Uniform",
+        "description": "A comfortable, waitress's uniform."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2975780,
+      "fields": {
+        "name": {
+          "offset": 3582576,
+          "pointer_offset": 2973876,
+          "source_en_offset": 3559088,
+          "source_en_pointer_offset": 2975796
+        },
+        "description": {
+          "offset": 3582608,
+          "pointer_offset": 2973880,
+          "source_en_offset": 3559120,
+          "source_en_pointer_offset": 2975800
+        }
+      },
+      "target_en": {
+        "name": "Waitress Uniform",
+        "description": "A complete waitress uniform."
+      },
+      "reason": "一式 — полный комплект; US добавляет comfortable и смешивает с описанием экипировки609.",
+      "availability_status": "acquisition_container_text_present",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1005936,
+          "jp": "…[C,11]ウエイトレスの制服[C,15]が入っている",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1005984,
+          "jp": "…あとはこれを本多さんに渡すだけだな",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0060",
+      "item_id": 60,
+      "global_table_index": 133,
+      "category": 2,
+      "model": "ITEM_0060_RUCK_SINOHARA_pl01.IMD",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2956836,
+      "jp": {
+        "name": "リュックサック",
+        "description": "持ち物を便利に運べるリュックサック"
+      },
+      "source_en": {
+        "name": "Knapsack",
+        "description": "A convenient pack for carrying items."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2958756,
+      "fields": {
+        "name": {
+          "offset": 3560480,
+          "pointer_offset": 2956852,
+          "source_en_offset": 3565744,
+          "source_en_pointer_offset": 2958772
+        },
+        "description": {
+          "offset": 3560496,
+          "pointer_offset": 2956856,
+          "source_en_offset": 3565760,
+          "source_en_pointer_offset": 2958776
+        }
+      },
+      "target_en": {
+        "name": "Knapsack",
+        "description": "A convenient pack for carrying items."
+      },
+      "reason": "Сохранён корректный US.",
+      "availability_status": "player_locker_text_present",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1003808,
+          "jp": "Ａ－１からＡ－５までのロッカーがある\n僕のリュックはＡ－５に入っている",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0517",
+      "item_id": 517,
+      "global_table_index": 61,
+      "category": 1,
+      "model": "item_0517_outer_a_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2951364,
+      "jp": {
+        "name": "ウエイター服",
+        "description": "ウエイターが身につける\nおしゃれで動きやすい制服"
+      },
+      "source_en": {
+        "name": "Waiter Uniform",
+        "description": "A waiter's slick uniform. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2953284,
+      "fields": {
+        "name": {
+          "offset": 3553376,
+          "pointer_offset": 2951380,
+          "source_en_offset": 3558400,
+          "source_en_pointer_offset": 2953300
+        },
+        "description": {
+          "offset": 3553392,
+          "pointer_offset": 2951384,
+          "source_en_offset": 3558416,
+          "source_en_pointer_offset": 2953304
+        }
+      },
+      "target_en": {
+        "name": "Waiter Uniform",
+        "description": "A stylish waiter's uniform that is easy to move in."
+      },
+      "reason": "Восстановлено動きやすい; сохранены стиль и роль из JP.",
+      "availability_status": "initial_equipment_candidate",
+      "evidence": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0522",
+      "item_id": 522,
+      "global_table_index": 78,
+      "category": 1,
+      "model": "item_0522_pants_a_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2952656,
+      "jp": {
+        "name": "ウエイターズボン",
+        "description": "ウエイターが身につける\nおしゃれで動きやすいズボン"
+      },
+      "source_en": {
+        "name": "Waiter's Pants",
+        "description": "A waiter's pleated work pants."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2954576,
+      "fields": {
+        "name": {
+          "offset": 3555136,
+          "pointer_offset": 2952672,
+          "source_en_offset": 3560032,
+          "source_en_pointer_offset": 2954592
+        },
+        "description": {
+          "offset": 3555168,
+          "pointer_offset": 2952676,
+          "source_en_offset": 3560048,
+          "source_en_pointer_offset": 2954596
+        }
+      },
+      "target_en": {
+        "name": "Waiter's Pants",
+        "description": "Stylish waiter's pants that are easy to move in."
+      },
+      "reason": "US добавляет складки, которых JP не называет; восстановлены стиль и свобода движения.",
+      "availability_status": "initial_equipment_candidate",
+      "evidence": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0527",
+      "item_id": 527,
+      "global_table_index": 93,
+      "category": 1,
+      "model": "item_0527_shoes_a_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2953796,
+      "jp": {
+        "name": "黒靴",
+        "description": "合成皮革で作られた\n無駄のないデザインの靴"
+      },
+      "source_en": {
+        "name": "Cheap Shoes",
+        "description": "A pair of synthetic leather shoes\nwith a generic design."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2955716,
+      "fields": {
+        "name": {
+          "offset": 3556720,
+          "pointer_offset": 2953812,
+          "source_en_offset": 3561456,
+          "source_en_pointer_offset": 2955732
+        },
+        "description": {
+          "offset": 3556736,
+          "pointer_offset": 2953816,
+          "source_en_offset": 3561472,
+          "source_en_pointer_offset": 2955736
+        }
+      },
+      "target_en": {
+        "name": "Black Shoes",
+        "description": "Synthetic leather shoes with a simple design."
+      },
+      "reason": "黒靴 — чёрные туфли, а не Cheap Shoes. Описание無駄のない не даёт оценки дешевизны.",
+      "availability_status": "initial_equipment_candidate",
+      "evidence": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0024",
+      "item_id": 24,
+      "global_table_index": 220,
+      "category": 6,
+      "model": "ITEM_0024_KAICYUU_DENTOU_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2963448,
+      "jp": {
+        "name": "非常ライト（電）",
+        "description": "防水加工が施された非常用のライト"
+      },
+      "source_en": {
+        "name": "Good Flashlight",
+        "description": "A waterproof, emergency flashlight\ncomplete with batteries."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2965368,
+      "fields": {
+        "name": {
+          "offset": 3568736,
+          "pointer_offset": 2963464,
+          "source_en_offset": 3574960,
+          "source_en_pointer_offset": 2965384
+        },
+        "description": {
+          "offset": 3568768,
+          "pointer_offset": 2963468,
+          "source_en_offset": 3574976,
+          "source_en_pointer_offset": 2965388
+        }
+      },
+      "target_en": {
+        "name": "Emg. Light (Powered)",
+        "description": "A waterproof emergency flashlight."
+      },
+      "reason": "Название показывает состояние電; US добавляет комплектность батареями в описание. Конкретныйвариантфонаря в комнате не установлен. Финальная сверка: JP24（電） сопоставлен с JP90(無）; у90 прямо сказано 電池が切れている, US24 Good Flashlight и complete with batteries, US90 Dead Flashlight. Powered передаёт состояние питания, не утверждает включённый переключатель.",
+      "availability_status": "related_state_candidate",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1005568,
+          "jp": "非常用の懐中電灯だ　今は必要ない",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1005616,
+          "jp": "非常用の懐中電灯だ\nそれより早く先へ急ごう",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "questions": [
+        "Не проверено в игре, какой вариант фонаря выдаётся в конкретном месте; значения JP24/90 сверены по определениям."
+      ],
+      "field_meaning_status": {
+        "name": "meaning_checked_project_state_name",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0090",
+      "item_id": 90,
+      "global_table_index": 221,
+      "category": 6,
+      "model": "ITEM_0024_KAICYUU_DENTOU_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2963524,
+      "jp": {
+        "name": "非常ライト(無）",
+        "description": "防水加工が施された非常用のライト\n電池が切れている"
+      },
+      "source_en": {
+        "name": "Dead Flashlight",
+        "description": "A waterproof, emergency flashlight\nthat is missing batteries."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2965444,
+      "fields": {
+        "name": {
+          "offset": 3568848,
+          "pointer_offset": 2963540,
+          "source_en_offset": 3575072,
+          "source_en_pointer_offset": 2965460
+        },
+        "description": {
+          "offset": 3568864,
+          "pointer_offset": 2963544,
+          "source_en_offset": 3575088,
+          "source_en_pointer_offset": 2965464
+        }
+      },
+      "target_en": {
+        "name": "Emg. Light (Dead)",
+        "description": "A waterproof emergency flashlight with dead batteries."
+      },
+      "reason": "JP 電池が切れている — батареи разряжены; US missing batteries неверно. Light соответствует JPライト; Dead сохранено по состоянию батарей. Без потери смысла названия.",
+      "availability_status": "related_state_candidate",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1005568,
+          "jp": "非常用の懐中電灯だ　今は必要ない",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1005616,
+          "jp": "非常用の懐中電灯だ\nそれより早く先へ急ごう",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0203",
+      "item_id": 203,
+      "global_table_index": 202,
+      "category": 3,
+      "model": "ITEM_0203_GEO_SUTORAPPU.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2962080,
+      "jp": {
+        "name": "ジオ君ストラップ",
+        "description": "１０００個限定生産のストラップ\nシリアルナンバーは００２０"
+      },
+      "source_en": {
+        "name": "Geo Strap ",
+        "description": "This strap has the serial number 0020\nand is one of only 1000 pieces produced."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2964000,
+      "fields": {
+        "name": {
+          "offset": 3567328,
+          "pointer_offset": 2962096,
+          "source_en_offset": 3573304,
+          "source_en_pointer_offset": 2964016
+        },
+        "description": {
+          "offset": 3567360,
+          "pointer_offset": 2962100,
+          "source_en_offset": 3573328,
+          "source_en_pointer_offset": 2964020
+        }
+      },
+      "target_en": {
+        "name": "Geo Strap",
+        "description": "This strap has the serial number 0020 and is one of only 1000 pieces produced."
+      },
+      "reason": "Сохранён корректный US, удалён конечный пробел. Доступность главы1 ещё не подтверждена.",
+      "availability_status": "chapter_availability_unconfirmed",
+      "evidence": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0086",
+      "item_id": 86,
+      "global_table_index": 248,
+      "category": 11,
+      "model": "ITEM_0086_PAPER_GEO_01.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2965576,
+      "jp": {
+        "name": "ジオくんの心得",
+        "description": "ジオくんの心得"
+      },
+      "source_en": {
+        "name": "Geo Policy",
+        "description": "Geo's guidelines. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2967496,
+      "fields": {
+        "name": {
+          "offset": 3570864,
+          "pointer_offset": 2965592,
+          "source_en_offset": 3577456,
+          "source_en_pointer_offset": 2967512
+        },
+        "description": {
+          "offset": 3570864,
+          "pointer_offset": 2965596,
+          "source_en_offset": 3577472,
+          "source_en_pointer_offset": 2967516
+        }
+      },
+      "target_en": {
+        "name": "Geo's Guidelines",
+        "description": "Geo's guidelines."
+      },
+      "reason": "Сохранено корректное описание US; Policy заменено на Guidelines по心得.",
+      "availability_status": "chapter_availability_unconfirmed",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 1005808,
+          "jp": "なんと！　ジオくんの着ぐるみだ",
+          "kind": "textual_presence",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0137",
+      "item_id": 137,
+      "global_table_index": 138,
+      "category": 2,
+      "model": "ITEM_0137_RUCK_COLUMBIA_M_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2957216,
+      "jp": {
+        "name": "バックパック",
+        "description": "重い物でも便利に運べる\nコロンビア製のバックパック"
+      },
+      "source_en": {
+        "name": "Backpack ",
+        "description": "A backpack that is capable of\ncarrying a few heavy items. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2959136,
+      "fields": {
+        "name": {
+          "offset": 3561072,
+          "pointer_offset": 2957232,
+          "source_en_offset": 3566432,
+          "source_en_pointer_offset": 2959152
+        },
+        "description": {
+          "offset": 3561088,
+          "pointer_offset": 2957236,
+          "source_en_offset": 3566448,
+          "source_en_pointer_offset": 2959156
+        }
+      },
+      "target_en": {
+        "name": "Backpack",
+        "description": "A Columbia backpack that makes it easy to carry even heavy items."
+      },
+      "reason": "US опускает производителя Columbia; JP его называет. Не считать бонус доступным в главе1 без проверки.",
+      "availability_status": "bonus_availability_unconfirmed",
+      "evidence": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0138",
+      "item_id": 138,
+      "global_table_index": 139,
+      "category": 2,
+      "model": "ITEM_0138_RUCK_COLUMBIA_L_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2957292,
+      "jp": {
+        "name": "大型バックパック",
+        "description": "かなり重い物でも便利に運べる\nコロンビア製のバックパック"
+      },
+      "source_en": {
+        "name": "Large Backpack",
+        "description": "A backpack with the capacity of\nholding quite a few items."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2959212,
+      "fields": {
+        "name": {
+          "offset": 3561200,
+          "pointer_offset": 2957308,
+          "source_en_offset": 3566552,
+          "source_en_pointer_offset": 2959228
+        },
+        "description": {
+          "offset": 3561232,
+          "pointer_offset": 2957312,
+          "source_en_offset": 3566576,
+          "source_en_pointer_offset": 2959232
+        }
+      },
+      "target_en": {
+        "name": "Large Backpack",
+        "description": "A Columbia backpack that makes it easy to carry even very heavy items."
+      },
+      "reason": "US опускает производителя Columbia и меняет акцент веса на количество; восстановлен JP.",
+      "availability_status": "bonus_availability_unconfirmed",
+      "evidence": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0139",
+      "item_id": 139,
+      "global_table_index": 169,
+      "category": 3,
+      "model": "ITEM_0139_WHISTLE_COLUMBIA.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2959572,
+      "jp": {
+        "name": "ホイッスル",
+        "description": "クリアな音色を遠くまで伝える\nコロンビア製のホイッスル"
+      },
+      "source_en": {
+        "name": "Whistle ",
+        "description": "A small, wind instrument used for\nnotification or to send a warning."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2961492,
+      "fields": {
+        "name": {
+          "offset": 3564072,
+          "pointer_offset": 2959588,
+          "source_en_offset": 3569736,
+          "source_en_pointer_offset": 2961508
+        },
+        "description": {
+          "offset": 3564096,
+          "pointer_offset": 2959592,
+          "source_en_offset": 3569760,
+          "source_en_pointer_offset": 2961512
+        }
+      },
+      "target_en": {
+        "name": "Whistle",
+        "description": "A Columbia whistle whose clear tone carries a long way."
+      },
+      "reason": "US опускает Columbia и чистоту звука, добавляет назначение warning; восстановлен JP.",
+      "availability_status": "bonus_availability_unconfirmed",
+      "evidence": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      }
+    },
+    {
+      "key": "ITEM_0340",
+      "item_id": 340,
+      "global_table_index": 204,
+      "category": 3,
+      "model": "item_0340_WINE.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2962232,
+      "jp": {
+        "name": "ワイン",
+        "description": "ワイン"
+      },
+      "source_en": {
+        "name": "Wine ",
+        "description": "Some wine. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2964152,
+      "fields": {
+        "name": {
+          "offset": 3567568,
+          "pointer_offset": 2962248,
+          "source_en_offset": 3573536,
+          "source_en_pointer_offset": 2964168
+        },
+        "description": {
+          "offset": 3567568,
+          "pointer_offset": 2962252,
+          "source_en_offset": 3573544,
+          "source_en_pointer_offset": 2964172
+        }
+      },
+      "target_en": {
+        "name": "Wine",
+        "description": "Some wine."
+      },
+      "reason": "Сохранены корректные USназвание и описание. Присутствие словаワイン вMESсвязывает тему, но не доказывает выдачу именноitem340.",
+      "availability_status": "dialogue_related_definition_candidate",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 983488,
+          "jp": "ワインが空になっちゃったんだ\n新しいボトル　持って来てくれないかな？",
+          "kind": "lexical_topic_only_not_item_spawn_proof",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0226",
+      "item_id": 226,
+      "global_table_index": 361,
+      "category": 15,
+      "model": "ITEM_0226_party_sara.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2974164,
+      "jp": {
+        "name": "パーティ会場の皿",
+        "description": "パーティ会場で使用している皿"
+      },
+      "source_en": {
+        "name": "Plate",
+        "description": "A used plate from the banquet hall."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2976084,
+      "fields": {
+        "name": {
+          "offset": 3582848,
+          "pointer_offset": 2974180,
+          "source_en_offset": 3589672,
+          "source_en_pointer_offset": 2976100
+        },
+        "description": {
+          "offset": 3582880,
+          "pointer_offset": 2974184,
+          "source_en_offset": 3589680,
+          "source_en_pointer_offset": 2976104
+        }
+      },
+      "target_en": {
+        "name": "Banquet Plate",
+        "description": "A plate used in the banquet hall."
+      },
+      "reason": "USusedplate может значить грязную/бывшуювупотреблении тарелку; JPговорит об использовании в зале, безсостояниягрязи. Короткое USназваниеPlate сохранено, контекст есть в описании. Независимая сверка: восстановлено указаниеパーティ会場 в самом названии Banquet Hall Plate; оно не ограничивалось шириной окна.",
+      "availability_status": "dialogue_related_definition_candidate",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 977504,
+          "jp": "空いたお皿を運ぶの\n手伝っていただきたいんですけど…",
+          "kind": "lexical_topic_only_not_item_spawn_proof",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0206",
+      "item_id": 206,
+      "global_table_index": 362,
+      "category": 15,
+      "model": "item_0206_SOUP_TRAY.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2974240,
+      "jp": {
+        "name": "料理トレイ",
+        "description": "温かい料理が載っているトレイ"
+      },
+      "source_en": {
+        "name": "Serving Tray",
+        "description": "A tray for carrying food."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2976160,
+      "fields": {
+        "name": {
+          "offset": 3582944,
+          "pointer_offset": 2974256,
+          "source_en_offset": 3589760,
+          "source_en_pointer_offset": 2976176
+        },
+        "description": {
+          "offset": 3582960,
+          "pointer_offset": 2974260,
+          "source_en_offset": 3589776,
+          "source_en_pointer_offset": 2976180
+        }
+      },
+      "target_en": {
+        "name": "Serving Tray",
+        "description": "A tray of warm food."
+      },
+      "reason": "Сохранено USназвание; восстановлена тёплаяеда, которая поJPуже находитсянаподносе, а не тольконазначениепустогоподноса.",
+      "availability_status": "dialogue_related_definition_candidate",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 978288,
+          "jp": "料理　持ってきていただけました？",
+          "kind": "lexical_topic_only_not_item_spawn_proof",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0214",
+      "item_id": 214,
+      "global_table_index": 363,
+      "category": 15,
+      "model": "ITEM_0214_OAYAJI_BOTTLE.IMD",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2974316,
+      "jp": {
+        "name": "オヤジのボトル",
+        "description": "酔っぱらいが持っているボトル"
+      },
+      "source_en": {
+        "name": "Bottle",
+        "description": "A beverage bottle."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2976236,
+      "fields": {
+        "name": {
+          "offset": 3583016,
+          "pointer_offset": 2974332,
+          "source_en_offset": 3589832,
+          "source_en_pointer_offset": 2976252
+        },
+        "description": {
+          "offset": 3583040,
+          "pointer_offset": 2974336,
+          "source_en_offset": 3589840,
+          "source_en_pointer_offset": 2976256
+        }
+      },
+      "target_en": {
+        "name": "Old Guy's Bottle",
+        "description": "A bottle carried by a drunk man."
+      },
+      "reason": "Сохранено USназвание; восстановлена принадлежностьпьяномугостю, опущенная вUS. Совпадениегостясносителемitem214недоказано. Независимая сверка: восстановленоオヤジ в названии Old Guy's Bottle (разговорное обозначение взрослого/старшего мужчины, не отец игрока). Пол male следует из названия определения; связь с конкретным NPC не утверждается.",
+      "availability_status": "dialogue_related_definition_candidate",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 989264,
+          "jp": "あのお客様\n相当　酔っ払ってらっしゃるみたいですね",
+          "kind": "lexical_topic_only_not_item_spawn_proof",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    }
+  ],
+  "documents": [
+    {
+      "key": "ITEM_0084:read",
+      "item_id": 84,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "offset": 3535200,
+      "pointer_offsets": [
+        2936980
+      ],
+      "jp": "藤宮春香の写真",
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_offset": 3537584,
+      "source_en_pointer_offsets": [
+        2938900
+      ],
+      "source_en": "Photograph of Stephanie McMurrough ",
+      "target_en": "Haruka Fujimiya's Photo",
+      "reason": "В читаемом заголовке JP прямо указано полное имя; проектное чтение словаря.",
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0085:read",
+      "item_id": 85,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "offset": 3535216,
+      "pointer_offsets": [
+        2937012
+      ],
+      "jp": "料理長の写真",
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_offset": 3537632,
+      "source_en_pointer_offsets": [
+        2938932
+      ],
+      "source_en": "Photograph of Head Chef ",
+      "target_en": "Head Chef's Photo",
+      "reason": "Роль без добавленного личного имени.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0086:read",
+      "item_id": 86,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "offset": 3535232,
+      "pointer_offsets": [
+        2937044
+      ],
+      "jp": "【ジオくんの心得】\n\nジオくんは富坂市のイメージ\nキャラクターである。\nジオくんのイメージは、\nそのまま富坂市のイメージと\nなると心得よ。\n\nそれゆえ、ジオくんが以下の\nようなふるまいをすることを\n堅く禁ずる。\n１）不謹慎な発言\nジオくんは愛される存在でな\nければならない。特別な場合\nを除き、マニュアルに記載さ\nれている以外の言葉は発して\nはならない。特に感情的な発\n言は著しいイメージダウンに\nつながるので、いかなる場合\nでもしてはならない。\n\n\n２）粗暴な行動\nジオくんは優しくなければな\nらない。そのため、いかなる\n時も感情をコントロールし、\n衝動的な行動をとらないよう、\n努めねばならない。\n\n特に人に危害を与えるような\nことは絶対にしてはならない。　　",
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_offset": 3536960,
+      "source_en_pointer_offsets": [
+        2938964
+      ],
+      "source_en": "[[Guidelines of Geo]\nGeo is the mascot for Del Ray. \nGeo represents the cities image\nand is used to help maintain \nDel Ray's positive reputation. \n\nTherefore, the following actions \nare strictly prohibited: \n\n1) Inappropriate comments:\nGeo must be admired and cherished \nby all. Geo is prohibited to say \nanything other than what is stated\nin the manual. Any emotional \ncomments or expressions are \nstrictly forbidden. Such actions \nmay cause a significant impact \non the city's reputation.\n \n2)Unacceptable behaviors: \nGeo must be nice to everyone. \nAny offensive behavior or \ninappropriate actions are \nnot allowed.",
+      "target_en": "Geo's Guidelines\n\nGeo is Tomisaka City's mascot. Remember that Geo's public image is also the image of Tomisaka City itself.\n\nGeo is therefore strictly prohibited from behaving in the following ways.\n\n1) Inappropriate remarks\nGeo must be a beloved figure. Except in special circumstances, do not say anything other than the words specified in the manual. Emotional remarks in particular can seriously damage Geo's image and must never be made under any circumstances.\n\n2) Aggressive behavior\nGeo must be kind. Always keep your emotions under control and strive to avoid impulsive behavior.\n\nIn particular, never do anything that could harm anyone.",
+      "reason": "Перевод полной инструкции, включая исключение特別な場合, запрет эмоциональных реплик и причинение вреда. Tomisaka — проектное чтение富坂, требует общей терминологической проверки. Независимая проверка: beloved figure сохраняет愛される存在 без добавленного by everyone; Aggressive behavior естественно передаёт粗暴な行動.",
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0087:read",
+      "item_id": 87,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "offset": 3535872,
+      "pointer_offsets": [
+        2937076
+      ],
+      "jp": "\n　『サルティンヴォッカ』\n　\n\n　【イタリア料理・４人用】\n\n\n\n　　　　　レシピ\n\n\n＜材料１／２＞\n　・豚肉　　　　５０ｇ　４枚\n　・塩　　　　　少々\n　・こしょう　　少々\n　・セージ　　　２枚\n　・生ハム　　　４枚\n　・小麦粉　　　適宣\n　・オリーブ油　大さじ１\n　・白ワイン　　１カップ\n　・スープ　　　大さじ６\n　・バター　　　大さじ４\n＜材料２／２＞\n　・レモン汁　　少々\n　・まいたけ　　１／２パック\n\n＜ソテー用　材料＞\n　・バター　　　大さじ１／２\n　・塩　　　　　少々\n　・こしょう　　少々\n＜飾りつけ用　材料＞\n　・セージ　　　適宣\n\n＜作り方＞\n\n１）豚肉は肉たたきでたたいて\n　　５ミリ厚さにのばし\n　　塩・こしょうをする\n\n２）１にセージをちぎってのせ\n　　その上に生ハムをのせる\n\n３）２に小麦粉を薄くまぶす\n\n\n４）フライパンにオリーブ油を\n　　熱し生ハムの面から焼き\n　　両面しっかり火を通す　\n　　白ワインとスープを加え\n　　煮立て　肉を別皿に取る \n\n５）４の煮汁にバターと\n　　レモン汁を加え\n　　塩・こしょうで味を調える\n\n\n６）まいたけは小房に分け\n　　ソテー用材料でソテーする\n\n７）肉を皿に盛り５をかけ\n　　まいたけを添え\n　　セージを飾る",
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_offset": 3537664,
+      "source_en_pointer_offsets": [
+        2938996
+      ],
+      "source_en": "\"Saltimbocca\"\nRecipe\n\n[[Italian Dish: 4 Servings]\n\n<Ingredients 1/2>\nMeat - 1 1/4 pounds of sliced veal\nSalt - 1 tablespoon\nPepper - 1 tablespoon\nSage - 2 leaves\nProsciutto - 4 slices\nFlour - for dredging\nOlive oil - 4 tablespoons\nWhite wine - 1 cup\nStock - 6 tablespoons\nButter - 2 tablespoons\n\n<Ingredients 2/2>\nLemon juice - Small amount\nMushrooms - 2 Cups\n\n<Ingredients for saute>\nButter - 1/2 tablespoon \nSalt - Dash\nPepper - Pinch \n\n<Garnish> \nSage - Seasoned to taste\n\n<Directions> \n\n1) Sprinkle salt and pepper. \n\n2) Place sage leaves on slices \nand place prosciutto on top.\n\n3) Sprinkle flour on the top two\nuntil the meat is covered with \na thin layer.\n\n4) Heat olive oil in a pan and place\nthe slices with prosciutto faced \ndown. Cook both sides until the\nsurface is crispy. Add white wine\nand stock, bring to a boil. Remove\nslices and put them onto a plate. \n\n5) Add butter and lemon juice \ninto the broth.\n\n6) Slice mushrooms into small \npieces and pan fry them using \nthe ingredients under saute.\n\n7) Place the meat on a serving \nplate; pour broth and mushrooms \non top. Finish with sprinkled sage \nleaves on top.\n\nFor entertainment purposes only.",
+      "target_en": "Saltimbocca\nItalian dish - serves 4\nRecipe\n\nIngredients 1/2\nPork - four 50 g slices\nSalt - a little\nPepper - a little\nSage - 2 leaves\nProsciutto - 4 slices\nFlour - as needed\nOlive oil - 1 tablespoon\nWhite wine - 1 cup\nStock - 6 tablespoons\nButter - 4 tablespoons\n\nIngredients 2/2\nLemon juice - a little\nMaitake mushrooms - 1/2 pack\n\nFor sauteing\nButter - 1/2 tablespoon\nSalt - a little\nPepper - a little\n\nFor garnish\nSage - as needed\n\nDirections\n1) Pound the pork to a thickness of 5 mm and season with salt and pepper.\n2) Tear the sage leaves and place them on the pork from step 1. Lay the prosciutto on top.\n3) Lightly dust the pieces from step 2 with flour.\n4) Heat the olive oil in a frying pan. Start with the prosciutto side down and cook both sides thoroughly. Add the white wine and stock, bring to a boil, then transfer the meat to a separate plate.\n5) Add the butter and lemon juice to the cooking liquid from step 4. Season with salt and pepper.\n6) Separate the maitake into small clusters and saute with the ingredients listed under 'For sauteing'.\n7) Put the meat on a plate and pour over the sauce from step 5. Serve with the maitake and garnish with sage.",
+      "reason": "US меняет мясо, количества и шаги. Восстановлены JP свинина4x50г, соль/перецнемного, маслооливковое1стл, сливочное4стл, maitake1/2пачки, толщина5мм и полное приготовление обеих сторон. Английские переносы пока абзацные, не раскладка игрового документа. Независимая проверка: все количества и7шагов проверены по JP; cup оставлен как в исходнике, перевод в ml/USfl oz не выдумывался. Восстановлен заголовок Recipe.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "recipe_quantities_checked": {
+        "pork": "4 slices, 50 g each",
+        "salt_and_pepper": "small amounts, not US tablespoons",
+        "sage": "2 leaves plus garnish as needed",
+        "prosciutto": "4 slices",
+        "flour": "as needed",
+        "olive_oil": "1 tablespoon",
+        "white_wine": "1 cup; no metric conversion added",
+        "stock": "6 tablespoons",
+        "butter": "4 tablespoons plus 1/2 tablespoon for sauteing",
+        "lemon_juice": "small amount",
+        "maitake": "1/2 pack",
+        "pork_thickness": "5 mm"
+      }
+    }
+  ],
+  "inventory_ui": [
+    {
+      "key": "IMENU_HELP@0x0001E464",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127152,
+      "pointer_offsets": [
+        124004
+      ],
+      "jp": "使用するアイテムを選択します",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127152,
+      "source_en_pointer_offsets": [
+        124004
+      ],
+      "source_en": "Select an item to use.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "Select an item to use.",
+      "reason": "Сохранён корректный US.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E484",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127184,
+      "pointer_offsets": [
+        124036
+      ],
+      "jp": "所持しているアイテムを捨てます\nアイテムを拾い直すことはできません",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127184,
+      "source_en_pointer_offsets": [
+        124036
+      ],
+      "source_en": "Once an item has been discarded,\nit is no longer retrievable.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "Discard an item you own. You cannot pick it up again.",
+      "reason": "Восстановлено действие выбрасывания вместе с необратимостью.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "layout_review": {
+        "previous_target": "Discard an item from your inventory. Discarded items cannot be picked up again.",
+        "reason": "Полный смысл JP сохранён: possessive inventory -> item you own; obtain -> get; warming/sharing remain reciprocal with companion; pickpocketing expresses theft from pockets. Естественная равнозначная редактура для подтверждённого двухстрочного help-окна, без удаления условия или эффекта."
+      }
+    },
+    {
+      "key": "IMENU_HELP@0x0001E4A4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127264,
+      "pointer_offsets": [
+        124068
+      ],
+      "jp": "複数のアイテムから新たな\nアイテムを作成します",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127248,
+      "source_en_pointer_offsets": [
+        124068
+      ],
+      "source_en": "Some items can be combined to \nassemble different items. ",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "Combine items to make a new item.",
+      "reason": "Сохранено действие создания из нескольких предметов.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E4C4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127312,
+      "pointer_offsets": [
+        124100
+      ],
+      "jp": "所持しているアイテムを解体して\n異なるアイテムを取り出します",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127312,
+      "source_en_pointer_offsets": [
+        124100
+      ],
+      "source_en": "Some items can be disassembling\ninto different items.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "Disassemble an item you own to get different items.",
+      "reason": "Исправлена грамматика US; сохранены принадлежность и получение других предметов.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "layout_review": {
+        "previous_target": "Disassemble an item in your inventory to obtain different items.",
+        "reason": "Полный смысл JP сохранён: possessive inventory -> item you own; obtain -> get; warming/sharing remain reciprocal with companion; pickpocketing expresses theft from pockets. Естественная равнозначная редактура для подтверждённого двухстрочного help-окна, без удаления условия или эффекта."
+      }
+    },
+    {
+      "key": "IMENU_HELP@0x0001E4E4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127376,
+      "pointer_offsets": [
+        124132
+      ],
+      "jp": "現在いる周辺の地図を\n見ることができます",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127368,
+      "source_en_pointer_offsets": [
+        124132
+      ],
+      "source_en": "View map.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "View a map of the surrounding area.",
+      "reason": "Уточнена текущая окружающая территория.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E504",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127424,
+      "pointer_offsets": [
+        124164
+      ],
+      "jp": "現在は使用できません",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127392,
+      "source_en_pointer_offsets": [
+        124164
+      ],
+      "source_en": "This item cannot be used here.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "This cannot be used right now.",
+      "reason": "現在: сейчас, а не ограничение места here.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E524",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127456,
+      "pointer_offsets": [
+        124196
+      ],
+      "jp": "文書系のアイテムの内容を\n見ることができます",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127424,
+      "source_en_pointer_offsets": [
+        124196
+      ],
+      "source_en": "Read and view documents.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "Read and view documents.",
+      "reason": "Сохранён корректный US.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E544",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127504,
+      "pointer_offsets": [
+        124228
+      ],
+      "jp": "操作方法などの\nシステムの設定ができます",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127456,
+      "source_en_pointer_offsets": [
+        124228
+      ],
+      "source_en": "System settings.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "Change controls and other system settings.",
+      "reason": "Восстановлен явный пример操作方法.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E564",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127552,
+      "pointer_offsets": [
+        124260
+      ],
+      "jp": "出会った人物の相関関係を確認できます",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127488,
+      "source_en_pointer_offsets": [
+        124260
+      ],
+      "source_en": "View character relationships.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "View the relationships between people you have met.",
+      "reason": "Сохранено限定出会った.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E584",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127600,
+      "pointer_offsets": [
+        124292
+      ],
+      "jp": "富坂市全体の状況を\n見ることができます",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127520,
+      "source_en_pointer_offsets": [
+        124292
+      ],
+      "source_en": "View time table.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "View the overall situation in Tomisaka City.",
+      "reason": "US time table опускает город/обстановку; проектное чтениеTomisaka требует общей проверки.",
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E5A4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127648,
+      "pointer_offsets": [
+        124324
+      ],
+      "jp": "アイテムメニューを終了します",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127552,
+      "source_en_pointer_offsets": [
+        124324
+      ],
+      "source_en": "Exit item menu.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "Exit the item menu.",
+      "reason": "Сохранён корректный US.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E5C4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127680,
+      "pointer_offsets": [
+        124356
+      ],
+      "jp": "ゲームを中断し\nタイトル画面に戻ります",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127568,
+      "source_en_pointer_offsets": [
+        124356
+      ],
+      "source_en": "Pause the game and return to\nthe title screen.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "Stop playing and return to the title screen.",
+      "reason": "中断 не утверждает создание suspend-save; только прерывание игры. Независимая проверка: Stop playing не создаёт ложной ассоциации с сохранением состояния, которую может вызывать Suspend the game; ни сохранение, ни завершение сюжета не добавлено.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E6A4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127984,
+      "pointer_offsets": [
+        124580
+      ],
+      "jp": "服などのアイテムを装備したり\n外したりできます",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127792,
+      "source_en_pointer_offsets": [
+        124580
+      ],
+      "source_en": "Equip and unequip an item.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "Equip or remove clothing and other equipment.",
+      "reason": "Сохранена возможность надевать и снимать.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E6C4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128032,
+      "pointer_offsets": [
+        124612
+      ],
+      "jp": "近くにいる人にアイテムを渡します",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127824,
+      "source_en_pointer_offsets": [
+        124612
+      ],
+      "source_en": "Give an item to someone.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "Give an item to someone nearby.",
+      "reason": "Сохранено近くにいる.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    },
+    {
+      "key": "IMENU_HELP@0x0001E704",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128128,
+      "pointer_offsets": [
+        124676
+      ],
+      "jp": "プレイ中に入手した情報を\n見ることができます",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127872,
+      "source_en_pointer_offsets": [
+        124676
+      ],
+      "source_en": "View obtained information.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; checked JP/US meaning",
+      "target_en": "View information obtained during the game.",
+      "reason": "Сохранено происхождение информации.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false
+    }
+  ],
+  "open_questions": [
+    "Подтвердить точные начальные предметы и варианты фонаря по коду/плейтесту; текст присутствия не устанавливает выдачу и триггер.",
+    "Установить полный состав главы1 за пределами M1_01_00; AREA01 общие NPC не равны всем предметам главы.",
+    "Привязать немаркированные получение/осмотр/использование и меню выбора к предметным IDs и состояниям.",
+    "Отдельно проверить термины и чтение Tomisaka/Geo, не поднимать proposed до confirmed.",
+    "Не переносить JP рецептурный контент из US без проверки количеств/действий.",
+    "Независимая смысловая проверка выполнена. Перед сборкой подтвердить суффикс（電） уITEM_0024 и решить раскладку длинных документов; availability остаётся отдельной непроверенной осью."
+  ],
+  "review": {
+    "reviewer": "independent_agent_chapter1_review",
+    "date": "2026-11-27",
+    "item_records_checked": 19,
+    "item_text_fields_checked": 38,
+    "documents_checked": 4,
+    "inventory_ui_strings_checked": 15,
+    "jp_us_source_pairs_checked": true,
+    "item_field_jp_us_pointers_checked": true,
+    "runtime_verified": false,
+    "build_status": "not_integrated",
+    "draft_ambiguous_fields": [
+      "ITEM_0024.name"
+    ],
+    "report": "docs/reviews/chapter1-items-review.md",
+    "additional_item_records_checked": 4,
+    "additional_item_text_fields_checked": 8,
+    "total_item_records_checked": 23,
+    "total_item_text_fields_checked": 46
+  }
+}

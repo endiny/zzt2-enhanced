@@ -1,0 +1,596 @@
+{
+  "schema_version": 1,
+  "segment": "S05",
+  "items": [
+    {
+      "key": "ITEM_0542",
+      "item_id": 542,
+      "global_table_index": 37,
+      "category": 1,
+      "model": "item_0542_cap_l_pl01_map.imd",
+      "model_source_files": [
+        "M1_05_02.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2949540,
+      "jp": {
+        "name": "ナース帽",
+        "description": "女性看護士が身につける薄い生地の帽子"
+      },
+      "source_en": {
+        "name": "Nurse's Cap",
+        "description": "A thin, nurse's cap. "
+      },
+      "jp_record": {
+        "index": 37,
+        "item_id": 542,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2949540,
+        "name": {
+          "offset": 3550944,
+          "text": "ナース帽",
+          "raw_hex": "8369815b83589658",
+          "pointer_offset": 2949556
+        },
+        "description": {
+          "offset": 3550960,
+          "text": "女性看護士が身につける薄い生地の帽子",
+          "raw_hex": "8f9790ab8ac58cec8e6d82aa906782c982c282af82e9949682a290b6926e82cc96588e71",
+          "pointer_offset": 2949560
+        },
+        "model": {
+          "offset": 3551008,
+          "text": "item_0542_cap_l_pl01_map.imd",
+          "raw_hex": "6974656d5f303534325f6361705f6c5f706c30315f6d61702e696d64",
+          "pointer_offset": 2949584
+        }
+      },
+      "source_en_record": {
+        "index": 37,
+        "item_id": 542,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2951460,
+        "name": {
+          "offset": 3555760,
+          "text": "Nurse's Cap",
+          "raw_hex": "4e75727365277320436170",
+          "pointer_offset": 2951476
+        },
+        "description": {
+          "offset": 3555776,
+          "text": "A thin, nurse's cap. ",
+          "raw_hex": "41207468696e2c206e757273652773206361702e20",
+          "pointer_offset": 2951480
+        },
+        "model": {
+          "offset": 3555808,
+          "text": "item_0542_cap_l_pl01_map.imd",
+          "raw_hex": "6974656d5f303534325f6361705f6c5f706c30315f6d61702e696d64",
+          "pointer_offset": 2951504
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2951460,
+      "fields": {
+        "name": {
+          "offset": 3550944,
+          "pointer_offset": 2949556,
+          "source_en_offset": 3555760,
+          "source_en_pointer_offset": 2951476
+        },
+        "description": {
+          "offset": 3550960,
+          "pointer_offset": 2949560,
+          "source_en_offset": 3555776,
+          "source_en_pointer_offset": 2951480
+        }
+      },
+      "target_en": {
+        "name": "Nurse's Cap",
+        "description": "A thin fabric cap worn by female nurses."
+      },
+      "reason": "US опускает ткань/женский тип; восстановлены JP признаки.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0613",
+      "item_id": 613,
+      "global_table_index": 72,
+      "category": 1,
+      "model": "item_0613_outer_e_pl02_map.imd",
+      "model_source_files": [
+        "M1_05_02.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2952200,
+      "jp": {
+        "name": "ナーススーツ",
+        "description": "女性看護士が身につける\n清潔なイメージのワンピース"
+      },
+      "source_en": {
+        "name": "Nurse's Uniform",
+        "description": "A nurse's one-piece uniform."
+      },
+      "jp_record": {
+        "index": 72,
+        "item_id": 613,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2952200,
+        "name": {
+          "offset": 3554512,
+          "text": "ナーススーツ",
+          "raw_hex": "8369815b83588358815b8363",
+          "pointer_offset": 2952216
+        },
+        "description": {
+          "offset": 3554528,
+          "text": "女性看護士が身につける\n清潔なイメージのワンピース",
+          "raw_hex": "8f9790ab8ac58cec8e6d82aa906782c982c282af82e90a90b48c8982c883438381815b835782cc838f83938373815b8358",
+          "pointer_offset": 2952220
+        },
+        "model": {
+          "offset": 3554592,
+          "text": "item_0613_outer_e_pl02_map.imd",
+          "raw_hex": "6974656d5f303631335f6f757465725f655f706c30325f6d61702e696d64",
+          "pointer_offset": 2952244
+        }
+      },
+      "source_en_record": {
+        "index": 72,
+        "item_id": 613,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2954120,
+        "name": {
+          "offset": 3559472,
+          "text": "Nurse's Uniform",
+          "raw_hex": "4e75727365277320556e69666f726d",
+          "pointer_offset": 2954136
+        },
+        "description": {
+          "offset": 3559488,
+          "text": "A nurse's one-piece uniform.",
+          "raw_hex": "41206e757273652773206f6e652d706965636520756e69666f726d2e",
+          "pointer_offset": 2954140
+        },
+        "model": {
+          "offset": 3559520,
+          "text": "item_0613_outer_e_pl02_map.imd",
+          "raw_hex": "6974656d5f303631335f6f757465725f655f706c30325f6d61702e696d64",
+          "pointer_offset": 2954164
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2954120,
+      "fields": {
+        "name": {
+          "offset": 3554512,
+          "pointer_offset": 2952216,
+          "source_en_offset": 3559472,
+          "source_en_pointer_offset": 2954136
+        },
+        "description": {
+          "offset": 3554528,
+          "pointer_offset": 2952220,
+          "source_en_offset": 3559488,
+          "source_en_pointer_offset": 2954140
+        }
+      },
+      "target_en": {
+        "name": "Nurse's Uniform",
+        "description": "A clean-looking dress worn by female nurses."
+      },
+      "reason": "US опускает 清潔なイメージ и женский тип; JP говорит об опрятном впечатлении.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0524",
+      "item_id": 524,
+      "global_table_index": 80,
+      "category": 1,
+      "model": "item_0524_pants_c_pl01_map.imd",
+      "model_source_files": [
+        "M1_05_02.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2952808,
+      "jp": {
+        "name": "ジーンズ",
+        "description": "はき古して色合いが絶妙になった\n男性用のジーンズ"
+      },
+      "source_en": {
+        "name": "Jeans",
+        "description": "A pair of vintage men's jeans\nwith a perfect faded color."
+      },
+      "jp_record": {
+        "index": 80,
+        "item_id": 524,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2952808,
+        "name": {
+          "offset": 3555376,
+          "text": "ジーンズ",
+          "raw_hex": "8357815b83938359",
+          "pointer_offset": 2952824
+        },
+        "description": {
+          "offset": 3555392,
+          "text": "はき古して色合いが絶妙になった\n男性用のジーンズ",
+          "raw_hex": "82cd82ab8cc382b582c490468d8782a282aa90e296ad82c982c882c182bd0a926a90ab977082cc8357815b83938359",
+          "pointer_offset": 2952828
+        },
+        "model": {
+          "offset": 3555440,
+          "text": "item_0524_pants_c_pl01_map.imd",
+          "raw_hex": "6974656d5f303532345f70616e74735f635f706c30315f6d61702e696d64",
+          "pointer_offset": 2952852
+        }
+      },
+      "source_en_record": {
+        "index": 80,
+        "item_id": 524,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2954728,
+        "name": {
+          "offset": 3560192,
+          "text": "Jeans",
+          "raw_hex": "4a65616e73",
+          "pointer_offset": 2954744
+        },
+        "description": {
+          "offset": 3560208,
+          "text": "A pair of vintage men's jeans\nwith a perfect faded color.",
+          "raw_hex": "412070616972206f662076696e74616765206d656e2773206a65616e730a776974682061207065726665637420666164656420636f6c6f722e",
+          "pointer_offset": 2954748
+        },
+        "model": {
+          "offset": 3560272,
+          "text": "item_0524_pants_c_pl01_map.imd",
+          "raw_hex": "6974656d5f303532345f70616e74735f635f706c30315f6d61702e696d64",
+          "pointer_offset": 2954772
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2954728,
+      "fields": {
+        "name": {
+          "offset": 3555376,
+          "pointer_offset": 2952824,
+          "source_en_offset": 3560192,
+          "source_en_pointer_offset": 2954744
+        },
+        "description": {
+          "offset": 3555392,
+          "pointer_offset": 2952828,
+          "source_en_offset": 3560208,
+          "source_en_pointer_offset": 2954748
+        }
+      },
+      "target_en": {
+        "name": "Jeans",
+        "description": "Well-worn men's jeans faded to just the right shade."
+      },
+      "reason": "US vintage передаёт стиль, JP はき古して прямо говорит о ношении; сохранён удачный оттенок.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0630",
+      "item_id": 630,
+      "global_table_index": 104,
+      "category": 1,
+      "model": "item_0630_shoes_d_pl02_map.imd",
+      "model_source_files": [
+        "M1_05_02.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2954632,
+      "jp": {
+        "name": "レースアップ",
+        "description": "野性的な編み上げデザインを施した\n女性用の長靴"
+      },
+      "source_en": {
+        "name": "Lace-up Boots",
+        "description": "A tall pair of women's boots. "
+      },
+      "jp_record": {
+        "index": 104,
+        "item_id": 630,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2954632,
+        "name": {
+          "offset": 3557856,
+          "text": "レースアップ",
+          "raw_hex": "838c815b8358834183628376",
+          "pointer_offset": 2954648
+        },
+        "description": {
+          "offset": 3557872,
+          "text": "野性的な編み上げデザインを施した\n女性用の長靴",
+          "raw_hex": "96ec90ab934982c895d282dd8fe382b0836683558343839382f08e7b82b582bd0a8f9790ab977082cc92b78c43",
+          "pointer_offset": 2954652
+        },
+        "model": {
+          "offset": 3557920,
+          "text": "item_0630_shoes_d_pl02_map.imd",
+          "raw_hex": "6974656d5f303633305f73686f65735f645f706c30325f6d61702e696d64",
+          "pointer_offset": 2954676
+        }
+      },
+      "source_en_record": {
+        "index": 104,
+        "item_id": 630,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2956552,
+        "name": {
+          "offset": 3562656,
+          "text": "Lace-up Boots",
+          "raw_hex": "4c6163652d757020426f6f7473",
+          "pointer_offset": 2956568
+        },
+        "description": {
+          "offset": 3562672,
+          "text": "A tall pair of women's boots. ",
+          "raw_hex": "412074616c6c2070616972206f6620776f6d656e277320626f6f74732e20",
+          "pointer_offset": 2956572
+        },
+        "model": {
+          "offset": 3562704,
+          "text": "item_0630_shoes_d_pl02_map.imd",
+          "raw_hex": "6974656d5f303633305f73686f65735f645f706c30325f6d61702e696d64",
+          "pointer_offset": 2956596
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2956552,
+      "fields": {
+        "name": {
+          "offset": 3557856,
+          "pointer_offset": 2954648,
+          "source_en_offset": 3562656,
+          "source_en_pointer_offset": 2956568
+        },
+        "description": {
+          "offset": 3557872,
+          "pointer_offset": 2954652,
+          "source_en_offset": 3562672,
+          "source_en_pointer_offset": 2956572
+        }
+      },
+      "target_en": {
+        "name": "Lace-up Boots",
+        "description": "Women's tall boots with a wild lace-up design."
+      },
+      "reason": "US опускает 野性的な編み上げデザイン; восстановлено.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0412",
+      "item_id": 412,
+      "global_table_index": 297,
+      "category": 14,
+      "model": "ITEM_0412_COMPASS.imd",
+      "model_source_files": [
+        "M1_05_02.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969300,
+      "jp": {
+        "name": "雪ウサギコンパス",
+        "description": "雪で作ったウサギをコンパスにしたもの\n温めすぎると溶けてしまうかも"
+      },
+      "source_en": {
+        "name": "Rabbit Compass",
+        "description": "A compass crafted after a furry friend."
+      },
+      "jp_record": {
+        "index": 297,
+        "item_id": 412,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2969300,
+        "name": {
+          "offset": 3575312,
+          "text": "雪ウサギコンパス",
+          "raw_hex": "90e183458354834d8352839383708358",
+          "pointer_offset": 2969316
+        },
+        "description": {
+          "offset": 3575344,
+          "text": "雪で作ったウサギをコンパスにしたもの\n温めすぎると溶けてしまうかも",
+          "raw_hex": "90e182c58dec82c182bd83458354834d82f0835283938370835882c982b582bd82e082cc0a89b782df82b782ac82e982c6976e82af82c482b582dc82a482a982e0",
+          "pointer_offset": 2969320
+        },
+        "model": {
+          "offset": 3575424,
+          "text": "ITEM_0412_COMPASS.imd",
+          "raw_hex": "4954454d5f303431325f434f4d504153532e696d64",
+          "pointer_offset": 2969344
+        }
+      },
+      "source_en_record": {
+        "index": 297,
+        "item_id": 412,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2971220,
+        "name": {
+          "offset": 3582520,
+          "text": "Rabbit Compass",
+          "raw_hex": "52616262697420436f6d70617373",
+          "pointer_offset": 2971236
+        },
+        "description": {
+          "offset": 3582544,
+          "text": "A compass crafted after a furry friend.",
+          "raw_hex": "4120636f6d706173732063726166746564206166746572206120667572727920667269656e642e",
+          "pointer_offset": 2971240
+        },
+        "model": {
+          "offset": 3582592,
+          "text": "ITEM_0412_COMPASS.imd",
+          "raw_hex": "4954454d5f303431325f434f4d504153532e696d64",
+          "pointer_offset": 2971264
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971220,
+      "fields": {
+        "name": {
+          "offset": 3575312,
+          "pointer_offset": 2969316,
+          "source_en_offset": 3582520,
+          "source_en_pointer_offset": 2971236
+        },
+        "description": {
+          "offset": 3575344,
+          "pointer_offset": 2969320,
+          "source_en_offset": 3582544,
+          "source_en_pointer_offset": 2971240
+        }
+      },
+      "target_en": {
+        "name": "Snow Rabbit Cmp.",
+        "description": "A compass made from a rabbit sculpted out of snow. It might melt if you warm it too much."
+      },
+      "reason": "US furry friend опускает снег и шутку о таянии; восстановлены обе части.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    }
+  ],
+  "documents": [],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0041",
+      "source": "translation/segments/S02/items.json",
+      "target_en": {
+        "name": "Energy Drink",
+        "description": "An invigorating nutritional drink that prevents BT from dropping for a short time."
+      },
+      "source_review_status": "draft",
+      "availability_status": "model_candidate_in_S05_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0054",
+      "source": "translation/segments/S02/items.json",
+      "target_en": {
+        "name": "Cheese",
+        "description": "Melting cheese used as a topping on cooked food."
+      },
+      "source_review_status": "draft",
+      "availability_status": "model_candidate_in_S05_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0055",
+      "source": "translation/segments/S02/items.json",
+      "target_en": {
+        "name": "Butter",
+        "description": "Rich butter used as a topping on cooked food."
+      },
+      "source_review_status": "draft",
+      "availability_status": "model_candidate_in_S05_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0056",
+      "source": "translation/segments/S02/items.json",
+      "target_en": {
+        "name": "Egg",
+        "description": "A highly nutritious egg used as a topping on cooked food."
+      },
+      "source_review_status": "draft",
+      "availability_status": "model_candidate_in_S05_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0057",
+      "source": "translation/segments/S02/items.json",
+      "target_en": {
+        "name": "Garlic",
+        "description": "Pungent garlic used as a topping on cooked food."
+      },
+      "source_review_status": "draft",
+      "availability_status": "model_candidate_in_S05_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0015",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Trash Bag",
+        "description": "A white plastic garbage bag."
+      },
+      "source_review_status": "meaning_checked",
+      "availability_status": "model_candidate_in_S05_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Disposable Warmer",
+        "description": "A convenient disposable warmer that prevents BT from decreasing for a while."
+      },
+      "source_review_status": "meaning_checked",
+      "availability_status": "model_candidate_in_S05_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0063",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Adhesive Tape",
+        "description": "Strong adhesive tape for joining things together."
+      },
+      "source_review_status": "meaning_checked",
+      "availability_status": "model_candidate_in_S05_no_pickup_proof"
+    }
+  ],
+  "scope": "Five new model candidates, five S02 model candidates and three initial-packet model candidates. No spawn/grant proof.",
+  "open_questions": [
+    "Подтвердить получение/использование по игровым ID. Общая drink model не подтверждает ингредиенты.",
+    "Связать реальные окна инвентаря и осмотра.",
+    "Среди назначенных моделей нет документа; неизвестные прочие документы не исключены."
+  ]
+}

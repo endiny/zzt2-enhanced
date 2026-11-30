@@ -1,0 +1,296 @@
+{
+  "name": "intro_probe_v1",
+  "source_sha256": "32bbc4b86e50f54d09682363aad40fe47412e21d3b1bb0b835104fc7b44c4bfe",
+  "output_iso": "C:\\Users\\Endiny\\workspace\\zzt2\\build\\intro_probe_v1\\ZZT2_JP_English_Intro_Probe.iso",
+  "output_sha256": "4b74f013a9719e203cad31f7272432eac0de2ef68fc6724d16a74cad765eedf0",
+  "changed_bytes": 1304,
+  "entries": 27,
+  "overlays": [
+    {
+      "file": "M1_00_00.BIN",
+      "source_sha256": "7dde8002854c4932329d2da64d595727d3cab8698757f362fd2b9eca090ef20a",
+      "patched_sha256": "5708c33fdbe8270bc8151cd8310a8ea663de616b0405a48e469f5bd27f0d52a1",
+      "edits": [
+        {
+          "id": "MES_01_00_00_001_EVE",
+          "kind": "message",
+          "offset": 67504,
+          "capacity": 64,
+          "old_bytes": 61,
+          "new_bytes": 52,
+          "old_text": "メディアタワーを中心とした都市開発\n“ジオフロンティア計画”は",
+          "new_text": "The Geo Frontier Project centers\non the Media Tower."
+        },
+        {
+          "id": "MES_01_00_00_002_EVE",
+          "kind": "message",
+          "offset": 67600,
+          "capacity": 64,
+          "old_bytes": 53,
+          "new_bytes": 49,
+          "old_text": "この地に巨大な地下都市\n“ジオシティ”を完成させました",
+          "new_text": "It has created a vast underground\ncity: Geo City."
+        },
+        {
+          "id": "MES_01_00_00_003_EVE",
+          "kind": "message",
+          "offset": 67696,
+          "capacity": 48,
+          "old_bytes": 34,
+          "new_bytes": 44,
+          "old_text": "ジオシティは地上と地下を融合させた",
+          "new_text": "Geo City unites the surface\nand underground."
+        },
+        {
+          "id": "MES_01_00_00_004_EVE",
+          "kind": "message",
+          "offset": 67776,
+          "capacity": 64,
+          "old_bytes": 57,
+          "new_bytes": 55,
+          "old_text": "今後の都市計画の模範となるに\nふさわしい街に成長しています",
+          "new_text": "It has grown into a model\nfor future urban development."
+        },
+        {
+          "id": "MES_01_00_00_005_EVE",
+          "kind": "message",
+          "offset": 67872,
+          "capacity": 48,
+          "old_bytes": 47,
+          "new_bytes": 43,
+          "old_text": "この計画では\n治安・防災対策においても万全を極め",
+          "new_text": "Full public safety\nand disaster protection,"
+        },
+        {
+          "id": "MES_01_00_00_011_EVE",
+          "kind": "message",
+          "offset": 67952,
+          "capacity": 48,
+          "old_bytes": 36,
+          "new_bytes": 27,
+          "old_text": "今後も　さらなる進化を続けていきます",
+          "new_text": "it will continue to evolve."
+        },
+        {
+          "id": "MES_01_00_00_012_EVE",
+          "kind": "message",
+          "offset": 68032,
+          "capacity": 48,
+          "old_bytes": 43,
+          "new_bytes": 43,
+          "old_text": "ここ数日\n記録的な豪雨が降り続いておりますが",
+          "new_text": "Despite the record rainfall\nof recent days,"
+        },
+        {
+          "id": "MES_01_00_00_013_EVE",
+          "kind": "message",
+          "offset": 68112,
+          "capacity": 64,
+          "old_bytes": 63,
+          "new_bytes": 40,
+          "old_text": "ジオシティでは　住民に不安を\n感じさせるようなことは起こりません",
+          "new_text": "Geo City residents have\nnothing to fear."
+        },
+        {
+          "id": "MES_01_00_00_014_EVE",
+          "kind": "message",
+          "offset": 68208,
+          "capacity": 48,
+          "old_bytes": 33,
+          "new_bytes": 33,
+          "old_text": "もちろん\n海に沈む心配もいりません",
+          "new_text": "Nor need we fear\nbeing submerged."
+        },
+        {
+          "id": "MES_01_00_00_006_EVE",
+          "kind": "message",
+          "offset": 68288,
+          "capacity": 48,
+          "old_bytes": 34,
+          "new_bytes": 46,
+          "old_text": "では　今計画の立案当時は市長として",
+          "new_text": "The mayor when this project\nwas first planned,"
+        },
+        {
+          "id": "MES_01_00_00_007_EVE",
+          "kind": "message",
+          "offset": 68368,
+          "capacity": 64,
+          "old_bytes": 49,
+          "new_bytes": 52,
+          "old_text": "そして現在は知事として\n多大な尽力を注いでこられた",
+          "new_text": "and now our governor,\nwho has done so much for it..."
+        },
+        {
+          "id": "MES_01_00_00_008_EVE",
+          "kind": "message",
+          "offset": 68464,
+          "capacity": 80,
+          "old_bytes": 73,
+          "new_bytes": 63,
+          "old_text": "まさに富坂市の英雄と呼ぶにふさわしい\n田辺知事に乾杯の音頭を取って頂きます",
+          "new_text": "Governor Tanabe, the hero of Tomisaka,\nwill now lead our toast."
+        },
+        {
+          "id": "MES_01_00_00_009_EVE",
+          "kind": "message",
+          "offset": 68576,
+          "capacity": 32,
+          "old_bytes": 28,
+          "new_bytes": 24,
+          "old_text": "知事　よろしくお願い致します",
+          "new_text": "Governor, if you please."
+        },
+        {
+          "id": "MES_01_00_00_010_EVE",
+          "kind": "message",
+          "offset": 68640,
+          "capacity": 48,
+          "old_bytes": 36,
+          "new_bytes": 44,
+          "old_text": "では皆様　拍手をもってお迎えください",
+          "new_text": "Please welcome him\nwith a round of applause."
+        }
+      ]
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "source_sha256": "d02e23d6eedd99421bf8b5204ed1e9c7ce11b744130ebcaddc85b2a9db4084de",
+      "patched_sha256": "5737914ee842754c3905f73d6a11483c9097af94334f583c16ab7cb92c4da501",
+      "edits": [
+        {
+          "id": "MES_01_01_00_257_EVE",
+          "kind": "message",
+          "offset": 962752,
+          "capacity": 80,
+          "old_bytes": 69,
+          "new_bytes": 63,
+          "old_text": "本日はこのような雨の中　ようこそ\n“ジオシティ”へお越しくださいました",
+          "new_text": "Welcome to Geo City, and thank you\nfor coming out in this rain."
+        },
+        {
+          "id": "MES_01_01_00_258_EVE",
+          "kind": "message",
+          "offset": 962864,
+          "capacity": 80,
+          "old_bytes": 65,
+          "new_bytes": 62,
+          "old_text": "この世界にも類を見ない地下都市を\n完成させることができましたのは…",
+          "new_text": "This unique underground city\ncould only have been completed..."
+        },
+        {
+          "id": "MES_01_01_00_259_EVE",
+          "kind": "message",
+          "offset": 962976,
+          "capacity": 80,
+          "old_bytes": 75,
+          "new_bytes": 57,
+          "old_text": "この事業を支援してくださった皆様方\n確かな信頼の置ける　優秀な技術者の方々…",
+          "new_text": "thanks to our supporters\nand our outstanding engineers..."
+        },
+        {
+          "id": "MES_01_01_00_260_EVE",
+          "kind": "message",
+          "offset": 963088,
+          "capacity": 80,
+          "old_bytes": 73,
+          "new_bytes": 62,
+          "old_text": "そしてなにより　この街を愛している\n市民の皆様の協力あってのことであります",
+          "new_text": "and above all, the cooperation\nof citizens who love this city."
+        },
+        {
+          "id": "MES_01_01_00_261_EVE",
+          "kind": "message",
+          "offset": 963200,
+          "capacity": 80,
+          "old_bytes": 73,
+          "new_bytes": 61,
+          "old_text": "私も知事といたしまして　今以上に魅力ある\n街づくりをしていく所存であります",
+          "new_text": "As Governor, I intend to make\nour city more attractive still."
+        },
+        {
+          "id": "MES_01_01_00_897_EVE",
+          "kind": "message",
+          "offset": 991776,
+          "capacity": 64,
+          "old_bytes": 53,
+          "new_bytes": 47,
+          "old_text": "知ってるか？　あの藤宮って娘\nすげー金持ちの娘らしいぜ",
+          "new_text": "You know Fujimiya?\nHer family's loaded, I hear."
+        },
+        {
+          "id": "MES_01_01_00_898_EVE",
+          "kind": "choice_and_spoken",
+          "offset": 991872,
+          "capacity": 32,
+          "old_bytes": 22,
+          "new_bytes": 19,
+          "old_text": "それは興味しんしんだな",
+          "new_text": "Now I'm interested."
+        },
+        {
+          "id": "MES_01_01_00_899_EVE",
+          "kind": "message",
+          "offset": 991936,
+          "capacity": 48,
+          "old_bytes": 40,
+          "new_bytes": 32,
+          "old_text": "ああ　お前逆タマでも狙ってみたらどうだ？",
+          "new_text": "Why not try marrying into money?"
+        },
+        {
+          "id": "MES_01_01_00_900_EVE",
+          "kind": "message",
+          "offset": 992016,
+          "capacity": 32,
+          "old_bytes": 18,
+          "new_bytes": 19,
+          "old_text": "はは…　どうかなあ",
+          "new_text": "Ha... I don't know."
+        },
+        {
+          "id": "MES_01_01_00_901_EVE",
+          "kind": "choice_and_spoken",
+          "offset": 992080,
+          "capacity": 48,
+          "old_bytes": 38,
+          "new_bytes": 24,
+          "old_text": "なんでそんな娘がバイトをしているんだ？",
+          "new_text": "Why is she working here?"
+        },
+        {
+          "id": "MES_01_01_00_902_EVE",
+          "kind": "message",
+          "offset": 992160,
+          "capacity": 48,
+          "old_bytes": 36,
+          "new_bytes": 37,
+          "old_text": "さあ？　お嬢様の気まぐれってやつか？",
+          "new_text": "Who knows? A rich girl's whim, maybe."
+        },
+        {
+          "id": "MES_01_01_00_903_EVE",
+          "kind": "choice_and_spoken",
+          "offset": 992240,
+          "capacity": 32,
+          "old_bytes": 20,
+          "new_bytes": 26,
+          "old_text": "う～ん　興味ないなあ",
+          "new_text": "Hmm... I'm not interested."
+        },
+        {
+          "id": "MES_01_01_00_904_EVE",
+          "kind": "message",
+          "offset": 992304,
+          "capacity": 48,
+          "old_bytes": 34,
+          "new_bytes": 35,
+          "old_text": "そうか？　お前冷めすぎじゃないか？",
+          "new_text": "Really? Aren't you a bit too aloof?"
+        }
+      ]
+    }
+  ],
+  "runtime_verified": false,
+  "verification": "Full ISO differs only in approved original text slots; pointers and sizes unchanged."
+}

@@ -1,0 +1,2269 @@
+{
+  "segment": "T01",
+  "scene_sources": [
+    "translation/segments/T01/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/T01/unmarked.json"
+  ],
+  "item_source": "translation/segments/T01/items.json",
+  "external_prepared_mes_dependencies": [
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_118_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75316
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_119_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75348
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_122_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75380
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_138_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75412
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_063_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75444
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_124_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75476
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_092_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75508
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_095_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75604
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_128_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75636
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_096_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75668
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_097_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75700
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_116_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75732
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_032_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75764
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_047_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75796
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_033_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75828
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_046_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75860
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_125_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75892
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_126_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75924
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_129_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75956
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_134_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 75988
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_136_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76020
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_034_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76052
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_048_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76084
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_098_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76116
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_062_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76148
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_035_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76180
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_060_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76212
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_037_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76276
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_049_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76308
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_114_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76340
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_139_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76372
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_141_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76436
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_142_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76468
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_143_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76500
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_145_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76532
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_146_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76564
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_147_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76596
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_148_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76628
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_152_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76660
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_106_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76724
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_112_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76756
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_113_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76788
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC01_A01_140_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 76820
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC101_A01_011_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78180
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC101_A01_012_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78212
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC101_A01_013_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78244
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_000_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78308
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_001_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78340
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_002_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78372
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_003_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78404
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_004_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78436
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_009_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78468
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_011_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78500
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_012_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78532
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_021_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78564
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_017_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78596
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_015_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78628
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_007_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78660
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC102_A01_023_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78692
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_000_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78852
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_001_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78884
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_032_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78916
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_009_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78948
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_010_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 78980
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_011_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79012
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_002_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79044
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_003_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79076
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_005_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79108
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_014_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79140
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_015_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79172
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_017_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79204
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_021_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79332
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_022_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79364
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_023_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79396
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_031_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79428
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_025_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79460
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_028_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79492
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_029_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79524
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_030_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79556
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_004_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79652
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_016_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79684
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC103_A01_026_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79716
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_000_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79796
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_012_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79828
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_013_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79860
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_014_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79892
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_015_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79924
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_011_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79956
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_003_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 79988
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_016_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80020
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_010_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80052
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_001_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80084
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_004_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80116
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_006_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80148
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_005_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80180
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_008_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80212
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_009_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80244
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_002_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80276
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_007_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80308
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_023_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80340
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_020_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80372
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_021_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80404
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_017_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80436
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_018_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80468
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_026_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80500
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC104_A01_027_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80532
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_012_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80708
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_029_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80740
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_030_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80772
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_031_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80804
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_013_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80836
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_014_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80868
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_017_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80964
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_018_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 80996
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_019_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81028
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_021_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81060
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_020_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81092
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_022_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81124
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_023_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81156
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_028_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81188
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC105_A01_024_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81220
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC106_A01_004_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81380
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC106_A01_007_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81412
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC106_A01_005_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81444
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC106_A01_008_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81476
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC106_A01_009_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81508
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC107_A01_003_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81572
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC107_A01_004_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81604
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC108_A01_002_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81668
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_016_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81732
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_000_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81764
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_002_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81796
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_003_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81828
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_006_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81860
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_007_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81892
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_008_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81924
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_009_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81956
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_015_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 81988
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_014_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82020
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC109_A01_013_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82148
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_000_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82212
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_001_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82244
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_003_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82276
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_002_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82308
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_004_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82340
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_005_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82372
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_006_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82404
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_007_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82436
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_008_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82468
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_011_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82500
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_020_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82532
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_009_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82564
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_010_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82596
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_012_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82628
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_013_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82660
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_014_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82692
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_019_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82724
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC110_A01_018_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82852
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC111_A01_012_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82916
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC111_A01_000_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82948
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC111_A01_003_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 82980
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC111_A01_005_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 83012
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC112_A01_004_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 83108
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC112_A01_005_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 83140
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC112_A01_006_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 83172
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC113_A01_000_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 83236
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC113_A01_001_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 83268
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC114_A01_000_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 83332
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC114_A01_001_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 83364
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC122_A01_003_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 84548
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC122_A01_033_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 84580
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC124_A01_001_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 86660
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC124_A01_002_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 86692
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC124_A01_003_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 86724
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC124_A01_004_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 86756
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC124_A01_006_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 86788
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC124_A01_007_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 86820
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC124_A01_008_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 86852
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC125_A01_000_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 86916
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC125_A01_001_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 86948
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC126_A01_008_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 87092
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC126_A01_009_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 87124
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC126_A01_002_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 87188
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC129_A01_000_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 87764
+    },
+    {
+      "file": "AREA01.BIN",
+      "id": "MES_NPC129_A01_001_VTALK",
+      "source": "translation/scenes/area01_banquet.json",
+      "text_pointer_offset": 87796
+    }
+  ],
+  "external_prepared_unmarked_dependencies": [
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012710",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        75540
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012730",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        75572
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000129D0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        76244
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012A70",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        76404
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013070",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        77940
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013090",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        77972
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013380",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        78724
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000133A0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        78756
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013580",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        79236
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000135A0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        79268
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000135C0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        79300
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000136E0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        79588
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013700",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        79620
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013AB0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        80564
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013AD0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        80596
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013AF0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        80628
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013C00",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        80900
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013C20",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        80932
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013D60",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        81252
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013D80",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        81284
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00013DA0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        81316
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014080",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        82052
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000140A0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        82084
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000140C0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        82116
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014340",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        82756
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014360",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        82788
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014380",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        82820
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014460",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        83044
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000184A0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99492
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000184C0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99524
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000184E0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99556
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018500",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99588
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018520",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99620
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018540",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99652
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018580",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99716
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000185A0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99748
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000185C0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99780
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018600",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99844
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018660",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99940
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018680",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        99972
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000186E0",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        100068
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018700",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        100100
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018720",
+      "source": "translation/chapter1/area01_unmarked.json",
+      "pointer_offsets": [
+        100132
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012C30",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        76852
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012C50",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        76884
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012C70",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        76916
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012C90",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        76948
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012CB0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        76980
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012CD0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77012
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012CF0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77044
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012D10",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77076
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012D30",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77108
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012D50",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77140
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012D70",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77172
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012D90",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77204
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012DB0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77236
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012DD0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77268
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012DF0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77300
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012E10",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77332
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012E30",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77364
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012E50",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77396
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012E70",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77428
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012E90",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77460
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012EB0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77492
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012ED0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77524
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012EF0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77556
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012F10",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77588
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012F30",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        77620
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014650",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83540
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014670",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83572
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014690",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83604
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000146B0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83636
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000146D0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83668
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000146F0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83700
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014710",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83732
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014730",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83764
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014750",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83796
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014770",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83828
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000147B0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83892
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000147D0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        83924
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014820",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84004
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014840",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84036
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014860",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84068
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014880",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84100
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000148A0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84132
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000148C0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84164
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000148E0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84196
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014940",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84292
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014960",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84324
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014980",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84356
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000149A0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84388
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000149C0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84420
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000149E0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84452
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014A00",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84484
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014A80",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84612
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014AA0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84644
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014AC0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        84676
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014CB0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        85172
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014CD0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        85204
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014CF0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        85236
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00014D10",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        85268
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00015470",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        87156
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000154B0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        87220
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00015710",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        87828
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00015730",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        87860
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00015750",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        87892
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00015770",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        87924
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00015790",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        87956
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000157B0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        87988
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000157D0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        88020
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000157F0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        88052
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00015840",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        88132
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00015890",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        88212
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00017F90",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98196
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00017FD0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98260
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00017FF0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98292
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018090",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98452
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000180D0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98516
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018100",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98564
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018140",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98628
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018170",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98676
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000181B0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98740
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018200",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98820
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018220",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98852
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018240",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98884
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018260",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98916
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018280",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98948
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000182A0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        98980
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000182C0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        99012
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000182E0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        99044
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018300",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        99076
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018360",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        99172
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018390",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        99220
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000183B0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        99252
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x000183D0",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        99284
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018410",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        99348
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018440",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        99396
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018B60",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        101220
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00018B80",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        101252
+      ]
+    },
+    {
+      "file": "AREA01.BIN",
+      "key": "AREA01.BIN:record@0x00012B90",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "pointer_offsets": [
+        76692
+      ]
+    }
+  ],
+  "required_item_keys": [],
+  "required_document_keys": [],
+  "required_inventory_ui_keys": [],
+  "expected_queue_item_keys": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "binding_status": "Explicit tutorial named item; full runtime grant/use ID not independently traced."
+    }
+  ],
+  "external_document_dependencies": [],
+  "status": "draft_author_complete_independent_review_pending",
+  "source_hashes": "translation/segments/T01/source-hashes.json",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "open_checks": [
+    "All356new records require independent full JP/US review and connected English edit.",
+    "Subset coverage with185existingMES/140existingunmarked refs needs coordinator validator support.",
+    "Button circles/crosses/square/triangle/arrows retained as source glyphs; ASCII bank support/layout pending.",
+    "Actual widths/fonts/buffers, page displays and manual/automatic timing unverified.",
+    "Literal question/continue/quit pairing is preserved despite apparent US yes/no reversal; runtime menu semantics pending.",
+    "Center and magazine English names are project translations, not official branding."
+  ]
+}

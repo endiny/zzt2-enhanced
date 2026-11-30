@@ -1,0 +1,38 @@
+{
+  "segment": "A01",
+  "reviewer": "independent C",
+  "status": "full_review_completed_no_target_edits_external_overlay_identity_pending",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "A01-C01",
+      "status": "blocker_external_overlay_identity",
+      "scope": "12 menu calls; 11 single candidate and1call with2differentJPcandidate sequences",
+      "reason_ru": "Все исходные срезы и16 разных candidate keys/JP/EN/SHA/pointers проверены, но даже единственное совпадение не доказывает фактически загруженный overlay. У AREA03call0x6B8 два разносмысловых набора кандидатов; выбирать один на основании адреса нельзя. Полный отчёт choice_dependency_check.json. Не считать12localmenus resolved и не одобрять выполнение ветвей/говорящих."
+    },
+    {
+      "id": "A01-C02",
+      "status": "context_pending",
+      "reason_ru": "AREA-файл не назначает всем записям одного говорящего. Референты, активация и физические маршруты требуют script/scene proof; независимое одобрение касается текстовых ключей и явно помеченных вариантов-кандидатов."
+    }
+  ],
+  "editorial_decisions": [
+    {
+      "key": "AREA02.BIN:record@0x00001BD0",
+      "jp": "君の兄さんにはすまないことをした…\nもう少し早く捜査できていれば…！",
+      "target_en": "I failed your brother...\nIf only I'd investigated sooner...!",
+      "decision_ru": "Связная контекстная передача чувства ответственности и сожаления о запоздалом расследовании. Не добавляет активного убийства или нового обещания из US; глагол failed не объявляет точный состав совершённого действия."
+    },
+    {
+      "key": "AREA05.BIN:record@0x00000FD0",
+      "jp": "[PL]さん 何か思い出せそうですか？",
+      "decision_ru": "EN do you feel like you can remember anything сохраняет возможность/ощущение приближающегося воспоминания, не утверждает новое восстановленное воспоминание. Подстановка PL сохранена."
+    }
+  ],
+  "runtime_questions": [
+    "Timing/window/dynamic buffers unknown.",
+    "No acquisition/items/documents in local scope.",
+    "AREA06 has0standard structural records; other visible formats not excluded.",
+    "No game/build/ISO verification."
+  ]
+}

@@ -1,0 +1,1662 @@
+{
+  "method": "Read-only disassembly of source-lock verified original JP; current PO for names",
+  "source_sha256": {
+    "SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "IMENU.BIN": "7327769a0ae6d14edbd3f90ba267ecc0e6f8b2383e634984684322e2e93cdaf4"
+  },
+  "blocks": [
+    {
+      "file": "SLPS_256.06",
+      "start": "0x343280",
+      "end_exclusive": "0x343470",
+      "instructions": [
+        {
+          "va": "0x343280",
+          "word": "0x27bdff10",
+          "decode": "addiu $sp, $sp, -0xf0"
+        },
+        {
+          "va": "0x343284",
+          "word": "0x3c023f80",
+          "decode": "lui $v0, 0x3f80"
+        },
+        {
+          "va": "0x343288",
+          "word": "0xffbf0010",
+          "decode": "sd $ra, 0x10($sp)"
+        },
+        {
+          "va": "0x34328c",
+          "word": "0x44826000",
+          "decode": "mtc1 $v0, $f12"
+        },
+        {
+          "va": "0x343290",
+          "word": "0x7fb00000",
+          "decode": "R5900-specific opcode; use raw word, not generic Capstone DSP interpretation"
+        },
+        {
+          "va": "0x343294",
+          "word": "0x27a900e8",
+          "decode": "addiu $t1, $sp, 0xe8"
+        },
+        {
+          "va": "0x343298",
+          "word": "0x100802d",
+          "decode": "move $s0, $t0"
+        },
+        {
+          "va": "0x34329c",
+          "word": "0x27a800ec",
+          "decode": "addiu $t0, $sp, 0xec"
+        },
+        {
+          "va": "0x3432a0",
+          "word": "0xc07124c",
+          "decode": "jal 0x1c4930"
+        },
+        {
+          "va": "0x3432a4",
+          "word": "0x46006346",
+          "decode": "mov.s $f13, $f12"
+        },
+        {
+          "va": "0x3432a8",
+          "word": "0x24020001",
+          "decode": "addiu $v0, $zero, 1"
+        },
+        {
+          "va": "0x3432ac",
+          "word": "0x8fa300ec",
+          "decode": "lw $v1, 0xec($sp)"
+        },
+        {
+          "va": "0x3432b0",
+          "word": "0xa782c694",
+          "decode": "sh $v0, -0x396c($gp)"
+        },
+        {
+          "va": "0x3432b4",
+          "word": "0x8fa200e8",
+          "decode": "lw $v0, 0xe8($sp)"
+        },
+        {
+          "va": "0x3432b8",
+          "word": "0xa783c698",
+          "decode": "sh $v1, -0x3968($gp)"
+        },
+        {
+          "va": "0x3432bc",
+          "word": "0xc071200",
+          "decode": "jal 0x1c4800"
+        },
+        {
+          "va": "0x3432c0",
+          "word": "0xa782c69c",
+          "decode": "sh $v0, -0x3964($gp)"
+        },
+        {
+          "va": "0x3432c4",
+          "word": "0xaf829f10",
+          "decode": "sw $v0, -0x60f0($gp)"
+        },
+        {
+          "va": "0x3432c8",
+          "word": "0xc07122c",
+          "decode": "jal 0x1c48b0"
+        },
+        {
+          "va": "0x3432cc",
+          "word": "0x27a400d0",
+          "decode": "addiu $a0, $sp, 0xd0"
+        },
+        {
+          "va": "0x3432d0",
+          "word": "0x8faa00d0",
+          "decode": "lw $t2, 0xd0($sp)"
+        },
+        {
+          "va": "0x3432d4",
+          "word": "0x3c060045",
+          "decode": "lui $a2, 0x45"
+        },
+        {
+          "va": "0x3432d8",
+          "word": "0x8fa900d4",
+          "decode": "lw $t1, 0xd4($sp)"
+        },
+        {
+          "va": "0x3432dc",
+          "word": "0x3c050045",
+          "decode": "lui $a1, 0x45"
+        },
+        {
+          "va": "0x3432e0",
+          "word": "0x8fa800d8",
+          "decode": "lw $t0, 0xd8($sp)"
+        },
+        {
+          "va": "0x3432e4",
+          "word": "0x3c030045",
+          "decode": "lui $v1, 0x45"
+        },
+        {
+          "va": "0x3432e8",
+          "word": "0x8fa700dc",
+          "decode": "lw $a3, 0xdc($sp)"
+        },
+        {
+          "va": "0x3432ec",
+          "word": "0x3c020045",
+          "decode": "lui $v0, 0x45"
+        },
+        {
+          "va": "0x3432f0",
+          "word": "0x200202d",
+          "decode": "move $a0, $s0"
+        },
+        {
+          "va": "0x3432f4",
+          "word": "0xaccacf30",
+          "decode": "sw $t2, -0x30d0($a2)"
+        },
+        {
+          "va": "0x3432f8",
+          "word": "0xaca9cf34",
+          "decode": "sw $t1, -0x30cc($a1)"
+        },
+        {
+          "va": "0x3432fc",
+          "word": "0xac68cf38",
+          "decode": "sw $t0, -0x30c8($v1)"
+        },
+        {
+          "va": "0x343300",
+          "word": "0xc070208",
+          "decode": "jal 0x1c0820"
+        },
+        {
+          "va": "0x343304",
+          "word": "0xac47cf3c",
+          "decode": "sw $a3, -0x30c4($v0)"
+        },
+        {
+          "va": "0x343308",
+          "word": "0x10400035",
+          "decode": "beqz $v0, 0x3433e0"
+        },
+        {
+          "va": "0x34330c",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x343310",
+          "word": "0x8c500008",
+          "decode": "lw $s0, 8($v0)"
+        },
+        {
+          "va": "0x343314",
+          "word": "0x12000032",
+          "decode": "beqz $s0, 0x3433e0"
+        },
+        {
+          "va": "0x343318",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x34331c",
+          "word": "0xc0cbf30",
+          "decode": "jal 0x32fcc0"
+        },
+        {
+          "va": "0x343320",
+          "word": "0x24040006",
+          "decode": "addiu $a0, $zero, 6"
+        },
+        {
+          "va": "0x343324",
+          "word": "0xc0b3ba4",
+          "decode": "jal 0x2cee90"
+        },
+        {
+          "va": "0x343328",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x34332c",
+          "word": "0x27849f18",
+          "decode": "addiu $a0, $gp, -0x60e8"
+        },
+        {
+          "va": "0x343330",
+          "word": "0xc0b3c2c",
+          "decode": "jal 0x2cf0b0"
+        },
+        {
+          "va": "0x343334",
+          "word": "0x24050005",
+          "decode": "addiu $a1, $zero, 5"
+        },
+        {
+          "va": "0x343338",
+          "word": "0x12000020",
+          "decode": "beqz $s0, 0x3433bc"
+        },
+        {
+          "va": "0x34333c",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x343340",
+          "word": "0x8f859f04",
+          "decode": "lw $a1, -0x60fc($gp)"
+        },
+        {
+          "va": "0x343344",
+          "word": "0xc0cbcb8",
+          "decode": "jal 0x32f2e0"
+        },
+        {
+          "va": "0x343348",
+          "word": "0x8f849f00",
+          "decode": "lw $a0, -0x6100($gp)"
+        },
+        {
+          "va": "0x34334c",
+          "word": "0x8f859f0c",
+          "decode": "lw $a1, -0x60f4($gp)"
+        },
+        {
+          "va": "0x343350",
+          "word": "0xc0cbca8",
+          "decode": "jal 0x32f2a0"
+        },
+        {
+          "va": "0x343354",
+          "word": "0x8f849f08",
+          "decode": "lw $a0, -0x60f8($gp)"
+        },
+        {
+          "va": "0x343358",
+          "word": "0xc0cbd98",
+          "decode": "jal 0x32f660"
+        },
+        {
+          "va": "0x34335c",
+          "word": "0x8f849f10",
+          "decode": "lw $a0, -0x60f0($gp)"
+        },
+        {
+          "va": "0x343360",
+          "word": "0x3c030045",
+          "decode": "lui $v1, 0x45"
+        },
+        {
+          "va": "0x343364",
+          "word": "0x3c020045",
+          "decode": "lui $v0, 0x45"
+        },
+        {
+          "va": "0x343368",
+          "word": "0x8c64cf30",
+          "decode": "lw $a0, -0x30d0($v1)"
+        },
+        {
+          "va": "0x34336c",
+          "word": "0x8c45cf34",
+          "decode": "lw $a1, -0x30cc($v0)"
+        },
+        {
+          "va": "0x343370",
+          "word": "0x3c030045",
+          "decode": "lui $v1, 0x45"
+        },
+        {
+          "va": "0x343374",
+          "word": "0x3c020045",
+          "decode": "lui $v0, 0x45"
+        },
+        {
+          "va": "0x343378",
+          "word": "0x8c47cf3c",
+          "decode": "lw $a3, -0x30c4($v0)"
+        },
+        {
+          "va": "0x34337c",
+          "word": "0xc0cbccc",
+          "decode": "jal 0x32f330"
+        },
+        {
+          "va": "0x343380",
+          "word": "0x8c66cf38",
+          "decode": "lw $a2, -0x30c8($v1)"
+        },
+        {
+          "va": "0x343384",
+          "word": "0x8782c694",
+          "decode": "lh $v0, -0x396c($gp)"
+        },
+        {
+          "va": "0x343388",
+          "word": "0x14400010",
+          "decode": "bnez $v0, 0x3433cc"
+        },
+        {
+          "va": "0x34338c",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x343390",
+          "word": "0x27a40020",
+          "decode": "addiu $a0, $sp, 0x20"
+        },
+        {
+          "va": "0x343394",
+          "word": "0xc0b938c",
+          "decode": "jal 0x2e4e30"
+        },
+        {
+          "va": "0x343398",
+          "word": "0x200282d",
+          "decode": "move $a1, $s0"
+        },
+        {
+          "va": "0x34339c",
+          "word": "0x200302d",
+          "decode": "move $a2, $s0"
+        },
+        {
+          "va": "0x3433a0",
+          "word": "0x27a40020",
+          "decode": "addiu $a0, $sp, 0x20"
+        },
+        {
+          "va": "0x3433a4",
+          "word": "0xc066344",
+          "decode": "jal 0x198d10"
+        },
+        {
+          "va": "0x3433a8",
+          "word": "0x240500a1",
+          "decode": "addiu $a1, $zero, 0xa1"
+        },
+        {
+          "va": "0x3433ac",
+          "word": "0xc0cbc40",
+          "decode": "jal 0x32f100"
+        },
+        {
+          "va": "0x3433b0",
+          "word": "0x27a40020",
+          "decode": "addiu $a0, $sp, 0x20"
+        },
+        {
+          "va": "0x3433b4",
+          "word": "0xc0cbf4c",
+          "decode": "jal 0x32fd30"
+        },
+        {
+          "va": "0x3433b8",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x3433bc",
+          "word": "0xc0b3b40",
+          "decode": "jal 0x2ced00"
+        },
+        {
+          "va": "0x3433c0",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x3433c4",
+          "word": "0x10000007",
+          "decode": "b 0x3433e4"
+        },
+        {
+          "va": "0x3433c8",
+          "word": "0xdfbf0010",
+          "decode": "ld $ra, 0x10($sp)"
+        },
+        {
+          "va": "0x3433cc",
+          "word": "0x8785c69c",
+          "decode": "lh $a1, -0x3964($gp)"
+        },
+        {
+          "va": "0x3433d0",
+          "word": "0xc0cbd88",
+          "decode": "jal 0x32f620"
+        },
+        {
+          "va": "0x3433d4",
+          "word": "0x8784c698",
+          "decode": "lh $a0, -0x3968($gp)"
+        },
+        {
+          "va": "0x3433d8",
+          "word": "0x1000ffed",
+          "decode": "b 0x343390"
+        },
+        {
+          "va": "0x3433dc",
+          "word": "0xa780c694",
+          "decode": "sh $zero, -0x396c($gp)"
+        },
+        {
+          "va": "0x3433e0",
+          "word": "0xdfbf0010",
+          "decode": "ld $ra, 0x10($sp)"
+        },
+        {
+          "va": "0x3433e4",
+          "word": "0x7bb00000",
+          "decode": "R5900-specific opcode; use raw word, not generic Capstone DSP interpretation"
+        },
+        {
+          "va": "0x3433e8",
+          "word": "0x3e00008",
+          "decode": "jr $ra"
+        },
+        {
+          "va": "0x3433ec",
+          "word": "0x27bd00f0",
+          "decode": "addiu $sp, $sp, 0xf0"
+        },
+        {
+          "va": "0x3433f0",
+          "word": "0x27bdfff0",
+          "decode": "addiu $sp, $sp, -0x10"
+        },
+        {
+          "va": "0x3433f4",
+          "word": "0x24040006",
+          "decode": "addiu $a0, $zero, 6"
+        },
+        {
+          "va": "0x3433f8",
+          "word": "0xffbf0000",
+          "decode": "sd $ra, ($sp)"
+        },
+        {
+          "va": "0x3433fc",
+          "word": "0x282d",
+          "decode": "move $a1, $zero"
+        },
+        {
+          "va": "0x343400",
+          "word": "0x302d",
+          "decode": "move $a2, $zero"
+        },
+        {
+          "va": "0x343404",
+          "word": "0x24070280",
+          "decode": "addiu $a3, $zero, 0x280"
+        },
+        {
+          "va": "0x343408",
+          "word": "0xc0cc1c8",
+          "decode": "jal 0x330720"
+        },
+        {
+          "va": "0x34340c",
+          "word": "0x240801c0",
+          "decode": "addiu $t0, $zero, 0x1c0"
+        },
+        {
+          "va": "0x343410",
+          "word": "0x2403fffe",
+          "decode": "addiu $v1, $zero, -2"
+        },
+        {
+          "va": "0x343414",
+          "word": "0x24040080",
+          "decode": "addiu $a0, $zero, 0x80"
+        },
+        {
+          "va": "0x343418",
+          "word": "0xaf839f10",
+          "decode": "sw $v1, -0x60f0($gp)"
+        },
+        {
+          "va": "0x34341c",
+          "word": "0x3c030045",
+          "decode": "lui $v1, 0x45"
+        },
+        {
+          "va": "0x343420",
+          "word": "0xa780c698",
+          "decode": "sh $zero, -0x3968($gp)"
+        },
+        {
+          "va": "0x343424",
+          "word": "0xac64cf30",
+          "decode": "sw $a0, -0x30d0($v1)"
+        },
+        {
+          "va": "0x343428",
+          "word": "0x3c030045",
+          "decode": "lui $v1, 0x45"
+        },
+        {
+          "va": "0x34342c",
+          "word": "0xa780c69c",
+          "decode": "sh $zero, -0x3964($gp)"
+        },
+        {
+          "va": "0x343430",
+          "word": "0xac64cf34",
+          "decode": "sw $a0, -0x30cc($v1)"
+        },
+        {
+          "va": "0x343434",
+          "word": "0x3c030045",
+          "decode": "lui $v1, 0x45"
+        },
+        {
+          "va": "0x343438",
+          "word": "0xac64cf38",
+          "decode": "sw $a0, -0x30c8($v1)"
+        },
+        {
+          "va": "0x34343c",
+          "word": "0x3c030045",
+          "decode": "lui $v1, 0x45"
+        },
+        {
+          "va": "0x343440",
+          "word": "0xac64cf3c",
+          "decode": "sw $a0, -0x30c4($v1)"
+        },
+        {
+          "va": "0x343444",
+          "word": "0x2403000f",
+          "decode": "addiu $v1, $zero, 0xf"
+        },
+        {
+          "va": "0x343448",
+          "word": "0x24040012",
+          "decode": "addiu $a0, $zero, 0x12"
+        },
+        {
+          "va": "0x34344c",
+          "word": "0xaf839f00",
+          "decode": "sw $v1, -0x6100($gp)"
+        },
+        {
+          "va": "0x343450",
+          "word": "0xaf839f08",
+          "decode": "sw $v1, -0x60f8($gp)"
+        },
+        {
+          "va": "0x343454",
+          "word": "0x24030001",
+          "decode": "addiu $v1, $zero, 1"
+        },
+        {
+          "va": "0x343458",
+          "word": "0xaf849f04",
+          "decode": "sw $a0, -0x60fc($gp)"
+        },
+        {
+          "va": "0x34345c",
+          "word": "0xa783c694",
+          "decode": "sh $v1, -0x396c($gp)"
+        },
+        {
+          "va": "0x343460",
+          "word": "0xaf849f0c",
+          "decode": "sw $a0, -0x60f4($gp)"
+        },
+        {
+          "va": "0x343464",
+          "word": "0xdfbf0000",
+          "decode": "ld $ra, ($sp)"
+        },
+        {
+          "va": "0x343468",
+          "word": "0x3e00008",
+          "decode": "jr $ra"
+        },
+        {
+          "va": "0x34346c",
+          "word": "0x27bd0010",
+          "decode": "addiu $sp, $sp, 0x10"
+        }
+      ]
+    },
+    {
+      "file": "SLPS_256.06",
+      "start": "0x1923b0",
+      "end_exclusive": "0x1924dc",
+      "instructions": [
+        {
+          "va": "0x1923b0",
+          "word": "0x27bdffd0",
+          "decode": "addiu $sp, $sp, -0x30"
+        },
+        {
+          "va": "0x1923b4",
+          "word": "0xffbf0020",
+          "decode": "sd $ra, 0x20($sp)"
+        },
+        {
+          "va": "0x1923b8",
+          "word": "0x7fb10010",
+          "decode": "R5900-specific opcode; use raw word, not generic Capstone DSP interpretation"
+        },
+        {
+          "va": "0x1923bc",
+          "word": "0x7fb00000",
+          "decode": "R5900-specific opcode; use raw word, not generic Capstone DSP interpretation"
+        },
+        {
+          "va": "0x1923c0",
+          "word": "0x80882d",
+          "decode": "move $s1, $a0"
+        },
+        {
+          "va": "0x1923c4",
+          "word": "0x12200066",
+          "decode": "beqz $s1, 0x192560"
+        },
+        {
+          "va": "0x1923c8",
+          "word": "0xa0802d",
+          "decode": "move $s0, $a1"
+        },
+        {
+          "va": "0x1923cc",
+          "word": "0xc064984",
+          "decode": "jal 0x192610"
+        },
+        {
+          "va": "0x1923d0",
+          "word": "0x24050001",
+          "decode": "addiu $a1, $zero, 1"
+        },
+        {
+          "va": "0x1923d4",
+          "word": "0x8e020000",
+          "decode": "lw $v0, ($s0)"
+        },
+        {
+          "va": "0x1923d8",
+          "word": "0x22040",
+          "decode": "sll $a0, $v0, 1"
+        },
+        {
+          "va": "0x1923dc",
+          "word": "0x4800062",
+          "decode": "bltz $a0, 0x192568"
+        },
+        {
+          "va": "0x1923e0",
+          "word": "0x8e030004",
+          "decode": "lw $v1, 4($s0)"
+        },
+        {
+          "va": "0x1923e4",
+          "word": "0x4610002",
+          "decode": "bgez $v1, 0x1923f0"
+        },
+        {
+          "va": "0x1923e8",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1923ec",
+          "word": "0x24030019",
+          "decode": "addiu $v1, $zero, 0x19"
+        },
+        {
+          "va": "0x1923f0",
+          "word": "0x831018",
+          "decode": "mult $ac2, $a0, $v1"
+        },
+        {
+          "va": "0x1923f4",
+          "word": "0x28410835",
+          "decode": "slti $at, $v0, 0x835"
+        },
+        {
+          "va": "0x1923f8",
+          "word": "0x14200003",
+          "decode": "bnez $at, 0x192408"
+        },
+        {
+          "va": "0x1923fc",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x192400",
+          "word": "0x24040054",
+          "decode": "addiu $a0, $zero, 0x54"
+        },
+        {
+          "va": "0x192404",
+          "word": "0x24030019",
+          "decode": "addiu $v1, $zero, 0x19"
+        },
+        {
+          "va": "0x192408",
+          "word": "0xae241074",
+          "decode": "sw $a0, 0x1074($s1)"
+        },
+        {
+          "va": "0x19240c",
+          "word": "0xae231078",
+          "decode": "sw $v1, 0x1078($s1)"
+        },
+        {
+          "va": "0x192410",
+          "word": "0x8e231074",
+          "decode": "lw $v1, 0x1074($s1)"
+        },
+        {
+          "va": "0x192414",
+          "word": "0x8e22108c",
+          "decode": "lw $v0, 0x108c($s1)"
+        },
+        {
+          "va": "0x192418",
+          "word": "0x43082a",
+          "decode": "slt $at, $v0, $v1"
+        },
+        {
+          "va": "0x19241c",
+          "word": "0x10200054",
+          "decode": "beqz $at, 0x192570"
+        },
+        {
+          "va": "0x192420",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x192424",
+          "word": "0x8e231078",
+          "decode": "lw $v1, 0x1078($s1)"
+        },
+        {
+          "va": "0x192428",
+          "word": "0x8e221094",
+          "decode": "lw $v0, 0x1094($s1)"
+        },
+        {
+          "va": "0x19242c",
+          "word": "0x43082a",
+          "decode": "slt $at, $v0, $v1"
+        },
+        {
+          "va": "0x192430",
+          "word": "0x10200052",
+          "decode": "beqz $at, 0x19257c"
+        },
+        {
+          "va": "0x192434",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x192438",
+          "word": "0x8e231074",
+          "decode": "lw $v1, 0x1074($s1)"
+        },
+        {
+          "va": "0x19243c",
+          "word": "0x8e22109c",
+          "decode": "lw $v0, 0x109c($s1)"
+        },
+        {
+          "va": "0x192440",
+          "word": "0x43082a",
+          "decode": "slt $at, $v0, $v1"
+        },
+        {
+          "va": "0x192444",
+          "word": "0x10200050",
+          "decode": "beqz $at, 0x192588"
+        },
+        {
+          "va": "0x192448",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x19244c",
+          "word": "0x8e231078",
+          "decode": "lw $v1, 0x1078($s1)"
+        },
+        {
+          "va": "0x192450",
+          "word": "0x8e2210a4",
+          "decode": "lw $v0, 0x10a4($s1)"
+        },
+        {
+          "va": "0x192454",
+          "word": "0x43082a",
+          "decode": "slt $at, $v0, $v1"
+        },
+        {
+          "va": "0x192458",
+          "word": "0x1020004e",
+          "decode": "beqz $at, 0x192594"
+        },
+        {
+          "va": "0x19245c",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x192460",
+          "word": "0x8e030008",
+          "decode": "lw $v1, 8($s0)"
+        },
+        {
+          "va": "0x192464",
+          "word": "0x460004e",
+          "decode": "bltz $v1, 0x1925a0"
+        },
+        {
+          "va": "0x192468",
+          "word": "0x8e02000c",
+          "decode": "lw $v0, 0xc($s0)"
+        },
+        {
+          "va": "0x19246c",
+          "word": "0x440004c",
+          "decode": "bltz $v0, 0x1925a0"
+        },
+        {
+          "va": "0x192470",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x192474",
+          "word": "0xae2310ac",
+          "decode": "sw $v1, 0x10ac($s1)"
+        },
+        {
+          "va": "0x192478",
+          "word": "0xae2210b0",
+          "decode": "sw $v0, 0x10b0($s1)"
+        },
+        {
+          "va": "0x19247c",
+          "word": "0x8e030010",
+          "decode": "lw $v1, 0x10($s0)"
+        },
+        {
+          "va": "0x192480",
+          "word": "0x460004f",
+          "decode": "bltz $v1, 0x1925c0"
+        },
+        {
+          "va": "0x192484",
+          "word": "0x8e020014",
+          "decode": "lw $v0, 0x14($s0)"
+        },
+        {
+          "va": "0x192488",
+          "word": "0x440004d",
+          "decode": "bltz $v0, 0x1925c0"
+        },
+        {
+          "va": "0x19248c",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x192490",
+          "word": "0xae2310b4",
+          "decode": "sw $v1, 0x10b4($s1)"
+        },
+        {
+          "va": "0x192494",
+          "word": "0xae2210b8",
+          "decode": "sw $v0, 0x10b8($s1)"
+        },
+        {
+          "va": "0x192498",
+          "word": "0x8e030024",
+          "decode": "lw $v1, 0x24($s0)"
+        },
+        {
+          "va": "0x19249c",
+          "word": "0x8e020020",
+          "decode": "lw $v0, 0x20($s0)"
+        },
+        {
+          "va": "0x1924a0",
+          "word": "0xae2210c4",
+          "decode": "sw $v0, 0x10c4($s1)"
+        },
+        {
+          "va": "0x1924a4",
+          "word": "0xae2310c8",
+          "decode": "sw $v1, 0x10c8($s1)"
+        },
+        {
+          "va": "0x1924a8",
+          "word": "0x8e020028",
+          "decode": "lw $v0, 0x28($s0)"
+        },
+        {
+          "va": "0x1924ac",
+          "word": "0xae2210bc",
+          "decode": "sw $v0, 0x10bc($s1)"
+        },
+        {
+          "va": "0x1924b0",
+          "word": "0x8e2310b4",
+          "decode": "lw $v1, 0x10b4($s1)"
+        },
+        {
+          "va": "0x1924b4",
+          "word": "0x8e221074",
+          "decode": "lw $v0, 0x1074($s1)"
+        },
+        {
+          "va": "0x1924b8",
+          "word": "0x623818",
+          "decode": "?"
+        },
+        {
+          "va": "0x1924bc",
+          "word": "0x8e2310b8",
+          "decode": "lw $v1, 0x10b8($s1)"
+        },
+        {
+          "va": "0x1924c0",
+          "word": "0x8e221078",
+          "decode": "lw $v0, 0x1078($s1)"
+        },
+        {
+          "va": "0x1924c4",
+          "word": "0x70624018",
+          "decode": "R5900-specific opcode; use raw word, not generic Capstone DSP interpretation"
+        },
+        {
+          "va": "0x1924c8",
+          "word": "0x8e2510c4",
+          "decode": "lw $a1, 0x10c4($s1)"
+        },
+        {
+          "va": "0x1924cc",
+          "word": "0x8e2610c8",
+          "decode": "lw $a2, 0x10c8($s1)"
+        },
+        {
+          "va": "0x1924d0",
+          "word": "0xc0cc1c8",
+          "decode": "jal 0x330720"
+        },
+        {
+          "va": "0x1924d4",
+          "word": "0x8e2410bc",
+          "decode": "lw $a0, 0x10bc($s1)"
+        },
+        {
+          "va": "0x1924d8",
+          "word": "0xae2210c0",
+          "decode": "sw $v0, 0x10c0($s1)"
+        }
+      ]
+    },
+    {
+      "file": "SLPS_256.06",
+      "start": "0x1d0f70",
+      "end_exclusive": "0x1d1008",
+      "instructions": [
+        {
+          "va": "0x1d0f70",
+          "word": "0xc074a4c",
+          "decode": "jal 0x1d2930"
+        },
+        {
+          "va": "0x1d0f74",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1d0f78",
+          "word": "0xae620010",
+          "decode": "sw $v0, 0x10($s3)"
+        },
+        {
+          "va": "0x1d0f7c",
+          "word": "0x121900",
+          "decode": "sll $v1, $s2, 4"
+        },
+        {
+          "va": "0x1d0f80",
+          "word": "0x3c02003e",
+          "decode": "lui $v0, 0x3e"
+        },
+        {
+          "va": "0x1d0f84",
+          "word": "0xae700008",
+          "decode": "sw $s0, 8($s3)"
+        },
+        {
+          "va": "0x1d0f88",
+          "word": "0x244204e0",
+          "decode": "addiu $v0, $v0, 0x4e0"
+        },
+        {
+          "va": "0x1d0f8c",
+          "word": "0x439021",
+          "decode": "addu $s2, $v0, $v1"
+        },
+        {
+          "va": "0x1d0f90",
+          "word": "0x8e440000",
+          "decode": "lw $a0, ($s2)"
+        },
+        {
+          "va": "0x1d0f94",
+          "word": "0xc066120",
+          "decode": "jal 0x198480"
+        },
+        {
+          "va": "0x1d0f98",
+          "word": "0x220282d",
+          "decode": "move $a1, $s1"
+        },
+        {
+          "va": "0x1d0f9c",
+          "word": "0x40a02d",
+          "decode": "move $s4, $v0"
+        },
+        {
+          "va": "0x1d0fa0",
+          "word": "0x681000f",
+          "decode": "bgez $s4, 0x1d0fe0"
+        },
+        {
+          "va": "0x1d0fa4",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1d0fa8",
+          "word": "0x12600009",
+          "decode": "beqz $s3, 0x1d0fd0"
+        },
+        {
+          "va": "0x1d0fac",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1d0fb0",
+          "word": "0x3c040062",
+          "decode": "lui $a0, 0x62"
+        },
+        {
+          "va": "0x1d0fb4",
+          "word": "0x260282d",
+          "decode": "move $a1, $s3"
+        },
+        {
+          "va": "0x1d0fb8",
+          "word": "0xc07109c",
+          "decode": "jal 0x1c4270"
+        },
+        {
+          "va": "0x1d0fbc",
+          "word": "0x248471a0",
+          "decode": "addiu $a0, $a0, 0x71a0"
+        },
+        {
+          "va": "0x1d0fc0",
+          "word": "0x3c040062",
+          "decode": "lui $a0, 0x62"
+        },
+        {
+          "va": "0x1d0fc4",
+          "word": "0x260282d",
+          "decode": "move $a1, $s3"
+        },
+        {
+          "va": "0x1d0fc8",
+          "word": "0xc0710f8",
+          "decode": "jal 0x1c43e0"
+        },
+        {
+          "va": "0x1d0fcc",
+          "word": "0x248471b0",
+          "decode": "addiu $a0, $a0, 0x71b0"
+        },
+        {
+          "va": "0x1d0fd0",
+          "word": "0x1000006b",
+          "decode": "b 0x1d1180"
+        },
+        {
+          "va": "0x1d0fd4",
+          "word": "0x102d",
+          "decode": "move $v0, $zero"
+        },
+        {
+          "va": "0x1d0fd8",
+          "word": "0x10000069",
+          "decode": "b 0x1d1180"
+        },
+        {
+          "va": "0x1d0fdc",
+          "word": "0x102d",
+          "decode": "move $v0, $zero"
+        },
+        {
+          "va": "0x1d0fe0",
+          "word": "0xae74000c",
+          "decode": "sw $s4, 0xc($s3)"
+        },
+        {
+          "va": "0x1d0fe4",
+          "word": "0x280202d",
+          "decode": "move $a0, $s4"
+        },
+        {
+          "va": "0x1d0fe8",
+          "word": "0x8e510004",
+          "decode": "lw $s1, 4($s2)"
+        },
+        {
+          "va": "0x1d0fec",
+          "word": "0x8626000a",
+          "decode": "lh $a2, 0xa($s1)"
+        },
+        {
+          "va": "0x1d0ff0",
+          "word": "0xc065c0c",
+          "decode": "jal 0x197030"
+        },
+        {
+          "va": "0x1d0ff4",
+          "word": "0x282d",
+          "decode": "move $a1, $zero"
+        },
+        {
+          "va": "0x1d0ff8",
+          "word": "0x86260008",
+          "decode": "lh $a2, 8($s1)"
+        },
+        {
+          "va": "0x1d0ffc",
+          "word": "0x280202d",
+          "decode": "move $a0, $s4"
+        },
+        {
+          "va": "0x1d1000",
+          "word": "0xc065c0c",
+          "decode": "jal 0x197030"
+        },
+        {
+          "va": "0x1d1004",
+          "word": "0x24050001",
+          "decode": "addiu $a1, $zero, 1"
+        }
+      ]
+    },
+    {
+      "file": "IMENU.BIN",
+      "start": "0x71b0e4",
+      "end_exclusive": "0x71b140",
+      "instructions": [
+        {
+          "va": "0x71b0e4",
+          "word": "0xc070208",
+          "decode": "jal 0x1c0820"
+        },
+        {
+          "va": "0x71b0e8",
+          "word": "0x8e840088",
+          "decode": "lw $a0, 0x88($s4)"
+        },
+        {
+          "va": "0x71b0ec",
+          "word": "0x1040003a",
+          "decode": "beqz $v0, 0x71b1d8"
+        },
+        {
+          "va": "0x71b0f0",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x71b0f4",
+          "word": "0x8c53000c",
+          "decode": "lw $s3, 0xc($v0)"
+        },
+        {
+          "va": "0x71b0f8",
+          "word": "0x126000b6",
+          "decode": "beqz $s3, 0x71b3d4"
+        },
+        {
+          "va": "0x71b0fc",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x71b100",
+          "word": "0x8e840084",
+          "decode": "lw $a0, 0x84($s4)"
+        },
+        {
+          "va": "0x71b104",
+          "word": "0x10800003",
+          "decode": "beqz $a0, 0x71b114"
+        },
+        {
+          "va": "0x71b108",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x71b10c",
+          "word": "0xc06d010",
+          "decode": "jal 0x1b4040"
+        },
+        {
+          "va": "0x71b110",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x71b114",
+          "word": "0x928300a4",
+          "decode": "lbu $v1, 0xa4($s4)"
+        },
+        {
+          "va": "0x71b118",
+          "word": "0x24020001",
+          "decode": "addiu $v0, $zero, 1"
+        },
+        {
+          "va": "0x71b11c",
+          "word": "0x10620033",
+          "decode": "beq $v1, $v0, 0x71b1ec"
+        },
+        {
+          "va": "0x71b120",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x71b124",
+          "word": "0x3c020073",
+          "decode": "lui $v0, 0x73"
+        },
+        {
+          "va": "0x71b128",
+          "word": "0xac5340d4",
+          "decode": "sw $s3, 0x40d4($v0)"
+        },
+        {
+          "va": "0x71b12c",
+          "word": "0x8e840080",
+          "decode": "lw $a0, 0x80($s4)"
+        },
+        {
+          "va": "0x71b130",
+          "word": "0x3c050073",
+          "decode": "lui $a1, 0x73"
+        },
+        {
+          "va": "0x71b134",
+          "word": "0xc0741b4",
+          "decode": "jal 0x1d06d0"
+        },
+        {
+          "va": "0x71b138",
+          "word": "0x24a540d0",
+          "decode": "addiu $a1, $a1, 0x40d0"
+        },
+        {
+          "va": "0x71b13c",
+          "word": "0x10000024",
+          "decode": "b 0x71b1d0"
+        }
+      ]
+    },
+    {
+      "file": "IMENU.BIN",
+      "start": "0x71b4d8",
+      "end_exclusive": "0x71b514",
+      "instructions": [
+        {
+          "va": "0x71b4d8",
+          "word": "0x280202d",
+          "decode": "move $a0, $s4"
+        },
+        {
+          "va": "0x71b4dc",
+          "word": "0xae720088",
+          "decode": "sw $s2, 0x88($s3)"
+        },
+        {
+          "va": "0x71b4e0",
+          "word": "0x24050001",
+          "decode": "addiu $a1, $zero, 1"
+        },
+        {
+          "va": "0x71b4e4",
+          "word": "0xae620090",
+          "decode": "sw $v0, 0x90($s3)"
+        },
+        {
+          "va": "0x71b4e8",
+          "word": "0x24060004",
+          "decode": "addiu $a2, $zero, 4"
+        },
+        {
+          "va": "0x71b4ec",
+          "word": "0xae710094",
+          "decode": "sw $s1, 0x94($s3)"
+        },
+        {
+          "va": "0x71b4f0",
+          "word": "0xae600098",
+          "decode": "sw $zero, 0x98($s3)"
+        },
+        {
+          "va": "0x71b4f4",
+          "word": "0xae60009c",
+          "decode": "sw $zero, 0x9c($s3)"
+        },
+        {
+          "va": "0x71b4f8",
+          "word": "0xc0743cc",
+          "decode": "jal 0x1d0f30"
+        },
+        {
+          "va": "0x71b4fc",
+          "word": "0xa27000a4",
+          "decode": "sb $s0, 0xa4($s3)"
+        },
+        {
+          "va": "0x71b500",
+          "word": "0xae620080",
+          "decode": "sw $v0, 0x80($s3)"
+        },
+        {
+          "va": "0x71b504",
+          "word": "0x3c05003e",
+          "decode": "lui $a1, 0x3e"
+        },
+        {
+          "va": "0x71b508",
+          "word": "0x8e640080",
+          "decode": "lw $a0, 0x80($s3)"
+        },
+        {
+          "va": "0x71b50c",
+          "word": "0xc074264",
+          "decode": "jal 0x1d0990"
+        },
+        {
+          "va": "0x71b510",
+          "word": "0x24a51554",
+          "decode": "addiu $a1, $a1, 0x1554"
+        }
+      ]
+    },
+    {
+      "file": "IMENU.BIN",
+      "start": "0x733790",
+      "end_exclusive": "0x7337b8",
+      "instructions": [
+        {
+          "va": "0x733790",
+          "word": "0x24040001",
+          "decode": "addiu $a0, $zero, 1"
+        },
+        {
+          "va": "0x733794",
+          "word": "0xc08575c",
+          "decode": "jal 0x215d70"
+        },
+        {
+          "va": "0x733798",
+          "word": "0x202d",
+          "decode": "move $a0, $zero"
+        },
+        {
+          "va": "0x73379c",
+          "word": "0xc08572c",
+          "decode": "jal 0x215cb0"
+        },
+        {
+          "va": "0x7337a0",
+          "word": "0x24040001",
+          "decode": "addiu $a0, $zero, 1"
+        },
+        {
+          "va": "0x7337a4",
+          "word": "0xc0d0148",
+          "decode": "jal 0x340520"
+        },
+        {
+          "va": "0x7337a8",
+          "word": "0x24040001",
+          "decode": "addiu $a0, $zero, 1"
+        },
+        {
+          "va": "0x7337ac",
+          "word": "0xc0ccc90",
+          "decode": "jal 0x333240"
+        },
+        {
+          "va": "0x7337b0",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x7337b4",
+          "word": "0x304300ff",
+          "decode": "andi $v1, $v0, 0xff"
+        }
+      ]
+    },
+    {
+      "file": "IMENU.BIN",
+      "start": "0x72a0b0",
+      "end_exclusive": "0x72a0d8",
+      "instructions": [
+        {
+          "va": "0x72a0b0",
+          "word": "0x27bdffe0",
+          "decode": "addiu $sp, $sp, -0x20"
+        },
+        {
+          "va": "0x72a0b4",
+          "word": "0xffbf0010",
+          "decode": "sd $ra, 0x10($sp)"
+        },
+        {
+          "va": "0x72a0b8",
+          "word": "0x7fb00000",
+          "decode": "R5900-specific opcode; use raw word, not generic Capstone DSP interpretation"
+        },
+        {
+          "va": "0x72a0bc",
+          "word": "0x80802d",
+          "decode": "move $s0, $a0"
+        },
+        {
+          "va": "0x72a0c0",
+          "word": "0xc1cce80",
+          "decode": "jal 0x733a00"
+        },
+        {
+          "va": "0x72a0c4",
+          "word": "0x202d",
+          "decode": "move $a0, $zero"
+        },
+        {
+          "va": "0x72a0c8",
+          "word": "0xc0d0cfc",
+          "decode": "jal 0x3433f0"
+        },
+        {
+          "va": "0x72a0cc",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x72a0d0",
+          "word": "0x202d",
+          "decode": "move $a0, $zero"
+        },
+        {
+          "va": "0x72a0d4",
+          "word": "0xaf80c7b8",
+          "decode": "sw $zero, -0x3848($gp)"
+        }
+      ]
+    }
+  ],
+  "description_presets": [
+    {
+      "preset_index": 6,
+      "preset_va": "0x3dc730",
+      "font_descriptor_va": "0x3dc7b8",
+      "descriptor_13_i32": [
+        12,
+        1,
+        24,
+        24,
+        24,
+        24,
+        15,
+        0,
+        0,
+        0,
+        1,
+        1,
+        -1
+      ]
+    },
+    {
+      "preset_index": 8,
+      "preset_va": "0x3dc930",
+      "font_descriptor_va": "0x3dc9b8",
+      "descriptor_13_i32": [
+        12,
+        1,
+        24,
+        24,
+        24,
+        24,
+        15,
+        0,
+        0,
+        0,
+        1,
+        1,
+        -1
+      ]
+    },
+    {
+      "preset_index": 21,
+      "preset_va": "0x3dca60",
+      "font_descriptor_va": "0x3dcae8",
+      "descriptor_13_i32": [
+        12,
+        1,
+        24,
+        24,
+        24,
+        24,
+        15,
+        0,
+        0,
+        0,
+        1,
+        1,
+        -1
+      ]
+    }
+  ],
+  "name_metrics": [
+    {
+      "unit": "segments/S01/items::ITEM_0503.name",
+      "current_en": "Santa Hat",
+      "assumption": "FONT_IMENU scaled_v2, size15 step15, as static inventory name setup; this is NOT panel fit",
+      "advance_units": 76,
+      "dynamic": false
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0545.name",
+      "current_en": "Santa Coat",
+      "assumption": "FONT_IMENU scaled_v2, size15 step15, as static inventory name setup; this is NOT panel fit",
+      "advance_units": 85,
+      "dynamic": false
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0558.name",
+      "current_en": "Santa Pants",
+      "assumption": "FONT_IMENU scaled_v2, size15 step15, as static inventory name setup; this is NOT panel fit",
+      "advance_units": 92,
+      "dynamic": false
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0560.name",
+      "current_en": "Santa Boots",
+      "assumption": "FONT_IMENU scaled_v2, size15 step15, as static inventory name setup; this is NOT panel fit",
+      "advance_units": 93,
+      "dynamic": false
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0111.name",
+      "current_en": "Crank Handle",
+      "assumption": "FONT_IMENU scaled_v2, size15 step15, as static inventory name setup; this is NOT panel fit",
+      "advance_units": 104,
+      "dynamic": false
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0109.name",
+      "current_en": "ZZ Sports",
+      "assumption": "FONT_IMENU scaled_v2, size15 step15, as static inventory name setup; this is NOT panel fit",
+      "advance_units": 77,
+      "dynamic": false
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0128.name",
+      "current_en": "Nirasawa Stn. Log",
+      "assumption": "FONT_IMENU scaled_v2, size15 step15, as static inventory name setup; this is NOT panel fit",
+      "advance_units": 149,
+      "dynamic": false
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0406.name",
+      "current_en": "Monorail Compass",
+      "assumption": "FONT_IMENU scaled_v2, size15 step15, as static inventory name setup; this is NOT panel fit",
+      "advance_units": 145,
+      "dynamic": false
+    }
+  ],
+  "runtime_verified": false,
+  "actual_panel_clipping_confirmed": false,
+  "continuation": {
+    "name_consumer": "ELF343280, init3433F0 called IMENU72A0C8; eight IMENU callsites",
+    "next_name_work": "Resolve s4 descriptor argument for list renderers72Cxxx and sprite-coordinate helper1C4930 to exact item-cell X and adjacent boundaries; no panel-fit assertion yet.",
+    "description_consumer": "IMENU71B080→1D06D0→queue1D24F0→1D0C50→197140; presets6,8,21 descriptor初始24columns×1row only",
+    "next_description_work": "Follow197140 onward through control/render refresh to determine scrolling/advance and post-creation window/grid mutations.",
+    "avoid": "Generic Capstone DSP interpretations of R5900 MMI/VU are not evidence; raw words retained."
+  }
+}

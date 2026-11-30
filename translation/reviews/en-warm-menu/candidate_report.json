@@ -1,0 +1,833 @@
+{
+  "source_sha256": {
+    "jp_WARM_DAT": "93e9c753321dc103f69e8f78a043c843cfc4384b38e77b4239dc539e4f2e8dd8",
+    "undub_WARM_DAT": "1251e7e5ef107580dcd10985a296bf4d6e7db1d164889e4ab417b2aa99e5d353",
+    "jp_ELF": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "undub_ELF": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "archive": "WARM/WARM.DAT",
+  "candidate_path": "translation/reviews/en-warm-menu/candidate/WARM/WARM.DAT",
+  "original_bytes": 398384,
+  "candidate_bytes": 398384,
+  "candidate_sha256": "bcd84257ac671388e9e1366c29292b2b94f4b823b0b2f0cc2785b103b5110683",
+  "approved_payloads": [
+    {
+      "member": "TEX/12506.TM2",
+      "role": "normal white menu labels",
+      "member_offset": 17968,
+      "member_bytes": 21408,
+      "profile": {
+        "width": 280,
+        "height": 152,
+        "image_type": 4,
+        "start": 64,
+        "image_bytes": 21280,
+        "palette_bytes": 64,
+        "end": 21408,
+        "colors": 16,
+        "palette_type": 3
+      },
+      "payload_begin": 18032,
+      "payload_end_exclusive": 39376,
+      "image_and_CLUT_replaced_together": true,
+      "original_member_sha256": "d30661ae4ea1c1e54ac173b0d462d77d950b1aaf78abf5f92ea2a485fc3f614f",
+      "donor_member_sha256": "dfa3fdf0cb4ea6c0caf21da4ae87e95604884728cd2ceb94274d5ac572487c2f",
+      "candidate_member_sha256": "415408a32623d636b27b2c71dd42e13814d0f0292b0efa01a83e467d1c5d4ef6",
+      "original_payload_sha256": "39d663e4af10d96e8379e7d1408a6b9e05545300552c184cb73d2260a945df63",
+      "donor_payload_sha256": "b7f9e1231eea0d0fa794c733b97810101bb0ee19b12448444e5d729e5846982a",
+      "replacement_payload_sha256": "b7f9e1231eea0d0fa794c733b97810101bb0ee19b12448444e5d729e5846982a",
+      "original_CLUT_sha256": "df0f312aed7e04ad4cc8651a2d816a4da2213d01284daa4326cbf1560cdb9489",
+      "donor_CLUT_sha256": "c3085f787352a53e38bd341a7c1fb3fa71b62bdf0bc0148ec49ef8f1b9dfa215",
+      "JP_header_preserved": true,
+      "preserved_header_differences": [
+        41,
+        42
+      ],
+      "TEX0_TBW_before": 0,
+      "donor_TEX0_TBW": 6,
+      "candidate_TEX0_TBW": 0
+    },
+    {
+      "member": "TEX/12507.TM2",
+      "role": "selected orange menu labels",
+      "member_offset": 39376,
+      "member_bytes": 21408,
+      "profile": {
+        "width": 280,
+        "height": 152,
+        "image_type": 4,
+        "start": 64,
+        "image_bytes": 21280,
+        "palette_bytes": 64,
+        "end": 21408,
+        "colors": 16,
+        "palette_type": 3
+      },
+      "payload_begin": 39440,
+      "payload_end_exclusive": 60784,
+      "image_and_CLUT_replaced_together": true,
+      "original_member_sha256": "63057e44ab203eab2c7a78481714115c38526d7d48827cfef71553c7c449f96a",
+      "donor_member_sha256": "019c35c3a4d3576ff8b836950bbd5f0197beb603fcd672009ed264dcd5062dc1",
+      "candidate_member_sha256": "bc122b7ca977604ddee238f656feb50cc9623cca09a46fbd43c084d422e9c78b",
+      "original_payload_sha256": "b6332394dcefa9dde2cb31263456896eae52199e207c1f1238d36396638b29d6",
+      "donor_payload_sha256": "d0bef1443188f2df66d3e2d25f6635938ab64c5ae9c2f5f7397bad82366c2d52",
+      "replacement_payload_sha256": "d0bef1443188f2df66d3e2d25f6635938ab64c5ae9c2f5f7397bad82366c2d52",
+      "original_CLUT_sha256": "45540e8371c06b76b08af53a001d6b918927624b09db38d294a81acc7bd1b2c0",
+      "donor_CLUT_sha256": "01d950cd507994fa79d46f1f856cce5d05ee7613089f0ea338406fb4d228a6c3",
+      "JP_header_preserved": true,
+      "preserved_header_differences": [
+        41,
+        42
+      ],
+      "TEX0_TBW_before": 0,
+      "donor_TEX0_TBW": 6,
+      "candidate_TEX0_TBW": 0
+    }
+  ],
+  "texture_records": [
+    {
+      "texture_id": 12506,
+      "JP_record_file_offset": 3172948,
+      "JP_record_va": "0x4059d4",
+      "US_record_file_offset": 3174868,
+      "JP_record_hex": "da30000000000000660015000000000080000000",
+      "US_record_hex": "da30000000000000660015000000000080000000",
+      "uv_JP": [
+        0,
+        0,
+        102,
+        21
+      ],
+      "uv_US": [
+        0,
+        0,
+        102,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12506,
+      "JP_record_file_offset": 3172968,
+      "JP_record_va": "0x4059e8",
+      "US_record_file_offset": 3174888,
+      "JP_record_hex": "da30000000001e00660015000000000080000000",
+      "US_record_hex": "da30000000001e00660015000000000080000000",
+      "uv_JP": [
+        0,
+        30,
+        102,
+        21
+      ],
+      "uv_US": [
+        0,
+        30,
+        102,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12506,
+      "JP_record_file_offset": 3172988,
+      "JP_record_va": "0x4059fc",
+      "US_record_file_offset": 3174908,
+      "JP_record_hex": "da30000000003c00a00015000000000080000000",
+      "US_record_hex": "da30000000003c00a00015000000000080000000",
+      "uv_JP": [
+        0,
+        60,
+        160,
+        21
+      ],
+      "uv_US": [
+        0,
+        60,
+        160,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12506,
+      "JP_record_file_offset": 3173008,
+      "JP_record_va": "0x405a10",
+      "US_record_file_offset": 3174928,
+      "JP_record_hex": "da30000000005a00660015000000000080000000",
+      "US_record_hex": "da30000000005a00660015000000000080000000",
+      "uv_JP": [
+        0,
+        90,
+        102,
+        21
+      ],
+      "uv_US": [
+        0,
+        90,
+        102,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12506,
+      "JP_record_file_offset": 3173028,
+      "JP_record_va": "0x405a24",
+      "US_record_file_offset": 3174948,
+      "JP_record_hex": "da30000000007800660015000000000080000000",
+      "US_record_hex": "da30000000007800660015000000000080000000",
+      "uv_JP": [
+        0,
+        120,
+        102,
+        21
+      ],
+      "uv_US": [
+        0,
+        120,
+        102,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12506,
+      "JP_record_file_offset": 3173048,
+      "JP_record_va": "0x405a38",
+      "US_record_file_offset": 3174968,
+      "JP_record_hex": "da3000006e000000a40016000000000080000000",
+      "US_record_hex": "da3000006e000000a40016000000000080000000",
+      "uv_JP": [
+        110,
+        0,
+        164,
+        22
+      ],
+      "uv_US": [
+        110,
+        0,
+        164,
+        22
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12506,
+      "JP_record_file_offset": 3173068,
+      "JP_record_va": "0x405a4c",
+      "US_record_file_offset": 3174988,
+      "JP_record_hex": "da3000006e001e00a40016000000000080000000",
+      "US_record_hex": "da3000006e001e00a40016000000000080000000",
+      "uv_JP": [
+        110,
+        30,
+        164,
+        22
+      ],
+      "uv_US": [
+        110,
+        30,
+        164,
+        22
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12506,
+      "JP_record_file_offset": 3173088,
+      "JP_record_va": "0x405a60",
+      "US_record_file_offset": 3175008,
+      "JP_record_hex": "da3000006e003c00a40016000000000080000000",
+      "US_record_hex": "da3000006e003c00a40016000000000080000000",
+      "uv_JP": [
+        110,
+        60,
+        164,
+        22
+      ],
+      "uv_US": [
+        110,
+        60,
+        164,
+        22
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12506,
+      "JP_record_file_offset": 3173368,
+      "JP_record_va": "0x405b78",
+      "US_record_file_offset": 3175288,
+      "JP_record_hex": "da3000006e005a00660015000000000080000000",
+      "US_record_hex": "da3000006e005a00800015000000000080000000",
+      "uv_JP": [
+        110,
+        90,
+        102,
+        21
+      ],
+      "uv_US": [
+        110,
+        90,
+        128,
+        21
+      ],
+      "different_i16_fields": [
+        4
+      ]
+    },
+    {
+      "texture_id": 12506,
+      "JP_record_file_offset": 3173388,
+      "JP_record_va": "0x405b8c",
+      "US_record_file_offset": 3175308,
+      "JP_record_hex": "da3000006e007800660015000000000080000000",
+      "US_record_hex": "da3000006e007800660015000000000080000000",
+      "uv_JP": [
+        110,
+        120,
+        102,
+        21
+      ],
+      "uv_US": [
+        110,
+        120,
+        102,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12507,
+      "JP_record_file_offset": 3173108,
+      "JP_record_va": "0x405a74",
+      "US_record_file_offset": 3175028,
+      "JP_record_hex": "db30000000000000660015000000000080000000",
+      "US_record_hex": "db30000000000000660015000000000080000000",
+      "uv_JP": [
+        0,
+        0,
+        102,
+        21
+      ],
+      "uv_US": [
+        0,
+        0,
+        102,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12507,
+      "JP_record_file_offset": 3173128,
+      "JP_record_va": "0x405a88",
+      "US_record_file_offset": 3175048,
+      "JP_record_hex": "db30000000001e00660015000000000080000000",
+      "US_record_hex": "db30000000001e00660015000000000080000000",
+      "uv_JP": [
+        0,
+        30,
+        102,
+        21
+      ],
+      "uv_US": [
+        0,
+        30,
+        102,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12507,
+      "JP_record_file_offset": 3173148,
+      "JP_record_va": "0x405a9c",
+      "US_record_file_offset": 3175068,
+      "JP_record_hex": "db30000000003c00a00015000000000080000000",
+      "US_record_hex": "db30000000003c00a00015000000000080000000",
+      "uv_JP": [
+        0,
+        60,
+        160,
+        21
+      ],
+      "uv_US": [
+        0,
+        60,
+        160,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12507,
+      "JP_record_file_offset": 3173168,
+      "JP_record_va": "0x405ab0",
+      "US_record_file_offset": 3175088,
+      "JP_record_hex": "db30000000005a00660015000000000080000000",
+      "US_record_hex": "db30000000005a00660015000000000080000000",
+      "uv_JP": [
+        0,
+        90,
+        102,
+        21
+      ],
+      "uv_US": [
+        0,
+        90,
+        102,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12507,
+      "JP_record_file_offset": 3173188,
+      "JP_record_va": "0x405ac4",
+      "US_record_file_offset": 3175108,
+      "JP_record_hex": "db30000000007800660015000000000080000000",
+      "US_record_hex": "db30000000007800660015000000000080000000",
+      "uv_JP": [
+        0,
+        120,
+        102,
+        21
+      ],
+      "uv_US": [
+        0,
+        120,
+        102,
+        21
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12507,
+      "JP_record_file_offset": 3173208,
+      "JP_record_va": "0x405ad8",
+      "US_record_file_offset": 3175128,
+      "JP_record_hex": "db3000006e000000a40016000000000080000000",
+      "US_record_hex": "db3000006e000000a40016000000000080000000",
+      "uv_JP": [
+        110,
+        0,
+        164,
+        22
+      ],
+      "uv_US": [
+        110,
+        0,
+        164,
+        22
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12507,
+      "JP_record_file_offset": 3173228,
+      "JP_record_va": "0x405aec",
+      "US_record_file_offset": 3175148,
+      "JP_record_hex": "db3000006e001e00a40016000000000080000000",
+      "US_record_hex": "db3000006e001e00a40016000000000080000000",
+      "uv_JP": [
+        110,
+        30,
+        164,
+        22
+      ],
+      "uv_US": [
+        110,
+        30,
+        164,
+        22
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12507,
+      "JP_record_file_offset": 3173248,
+      "JP_record_va": "0x405b00",
+      "US_record_file_offset": 3175168,
+      "JP_record_hex": "db3000006e003c00a40016000000000080000000",
+      "US_record_hex": "db3000006e003c00a40016000000000080000000",
+      "uv_JP": [
+        110,
+        60,
+        164,
+        22
+      ],
+      "uv_US": [
+        110,
+        60,
+        164,
+        22
+      ],
+      "different_i16_fields": []
+    },
+    {
+      "texture_id": 12507,
+      "JP_record_file_offset": 3173408,
+      "JP_record_va": "0x405ba0",
+      "US_record_file_offset": 3175328,
+      "JP_record_hex": "db3000006e005a00660015000000000080000000",
+      "US_record_hex": "db3000006e005a00800015000000000080000000",
+      "uv_JP": [
+        110,
+        90,
+        102,
+        21
+      ],
+      "uv_US": [
+        110,
+        90,
+        128,
+        21
+      ],
+      "different_i16_fields": [
+        4
+      ]
+    },
+    {
+      "texture_id": 12507,
+      "JP_record_file_offset": 3173428,
+      "JP_record_va": "0x405bb4",
+      "US_record_file_offset": 3175348,
+      "JP_record_hex": "db3000006e007800660015000000000080000000",
+      "US_record_hex": "db3000006e007800660015000000000080000000",
+      "uv_JP": [
+        110,
+        120,
+        102,
+        21
+      ],
+      "uv_US": [
+        110,
+        120,
+        102,
+        21
+      ],
+      "different_i16_fields": []
+    }
+  ],
+  "elf_uv_patches": [
+    {
+      "id": "warm_look_around_width_12506",
+      "file": "SLPS_256.06",
+      "va": "0x405b80",
+      "offset": 3173376,
+      "old_hex": "6600",
+      "new_hex": "8000",
+      "bytes": 2,
+      "meaning": "US Look Around crop width128 replaces JP102; preserve u/v/height/coordinates",
+      "source_record": {
+        "texture_id": 12506,
+        "JP_record_file_offset": 3173368,
+        "JP_record_va": "0x405b78",
+        "US_record_file_offset": 3175288,
+        "JP_record_hex": "da3000006e005a00660015000000000080000000",
+        "US_record_hex": "da3000006e005a00800015000000000080000000",
+        "uv_JP": [
+          110,
+          90,
+          102,
+          21
+        ],
+        "uv_US": [
+          110,
+          90,
+          128,
+          21
+        ],
+        "different_i16_fields": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "warm_look_around_width_12507",
+      "file": "SLPS_256.06",
+      "va": "0x405ba8",
+      "offset": 3173416,
+      "old_hex": "6600",
+      "new_hex": "8000",
+      "bytes": 2,
+      "meaning": "US Look Around crop width128 replaces JP102; preserve u/v/height/coordinates",
+      "source_record": {
+        "texture_id": 12507,
+        "JP_record_file_offset": 3173408,
+        "JP_record_va": "0x405ba0",
+        "US_record_file_offset": 3175328,
+        "JP_record_hex": "db3000006e005a00660015000000000080000000",
+        "US_record_hex": "db3000006e005a00800015000000000080000000",
+        "uv_JP": [
+          110,
+          90,
+          102,
+          21
+        ],
+        "uv_US": [
+          110,
+          90,
+          128,
+          21
+        ],
+        "different_i16_fields": [
+          4
+        ]
+      }
+    }
+  ],
+  "caption_ink_checks": [
+    {
+      "texture_id": 12506,
+      "label": "Warm up",
+      "uv": [
+        0,
+        0,
+        102,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        0,
+        2,
+        86,
+        18
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12506,
+      "label": "Eat",
+      "uv": [
+        0,
+        30,
+        102,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        1,
+        2,
+        30,
+        16
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12506,
+      "label": "Item Menu",
+      "uv": [
+        0,
+        60,
+        160,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        1,
+        2,
+        102,
+        16
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12506,
+      "label": "Save",
+      "uv": [
+        0,
+        90,
+        102,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        0,
+        1,
+        44,
+        16
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12506,
+      "label": "Close",
+      "uv": [
+        0,
+        120,
+        102,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        0,
+        1,
+        50,
+        16
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12506,
+      "label": "Look Around",
+      "uv": [
+        110,
+        90,
+        128,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        2,
+        2,
+        121,
+        16
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12506,
+      "label": "Navigation",
+      "uv": [
+        110,
+        120,
+        102,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        2,
+        2,
+        98,
+        18
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12507,
+      "label": "Warm up",
+      "uv": [
+        0,
+        0,
+        102,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        0,
+        2,
+        87,
+        18
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12507,
+      "label": "Eat",
+      "uv": [
+        0,
+        30,
+        102,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        1,
+        2,
+        31,
+        16
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12507,
+      "label": "Item Menu",
+      "uv": [
+        0,
+        60,
+        160,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        1,
+        2,
+        102,
+        16
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12507,
+      "label": "Save",
+      "uv": [
+        0,
+        90,
+        102,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        0,
+        0,
+        44,
+        16
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12507,
+      "label": "Close",
+      "uv": [
+        0,
+        120,
+        102,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        0,
+        1,
+        50,
+        16
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12507,
+      "label": "Look Around",
+      "uv": [
+        110,
+        90,
+        128,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        2,
+        1,
+        121,
+        16
+      ],
+      "all_ink_within_selected_crop": true
+    },
+    {
+      "texture_id": 12507,
+      "label": "Navigation",
+      "uv": [
+        110,
+        120,
+        102,
+        21
+      ],
+      "ink_bbox_inclusive": [
+        2,
+        2,
+        99,
+        18
+      ],
+      "all_ink_within_selected_crop": true
+    }
+  ],
+  "outside_payloads_unchanged": true,
+  "FAT_and_all_member_offsets_sizes_unchanged": true,
+  "all_JP_TIM2_headers_preserved": true,
+  "states": "12506white normal +12507orange selected verified visually; runtime dimming/tint may apply additionally, no third caption texture found",
+  "not_transferred": [
+    "29210 has US X-confirm/Triangle-cancel differing from JP Circle-confirm/X-cancel; no control-glyph substitution authorized.",
+    "29203/29207/29208 item-name textures contain partial/unreliableUSlocalization; not part of screenshot fix.",
+    "12509Fire/Fuel/Ingredients is a separate atlas and not included in these menu-caption replacements."
+  ],
+  "runtime_verified": false,
+  "ISO_written": false,
+  "common_scripts_changed": false
+}

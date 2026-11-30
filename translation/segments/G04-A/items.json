@@ -1,0 +1,2727 @@
+{
+  "segment": "G04-A",
+  "parent": "G04",
+  "items": [
+    {
+      "key": "ITEM_0002",
+      "item_id": 2,
+      "jp_record": {
+        "index": 0,
+        "item_id": 2,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2946728,
+        "name": {
+          "offset": 3547080,
+          "text": "バンソウコウ",
+          "raw_hex": "836f8393835c834583528345",
+          "pointer_offset": 2946744
+        },
+        "description": {
+          "offset": 3547104,
+          "text": "かすり傷の手当てができる\n扱いやすいバンソウコウ",
+          "raw_hex": "82a982b782e88f9d82cc8ee8939682c482aa82c582ab82e90a88b582a282e282b782a2836f8393835c834583528345",
+          "pointer_offset": 2946748
+        },
+        "model": {
+          "offset": 3547152,
+          "text": "ITEM_0002_BANSOUKOU.imd",
+          "raw_hex": "4954454d5f303030325f42414e534f554b4f552e696d64",
+          "pointer_offset": 2946772
+        }
+      },
+      "source_en_record": {
+        "index": 0,
+        "item_id": 2,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2948648,
+        "name": {
+          "offset": 3551640,
+          "text": "Adhesive Strip",
+          "raw_hex": "4164686573697665205374726970",
+          "pointer_offset": 2948664
+        },
+        "description": {
+          "offset": 3551664,
+          "text": "A small, easy-to-use bandage strip.\nRestores minimal BT.",
+          "raw_hex": "4120736d616c6c2c20656173792d746f2d7573652062616e646167652073747269702e0a526573746f726573206d696e696d616c2042542e",
+          "pointer_offset": 2948668
+        },
+        "model": {
+          "offset": 3551728,
+          "text": "ITEM_0002_BANSOUKOU.imd",
+          "raw_hex": "4954454d5f303030325f42414e534f554b4f552e696d64",
+          "pointer_offset": 2948692
+        }
+      },
+      "jp_record_hex": "0000c842000000000200000000000000480f4600600f46000000803f000001000100000000002e7202000000900f4600040000003333333f3333333fffffffff00000000f0c33c0000000000",
+      "us_record_hex": "0000c84200000000020000000000000018214600302146000000803f000001000100000000002e720200000070214600040000003333333f3333333fffffffff0000000070cb3c0000000000",
+      "target_en": {
+        "name": "Adhesive Strip",
+        "description": "An easy-to-use adhesive bandage for treating scrapes."
+      },
+      "reason": {
+        "name": "JP treats scrapes; US adds small size and minimal BT restoration, which JP does not state.",
+        "description": "JP treats scrapes; US adds small size and minimal BT restoration, which JP does not state."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0003",
+      "item_id": 3,
+      "jp_record": {
+        "index": 1,
+        "item_id": 3,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2946804,
+        "name": {
+          "offset": 3547176,
+          "text": "包帯",
+          "raw_hex": "95ef91d1",
+          "pointer_offset": 2946820
+        },
+        "description": {
+          "offset": 3547184,
+          "text": "ＴＰを半分回復させる\n清潔で伸縮自在な包帯",
+          "raw_hex": "8273826f82f094bc95aa89f1959c82b382b982e90a90b48c8982c5904c8f6b8ea98ddd82c895ef91d1",
+          "pointer_offset": 2946824
+        },
+        "model": {
+          "offset": 3547232,
+          "text": "ITEM_0003_HOUTAI.imd",
+          "raw_hex": "4954454d5f303030335f484f555441492e696d64",
+          "pointer_offset": 2946848
+        }
+      },
+      "source_en_record": {
+        "index": 1,
+        "item_id": 3,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2948724,
+        "name": {
+          "offset": 3551752,
+          "text": "Bandage",
+          "raw_hex": "42616e64616765",
+          "pointer_offset": 2948740
+        },
+        "description": {
+          "offset": 3551760,
+          "text": "A clean cloth wrap that fits anywhere.\nRestores BT by 50%.",
+          "raw_hex": "4120636c65616e20636c6f746820777261702074686174206669747320616e7977686572652e0a526573746f726573204254206279203530252e",
+          "pointer_offset": 2948744
+        },
+        "model": {
+          "offset": 3551824,
+          "text": "ITEM_0003_HOUTAI.imd",
+          "raw_hex": "4954454d5f303030335f484f555441492e696d64",
+          "pointer_offset": 2948768
+        }
+      },
+      "jp_record_hex": "b90bb90b0100ffff0300000000000000a80f4600b00f46000000803f000001000100000001002e7203000000e00f4600030000003333333f3333333fffffffff0000000020c43c0000000000",
+      "us_record_hex": "b90bb90b0100ffff030000000000000088214600902146000000803f000001000100000001002e7203000000d0214600030000003333333f3333333fffffffff00000000a0cb3c0000000000",
+      "target_en": {
+        "name": "Bandage",
+        "description": "A clean, stretchy bandage that restores half your BT."
+      },
+      "reason": {
+        "name": "Restore stretchy/elastic property and half-BT recovery; US fits-anywhere paraphrase loses elasticity.",
+        "description": "Restore stretchy/elastic property and half-BT recovery; US fits-anywhere paraphrase loses elasticity."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0177",
+      "item_id": 177,
+      "jp_record": {
+        "index": 15,
+        "item_id": 177,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2947868,
+        "name": {
+          "offset": 3548608,
+          "text": "ラーメン",
+          "raw_hex": "8389815b83818393",
+          "pointer_offset": 2947884
+        },
+        "description": {
+          "offset": 3548624,
+          "text": "しばらくの間ＴＰの減少を防ぐ\n調理が必要な背油こってりラーメン",
+          "raw_hex": "82b582ce82e782ad82cc8ad48273826f82cc8cb88fad82f0966882ae0a92b2979d82aa954b977682c8947796fb82b182c182c482e88389815b83818393",
+          "pointer_offset": 2947888
+        },
+        "model": {
+          "offset": 3548688,
+          "text": "item_0177_RAMEN.imd",
+          "raw_hex": "6974656d5f303137375f52414d454e2e696d64",
+          "pointer_offset": 2947912
+        }
+      },
+      "source_en_record": {
+        "index": 15,
+        "item_id": 177,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2949788,
+        "name": {
+          "offset": 3553344,
+          "text": "Noodle Soup",
+          "raw_hex": "4e6f6f646c6520536f7570",
+          "pointer_offset": 2949804
+        },
+        "description": {
+          "offset": 3553360,
+          "text": "A rather greasy noodle soup. \nStops BT from lowering. Requires cooking.",
+          "raw_hex": "412072617468657220677265617379206e6f6f646c6520736f75702e200a53746f70732042542066726f6d206c6f776572696e672e20526571756972657320636f6f6b696e672e",
+          "pointer_offset": 2949808
+        },
+        "model": {
+          "offset": 3553440,
+          "text": "item_0177_RAMEN.imd",
+          "raw_hex": "6974656d5f303137375f52414d454e2e696d64",
+          "pointer_offset": 2949832
+        }
+      },
+      "jp_record_hex": "c70bc70b0100ffffb10000000000000040154600501546000000803f0000010001000000000018720000000090154600030000000000803f0000803fffffffff00000000c0c63c0000000000",
+      "us_record_hex": "c70bc70b0100ffffb100000000000000c0274600d02746000000803f0000010001000000000018720000000020284600030000000000803f0000803fffffffff0000000040ce3c0000000000",
+      "target_en": {
+        "name": "Ramen",
+        "description": "Rich, greasy ramen made with back fat. Requires cooking and prevents BT from dropping for a while."
+      },
+      "reason": {
+        "name": "Restore ramen/back fat and finite while-duration; no pork species is added beyond JP back fat.",
+        "description": "Restore ramen/back fat and finite while-duration; no pork species is added beyond JP back fat."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0191",
+      "item_id": 191,
+      "jp_record": {
+        "index": 21,
+        "item_id": 191,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2948324,
+        "name": {
+          "offset": 3549272,
+          "text": "カップ麺",
+          "raw_hex": "834a8362837696cb",
+          "pointer_offset": 2948340
+        },
+        "description": {
+          "offset": 3549296,
+          "text": "しばらくの間ＴＰが回復し続ける\n調理が必要な味噌ラーメン",
+          "raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa89f1959c82b591b182af82e90a92b2979d82aa954b977682c896a191588389815b83818393",
+          "pointer_offset": 2948344
+        },
+        "model": {
+          "offset": 3549360,
+          "text": "item_0191_CUP_MEN.imd",
+          "raw_hex": "6974656d5f303139315f4355505f4d454e2e696d64",
+          "pointer_offset": 2948368
+        }
+      },
+      "source_en_record": {
+        "index": 21,
+        "item_id": 191,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2950244,
+        "name": {
+          "offset": 3554112,
+          "text": "Instant Noodles",
+          "raw_hex": "496e7374616e74204e6f6f646c6573",
+          "pointer_offset": 2950260
+        },
+        "description": {
+          "offset": 3554128,
+          "text": "A small cup of instant noodles.\nRecovers BT over time. Requires cooking.",
+          "raw_hex": "4120736d616c6c20637570206f6620696e7374616e74206e6f6f646c65732e0a5265636f76657273204254206f7665722074696d652e20526571756972657320636f6f6b696e672e",
+          "pointer_offset": 2950264
+        },
+        "model": {
+          "offset": 3554208,
+          "text": "item_0191_CUP_MEN.imd",
+          "raw_hex": "6974656d5f303139315f4355505f4d454e2e696d64",
+          "pointer_offset": 2950288
+        }
+      },
+      "jp_record_hex": "cd0bcd0b0100ffffbf00000000000000d8174600f01746000000803f000001000100000000001c720000000030184600030000000000803f0000803fffffffff00000000e0c73c0000000000",
+      "us_record_hex": "cd0bcd0b0100ffffbf00000000000000c02a4600d02a46000000803f000001000100000000001c7200000000202b4600030000000000803f0000803fffffffff0000000060cf3c0000000000",
+      "target_en": {
+        "name": "Cup Noodles",
+        "description": "Miso ramen that requires cooking and continuously restores BT for a while."
+      },
+      "reason": {
+        "name": "Restore cup in name, miso ramen and continuous finite-duration BT recovery; US small cup not stated.",
+        "description": "Restore cup in name, miso ramen and continuous finite-duration BT recovery; US small cup not stated."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0185",
+      "item_id": 185,
+      "jp_record": {
+        "index": 22,
+        "item_id": 185,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2948400,
+        "name": {
+          "offset": 3549384,
+          "text": "練りわさび",
+          "raw_hex": "97fb82e882ed82b382d1",
+          "pointer_offset": 2948416
+        },
+        "description": {
+          "offset": 3549408,
+          "text": "調理した食べ物のトッピングとして使う\n突き刺す刺激が本格派なわさび",
+          "raw_hex": "92b2979d82b582bd904882d795a882cc8367836283738393834f82c682b582c48e6782a40a93cb82ab8e6882b78e688c8382aa967b8a69946882c882ed82b382d1",
+          "pointer_offset": 2948420
+        },
+        "model": {
+          "offset": 3549488,
+          "text": "item_0185_NERIWASABI_TUBE.imd",
+          "raw_hex": "6974656d5f303138355f4e4552495741534142495f545542452e696d64",
+          "pointer_offset": 2948444
+        }
+      },
+      "source_en_record": {
+        "index": 22,
+        "item_id": 185,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2950320,
+        "name": {
+          "offset": 3554232,
+          "text": "Wasabi",
+          "raw_hex": "576173616269",
+          "pointer_offset": 2950336
+        },
+        "description": {
+          "offset": 3554240,
+          "text": "Traditional Japanese condiment that can\nbe used as a topping for cooked food.",
+          "raw_hex": "547261646974696f6e616c204a6170616e65736520636f6e64696d656e7420746861742063616e0a62652075736564206173206120746f7070696e6720666f7220636f6f6b656420666f6f642e",
+          "pointer_offset": 2950340
+        },
+        "model": {
+          "offset": 3554320,
+          "text": "item_0185_NERIWASABI_TUBE.imd",
+          "raw_hex": "6974656d5f303138355f4e4552495741534142495f545542452e696d64",
+          "pointer_offset": 2950364
+        }
+      },
+      "jp_record_hex": "ce0bce0b0100ffffb90000000000000048184600601846000000803f000001000000000000001a7201000000b0184600000000000000803f0000803fffffffff0000000010c83c0000000000",
+      "us_record_hex": "ce0bce0b0100ffffb900000000000000382b4600402b46000000803f000001000000000000001a7201000000902b4600000000000000803f0000803fffffffff0000000090cf3c0000000000",
+      "target_en": {
+        "name": "Wasabi Paste",
+        "description": "Wasabi paste with a sharp, authentic kick, used as a topping for cooked food."
+      },
+      "reason": {
+        "name": "Restore paste and sharp authentic pungency; do not add US traditional Japanese provenance.",
+        "description": "Restore paste and sharp authentic pungency; do not add US traditional Japanese provenance."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0251",
+      "item_id": 251,
+      "jp_record": {
+        "index": 24,
+        "item_id": 251,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2948552,
+        "name": {
+          "offset": 3549648,
+          "text": "保温ＢＯＸ（満）",
+          "raw_hex": "95db89b78261826e82778169969e816a",
+          "pointer_offset": 2948568
+        },
+        "description": {
+          "offset": 3549680,
+          "text": "「[V0][V1]」が\n入った保温ＢＯＸ",
+          "raw_hex": "81755b56305d5b56315d817682aa0a93fc82c182bd95db89b78261826e8277",
+          "pointer_offset": 2948572
+        },
+        "model": {
+          "offset": 3549712,
+          "text": "item_0251_MAHOBIN_FULL.imd",
+          "raw_hex": "6974656d5f303235315f4d41484f42494e5f46554c4c2e696d64",
+          "pointer_offset": 2948596
+        }
+      },
+      "source_en_record": {
+        "index": 24,
+        "item_id": 251,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2950472,
+        "name": {
+          "offset": 3554352,
+          "text": "Thermal Box",
+          "raw_hex": "546865726d616c20426f78",
+          "pointer_offset": 2950488
+        },
+        "description": {
+          "offset": 3554464,
+          "text": "A thermal box that contains\n\"[V0] [V1].\"",
+          "raw_hex": "4120746865726d616c20626f78207468617420636f6e7461696e730a225b56305d205b56315d2e22",
+          "pointer_offset": 2950492
+        },
+        "model": {
+          "offset": 3554512,
+          "text": "item_0251_MAHOBIN_FULL.imd",
+          "raw_hex": "6974656d5f303235315f4d41484f42494e5f46554c4c2e696d64",
+          "pointer_offset": 2950516
+        }
+      },
+      "jp_record_hex": "d00bd00b0100fffffb00000000000000501946007019460000004040010001000000000000001b720400000090194600030000000000803f0000803fffffffff0000000070c83c0000000000",
+      "us_record_hex": "d00bd00b0100fffffb00000000000000b02b4600202c460000004040010001000000000000001b7204000000502c4600030000000000803f0000803fffffffff00000000f0cf3c0000000000",
+      "target_en": {
+        "name": "Thermal Box (Full)",
+        "description": "A thermal box containing \"[V0][V1]\"."
+      },
+      "reason": {
+        "name": "Restore full marker; V0/V1 exact order and adjacency retained, no invented fixed contents.",
+        "description": "Restore full marker; V0/V1 exact order and adjacency retained, no invented fixed contents."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0020",
+      "item_id": 20,
+      "jp_record": {
+        "index": 25,
+        "item_id": 20,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2948628,
+        "name": {
+          "offset": 3549744,
+          "text": "ゴミ袋の足カバー（A）",
+          "raw_hex": "8353837e91dc82cc91ab834a836f815b816941816a",
+          "pointer_offset": 2948644
+        },
+        "description": {
+          "offset": 3549768,
+          "text": "",
+          "raw_hex": "",
+          "pointer_offset": 2948648
+        },
+        "model": {
+          "offset": 3549776,
+          "text": "ITEM_0020_GOMIBUKURO_BOOTS_A.imd",
+          "raw_hex": "4954454d5f303032305f474f4d4942554b55524f5f424f4f54535f412e696d64",
+          "pointer_offset": 2948672
+        }
+      },
+      "source_en_record": {
+        "index": 25,
+        "item_id": 20,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2950548,
+        "name": {
+          "offset": 3554544,
+          "text": "Foot Protectors",
+          "raw_hex": "466f6f742050726f746563746f7273",
+          "pointer_offset": 2950564
+        },
+        "description": {
+          "offset": 3554560,
+          "text": "",
+          "raw_hex": "",
+          "pointer_offset": 2950568
+        },
+        "model": {
+          "offset": 3554576,
+          "text": "ITEM_0020_GOMIBUKURO_BOOTS_A.imd",
+          "raw_hex": "4954454d5f303032305f474f4d4942554b55524f5f424f4f54535f412e696d64",
+          "pointer_offset": 2950592
+        }
+      },
+      "jp_record_hex": "d10bd10b0100ffff1400000001000000b0194600c81946000000803f000001000000000000003c3102000000d0194600030000000000803f0000803fffffffff00000000a0c83c0000000000",
+      "us_record_hex": "d10bd10b0100ffff1400000001000000702c4600802c46000000803f000001000000000000003c3102000000902c4600030000000000803f0000803fffffffff0000000020d03c0000000000",
+      "target_en": {
+        "name": "Trash Bag Foot Covers (A)",
+        "description": ""
+      },
+      "reason": {
+        "name": "Preserve garbage-bag material and A variant. Original description is exactly empty in both editions; invent nothing.",
+        "description": "Preserve garbage-bag material and A variant. Original description is exactly empty in both editions; invent nothing."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "source_empty_description_intentionally_preserved": true
+    },
+    {
+      "key": "ITEM_0500",
+      "item_id": 500,
+      "jp_record": {
+        "index": 26,
+        "item_id": 500,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2948704,
+        "name": {
+          "offset": 3549824,
+          "text": "タクシー運転手帽",
+          "raw_hex": "835e834e8356815b895e935d8ee89658",
+          "pointer_offset": 2948720
+        },
+        "description": {
+          "offset": 3549856,
+          "text": "タクシーの運転手が身につける\n清潔なイメージの帽子",
+          "raw_hex": "835e834e8356815b82cc895e935d8ee882aa906782c982c282af82e90a90b48c8982c883438381815b835782cc96588e71",
+          "pointer_offset": 2948724
+        },
+        "model": {
+          "offset": 3549920,
+          "text": "item_0500_cap_a_pl01_map.imd",
+          "raw_hex": "6974656d5f303530305f6361705f615f706c30315f6d61702e696d64",
+          "pointer_offset": 2948748
+        }
+      },
+      "source_en_record": {
+        "index": 26,
+        "item_id": 500,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2950624,
+        "name": {
+          "offset": 3554624,
+          "text": "Taxi Driver Cap",
+          "raw_hex": "546178692044726976657220436170",
+          "pointer_offset": 2950640
+        },
+        "description": {
+          "offset": 3554640,
+          "text": "A taxi driver's hat.",
+          "raw_hex": "412074617869206472697665722773206861742e",
+          "pointer_offset": 2950644
+        },
+        "model": {
+          "offset": 3554672,
+          "text": "item_0500_cap_a_pl01_map.imd",
+          "raw_hex": "6974656d5f303530305f6361705f615f706c30315f6d61702e696d64",
+          "pointer_offset": 2950668
+        }
+      },
+      "jp_record_hex": "d20bd20b0100fffff401000001000000001a4600201a46000000803f00000100010000000100257200000000601a4600030000000000803f0000803fffffffff00000000e0c83c0000000000",
+      "us_record_hex": "d20bd20b0100fffff401000001000000c02c4600d02c46000000803f00000100010000000100257200000000f02c4600030000000000803f0000803fffffffff0000000060d03c0000000000",
+      "target_en": {
+        "name": "Taxi Driver Cap",
+        "description": "A hat worn by taxi drivers that gives a clean, neat impression."
+      },
+      "reason": {
+        "name": "Restore clean/neat impression, not a claim of actual hygiene.",
+        "description": "Restore clean/neat impression, not a claim of actual hygiene."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0567",
+      "item_id": 567,
+      "jp_record": {
+        "index": 42,
+        "item_id": 567,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2949920,
+        "name": {
+          "offset": 3551296,
+          "text": "パーカー",
+          "raw_hex": "8370815b834a815b",
+          "pointer_offset": 2949936
+        },
+        "description": {
+          "offset": 3551312,
+          "text": "風通しを遮断する薄い生地の上着",
+          "raw_hex": "959792ca82b582f08ed5926682b782e9949682a290b6926e82cc8fe39285",
+          "pointer_offset": 2949940
+        },
+        "model": {
+          "offset": 3551376,
+          "text": "item_0567_coat_v_tutorial_pl01_map.imd",
+          "raw_hex": "6974656d5f303536375f636f61745f765f7475746f7269616c5f706c30315f6d61702e696d64",
+          "pointer_offset": 2949964
+        }
+      },
+      "source_en_record": {
+        "index": 42,
+        "item_id": 567,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2951840,
+        "name": {
+          "offset": 3556144,
+          "text": "Parka",
+          "raw_hex": "5061726b61",
+          "pointer_offset": 2951856
+        },
+        "description": {
+          "offset": 3556160,
+          "text": "A fabric-lined jacket that provides\na decent barrier to the wind.",
+          "raw_hex": "41206661627269632d6c696e6564206a61636b657420746861742070726f76696465730a6120646563656e74206261727269657220746f207468652077696e642e",
+          "pointer_offset": 2951860
+        },
+        "model": {
+          "offset": 3556272,
+          "text": "item_0567_coat_v_tutorial_pl01_map.imd",
+          "raw_hex": "6974656d5f303536375f636f61745f765f7475746f7269616c5f706c30315f6d61702e696d64",
+          "pointer_offset": 2951884
+        }
+      },
+      "jp_record_hex": "e20be20b0100ffff3702000001000000c01f4600d01f46000000803f010001000100000001003a310000000010204600010000000000803f0000803fffffffff00000000e0cc3c0000000000",
+      "us_record_hex": "e20be20b0100ffff3702000001000000b0324600c03246000000803f010001000100000001003a310000000030334600010000000000803f0000803fffffffff0000000060d43c0000000000",
+      "target_en": {
+        "name": "Hooded Jacket",
+        "description": "A jacket made of thin fabric that blocks the wind."
+      },
+      "reason": {
+        "name": "JPパーカー is hooded outerwear; not necessarily a thick parka. Thin fabric and wind exclusion retained.",
+        "description": "JPパーカー is hooded outerwear; not necessarily a thick parka. Thin fabric and wind exclusion retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0509",
+      "item_id": 509,
+      "jp_record": {
+        "index": 44,
+        "item_id": 509,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2950072,
+        "name": {
+          "offset": 3551520,
+          "text": "運転手ジャケット",
+          "raw_hex": "895e935d8ee883578383835083628367",
+          "pointer_offset": 2950088
+        },
+        "description": {
+          "offset": 3551552,
+          "text": "タクシーの運転手が身につける\n清潔なイメージの上着",
+          "raw_hex": "835e834e8356815b82cc895e935d8ee882aa906782c982c282af82e90a90b48c8982c883438381815b835782cc8fe39285",
+          "pointer_offset": 2950092
+        },
+        "model": {
+          "offset": 3551616,
+          "text": "item_0509_coat_e_pl01_map.imd",
+          "raw_hex": "6974656d5f303530395f636f61745f655f706c30315f6d61702e696d64",
+          "pointer_offset": 2950116
+        }
+      },
+      "source_en_record": {
+        "index": 44,
+        "item_id": 509,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2951992,
+        "name": {
+          "offset": 3556448,
+          "text": "Taxi Driver Coat",
+          "raw_hex": "546178692044726976657220436f6174",
+          "pointer_offset": 2952008
+        },
+        "description": {
+          "offset": 3556480,
+          "text": "A taxi driver's coat.",
+          "raw_hex": "41207461786920647269766572277320636f61742e",
+          "pointer_offset": 2952012
+        },
+        "model": {
+          "offset": 3556512,
+          "text": "item_0509_coat_e_pl01_map.imd",
+          "raw_hex": "6974656d5f303530395f636f61745f655f706c30315f6d61702e696d64",
+          "pointer_offset": 2952036
+        }
+      },
+      "jp_record_hex": "e40be40b0100fffffd01000001000000a0204600c02046000000803f010001000100000001002a720400000000214600010000000000803f0000803fffffffff0000000060cd3c0000000000",
+      "us_record_hex": "e40be40b0100fffffd01000001000000e0334600003446000000803f010001000100000001002a720400000020344600010000000000803f0000803fffffffff00000000e0d43c0000000000",
+      "target_en": {
+        "name": "Taxi Driver Coat",
+        "description": "A jacket worn by taxi drivers that gives a clean, neat impression."
+      },
+      "reason": {
+        "name": "Restore clean/neat impression and taxi-driver use.",
+        "description": "Restore clean/neat impression and taxi-driver use."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0544",
+      "item_id": 544,
+      "jp_record": {
+        "index": 45,
+        "item_id": 544,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2950148,
+        "name": {
+          "offset": 3551648,
+          "text": "白衣",
+          "raw_hex": "949288df",
+          "pointer_offset": 2950164
+        },
+        "description": {
+          "offset": 3551664,
+          "text": "医者が身につける\n清潔感あふれる薄い生地の上着",
+          "raw_hex": "88e38ed282aa906782c982c282af82e90a90b48c898ab482a082d382ea82e9949682a290b6926e82cc8fe39285",
+          "pointer_offset": 2950168
+        },
+        "model": {
+          "offset": 3551712,
+          "text": "item_0544_coat_f_pl01_map.imd",
+          "raw_hex": "6974656d5f303534345f636f61745f665f706c30315f6d61702e696d64",
+          "pointer_offset": 2950192
+        }
+      },
+      "source_en_record": {
+        "index": 45,
+        "item_id": 544,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2952068,
+        "name": {
+          "offset": 3556544,
+          "text": "White Gown ",
+          "raw_hex": "576869746520476f776e20",
+          "pointer_offset": 2952084
+        },
+        "description": {
+          "offset": 3556560,
+          "text": "A clean, white gown with thin fabric\nthat you would see a doctor wearing.",
+          "raw_hex": "4120636c65616e2c20776869746520676f776e2077697468207468696e206661627269630a7468617420796f7520776f756c6420736565206120646f63746f722077656172696e672e",
+          "pointer_offset": 2952088
+        },
+        "model": {
+          "offset": 3556640,
+          "text": "item_0544_coat_f_pl01_map.imd",
+          "raw_hex": "6974656d5f303534345f636f61745f665f706c30315f6d61702e696d64",
+          "pointer_offset": 2952112
+        }
+      },
+      "jp_record_hex": "e50be50b0100ffff200200000100000020214600302146000000803f0000010001000000010021720200000060214600010000000000803f0000803fffffffff00000000a0cd3c0000000000",
+      "us_record_hex": "e50be50b0100ffff200200000100000040344600503446000000803f00000100010000000100217202000000a0344600010000000000803f0000803fffffffff0000000020d53c0000000000",
+      "target_en": {
+        "name": "Lab Coat",
+        "description": "A thin-fabric jacket worn by doctors that gives a very clean impression."
+      },
+      "reason": {
+        "name": "White coat is medical upper garment, not US gown; preserve thin fabric/doctor/clean impression.",
+        "description": "White coat is medical upper garment, not US gown; preserve thin fabric/doctor/clean impression."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0548",
+      "item_id": 548,
+      "jp_record": {
+        "index": 49,
+        "item_id": 548,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2950452,
+        "name": {
+          "offset": 3552032,
+          "text": "皮製ジャンパー",
+          "raw_hex": "94e790bb8357838383938370815b",
+          "pointer_offset": 2950468
+        },
+        "description": {
+          "offset": 3552048,
+          "text": "多少の雨なら染み込まない\n特殊コーティングされた皮製の上着",
+          "raw_hex": "91bd8fad82cc894a82c882e790f582dd8d9e82dc82c882a20a93c18eea8352815b836583428393834f82b382ea82bd94e790bb82cc8fe39285",
+          "pointer_offset": 2950472
+        },
+        "model": {
+          "offset": 3552112,
+          "text": "item_0548_coat_j_pl01_map.imd",
+          "raw_hex": "6974656d5f303534385f636f61745f6a5f706c30315f6d61702e696d64",
+          "pointer_offset": 2950496
+        }
+      },
+      "source_en_record": {
+        "index": 49,
+        "item_id": 548,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2952372,
+        "name": {
+          "offset": 3557008,
+          "text": "Leather Coat",
+          "raw_hex": "4c65617468657220436f6174",
+          "pointer_offset": 2952388
+        },
+        "description": {
+          "offset": 3557024,
+          "text": "A leather jacket with special\nwaterproof coating.",
+          "raw_hex": "41206c656174686572206a61636b65742077697468207370656369616c0a776174657270726f6f6620636f6174696e672e",
+          "pointer_offset": 2952392
+        },
+        "model": {
+          "offset": 3557088,
+          "text": "item_0548_coat_j_pl01_map.imd",
+          "raw_hex": "6974656d5f303534385f636f61745f6a5f706c30315f6d61702e696d64",
+          "pointer_offset": 2952416
+        }
+      },
+      "jp_record_hex": "e90be90b0100ffff2402000001000000a0224600b02246000000803f01000100010000000100217206000000f0224600010000000000803f0000803fffffffff00000000a0ce3c0000000000",
+      "us_record_hex": "e90be90b0100ffff240200000100000010364600203646000000803f0100010001000000010021720600000060364600010000000000803f0000803fffffffff0000000020d63c0000000000",
+      "target_en": {
+        "name": "Leather Jacket",
+        "description": "A leather jacket with a special coating that keeps light rain from soaking in."
+      },
+      "reason": {
+        "name": "Restore conditional light-rain resistance; US blanket waterproof is stronger than JP.",
+        "description": "Restore conditional light-rain resistance; US blanket waterproof is stronger than JP."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0562",
+      "item_id": 562,
+      "jp_record": {
+        "index": 51,
+        "item_id": 562,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2950604,
+        "name": {
+          "offset": 3552256,
+          "text": "ブランドスーツ",
+          "raw_hex": "83758389839383688358815b8363",
+          "pointer_offset": 2950620
+        },
+        "description": {
+          "offset": 3552272,
+          "text": "職人のこだわりが存分に発揮された\nあたたかく動きやすい特注の上着",
+          "raw_hex": "9045906c82cc82b182be82ed82e882aa91b695aa82c994ad8af682b382ea82bd0a82a082bd82bd82a982ad93ae82ab82e282b782a293c1928d82cc8fe39285",
+          "pointer_offset": 2950624
+        },
+        "model": {
+          "offset": 3552336,
+          "text": "item_0562_coat_u_pl01_map.imd",
+          "raw_hex": "6974656d5f303536325f636f61745f755f706c30315f6d61702e696d64",
+          "pointer_offset": 2950648
+        }
+      },
+      "source_en_record": {
+        "index": 51,
+        "item_id": 562,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2952524,
+        "name": {
+          "offset": 3557248,
+          "text": "Designer Jacket",
+          "raw_hex": "44657369676e6572204a61636b6574",
+          "pointer_offset": 2952540
+        },
+        "description": {
+          "offset": 3557264,
+          "text": "A warm, custom-made jacket that \nshows excellent craftsmanship.",
+          "raw_hex": "41207761726d2c20637573746f6d2d6d616465206a61636b65742074686174200a73686f777320657863656c6c656e74206372616674736d616e736869702e",
+          "pointer_offset": 2952544
+        },
+        "model": {
+          "offset": 3557328,
+          "text": "item_0562_coat_u_pl01_map.imd",
+          "raw_hex": "6974656d5f303536325f636f61745f755f706c30315f6d61702e696d64",
+          "pointer_offset": 2952568
+        }
+      },
+      "jp_record_hex": "eb0beb0b0100ffff320200000100000080234600902346000000803f000001000100000001003a3100000000d0234600010000000000803f0000803fffffffff0000000020cf3c0000000000",
+      "us_record_hex": "eb0beb0b0100ffff320200000100000000374600103746000000803f000001000100000001003a310000000050374600010000000000803f0000803fffffffff00000000a0d63c0000000000",
+      "target_en": {
+        "name": "Designer Suit Jacket",
+        "description": "A warm, custom-made jacket that is easy to move in and showcases meticulous craftsmanship."
+      },
+      "reason": {
+        "name": "Restore suit/brand role, ease of movement, warmth, custom manufacture and craftsmanship.",
+        "description": "Restore suit/brand role, ease of movement, warmth, custom manufacture and craftsmanship."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0601",
+      "item_id": 601,
+      "jp_record": {
+        "index": 53,
+        "item_id": 601,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2950756,
+        "name": {
+          "offset": 3552464,
+          "text": "白いジャケット",
+          "raw_hex": "949282a283578383835083628367",
+          "pointer_offset": 2950772
+        },
+        "description": {
+          "offset": 3552480,
+          "text": "清楚なイメージを演出する\n軽い着こなしの女性用の上着",
+          "raw_hex": "90b4915e82c883438381815b835782f089898f6f82b782e90a8c7982a2928582b182c882b582cc8f9790ab977082cc8fe39285",
+          "pointer_offset": 2950776
+        },
+        "model": {
+          "offset": 3552544,
+          "text": "item_0601_coat_m_pl02_map.imd",
+          "raw_hex": "6974656d5f303630315f636f61745f6d5f706c30325f6d61702e696d64",
+          "pointer_offset": 2950800
+        }
+      },
+      "source_en_record": {
+        "index": 53,
+        "item_id": 601,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2952676,
+        "name": {
+          "offset": 3557472,
+          "text": "White Overcoat ",
+          "raw_hex": "5768697465204f766572636f617420",
+          "pointer_offset": 2952692
+        },
+        "description": {
+          "offset": 3557488,
+          "text": "Casual women's jacket used for\nprojecting a nice, clean image. ",
+          "raw_hex": "43617375616c20776f6d656e2773206a61636b6574207573656420666f720a70726f6a656374696e672061206e6963652c20636c65616e20696d6167652e20",
+          "pointer_offset": 2952696
+        },
+        "model": {
+          "offset": 3557552,
+          "text": "item_0601_coat_m_pl02_map.imd",
+          "raw_hex": "6974656d5f303630315f636f61745f6d5f706c30325f6d61702e696d64",
+          "pointer_offset": 2952720
+        }
+      },
+      "jp_record_hex": "ed0bed0b0100ffff590200000100000050244600602446000000803f010001000100000001001e7201000000a024460001000000cdcc8c3fcdcc8c3fffffffff00000000a0cf3c0000000000",
+      "us_record_hex": "ed0bed0b0100ffff5902000001000000e0374600f03746000000803f010001000100000001001e72010000003038460001000000cdcc8c3fcdcc8c3fffffffff0000000020d73c0000000000",
+      "target_en": {
+        "name": "White Jacket",
+        "description": "A light, casually worn women's jacket that gives a neat, clean impression."
+      },
+      "reason": {
+        "name": "Restore white jacket and women; casually/lightly worn rather than claiming overcoat.",
+        "description": "Restore white jacket and women; casually/lightly worn rather than claiming overcoat."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0602",
+      "item_id": 602,
+      "jp_record": {
+        "index": 54,
+        "item_id": 602,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2950832,
+        "name": {
+          "offset": 3552576,
+          "text": "ピーコート",
+          "raw_hex": "8373815b8352815b8367",
+          "pointer_offset": 2950848
+        },
+        "description": {
+          "offset": 3552592,
+          "text": "厳選された薄く上品な素材で作られた\n気品を漂わせる女性用の上着",
+          "raw_hex": "8cb5914982b382ea82bd949682ad8fe3956982c891668dde82c58dec82e782ea82bd0a8b43956982f0955982ed82b982e98f9790ab977082cc8fe39285",
+          "pointer_offset": 2950852
+        },
+        "model": {
+          "offset": 3552656,
+          "text": "item_0602_coat_n_pl02_map.imd",
+          "raw_hex": "6974656d5f303630325f636f61745f6e5f706c30325f6d61702e696d64",
+          "pointer_offset": 2950876
+        }
+      },
+      "source_en_record": {
+        "index": 54,
+        "item_id": 602,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2952752,
+        "name": {
+          "offset": 3557584,
+          "text": "Dress Coat ",
+          "raw_hex": "447265737320436f617420",
+          "pointer_offset": 2952768
+        },
+        "description": {
+          "offset": 3557600,
+          "text": "A thin outer coat worn by women\nwanting to appear elegant.",
+          "raw_hex": "41207468696e206f7574657220636f617420776f726e20627920776f6d656e0a77616e74696e6720746f2061707065617220656c6567616e742e",
+          "pointer_offset": 2952772
+        },
+        "model": {
+          "offset": 3557664,
+          "text": "item_0602_coat_n_pl02_map.imd",
+          "raw_hex": "6974656d5f303630325f636f61745f6e5f706c30325f6d61702e696d64",
+          "pointer_offset": 2952796
+        }
+      },
+      "jp_record_hex": "ee0bee0b0100ffff5a02000001000000c0244600d02446000000803f010001000100000001001272030000001025460001000000cdcc8c3fcdcc8c3fffffffff00000000e0cf3c0000000000",
+      "us_record_hex": "ee0bee0b0100ffff5a0200000100000050384600603846000000803f01000100010000000100127203000000a038460001000000cdcc8c3fcdcc8c3fffffffff0000000060d73c0000000000",
+      "target_en": {
+        "name": "Peacoat",
+        "description": "An elegant women's coat made from carefully selected thin, refined fabric."
+      },
+      "reason": {
+        "name": "Peacoat is explicit JP; preserve material selection, thinness and elegant impression.",
+        "description": "Peacoat is explicit JP; preserve material selection, thinness and elegant impression."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0603",
+      "item_id": 603,
+      "jp_record": {
+        "index": 55,
+        "item_id": 603,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2950908,
+        "name": {
+          "offset": 3552688,
+          "text": "ロゴ入ジャンパー",
+          "raw_hex": "838d835393fc8357838383938370815b",
+          "pointer_offset": 2950924
+        },
+        "description": {
+          "offset": 3552720,
+          "text": "風を遮断し雨に強い\nナイロン製の女性スタッフ用の上着",
+          "raw_hex": "959782f08ed5926682b5894a82c98bad82a20a83698343838d839390bb82cc8f9790ab8358835e83628374977082cc8fe39285",
+          "pointer_offset": 2950928
+        },
+        "model": {
+          "offset": 3552784,
+          "text": "item_0603_coat_o_pl02_map.imd",
+          "raw_hex": "6974656d5f303630335f636f61745f6f5f706c30325f6d61702e696d64",
+          "pointer_offset": 2950952
+        }
+      },
+      "source_en_record": {
+        "index": 55,
+        "item_id": 603,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2952828,
+        "name": {
+          "offset": 3557696,
+          "text": "Windbreaker",
+          "raw_hex": "57696e64627265616b6572",
+          "pointer_offset": 2952844
+        },
+        "description": {
+          "offset": 3557712,
+          "text": "A windproof and waterproof jacket that\nis worn by female event staff. ",
+          "raw_hex": "412077696e6470726f6f6620616e6420776174657270726f6f66206a61636b657420746861740a697320776f726e2062792066656d616c65206576656e742073746166662e20",
+          "pointer_offset": 2952848
+        },
+        "model": {
+          "offset": 3557792,
+          "text": "item_0603_coat_o_pl02_map.imd",
+          "raw_hex": "6974656d5f303630335f636f61745f6f5f706c30325f6d61702e696d64",
+          "pointer_offset": 2952872
+        }
+      },
+      "jp_record_hex": "ef0bef0b0100ffff5b0200000100000030254600502546000000803f010001000100000001002672020000009025460001000000cdcc8c3fcdcc8c3fffffffff0000000020d03c0000000000",
+      "us_record_hex": "ef0bef0b0100ffff5b02000001000000c0384600d03846000000803f010001000100000001002672020000002039460001000000cdcc8c3fcdcc8c3fffffffff00000000a0d73c0000000000",
+      "target_en": {
+        "name": "Logo Jacket",
+        "description": "A nylon jacket for female staff that blocks wind and resists rain."
+      },
+      "reason": {
+        "name": "Restore logo/nylon/female-staff role. Rain-resistant is not absolute waterproof.",
+        "description": "Restore logo/nylon/female-staff role. Rain-resistant is not absolute waterproof."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0519",
+      "item_id": 519,
+      "jp_record": {
+        "index": 63,
+        "item_id": 519,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2951516,
+        "name": {
+          "offset": 3553568,
+          "text": "ニット",
+          "raw_hex": "836a83628367",
+          "pointer_offset": 2951532
+        },
+        "description": {
+          "offset": 3553584,
+          "text": "男性のボディラインにフィットする\n毛糸で編まれた暖かい服",
+          "raw_hex": "926a90ab82cc837b8366834283898343839382c9837483428362836782b782e90a96d18e8582c595d282dc82ea82bd926782a982a2959e",
+          "pointer_offset": 2951536
+        },
+        "model": {
+          "offset": 3553648,
+          "text": "item_0519_outer_c_pl01_map.imd",
+          "raw_hex": "6974656d5f303531395f6f757465725f635f706c30315f6d61702e696d64",
+          "pointer_offset": 2951560
+        }
+      },
+      "source_en_record": {
+        "index": 63,
+        "item_id": 519,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2953436,
+        "name": {
+          "offset": 3558560,
+          "text": "Knit Sweater",
+          "raw_hex": "4b6e69742053776561746572",
+          "pointer_offset": 2953452
+        },
+        "description": {
+          "offset": 3558576,
+          "text": "A warm, knitted shirt that hugs\nperfectly to the body.",
+          "raw_hex": "41207761726d2c206b6e6974746564207368697274207468617420687567730a706572666563746c7920746f2074686520626f64792e",
+          "pointer_offset": 2953456
+        },
+        "model": {
+          "offset": 3558640,
+          "text": "item_0519_outer_c_pl01_map.imd",
+          "raw_hex": "6974656d5f303531395f6f757465725f635f706c30315f6d61702e696d64",
+          "pointer_offset": 2953480
+        }
+      },
+      "jp_record_hex": "f70bf70b0100ffff0702000001000000a0284600b02846000000803f01000100010000000100287203000000f0284600010000000000803f0000803fffffffff0000000020d23c0000000000",
+      "us_record_hex": "f70bf70b0100ffff0702000001000000203c4600303c46000000803f01000100010000000100287203000000703c4600010000000000803f0000803fffffffff00000000a0d93c0000000000",
+      "target_en": {
+        "name": "Knit Sweater",
+        "description": "A warm, knitted sweater that fits the contours of a man's body."
+      },
+      "reason": {
+        "name": "Restore male body-contour fit and yarn knitting/warmth.",
+        "description": "Restore male body-contour fit and yarn knitting/warmth."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0557",
+      "item_id": 557,
+      "jp_record": {
+        "index": 66,
+        "item_id": 557,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2951744,
+        "name": {
+          "offset": 3553904,
+          "text": "タンクトップ",
+          "raw_hex": "835e8393834e836783628376",
+          "pointer_offset": 2951760
+        },
+        "description": {
+          "offset": 3553920,
+          "text": "肉体美を誇る男性が愛用する\n薄い生地で袖のないシャツ",
+          "raw_hex": "93f791cc94fc82f08cd682e9926a90ab82aa88a4977082b782e90a949682a290b6926e82c591b382cc82c882a2835683838363",
+          "pointer_offset": 2951764
+        },
+        "model": {
+          "offset": 3553984,
+          "text": "item_0557_outer_f_pl01_map.imd",
+          "raw_hex": "6974656d5f303535375f6f757465725f665f706c30315f6d61702e696d64",
+          "pointer_offset": 2951788
+        }
+      },
+      "source_en_record": {
+        "index": 66,
+        "item_id": 557,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2953664,
+        "name": {
+          "offset": 3558896,
+          "text": "Tank Top",
+          "raw_hex": "54616e6b20546f70",
+          "pointer_offset": 2953680
+        },
+        "description": {
+          "offset": 3558912,
+          "text": "A sleeveless, thin shirt.",
+          "raw_hex": "4120736c656576656c6573732c207468696e2073686972742e",
+          "pointer_offset": 2953684
+        },
+        "model": {
+          "offset": 3558944,
+          "text": "item_0557_outer_f_pl01_map.imd",
+          "raw_hex": "6974656d5f303535375f6f757465725f665f706c30315f6d61702e696d64",
+          "pointer_offset": 2953708
+        }
+      },
+      "jp_record_hex": "fa0bfa0b0100ffff2d02000001000000f0294600002a46000000803f000001000100000001002b7205000000402a4600010000000000803f0000803fffffffff00000000e0d23c0000000000",
+      "us_record_hex": "fa0bfa0b0100ffff2d02000001000000703d4600803d46000000803f000001000100000001002b7205000000a03d4600010000000000803f0000803fffffffff0000000060da3c0000000000",
+      "target_en": {
+        "name": "Tank Top",
+        "description": "A thin, sleeveless shirt favored by men who take pride in their physique."
+      },
+      "reason": {
+        "name": "Restore male physique-pride use, omitted US; no extra motivation beyond JP.",
+        "description": "Restore male physique-pride use, omitted US; no extra motivation beyond JP."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0564",
+      "item_id": 564,
+      "jp_record": {
+        "index": 67,
+        "item_id": 564,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2951820,
+        "name": {
+          "offset": 3554016,
+          "text": "ドレスシャツ",
+          "raw_hex": "8368838c8358835683838363",
+          "pointer_offset": 2951836
+        },
+        "description": {
+          "offset": 3554032,
+          "text": "ベーシックなデザインに\n柔らかな肌触りが特徴の男性用シャツ",
+          "raw_hex": "8378815b83568362834e82c8836683558343839382c90a8f5f82e782a982c894a7904782e882aa93c192a582cc926a90ab9770835683838363",
+          "pointer_offset": 2951840
+        },
+        "model": {
+          "offset": 3554096,
+          "text": "item_0564_outer_k_pl01_map.imd",
+          "raw_hex": "6974656d5f303536345f6f757465725f6b5f706c30315f6d61702e696d64",
+          "pointer_offset": 2951864
+        }
+      },
+      "source_en_record": {
+        "index": 67,
+        "item_id": 564,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2953740,
+        "name": {
+          "offset": 3558976,
+          "text": "Dress Shirt",
+          "raw_hex": "4472657373205368697274",
+          "pointer_offset": 2953756
+        },
+        "description": {
+          "offset": 3558992,
+          "text": "A formal, men's shirt with a simple\ndesign and soft fabric.",
+          "raw_hex": "4120666f726d616c2c206d656e2773207368697274207769746820612073696d706c650a64657369676e20616e6420736f6674206661627269632e",
+          "pointer_offset": 2953760
+        },
+        "model": {
+          "offset": 3559056,
+          "text": "item_0564_outer_k_pl01_map.imd",
+          "raw_hex": "6974656d5f303536345f6f757465725f6b5f706c30315f6d61702e696d64",
+          "pointer_offset": 2953784
+        }
+      },
+      "jp_record_hex": "fb0bfb0b0100ffff3402000001000000602a4600702a46000000803f000001000100000001003a3100000000b02a4600010000000000803f0000803fffffffff0000000020d33c0000000000",
+      "us_record_hex": "fb0bfb0b0100ffff3402000001000000c03d4600d03d46000000803f000001000100000001003a3100000000103e4600010000000000803f0000803fffffffff00000000a0da3c0000000000",
+      "target_en": {
+        "name": "Dress Shirt",
+        "description": "A men's shirt with a basic design and a soft feel."
+      },
+      "reason": {
+        "name": "Preserve basic design, male use and soft touch, no additional formal-fabric claim.",
+        "description": "Preserve basic design, male use and soft touch, no additional formal-fabric claim."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0610",
+      "item_id": 610,
+      "jp_record": {
+        "index": 69,
+        "item_id": 610,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2951972,
+        "name": {
+          "offset": 3554240,
+          "text": "Ｔシャツ",
+          "raw_hex": "8273835683838363",
+          "pointer_offset": 2951988
+        },
+        "description": {
+          "offset": 3554256,
+          "text": "サイズが小さいピンク色の女性用シャツ",
+          "raw_hex": "83548343835982aa8fac82b382a283738393834e904682cc8f9790ab9770835683838363",
+          "pointer_offset": 2951992
+        },
+        "model": {
+          "offset": 3554304,
+          "text": "item_0610_outer_b_pl02_map.imd",
+          "raw_hex": "6974656d5f303631305f6f757465725f625f706c30325f6d61702e696d64",
+          "pointer_offset": 2952016
+        }
+      },
+      "source_en_record": {
+        "index": 69,
+        "item_id": 610,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2953892,
+        "name": {
+          "offset": 3559200,
+          "text": "Pink T-shirt",
+          "raw_hex": "50696e6b20542d7368697274",
+          "pointer_offset": 2953908
+        },
+        "description": {
+          "offset": 3559216,
+          "text": "A woman's small, pink T-shirt.",
+          "raw_hex": "4120776f6d616e277320736d616c6c2c2070696e6b20542d73686972742e",
+          "pointer_offset": 2953912
+        },
+        "model": {
+          "offset": 3559248,
+          "text": "item_0610_outer_b_pl02_map.imd",
+          "raw_hex": "6974656d5f303631305f6f757465725f625f706c30325f6d61702e696d64",
+          "pointer_offset": 2953936
+        }
+      },
+      "jp_record_hex": "fd0bfd0b0100ffff6202000001000000402b4600502b46000000803f01000100010000000100207203000000802b460001000000cdcc8c3fcdcc8c3fffffffff00000000a0d33c0000000000",
+      "us_record_hex": "fd0bfd0b0100ffff6202000001000000a03e4600b03e46000000803f01000100010000000100207203000000d03e460001000000cdcc8c3fcdcc8c3fffffffff0000000020db3c0000000000",
+      "target_en": {
+        "name": "Pink T-shirt",
+        "description": "A woman's small, pink T-shirt."
+      },
+      "reason": {
+        "name": "Both US fields correspond to JP name plus explicit small/pink/female description; retained.",
+        "description": "Both US fields correspond to JP name plus explicit small/pink/female description; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0611",
+      "item_id": 611,
+      "jp_record": {
+        "index": 70,
+        "item_id": 611,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2952048,
+        "name": {
+          "offset": 3554336,
+          "text": "タートルニット",
+          "raw_hex": "835e815b8367838b836a83628367",
+          "pointer_offset": 2952064
+        },
+        "description": {
+          "offset": 3554352,
+          "text": "首元まであたたかい\n毛糸で編まれた女性用の服",
+          "raw_hex": "8ef18cb382dc82c582a082bd82bd82a982a20a96d18e8582c595d282dc82ea82bd8f9790ab977082cc959e",
+          "pointer_offset": 2952068
+        },
+        "model": {
+          "offset": 3554400,
+          "text": "item_0611_outer_c_pl02_map.imd",
+          "raw_hex": "6974656d5f303631315f6f757465725f635f706c30325f6d61702e696d64",
+          "pointer_offset": 2952092
+        }
+      },
+      "source_en_record": {
+        "index": 70,
+        "item_id": 611,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2953968,
+        "name": {
+          "offset": 3559280,
+          "text": "Knit Turtleneck",
+          "raw_hex": "4b6e697420547572746c656e65636b",
+          "pointer_offset": 2953984
+        },
+        "description": {
+          "offset": 3559296,
+          "text": "A warm, knitted turtleneck for women.",
+          "raw_hex": "41207761726d2c206b6e697474656420747572746c656e65636b20666f7220776f6d656e2e",
+          "pointer_offset": 2953988
+        },
+        "model": {
+          "offset": 3559344,
+          "text": "item_0611_outer_c_pl02_map.imd",
+          "raw_hex": "6974656d5f303631315f6f757465725f635f706c30325f6d61702e696d64",
+          "pointer_offset": 2954012
+        }
+      },
+      "jp_record_hex": "fe0bfe0b0100ffff6302000001000000a02b4600b02b46000000803f010001000100000001002a7201000000e02b460001000000cdcc8c3fcdcc8c3fffffffff00000000e0d33c0000000000",
+      "us_record_hex": "fe0bfe0b0100ffff6302000001000000f03e4600003f46000000803f010001000100000001002a7201000000303f460001000000cdcc8c3fcdcc8c3fffffffff0000000060db3c0000000000",
+      "target_en": {
+        "name": "Knit Turtleneck",
+        "description": "A knitted women's top that keeps you warm right up to the neck."
+      },
+      "reason": {
+        "name": "Restore warmth up to neck, knitting and female use.",
+        "description": "Restore warmth up to neck, knitting and female use."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0612",
+      "item_id": 612,
+      "jp_record": {
+        "index": 71,
+        "item_id": 612,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2952124,
+        "name": {
+          "offset": 3554432,
+          "text": "学生ブレザー",
+          "raw_hex": "8a7790b68375838c8355815b",
+          "pointer_offset": 2952140
+        },
+        "description": {
+          "offset": 3554448,
+          "text": "女子高校生が身につける制服",
+          "raw_hex": "8f978e718d828d5a90b682aa906782c982c282af82e990a7959e",
+          "pointer_offset": 2952144
+        },
+        "model": {
+          "offset": 3554480,
+          "text": "item_0612_outer_d_pl02_map.imd",
+          "raw_hex": "6974656d5f303631325f6f757465725f645f706c30325f6d61702e696d64",
+          "pointer_offset": 2952168
+        }
+      },
+      "source_en_record": {
+        "index": 71,
+        "item_id": 612,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2954044,
+        "name": {
+          "offset": 3559376,
+          "text": "Blazer",
+          "raw_hex": "426c617a6572",
+          "pointer_offset": 2954060
+        },
+        "description": {
+          "offset": 3559392,
+          "text": "Part of a female student's uniform.",
+          "raw_hex": "50617274206f6620612066656d616c652073747564656e74277320756e69666f726d2e",
+          "pointer_offset": 2954064
+        },
+        "model": {
+          "offset": 3559440,
+          "text": "item_0612_outer_d_pl02_map.imd",
+          "raw_hex": "6974656d5f303631325f6f757465725f645f706c30325f6d61702e696d64",
+          "pointer_offset": 2954088
+        }
+      },
+      "jp_record_hex": "ff0bff0b0100ffff6402000001000000002c4600102c46000000803f010001000100000001002a7202000000302c460001000000cdcc8c3fcdcc8c3fffffffff0000000020d43c0000000000",
+      "us_record_hex": "ff0bff0b0100ffff6402000001000000503f4600603f46000000803f010001000100000001002a7202000000903f460001000000cdcc8c3fcdcc8c3fffffffff00000000a0db3c0000000000",
+      "target_en": {
+        "name": "School Blazer",
+        "description": "A uniform worn by female high school students."
+      },
+      "reason": {
+        "name": "Restore female high-school level rather than generic student.",
+        "description": "Restore female high-school level rather than generic student."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0615",
+      "item_id": 615,
+      "jp_record": {
+        "index": 74,
+        "item_id": 615,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2952352,
+        "name": {
+          "offset": 3554704,
+          "text": "体操服",
+          "raw_hex": "91cc9180959e",
+          "pointer_offset": 2952368
+        },
+        "description": {
+          "offset": 3554720,
+          "text": "女子高校生が身につける\n動きやすさを重視した服",
+          "raw_hex": "8f978e718d828d5a90b682aa906782c982c282af82e90a93ae82ab82e282b782b382f08f648e8b82b582bd959e",
+          "pointer_offset": 2952372
+        },
+        "model": {
+          "offset": 3554768,
+          "text": "item_0615_outer_g_pl02_map.imd",
+          "raw_hex": "6974656d5f303631355f6f757465725f675f706c30325f6d61702e696d64",
+          "pointer_offset": 2952396
+        }
+      },
+      "source_en_record": {
+        "index": 74,
+        "item_id": 615,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2954272,
+        "name": {
+          "offset": 3559632,
+          "text": "School Shirt",
+          "raw_hex": "5363686f6f6c205368697274",
+          "pointer_offset": 2954288
+        },
+        "description": {
+          "offset": 3559648,
+          "text": "A female high school student's jersey.",
+          "raw_hex": "412066656d616c652068696768207363686f6f6c2073747564656e742773206a65727365792e",
+          "pointer_offset": 2954292
+        },
+        "model": {
+          "offset": 3559696,
+          "text": "item_0615_outer_g_pl02_map.imd",
+          "raw_hex": "6974656d5f303631355f6f757465725f675f706c30325f6d61702e696d64",
+          "pointer_offset": 2954316
+        }
+      },
+      "jp_record_hex": "020c020c0100ffff6702000001000000102d4600202d46000000803f010001000100000001001e7206000000502d460001000000cdcc8c3fcdcc8c3fffffffff00000000e0d43c0000000000",
+      "us_record_hex": "020c020c0100ffff670200000100000050404600604046000000803f010001000100000001001e72060000009040460001000000cdcc8c3fcdcc8c3fffffffff0000000060dc3c0000000000",
+      "target_en": {
+        "name": "Gym Shirt",
+        "description": "Clothing worn by female high school students, designed for ease of movement."
+      },
+      "reason": {
+        "name": "Restore gym purpose, female high-school use and ease of movement; no inferred jersey fabric.",
+        "description": "Restore gym purpose, female high-school use and ease of movement; no inferred jersey fabric."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0617",
+      "item_id": 617,
+      "jp_record": {
+        "index": 76,
+        "item_id": 617,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2952504,
+        "name": {
+          "offset": 3554880,
+          "text": "ワンピース",
+          "raw_hex": "838f83938373815b8358",
+          "pointer_offset": 2952520
+        },
+        "description": {
+          "offset": 3554896,
+          "text": "素材は薄く軽いがしっかりと暖かい\nオーダーメイドの女性用ワンピース",
+          "raw_hex": "91668dde82cd949682ad8c7982a282aa82b582c182a982e882c6926782a982a20a8349815b835f815b83818343836882cc8f9790ab9770838f83938373815b8358",
+          "pointer_offset": 2952524
+        },
+        "model": {
+          "offset": 3554976,
+          "text": "item_0617_outer_i_pl02_map.imd",
+          "raw_hex": "6974656d5f303631375f6f757465725f695f706c30325f6d61702e696d64",
+          "pointer_offset": 2952548
+        }
+      },
+      "source_en_record": {
+        "index": 76,
+        "item_id": 617,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2954424,
+        "name": {
+          "offset": 3559824,
+          "text": "One-piece Dress",
+          "raw_hex": "4f6e652d7069656365204472657373",
+          "pointer_offset": 2954440
+        },
+        "description": {
+          "offset": 3559840,
+          "text": "A tight, formfitting dress consisting\nof thin, lightly-insulating fabric.",
+          "raw_hex": "412074696768742c20666f726d66697474696e6720647265737320636f6e73697374696e670a6f66207468696e2c206c696768746c792d696e73756c6174696e67206661627269632e",
+          "pointer_offset": 2954444
+        },
+        "model": {
+          "offset": 3559920,
+          "text": "item_0617_outer_i_pl02_map.imd",
+          "raw_hex": "6974656d5f303631375f6f757465725f695f706c30325f6d61702e696d64",
+          "pointer_offset": 2954468
+        }
+      },
+      "jp_record_hex": "040c040c0100ffff6902000001000000c02d4600d02d46000000803f010001000100000001001f7201000000202e460001000000cdcc8c3fcdcc8c3fffffffff0000000060d53c0000000000",
+      "us_record_hex": "040c040c0100ffff690200000100000010414600204146000000803f010001000100000001001f72010000007041460001000000cdcc8c3fcdcc8c3fffffffff00000000e0dc3c0000000000",
+      "target_en": {
+        "name": "One-piece Dress",
+        "description": "A custom-made women's dress with thin, light fabric that still provides plenty of warmth."
+      },
+      "reason": {
+        "name": "Restore custom-made/warm despite thin-light fabric; omit US tight/formfitting/low-insulation additions.",
+        "description": "Restore custom-made/warm despite thin-light fabric; omit US tight/formfitting/low-insulation additions."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0618",
+      "item_id": 618,
+      "jp_record": {
+        "index": 77,
+        "item_id": 618,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2952580,
+        "name": {
+          "offset": 3555008,
+          "text": "ベロアワンピース",
+          "raw_hex": "8378838d8341838f83938373815b8358",
+          "pointer_offset": 2952596
+        },
+        "description": {
+          "offset": 3555040,
+          "text": "上品で高級感のあるベロア素材を使った\n女性用の襟付きワンピース",
+          "raw_hex": "8fe3956982c58d828b898ab482cc82a082e98378838d834191668dde82f08e6782c182bd0a8f9790ab977082cc8bdd957482ab838f83938373815b8358",
+          "pointer_offset": 2952600
+        },
+        "model": {
+          "offset": 3555104,
+          "text": "item_0618_outer_j_pl02_map.imd",
+          "raw_hex": "6974656d5f303631385f6f757465725f6a5f706c30325f6d61702e696d64",
+          "pointer_offset": 2952624
+        }
+      },
+      "source_en_record": {
+        "index": 77,
+        "item_id": 618,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2954500,
+        "name": {
+          "offset": 3559952,
+          "text": "Velvet Dress",
+          "raw_hex": "56656c766574204472657373",
+          "pointer_offset": 2954516
+        },
+        "description": {
+          "offset": 3559968,
+          "text": "A woman's elegant velvet dress.",
+          "raw_hex": "4120776f6d616e277320656c6567616e742076656c7665742064726573732e",
+          "pointer_offset": 2954520
+        },
+        "model": {
+          "offset": 3560000,
+          "text": "item_0618_outer_j_pl02_map.imd",
+          "raw_hex": "6974656d5f303631385f6f757465725f6a5f706c30325f6d61702e696d64",
+          "pointer_offset": 2954544
+        }
+      },
+      "jp_record_hex": "050c050c0100ffff6a02000001000000402e4600602e46000000803f01000100010000000100127204000000a02e460001000000cdcc8c3fcdcc8c3fffffffff00000000a0d53c0000000000",
+      "us_record_hex": "050c050c0100ffff6a0200000100000090414600a04146000000803f01000100010000000100127204000000c041460001000000cdcc8c3fcdcc8c3fffffffff0000000020dd3c0000000000",
+      "target_en": {
+        "name": "Velour Dress",
+        "description": "A collared women's dress made with elegant, luxurious-looking velour."
+      },
+      "reason": {
+        "name": "Velour and velvet are not silently equated; restore collar and luxurious material impression.",
+        "description": "Velour and velvet are not silently equated; restore collar and luxurious material impression."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0523",
+      "item_id": 523,
+      "jp_record": {
+        "index": 79,
+        "item_id": 523,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2952732,
+        "name": {
+          "offset": 3555264,
+          "text": "運転手のズボン",
+          "raw_hex": "895e935d8ee882cc8359837b8393",
+          "pointer_offset": 2952748
+        },
+        "description": {
+          "offset": 3555280,
+          "text": "タクシーの男性運転手が身につける\n清潔なイメージのスラックス",
+          "raw_hex": "835e834e8356815b82cc926a90ab895e935d8ee882aa906782c982c282af82e90a90b48c8982c883438381815b835782cc835883898362834e8358",
+          "pointer_offset": 2952752
+        },
+        "model": {
+          "offset": 3555344,
+          "text": "item_0523_pants_b_pl01_map.imd",
+          "raw_hex": "6974656d5f303532335f70616e74735f625f706c30315f6d61702e696d64",
+          "pointer_offset": 2952776
+        }
+      },
+      "source_en_record": {
+        "index": 79,
+        "item_id": 523,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2954652,
+        "name": {
+          "offset": 3560112,
+          "text": "Driving Pants",
+          "raw_hex": "44726976696e672050616e7473",
+          "pointer_offset": 2954668
+        },
+        "description": {
+          "offset": 3560128,
+          "text": "A taxi driver's pants.",
+          "raw_hex": "4120746178692064726976657227732070616e74732e",
+          "pointer_offset": 2954672
+        },
+        "model": {
+          "offset": 3560160,
+          "text": "item_0523_pants_b_pl01_map.imd",
+          "raw_hex": "6974656d5f303532335f70616e74735f625f706c30315f6d61702e696d64",
+          "pointer_offset": 2954696
+        }
+      },
+      "jp_record_hex": "070c070c0100ffff0b02000001000000402f4600502f46000000803f010001000100000001002a7206000000902f4600010000000000803f0000803fffffffff0000000020d63c0000000000",
+      "us_record_hex": "070c070c0100ffff0b0200000100000030424600404246000000803f010001000100000001002a720600000060424600010000000000803f0000803fffffffff00000000a0dd3c0000000000",
+      "target_en": {
+        "name": "Driving Pants",
+        "description": "Slacks worn by male taxi drivers that give a clean, neat impression."
+      },
+      "reason": {
+        "name": "Restore male taxi-driver slacks and clean impression.",
+        "description": "Restore male taxi-driver slacks and clean impression."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0526",
+      "item_id": 526,
+      "jp_record": {
+        "index": 82,
+        "item_id": 526,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2952960,
+        "name": {
+          "offset": 3555568,
+          "text": "黒ズボン",
+          "raw_hex": "8d958359837b8393",
+          "pointer_offset": 2952976
+        },
+        "description": {
+          "offset": 3555584,
+          "text": "暖かく動きやすい\n男性用のフォーマルなズボン",
+          "raw_hex": "926782a982ad93ae82ab82e282b782a20a926a90ab977082cc83748348815b837d838b82c88359837b8393",
+          "pointer_offset": 2952980
+        },
+        "model": {
+          "offset": 3555632,
+          "text": "item_0526_pants_e_pl01_map.imd",
+          "raw_hex": "6974656d5f303532365f70616e74735f655f706c30315f6d61702e696d64",
+          "pointer_offset": 2953004
+        }
+      },
+      "source_en_record": {
+        "index": 82,
+        "item_id": 526,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2954880,
+        "name": {
+          "offset": 3560384,
+          "text": "Black Pants ",
+          "raw_hex": "426c61636b2050616e747320",
+          "pointer_offset": 2954896
+        },
+        "description": {
+          "offset": 3560400,
+          "text": "A black pair of warm, men's pants.",
+          "raw_hex": "4120626c61636b2070616972206f66207761726d2c206d656e27732070616e74732e",
+          "pointer_offset": 2954900
+        },
+        "model": {
+          "offset": 3560448,
+          "text": "item_0526_pants_e_pl01_map.imd",
+          "raw_hex": "6974656d5f303532365f70616e74735f655f706c30315f6d61702e696d64",
+          "pointer_offset": 2954924
+        }
+      },
+      "jp_record_hex": "0a0c0a0c0100ffff0e0200000100000070304600803046000000803f00000100010000000100277206000000b0304600010000000000803f0000803fffffffff00000000e0d63c0000000000",
+      "us_record_hex": "0a0c0a0c0100ffff0e0200000100000040434600504346000000803f0000010001000000010027720600000080434600010000000000803f0000803fffffffff0000000060de3c0000000000",
+      "target_en": {
+        "name": "Black Pants",
+        "description": "Warm men's formal pants that are easy to move in."
+      },
+      "reason": {
+        "name": "Restore formal role and ease of movement alongside male warmth.",
+        "description": "Restore formal role and ease of movement alongside male warmth."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0565",
+      "item_id": 565,
+      "jp_record": {
+        "index": 84,
+        "item_id": 565,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2953112,
+        "name": {
+          "offset": 3555776,
+          "text": "メンズスラックス",
+          "raw_hex": "838183938359835883898362834e8358",
+          "pointer_offset": 2953128
+        },
+        "description": {
+          "offset": 3555808,
+          "text": "職人のこだわりが存分に発揮された\nシワがつきにくい男性用スラックス",
+          "raw_hex": "9045906c82cc82b182be82ed82e882aa91b695aa82c994ad8af682b382ea82bd0a8356838f82aa82c282ab82c982ad82a2926a90ab9770835883898362834e8358",
+          "pointer_offset": 2953132
+        },
+        "model": {
+          "offset": 3555888,
+          "text": "item_0565_pants_i_pl01_map.imd",
+          "raw_hex": "6974656d5f303536355f70616e74735f695f706c30315f6d61702e696d64",
+          "pointer_offset": 2953156
+        }
+      },
+      "source_en_record": {
+        "index": 84,
+        "item_id": 565,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2955032,
+        "name": {
+          "offset": 3560576,
+          "text": "Men's Slacks",
+          "raw_hex": "4d656e277320536c61636b73",
+          "pointer_offset": 2955048
+        },
+        "description": {
+          "offset": 3560592,
+          "text": "A pair of tailor-made, men's pants.",
+          "raw_hex": "412070616972206f66207461696c6f722d6d6164652c206d656e27732070616e74732e",
+          "pointer_offset": 2955052
+        },
+        "model": {
+          "offset": 3560640,
+          "text": "item_0565_pants_i_pl01_map.imd",
+          "raw_hex": "6974656d5f303536355f70616e74735f695f706c30315f6d61702e696d64",
+          "pointer_offset": 2955076
+        }
+      },
+      "jp_record_hex": "0c0c0c0c0100ffff350200000100000040314600603146000000803f000001000100000001003a3100000000b0314600010000000000803f0000803fffffffff0000000060d73c0000000000",
+      "us_record_hex": "0c0c0c0c0100ffff350200000100000000444600104446000000803f000001000100000001003a310000000040444600010000000000803f0000803fffffffff00000000e0de3c0000000000",
+      "target_en": {
+        "name": "Men's Slacks",
+        "description": "Wrinkle-resistant men's slacks that showcase a craftsman's meticulous attention to detail."
+      },
+      "reason": {
+        "name": "Restore wrinkle resistance and workmanship, not unsupported tailor-made process.",
+        "description": "Restore wrinkle resistance and workmanship, not unsupported tailor-made process."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0620",
+      "item_id": 620,
+      "jp_record": {
+        "index": 86,
+        "item_id": 620,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2953264,
+        "name": {
+          "offset": 3556016,
+          "text": "スエードスカート",
+          "raw_hex": "83588347815b83688358834a815b8367",
+          "pointer_offset": 2953280
+        },
+        "description": {
+          "offset": 3556048,
+          "text": "デザインがかわいい皮製のスカート",
+          "raw_hex": "836683558343839382aa82a982ed82a282a294e790bb82cc8358834a815b8367",
+          "pointer_offset": 2953284
+        },
+        "model": {
+          "offset": 3556096,
+          "text": "item_0620_pants_b_pl02_map.imd",
+          "raw_hex": "6974656d5f303632305f70616e74735f625f706c30325f6d61702e696d64",
+          "pointer_offset": 2953308
+        }
+      },
+      "source_en_record": {
+        "index": 86,
+        "item_id": 620,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2955184,
+        "name": {
+          "offset": 3560768,
+          "text": "Suede Skirt ",
+          "raw_hex": "537565646520536b69727420",
+          "pointer_offset": 2955200
+        },
+        "description": {
+          "offset": 3560784,
+          "text": "A leather skirt with a cute design.",
+          "raw_hex": "41206c65617468657220736b6972742077697468206120637574652064657369676e2e",
+          "pointer_offset": 2955204
+        },
+        "model": {
+          "offset": 3560832,
+          "text": "item_0620_pants_b_pl02_map.imd",
+          "raw_hex": "6974656d5f303632305f70616e74735f625f706c30325f6d61702e696d64",
+          "pointer_offset": 2955228
+        }
+      },
+      "jp_record_hex": "0e0c0e0c0100ffff6c0200000100000030324600503246000000803f010001000100000001002a72000000008032460001000000cdcc4c3fcdcc4c3fffffffff00000000e0d73c0000000000",
+      "us_record_hex": "0e0c0e0c0100ffff6c02000001000000c0444600d04446000000803f010001000100000001002a72000000000045460001000000cdcc4c3fcdcc4c3fffffffff0000000060df3c0000000000",
+      "target_en": {
+        "name": "Suede Skirt",
+        "description": "A leather skirt with a cute design."
+      },
+      "reason": {
+        "name": "US name and description match JP suede/leather and cute design; retained.",
+        "description": "US name and description match JP suede/leather and cute design; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0621",
+      "item_id": 621,
+      "jp_record": {
+        "index": 87,
+        "item_id": 621,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2953340,
+        "name": {
+          "offset": 3556128,
+          "text": "黒パンツ",
+          "raw_hex": "8d95837083938363",
+          "pointer_offset": 2953356
+        },
+        "description": {
+          "offset": 3556144,
+          "text": "暖かく動きやすい\n女性用のフォーマルなズボン",
+          "raw_hex": "926782a982ad93ae82ab82e282b782a20a8f9790ab977082cc83748348815b837d838b82c88359837b8393",
+          "pointer_offset": 2953360
+        },
+        "model": {
+          "offset": 3556192,
+          "text": "item_0621_pants_c_pl02_map.imd",
+          "raw_hex": "6974656d5f303632315f70616e74735f635f706c30325f6d61702e696d64",
+          "pointer_offset": 2953384
+        }
+      },
+      "source_en_record": {
+        "index": 87,
+        "item_id": 621,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2955260,
+        "name": {
+          "offset": 3560864,
+          "text": "Black Slacks ",
+          "raw_hex": "426c61636b20536c61636b7320",
+          "pointer_offset": 2955276
+        },
+        "description": {
+          "offset": 3560880,
+          "text": "A pair of women's formal pants,\nwhich happen to be very warm.",
+          "raw_hex": "412070616972206f6620776f6d656e277320666f726d616c2070616e74732c0a77686963682068617070656e20746f2062652076657279207761726d2e",
+          "pointer_offset": 2955280
+        },
+        "model": {
+          "offset": 3560944,
+          "text": "item_0621_pants_c_pl02_map.imd",
+          "raw_hex": "6974656d5f303632315f70616e74735f635f706c30325f6d61702e696d64",
+          "pointer_offset": 2955304
+        }
+      },
+      "jp_record_hex": "0f0c0f0c0100ffff6d02000001000000a0324600b03246000000803f01000100010000000100237200000000e0324600010000000000803f0000803fffffffff0000000020d83c0000000000",
+      "us_record_hex": "0f0c0f0c0100ffff6d0200000100000020454600304546000000803f0100010001000000010023720000000070454600010000000000803f0000803fffffffff00000000a0df3c0000000000",
+      "target_en": {
+        "name": "Black Slacks",
+        "description": "Warm women's formal pants that are easy to move in."
+      },
+      "reason": {
+        "name": "Restore movement comfort alongside female/formal/warm.",
+        "description": "Restore movement comfort alongside female/formal/warm."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0622",
+      "item_id": 622,
+      "jp_record": {
+        "index": 88,
+        "item_id": 622,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2953416,
+        "name": {
+          "offset": 3556224,
+          "text": "学生スカート",
+          "raw_hex": "8a7790b68358834a815b8367",
+          "pointer_offset": 2953432
+        },
+        "description": {
+          "offset": 3556240,
+          "text": "女子高校生が身につけるスカート",
+          "raw_hex": "8f978e718d828d5a90b682aa906782c982c282af82e98358834a815b8367",
+          "pointer_offset": 2953436
+        },
+        "model": {
+          "offset": 3556272,
+          "text": "item_0622_pants_d_pl02_map.imd",
+          "raw_hex": "6974656d5f303632325f70616e74735f645f706c30325f6d61702e696d64",
+          "pointer_offset": 2953460
+        }
+      },
+      "source_en_record": {
+        "index": 88,
+        "item_id": 622,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2955336,
+        "name": {
+          "offset": 3560976,
+          "text": "School Skirt",
+          "raw_hex": "5363686f6f6c20536b697274",
+          "pointer_offset": 2955352
+        },
+        "description": {
+          "offset": 3560992,
+          "text": "A female high school student's skirt.",
+          "raw_hex": "412066656d616c652068696768207363686f6f6c2073747564656e74277320736b6972742e",
+          "pointer_offset": 2955356
+        },
+        "model": {
+          "offset": 3561040,
+          "text": "item_0622_pants_d_pl02_map.imd",
+          "raw_hex": "6974656d5f303632325f70616e74735f645f706c30325f6d61702e696d64",
+          "pointer_offset": 2955380
+        }
+      },
+      "jp_record_hex": "100c100c0100ffff6e0200000100000000334600103346000000803f010001000100000001001f72020000003033460001000000cdcc4c3fcdcc4c3fffffffff0000000060d83c0000000000",
+      "us_record_hex": "100c100c0100ffff6e0200000100000090454600a04546000000803f010001000100000001001f7202000000d045460001000000cdcc4c3fcdcc4c3fffffffff00000000e0df3c0000000000",
+      "target_en": {
+        "name": "School Skirt",
+        "description": "A female high school student's skirt."
+      },
+      "reason": {
+        "name": "US name and description match JP; retained.",
+        "description": "US name and description match JP; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0624",
+      "item_id": 624,
+      "jp_record": {
+        "index": 90,
+        "item_id": 624,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2953568,
+        "name": {
+          "offset": 3556384,
+          "text": "体操パンツ",
+          "raw_hex": "91cc9180837083938363",
+          "pointer_offset": 2953584
+        },
+        "description": {
+          "offset": 3556400,
+          "text": "女子高校生が身につける\n動きやすさを重視したパンツ",
+          "raw_hex": "8f978e718d828d5a90b682aa906782c982c282af82e90a93ae82ab82e282b782b382f08f648e8b82b582bd837083938363",
+          "pointer_offset": 2953588
+        },
+        "model": {
+          "offset": 3556464,
+          "text": "item_0624_pants_f_pl02_map.imd",
+          "raw_hex": "6974656d5f303632345f70616e74735f665f706c30325f6d61702e696d64",
+          "pointer_offset": 2953612
+        }
+      },
+      "source_en_record": {
+        "index": 90,
+        "item_id": 624,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2955488,
+        "name": {
+          "offset": 3561168,
+          "text": "Bloomers",
+          "raw_hex": "426c6f6f6d657273",
+          "pointer_offset": 2955504
+        },
+        "description": {
+          "offset": 3561184,
+          "text": "A female high school student's pants.",
+          "raw_hex": "412066656d616c652068696768207363686f6f6c2073747564656e7427732070616e74732e",
+          "pointer_offset": 2955508
+        },
+        "model": {
+          "offset": 3561232,
+          "text": "item_0624_pants_f_pl02_map.imd",
+          "raw_hex": "6974656d5f303632345f70616e74735f665f706c30325f6d61702e696d64",
+          "pointer_offset": 2955532
+        }
+      },
+      "jp_record_hex": "120c120c0100ffff7002000001000000a0334600b03346000000803f010001000100000001001f7204000000f0334600010000000000803f0000803fffffffff00000000e0d83c0000000000",
+      "us_record_hex": "120c120c0100ffff700200000100000050464600604646000000803f010001000100000001001f720400000090464600010000000000803f0000803fffffffff0000000060e03c0000000000",
+      "target_en": {
+        "name": "Gym Pants",
+        "description": "Pants worn by female high school students, designed for ease of movement."
+      },
+      "reason": {
+        "name": "JP pants do not establish exact bloomer cut. Preserve gym purpose, female high-school use and movement.",
+        "description": "JP pants do not establish exact bloomer cut. Preserve gym purpose, female high-school use and movement."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0530",
+      "item_id": 530,
+      "jp_record": {
+        "index": 96,
+        "item_id": 530,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2954024,
+        "name": {
+          "offset": 3557024,
+          "text": "わらじ",
+          "raw_hex": "82ed82e782b6",
+          "pointer_offset": 2954040
+        },
+        "description": {
+          "offset": 3557040,
+          "text": "ワラで編まれた\nいまどき珍しい男性用の草履",
+          "raw_hex": "838f838982c595d282dc82ea82bd0a82a282dc82c782ab92bf82b582a2926a90ab977082cc9190979a",
+          "pointer_offset": 2954044
+        },
+        "model": {
+          "offset": 3557088,
+          "text": "item_0530_shoes_d_pl01_map.imd",
+          "raw_hex": "6974656d5f303533305f73686f65735f645f706c30315f6d61702e696d64",
+          "pointer_offset": 2954068
+        }
+      },
+      "source_en_record": {
+        "index": 96,
+        "item_id": 530,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2955944,
+        "name": {
+          "offset": 3561792,
+          "text": "Woven Sandals",
+          "raw_hex": "576f76656e2053616e64616c73",
+          "pointer_offset": 2955960
+        },
+        "description": {
+          "offset": 3561808,
+          "text": "A pair of men's straw sandals that\nare rarely seen these days. ",
+          "raw_hex": "412070616972206f66206d656e27732073747261772073616e64616c7320746861740a61726520726172656c79207365656e20746865736520646179732e20",
+          "pointer_offset": 2955964
+        },
+        "model": {
+          "offset": 3561872,
+          "text": "item_0530_shoes_d_pl01_map.imd",
+          "raw_hex": "6974656d5f303533305f73686f65735f645f706c30315f6d61702e696d64",
+          "pointer_offset": 2955988
+        }
+      },
+      "jp_record_hex": "180c180c0100ffff120200000100000020364600303646000000803f000001000100000001002272040000006036460003000000cdcc4c3fcdcc4c3fffffffff0000000060da3c0000000000",
+      "us_record_hex": "180c180c0100ffff1202000001000000c0484600d04846000000803f000001000100000001002272040000001049460003000000cdcc4c3fcdcc4c3fffffffff00000000e0e13c0000000000",
+      "target_en": {
+        "name": "Woven Sandals",
+        "description": "A pair of men's straw sandals that\nare rarely seen these days."
+      },
+      "reason": {
+        "name": "US matches male straw sandals and present-day rarity; retained with trailing padding trimmed.",
+        "description": "US matches male straw sandals and present-day rarity; retained with trailing padding trimmed."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0531",
+      "item_id": 531,
+      "jp_record": {
+        "index": 97,
+        "item_id": 531,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2954100,
+        "name": {
+          "offset": 3557120,
+          "text": "運転手のクツ",
+          "raw_hex": "895e935d8ee882cc834e8363",
+          "pointer_offset": 2954116
+        },
+        "description": {
+          "offset": 3557136,
+          "text": "タクシーの男性運転手が身につける\n清潔なイメージの靴",
+          "raw_hex": "835e834e8356815b82cc926a90ab895e935d8ee882aa906782c982c282af82e90a90b48c8982c883438381815b835782cc8c43",
+          "pointer_offset": 2954120
+        },
+        "model": {
+          "offset": 3557200,
+          "text": "item_0531_shoes_e_pl01_map.imd",
+          "raw_hex": "6974656d5f303533315f73686f65735f655f706c30315f6d61702e696d64",
+          "pointer_offset": 2954144
+        }
+      },
+      "source_en_record": {
+        "index": 97,
+        "item_id": 531,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2956020,
+        "name": {
+          "offset": 3561904,
+          "text": "Driving Shoes",
+          "raw_hex": "44726976696e672053686f6573",
+          "pointer_offset": 2956036
+        },
+        "description": {
+          "offset": 3561920,
+          "text": "A taxi driver's shoes.",
+          "raw_hex": "4120746178692064726976657227732073686f65732e",
+          "pointer_offset": 2956040
+        },
+        "model": {
+          "offset": 3561952,
+          "text": "item_0531_shoes_e_pl01_map.imd",
+          "raw_hex": "6974656d5f303533315f73686f65735f655f706c30315f6d61702e696d64",
+          "pointer_offset": 2956064
+        }
+      },
+      "jp_record_hex": "190c190c0100ffff130200000100000080364600903646000000803f000001000100000001002a7205000000d036460003000000cdcc4c3fcdcc4c3fffffffff00000000a0da3c0000000000",
+      "us_record_hex": "190c190c0100ffff130200000100000030494600404946000000803f000001000100000001002a72050000006049460003000000cdcc4c3fcdcc4c3fffffffff0000000020e23c0000000000",
+      "target_en": {
+        "name": "Driving Shoes",
+        "description": "Shoes worn by male taxi drivers that give a clean, neat impression."
+      },
+      "reason": {
+        "name": "Restore male taxi-driver role and clean impression.",
+        "description": "Restore male taxi-driver role and clean impression."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0627",
+      "item_id": 627,
+      "jp_record": {
+        "index": 101,
+        "item_id": 627,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2954404,
+        "name": {
+          "offset": 3557552,
+          "text": "ウエイトレス靴",
+          "raw_hex": "8345834783438367838c83588c43",
+          "pointer_offset": 2954420
+        },
+        "description": {
+          "offset": 3557568,
+          "text": "ウエイトレスが身につける\n質素なデザインの靴",
+          "raw_hex": "8345834783438367838c835882aa906782c982c282af82e90a8ebf916682c8836683558343839382cc8c43",
+          "pointer_offset": 2954424
+        },
+        "model": {
+          "offset": 3557616,
+          "text": "item_0627_shoes_a_pl02_map.imd",
+          "raw_hex": "6974656d5f303632375f73686f65735f615f706c30325f6d61702e696d64",
+          "pointer_offset": 2954448
+        }
+      },
+      "source_en_record": {
+        "index": 101,
+        "item_id": 627,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2956324,
+        "name": {
+          "offset": 3562288,
+          "text": "Work Shoes",
+          "raw_hex": "576f726b2053686f6573",
+          "pointer_offset": 2956340
+        },
+        "description": {
+          "offset": 3562304,
+          "text": "A comfortable pair of shoes that\na waitress might wear.",
+          "raw_hex": "4120636f6d666f727461626c652070616972206f662073686f657320746861740a61207761697472657373206d6967687420776561722e",
+          "pointer_offset": 2956344
+        },
+        "model": {
+          "offset": 3562368,
+          "text": "item_0627_shoes_a_pl02_map.imd",
+          "raw_hex": "6974656d5f303632375f73686f65735f615f706c30325f6d61702e696d64",
+          "pointer_offset": 2956368
+        }
+      },
+      "jp_record_hex": "1d0c1d0c0100ffff730200000100000030384600403846000000803f000001000100000001001272020000007038460003000000cdcc4c3fcdcc4c3fffffffff00000000a0db3c0000000000",
+      "us_record_hex": "1d0c1d0c0100ffff7302000001000000b04a4600c04a46000000803f00000100010000000100127202000000004b460003000000cdcc4c3fcdcc4c3fffffffff0000000020e33c0000000000",
+      "target_en": {
+        "name": "Waitress Shoes",
+        "description": "Simply designed shoes worn by waitresses."
+      },
+      "reason": {
+        "name": "Restore waitress role in name and simple design; US comfort/might wear adds/weakens information.",
+        "description": "Restore waitress role in name and simple design; US comfort/might wear adds/weakens information."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0628",
+      "item_id": 628,
+      "jp_record": {
+        "index": 102,
+        "item_id": 628,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2954480,
+        "name": {
+          "offset": 3557648,
+          "text": "黒ヒール",
+          "raw_hex": "8d958371815b838b",
+          "pointer_offset": 2954496
+        },
+        "description": {
+          "offset": 3557664,
+          "text": "セレブを演出する\nカカトの高い女性用の靴",
+          "raw_hex": "835a838c837582f089898f6f82b782e90a834a834a836782cc8d8282a28f9790ab977082cc8c43",
+          "pointer_offset": 2954500
+        },
+        "model": {
+          "offset": 3557712,
+          "text": "item_0628_shoes_b_pl02_map.imd",
+          "raw_hex": "6974656d5f303632385f73686f65735f625f706c30325f6d61702e696d64",
+          "pointer_offset": 2954524
+        }
+      },
+      "source_en_record": {
+        "index": 102,
+        "item_id": 628,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2956400,
+        "name": {
+          "offset": 3562400,
+          "text": "Black High Heels",
+          "raw_hex": "426c61636b2048696768204865656c73",
+          "pointer_offset": 2956416
+        },
+        "description": {
+          "offset": 3562432,
+          "text": "A pair of women's shoes designed\nto make a women look sexy.",
+          "raw_hex": "412070616972206f6620776f6d656e27732073686f65732064657369676e65640a746f206d616b65206120776f6d656e206c6f6f6b20736578792e",
+          "pointer_offset": 2956420
+        },
+        "model": {
+          "offset": 3562496,
+          "text": "item_0628_shoes_b_pl02_map.imd",
+          "raw_hex": "6974656d5f303632385f73686f65735f625f706c30325f6d61702e696d64",
+          "pointer_offset": 2956444
+        }
+      },
+      "jp_record_hex": "1e0c1e0c0100ffff740200000100000090384600a03846000000803f000001000100000001002b7200000000d038460003000000cdcc4c3fcdcc4c3fffffffff00000000e0db3c0000000000",
+      "us_record_hex": "1e0c1e0c0100ffff7402000001000000204b4600404b46000000803f000001000100000001002b7200000000804b460003000000cdcc4c3fcdcc4c3fffffffff0000000060e33c0000000000",
+      "target_en": {
+        "name": "Black High Heels",
+        "description": "High-heeled women's shoes that create an upscale look."
+      },
+      "reason": {
+        "name": "JP projects celebrity/high-status image, not US sexy appeal; heel and female use retained.",
+        "description": "JP projects celebrity/high-status image, not US sexy appeal; heel and female use retained. Independent precision finding G04-A-R01 accepted by coordinator."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0631",
+      "item_id": 631,
+      "jp_record": {
+        "index": 105,
+        "item_id": 631,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2954708,
+        "name": {
+          "offset": 3557952,
+          "text": "レザーブーツ",
+          "raw_hex": "838c8355815b8375815b8363",
+          "pointer_offset": 2954724
+        },
+        "description": {
+          "offset": 3557968,
+          "text": "皮を丁寧に使いはっ水加工を施した\n女性用のブーツ",
+          "raw_hex": "94e782f0929a944a82c98e6782a282cd82c1908589c18d4882f08e7b82b582bd0a8f9790ab977082cc8375815b8363",
+          "pointer_offset": 2954728
+        },
+        "model": {
+          "offset": 3558016,
+          "text": "item_0631_shoes_e_pl02_map.imd",
+          "raw_hex": "6974656d5f303633315f73686f65735f655f706c30325f6d61702e696d64",
+          "pointer_offset": 2954752
+        }
+      },
+      "source_en_record": {
+        "index": 105,
+        "item_id": 631,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2956628,
+        "name": {
+          "offset": 3562736,
+          "text": "Leather Boots",
+          "raw_hex": "4c65617468657220426f6f7473",
+          "pointer_offset": 2956644
+        },
+        "description": {
+          "offset": 3562752,
+          "text": "A pair of women's boots made of\ntreated, water-repellent leather.",
+          "raw_hex": "412070616972206f6620776f6d656e277320626f6f7473206d616465206f660a747265617465642c2077617465722d726570656c6c656e74206c6561746865722e",
+          "pointer_offset": 2956648
+        },
+        "model": {
+          "offset": 3562832,
+          "text": "item_0631_shoes_e_pl02_map.imd",
+          "raw_hex": "6974656d5f303633315f73686f65735f655f706c30325f6d61702e696d64",
+          "pointer_offset": 2956672
+        }
+      },
+      "jp_record_hex": "210c210c0100ffff7702000001000000c0394600d03946000000803f00000100010000000100127205000000003a4600030000000000803f0000803fffffffff00000000a0dc3c0000000000",
+      "us_record_hex": "210c210c0100ffff7702000001000000704c4600804c46000000803f00000100010000000100127205000000d04c4600030000000000803f0000803fffffffff0000000020e43c0000000000",
+      "target_en": {
+        "name": "Leather Boots",
+        "description": "Women's boots crafted with care from leather given a water-repellent finish."
+      },
+      "reason": {
+        "name": "Preserve care in leather use plus water-repellent treatment; not waterproof.",
+        "description": "Preserve care in leather use plus water-repellent treatment; not waterproof."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0632",
+      "item_id": 632,
+      "jp_record": {
+        "index": 106,
+        "item_id": 632,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2954784,
+        "name": {
+          "offset": 3558048,
+          "text": "学生靴",
+          "raw_hex": "8a7790b68c43",
+          "pointer_offset": 2954800
+        },
+        "description": {
+          "offset": 3558064,
+          "text": "学生が愛用する女子用の靴",
+          "raw_hex": "8a7790b682aa88a4977082b782e98f978e71977082cc8c43",
+          "pointer_offset": 2954804
+        },
+        "model": {
+          "offset": 3558096,
+          "text": "item_0632_shoes_f_pl02_map.imd",
+          "raw_hex": "6974656d5f303633325f73686f65735f665f706c30325f6d61702e696d64",
+          "pointer_offset": 2954828
+        }
+      },
+      "source_en_record": {
+        "index": 106,
+        "item_id": 632,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2956704,
+        "name": {
+          "offset": 3562864,
+          "text": "School Shoes",
+          "raw_hex": "5363686f6f6c2053686f6573",
+          "pointer_offset": 2956720
+        },
+        "description": {
+          "offset": 3562880,
+          "text": "A pair of shoes worn by girl students.",
+          "raw_hex": "412070616972206f662073686f657320776f726e206279206769726c2073747564656e74732e",
+          "pointer_offset": 2956724
+        },
+        "model": {
+          "offset": 3562928,
+          "text": "item_0632_shoes_f_pl02_map.imd",
+          "raw_hex": "6974656d5f303633325f73686f65735f665f706c30325f6d61702e696d64",
+          "pointer_offset": 2956748
+        }
+      },
+      "jp_record_hex": "220c220c0100ffff7802000001000000203a4600303a46000000803f000001000100000001002b7202000000503a460003000000cdcc4c3fcdcc4c3fffffffff00000000e0dc3c0000000000",
+      "us_record_hex": "220c220c0100ffff7802000001000000f04c4600004d46000000803f000001000100000001002b7202000000304d460003000000cdcc4c3fcdcc4c3fffffffff0000000060e43c0000000000",
+      "target_en": {
+        "name": "School Shoes",
+        "description": "Girls' shoes favored by students."
+      },
+      "reason": {
+        "name": "US correctly identifies girls/student shoes; retained.",
+        "description": "US correctly identifies girls/student shoes; retained. Independent precision finding G04-A-R02 accepted by coordinator."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0633",
+      "item_id": 633,
+      "jp_record": {
+        "index": 107,
+        "item_id": 633,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2954860,
+        "name": {
+          "offset": 3558128,
+          "text": "上履き",
+          "raw_hex": "8fe3979a82ab",
+          "pointer_offset": 2954876
+        },
+        "description": {
+          "offset": 3558144,
+          "text": "建物内で履く女子用の靴",
+          "raw_hex": "8c9a95a893e082c5979a82ad8f978e71977082cc8c43",
+          "pointer_offset": 2954880
+        },
+        "model": {
+          "offset": 3558176,
+          "text": "item_0633_shoes_g_pl02_map.imd",
+          "raw_hex": "6974656d5f303633335f73686f65735f675f706c30325f6d61702e696d64",
+          "pointer_offset": 2954904
+        }
+      },
+      "source_en_record": {
+        "index": 107,
+        "item_id": 633,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2956780,
+        "name": {
+          "offset": 3562960,
+          "text": "Slippers",
+          "raw_hex": "536c697070657273",
+          "pointer_offset": 2956796
+        },
+        "description": {
+          "offset": 3562976,
+          "text": "A girl's pair of indoor shoes.",
+          "raw_hex": "41206769726c27732070616972206f6620696e646f6f722073686f65732e",
+          "pointer_offset": 2956800
+        },
+        "model": {
+          "offset": 3563008,
+          "text": "item_0633_shoes_g_pl02_map.imd",
+          "raw_hex": "6974656d5f303633335f73686f65735f675f706c30325f6d61702e696d64",
+          "pointer_offset": 2956824
+        }
+      },
+      "jp_record_hex": "230c230c0100ffff7902000001000000703a4600803a46000000803f00000100010000000100207200000000a03a460003000000cdcc4c3fcdcc4c3fffffffff0000000020dd3c0000000000",
+      "us_record_hex": "230c230c0100ffff7902000001000000504d4600604d46000000803f00000100010000000100207200000000804d460003000000cdcc4c3fcdcc4c3fffffffff00000000a0e43c0000000000",
+      "target_en": {
+        "name": "Indoor Shoes",
+        "description": "A girl's pair of shoes worn indoors."
+      },
+      "reason": {
+        "name": "JP indoor shoes not necessarily slippers; female use retained.",
+        "description": "JP indoor shoes not necessarily slippers; female use retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0636",
+      "item_id": 636,
+      "jp_record": {
+        "index": 110,
+        "item_id": 636,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2955088,
+        "name": {
+          "offset": 3558400,
+          "text": "佐伯のはだし",
+          "raw_hex": "8db2948c82cc82cd82be82b5",
+          "pointer_offset": 2955104
+        },
+        "description": {
+          "offset": 3558416,
+          "text": "靴をはかないと足元から冷える",
+          "raw_hex": "8c4382f082cd82a982c882a282c691ab8cb382a982e797e282a682e9",
+          "pointer_offset": 2955108
+        },
+        "model": {
+          "offset": 3558448,
+          "text": "item_0636_shoes_j_pl02_map.imd",
+          "raw_hex": "6974656d5f303633365f73686f65735f6a5f706c30325f6d61702e696d64",
+          "pointer_offset": 2955132
+        }
+      },
+      "source_en_record": {
+        "index": 110,
+        "item_id": 636,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2957008,
+        "name": {
+          "offset": 3563296,
+          "text": "Amber's Bare Foot",
+          "raw_hex": "416d6265722773204261726520466f6f74",
+          "pointer_offset": 2957024
+        },
+        "description": {
+          "offset": 3563328,
+          "text": "Feet get cold if shoes are not worn.",
+          "raw_hex": "466565742067657420636f6c642069662073686f657320617265206e6f7420776f726e2e",
+          "pointer_offset": 2957028
+        },
+        "model": {
+          "offset": 3563376,
+          "text": "item_0636_shoes_j_pl02_map.imd",
+          "raw_hex": "6974656d5f303633365f73686f65735f6a5f706c30325f6d61702e696d64",
+          "pointer_offset": 2957052
+        }
+      },
+      "jp_record_hex": "260c260c0100ffff7c02000001000000803b4600903b46000000000000000100010000000100127206000000b03b4600030000000000803f0000803fffffffff00000000e0dd3c0000000000",
+      "us_record_hex": "260c260c0100ffff7c02000001000000a04e4600c04e46000000000000000100010000000100127206000000f04e4600030000000000803f0000803fffffffff0000000060e53c0000000000",
+      "target_en": {
+        "name": "Saeki's Bare Feet",
+        "description": "You get cold from the feet up without shoes."
+      },
+      "reason": {
+        "name": "JP Saeki name follows project glossary, no US Amber. Bare feet plural and cold starting at feet preserved.",
+        "description": "JP Saeki name follows project glossary, no US Amber. Bare feet plural and cold starting at feet preserved."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    }
+  ]
+}

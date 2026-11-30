@@ -1,0 +1,60 @@
+{
+  "segment": "U03",
+  "reviewer": "independent C",
+  "findings": [
+    {
+      "id": "U03-R01",
+      "type": "editorial",
+      "status": "accepted_after_second_JP_check",
+      "key": "RELATE.BIN:record@0x00002100",
+      "jp": "兄の部屋を訪れた際、殺害されている兄を発見。\n兄が[PIL,2]に用意していたクリスマスプレゼントの\nオルゴールを見ている時に韮沢署の刑事が現れ、\n逮捕される。",
+      "source_en": "After finding her brother murdered in his room,\nshe was arrested by police while she looked\nat a music box that her brother gave her.",
+      "target_en": "Upon visiting her brother's room, she finds him murdered. While looking at a music box he had prepared as a Christmas present for [PIL,2], a Nirasawa Police Station detective appears and arrests her.",
+      "proposed_en": "Upon visiting her brother's room, she finds him murdered. As she looks at a music box he had prepared as a Christmas present for [PIL,2], a Nirasawa Police Station detective appears and arrests her.",
+      "reason_ru": "В текущем While looking..., a detective appears причастный оборот грамматически относится к detective, хотя JP смотрит она. Явное As she looks сохраняет действия и участников без добавлений."
+    },
+    {
+      "id": "U03-R02",
+      "type": "meaning_context",
+      "status": "accepted_after_second_JP_check",
+      "key": "RELATE.BIN:record@0x00001660",
+      "jp": "自宅だというマンションに向かう途中に出会った男女。\n女性の方は具合が悪そうだった。",
+      "source_en": "A man and woman who recently met\nThe woman looked like she was very sick.",
+      "target_en": "A man and woman met on the way to an apartment building said to be their home. The woman looked unwell.",
+      "proposed_en": "A man and a woman encountered on the way to an apartment building said to be home. The woman looked unwell.",
+      "reason_ru": "JP опускает субъект пути и владельца 自宅. Текущий their home связывает квартиру именно с парой, чего эта строка не доказывает. Предложена нейтрализация владельца; точный субъект/владелец остаётся context_pending до отдельного сценического доказательства."
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "C01",
+      "key": "RELATE.BIN:record@0x00001660",
+      "status": "context_pending",
+      "detail": "Exact home owner and journey subject not proved; proposed neutralization does not resolve them."
+    },
+    {
+      "id": "C02",
+      "key": "RELATE.BIN:record@0x00002440",
+      "status": "source_inconsistency_pending",
+      "detail": "Only PIL2 in JP, no fixed Satoshi. No inferred correction from adjacent profiles or US."
+    },
+    {
+      "id": "C03",
+      "status": "layout_runtime_pending",
+      "detail": "Actual relation screen profile stages, width/font/rows, dynamic names, buffers, pagination and automatic timing unverified. No new page commands introduced; no guarantee renderer output stays same."
+    },
+    {
+      "id": "C04",
+      "status": "proposed_names_not_official",
+      "detail": "Fushiyama Ward reading and project Latin names not asserted official."
+    }
+  ],
+  "pending_target_findings": 0,
+  "canonical_sha256": {
+    "translation/segments/U03/unmarked.json": "e5d3b2d63c71854cd474df430df454c44ac69ab0038d4135c2ffbde17d510fbb",
+    "translation/segments/U03/manifest.json": "e3bd3ffd7fb8a9cef3b6171279a5fbf19c7f2345a9bb1a9f88f5dc5bcdc098b9",
+    "translation/segments/U03/name_policy_edits.json": "b2bf151c6d9515ebbc53eab021b17ca9ff22135aa9116467ea01371ca26371a4",
+    "translation/segments/U03/mascot_policy_edits.json": "bd3919a9436f3e3192e1a5544b2c0e4f7e09f977d0fafb3a1267ea8ec86e36c9"
+  },
+  "final_snapshot_reference": "final_receipt.json"
+}

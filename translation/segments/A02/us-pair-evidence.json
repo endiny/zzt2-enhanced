@@ -1,0 +1,42 @@
+{
+  "segment": "A02",
+  "entries": [
+    {
+      "jp_key": "RADIO.BIN:record@0x00001850",
+      "jp": "災害情報局",
+      "source_en_record": {
+        "key": "RADIO.BIN:record@0x000017D0",
+        "file": "RADIO.BIN",
+        "source_file": "RADIO.BIN",
+        "record_offset": 6096,
+        "offset": 7504,
+        "pointer_offsets": [
+          6100
+        ],
+        "jp": "Emergancy News Station",
+        "jp_raw_hex": "456d657267616e6379204e6577732053746174696f6e",
+        "record_flags": 16842751
+      },
+      "comparison_status": "author_read_not_independent"
+    },
+    {
+      "jp_key": "RADIO.BIN:record@0x00001870",
+      "jp": "バラエティ局",
+      "source_en_record": {
+        "key": "RADIO.BIN:record@0x000017F0",
+        "file": "RADIO.BIN",
+        "source_file": "RADIO.BIN",
+        "record_offset": 6128,
+        "offset": 7536,
+        "pointer_offsets": [
+          6132
+        ],
+        "jp": "Variety Station",
+        "jp_raw_hex": "566172696574792053746174696f6e",
+        "record_flags": 16842751
+      },
+      "comparison_status": "author_read_not_independent"
+    }
+  ],
+  "offsets_not_sole_basis": true
+}

@@ -1,0 +1,38 @@
+{
+  "status": "bounded_checkpoint_closed_integration_hold_code_finding_open",
+  "reviewer": "independent C",
+  "code_SHA256": {
+    "scripts/en_catalog.py": "83897a5c2a324e245ecd65d352e75770199714fb5e0c3b1c72bee46e86e2b302",
+    "tests/test_en_catalog.py": "3abf993b300468153123b616364b27d73c46ea8d37edfb22ac5ae747a5082139"
+  },
+  "tests": "27 catalog/resolver tests passed independently",
+  "case_receipt": "choice_12918_independent_review.json",
+  "case_status": "conditional geometry verified; scene-style provenance unresolved; prompt unapproved; integration_allowed=false",
+  "scope": "Current compiler postchecks only; no further scene research, no profile assignment/candidate/ISO changes.",
+  "positive_checks": [
+    "Complete-group key presence and required_recipe_settings validated before compile.",
+    "Exact laid hash checks each active unit against its assigned profile map.",
+    "Plain ASCII, no brackets/percent, one-row geometry, odd-byte native measurement, grid bounds and full last quad checked after compilation.",
+    "Actual source-derived case geometry independently recomputed: native408/scaled429 <= dynamic432, conditional style path only."
+  ],
+  "finding": {
+    "id": "S01-CODE-R03",
+    "priority": "medium",
+    "status": "accepted_after_independent_recheck",
+    "file": "scripts/en_catalog.py",
+    "location": "per-entry approved_targets_sha256 check plus postcompiled_targets/native_choice_plain24 loop",
+    "title": "Shared case map hashes are not checked for mapped units assigned a different profile",
+    "detail_ru": "Complete-group guard проверяет только наличие всех ключей map среди active_keys. Exact SHA проверяется только по собственному profile каждой unit. Если profileA map включает A и B, но B назначен profileB без approved map, изменённый B проходит group presence и geometry без проверки profileA.approved_targets_sha256[B].",
+    "repro": "Isolated two-unit CatalogTests fixture: profileA maps both i*33 hashes; A uses profileA/native_choice_plain24, B uses separate plain profileB and current target j*33. Both metrics12 fit432, compile succeeds although mapped B hash differs. No original inputs/canonical profiles changed.",
+    "recommendation": "In shared/group postcheck compare every mapped unit compiled target SHA to its approved map; optionally require all mapped units to own the same bounded case profile. Add cross-profile member negative test.",
+    "scope_limit": "No actual S01 profile/candidate assigned; current2073 has no new case profile. This does not invalidate the exact baseline or conditional arithmetic. Fix needed before relying on complete-group proof for integration.",
+    "recheck": "item_names_2095_receipt.json"
+  },
+  "code_changed": false,
+  "PO_changed": false,
+  "profiles_changed": false,
+  "recipe_changed": false,
+  "ISO_written": false,
+  "runtime_verified": false,
+  "next": "Root holds integration and records code finding. No additional scene research performed."
+}

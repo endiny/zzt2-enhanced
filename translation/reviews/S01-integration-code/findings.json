@@ -1,0 +1,55 @@
+{
+  "status": "all2findings_closed",
+  "findings": [
+    {
+      "id": "S01-CODE-R01",
+      "priority": "high",
+      "status": "accepted_after_independent_recheck",
+      "file": "scripts/en_catalog.py",
+      "lines": [
+        420,
+        423,
+        424
+      ],
+      "title": "Новый candidate entry может сам объявить себя frozen baseline и обойти неизвестные bounds",
+      "detail_ru": "layout_mode отсутствует → frozen_baseline для любой инструкции любого recipe_path. Код не сверяет такую инструкцию с каноническими 2073 baseline entries. Автор нового рецепта может скопировать шаблон frozen entry и поставить initial_normalized_sha256 от нового PO-текста: same=True, строки/колонки не проверяются и wrap не вызывается. Существующий profile object с rows/columns=None достаточен. Режим profile корректно защищён, но его выбор для новых записей остаётся договорённостью вне кода.",
+      "repro": "Изолированный CatalogTests fixture: новый текст, rows=None, columns=None, без layout_mode, initial fingerprint от нового текста, подходящий initial_whitespace. compile_current успешно возвращает target, changed_active_units=[], explicitly_profiled_units=[].",
+      "expected": "Только точно зафиксированные исторические baseline entries могут сохранять frozen whitespace. Для любой новой инструкции принудительный profile mode / отказ при frozen или отсутствующем mode, независимо от caller-provided fingerprint.",
+      "suggestion": "Зафиксировать allowlist исторических instructions с unit+file+selector+initial layout proof (отдельный версионируемый baseline registry либо строгая сверка с immutable baseline fingerprint), не с расширяемым candidate recipe. Добавить negative tests на новый unit/fresh selector и spoofed initial hash, при omitted mode и explicit frozen_baseline. Сохранить точное поведение 2073 старых entries.",
+      "scope_limit": "Это воспроизводимый API/compile guard bypass; не утверждает фактическое включение unsafe entry в ISO. Active recipe2073 не изменён.",
+      "repro_new_unit": "Подтверждено также с новым unit review_only_new_unit_not_in_2073_baseline, отсутствующим в исходном recipe. Полный valid metadata stamp обновлён в temp fixture, profile rows/columns=None, omitted mode + forged fingerprint. compile_current успешно вернул active_entries=1 и пустые changed/profiled списки.",
+      "recheck": "recheck.json"
+    },
+    {
+      "id": "S01-CODE-R02",
+      "priority": "medium",
+      "status": "accepted_after_independent_recheck",
+      "file": "scripts/en_catalog.py",
+      "lines": [
+        483,
+        484,
+        485
+      ],
+      "title": "Профиль изменился и текст переразложен, но spec хранит прежние max bounds",
+      "detail_ru": "После изменения profile_sha frozen entry попадает в wrap branch. Однако entry.update(max_line_length/max_lines) вызывается только mode==profile. В итоге фактическая перераскладка идёт по новым лимитам, а итоговая spec объявляет прежние лимиты instruction.",
+      "repro": "CatalogTests fixture, неизменный PO, исходный frozen instruction39/4, профиль изменён на20/20, metadata sync. compile_current reports changed_active_units=[key], но output max_line_length=39,max_lines=4.",
+      "suggestion": "Записывать актуальные columns/rows при любом выполненном reflow. Frozen same path оставить без изменений, чтобы2073 baseline воспроизводился точно. Добавить проверку output max_* после изменения известного профиля с unchanged text.",
+      "scope_limit": "Wrap действительно вызван, обхода новых bounds не обнаружено. Это несоответствие выходных метаданных и проверенного профиля, не утверждение ошибки игрового renderer."
+    }
+  ],
+  "reviewed_sha256": {
+    "scripts/en_catalog.py": "f9402afd2a72cf62e042b95a5c1fc28c1bcb9589a27eb8de9ab1309d96c3b147",
+    "scripts/build.py": "1538dc1d56d9cb333866414f2a4108b449705ec1540f0c82670674f39f96906c",
+    "tests/test_en_catalog.py": "03ec0679e4a1aab31aca5d554486029633f32a9984eb663a7bb3458dd57d9a00",
+    "scripts/compile_chapter1_bank.py": "b965e31db3591c0c145e9da512fcf5b05e440543cc512a3699dac20d4c174f55",
+    "scripts/imenu_text_layout.py": "80db5a43ff8bb098c9213c2c856ba485d3b0e953cebf9f6a16789b39d76d3fb0",
+    "scripts/global_text_bank.py": "183a35bdc55974489e0d2be6659a14128f17cce1ad97324780b0f0d17a82b533",
+    "scripts/build_chapter1.py": "16b30ee79198e798422cee31c53165f7ff913de9f5d1d90a75173aaf57f9368c",
+    "translation/recipes/en_current.json": "92ea1904294e04f8e6a3a4e94b108eff4bb74de0e499a7a0ec9b587e3191b348",
+    "translation/layout/en_profiles.json": "088e8d11604d20960f6b746bfc8d34c06001d04c93aa5c8f8dd32465dde9664d",
+    "translation/bindings/en_catalog.json": "b46748c8ee638025dfd595a407aa4256df045dcf858a48a974018448aaae1e87",
+    "docs/en-catalog-migration.md": "00d970bfe3b7d4955cf86036b08f3578974a5899189f1b556b35aaf87e13840a"
+  },
+  "pending_findings": 0,
+  "final_recheck": "final_receipt.json"
+}

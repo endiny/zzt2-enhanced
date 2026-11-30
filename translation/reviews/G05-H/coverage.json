@@ -1,0 +1,379 @@
+{
+  "segment": "G05-H",
+  "reviewer": "independent C",
+  "author": "root",
+  "order": "All6 JP first, then US/EN; fresh table bindings separate.",
+  "fields": 6,
+  "entries": [
+    {
+      "key": "CHAR_017.display",
+      "character_id": 17,
+      "field": "display",
+      "jp": "男子生徒",
+      "source_en": "Male Student",
+      "target_en": "Male Student",
+      "JP_binding": {
+        "table_offset": 3174516,
+        "flags": 15,
+        "pointer_offset": 3174524,
+        "pointer_va": 4654112,
+        "offset": 3609760,
+        "text": "男子生徒",
+        "raw_hex": "926a8e7190b6936b",
+        "table_record_hex": "0f00000011000000200447003004470030044700"
+      },
+      "US_binding": {
+        "table_offset": 3176436,
+        "flags": 15,
+        "pointer_offset": 3176444,
+        "pointer_va": 4660168,
+        "offset": 3615816,
+        "text": "Male Student",
+        "raw_hex": "4d616c652053747564656e74",
+        "table_record_hex": "0f00000011000000c81b4700c81b4700c81b4700"
+      },
+      "verdict": "JP_US_meaning_and_English_checked",
+      "note": "辛そう apparent distress retained, not specific diagnosis or proven pain cause.",
+      "source_entry": {
+        "key": "CHAR_017.display",
+        "character_id": 17,
+        "field": "display",
+        "jp": {
+          "table_offset": 3174516,
+          "flags": 15,
+          "pointer_offset": 3174524,
+          "pointer_va": 4654112,
+          "offset": 3609760,
+          "text": "男子生徒",
+          "raw_hex": "926a8e7190b6936b",
+          "table_record_hex": "0f00000011000000200447003004470030044700"
+        },
+        "source_en": {
+          "table_offset": 3176436,
+          "flags": 15,
+          "pointer_offset": 3176444,
+          "pointer_va": 4660168,
+          "offset": 3615816,
+          "text": "Male Student",
+          "raw_hex": "4d616c652053747564656e74",
+          "table_record_hex": "0f00000011000000c81b4700c81b4700c81b4700"
+        },
+        "target_en": "Male Student",
+        "us_decision": "retained",
+        "reason": "Good US matches JP in this precise field; retained.",
+        "classification": "role_or_name_candidate",
+        "status": "draft",
+        "timing": "manual_candidate_runtime_unverified"
+      }
+    },
+    {
+      "key": "CHAR_017.surname",
+      "character_id": 17,
+      "field": "surname",
+      "jp": "辛そうな男子生徒",
+      "source_en": "Male Student",
+      "target_en": "Male Student Who Looks Distressed",
+      "JP_binding": {
+        "table_offset": 3174516,
+        "flags": 15,
+        "pointer_offset": 3174528,
+        "pointer_va": 4654128,
+        "offset": 3609776,
+        "text": "辛そうな男子生徒",
+        "raw_hex": "906882bb82a482c8926a8e7190b6936b",
+        "table_record_hex": "0f00000011000000200447003004470030044700"
+      },
+      "US_binding": {
+        "table_offset": 3176436,
+        "flags": 15,
+        "pointer_offset": 3176448,
+        "pointer_va": 4660168,
+        "offset": 3615816,
+        "text": "Male Student",
+        "raw_hex": "4d616c652053747564656e74",
+        "table_record_hex": "0f00000011000000c81b4700c81b4700c81b4700"
+      },
+      "verdict": "JP_US_meaning_and_English_checked",
+      "note": "辛そう apparent distress retained, not specific diagnosis or proven pain cause.",
+      "source_entry": {
+        "key": "CHAR_017.surname",
+        "character_id": 17,
+        "field": "surname",
+        "jp": {
+          "table_offset": 3174516,
+          "flags": 15,
+          "pointer_offset": 3174528,
+          "pointer_va": 4654128,
+          "offset": 3609776,
+          "text": "辛そうな男子生徒",
+          "raw_hex": "906882bb82a482c8926a8e7190b6936b",
+          "table_record_hex": "0f00000011000000200447003004470030044700"
+        },
+        "source_en": {
+          "table_offset": 3176436,
+          "flags": 15,
+          "pointer_offset": 3176448,
+          "pointer_va": 4660168,
+          "offset": 3615816,
+          "text": "Male Student",
+          "raw_hex": "4d616c652053747564656e74",
+          "table_record_hex": "0f00000011000000c81b4700c81b4700c81b4700"
+        },
+        "target_en": "Male Student Who Looks Distressed",
+        "us_decision": "JP_correction",
+        "reason": "Restore exact JP role/detail or original disclosure level omitted/changed by US; preserve generic display separately. No invented proper identity. See full JP/US and context questions.",
+        "classification": "role_or_name_candidate",
+        "status": "draft",
+        "timing": "manual_candidate_runtime_unverified"
+      }
+    },
+    {
+      "key": "CHAR_017.given",
+      "character_id": 17,
+      "field": "given",
+      "jp": "辛そうな男子生徒",
+      "source_en": "Male Student",
+      "target_en": "Male Student Who Looks Distressed",
+      "JP_binding": {
+        "table_offset": 3174516,
+        "flags": 15,
+        "pointer_offset": 3174532,
+        "pointer_va": 4654128,
+        "offset": 3609776,
+        "text": "辛そうな男子生徒",
+        "raw_hex": "906882bb82a482c8926a8e7190b6936b",
+        "table_record_hex": "0f00000011000000200447003004470030044700"
+      },
+      "US_binding": {
+        "table_offset": 3176436,
+        "flags": 15,
+        "pointer_offset": 3176452,
+        "pointer_va": 4660168,
+        "offset": 3615816,
+        "text": "Male Student",
+        "raw_hex": "4d616c652053747564656e74",
+        "table_record_hex": "0f00000011000000c81b4700c81b4700c81b4700"
+      },
+      "verdict": "JP_US_meaning_and_English_checked",
+      "note": "辛そう apparent distress retained, not specific diagnosis or proven pain cause.",
+      "source_entry": {
+        "key": "CHAR_017.given",
+        "character_id": 17,
+        "field": "given",
+        "jp": {
+          "table_offset": 3174516,
+          "flags": 15,
+          "pointer_offset": 3174532,
+          "pointer_va": 4654128,
+          "offset": 3609776,
+          "text": "辛そうな男子生徒",
+          "raw_hex": "906882bb82a482c8926a8e7190b6936b",
+          "table_record_hex": "0f00000011000000200447003004470030044700"
+        },
+        "source_en": {
+          "table_offset": 3176436,
+          "flags": 15,
+          "pointer_offset": 3176452,
+          "pointer_va": 4660168,
+          "offset": 3615816,
+          "text": "Male Student",
+          "raw_hex": "4d616c652053747564656e74",
+          "table_record_hex": "0f00000011000000c81b4700c81b4700c81b4700"
+        },
+        "target_en": "Male Student Who Looks Distressed",
+        "us_decision": "JP_correction",
+        "reason": "Restore exact JP role/detail or original disclosure level omitted/changed by US; preserve generic display separately. No invented proper identity. See full JP/US and context questions.",
+        "classification": "role_or_name_candidate",
+        "status": "draft",
+        "timing": "manual_candidate_runtime_unverified"
+      }
+    },
+    {
+      "key": "CHAR_018.display",
+      "character_id": 18,
+      "field": "display",
+      "jp": "男子生徒",
+      "source_en": "Male Student",
+      "target_en": "Male Student",
+      "JP_binding": {
+        "table_offset": 3174536,
+        "flags": 65551,
+        "pointer_offset": 3174544,
+        "pointer_va": 4654112,
+        "offset": 3609760,
+        "text": "男子生徒",
+        "raw_hex": "926a8e7190b6936b",
+        "table_record_hex": "0f00010012000000200447005004470050044700"
+      },
+      "US_binding": {
+        "table_offset": 3176456,
+        "flags": 65551,
+        "pointer_offset": 3176464,
+        "pointer_va": 4660168,
+        "offset": 3615816,
+        "text": "Male Student",
+        "raw_hex": "4d616c652053747564656e74",
+        "table_record_hex": "0f00010012000000c81b4700c81b4700c81b4700"
+      },
+      "verdict": "JP_US_meaning_and_English_checked",
+      "note": "くたびれた worn-out fatigue retained, distinct from apparent distress. Generic display unchanged.",
+      "source_entry": {
+        "key": "CHAR_018.display",
+        "character_id": 18,
+        "field": "display",
+        "jp": {
+          "table_offset": 3174536,
+          "flags": 65551,
+          "pointer_offset": 3174544,
+          "pointer_va": 4654112,
+          "offset": 3609760,
+          "text": "男子生徒",
+          "raw_hex": "926a8e7190b6936b",
+          "table_record_hex": "0f00010012000000200447005004470050044700"
+        },
+        "source_en": {
+          "table_offset": 3176456,
+          "flags": 65551,
+          "pointer_offset": 3176464,
+          "pointer_va": 4660168,
+          "offset": 3615816,
+          "text": "Male Student",
+          "raw_hex": "4d616c652053747564656e74",
+          "table_record_hex": "0f00010012000000c81b4700c81b4700c81b4700"
+        },
+        "target_en": "Male Student",
+        "us_decision": "retained",
+        "reason": "Good US matches JP in this precise field; retained.",
+        "classification": "role_or_name_candidate",
+        "status": "draft",
+        "timing": "manual_candidate_runtime_unverified"
+      }
+    },
+    {
+      "key": "CHAR_018.surname",
+      "character_id": 18,
+      "field": "surname",
+      "jp": "くたびれた男子生徒",
+      "source_en": "Male Student",
+      "target_en": "Worn-Out Male Student",
+      "JP_binding": {
+        "table_offset": 3174536,
+        "flags": 65551,
+        "pointer_offset": 3174548,
+        "pointer_va": 4654160,
+        "offset": 3609808,
+        "text": "くたびれた男子生徒",
+        "raw_hex": "82ad82bd82d182ea82bd926a8e7190b6936b",
+        "table_record_hex": "0f00010012000000200447005004470050044700"
+      },
+      "US_binding": {
+        "table_offset": 3176456,
+        "flags": 65551,
+        "pointer_offset": 3176468,
+        "pointer_va": 4660168,
+        "offset": 3615816,
+        "text": "Male Student",
+        "raw_hex": "4d616c652053747564656e74",
+        "table_record_hex": "0f00010012000000c81b4700c81b4700c81b4700"
+      },
+      "verdict": "JP_US_meaning_and_English_checked",
+      "note": "くたびれた worn-out fatigue retained, distinct from apparent distress. Generic display unchanged.",
+      "source_entry": {
+        "key": "CHAR_018.surname",
+        "character_id": 18,
+        "field": "surname",
+        "jp": {
+          "table_offset": 3174536,
+          "flags": 65551,
+          "pointer_offset": 3174548,
+          "pointer_va": 4654160,
+          "offset": 3609808,
+          "text": "くたびれた男子生徒",
+          "raw_hex": "82ad82bd82d182ea82bd926a8e7190b6936b",
+          "table_record_hex": "0f00010012000000200447005004470050044700"
+        },
+        "source_en": {
+          "table_offset": 3176456,
+          "flags": 65551,
+          "pointer_offset": 3176468,
+          "pointer_va": 4660168,
+          "offset": 3615816,
+          "text": "Male Student",
+          "raw_hex": "4d616c652053747564656e74",
+          "table_record_hex": "0f00010012000000c81b4700c81b4700c81b4700"
+        },
+        "target_en": "Worn-Out Male Student",
+        "us_decision": "JP_correction",
+        "reason": "Restore exact JP role/detail or original disclosure level omitted/changed by US; preserve generic display separately. No invented proper identity. See full JP/US and context questions.",
+        "classification": "role_or_name_candidate",
+        "status": "draft",
+        "timing": "manual_candidate_runtime_unverified"
+      }
+    },
+    {
+      "key": "CHAR_018.given",
+      "character_id": 18,
+      "field": "given",
+      "jp": "くたびれた男子生徒",
+      "source_en": "Male Student",
+      "target_en": "Worn-Out Male Student",
+      "JP_binding": {
+        "table_offset": 3174536,
+        "flags": 65551,
+        "pointer_offset": 3174552,
+        "pointer_va": 4654160,
+        "offset": 3609808,
+        "text": "くたびれた男子生徒",
+        "raw_hex": "82ad82bd82d182ea82bd926a8e7190b6936b",
+        "table_record_hex": "0f00010012000000200447005004470050044700"
+      },
+      "US_binding": {
+        "table_offset": 3176456,
+        "flags": 65551,
+        "pointer_offset": 3176472,
+        "pointer_va": 4660168,
+        "offset": 3615816,
+        "text": "Male Student",
+        "raw_hex": "4d616c652053747564656e74",
+        "table_record_hex": "0f00010012000000c81b4700c81b4700c81b4700"
+      },
+      "verdict": "JP_US_meaning_and_English_checked",
+      "note": "くたびれた worn-out fatigue retained, distinct from apparent distress. Generic display unchanged.",
+      "source_entry": {
+        "key": "CHAR_018.given",
+        "character_id": 18,
+        "field": "given",
+        "jp": {
+          "table_offset": 3174536,
+          "flags": 65551,
+          "pointer_offset": 3174552,
+          "pointer_va": 4654160,
+          "offset": 3609808,
+          "text": "くたびれた男子生徒",
+          "raw_hex": "82ad82bd82d182ea82bd926a8e7190b6936b",
+          "table_record_hex": "0f00010012000000200447005004470050044700"
+        },
+        "source_en": {
+          "table_offset": 3176456,
+          "flags": 65551,
+          "pointer_offset": 3176472,
+          "pointer_va": 4660168,
+          "offset": 3615816,
+          "text": "Male Student",
+          "raw_hex": "4d616c652053747564656e74",
+          "table_record_hex": "0f00010012000000c81b4700c81b4700c81b4700"
+        },
+        "target_en": "Worn-Out Male Student",
+        "us_decision": "JP_correction",
+        "reason": "Restore exact JP role/detail or original disclosure level omitted/changed by US; preserve generic display separately. No invented proper identity. See full JP/US and context questions.",
+        "classification": "role_or_name_candidate",
+        "status": "draft",
+        "timing": "manual_candidate_runtime_unverified"
+      }
+    }
+  ],
+  "canonical_sha256": {
+    "translation/segments/G05-H/names.json": "ee843a038b3c2fe623a45c3898730ccaace83687fe738da98dcb57bd3ce54533",
+    "translation/segments/G05-H/manifest.json": "617010ed52e025877d8bb70222c309fec8221cc631ad24ae69330698e288fc48"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "status": "superseded_before_implementation_by_panel_geometry_revision",
+  "runtime_verified": false,
+  "sources": [
+    {
+      "path": "extracted\\jp\\disc\\SLPS_256.06",
+      "sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964"
+    },
+    {
+      "path": "extracted\\jp\\archives\\ROOT\\OVERLAY\\DISC\\ATLAS.BIN",
+      "sha256": "f40029917ed8a1a7bf75aa29b8dd63b0bf5590a1534cb515c2f8b3d3124fd769"
+    },
+    {
+      "path": "extracted\\jp\\archives\\ROOT\\OVERLAY\\DISC\\ATLAS_T1.BIN",
+      "sha256": "3e3b5eb73e8d9461212a69fab2ab32751319783b1945c59f0c641f7081896f75"
+    }
+  ],
+  "targets": [
+    {
+      "record_offset": "0x2dc760",
+      "record_VA": "0x3db6e0",
+      "text": "Tomisaka Civic Disaster Center",
+      "chars": 30,
+      "fullstep16_end": 480,
+      "fullstep10_end": 300,
+      "metric10_end": 174
+    },
+    {
+      "record_offset": "0x2dc780",
+      "record_VA": "0x3db700",
+      "text": "Tomisaka Civic Disaster Center 1F",
+      "chars": 33,
+      "fullstep16_end": 528,
+      "fullstep10_end": 330,
+      "metric10_end": 189
+    },
+    {
+      "record_offset": "0x2dc7a0",
+      "record_VA": "0x3db720",
+      "text": "Tomisaka Civic Disaster Center 2F",
+      "chars": 33,
+      "fullstep16_end": 528,
+      "fullstep10_end": 330,
+      "metric10_end": 190
+    }
+  ],
+  "source_chain": [
+    "ATLAS_T1@85E360 group descriptor +4/+8 -> record3DB6E0",
+    "ATLAS_T1@85E300 floor entry+8/+C -> record3DB700; @85E320 ->3DB720",
+    "ATLAS list type2:718CBC calls71B370 ->21D780 returns floor-entry+8/+C record;71B41C loads record+4",
+    "718CC8 moves text to s2;718D10 positions text;718E60 calls32F100(s2)"
+  ],
+  "font": {
+    "window": 7,
+    "window_pixels": [
+      1280,
+      448
+    ],
+    "quad": [
+      16,
+      18
+    ],
+    "step": [
+      16,
+      18
+    ],
+    "text_positions_mode0": [
+      44,
+      103,
+      44,
+      135,
+      44,
+      167,
+      44,
+      199,
+      44,
+      231
+    ],
+    "text_positions_mode1": [
+      409,
+      103,
+      409,
+      135,
+      409,
+      167,
+      409,
+      199,
+      409,
+      231
+    ]
+  },
+  "guards": [
+    {
+      "source": "extracted\\jp\\archives\\ROOT\\OVERLAY\\DISC\\ATLAS.BIN",
+      "VA": "0x718cbc",
+      "hex": "dc6c1c0c2d200000020000102d9040002d900000"
+    },
+    {
+      "source": "extracted\\jp\\archives\\ROOT\\OVERLAY\\DISC\\ATLAS.BIN",
+      "VA": "0x718d10",
+      "hex": "88bd0c0c0400458c"
+    },
+    {
+      "source": "extracted\\jp\\archives\\ROOT\\OVERLAY\\DISC\\ATLAS.BIN",
+      "VA": "0x718e58",
+      "hex": "dcbc0c0c0000000040bc0c0c2d204002"
+    },
+    {
+      "source": "extracted\\jp\\archives\\ROOT\\OVERLAY\\DISC\\ATLAS.BIN",
+      "VA": "0x71aa04",
+      "hex": "070004241000bfff2d2800000400b5e72d30000000050724c0010824c8c10c0c0000b4e730bf0c0c07000424ff0f023c98bd0c0cffff443410000424b8bc0c0c1200052410000424a8bc0c0c12000524a4bc0c0c2d200000"
+    },
+    {
+      "source": "extracted\\jp\\archives\\ROOT\\OVERLAY\\DISC\\ATLAS.BIN",
+      "VA": "0x71b404",
+      "hex": "e075080c0c00848c0300401400000000020000102d1000000400428c"
+    },
+    {
+      "source": "extracted\\jp\\disc\\SLPS_256.06",
+      "VA": "0x21d780",
+      "hex": "e0ffbd271000bfff0000b07f2d8080001000848c0300810400000000030000102d1000008426060c000000000800038e07006010000000000c00048e04008010000000000a206200030000102d108000fdff00102d2060001000bfdf0000b07b"
+    },
+    {
+      "source": "extracted\\jp\\disc\\SLPS_256.06",
+      "VA": "0x32f290",
+      "hex": "88c5838f0800e003400064ac0000000088c5838f200064ac88c5838f240065ac88c5868f1000c38c1a006400121800000000c3ac88c5848f1400838c1a006570121800700800e003040083ac0000000088c5838f180064ac88c5838f1c0065ac88c5838f200064ac88c5838f240065ac88c5868f1000c38c1a006400121800000000c3ac88c5848f1400838c1a006570"
+    },
+    {
+      "source": "extracted/jp/disc/SLPS_256.06",
+      "VA": "0x331b18",
+      "hex": "88c5868f0800c78c2800c68c2130e6001e0066a488c5868f0c00c78c2c00c68c2130e600200066a488c5868f1800c68c220066a488c5868f1c00c68c240066a4"
+    }
+  ],
+  "proposal": {
+    "method": "conditional UI-only horizontal quad/step override around native print; no PO/text change",
+    "condition": "text pointer equals CURRENT dereferenced record+4 from any of3DB6E0/700/720, preferably window7/list draw bounded",
+    "fields": {
+      "quad_x": "+0x18",
+      "quad_y": "+0x1C",
+      "step_x": "+0x20",
+      "step_y": "+0x24"
+    },
+    "override": {
+      "quad_x": 10,
+      "step_x": 10,
+      "quad_y": 18,
+      "step_y": 18
+    },
+    "preserve": [
+      "logical columns/rows +0/+4",
+      "window dimensions +0x10/+0x14",
+      "original X/Y",
+      "all text and source record bindings"
+    ],
+    "restore": "restore quad_x/step_x after print for every path, preserve registers/ra/delay slot",
+    "grid_warning": "Do not call public setters with unchanged1280-wide window: Q/S10 changes80x24=1920 to128x24=3072 cells >2100. Direct scoped field override must preserve logical80x24 grid, or independently prove alternate bounded window setup.",
+    "fit_status": "WITHDRAWN: screenshot pixel coordinate scale was not native; fullstep330 cannot be approved against actual pane.",
+    "newline": "Not approved; raw single-line print and list row spacing32 must not be assumed to support LF",
+    "scope_note": "1F/2F list path exact; generic group label pointer known, but its distinct display context not independently traced end-to-end",
+    "queued_quad_snapshot_proof": "32F100 calls331910 per character;331B40..54 copies currentfont+18/+1C into per-glyph queued packet+22/+24. Restoring font after32F100 does not enlarge already queued glyphs. Coordinates copied331B18..3C."
+  },
+  "graphics": {
+    "frame_title": "Not proven as texture or dynamic by this bounded review. Labels are dynamic strings. Do not claim title/frame provenance from screenshot.",
+    "user_screenshot": "full MAPSELECT screenshot confirms panel overflow, no reliable native pixel scaling from cropped screenshot alone"
+  },
+  "next_step": "Root implements narrow guarded UI patch; independent source/code and in-memory fixture review; actual MAPSELECT playtest remains required"
+}

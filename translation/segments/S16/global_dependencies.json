@@ -1,0 +1,53 @@
+{
+  "segment": "S16",
+  "owner_queue": "G03",
+  "status": "draft",
+  "entries": [
+    {
+      "key": "SLPS_256.06:record@0x002DC0E0",
+      "file": "SLPS_256.06",
+      "record_offset": 2998496,
+      "offset": 3598104,
+      "pointer_offsets": [
+        2998500
+      ],
+      "jp": "乗る",
+      "jp_raw_hex": "8fe682e9",
+      "record_flags": 16973823,
+      "source_en": null,
+      "source_en_pair_status": "unmapped_no_same_offset_assumption",
+      "target_en": "Get in.",
+      "meaning_status": "draft",
+      "binding_status": "exact_constant_ELF_menu_call",
+      "source_call": {
+        "file": "M3_09_00.BIN",
+        "call_offset": 15824
+      },
+      "reason": "JP ride/get in versus not; exact original constant menu arguments, not runtime.",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC100",
+      "file": "SLPS_256.06",
+      "record_offset": 2998528,
+      "offset": 3598112,
+      "pointer_offsets": [
+        2998532
+      ],
+      "jp": "乗らない",
+      "jp_raw_hex": "8fe682e782c882a2",
+      "record_flags": 16973823,
+      "source_en": null,
+      "source_en_pair_status": "unmapped_no_same_offset_assumption",
+      "target_en": "Stay out.",
+      "meaning_status": "draft",
+      "binding_status": "exact_constant_ELF_menu_call",
+      "source_call": {
+        "file": "M3_09_00.BIN",
+        "call_offset": 15824
+      },
+      "reason": "JP ride/get in versus not; exact original constant menu arguments, not runtime.",
+      "runtime_verified": false
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ZZT2 English translation\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Game-Metadata-SHA256: 11b25b6b1b8b67cda19baada8d4402c074ea37e226f350d3321c20284b8596e1\n"
+"X-Source-Language: ja\n"
+
+#. game-id: segments/S04/global_dependencies::SLPS_256.06:record@0x00344510
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. reason: "Связный общий блок приготовления пищи. Прямые вызовы S04
+#. подтверждают варианты Add/Leave
+#. it/Cook; соседние стадии — контекстные зависимости, runtime не проверен.
+#. S04-R09: これから料理を始めます —
+#. объявление начала, не приказ Start cooking now. Нейтральное сообщение не
+#. добавляет субъекта I/we.
+#. Точный вызывающий путь пока только соседний cooking-context candidate,
+#. поэтому не превращать эту
+#. редактуру в утверждение runtime."
+msgctxt "segments/S04/global_dependencies::SLPS_256.06:record@0x00344510"
+msgid "これから料理を始めます"
+msgstr "Cooking will now begin."
+
+#. game-id: segments/S04/global_dependencies::SLPS_256.06:record@0x00344530
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. reason: "Связный общий блок приготовления пищи. Прямые вызовы S04
+#. подтверждают варианты Add/Leave
+#. it/Cook; соседние стадии — контекстные зависимости, runtime не проверен."
+msgctxt "segments/S04/global_dependencies::SLPS_256.06:record@0x00344530"
+msgid "料理に使う材料を選んでください"
+msgstr "Choose the ingredients to use."
+
+#. game-id: segments/S04/global_dependencies::SLPS_256.06:record@0x00344550
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. reason: "Связный общий блок приготовления пищи. Прямые вызовы S04
+#. подтверждают варианты Add/Leave
+#. it/Cook; соседние стадии — контекстные зависимости, runtime не проверен."
+msgctxt "segments/S04/global_dependencies::SLPS_256.06:record@0x00344550"
+msgid "もうひとつ材料を追加しますか？"
+msgstr "Add another ingredient?"
+
+#. game-id: segments/S04/global_dependencies::SLPS_256.06:record@0x00344570
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. reason: "Связный общий блок приготовления пищи. Прямые вызовы S04
+#. подтверждают варианты Add/Leave
+#. it/Cook; соседние стадии — контекстные зависимости, runtime не проверен.
+#. S04-R11: единая цель для
+#. exact ELF-key S02/S04; やめておく не утверждает отмену всей готовки."
+msgctxt "segments/S04/global_dependencies::SLPS_256.06:record@0x00344570"
+msgid "追加する"
+msgstr "Add."
+
+#. game-id: segments/S04/global_dependencies::SLPS_256.06:record@0x00344590
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. reason: "Связный общий блок приготовления пищи. Прямые вызовы S04
+#. подтверждают варианты Add/Leave
+#. it/Cook; соседние стадии — контекстные зависимости, runtime не проверен.
+#. S04-R11: единая цель для
+#. exact ELF-key S02/S04; やめておく не утверждает отмену всей готовки."
+msgctxt "segments/S04/global_dependencies::SLPS_256.06:record@0x00344590"
+msgid "やめておく"
+msgstr "Leave it."
+
+#. game-id: segments/S04/global_dependencies::SLPS_256.06:record@0x003445B0
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. reason: "Связный общий блок приготовления пищи. Прямые вызовы S04
+#. подтверждают варианты Add/Leave
+#. it/Cook; соседние стадии — контекстные зависимости, runtime не проверен."
+msgctxt "segments/S04/global_dependencies::SLPS_256.06:record@0x003445B0"
+msgid ""
+"材料の用意ができました\n"
+"料理を始めますか？"
+msgstr ""
+"The ingredients are ready.\n"
+"Start cooking?"
+
+#. game-id: segments/S04/global_dependencies::SLPS_256.06:record@0x003445D0
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. reason: "Связный общий блок приготовления пищи. Прямые вызовы S04
+#. подтверждают варианты Add/Leave
+#. it/Cook; соседние стадии — контекстные зависимости, runtime не проверен."
+msgctxt "segments/S04/global_dependencies::SLPS_256.06:record@0x003445D0"
+msgid ""
+"【[COOK]】が\n"
+"できあがりました"
+msgstr ""
+"\"[COOK]\"\n"
+"is ready."
+
+#. game-id: segments/S04/global_dependencies::SLPS_256.06:record@0x003445F0
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. reason: "Связный общий блок приготовления пищи. Прямые вызовы S04
+#. подтверждают варианты Add/Leave
+#. it/Cook; соседние стадии — контекстные зависимости, runtime не проверен.
+#. S04-R10: 料理をとりやめます —
+#. сообщение об отмене, не императив/пункт выбора Cancel cooking. Флаги этого
+#. record отличаются от
+#. option records344570/344590/344610. Нейтральное объявление сохраняет
+#. отсутствие субъекта; точный
+#. вызывающий путь остаётся отдельной проверкой."
+msgctxt "segments/S04/global_dependencies::SLPS_256.06:record@0x003445F0"
+msgid "料理をとりやめます"
+msgstr "Cooking will be canceled."
+
+#. game-id: segments/S04/global_dependencies::SLPS_256.06:record@0x00344610
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. reason: "Связный общий блок приготовления пищи. Прямые вызовы S04
+#. подтверждают варианты Add/Leave
+#. it/Cook; соседние стадии — контекстные зависимости, runtime не проверен.
+#. S04-R11: единая цель для
+#. exact ELF-key S02/S04; やめておく не утверждает отмену всей готовки."
+msgctxt "segments/S04/global_dependencies::SLPS_256.06:record@0x00344610"
+msgid "料理する"
+msgstr "Cook."

@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "segment": "S11",
+  "scope": "All31model candidates are explicit external dependencies;25queue candidates included. No new definitions.",
+  "items": [],
+  "documents": [],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0015",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Trash Bag",
+        "description": "A white plastic garbage bag."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0015_GOMIBUKURO_WHITE.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Disposable Warmer",
+        "description": "A convenient disposable warmer that prevents BT from decreasing for a while."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0051_KAIRO_A.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0059",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Saucepan",
+        "description": "A saucepan, an essential cooking utensil."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0059_KATATENABE_A.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0063",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Adhesive Tape",
+        "description": "Strong adhesive tape for joining things together."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0063_GUMTAPE.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0119",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Garbage Can",
+        "description": "Items can be stored inside."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0119_GOMIBAKO.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0189",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Gas Canister",
+        "description": "Supplies fuel for lighting a portable stove when fitted to it."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0189_KASETTO_BOMBE.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0503",
+      "source": "translation/segments/S01/items.json",
+      "target_en": {
+        "name": "Santa Hat",
+        "description": "A jolly-looking hat worn by Santa Claus."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0503_cap_d_pl01_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0514",
+      "source": "translation/segments/S02/items.json",
+      "target_en": {
+        "name": "Ear Muffs",
+        "description": "Protects your ears from the biting cold."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0514_other_e_pl01_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0134",
+      "source": "translation/segments/S02/items.json",
+      "target_en": {
+        "name": "Waist Pouch",
+        "description": "A pouch worn at the waist, perfect for storing small items."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0134_WAISTPORCH.IMD",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0053",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Geo Noodles",
+        "description": "A souvenir celebrating Geo City's completion. Requires cooking.\nRestores BT continuously for a while."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0053_GEO.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0180",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Curry",
+        "description": "A spicy curry that requires cooking.\nRestores large amounts of BT continuously for a while."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0180_CURRY.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0181",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Beef Stew",
+        "description": "A melt-in-your-mouth stew that requires cooking.\nPrevents BT loss for a long time."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0181_BEEFSTEW.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0182",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Hamburg Steak",
+        "description": "A juicy hamburg steak that requires cooking.\nPrevents BT loss for a while."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0182_HAMBURG.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0504",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Helmet",
+        "description": "A helmet that cushions impacts to the head."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0504_cap_e_pl01_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0549",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Down Jacket",
+        "description": "A light, warm jacket made with a\ngenerous amount of waterfowl feathers."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0549_coat_k_pl01_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0600",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Red Coat",
+        "description": "A light, warm women's coat\nmade of 100% wool."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0600_coat_l_pl02_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0607",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Leopard-Print Coat",
+        "description": "A wild-looking women's coat with a leopard print.\nPopular with a certain crowd."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0607_coat_s_pl02_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0608",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Santa Outfit",
+        "description": "A women's top modeled after Santa Claus,\nworn to Christmas parties."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0608_coat_t_pl02_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0609",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Waitress Uniform",
+        "description": "A formal uniform worn by waitresses\nthat is easy to move in."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0609_outer_a_pl02_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0619",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Pencil Skirt",
+        "description": "A skirt worn by waitresses\nthat tapers toward the hem."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0619_pants_a_pl02_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0625",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Santa Skirt",
+        "description": "A women's skirt modeled after Santa Claus,\nworn to Christmas parties."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0625_pants_g_pl02_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0634",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Sneakers",
+        "description": "Casual women's shoes\nwith a cute, coordinated design."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0634_shoes_h_pl02_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0635",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Santa Boots",
+        "description": "Jolly-looking women's boots\nlike those worn by Santa Claus."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0635_shoes_i_pl02_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0535",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Cat Ears",
+        "description": "An adorably cute party accessory\nwith a passionate following among certain fans."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "item_0535_other_h_pl01_map.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0132",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Jack",
+        "description": "A tool inserted into a gap\nto force it wider."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0132_JACK.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0249",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Stove (Empty)",
+        "description": "A portable stove you can warm yourself with\nonce a gas canister is fitted."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0249_KASETTO_KONRO_EMPTY.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0411",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Potage Soup Cmp.",
+        "description": "A compass that conveys the heartfelt care of someone dear to you.\nIrresistible on a cold night. Help yourself!"
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0411_COMPASS.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0438",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Cucumber Compass",
+        "description": "Few people know that cucumbers, along with figs,\nare one of Tomisaka's local specialties."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0438_COMPASS.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0454",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Curry Rice Cmp.",
+        "description": "A compass shaped like day-old curry and rice."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0454_COMPASS.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0455",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Sea Urchin Cmp.",
+        "description": "A compass shaped like a fresh purple sea urchin\nraised in the rough northern seas."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0455_COMPASS.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0456",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Candle Compass",
+        "description": "A compass that casts a romantic glow\nto set the mood on Christmas night."
+      },
+      "model_source_files": [
+        "M2_07_00.BIN"
+      ],
+      "model": "ITEM_0456_COMPASS.imd",
+      "availability_status": "model_candidate_in_S11_no_pickup_proof"
+    }
+  ],
+  "open_questions": [
+    "Aoyama restaurant vehicle key exactID/event binding unresolved; do not substitute brother-car keys143/207.",
+    "Shutter operation, pickups/common UI and read-dispatch unverified."
+  ]
+}

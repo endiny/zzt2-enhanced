@@ -1,0 +1,140 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ZZT2 English translation\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Game-Metadata-SHA256: 9fcef82542219aba247c37e4ef31901a7ffd723ff9d105ee12568225d9a8d98b\n"
+"X-Source-Language: ja\n"
+
+#. game-id: scenes/news_bulletins::SLPS_256.06@0x0036E5E0
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: meaning_checked; consult independent
+#. review/checkpoint separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. context: "Новости, найденные в ELF: один общий заголовок и три отдельных
+#. сообщения. Заголовок и
+#. первое сообщение приоритетны по указанию пользователя. Связь с титульным
+#. экраном описана в
+#. docs/title-news.md; новая проверка показа в игре не выполнялась."
+#. source_en: "<News>"
+#. reason: "速報 — срочное сообщение; сохранено оформление заголовка угловыми
+#. скобками. US <News> не
+#. передаёт срочность."
+msgctxt "scenes/news_bulletins::SLPS_256.06@0x0036E5E0"
+msgid "＜ニュース速報＞"
+msgstr "<Breaking News>"
+
+#. game-id: scenes/news_bulletins::SLPS_256.06@0x0036E600
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: meaning_checked_reading_proposed; consult
+#. independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. context: "Новости, найденные в ELF: один общий заголовок и три отдельных
+#. сообщения. Заголовок и
+#. первое сообщение приоритетны по указанию пользователя. Связь с титульным
+#. экраном описана в
+#. docs/title-news.md; новая проверка показа в игре не выполнялась."
+#. source_en: "The Hudson River's water level has exceeded cautionary
+#. levels.\nA preliminary warning
+#. for evacuation has been issued."
+#. reason: "Сохранены положение реки в центре города, превышение警戒水位,
+#. повышенная бдительность и уже
+#. начавшаяся добровольная эвакуация 自主避難. Здесь ещё не сообщается ни о
+#. прорыве берегов, ни о
+#. приказе эвакуироваться. US заменяет факт добровольной эвакуации
+#. предварительным предупреждением и
+#. опускает расположение реки. 羽代川 временно сохранено иероглифами до
+#. подтверждения чтения; Hudson и
+#. предполагаемое Haneshiro не использованы. Root: chosen working reading
+#. Haneshiro River based on
+#. Japanese internal HANESHIRO model names, not Hudson. Three visual lines are
+#. experimental; meaning
+#. preserved. Layout correction: source code copies only two news lines; final
+#. wording keeps the
+#. location, warning-level state and voluntary evacuations under heightened
+#. vigilance in 60/59 ASCII
+#. columns."
+#. questions: ["Установить японское чтение 羽代川 по первичному источнику;
+#. иероглифы в target_en —
+#. временная запись имени в исследовательском draft, не итоговая латинская
+#. форма."]
+msgctxt "scenes/news_bulletins::SLPS_256.06@0x0036E600"
+msgid ""
+"市内の中心を流れる羽代川の水が警戒水位を超えました\n"
+"厳重な警戒と共に　自主避難が始まっています"
+msgstr ""
+"The Haneshiro River through downtown\n"
+"is above warning level. Voluntary evacuations\n"
+"have begun amid heightened vigilance."
+
+#. game-id: scenes/news_bulletins::SLPS_256.06@0x0036E660
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. context: "Новости, найденные в ELF: один общий заголовок и три отдельных
+#. сообщения. Заголовок и
+#. первое сообщение приоритетны по указанию пользователя. Связь с титульным
+#. экраном описана в
+#. docs/title-news.md; новая проверка показа в игре не выполнялась."
+#. source_en: "The Hudson River has flooded and a large portion of the
+#. city's\nwest side is
+#. submerged. The death toll is quickly rising."
+#. reason: "決壊 — прорыв, в отличие от одного превышения警戒水位 в первой новости.
+#. Сохранены западная
+#. часть города, крупное затопление, многочисленные пропавшие без вести и
+#. неопределённость 模様. US
+#. ошибочно заменяет пропавших без вести растущим числом погибших; это не
+#. переносится. Чтение 羽代川 не
+#. устанавливается по соседним строкам."
+#. questions: ["Подтвердить чтение 羽代川.", "Проверить вывод новости в игре:
+#. физическое соседство не
+#. устанавливает точный триггер и порядок её смены."]
+msgctxt "scenes/news_bulletins::SLPS_256.06@0x0036E660"
+msgid ""
+"羽代川が決壊　市の西部では大規模な\n"
+"浸水により、行方不明者が多数出た模様"
+msgstr ""
+"The 羽代川 has breached its banks. Extensive flooding in the western part of "
+"the city has reportedly left many people missing."
+
+#. game-id: scenes/news_bulletins::SLPS_256.06@0x0036E6B0
+#. game-profile: unknown; integration requires research
+#. game-budget: columns=None; rows=None; basis=unknown
+#. Original source status: draft; consult independent review/checkpoint
+#. separately.
+#. Catalog order is not proven execution order. Runtime not inferred from
+#. source review.
+#. context: "Новости, найденные в ELF: один общий заголовок и три отдельных
+#. сообщения. Заголовок и
+#. первое сообщение приоритетны по указанию пользователя. Связь с титульным
+#. экраном описана в
+#. docs/title-news.md; новая проверка показа в игре не выполнялась."
+#. source_en: "A mandatory evacuation order has been issued for the city's
+#. west side.\nSearch and
+#. rescue crews have been dispatched, with efforts ongoing."
+#. reason: "Сохранён именно экстренный приказ об эвакуации и факт начала
+#. спасательных работ
+#. спасателями. Это более определённая мера, чем добровольная эвакуация в
+#. первом сообщении. US
+#. search and rescue расширяет вид работ словом search; оно не требуется JP."
+#. questions: ["Установить игровой момент показа и отношение к двум другим
+#. новостям по коду или
+#. проверке в игре."]
+msgctxt "scenes/news_bulletins::SLPS_256.06@0x0036E6B0"
+msgid ""
+"市の西部に緊急避難命令が発令されました\n"
+"レスキュー隊による救助活動も始まっています"
+msgstr ""
+"An emergency evacuation order has been issued for the western part of the city.\n"
+"Rescue teams have also begun operations."

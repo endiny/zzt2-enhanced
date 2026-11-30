@@ -1,0 +1,50 @@
+{
+  "segment": "G05-F",
+  "target_findings": [],
+  "pending_target_findings": 0,
+  "semantic_decisions": {
+    "111": "おばさん restores middle-aged familiarity, no exact age or kinship asserted; exhausted is source 疲れきった.",
+    "112": "肝の太い unflappable conveys nerve / composure, no physical size implied.",
+    "113": "耐え忍ぶ patiently enduring preserves fortitude, not invented illness.",
+    "114": "Ringmaster is good retained US role.",
+    "115": "女子大生 college and female details restored, optimistic only detailed field.",
+    "116": "独善的 self-righteous preserves negative judgment.",
+    "117": "気性の荒い hot-tempered retains harsh disposition.",
+    "118": "体調の悪そう looks unwell preserves appearance / uncertainty.",
+    "119": "父親 Father explicit JP, unlike generic US Man; desperate facial expression only detailed field.",
+    "120": "母親 Mother explicit JP; worry appears in detailed field.",
+    "121": "力なく横になる physical weakness and lying position both preserved. No sleep, unconsciousness or diagnosis asserted.",
+    "123": "心配性 worry-prone, not one situational worry. Literal A preserved without invented identity.",
+    "124": "お節介 meddlesome retains negative interference. Literal B preserved without invented identity.",
+    "126": "男性教師 male teacher explicit JP, no invented personal name."
+  },
+  "context_questions": [
+    {
+      "id": "C01",
+      "status": "pending",
+      "category": "consumer_layout_runtime",
+      "detail": "Actual consumer field selection, availability, width/buffers and runtime unproven."
+    },
+    {
+      "id": "C02",
+      "status": "classification_not_identity",
+      "category": "literal_fields",
+      "keys": [
+        "CHAR_111.given",
+        "CHAR_112.given",
+        "CHAR_113.given",
+        "CHAR_114.given",
+        "CHAR_115.given",
+        "CHAR_116.given",
+        "CHAR_117.given",
+        "CHAR_118.given",
+        "CHAR_119.given",
+        "CHAR_120.given",
+        "CHAR_121.given",
+        "CHAR_123.given",
+        "CHAR_124.given"
+      ],
+      "detail": "Literal NPC numbers / A and B preserved; no invented visible identities."
+    }
+  ]
+}

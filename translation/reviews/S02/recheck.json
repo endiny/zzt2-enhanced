@@ -1,0 +1,217 @@
+{
+  "segment": "S02",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "baseline_review": "translation/reviews/S02/coverage.json",
+  "manual_jp_recheck": "completed_all_coordinator_edits",
+  "source_jp_unchanged": true,
+  "no_other_target_changes": true,
+  "actual_target_changes": 15,
+  "reviewed_edit_records": 15,
+  "entries": [
+    {
+      "key": "MES_01_03_00_283_EVE",
+      "jp": "大丈夫だよ　雷はきらいなの？",
+      "target_en": "It's okay. Does thunder bother you?",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_03_00_322_EVE",
+      "jp": "お父さんもその人も、\n君の気持ちに無頓着すぎるよ",
+      "target_en": "Neither your father nor that woman gave enough thought to your feelings.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_03_00_359_EVE",
+      "jp": "春香…　仕方ないじゃないか\n悪気があってやったことじゃないんだから",
+      "target_en": "Haruka... What's done is done.\nShe didn't mean any harm.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_03_00_371_EVE",
+      "jp": "それはひどい！\n大人げないにもほどがあるよ！",
+      "target_en": "That's terrible! You were being unbelievably childish!",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_03_00_410_EVE",
+      "jp": "まったく！　いい迷惑だよ！",
+      "target_en": "Honestly! What a pain!",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_03_00.BIN:record@0x00025B30",
+      "jp": "ん！　うまい！！！\nこれならいくらでも食べられそうだ！",
+      "target_en": "Mmm! Delicious!!!\nI could eat this all day!",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_03_00.BIN:record@0x00026770",
+      "jp": "それはひどい！　大人げないにもほどがあるよ！",
+      "target_en": "That's terrible! You were being unbelievably childish!",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_03_00.BIN:record@0x00026D50",
+      "jp": "まったく！　いい迷惑だよ！",
+      "target_en": "Honestly! What a pain!",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_03_00.BIN:record@0x00027310",
+      "jp": "無理して買った家が水浸しだなんて…",
+      "target_en": "To think the house I stretched my budget to buy is flooded...",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_04_00.BIN:record@0x00030FA0",
+      "jp": "あまり見たことのないジュースが\nたくさん並んでいる",
+      "target_en": "There are lots of drinks here\nthat I don't often see.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_04_00.BIN:record@0x000310C0",
+      "jp": "高速道路情報を表示する端末だ",
+      "target_en": "It's a terminal for expressway information.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "ITEM_0176:description",
+      "jp": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なミネラル豊富なスープ",
+      "target_en": "A mineral-rich soup that requires cooking. Continuously restores small amounts of BT for a while.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "ITEM_0179:description",
+      "jp": "長い間ＴＰの減少を防ぐ\n調理が必要なよく味がしみたおでん",
+      "target_en": "Oden infused with plenty of flavor. Requires cooking and prevents BT from dropping for a long time.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_03_00.BIN:record@0x00026FD0",
+      "jp": "腹が減ってめまいがするよ\n早く料理できないかな…",
+      "target_en": "I'm so hungry I'm dizzy. I hope the food's ready soon...",
+      "changed": true,
+      "result": "accepted_editorial_context_still_pending"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344590",
+      "jp": "やめておく",
+      "target_en": "Leave it.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    }
+  ],
+  "final_source_hashes": {
+    "translation/segments/S02/author-source-check.json": "e1cf715e14f1a69a4afc6dbde9610b822c8a40e0807b5883028835ca9b3da73a",
+    "translation/segments/S02/choice-evidence.json": "04d8a2102708350d644f7b3c3b0e25caed97d0ac9720c7f78a5f8b800855d271",
+    "translation/segments/S02/common-dependencies.json": "83092d01ad10f3106504ff90bbd38bdd063ab33ce867123e6db4a3d4bfb549c1",
+    "translation/segments/S02/coordinator-choice-evidence.json": "8b0c491d4731fac97dac1d8067a80441ed7e7cc352ab615b729c946131a2df13",
+    "translation/segments/S02/coordinator_edits.json": "46d84aa75533a39053e4bbfcb7bdcd5db2f0bb25947cd052f32cba77afd3f340",
+    "translation/segments/S02/items.json": "a753a522ab8ae2ed798ad2eb4271a312c16be42ad8d7384a7f2afc7fa9017a18",
+    "translation/segments/S02/manifest.json": "7ef83f4e4d327d0c699d831b6e3e13880fde5bb1cb955f1a36e5df90988d8d74",
+    "translation/segments/S02/scene.json": "c59458e2494e444c77dc534cea2aada3a4caa3e888a90301127df99f52568dac",
+    "translation/segments/S02/source-hashes.json": "feb5ef107f7c8506351ea9954e233b79155845840eeeb528702356e0823cc693",
+    "translation/segments/S02/unmarked.json": "c078f84d7ecc58ee4b1eaae5209b54bfab3c2f74c99e36c875dbcd879e38cf9d"
+  },
+  "reviewed_jp_target_sha256": "3abe575c128a1d0c983e4165b66eb78e7922cdddd59b5517b69c96a8ea43ceaf",
+  "source_validation": {
+    "segment": "S02",
+    "mes": 126,
+    "unmarked": 108,
+    "resolved_choice_calls": 12,
+    "unresolved_choice_calls": [
+      {
+        "file": "M1_03_00.BIN",
+        "call_offset": 18992,
+        "target_va": 1912576,
+        "block_start": 18964,
+        "code_hex": "2d2060022d2840004400063cf034c6244400073c1035e7242d400000c04b070c00000000",
+        "argument_values": [
+          4470000,
+          4470032,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "M1_03_00.BIN",
+        "call_offset": 19296,
+        "target_va": 1912576,
+        "block_start": 19268,
+        "code_hex": "2d2060022d2840004400063c9035c6244400073c1035e7242d400000c04b070c00000000",
+        "argument_values": [
+          4470160,
+          4470032,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      }
+    ],
+    "items": 19,
+    "documents": 0,
+    "inventory_ui": 3,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [
+      {
+        "key": "M1_04_00.BIN:record@0x000311C0",
+        "kind": "encoding_layout",
+        "glyphs": [
+          "←"
+        ],
+        "reason": "Source glyph retained; bank encoding and window metrics not enabled."
+      },
+      {
+        "key": "M1_04_00.BIN:record@0x000311E0",
+        "kind": "encoding_layout",
+        "glyphs": [
+          "→"
+        ],
+        "reason": "Source glyph retained; bank encoding and window metrics not enabled."
+      }
+    ],
+    "encoding_ready": false,
+    "external_items": 5,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_checked": false,
+  "remaining_questions": [
+    "0x26FD0 completion/ability ambiguity",
+    "NPC0x27130/0x271B0 exact gender/scene binding",
+    "Trot Vehicle is a proposed project term"
+  ],
+  "shared_global_revision": {
+    "key": "SLPS_256.06:record@0x00344590",
+    "target_en": "Leave it.",
+    "meaning_review": "accepted_refusal_of_current_action_no_global_effect_proof"
+  }
+}

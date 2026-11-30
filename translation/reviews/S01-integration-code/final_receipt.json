@@ -1,0 +1,46 @@
+{
+  "status": "accepted_code_scope_only",
+  "reviewer": "independent C",
+  "scope": "PO integration compiler guards / profile reflow metadata / recipe dispatch; no S01 native-window or new-text integration approval",
+  "resolved_findings": [
+    "S01-CODE-R01",
+    "S01-CODE-R02"
+  ],
+  "pending_findings": 0,
+  "tests": {
+    "command": "python -B -X utf8 -m unittest discover -s tests -p test_en_catalog.py",
+    "result": "24 passed"
+  },
+  "independent_R02_fixture": {
+    "profile_columns": 20,
+    "profile_rows": 20,
+    "output_columns": 20,
+    "output_rows": 20,
+    "unchanged_PO_reflowed": true,
+    "frozen_guard_unchanged": true
+  },
+  "baseline": {
+    "method": "read-only API compile_current exact dict equality with build/build_spec.json",
+    "entries": 2073,
+    "exact_equal": true
+  },
+  "R01_reference": "recheck.json: omitted and explicit frozen new-unit repro rejected; 2073 allowlist identity verified",
+  "code_reasoning": "same=True is limited to exact immutable frozen instruction + unchanged profile + matching normalized text. if not same updates bounds for every reflow, including profile mode and changed profile on existing frozen unit. Frozen same path keeps prior output exactly.",
+  "reviewed_sha256": {
+    "scripts/en_catalog.py": "cf4c078acbdd19d5a219ada81808ec6d94a710eafb622a4fbbbd20b58e4912c0",
+    "scripts/build.py": "1538dc1d56d9cb333866414f2a4108b449705ec1540f0c82670674f39f96906c",
+    "tests/test_en_catalog.py": "c7f55fb717555a9ee25c89cc73c873cd12367895c155b876ad9038bfd55f5bc1",
+    "translation/bindings/en_frozen_layouts.json": "8b6df9e1e6b2dd96c9058a2a4e26a30ac312983ea9c5d25700c4323525127454",
+    "translation/recipes/en_current.json": "92ea1904294e04f8e6a3a4e94b108eff4bb74de0e499a7a0ec9b587e3191b348",
+    "translation/layout/en_profiles.json": "088e8d11604d20960f6b746bfc8d34c06001d04c93aa5c8f8dd32465dde9664d",
+    "translation/bindings/en_catalog.json": "b46748c8ee638025dfd595a407aa4256df045dcf858a48a974018448aaae1e87",
+    "build/build_spec.json": "fa591d392aebec2b53d88b05e6b076202280549807db120d98e19151e11337d9"
+  },
+  "code_changed": false,
+  "PO_changed": false,
+  "profiles_changed": false,
+  "legacy_JSON_changed": false,
+  "ISO_written": false,
+  "runtime_verified": false,
+  "next": "Root may prepare independently justified safe S01 subset candidate. Native bounds, buffers, timing, dependency closure and actual game verification remain separate."
+}

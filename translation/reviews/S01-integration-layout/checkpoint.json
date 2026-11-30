@@ -1,0 +1,28 @@
+{
+  "scope": "S01 integration layout static bounded checkpoint",
+  "status": "hold_style_path_and_prompt_timing",
+  "runtime_verified": false,
+  "integration_allowed": false,
+  "checks": [
+    "207 source records preserved in initial evidence",
+    "11 complete direct menu groups",
+    "2 raw geometry pass; 1 after shared-consumer closure",
+    "all exact ELF instruction guards match original",
+    "current PO SHA unchanged",
+    "prompt494 held separately",
+    "style path gap retained after independent review"
+  ],
+  "files": {
+    "findings.md": "0cbeadb9daea6514da674eb707584c84f93def89eb76ac00196ceb921132db43",
+    "choice-case.md": "c296246e0ef4dbc55910444847024bf332980e0f95df8d8e906ed8834df7ad56",
+    "source_consumer_evidence.json": "16820493de3ea9af9c961d2a7718eb79fb92cdf64b575e9e50b106a534fde097",
+    "source_envelope_screening.json": "52dd28f86aca08e945bea4da442096793efaa865e1cab305badaf06aad7c0359",
+    "choice_12918_profile_evidence.json": "aa0f18809aa4338070e803d9b931409cbd5bb72fb2444119b304f7439ebb27ec",
+    "all_choice_groups_screening.json": "1ff7d5561b577cf584858b60f5d38162875e1dae2e1db6b0e82e6c8865dcb24f",
+    "probe_consumers.py": "420ceba5954e4d335c2d267cc617e4d6566f23c697454acb6cd148f551bb4576",
+    "screen_source_envelope.py": "f1d4ed9a958ae0d827657a09f1c79b2d388140c4c838e5b41527be28dd3869d7",
+    "probe_choice_12918.py": "5ab0b577f9bcbf9206d22d12ac6039e9c0c7d32609643b5df24e2cfb1722322f",
+    "screen_all_choice_groups.py": "a60009d2cad4596855ff4a45c2a47ae20a305c2464db7ee8bfad6cfd9374de10"
+  },
+  "next": "Prove scene-mode dominance or capture actual current menu/template/font-window at case12918; then independent recheck, profile/compiler pixel postcheck and candidate preflight."
+}

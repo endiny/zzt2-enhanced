@@ -1,0 +1,205 @@
+{
+  "segment": "S04",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "status": "full_manual_review_completed_findings_resolved_context_questions_pending",
+  "findings": [
+    {
+      "id": "S04-R01",
+      "keys": [
+        "M1_05_01.BIN:record@0x0003C8B0"
+      ],
+      "jp": "もう少し食べ物を探してみるよ",
+      "current_en": "I'll look for a little more food.",
+      "suggested_en": "I'll look for food a little longer.",
+      "reason_ru": "もう少し естественно относится к продолжению поиска. A little more food превращает его в количество дополнительной еды и может предполагать уже найденную порцию. Сохранить возможность продолжить поиск, не добавляя количества.",
+      "category": "meaning_and_editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    },
+    {
+      "id": "S04-R02",
+      "keys": [
+        "M1_05_01.BIN:record@0x0003D2C0",
+        "M1_05_01.BIN:record@0x0003D2E0"
+      ],
+      "jp": "苦しそうにしている藤宮の看病を優先させる",
+      "current_en": "Put caring for the unwell Fujimiya first.",
+      "suggested_en": "Focus on caring for Fujimiya, who looks unwell.",
+      "reason_ru": "The unwell Fujimiya/Haruka — неестественная конструкция с определённым артиклем перед личным именем. 苦しそう сохраняет наблюдаемое состояние, а 優先 — приоритет ухода. Именной вариант: Focus on caring for Haruka, who looks unwell.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    },
+    {
+      "id": "S04-R03",
+      "keys": [
+        "M1_05_01.BIN:record@0x000357C0"
+      ],
+      "jp": "おいしそうなスイーツを見ても\n食欲がわいてこないわ",
+      "current_en": "Even these delicious-looking desserts\ndon't give me an appetite.",
+      "suggested_en": "Even these delicious-looking desserts\ndon't make me feel hungry.",
+      "reason_ru": "Don't give me an appetite — калька. Нужна естественная фраза об отсутствии аппетита, без усиления до отвращения/тошноты.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    },
+    {
+      "id": "S04-R04",
+      "keys": [
+        "M1_05_01.BIN:record@0x00035820"
+      ],
+      "jp": "こんな所をあさるなんて私にはできない…\n本当の犯罪者になってしまうわ…",
+      "current_en": "I can't rummage through somewhere like this...\nI'd become an actual criminal...",
+      "suggested_en": "I can't go rummaging around in here...\nI'd become an actual criminal...",
+      "reason_ru": "Rummage through somewhere — неестественная сочетаемость. Around in here исправляет английский и сохраняет отказ из опасения стать настоящей преступницей.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    },
+    {
+      "id": "S04-R05",
+      "keys": [
+        "M1_05_01.BIN:record@0x00035DC0"
+      ],
+      "jp": "きめの細かいモニターだな\n『ＥＥＺＯ』ってメーカーが発売したものだ",
+      "current_en": "That's a crisp monitor.\nIt's made by a company called \"EEZO.\"",
+      "suggested_en": "That monitor has a sharp picture.\nIt's made by a company called \"EEZO.\"",
+      "reason_ru": "Crisp monitor описывает сам прибор вместо качества изображения. きめの細かい относится к детальности изображения/экрана. Не исправлять EEZO на реальную марку EIZO: исходная вымышленная надпись сохраняется.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    },
+    {
+      "id": "S04-R06",
+      "keys": [
+        "M1_05_01.BIN:record@0x00035AC0"
+      ],
+      "jp": "さすがクリスマスイブだな…\n結構混んでたみたいだ",
+      "current_en": "Christmas Eve, all right...\nLooks like it was pretty crowded.",
+      "suggested_en": "Just what you'd expect on Christmas Eve...\nLooks like it was pretty crowded.",
+      "reason_ru": "Christmas Eve, all right неестественно передаёт さすが. Ожидание праздничной толпы уже выражено этим словом; не превращать осмотр прошлого состояния в утверждение, что посетители сейчас присутствуют.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    },
+    {
+      "id": "S04-R07",
+      "keys": [
+        "ITEM_0053:description"
+      ],
+      "jp": "しばらくの間ＴＰが回復し続ける\n調理が必要なジオシティ完成記念グッズ",
+      "current_en": "A Geo City completion souvenir that requires cooking.\nRestores BT continuously for a while.",
+      "suggested_en": "A souvenir celebrating Geo City's completion. Requires cooking.\nRestores BT continuously for a while.",
+      "reason_ru": "Geo City completion souvenir — тяжёлая калька цепочки существительных. Celebrating completion передаёт 完成記念, механика непрерывного BT и готовка сохраняются.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    },
+    {
+      "id": "S04-R08",
+      "keys": [
+        "ITEM_0411:description"
+      ],
+      "jp": "寒い夜にはたまらない、大切な人の真心が\n伝わるコンパス　さあ召し上がれ",
+      "current_en": "A compass that conveys a dear person's heartfelt care,\nirresistible on a cold night. Help yourself!",
+      "suggested_en": "A compass that conveys the heartfelt care of someone dear to you.\nIrresistible on a cold night. Help yourself!",
+      "reason_ru": "A dear person's heartfelt care — буквальная неестественная конструкция. Перестановка сохраняет 大切な人の真心 и игривое сравнение компаса с супом; не объявляет предмет реальной едой и не заменяет potage на porridge.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    },
+    {
+      "id": "S04-R09",
+      "keys": [
+        "SLPS_256.06:record@0x00344510"
+      ],
+      "jp": "これから料理を始めます",
+      "current_en": "Start cooking now.",
+      "suggested_en": "Cooking will now begin.",
+      "reason_ru": "これから料理を始めます — объявление начала, не приказ Start cooking now. Нейтральное сообщение не добавляет субъекта I/we. Точный вызывающий путь пока только соседний cooking-context candidate, поэтому не превращать эту редактуру в утверждение runtime.",
+      "category": "message_modality",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    },
+    {
+      "id": "S04-R10",
+      "keys": [
+        "SLPS_256.06:record@0x003445F0"
+      ],
+      "jp": "料理をとりやめます",
+      "current_en": "Cancel cooking.",
+      "suggested_en": "Cooking will be canceled.",
+      "reason_ru": "料理をとりやめます — сообщение об отмене, не императив/пункт выбора Cancel cooking. Флаги этого record отличаются от option records344570/344590/344610. Нейтральное объявление сохраняет отсутствие субъекта; точный вызывающий путь остаётся отдельной проверкой.",
+      "category": "message_modality",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    },
+    {
+      "id": "S04-R11",
+      "keys": [
+        "SLPS_256.06:record@0x00344570",
+        "SLPS_256.06:record@0x00344590",
+        "SLPS_256.06:record@0x00344610"
+      ],
+      "jp": "追加する / やめておく / 料理する",
+      "current_en": "S04: Add / Leave it. / Cook; S02: Add. / Cancel. / Cook.",
+      "suggested_en": "Shared-target decision required; for example Add. / Leave it. / Cook. in both segment references.",
+      "reason_ru": "Три exact ELF record-key пересекаются с S02. Add/Cook различаются пунктуацией; やめておく переведено Cancel вS02 и Leave it вS04. Обе формы допускают контекстное прочтение отказа от текущего действия; это не доказательство, что кнопка всегда отменяет весь cooking. Нужна одна общая цель либо явно обоснованные размещения по вызовам, без утверждения готовности общего G03.",
+      "category": "shared_source_consistency",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S04/recheck.json"
+    }
+  ],
+  "context_questions": [
+    {
+      "keys": [
+        "MES_01_05_01_337_EVE",
+        "M1_05_01.BIN:record@0x0003B910"
+      ],
+      "jp": "ちっ　手のかかる女だなあ",
+      "question_ru": "Handful может звучать мягче/ласковее сохранённого US such a pain. В текущем контексте Tch и упрёк больной женщине сохраняют грубость, поэтому не считаю доказанным смягчением. Координатору отдельно оценить тон; удачное US pain допустимо сохранить.",
+      "status": "resolved_verified",
+      "resolution": "US pain retained in MES337 and option3B910 after JP recheck; contempt preserved"
+    },
+    {
+      "keys": [
+        "M1_05_01.BIN:record@0x0003C630"
+      ],
+      "jp": "私のことより、あの人を\n手伝ってあげてください…",
+      "question_ru": "That man добавляет пол к あの人, который согласуется с подразумеваемым просителем помощи, но точная ветвь и говорящий не доказаны одной соседней записью. При отсутствии привязки допустимо please go and help them; не считать текущий man доказанной ошибкой.",
+      "status": "script_context_pending"
+    },
+    {
+      "keys": [
+        "MES_05_03_00_157_EVE",
+        "MES_05_03_00_166_EVE"
+      ],
+      "jp": "連れ",
+      "question_ru": "Companion сохраняет неопределённость отношений и допустимо для S04. Не переносить ни friend изUS, ни конкретные роли S21 автоматически на S04. При будущей рецензииS21 перечитать полный контекст; одинаковые ID не равны глобальной замене.",
+      "status": "cross_segment_boundary_preserved"
+    }
+  ]
+}

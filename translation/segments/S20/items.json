@@ -1,0 +1,1007 @@
+{
+  "segment": "S20",
+  "status": "draft",
+  "items": [
+    {
+      "key": "ITEM_0507",
+      "item_id": 507,
+      "global_table_index": 41,
+      "category": 1,
+      "model": "item_0507_coat_c_pl01_map.imd",
+      "record_offset": 2949844,
+      "jp": {
+        "name": "パーカー",
+        "description": "風通しを遮断する薄い生地の上着"
+      },
+      "source_en": {
+        "name": "Parka",
+        "description": "A fabric-lined jacket that provides\na decent barrier to the wind."
+      },
+      "target_en": {
+        "name": "Parka",
+        "description": "A jacket of thin fabric that blocks the wind."
+      },
+      "fields": {
+        "name": {
+          "offset": 3551296,
+          "pointer_offset": 2949860,
+          "jp_raw_hex": "8370815b834a815b",
+          "source_en_offset": 3556144,
+          "source_en_pointer_offset": 2951780,
+          "source_en_raw_hex": "5061726b61"
+        },
+        "description": {
+          "offset": 3551312,
+          "pointer_offset": 2949864,
+          "jp_raw_hex": "959792ca82b582f08ed5926682b782e9949682a290b6926e82cc8fe39285",
+          "source_en_offset": 3556160,
+          "source_en_pointer_offset": 2951784,
+          "source_en_raw_hex": "41206661627269632d6c696e6564206a61636b657420746861742070726f76696465730a6120646563656e74206261727269657220746f207468652077696e642e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0507",
+        "item_id": 507,
+        "jp": {
+          "index": 41,
+          "item_id": 507,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2949844,
+          "name": {
+            "offset": 3551296,
+            "text": "パーカー",
+            "raw_hex": "8370815b834a815b",
+            "pointer_offset": 2949860
+          },
+          "description": {
+            "offset": 3551312,
+            "text": "風通しを遮断する薄い生地の上着",
+            "raw_hex": "959792ca82b582f08ed5926682b782e9949682a290b6926e82cc8fe39285",
+            "pointer_offset": 2949864
+          },
+          "model": {
+            "offset": 3551344,
+            "text": "item_0507_coat_c_pl01_map.imd",
+            "raw_hex": "6974656d5f303530375f636f61745f635f706c30315f6d61702e696d64",
+            "pointer_offset": 2949888
+          }
+        },
+        "source_en": {
+          "index": 41,
+          "item_id": 507,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2951764,
+          "name": {
+            "offset": 3556144,
+            "text": "Parka",
+            "raw_hex": "5061726b61",
+            "pointer_offset": 2951780
+          },
+          "description": {
+            "offset": 3556160,
+            "text": "A fabric-lined jacket that provides\na decent barrier to the wind.",
+            "raw_hex": "41206661627269632d6c696e6564206a61636b657420746861742070726f76696465730a6120646563656e74206261727269657220746f207468652077696e642e",
+            "pointer_offset": 2951784
+          },
+          "model": {
+            "offset": 3556240,
+            "text": "item_0507_coat_c_pl01_map.imd",
+            "raw_hex": "6974656d5f303530375f636f61745f635f706c30315f6d61702e696d64",
+            "pointer_offset": 2951808
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0566",
+      "item_id": 566,
+      "global_table_index": 100,
+      "category": 1,
+      "model": "item_0566__shoes_k_pl01_map.imd",
+      "record_offset": 2954328,
+      "jp": {
+        "name": "紳士靴",
+        "description": "身だしなみに注意を払う紳士のための\nおしゃれな革靴"
+      },
+      "source_en": {
+        "name": "Dress Shoes",
+        "description": "A very nice pair of men's shoes."
+      },
+      "target_en": {
+        "name": "Dress Shoes",
+        "description": "Stylish leather shoes for a gentleman who takes care of his appearance."
+      },
+      "fields": {
+        "name": {
+          "offset": 3557440,
+          "pointer_offset": 2954344,
+          "jp_raw_hex": "90618e6d8c43",
+          "source_en_offset": 3562192,
+          "source_en_pointer_offset": 2956264,
+          "source_en_raw_hex": "44726573732053686f6573"
+        },
+        "description": {
+          "offset": 3557456,
+          "pointer_offset": 2954348,
+          "jp_raw_hex": "906782be82b582c882dd82c9928d88d382f095a582a490618e6d82cc82bd82df82cc0a82a882b582e182ea82c88a768c43",
+          "source_en_offset": 3562208,
+          "source_en_pointer_offset": 2956268,
+          "source_en_raw_hex": "412076657279206e6963652070616972206f66206d656e27732073686f65732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0566",
+        "item_id": 566,
+        "jp": {
+          "index": 100,
+          "item_id": 566,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2954328,
+          "name": {
+            "offset": 3557440,
+            "text": "紳士靴",
+            "raw_hex": "90618e6d8c43",
+            "pointer_offset": 2954344
+          },
+          "description": {
+            "offset": 3557456,
+            "text": "身だしなみに注意を払う紳士のための\nおしゃれな革靴",
+            "raw_hex": "906782be82b582c882dd82c9928d88d382f095a582a490618e6d82cc82bd82df82cc0a82a882b582e182ea82c88a768c43",
+            "pointer_offset": 2954348
+          },
+          "model": {
+            "offset": 3557520,
+            "text": "item_0566__shoes_k_pl01_map.imd",
+            "raw_hex": "6974656d5f303536365f5f73686f65735f6b5f706c30315f6d61702e696d64",
+            "pointer_offset": 2954372
+          }
+        },
+        "source_en": {
+          "index": 100,
+          "item_id": 566,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2956248,
+          "name": {
+            "offset": 3562192,
+            "text": "Dress Shoes",
+            "raw_hex": "44726573732053686f6573",
+            "pointer_offset": 2956264
+          },
+          "description": {
+            "offset": 3562208,
+            "text": "A very nice pair of men's shoes.",
+            "raw_hex": "412076657279206e6963652070616972206f66206d656e27732073686f65732e",
+            "pointer_offset": 2956268
+          },
+          "model": {
+            "offset": 3562256,
+            "text": "item_0566__shoes_k_pl01_map.imd",
+            "raw_hex": "6974656d5f303536365f5f73686f65735f6b5f706c30315f6d61702e696d64",
+            "pointer_offset": 2956292
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0452",
+      "item_id": 452,
+      "global_table_index": 337,
+      "category": 14,
+      "model": "ITEM_0452_COMPASS.imd",
+      "record_offset": 2972340,
+      "jp": {
+        "name": "雪だるまコンパス",
+        "description": "転がる度に大きくなる雪だるまのコンパス\nご利用は計画的に！"
+      },
+      "source_en": {
+        "name": "Snowman Compass",
+        "description": "A compass designed to resemble \nwinter's most beloved character."
+      },
+      "target_en": {
+        "name": "Snowman Compass",
+        "description": "A snowman compass that gets bigger each time it rolls. Use responsibly!"
+      },
+      "fields": {
+        "name": {
+          "offset": 3580544,
+          "pointer_offset": 2972356,
+          "jp_raw_hex": "90e182be82e982dc8352839383708358",
+          "source_en_offset": 3587472,
+          "source_en_pointer_offset": 2974276,
+          "source_en_raw_hex": "536e6f776d616e20436f6d70617373"
+        },
+        "description": {
+          "offset": 3580576,
+          "pointer_offset": 2972360,
+          "jp_raw_hex": "935d82aa82e9937882c991e582ab82ad82c882e990e182be82e982dc82cc83528393837083580a82b29798977082cd8c7689e6934982c98149",
+          "source_en_offset": 3587488,
+          "source_en_pointer_offset": 2974280,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65200a77696e7465722773206d6f73742062656c6f766564206368617261637465722e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0452",
+        "item_id": 452,
+        "jp": {
+          "index": 337,
+          "item_id": 452,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972340,
+          "name": {
+            "offset": 3580544,
+            "text": "雪だるまコンパス",
+            "raw_hex": "90e182be82e982dc8352839383708358",
+            "pointer_offset": 2972356
+          },
+          "description": {
+            "offset": 3580576,
+            "text": "転がる度に大きくなる雪だるまのコンパス\nご利用は計画的に！",
+            "raw_hex": "935d82aa82e9937882c991e582ab82ad82c882e990e182be82e982dc82cc83528393837083580a82b29798977082cd8c7689e6934982c98149",
+            "pointer_offset": 2972360
+          },
+          "model": {
+            "offset": 3580640,
+            "text": "ITEM_0452_COMPASS.imd",
+            "raw_hex": "4954454d5f303435325f434f4d504153532e696d64",
+            "pointer_offset": 2972384
+          }
+        },
+        "source_en": {
+          "index": 337,
+          "item_id": 452,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974260,
+          "name": {
+            "offset": 3587472,
+            "text": "Snowman Compass",
+            "raw_hex": "536e6f776d616e20436f6d70617373",
+            "pointer_offset": 2974276
+          },
+          "description": {
+            "offset": 3587488,
+            "text": "A compass designed to resemble \nwinter's most beloved character.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65200a77696e7465722773206d6f73742062656c6f766564206368617261637465722e",
+            "pointer_offset": 2974280
+          },
+          "model": {
+            "offset": 3587568,
+            "text": "ITEM_0452_COMPASS.imd",
+            "raw_hex": "4954454d5f303435325f434f4d504153532e696d64",
+            "pointer_offset": 2974304
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0453",
+      "item_id": 453,
+      "global_table_index": 338,
+      "category": 14,
+      "model": "ITEM_0453_COMPASS.imd",
+      "record_offset": 2972416,
+      "jp": {
+        "name": "将軍さまコンパス　",
+        "description": "将軍様が「北」と言って指させば、\nそちらが北になる"
+      },
+      "source_en": {
+        "name": "Samurai Compass",
+        "description": "A compass crafted to honor the \nlegendary samurai warriors.\n"
+      },
+      "target_en": {
+        "name": "Great General Cmp.",
+        "description": "Whichever way the General points and calls \"north\" becomes north."
+      },
+      "fields": {
+        "name": {
+          "offset": 3580672,
+          "pointer_offset": 2972432,
+          "jp_raw_hex": "8fab8c5282b382dc83528393837083588140",
+          "source_en_offset": 3587600,
+          "source_en_pointer_offset": 2974352,
+          "source_en_raw_hex": "53616d7572616920436f6d70617373"
+        },
+        "description": {
+          "offset": 3580704,
+          "pointer_offset": 2972436,
+          "jp_raw_hex": "8fab8c52976c82aa8175966b817682c68cbe82c182c48e7782b382b982ce81410a82bb82bf82e782aa966b82c982c882e9",
+          "source_en_offset": 3587616,
+          "source_en_pointer_offset": 2974356,
+          "source_en_raw_hex": "4120636f6d70617373206372616674656420746f20686f6e6f7220746865200a6c6567656e646172792073616d757261692077617272696f72732e0a"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0453",
+        "item_id": 453,
+        "jp": {
+          "index": 338,
+          "item_id": 453,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972416,
+          "name": {
+            "offset": 3580672,
+            "text": "将軍さまコンパス　",
+            "raw_hex": "8fab8c5282b382dc83528393837083588140",
+            "pointer_offset": 2972432
+          },
+          "description": {
+            "offset": 3580704,
+            "text": "将軍様が「北」と言って指させば、\nそちらが北になる",
+            "raw_hex": "8fab8c52976c82aa8175966b817682c68cbe82c182c48e7782b382b982ce81410a82bb82bf82e782aa966b82c982c882e9",
+            "pointer_offset": 2972436
+          },
+          "model": {
+            "offset": 3580768,
+            "text": "ITEM_0453_COMPASS.imd",
+            "raw_hex": "4954454d5f303435335f434f4d504153532e696d64",
+            "pointer_offset": 2972460
+          }
+        },
+        "source_en": {
+          "index": 338,
+          "item_id": 453,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974336,
+          "name": {
+            "offset": 3587600,
+            "text": "Samurai Compass",
+            "raw_hex": "53616d7572616920436f6d70617373",
+            "pointer_offset": 2974352
+          },
+          "description": {
+            "offset": 3587616,
+            "text": "A compass crafted to honor the \nlegendary samurai warriors.\n",
+            "raw_hex": "4120636f6d70617373206372616674656420746f20686f6e6f7220746865200a6c6567656e646172792073616d757261692077617272696f72732e0a",
+            "pointer_offset": 2974356
+          },
+          "model": {
+            "offset": 3587680,
+            "text": "ITEM_0453_COMPASS.imd",
+            "raw_hex": "4954454d5f303435335f434f4d504153532e696d64",
+            "pointer_offset": 2974380
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0156",
+      "item_id": 156,
+      "global_table_index": 180,
+      "category": 3,
+      "model": "item_0156_MOUFU.imd",
+      "record_offset": 2960408,
+      "jp": {
+        "name": "毛布",
+        "description": "冷え切った体を暖めるふかふかの毛布"
+      },
+      "source_en": {
+        "name": "Blanket ",
+        "description": "A soft blanket to warm one's cold body."
+      },
+      "target_en": {
+        "name": "Blanket",
+        "description": "A soft blanket for warming a chilled body."
+      },
+      "fields": {
+        "name": {
+          "offset": 3565152,
+          "pointer_offset": 2960424,
+          "jp_raw_hex": "96d1957a",
+          "source_en_offset": 3570944,
+          "source_en_pointer_offset": 2962344,
+          "source_en_raw_hex": "426c616e6b657420"
+        },
+        "description": {
+          "offset": 3565168,
+          "pointer_offset": 2960428,
+          "jp_raw_hex": "97e282a690d882c182bd91cc82f0926782df82e982d382a982d382a982cc96d1957a",
+          "source_en_offset": 3570960,
+          "source_en_pointer_offset": 2962348,
+          "source_en_raw_hex": "4120736f667420626c616e6b657420746f207761726d206f6e65277320636f6c6420626f64792e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0156",
+        "item_id": 156,
+        "jp": {
+          "index": 180,
+          "item_id": 156,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2960408,
+          "name": {
+            "offset": 3565152,
+            "text": "毛布",
+            "raw_hex": "96d1957a",
+            "pointer_offset": 2960424
+          },
+          "description": {
+            "offset": 3565168,
+            "text": "冷え切った体を暖めるふかふかの毛布",
+            "raw_hex": "97e282a690d882c182bd91cc82f0926782df82e982d382a982d382a982cc96d1957a",
+            "pointer_offset": 2960428
+          },
+          "model": {
+            "offset": 3565216,
+            "text": "item_0156_MOUFU.imd",
+            "raw_hex": "6974656d5f303135365f4d4f5546552e696d64",
+            "pointer_offset": 2960452
+          }
+        },
+        "source_en": {
+          "index": 180,
+          "item_id": 156,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2962328,
+          "name": {
+            "offset": 3570944,
+            "text": "Blanket ",
+            "raw_hex": "426c616e6b657420",
+            "pointer_offset": 2962344
+          },
+          "description": {
+            "offset": 3570960,
+            "text": "A soft blanket to warm one's cold body.",
+            "raw_hex": "4120736f667420626c616e6b657420746f207761726d206f6e65277320636f6c6420626f64792e",
+            "pointer_offset": 2962348
+          },
+          "model": {
+            "offset": 3571008,
+            "text": "item_0156_MOUFU.imd",
+            "raw_hex": "6974656d5f303135365f4d4f5546552e696d64",
+            "pointer_offset": 2962372
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "Prepare associated care/boat item definition alongside complete scenario; label semantic association separately from code proof.",
+      "runtime_verified": false,
+      "build_status": "not_integrated",
+      "model_status": "absent_textual_candidate",
+      "source_mes_keys": [
+        "MES_05_01_00_155_EVE"
+      ],
+      "source_unmarked_keys": [
+        "M5_01_00.BIN:record@0x0002BE80",
+        "M5_01_00.BIN:record@0x0002CC60"
+      ],
+      "item_binding_questions": [
+        "Associated care/air mattress scenario candidate. Exact grant/use/ID mapping not proved; stethoscope is candidate for unnamed handed-over examination equipment, not confirmed by doctor identity."
+      ]
+    },
+    {
+      "key": "ITEM_0556",
+      "item_id": 556,
+      "global_table_index": 213,
+      "category": 3,
+      "model": "item_0556_other_o_pl01_map.imd",
+      "record_offset": 2962916,
+      "jp": {
+        "name": "聴診器",
+        "description": "医者が身につける\n診察には欠かせない道具"
+      },
+      "source_en": {
+        "name": "Stethoscope",
+        "description": "An essential tool that doctors\nuse to examine patients. "
+      },
+      "target_en": {
+        "name": "Stethoscope",
+        "description": "An essential examination tool worn by doctors."
+      },
+      "fields": {
+        "name": {
+          "offset": 3568160,
+          "pointer_offset": 2962932,
+          "jp_raw_hex": "92ae90668aed",
+          "source_en_offset": 3574320,
+          "source_en_pointer_offset": 2964852,
+          "source_en_raw_hex": "53746574686f73636f7065"
+        },
+        "description": {
+          "offset": 3568176,
+          "pointer_offset": 2962936,
+          "jp_raw_hex": "88e38ed282aa906782c982c282af82e90a90668e4082c982cd8c8782a982b982c882a293b98bef",
+          "source_en_offset": 3574336,
+          "source_en_pointer_offset": 2964856,
+          "source_en_raw_hex": "416e20657373656e7469616c20746f6f6c207468617420646f63746f72730a75736520746f206578616d696e652070617469656e74732e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0556",
+        "item_id": 556,
+        "jp": {
+          "index": 213,
+          "item_id": 556,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2962916,
+          "name": {
+            "offset": 3568160,
+            "text": "聴診器",
+            "raw_hex": "92ae90668aed",
+            "pointer_offset": 2962932
+          },
+          "description": {
+            "offset": 3568176,
+            "text": "医者が身につける\n診察には欠かせない道具",
+            "raw_hex": "88e38ed282aa906782c982c282af82e90a90668e4082c982cd8c8782a982b982c882a293b98bef",
+            "pointer_offset": 2962936
+          },
+          "model": {
+            "offset": 3568224,
+            "text": "item_0556_other_o_pl01_map.imd",
+            "raw_hex": "6974656d5f303535365f6f746865725f6f5f706c30315f6d61702e696d64",
+            "pointer_offset": 2962960
+          }
+        },
+        "source_en": {
+          "index": 213,
+          "item_id": 556,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2964836,
+          "name": {
+            "offset": 3574320,
+            "text": "Stethoscope",
+            "raw_hex": "53746574686f73636f7065",
+            "pointer_offset": 2964852
+          },
+          "description": {
+            "offset": 3574336,
+            "text": "An essential tool that doctors\nuse to examine patients. ",
+            "raw_hex": "416e20657373656e7469616c20746f6f6c207468617420646f63746f72730a75736520746f206578616d696e652070617469656e74732e20",
+            "pointer_offset": 2964856
+          },
+          "model": {
+            "offset": 3574400,
+            "text": "item_0556_other_o_pl01_map.imd",
+            "raw_hex": "6974656d5f303535365f6f746865725f6f5f706c30315f6d61702e696d64",
+            "pointer_offset": 2964880
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "Prepare associated care/boat item definition alongside complete scenario; label semantic association separately from code proof.",
+      "runtime_verified": false,
+      "build_status": "not_integrated",
+      "model_status": "absent_textual_candidate",
+      "source_mes_keys": [
+        "MES_05_01_00_008_EVE",
+        "MES_05_01_00_009_EVE"
+      ],
+      "source_unmarked_keys": [],
+      "item_binding_questions": [
+        "Associated care/air mattress scenario candidate. Exact grant/use/ID mapping not proved; stethoscope is candidate for unnamed handed-over examination equipment, not confirmed by doctor identity."
+      ]
+    },
+    {
+      "key": "ITEM_0199",
+      "item_id": 199,
+      "global_table_index": 360,
+      "category": 15,
+      "model": "item_0199_AIR_BED.imd",
+      "record_offset": 2974088,
+      "jp": {
+        "name": "エアベッド",
+        "description": "エアベッド"
+      },
+      "source_en": {
+        "name": "Air Mattress",
+        "description": "An inflatable bed. "
+      },
+      "target_en": {
+        "name": "Air Mattress",
+        "description": "An inflatable bed."
+      },
+      "fields": {
+        "name": {
+          "offset": 3582800,
+          "pointer_offset": 2974104,
+          "jp_raw_hex": "83478341837883628368",
+          "source_en_offset": 3589600,
+          "source_en_pointer_offset": 2976024,
+          "source_en_raw_hex": "416972204d61747472657373"
+        },
+        "description": {
+          "offset": 3582800,
+          "pointer_offset": 2974108,
+          "jp_raw_hex": "83478341837883628368",
+          "source_en_offset": 3589616,
+          "source_en_pointer_offset": 2976028,
+          "source_en_raw_hex": "416e20696e666c617461626c65206265642e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0199",
+        "item_id": 199,
+        "jp": {
+          "index": 360,
+          "item_id": 199,
+          "category": 15,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2974088,
+          "name": {
+            "offset": 3582800,
+            "text": "エアベッド",
+            "raw_hex": "83478341837883628368",
+            "pointer_offset": 2974104
+          },
+          "description": {
+            "offset": 3582800,
+            "text": "エアベッド",
+            "raw_hex": "83478341837883628368",
+            "pointer_offset": 2974108
+          },
+          "model": {
+            "offset": 3582816,
+            "text": "item_0199_AIR_BED.imd",
+            "raw_hex": "6974656d5f303139395f4149525f4245442e696d64",
+            "pointer_offset": 2974132
+          }
+        },
+        "source_en": {
+          "index": 360,
+          "item_id": 199,
+          "category": 15,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2976008,
+          "name": {
+            "offset": 3589600,
+            "text": "Air Mattress",
+            "raw_hex": "416972204d61747472657373",
+            "pointer_offset": 2976024
+          },
+          "description": {
+            "offset": 3589616,
+            "text": "An inflatable bed. ",
+            "raw_hex": "416e20696e666c617461626c65206265642e20",
+            "pointer_offset": 2976028
+          },
+          "model": {
+            "offset": 3589648,
+            "text": "item_0199_AIR_BED.imd",
+            "raw_hex": "6974656d5f303139395f4149525f4245442e696d64",
+            "pointer_offset": 2976052
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "Prepare associated care/boat item definition alongside complete scenario; label semantic association separately from code proof.",
+      "runtime_verified": false,
+      "build_status": "not_integrated",
+      "model_status": "absent_textual_candidate",
+      "source_mes_keys": [
+        "MES_05_01_00_221_EVE",
+        "MES_05_01_00_228_EVE"
+      ],
+      "source_unmarked_keys": [
+        "M5_01_00.BIN:record@0x0002C5A0"
+      ],
+      "item_binding_questions": [
+        "Associated care/air mattress scenario candidate. Exact grant/use/ID mapping not proved; stethoscope is candidate for unnamed handed-over examination equipment, not confirmed by doctor identity."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "file": "SLPS_256.06",
+      "key": "PC_RESEARCHER:mail",
+      "record_offset": 2937776,
+      "offset": 3543056,
+      "pointer_offsets": [
+        2937780
+      ],
+      "jp": "\n\n【今後の日程について】\nＦｒｏｍ：[PIL,5][PIF,5]\n<p>\nいよいよ、エキドナの運搬を\n次の金曜日、２４日に行う。\n\n結果をこの目で確認できない\nのは残念だが…\n\nこのプロジェクトが終了したら\n南の島にでも行かないか？\n君の彼女も連れてくるといい。\n<p>\n\n\n【重要情報の消去について】\nＦｒｏｍ：[PIL,5][PIF,5]\n<p>\n連絡し忘れていた。\nエキドナに関する情報は全て\n処分するように。\n一般のヤツらが見て訳の分かる\nものじゃないが、念のためだ。\n\nもし確認したいことがあったら\n僕の家に来るといい。\nバックアップした物がある。\n<p>\n\n\n【無題】\nＦｒｏｍ：[PIL,5][PIF,5]\n<p>\n今日は本当にありがとう。\n君がいなければ、エキドナの今\nまでの研究が水の泡になるとこ\nろだった。\nこのまま順調にいけば今年中に\nは増産が終わり、計画が実行で\nきそうだ。\n\nきっとアポロンも喜んでくれる\nだろう。",
+      "jp_raw_hex": "0a0a81798da18ce382cc93fa92f682c982c282a282c4817a0a82658292828f828d81465b50494c2c355d5b5049462c355d0a3c703e0a82a282e682a282e681418347834c8368836982cc895e94c082f00a8e9f82cc8be0976a93fa81418251825393fa82c98d7382a481420a0a8c8b89ca82f082b182cc96da82c58a6d944682c582ab82c882a20a82cc82cd8e63944f82be82aa81630a0a82b182cc8376838d83578346834e836782aa8f4997b982b582bd82e70a93ec82cc938782c982c582e08d7382a982c882a282a981480a8c4e82cc94de8f9782e0984182ea82c482ad82e982c682a282a281420a3c703e0a0a0a81798f6497768fee95f182cc8fc18b8e82c982c282a282c4817a0a82658292828f828d81465b50494c2c355d5b5049462c355d0a3c703e0a9841978d82b5965982ea82c482a282bd81420a8347834c8368836982c98ad682b782e98fee95f182cd915382c40a8f8895aa82b782e982e682a482c981420a88ea94ca82cc8384836382e782aa8ca982c496f382cc95aa82a982e90a82e082cc82b682e182c882a282aa8141944f82cc82bd82df82be81420a0a82e082b58a6d944682b582bd82a282b182c682aa82a082c182bd82e70a966c82cc89c682c9978882e982c682a282a281420a836f8362834e83418362837682b582bd95a882aa82a082e981420a3c703e0a0a0a817996b391e8817a0a82658292828f828d81465b50494c2c355d5b5049462c355d0a3c703e0a8da193fa82cd967b939682c982a082e882aa82c682a481420a8c4e82aa82a282c882af82ea82ce81418347834c8368836982cc8da10a82dc82c582cc8ca48b8682aa908582cc964182c982c882e982c682b10a82eb82be82c182bd81420a82b182cc82dc82dc8f8792b282c982a282af82ce8da1944e928682c90a82cd919d8e5982aa8f4982ed82e881418c7689e682aa8ec08d7382c50a82ab82bb82a482be81420a0a82ab82c182c68341837c838d839382e08aec82f182c582ad82ea82e90a82be82eb82a48142",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "document_kind": "computer_mail_candidate",
+      "target_en": "\n\nUpcoming Schedule\nFrom: [PIL,5] [PIF,5]\n<p>\nWe'll finally transport Echidna next Friday, the 24th.\n\nIt's a shame I won't be able to see the results myself...\n\nOnce this project is over, how about a trip to a southern island?\nYou can bring your girlfriend too.\n<p>\n\n\nDeleting Important Information\nFrom: [PIL,5] [PIF,5]\n<p>\nI forgot to tell you.\nDispose of all information relating to Echidna.\nOrdinary people wouldn't understand any of it,\nbut just in case.\n\nIf there's anything you want to check, come to my place.\nI have backups.\n<p>\n\n\nUntitled\nFrom: [PIL,5] [PIF,5]\n<p>\nThank you so much for today.\nWithout you, all our research on Echidna so far\nwould have gone to waste.\nIf things keep going smoothly, the increased production\nshould be finished before the year's out,\nand we should be able to carry out the plan.\n\nI'm sure Apollon will be pleased too.",
+      "source_en": null,
+      "source_en_pair_status": "no_unique_US_mail_pair_established",
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reader_binding_status": "content_candidate_computer_UI_and_exact_script_dispatch_unconfirmed",
+      "runtime_verified": false,
+      "reason": "All original mail bodies/commands and uncertainty preserved; no invented inventory item ID. Native document parser audit only conditional until reader established."
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "PC_APOLLON:mail",
+      "record_offset": 2937808,
+      "offset": 3543808,
+      "pointer_offsets": [
+        2937812
+      ],
+      "jp": "\n\n【クリスマスイブに関して】\nＦｒｏｍ：アポロン\n<p>\n明日２４日、クリスマスイブは\n君たちの研究の成果が世界に\n知れ渡る記念の日だ。\n\nコンテナを奥富ダムまで運搬し\nたら、君たちはこの国から出る\nといい。\n今まで、私のためによく働いて\nくれた。計画が全て完了したら\n連絡をしよう。\n<p>\n\n\n【クリスマスイブに関して】\nＦｒｏｍ：アポロン\n<p>\n計画の実行日を２４日とする。\nエキドナは専用のコンテナに入\nれて運搬する。運搬作業は柏原\nという男を責任者とする。\n君たちには万一のため、彼らに\n立ち会ってもらいたい。\n\n当日私は知事のパーティーに\n出席している。\n連絡は秘書の方へするように。\n<p>\n\n\n【特許に関して】\nＦｒｏｍ：アポロン\n<p>\n要望の特許と機材を手配した。\nこれでエキドナの問題点がクリ\nアするのであれば安い物だ。\n君の発想力と技術力には大きく\n期待している。研究に必要な物\nがあればすぐに連絡するように。",
+      "jp_raw_hex": "0a0a8179834e838a8358837d83588343837582c98ad682b582c4817a0a82658292828f828d81468341837c838d83930a3c703e0a96be93fa8251825393fa8141834e838a8358837d83588343837582cd0a8c4e82bd82bf82cc8ca48b8682cc90ac89ca82aa90a28a4582c90a926d82ea936e82e98b4c944f82cc93fa82be81420a0a835283938365836982f0899c9578835f838082dc82c5895e94c082b50a82bd82e781418c4e82bd82bf82cd82b182cc8d9182a982e78f6f82e90a82c682a282a281420a8da182dc82c581418e8482cc82bd82df82c982e682ad93ad82a282c40a82ad82ea82bd81428c7689e682aa915382c48aae97b982b582bd82e70a9841978d82f082b582e682a481420a3c703e0a0a0a8179834e838a8358837d83588343837582c98ad682b582c4817a0a82658292828f828d81468341837c838d83930a3c703e0a8c7689e682cc8ec08d7393fa82f08251825393fa82c682b782e981420a8347834c8368836982cd90ea977082cc835283938365836982c993fc0a82ea82c4895e94c082b782e98142895e94c08dec8bc682cd94908cb40a82c682a282a4926a82f090d394438ed282c682b782e981420a8c4e82bd82bf82c982cd969c88ea82cc82bd82df814194de82e782c90a97a782bf89ef82c182c482e082e782a282bd82a281420a0a939693fa8e8482cd926d8e9682cc8370815b83658342815b82c90a8f6f90c882b582c482a282e981420a9841978d82cd94e98f9182cc95fb82d682b782e982e682a482c981420a3c703e0a0a0a817993c18b9682c98ad682b582c4817a0a82658292828f828d81468341837c838d83930a3c703e0a9776965d82cc93c18b9682c68b408dde82f08ee8947a82b582bd81420a82b182ea82c58347834c8368836982cc96e291e8935f82aa834e838a0a834182b782e982cc82c582a082ea82ce88c082a295a882be81420a8c4e82cc94ad917a97cd82c68b5a8f7097cd82c982cd91e582ab82ad0a8afa91d282b582c482a282e981428ca48b8682c9954b977682c895a80a82aa82a082ea82ce82b782ae82c99841978d82b782e982e682a482c98142",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "document_kind": "computer_mail_candidate",
+      "target_en": "\n\nRegarding Christmas Eve\nFrom: Apollon\n<p>\nTomorrow, the 24th, Christmas Eve,\nwill be a day to remember: the world will learn\nof the fruits of your research.\n\nOnce you've transported the container to Okutomi Dam,\nyou should leave this country.\nYou've worked well for me up to now.\nI'll contact you once the entire plan is complete.\n<p>\n\n\nRegarding Christmas Eve\nFrom: Apollon\n<p>\nThe plan will be carried out on the 24th.\nEchidna will be transported in a special container.\nA man named Kashiwahara will be in charge of transport.\nI'd like you to accompany them, just in case.\n\nI'll be attending the governor's party that day.\nDirect any contact to the secretary.\n<p>\n\n\nRegarding the Patents\nFrom: Apollon\n<p>\nI've arranged the patents and equipment you requested.\nIt's a small price to pay if it resolves Echidna's problems.\nI have great expectations for your creativity and technical skills.\nContact me at once if you need anything for the research.",
+      "source_en": null,
+      "source_en_pair_status": "no_unique_US_mail_pair_established",
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reader_binding_status": "content_candidate_computer_UI_and_exact_script_dispatch_unconfirmed",
+      "runtime_verified": false,
+      "reason": "All original mail bodies/commands and uncertainty preserved; no invented inventory item ID. Native document parser audit only conditional until reader established."
+    }
+  ],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0041",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0053",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0054",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0055",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0056",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0057",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0058",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0174",
+      "source": "translation/segments/S10/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0538",
+      "source": "translation/segments/S06/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0540",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0518",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0525",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0514",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0552",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0000",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0209",
+      "source": "translation/segments/S03/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0134",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0063",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0155",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0157",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0158",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0159",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0160",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0184",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0192",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0015",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0119",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0037",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0121",
+      "source": "translation/segments/S03/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0429",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0430",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0450",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0451",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0059",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    }
+  ],
+  "runtime_verified": false
+}

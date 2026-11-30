@@ -1,0 +1,7455 @@
+{
+  "scope": "Estimated distances and row budgets; inclusion expressly authorized for playtest; not observed runtime failures",
+  "entries_with_estimated_exceptions": 299,
+  "records": [
+    {
+      "file": "M1_03_00.BIN",
+      "id": "M1_03_00.BIN:record@0x00026490",
+      "kind": "choice",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          499
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 3,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M1_05_00.BIN",
+      "id": "M1_05_00.BIN:record@0x0002DB50",
+      "kind": "choice",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          499
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 3,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M1_06_00.BIN",
+      "id": "M1_06_00.BIN:record@0x00047700",
+      "kind": "choice",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          498,
+          160
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 2,
+        "row_limit_estimate": 3,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M2_03_00.BIN",
+      "id": "MES_02_03_00_014_EVE",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          360,
+          404,
+          472,
+          437,
+          111
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M2_03_00.BIN",
+      "id": "MES_02_03_00_184_EVE",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          360,
+          404,
+          472,
+          437,
+          111
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M2_03_00.BIN",
+      "id": "M2_03_00.BIN:record@0x0002EE20",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          407,
+          385,
+          111,
+          408,
+          207
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M2_04_00.BIN",
+      "id": "M2_04_00.BIN:record@0x0005E560",
+      "kind": "choice",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          498
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 3,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "id": "M3_01_00.BIN:record@0x000245C0",
+      "kind": "choice",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          498,
+          83
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 2,
+        "row_limit_estimate": 3,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "AREA04.BIN",
+      "id": "AREA04.BIN:record@0x00003240",
+      "kind": "choice",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          501
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 3,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M4_02_00.BIN",
+      "id": "M4_02_00.BIN:record@0x00055770",
+      "kind": "choice",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          499,
+          301
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 2,
+        "row_limit_estimate": 3,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M4_03_00.BIN",
+      "id": "MES_04_03_00_183_EVE",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          200,
+          424,
+          87,
+          440,
+          111
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M4_03_00.BIN",
+      "id": "MES_04_03_00_222_EVE",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          200,
+          424,
+          87,
+          440,
+          111
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M5_02_00.BIN",
+      "id": "MES_05_02_00_058_EVE",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          139,
+          475,
+          454,
+          393,
+          170
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M5_02_00.BIN",
+      "id": "MES_05_02_00_086_EVE",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          118,
+          404,
+          173,
+          345,
+          148
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M5_02_00.BIN",
+      "id": "MES_05_02_00_095_EVE",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          118,
+          404,
+          173,
+          345,
+          148
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M5_02_00.BIN",
+      "id": "M5_02_00.BIN:record@0x0002C9B0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          386,
+          270,
+          430,
+          255,
+          424
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M5_04_00.BIN",
+      "id": "M5_04_00.BIN:record@0x0003AE30",
+      "kind": "choice",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          493,
+          266
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 2,
+        "row_limit_estimate": 3,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "M5_07_00.BIN",
+      "id": "M5_07_00.BIN:record@0x0002ACA0",
+      "kind": "choice",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          449,
+          484
+        ],
+        "over_width_rows": [
+          1
+        ],
+        "rows": 2,
+        "row_limit_estimate": 3,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU.BIN:record@0x00004BD0",
+      "kind": "memory_card_message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "memory-card34-column authoring budget with pixel estimate",
+        "width_pixels": 408,
+        "estimated_line_pixels": [
+          139,
+          436,
+          178
+        ],
+        "over_width_rows": [
+          1
+        ],
+        "rows": 3,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU.BIN:record@0x00004BF0",
+      "kind": "memory_card_message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "memory-card34-column authoring budget with pixel estimate",
+        "width_pixels": 408,
+        "estimated_line_pixels": [
+          139,
+          436,
+          178
+        ],
+        "over_width_rows": [
+          1
+        ],
+        "rows": 3,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU.BIN:record@0x00004C10",
+      "kind": "memory_card_message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "memory-card34-column authoring budget with pixel estimate",
+        "width_pixels": 408,
+        "estimated_line_pixels": [
+          137,
+          436,
+          178
+        ],
+        "over_width_rows": [
+          1
+        ],
+        "rows": 3,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU.BIN:record@0x00004C30",
+      "kind": "memory_card_message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "memory-card34-column authoring budget with pixel estimate",
+        "width_pixels": 408,
+        "estimated_line_pixels": [
+          138,
+          436,
+          178
+        ],
+        "over_width_rows": [
+          1
+        ],
+        "rows": 3,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU.BIN:record@0x00004C50",
+      "kind": "memory_card_message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "memory-card34-column authoring budget with pixel estimate",
+        "width_pixels": 408,
+        "estimated_line_pixels": [
+          139,
+          436,
+          178
+        ],
+        "over_width_rows": [
+          1
+        ],
+        "rows": 3,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU.BIN:record@0x00004C70",
+      "kind": "memory_card_message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "memory-card34-column authoring budget with pixel estimate",
+        "width_pixels": 408,
+        "estimated_line_pixels": [
+          139,
+          436,
+          178
+        ],
+        "over_width_rows": [
+          1
+        ],
+        "rows": 3,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU.BIN:record@0x00004C90",
+      "kind": "memory_card_message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "memory-card34-column authoring budget with pixel estimate",
+        "width_pixels": 408,
+        "estimated_line_pixels": [
+          138,
+          436,
+          178
+        ],
+        "over_width_rows": [
+          1
+        ],
+        "rows": 3,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000015C0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          455,
+          423,
+          360,
+          433,
+          441,
+          434,
+          131
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000015E0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          455,
+          423,
+          360,
+          476,
+          417
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001600",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          455,
+          423,
+          360,
+          419,
+          397,
+          87
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001620",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          455,
+          423,
+          360,
+          408,
+          459,
+          352
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001640",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          455,
+          423,
+          360,
+          433,
+          357,
+          448
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001680",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          455,
+          423,
+          360,
+          411,
+          472,
+          402
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000016E0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          468,
+          337,
+          382,
+          452,
+          276
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001700",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          452,
+          283,
+          472,
+          389,
+          427,
+          425,
+          467,
+          400,
+          212,
+          424,
+          85
+        ],
+        "over_width_rows": [],
+        "rows": 11,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001720",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          404,
+          455,
+          471,
+          447,
+          382
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001740",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          404,
+          455,
+          395,
+          392,
+          112
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001760",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          438,
+          434,
+          445,
+          476,
+          286,
+          436,
+          386,
+          266
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001780",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          439,
+          441,
+          453,
+          418,
+          460,
+          315
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000017A0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          436,
+          460,
+          467,
+          449,
+          452,
+          96
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000017C0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          456,
+          416,
+          368,
+          474,
+          344,
+          424
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001820",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          458,
+          437,
+          409,
+          422,
+          283
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001840",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          458,
+          437,
+          409,
+          452,
+          364
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001860",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          339,
+          420,
+          452,
+          318,
+          471,
+          421,
+          459,
+          210
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001920",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          220,
+          404,
+          463,
+          458,
+          178,
+          404,
+          111
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001940",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          220,
+          404,
+          463,
+          458,
+          178,
+          404,
+          469,
+          404,
+          473,
+          348
+        ],
+        "over_width_rows": [],
+        "rows": 10,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001960",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          220,
+          404,
+          463,
+          458,
+          178,
+          404,
+          470,
+          478
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001980",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          363,
+          404,
+          365,
+          404,
+          424,
+          479,
+          435,
+          159
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000019A0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          363,
+          404,
+          365,
+          404,
+          424,
+          479,
+          435,
+          159,
+          404,
+          458,
+          150
+        ],
+        "over_width_rows": [],
+        "rows": 11,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001A20",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          446,
+          436,
+          401,
+          443,
+          354
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001A40",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          85,
+          470,
+          404,
+          478,
+          435,
+          172
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001A60",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          322,
+          441,
+          436,
+          429,
+          445,
+          462,
+          457,
+          436,
+          137
+        ],
+        "over_width_rows": [],
+        "rows": 9,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001A80",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          427,
+          445,
+          425,
+          457,
+          363
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001AA0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          323,
+          466,
+          397,
+          261,
+          461,
+          419,
+          72
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001AE0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          455,
+          419,
+          110,
+          404,
+          449,
+          209
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001B00",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          455,
+          419,
+          110,
+          404,
+          449,
+          209
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001B60",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          459,
+          458,
+          412,
+          457,
+          299
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001BE0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          432,
+          404,
+          389,
+          474,
+          422,
+          361,
+          147
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001C00",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          432,
+          404,
+          389,
+          474,
+          422,
+          426,
+          307
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001C20",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          416,
+          459,
+          457,
+          396,
+          253
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001C40",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          225,
+          404,
+          424,
+          462,
+          424,
+          437,
+          250
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001CC0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          180,
+          404,
+          430,
+          442,
+          403,
+          463,
+          101
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001CE0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          180,
+          404,
+          430,
+          442,
+          403,
+          463,
+          467,
+          404,
+          461,
+          404,
+          472
+        ],
+        "over_width_rows": [],
+        "rows": 11,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001D00",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          245,
+          404,
+          461,
+          404,
+          423,
+          441,
+          467,
+          458,
+          471,
+          304
+        ],
+        "over_width_rows": [],
+        "rows": 10,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001D60",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          480,
+          448,
+          458,
+          449,
+          461,
+          87
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001D80",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          325,
+          436,
+          438,
+          455,
+          462,
+          122
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001DA0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          407,
+          396,
+          126,
+          472,
+          433,
+          460,
+          461
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001DC0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          443,
+          355,
+          473,
+          298,
+          449,
+          463,
+          397
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001DE0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          317,
+          445,
+          441,
+          416,
+          419,
+          448,
+          339
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001E20",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          454,
+          366,
+          470,
+          442,
+          378,
+          467,
+          454,
+          310,
+          436,
+          428,
+          99
+        ],
+        "over_width_rows": [],
+        "rows": 11,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001E40",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          438,
+          429,
+          478,
+          409,
+          415,
+          304
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001EC0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          435,
+          470,
+          464,
+          404,
+          280
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001EE0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          435,
+          470,
+          464,
+          404,
+          480,
+          98,
+          404,
+          404,
+          417
+        ],
+        "over_width_rows": [],
+        "rows": 9,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001F00",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          435,
+          470,
+          464,
+          404,
+          480,
+          98,
+          404,
+          404,
+          456,
+          424,
+          289
+        ],
+        "over_width_rows": [],
+        "rows": 11,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001F20",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          435,
+          470,
+          464,
+          404,
+          480,
+          98,
+          404,
+          404,
+          456,
+          455,
+          404,
+          266
+        ],
+        "over_width_rows": [],
+        "rows": 12,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001F80",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          477,
+          341,
+          473,
+          462,
+          306
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001FA0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          430,
+          465,
+          465,
+          423,
+          441,
+          422,
+          86
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00001FC0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          477,
+          417,
+          422,
+          480,
+          391,
+          131
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000020A0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          399,
+          447,
+          217,
+          461,
+          454,
+          101
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000020C0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          432,
+          440,
+          234,
+          473,
+          379
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002100",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          480,
+          463,
+          416,
+          280,
+          448,
+          436,
+          307
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002120",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          390,
+          459,
+          445,
+          450,
+          441,
+          88
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002140",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          459,
+          470,
+          436,
+          456,
+          475,
+          456
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002160",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          459,
+          470,
+          400,
+          466,
+          397,
+          474,
+          260
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000021C0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          438,
+          430,
+          473,
+          416,
+          457,
+          431,
+          467,
+          342
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000021E0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          474,
+          451,
+          447,
+          435,
+          322
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002200",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          365,
+          477,
+          449,
+          405,
+          391,
+          99
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002220",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          468,
+          420,
+          463,
+          473,
+          416,
+          427,
+          406,
+          217
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002240",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          466,
+          457,
+          470,
+          455,
+          467,
+          248
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002280",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          379,
+          455,
+          461,
+          375,
+          456,
+          469,
+          420,
+          400,
+          111
+        ],
+        "over_width_rows": [],
+        "rows": 9,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002300",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          439,
+          431,
+          473,
+          433,
+          367,
+          400
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002320",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          452,
+          443,
+          404,
+          436,
+          287
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002340",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          452,
+          443,
+          404,
+          404,
+          350
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002360",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          452,
+          444,
+          404,
+          448,
+          287
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000023C0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          463,
+          474,
+          420,
+          429,
+          439,
+          174
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002400",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          441,
+          463,
+          424,
+          296,
+          404,
+          439,
+          183
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002420",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          375,
+          413,
+          404,
+          342,
+          142
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002460",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          416,
+          391,
+          361,
+          442,
+          401
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002480",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          416,
+          405,
+          409,
+          470,
+          455,
+          419,
+          261
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000024A0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          416,
+          406,
+          475,
+          443,
+          430
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002520",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          459,
+          458,
+          467,
+          402,
+          170
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002540",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          459,
+          421,
+          416,
+          450,
+          379
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002600",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          480,
+          432,
+          464,
+          450,
+          400
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002620",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          480,
+          432,
+          464,
+          450,
+          464,
+          470
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002740",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          449,
+          477,
+          87,
+          404,
+          472,
+          306
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000027C0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          447,
+          457,
+          343,
+          335,
+          404,
+          427,
+          217
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000027E0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          381,
+          437,
+          400,
+          386,
+          391,
+          475,
+          411,
+          473,
+          237
+        ],
+        "over_width_rows": [],
+        "rows": 9,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002800",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          448,
+          368,
+          355,
+          391,
+          475
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002820",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          473,
+          362,
+          429,
+          420,
+          422,
+          399,
+          465,
+          476,
+          262
+        ],
+        "over_width_rows": [],
+        "rows": 9,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000028A0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          384,
+          319,
+          404,
+          477,
+          398,
+          472,
+          198
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x000029C0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          403,
+          457,
+          456,
+          411,
+          81
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002A40",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          442,
+          360,
+          384,
+          410,
+          452,
+          118
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002A80",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          459,
+          446,
+          435,
+          460,
+          375,
+          235
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002AA0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          467,
+          405,
+          420,
+          455,
+          476,
+          480,
+          431,
+          62
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002BE0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          410,
+          87,
+          404,
+          448,
+          349
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002C00",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          410,
+          87,
+          404,
+          448,
+          448,
+          208,
+          404,
+          449,
+          300
+        ],
+        "over_width_rows": [],
+        "rows": 9,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002C20",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          410,
+          87,
+          404,
+          448,
+          428,
+          454,
+          445,
+          404,
+          436,
+          297
+        ],
+        "over_width_rows": [],
+        "rows": 10,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002C40",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          410,
+          87,
+          404,
+          448,
+          399,
+          344,
+          428,
+          396
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002CA0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          417,
+          470,
+          420,
+          414,
+          461,
+          97,
+          404,
+          424
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002CC0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          417,
+          470,
+          420,
+          414,
+          422,
+          208,
+          460,
+          399,
+          170
+        ],
+        "over_width_rows": [],
+        "rows": 9,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002D00",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          439,
+          454,
+          421,
+          447,
+          477,
+          386
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002D20",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          439,
+          454,
+          446,
+          443,
+          373
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002DC0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          463,
+          475,
+          447,
+          472,
+          467,
+          400
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002DE0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          463,
+          475,
+          447,
+          472,
+          467,
+          479,
+          461,
+          255
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002E00",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          463,
+          475,
+          447,
+          472,
+          467,
+          476,
+          302,
+          397,
+          218
+        ],
+        "over_width_rows": [],
+        "rows": 9,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002E20",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          363,
+          438,
+          453,
+          392,
+          428,
+          419,
+          218
+        ],
+        "over_width_rows": [],
+        "rows": 7,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002E80",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          466,
+          259,
+          436,
+          387,
+          473,
+          363
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002EC0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          439,
+          463,
+          437,
+          414,
+          429,
+          139,
+          404,
+          361,
+          221
+        ],
+        "over_width_rows": [],
+        "rows": 9,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002F20",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          436,
+          377,
+          473,
+          353,
+          431,
+          449,
+          441,
+          472,
+          382
+        ],
+        "over_width_rows": [],
+        "rows": 9,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002F40",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          436,
+          382,
+          398,
+          406,
+          400,
+          441,
+          406,
+          448,
+          213,
+          436,
+          136
+        ],
+        "over_width_rows": [],
+        "rows": 11,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002F80",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          406,
+          404,
+          449,
+          377,
+          406,
+          136
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "RELATE.BIN",
+      "id": "RELATE.BIN:record@0x00002FA0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          375,
+          268,
+          404,
+          424,
+          336,
+          358,
+          453,
+          129
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MEMORIES.BIN",
+      "id": "MEMORIES.BIN:record@0x00004A60",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          432,
+          118,
+          261,
+          404,
+          135,
+          0,
+          323,
+          247
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MEMORIES.BIN",
+      "id": "MEMORIES.BIN:record@0x00004A80",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          220,
+          432,
+          118,
+          261,
+          404,
+          99,
+          409,
+          136
+        ],
+        "over_width_rows": [],
+        "rows": 8,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MEMORIES.BIN",
+      "id": "MEMORIES.BIN:record@0x00004CE0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          473,
+          409,
+          150,
+          371,
+          477,
+          48
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MEMORIES.BIN",
+      "id": "MEMORIES.BIN:record@0x00004D00",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          364,
+          473,
+          409,
+          150,
+          371,
+          235
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MEMORIES.BIN",
+      "id": "MEMORIES.BIN:record@0x00004E80",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          426,
+          459,
+          474,
+          283,
+          463,
+          136,
+          475,
+          295,
+          440,
+          429
+        ],
+        "over_width_rows": [],
+        "rows": 10,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "MEMORIES.BIN",
+      "id": "MEMORIES.BIN:record@0x00004EA0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          374,
+          226,
+          419,
+          159,
+          0,
+          433,
+          301,
+          447,
+          401,
+          444,
+          462,
+          0,
+          433,
+          325,
+          461,
+          322,
+          419,
+          378,
+          143,
+          0,
+          439,
+          321,
+          332,
+          160,
+          0,
+          477,
+          400,
+          473,
+          182
+        ],
+        "over_width_rows": [],
+        "rows": 29,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0096:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          239,
+          311,
+          90,
+          244,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          253,
+          0,
+          369,
+          161,
+          292,
+          276,
+          0,
+          373,
+          162,
+          283,
+          215,
+          0,
+          250,
+          260,
+          364,
+          121,
+          242,
+          370,
+          0,
+          312,
+          112,
+          277,
+          0,
+          216
+        ],
+        "over_width_rows": [],
+        "rows": 35,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0233:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          189,
+          332,
+          257,
+          378,
+          136,
+          337,
+          274,
+          349,
+          238,
+          0,
+          327,
+          260,
+          298,
+          267,
+          303,
+          172,
+          335,
+          149,
+          0,
+          277,
+          344,
+          267,
+          356,
+          0,
+          292,
+          249,
+          379,
+          111,
+          324,
+          160,
+          0,
+          281,
+          296,
+          239,
+          163
+        ],
+        "over_width_rows": [],
+        "rows": 35,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00338100",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          357,
+          453,
+          112,
+          408,
+          185
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00338A50",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          404,
+          172,
+          424,
+          404,
+          248
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00338A70",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          404,
+          172,
+          424,
+          404,
+          309
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00338A90",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          404,
+          478,
+          123,
+          404,
+          274
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00338AB0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          404,
+          478,
+          123,
+          404,
+          274
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00338B10",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          404,
+          478,
+          147,
+          461,
+          473,
+          123
+        ],
+        "over_width_rows": [],
+        "rows": 6,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00338B30",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          404,
+          478,
+          147,
+          404,
+          111
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00355150",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          476,
+          57,
+          100,
+          448,
+          90
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x003067B0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          836,
+          124
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 2,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x003069D0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          836,
+          161,
+          61,
+          448
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 4,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0020.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          223
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0251.description",
+      "kind": "item_description",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          324,
+          848
+        ],
+        "over_width_rows": [
+          1
+        ],
+        "rows": 2,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0251.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          163
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0500.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          136
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0509.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          145
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0562.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          176
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0611.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          135
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0617.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          140
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0628.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          144
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0636.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          150
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0046.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          248
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0073.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          148
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0099.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          165
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0140.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          183
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0144.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          137
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0149.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          155
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0150.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          192
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0194.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          144
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0207.description",
+      "kind": "item_description",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          238,
+          404,
+          297,
+          441,
+          268
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0210.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          247
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0532.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          161
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0563.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          174
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0016.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          299
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0017.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          257
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0093.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          161
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0094.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          161
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0096.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          236
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0110.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          146
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0114.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          160
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0115.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          211
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0116.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          170
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0125.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          136
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0129.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          194
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0133.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          174
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0172.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          201
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0173.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          183
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0212.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          147
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0233.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          332
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0234.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          390
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": true,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0238.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          179
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0239.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          381
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": true,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0246.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          232
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0400.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          147
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0401.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          260
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0112.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          172
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0124.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          140
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0215.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          137
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0216.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          153
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0217.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          182
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0219.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          249
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0220.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          181
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0227.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          327
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0231.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          145
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0235.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          200
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0236.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          221
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0237.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          186
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0250.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          168
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0252.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          246
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0260.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          265
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0261.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          159
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0263.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          377
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0265.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          217
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0266.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          309
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0268.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          441
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0269.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          436
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0270.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          266
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0273.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          200
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0279.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          200
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "CHAR_130.given",
+      "kind": "runtime_character_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          494
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "CHAR_130.surname",
+      "kind": "runtime_character_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          494
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "CHAR_116.surname",
+      "kind": "runtime_character_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          487
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0109:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          128,
+          0,
+          325,
+          125,
+          0,
+          368,
+          352,
+          341,
+          151,
+          0,
+          353,
+          347,
+          379,
+          304,
+          284,
+          220
+        ],
+        "over_width_rows": [],
+        "rows": 16,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0128.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          155
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0128:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          234,
+          0,
+          162,
+          185,
+          252,
+          0,
+          337,
+          364,
+          344,
+          293,
+          358,
+          358,
+          221
+        ],
+        "over_width_rows": [],
+        "rows": 13,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0406.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          152
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0407.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          160
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0408.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          160
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0409.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          138
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0410.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          141
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0411.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          150
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0438.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          154
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0454.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          141
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0455.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          141
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0607.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          161
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0609.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          148
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0412.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          155
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0613.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          134
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0415.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          147
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0416.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          160
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0461.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          182
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0463.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          158
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0464.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          253
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0168:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          444,
+          0,
+          226,
+          424,
+          322,
+          109,
+          0,
+          170,
+          371,
+          0,
+          189,
+          321,
+          0,
+          275,
+          340,
+          0,
+          169
+        ],
+        "over_width_rows": [
+          0,
+          3
+        ],
+        "rows": 17,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0338.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          163
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0338:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          349,
+          63,
+          0,
+          304,
+          0,
+          300,
+          346,
+          288,
+          376,
+          347,
+          363,
+          299,
+          112,
+          0,
+          350,
+          340,
+          369,
+          372,
+          365,
+          361,
+          344,
+          378,
+          333,
+          366,
+          305,
+          99,
+          0,
+          325,
+          0,
+          246,
+          310,
+          345,
+          325,
+          349,
+          269,
+          353,
+          372,
+          126,
+          0,
+          214,
+          0,
+          301,
+          381,
+          335,
+          360,
+          279,
+          204,
+          0,
+          309,
+          384,
+          383,
+          339,
+          338,
+          332,
+          324,
+          366,
+          171,
+          0,
+          369,
+          373,
+          302,
+          339,
+          372,
+          348,
+          231,
+          0,
+          353,
+          274,
+          0,
+          338,
+          361,
+          364,
+          260,
+          378,
+          324,
+          348,
+          344,
+          124,
+          0,
+          358,
+          347,
+          354,
+          331,
+          257,
+          328,
+          378,
+          149,
+          0,
+          384,
+          337,
+          358,
+          377,
+          382,
+          379,
+          169
+        ],
+        "over_width_rows": [],
+        "rows": 95,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0339:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          511,
+          157,
+          189,
+          0,
+          239,
+          0,
+          368,
+          336,
+          265,
+          337,
+          99,
+          0,
+          361,
+          130,
+          322,
+          99,
+          0,
+          275,
+          404,
+          404,
+          0,
+          163,
+          404,
+          523,
+          329,
+          354,
+          259,
+          354,
+          300,
+          347,
+          291,
+          523,
+          0,
+          337,
+          404,
+          250,
+          0,
+          238,
+          404,
+          324,
+          347,
+          312,
+          332,
+          345,
+          364,
+          346,
+          515,
+          314,
+          374,
+          354,
+          374,
+          345
+        ],
+        "over_width_rows": [
+          0,
+          18,
+          19,
+          22,
+          23,
+          31,
+          34,
+          38,
+          46
+        ],
+        "rows": 52,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0417.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          148
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0423.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          161
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0432.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          141
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0614.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          165
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0626.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          141
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0421.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          156
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0422.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          163
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0100.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          161
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0187.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          161
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0424.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          145
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0426.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          162
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0433.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          152
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0515.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          194
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0521.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          155
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0229:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          163,
+          0,
+          370,
+          369,
+          145,
+          0,
+          336,
+          381,
+          374,
+          0,
+          256,
+          206
+        ],
+        "over_width_rows": [],
+        "rows": 12,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0264.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          509
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": true,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0264:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          357,
+          134,
+          448,
+          0,
+          331,
+          98,
+          343,
+          96,
+          0,
+          365,
+          131,
+          347,
+          50,
+          0,
+          318,
+          123,
+          0,
+          357,
+          195,
+          289,
+          0,
+          335,
+          244,
+          325,
+          214,
+          0,
+          64,
+          0,
+          472,
+          308,
+          287,
+          0,
+          281,
+          0,
+          169
+        ],
+        "over_width_rows": [
+          2,
+          28
+        ],
+        "rows": 35,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0429.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          196
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0430.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          157
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0431.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          145
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0450.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          150
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0546.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          134
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0552.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          152
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0253.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          147
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0434.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          232
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0436.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          141
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0439.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          134
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0440.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          156
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0441.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          140
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0256:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          88,
+          110,
+          162,
+          365,
+          173,
+          336,
+          74,
+          362,
+          206,
+          270,
+          370,
+          218,
+          332,
+          198,
+          289,
+          292
+        ],
+        "over_width_rows": [],
+        "rows": 16,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0257:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          102,
+          76,
+          230,
+          404,
+          404,
+          0,
+          142,
+          350,
+          325,
+          345,
+          239,
+          359,
+          73,
+          0,
+          0,
+          0,
+          363,
+          348,
+          370,
+          262,
+          473,
+          298,
+          100,
+          0,
+          368,
+          169,
+          357,
+          243,
+          292
+        ],
+        "over_width_rows": [
+          3,
+          4,
+          20
+        ],
+        "rows": 29,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0258:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          348,
+          147,
+          353,
+          0,
+          321,
+          100,
+          0,
+          343,
+          89,
+          362,
+          94,
+          353
+        ],
+        "over_width_rows": [],
+        "rows": 12,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0259:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          363,
+          76,
+          364,
+          0,
+          79,
+          362,
+          112,
+          364,
+          224,
+          281,
+          110,
+          0,
+          343,
+          221,
+          347,
+          0,
+          382,
+          255,
+          256,
+          0,
+          76,
+          355,
+          363,
+          292,
+          0,
+          340,
+          212,
+          337,
+          127,
+          303,
+          122,
+          308,
+          138,
+          0,
+          338,
+          194,
+          336,
+          133,
+          347,
+          110,
+          0,
+          110,
+          288,
+          374,
+          174,
+          235,
+          368,
+          257,
+          358
+        ],
+        "over_width_rows": [],
+        "rows": 49,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0442.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          155
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0443.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          140
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0445.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          194
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0446.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          158
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0449.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          201
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0447.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          157
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0452.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          151
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0453.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          167
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "PC_APOLLON:mail",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          0,
+          0,
+          309,
+          187,
+          0,
+          268,
+          195,
+          360,
+          276,
+          270,
+          123,
+          0,
+          356,
+          345,
+          273,
+          113,
+          354,
+          146,
+          323,
+          318,
+          0,
+          0,
+          0,
+          309,
+          187,
+          0,
+          370,
+          162,
+          356,
+          297,
+          326,
+          269,
+          135,
+          331,
+          252,
+          0,
+          271,
+          337,
+          326,
+          137,
+          0,
+          0,
+          0,
+          276,
+          187,
+          0,
+          372,
+          321,
+          363,
+          273,
+          132,
+          374,
+          375,
+          96,
+          334,
+          274,
+          123
+        ],
+        "over_width_rows": [],
+        "rows": 57,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "PC_RESEARCHER:mail",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          0,
+          0,
+          237,
+          486,
+          404,
+          0,
+          308,
+          312,
+          75,
+          0,
+          372,
+          364,
+          0,
+          341,
+          279,
+          209,
+          377,
+          62,
+          0,
+          0,
+          0,
+          247,
+          155,
+          486,
+          404,
+          0,
+          272,
+          343,
+          260,
+          328,
+          273,
+          220,
+          0,
+          369,
+          365,
+          198,
+          0,
+          0,
+          0,
+          113,
+          486,
+          404,
+          0,
+          370,
+          381,
+          223,
+          343,
+          260,
+          305,
+          137,
+          371,
+          148,
+          319,
+          247,
+          0,
+          330,
+          162
+        ],
+        "over_width_rows": [
+          3,
+          4,
+          23,
+          24,
+          40,
+          41
+        ],
+        "rows": 57,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0240.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          333
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": true,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0240:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          116,
+          0,
+          169,
+          511,
+          325,
+          374,
+          123,
+          343,
+          358,
+          342,
+          135,
+          349,
+          97,
+          0,
+          99,
+          0,
+          511,
+          343,
+          69,
+          382,
+          236,
+          381,
+          135,
+          356,
+          343,
+          190,
+          0,
+          127,
+          0,
+          359,
+          175,
+          343,
+          295,
+          360,
+          321,
+          308,
+          222,
+          273,
+          332,
+          353,
+          156,
+          352,
+          112,
+          127,
+          0,
+          325,
+          345,
+          174,
+          341,
+          0,
+          127,
+          0,
+          299,
+          341,
+          162,
+          349,
+          322,
+          98,
+          351,
+          282,
+          148,
+          183,
+          278,
+          0,
+          144,
+          0,
+          337,
+          256,
+          384,
+          190,
+          378,
+          281,
+          250,
+          350,
+          161,
+          329,
+          99,
+          161,
+          0,
+          368,
+          335,
+          275,
+          363,
+          160,
+          324,
+          132
+        ],
+        "over_width_rows": [
+          3,
+          16
+        ],
+        "rows": 86,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": true,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0444.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          254
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0458.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          142
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0459.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          199
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0460.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          142
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0274.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          135
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0274:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          202,
+          347,
+          0,
+          369,
+          195,
+          0,
+          344,
+          314,
+          291,
+          345,
+          382,
+          282,
+          283,
+          133,
+          0,
+          299,
+          354,
+          362,
+          240,
+          161
+        ],
+        "over_width_rows": [],
+        "rows": 20,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0275:read",
+      "kind": "documents",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 384,
+        "estimated_line_pixels": [
+          165,
+          285,
+          0,
+          338,
+          61,
+          263,
+          0,
+          345,
+          225,
+          374,
+          132,
+          310,
+          112,
+          345,
+          0,
+          366,
+          356,
+          354,
+          187,
+          304,
+          269,
+          311,
+          210,
+          336,
+          222,
+          348,
+          120,
+          367,
+          0,
+          0,
+          0,
+          334,
+          186,
+          301,
+          285,
+          332,
+          314
+        ],
+        "over_width_rows": [],
+        "rows": 37,
+        "row_limit_estimate": 11,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "ITEM_0462.name",
+      "kind": "item_name",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "known item-list label133px; other panels unverified",
+        "width_pixels": 133,
+        "estimated_line_pixels": [
+          146
+        ],
+        "over_width_rows": [
+          0
+        ],
+        "rows": 1,
+        "row_limit_estimate": 1,
+        "dynamic_reservations": false,
+        "layout_changed": false
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x002DC080",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          424,
+          432,
+          105,
+          432,
+          331
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    },
+    {
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x002DC0A0",
+      "kind": "message",
+      "assessment": {
+        "runtime_verified": false,
+        "window_fit": "unverified",
+        "width_basis": "conservative pixel estimate; actual window/timing unverified",
+        "width_pixels": 480,
+        "estimated_line_pixels": [
+          440,
+          455,
+          124,
+          456,
+          149
+        ],
+        "over_width_rows": [],
+        "rows": 5,
+        "row_limit_estimate": 4,
+        "dynamic_reservations": false,
+        "layout_changed": true
+      }
+    }
+  ],
+  "runtime_verified": false
+}

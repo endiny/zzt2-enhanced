@@ -1,0 +1,830 @@
+{
+  "segment": "A01",
+  "method": "Original constant register arguments checked against candidate overlay metadata/pointers/JPbytes; multiple or even unique matches do not prove loaded-overlay execution.",
+  "calls": [
+    {
+      "file": "AREA02.BIN",
+      "call_offset": 3472,
+      "argument_values": [
+        8001344,
+        8001376,
+        0,
+        null,
+        null,
+        null
+      ],
+      "code_hex": "7a00063c7a00073c2d2000022d2840004017c6246017e724c04b070c2d400000",
+      "candidates": [
+        {
+          "file": "M2_04_00.BIN",
+          "source_sha256": "94699d6c01beade709e99e3b71408a8da5df6f42a6fd39bb560b7d73d75b48b1",
+          "options": [
+            {
+              "file": "M2_04_00.BIN",
+              "key": "M2_04_00.BIN:record@0x0005DBC0",
+              "record_va": 8001344,
+              "record_offset": 383936,
+              "pointer_offset": 383940,
+              "text_offset": 506776,
+              "jp": "暗くて不安",
+              "jp_raw_hex": "88c382ad82c4957388c0",
+              "record_flags": 16908289,
+              "target_source": "translation/segments/S09/unmarked.json",
+              "target_en": "I'm uneasy in the dark.",
+              "target_source_sha256": "78eca79690114cab4315441d11846c04b728bdb70b9312c9b0bdfe4d77b0ae58"
+            },
+            {
+              "file": "M2_04_00.BIN",
+              "key": "M2_04_00.BIN:record@0x0005DBE0",
+              "record_va": 8001376,
+              "record_offset": 383968,
+              "pointer_offset": 383972,
+              "text_offset": 506792,
+              "jp": "なんでもない",
+              "jp_raw_hex": "82c882f182c582e082c882a2",
+              "record_flags": 16908289,
+              "target_source": "translation/segments/S09/unmarked.json",
+              "target_en": "It's nothing.",
+              "target_source_sha256": "78eca79690114cab4315441d11846c04b728bdb70b9312c9b0bdfe4d77b0ae58"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    },
+    {
+      "file": "AREA02.BIN",
+      "call_offset": 4040,
+      "argument_values": [
+        8001664,
+        8001696,
+        0,
+        null,
+        null,
+        null
+      ],
+      "code_hex": "7a00063c7a00073c2d2000022d2840008018c624a018e724c04b070c2d400000",
+      "candidates": [
+        {
+          "file": "M2_04_00.BIN",
+          "source_sha256": "94699d6c01beade709e99e3b71408a8da5df6f42a6fd39bb560b7d73d75b48b1",
+          "options": [
+            {
+              "file": "M2_04_00.BIN",
+              "key": "M2_04_00.BIN:record@0x0005DD00",
+              "record_va": 8001664,
+              "record_offset": 384256,
+              "pointer_offset": 384260,
+              "text_offset": 507192,
+              "jp": "正直に言う",
+              "jp_raw_hex": "90b392bc82c98cbe82a4",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S09/unmarked.json",
+              "target_en": "Tell the truth.",
+              "target_source_sha256": "78eca79690114cab4315441d11846c04b728bdb70b9312c9b0bdfe4d77b0ae58"
+            },
+            {
+              "file": "M2_04_00.BIN",
+              "key": "M2_04_00.BIN:record@0x0005DD20",
+              "record_va": 8001696,
+              "record_offset": 384288,
+              "pointer_offset": 384292,
+              "text_offset": 507216,
+              "jp": "知らないふりをする",
+              "jp_raw_hex": "926d82e782c882a282d382e882f082b782e9",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S09/unmarked.json",
+              "target_en": "Pretend not to know.",
+              "target_source_sha256": "78eca79690114cab4315441d11846c04b728bdb70b9312c9b0bdfe4d77b0ae58"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    },
+    {
+      "file": "AREA03.BIN",
+      "call_offset": 1720,
+      "argument_values": [
+        7831632,
+        7831664,
+        7831696,
+        0,
+        null,
+        null
+      ],
+      "code_hex": "7800063c7800073c7800083c2d2000022d2840005080c6247080e72490800825c04b070c2d480000",
+      "candidates": [
+        {
+          "file": "M3_05_00.BIN",
+          "source_sha256": "1c8a8eedc7b0c1957e2d9352e352c7df6897a342207f396308868e36f001ddfe",
+          "options": [
+            {
+              "file": "M3_05_00.BIN",
+              "key": "M3_05_00.BIN:record@0x000344D0",
+              "record_va": 7831632,
+              "record_offset": 214224,
+              "pointer_offset": 214228,
+              "text_offset": 261344,
+              "jp": "青山さんが見張ってくれているわ…",
+              "jp_raw_hex": "90c28e5282b382f182aa8ca992a382c182c482ad82ea82c482a282e982ed8163",
+              "record_flags": 16842751,
+              "target_source": "translation/segments/S14/unmarked.json",
+              "target_en": "Aoyama is keeping watch for me...",
+              "target_source_sha256": "8e9dd31cf970b845340e6a60ac8b9233bb5f793e222a27b2f6ce998454a69a65"
+            },
+            {
+              "file": "M3_05_00.BIN",
+              "key": "M3_05_00.BIN:record@0x000344F0",
+              "record_va": 7831664,
+              "record_offset": 214256,
+              "pointer_offset": 214260,
+              "text_offset": 261392,
+              "jp": "エレベーターは動いていないようね…",
+              "jp_raw_hex": "8347838c8378815b835e815b82cd93ae82a282c482a282c882a282e682a482cb8163",
+              "record_flags": 16842751,
+              "target_source": "translation/segments/S14/unmarked.json",
+              "target_en": "The elevator doesn't seem to be working...",
+              "target_source_sha256": "8e9dd31cf970b845340e6a60ac8b9233bb5f793e222a27b2f6ce998454a69a65"
+            },
+            {
+              "file": "M3_05_00.BIN",
+              "key": "M3_05_00.BIN:record@0x00034510",
+              "record_va": 7831696,
+              "record_offset": 214288,
+              "pointer_offset": 214292,
+              "text_offset": 261440,
+              "jp": "ボタンを押しても反応がないわ…",
+              "jp_raw_hex": "837b835e839382f0899f82b582c482e094bd899e82aa82c882a282ed8163",
+              "record_flags": 16842751,
+              "target_source": "translation/segments/S14/unmarked.json",
+              "target_en": "Nothing happens when I press the button...",
+              "target_source_sha256": "8e9dd31cf970b845340e6a60ac8b9233bb5f793e222a27b2f6ce998454a69a65"
+            }
+          ]
+        },
+        {
+          "file": "M3_06_00.BIN",
+          "source_sha256": "7b9f3212413c7e993ec8fa7ad3d0a150a4d95df6309f3c56e816703ef14da535",
+          "options": [
+            {
+              "file": "M3_06_00.BIN",
+              "key": "M3_06_00.BIN:record@0x000344D0",
+              "record_va": 7831632,
+              "record_offset": 214224,
+              "pointer_offset": 214228,
+              "text_offset": 241840,
+              "jp": "さっきの社員証を貸してくれ",
+              "jp_raw_hex": "82b382c182ab82cc8ed088f58fd882f091dd82b582c482ad82ea",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S15/unmarked.json",
+              "target_en": "Lend me that employee ID from earlier.",
+              "target_source_sha256": "c2f069d48758e722d36d29b301b356bfcf5ad8f41636cc2c1cb63027218e20a5"
+            },
+            {
+              "file": "M3_06_00.BIN",
+              "key": "M3_06_00.BIN:record@0x000344F0",
+              "record_va": 7831664,
+              "record_offset": 214256,
+              "pointer_offset": 214260,
+              "text_offset": 241872,
+              "jp": "何でもない",
+              "jp_raw_hex": "89bd82c582e082c882a2",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S15/unmarked.json",
+              "target_en": "Nothing.",
+              "target_source_sha256": "c2f069d48758e722d36d29b301b356bfcf5ad8f41636cc2c1cb63027218e20a5"
+            },
+            {
+              "file": "M3_06_00.BIN",
+              "key": "M3_06_00.BIN:record@0x00034510",
+              "record_va": 7831696,
+              "record_offset": 214288,
+              "pointer_offset": 214292,
+              "text_offset": 241888,
+              "jp": "暗くて怖いな",
+              "jp_raw_hex": "88c382ad82c4957c82a282c8",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S15/unmarked.json",
+              "target_en": "It's dark and scary.",
+              "target_source_sha256": "c2f069d48758e722d36d29b301b356bfcf5ad8f41636cc2c1cb63027218e20a5"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": false,
+      "candidate_EN_sequences_equal": false
+    },
+    {
+      "file": "AREA03.BIN",
+      "call_offset": 3448,
+      "argument_values": [
+        7778176,
+        7778208,
+        7778240,
+        0,
+        null,
+        null
+      ],
+      "code_hex": "7700063c7700073c7700083c2d2000022d28400080afc624a0afe724c0af0825c04b070c2d480000",
+      "candidates": [
+        {
+          "file": "M3_09_00.BIN",
+          "source_sha256": "479930aee64c4a388d540b64dda30b2bd288aac46b7196115986220b657b7aec",
+          "options": [
+            {
+              "file": "M3_09_00.BIN",
+              "key": "M3_09_00.BIN:record@0x00027400",
+              "record_va": 7778176,
+              "record_offset": 160768,
+              "pointer_offset": 160772,
+              "text_offset": 187248,
+              "jp": "どうかしたのか？",
+              "jp_raw_hex": "82c782a482a982b582bd82cc82a98148",
+              "record_flags": 16908290,
+              "target_source": "translation/segments/S16/unmarked.json",
+              "target_en": "Is something wrong?",
+              "target_source_sha256": "74358a41872aed43e59d09cbb69d3bf4aee971a66f49c8708db2fb9e43fd78b4"
+            },
+            {
+              "file": "M3_09_00.BIN",
+              "key": "M3_09_00.BIN:record@0x00027420",
+              "record_va": 7778208,
+              "record_offset": 160800,
+              "pointer_offset": 160804,
+              "text_offset": 187280,
+              "jp": "根岸という男を捜しているんだが",
+              "jp_raw_hex": "8daa8add82c682a282a4926a82f0917b82b582c482a282e982f182be82aa",
+              "record_flags": 16908290,
+              "target_source": "translation/segments/S16/unmarked.json",
+              "target_en": "I'm looking for a man named Negishi.",
+              "target_source_sha256": "74358a41872aed43e59d09cbb69d3bf4aee971a66f49c8708db2fb9e43fd78b4"
+            },
+            {
+              "file": "M3_09_00.BIN",
+              "key": "M3_09_00.BIN:record@0x00027440",
+              "record_va": 7778240,
+              "record_offset": 160832,
+              "pointer_offset": 160836,
+              "text_offset": 187312,
+              "jp": "俺の車に乗らないか？",
+              "jp_raw_hex": "89b482cc8ed482c98fe682e782c882a282a98148",
+              "record_flags": 16908290,
+              "target_source": "translation/segments/S16/unmarked.json",
+              "target_en": "Want a ride in my car?",
+              "target_source_sha256": "74358a41872aed43e59d09cbb69d3bf4aee971a66f49c8708db2fb9e43fd78b4"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    },
+    {
+      "file": "AREA03.BIN",
+      "call_offset": 4280,
+      "argument_values": [
+        7762128,
+        7762160,
+        7762192,
+        0,
+        null,
+        null
+      ],
+      "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+      "candidates": [
+        {
+          "file": "M3_03_00.BIN",
+          "source_sha256": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+          "options": [
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023550",
+              "record_va": 7762128,
+              "record_offset": 144720,
+              "pointer_offset": 144724,
+              "text_offset": 227696,
+              "jp": "被害について聞く",
+              "jp_raw_hex": "94ed8a5182c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about the damage.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023570",
+              "record_va": 7762160,
+              "record_offset": 144752,
+              "pointer_offset": 144756,
+              "text_offset": 227728,
+              "jp": "根岸について聞く",
+              "jp_raw_hex": "8daa8add82c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about Negishi.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023590",
+              "record_va": 7762192,
+              "record_offset": 144784,
+              "pointer_offset": 144788,
+              "text_offset": 227752,
+              "jp": "何も聞かない",
+              "jp_raw_hex": "89bd82e095b782a982c882a2",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Don't ask anything.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    },
+    {
+      "file": "AREA03.BIN",
+      "call_offset": 4872,
+      "argument_values": [
+        7762128,
+        7762160,
+        7762192,
+        0,
+        null,
+        null
+      ],
+      "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+      "candidates": [
+        {
+          "file": "M3_03_00.BIN",
+          "source_sha256": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+          "options": [
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023550",
+              "record_va": 7762128,
+              "record_offset": 144720,
+              "pointer_offset": 144724,
+              "text_offset": 227696,
+              "jp": "被害について聞く",
+              "jp_raw_hex": "94ed8a5182c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about the damage.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023570",
+              "record_va": 7762160,
+              "record_offset": 144752,
+              "pointer_offset": 144756,
+              "text_offset": 227728,
+              "jp": "根岸について聞く",
+              "jp_raw_hex": "8daa8add82c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about Negishi.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023590",
+              "record_va": 7762192,
+              "record_offset": 144784,
+              "pointer_offset": 144788,
+              "text_offset": 227752,
+              "jp": "何も聞かない",
+              "jp_raw_hex": "89bd82e095b782a982c882a2",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Don't ask anything.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    },
+    {
+      "file": "AREA03.BIN",
+      "call_offset": 5336,
+      "argument_values": [
+        7762128,
+        7762160,
+        7762192,
+        0,
+        null,
+        null
+      ],
+      "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+      "candidates": [
+        {
+          "file": "M3_03_00.BIN",
+          "source_sha256": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+          "options": [
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023550",
+              "record_va": 7762128,
+              "record_offset": 144720,
+              "pointer_offset": 144724,
+              "text_offset": 227696,
+              "jp": "被害について聞く",
+              "jp_raw_hex": "94ed8a5182c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about the damage.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023570",
+              "record_va": 7762160,
+              "record_offset": 144752,
+              "pointer_offset": 144756,
+              "text_offset": 227728,
+              "jp": "根岸について聞く",
+              "jp_raw_hex": "8daa8add82c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about Negishi.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023590",
+              "record_va": 7762192,
+              "record_offset": 144784,
+              "pointer_offset": 144788,
+              "text_offset": 227752,
+              "jp": "何も聞かない",
+              "jp_raw_hex": "89bd82e095b782a982c882a2",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Don't ask anything.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    },
+    {
+      "file": "AREA03.BIN",
+      "call_offset": 5976,
+      "argument_values": [
+        7762128,
+        7762160,
+        7762192,
+        0,
+        null,
+        null
+      ],
+      "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+      "candidates": [
+        {
+          "file": "M3_03_00.BIN",
+          "source_sha256": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+          "options": [
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023550",
+              "record_va": 7762128,
+              "record_offset": 144720,
+              "pointer_offset": 144724,
+              "text_offset": 227696,
+              "jp": "被害について聞く",
+              "jp_raw_hex": "94ed8a5182c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about the damage.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023570",
+              "record_va": 7762160,
+              "record_offset": 144752,
+              "pointer_offset": 144756,
+              "text_offset": 227728,
+              "jp": "根岸について聞く",
+              "jp_raw_hex": "8daa8add82c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about Negishi.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023590",
+              "record_va": 7762192,
+              "record_offset": 144784,
+              "pointer_offset": 144788,
+              "text_offset": 227752,
+              "jp": "何も聞かない",
+              "jp_raw_hex": "89bd82e095b782a982c882a2",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Don't ask anything.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    },
+    {
+      "file": "AREA03.BIN",
+      "call_offset": 6440,
+      "argument_values": [
+        7762128,
+        7762160,
+        7762192,
+        0,
+        null,
+        null
+      ],
+      "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+      "candidates": [
+        {
+          "file": "M3_03_00.BIN",
+          "source_sha256": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+          "options": [
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023550",
+              "record_va": 7762128,
+              "record_offset": 144720,
+              "pointer_offset": 144724,
+              "text_offset": 227696,
+              "jp": "被害について聞く",
+              "jp_raw_hex": "94ed8a5182c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about the damage.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023570",
+              "record_va": 7762160,
+              "record_offset": 144752,
+              "pointer_offset": 144756,
+              "text_offset": 227728,
+              "jp": "根岸について聞く",
+              "jp_raw_hex": "8daa8add82c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about Negishi.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023590",
+              "record_va": 7762192,
+              "record_offset": 144784,
+              "pointer_offset": 144788,
+              "text_offset": 227752,
+              "jp": "何も聞かない",
+              "jp_raw_hex": "89bd82e095b782a982c882a2",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Don't ask anything.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    },
+    {
+      "file": "AREA03.BIN",
+      "call_offset": 7064,
+      "argument_values": [
+        7762128,
+        7762160,
+        7762192,
+        0,
+        null,
+        null
+      ],
+      "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+      "candidates": [
+        {
+          "file": "M3_03_00.BIN",
+          "source_sha256": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+          "options": [
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023550",
+              "record_va": 7762128,
+              "record_offset": 144720,
+              "pointer_offset": 144724,
+              "text_offset": 227696,
+              "jp": "被害について聞く",
+              "jp_raw_hex": "94ed8a5182c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about the damage.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023570",
+              "record_va": 7762160,
+              "record_offset": 144752,
+              "pointer_offset": 144756,
+              "text_offset": 227728,
+              "jp": "根岸について聞く",
+              "jp_raw_hex": "8daa8add82c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about Negishi.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023590",
+              "record_va": 7762192,
+              "record_offset": 144784,
+              "pointer_offset": 144788,
+              "text_offset": 227752,
+              "jp": "何も聞かない",
+              "jp_raw_hex": "89bd82e095b782a982c882a2",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Don't ask anything.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    },
+    {
+      "file": "AREA03.BIN",
+      "call_offset": 7688,
+      "argument_values": [
+        7762128,
+        7762160,
+        7762192,
+        0,
+        null,
+        null
+      ],
+      "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+      "candidates": [
+        {
+          "file": "M3_03_00.BIN",
+          "source_sha256": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+          "options": [
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023550",
+              "record_va": 7762128,
+              "record_offset": 144720,
+              "pointer_offset": 144724,
+              "text_offset": 227696,
+              "jp": "被害について聞く",
+              "jp_raw_hex": "94ed8a5182c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about the damage.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023570",
+              "record_va": 7762160,
+              "record_offset": 144752,
+              "pointer_offset": 144756,
+              "text_offset": 227728,
+              "jp": "根岸について聞く",
+              "jp_raw_hex": "8daa8add82c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about Negishi.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023590",
+              "record_va": 7762192,
+              "record_offset": 144784,
+              "pointer_offset": 144788,
+              "text_offset": 227752,
+              "jp": "何も聞かない",
+              "jp_raw_hex": "89bd82e095b782a982c882a2",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Don't ask anything.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    },
+    {
+      "file": "AREA03.BIN",
+      "call_offset": 8152,
+      "argument_values": [
+        7762128,
+        7762160,
+        7762192,
+        0,
+        null,
+        null
+      ],
+      "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+      "candidates": [
+        {
+          "file": "M3_03_00.BIN",
+          "source_sha256": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+          "options": [
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023550",
+              "record_va": 7762128,
+              "record_offset": 144720,
+              "pointer_offset": 144724,
+              "text_offset": 227696,
+              "jp": "被害について聞く",
+              "jp_raw_hex": "94ed8a5182c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about the damage.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023570",
+              "record_va": 7762160,
+              "record_offset": 144752,
+              "pointer_offset": 144756,
+              "text_offset": 227728,
+              "jp": "根岸について聞く",
+              "jp_raw_hex": "8daa8add82c982c282a282c495b782ad",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Ask about Negishi.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            },
+            {
+              "file": "M3_03_00.BIN",
+              "key": "M3_03_00.BIN:record@0x00023590",
+              "record_va": 7762192,
+              "record_offset": 144784,
+              "pointer_offset": 144788,
+              "text_offset": 227752,
+              "jp": "何も聞かない",
+              "jp_raw_hex": "89bd82e095b782a982c882a2",
+              "record_flags": 16973823,
+              "target_source": "translation/segments/S13/unmarked.json",
+              "target_en": "Don't ask anything.",
+              "target_source_sha256": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e"
+            }
+          ]
+        }
+      ],
+      "status": "external_overlay_candidates_only_loaded_overlay_identity_unconfirmed",
+      "runtime_verified": false,
+      "candidate_JP_sequences_equal": true,
+      "candidate_EN_sequences_equal": true
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "segment": "S20",
+  "reviewer": "/root/reviewer",
+  "status": "full_review_and_changed_targets_recheck_completed",
+  "findings": [
+    {
+      "id": "S20-R01",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "M5_01_00.BIN:MES_05_01_00_154_EVE"
+      ],
+      "jp": [
+        "命の心配はなさそうですが、\n 看病はしてあげてください"
+      ],
+      "current_en": [
+        "Her life doesn't seem to be in danger,\nbut please nurse her."
+      ],
+      "source_en": [
+        "I don't think it's very serious, but \nplease take care of her."
+      ],
+      "proposed_en": [
+        "Her life doesn't seem to be in danger,\nbut please take care of her."
+      ],
+      "reason_ru": "Please nurse her допустимо словарно, но звучит излишне профессионально/буквально в просьбе 看病はしてあげてください. Корректное US please take care of her естественно сохраняет уход за больной, без нового диагноза/лечения. Сохранена неуверенность life does not seem to be in danger, а не категорическое healthsafe.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Her life doesn't seem to be in danger,\nbut please take care of her."
+      ]
+    },
+    {
+      "id": "S20-R02",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "M5_01_00.BIN:MES_05_01_00_293_EVE"
+      ],
+      "jp": [
+        "私は感動しました！\n少しだけでもお手伝いさせてください！"
+      ],
+      "current_en": [
+        "I'm moved!\nLet me help, even if only a little!"
+      ],
+      "source_en": [
+        "I'm impressed. \nLet me help you carry this."
+      ],
+      "proposed_en": [
+        "I'm impressed!\nLet me help, even if only a little!"
+      ],
+      "reason_ru": "I am moved — буквальная тяжёлая формула. Удачное US I am impressed соответствует 感動 после292modeldoctor, сохраняет восхищение альтруизмом. Остальная просьба少しだけでも остаётся; UScarrythis не добавляется без исходного действия.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "I'm impressed!\nLet me help, even if only a little!"
+      ]
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "S20-C01",
+      "keys": [
+        "ITEM_0556:name",
+        "ITEM_0556:description",
+        "ITEM_0156:name",
+        "ITEM_0199:name"
+      ],
+      "status": "binding_pending",
+      "reason_ru": "556неименованныйequipment candidate поexamine/doctor/008; ни врачебный титул героя, ни модельне доказывают передачуэтогоID. 156blanket и199airmattress имеют текстовые названия вблизкомJP, ноgrant/usecode тожеpending. 39models+3textualcandidates=42scope, не42подтверждённых выдачи."
+    },
+    {
+      "id": "S20-C02",
+      "keys": [
+        "PC_RESEARCHER:mail",
+        "PC_APOLLON:mail"
+      ],
+      "status": "computer_reader_pending",
+      "reason_ru": "Это два noninventory mailrecord, не readitemIDs. Всего6полныхтел,10<p>; commands/names verified. Условный запускoriginalIMENU_READ parser показываетвсеpagesunder419только дляэтогопарсера; actualPCmailUI/dispatch/paging/buffer/width/dynamicnames/timingнеподтверждены. Нетложногоinventoryassociation."
+    },
+    {
+      "id": "S20-C03",
+      "keys": [
+        "ITEM_0518:name",
+        "ITEM_0518:description",
+        "ITEM_0525:name",
+        "ITEM_0525:description"
+      ],
+      "status": "resolved_verified_shared_four_fields",
+      "reason_ru": "MaleMen_sJersey/jerseypants authorities vsfemaleWomen_sTracksuitTop0616 применены к同じジャージ服/ズボンсразницейпола. Jerseyможетобозначатьткань/форму, ноprojectверх/низлучшеунифицироватьсtracksuit/workout решениемкоординатора. Здесьнеисправлялисьвнешниеauthorities, неутверждаетсяноваяsemanticошибка илиавтоматическийоткатпрежнихreview.",
+      "recheck_reference": "translation/reviews/S02/clothing_consistency_recheck.json"
+    },
+    {
+      "id": "S20-C04",
+      "status": "UI_terms_project_names",
+      "reason_ru": "RecoverMemories/Myname/Mywork/Mypersonality/AboutApollon/EchidnaandMe должныбытьсвереныкоординаторомсобщимиU/G; текущийконтекст икомандыchecked,UIruntimeнеодобрен. Apollon/Echidna/Kashiwahara проектныепередачиJP,неofficialclaims. GreatGeneralCompassсохраняетсатиру将軍様,неUSsamurai."
+    },
+    {
+      "id": "S20-C05",
+      "status": "speaker_subject_runtime_pending",
+      "reason_ru": "Medicaldialogues—игровыесужденияспикеров/варианты, не диагностика рецензента. GenericpatientsCBA0/CBC0 не приравнены одному героюпоименифайла. Ordinarymedicines/remainingmedicine/weakness не превратилисьвдоказаннуюмеханикулечения. Reward/fare/jewelryженщины—заявления/ветви, не подтверждённыйgrant."
+    }
+  ]
+}

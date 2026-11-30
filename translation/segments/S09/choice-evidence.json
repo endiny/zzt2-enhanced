@@ -1,0 +1,430 @@
+{
+  "files": [
+    {
+      "file": "M2_03_00.BIN",
+      "source_sha256": "4444f767b21274c3716afcb5436a6b5dbc2b201194687749a1a5c8c8085f1149",
+      "load_base": 7617408,
+      "direct_calls": 2,
+      "resolved": [
+        {
+          "file": "M2_03_00.BIN",
+          "call_offset": 36976,
+          "target_va": 1912576,
+          "block_start": 36940,
+          "code_hex": "2d2000022d2840007700063c602ec6247700073c802ee7247700083ca02e08252d480000c04b070c00000000",
+          "argument_values": [
+            7810656,
+            7810688,
+            7810720,
+            0,
+            null,
+            null
+          ],
+          "runtime_verified": false,
+          "options": [
+            {
+              "record_offset": 193248,
+              "pointer_offset": 193252,
+              "text_offset": 296544,
+              "jp": "私は犯人じゃない！　とやみくもに無実を訴える",
+              "raw_hex": "8e8482cd94c6906c82b682e182c882a28149814082c682e282dd82ad82e082c996b38ec082f0916982a682e9",
+              "mes_id": null
+            },
+            {
+              "record_offset": 193280,
+              "pointer_offset": 193284,
+              "text_offset": 296592,
+              "jp": "私が行った時にはすでに兄さんは…　と説明する",
+              "raw_hex": "8e8482aa8d7382c182bd8e9e82c982cd82b782c582c98c5a82b382f182cd8163814082c690e096be82b782e9",
+              "mes_id": null
+            },
+            {
+              "record_offset": 193312,
+              "pointer_offset": 193316,
+              "text_offset": 296640,
+              "jp": "兄の財産目当てよ！　と言ってみる",
+              "raw_hex": "8c5a82cc8de08e5996da939682c482e68149814082c68cbe82c182c482dd82e9",
+              "mes_id": null
+            }
+          ],
+          "option_count": 3,
+          "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+        },
+        {
+          "file": "M2_03_00.BIN",
+          "call_offset": 37720,
+          "target_va": 1912576,
+          "block_start": 37672,
+          "code_hex": "2d2000022d2840007700023cc02f42242d3040007700073ce02fe7247700083c003008257700093c203029252d500000c04b070c00000000",
+          "argument_values": [
+            7811008,
+            7811040,
+            7811072,
+            7811104,
+            0,
+            null
+          ],
+          "runtime_verified": false,
+          "options": [
+            {
+              "record_offset": 193600,
+              "pointer_offset": 193604,
+              "text_offset": 297264,
+              "jp": "いったい誰が通報したんですか！？",
+              "raw_hex": "82a282c182bd82a2924e82aa92ca95f182b582bd82f182c582b782a981498148",
+              "mes_id": null
+            },
+            {
+              "record_offset": 193632,
+              "pointer_offset": 193636,
+              "text_offset": 297312,
+              "jp": "あの黒い服の男を探してください！",
+              "raw_hex": "82a082cc8d9582a2959e82cc926a82f0925482b582c482ad82be82b382a28149",
+              "mes_id": null
+            },
+            {
+              "record_offset": 193664,
+              "pointer_offset": 193668,
+              "text_offset": 297360,
+              "jp": "兄の死因を教えてください！！",
+              "raw_hex": "8c5a82cc8e8088f682f08bb382a682c482ad82be82b382a281498149",
+              "mes_id": null
+            },
+            {
+              "record_offset": 193696,
+              "pointer_offset": 193700,
+              "text_offset": 297392,
+              "jp": "どうして私が犯人だと決めつけるの！？",
+              "raw_hex": "82c782a482b582c48e8482aa94c6906c82be82c68c8882df82c282af82e982cc81498148",
+              "mes_id": null
+            }
+          ],
+          "option_count": 4,
+          "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "file": "M2_04_00.BIN",
+      "source_sha256": "94699d6c01beade709e99e3b71408a8da5df6f42a6fd39bb560b7d73d75b48b1",
+      "load_base": 7617408,
+      "direct_calls": 8,
+      "resolved": [
+        {
+          "file": "M2_04_00.BIN",
+          "call_offset": 10476,
+          "target_va": 1912576,
+          "block_start": 10448,
+          "code_hex": "2d2000022d2840007a00063ce020c6247a00073c0021e7242d400000c04b070c00000000",
+          "argument_values": [
+            8003808,
+            8003840,
+            0,
+            null,
+            null,
+            null
+          ],
+          "runtime_verified": false,
+          "options": [
+            {
+              "record_offset": 386400,
+              "pointer_offset": 386404,
+              "text_offset": 510960,
+              "jp": "開けてみようかな…",
+              "raw_hex": "8a4a82af82c482dd82e682a482a982c88163",
+              "mes_id": null
+            },
+            {
+              "record_offset": 386432,
+              "pointer_offset": 386436,
+              "text_offset": 510992,
+              "jp": "気がとがめるので開けない",
+              "raw_hex": "8b4382aa82c682aa82df82e982cc82c58a4a82af82c882a2",
+              "mes_id": null
+            }
+          ],
+          "option_count": 2,
+          "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+        },
+        {
+          "file": "M2_04_00.BIN",
+          "call_offset": 21960,
+          "target_va": 1912576,
+          "block_start": 21916,
+          "code_hex": "2d2000022d2840007a00063ce013c6247a00023c001442242d3840007a00023c201442242d4040002d480000c04b070c00000000",
+          "argument_values": [
+            8000480,
+            8000512,
+            8000544,
+            0,
+            null,
+            null
+          ],
+          "runtime_verified": false,
+          "options": [
+            {
+              "record_offset": 383072,
+              "pointer_offset": 383076,
+              "text_offset": 505328,
+              "jp": "無実を証明したい",
+              "raw_hex": "96b38ec082f08fd896be82b582bd82a2",
+              "mes_id": null
+            },
+            {
+              "record_offset": 383104,
+              "pointer_offset": 383108,
+              "text_offset": 505360,
+              "jp": "兄の仇を討ちたい",
+              "raw_hex": "8c5a82cc8b7782f093a282bf82bd82a2",
+              "mes_id": null
+            },
+            {
+              "record_offset": 383136,
+              "pointer_offset": 383140,
+              "text_offset": 505392,
+              "jp": "どうしたらいいのかわからない",
+              "raw_hex": "82c782a482b582bd82e782a282a282cc82a982ed82a982e782c882a2",
+              "mes_id": null
+            }
+          ],
+          "option_count": 3,
+          "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+        },
+        {
+          "file": "M2_04_00.BIN",
+          "call_offset": 23716,
+          "target_va": 1912576,
+          "block_start": 23684,
+          "code_hex": "2d2000022d2840007a00063c0015c6247a00023c201542242d3840002d400000c04b070c00000000",
+          "argument_values": [
+            8000768,
+            8000800,
+            0,
+            null,
+            null,
+            null
+          ],
+          "runtime_verified": false,
+          "options": [
+            {
+              "record_offset": 383360,
+              "pointer_offset": 383364,
+              "text_offset": 505920,
+              "jp": "…そうね　わかったわ",
+              "raw_hex": "816382bb82a482cb814082ed82a982c182bd82ed",
+              "mes_id": null
+            },
+            {
+              "record_offset": 383392,
+              "pointer_offset": 383396,
+              "text_offset": 505952,
+              "jp": "でも、兄の部屋に警察がいるかも…",
+              "raw_hex": "82c582e081418c5a82cc959489ae82c98c788e4082aa82a282e982a982e08163",
+              "mes_id": null
+            }
+          ],
+          "option_count": 2,
+          "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+        },
+        {
+          "file": "M2_04_00.BIN",
+          "call_offset": 35648,
+          "target_va": 1912576,
+          "block_start": 35600,
+          "code_hex": "2d8040002d2020022d2800027a00023c600a42242d3040007a00023c800a42242d3840007a00083ca00a08252d480000c04b070c00000000",
+          "argument_values": [
+            7998048,
+            7998080,
+            7998112,
+            0,
+            null,
+            null
+          ],
+          "runtime_verified": false,
+          "options": [
+            {
+              "record_offset": 380640,
+              "pointer_offset": 380644,
+              "text_offset": 500320,
+              "jp": "私、犯罪者なんかじゃないんです",
+              "raw_hex": "8e84814194c68ddf8ed282c882f182a982b682e182c882a282f182c582b7",
+              "mes_id": null
+            },
+            {
+              "record_offset": 380672,
+              "pointer_offset": 380676,
+              "text_offset": 500352,
+              "jp": "お願いです　警察を呼ばないでください",
+              "raw_hex": "82a88ae882a282c582b781408c788e4082f08cc482ce82c882a282c582ad82be82b382a2",
+              "mes_id": null
+            },
+            {
+              "record_offset": 380704,
+              "pointer_offset": 380708,
+              "text_offset": 500400,
+              "jp": "この手錠は好きで着けているだけです",
+              "raw_hex": "82b182cc8ee88ff982cd8d4482ab82c5928582af82c482a282e982be82af82c582b7",
+              "mes_id": null
+            }
+          ],
+          "option_count": 3,
+          "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+        },
+        {
+          "file": "M2_04_00.BIN",
+          "call_offset": 37920,
+          "target_va": 1912576,
+          "block_start": 37884,
+          "code_hex": "2d2000022d2840007a00023c000c42242d3040007a00083c200c08252d3800012d400000c04b070c00000000",
+          "argument_values": [
+            7998464,
+            7998496,
+            0,
+            null,
+            null,
+            null
+          ],
+          "runtime_verified": false,
+          "options": [
+            {
+              "record_offset": 381056,
+              "pointer_offset": 381060,
+              "text_offset": 501232,
+              "jp": "はい　後で正直に話します",
+              "raw_hex": "82cd82a281408ce382c590b392bc82c9986282b582dc82b7",
+              "mes_id": null
+            },
+            {
+              "record_offset": 381088,
+              "pointer_offset": 381092,
+              "text_offset": 501264,
+              "jp": "分かったわ！　話すからとにかく早く！",
+              "raw_hex": "95aa82a982c182bd82ed81498140986282b782a982e782c682c982a982ad918182ad8149",
+              "mes_id": null
+            }
+          ],
+          "option_count": 2,
+          "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+        },
+        {
+          "file": "M2_04_00.BIN",
+          "call_offset": 62644,
+          "target_va": 1912576,
+          "block_start": 62616,
+          "code_hex": "2d2000022d2840007a00063cc01cc6247a00073ce01ce7242d400000c04b070c00000000",
+          "argument_values": [
+            8002752,
+            8002784,
+            0,
+            null,
+            null,
+            null
+          ],
+          "runtime_verified": false,
+          "options": [
+            {
+              "record_offset": 385344,
+              "pointer_offset": 385348,
+              "text_offset": 509280,
+              "jp": "い、いや、捕まりたくない！",
+              "raw_hex": "82a2814182a282e2814195df82dc82e882bd82ad82c882a28149",
+              "mes_id": null
+            },
+            {
+              "record_offset": 385376,
+              "pointer_offset": 385380,
+              "text_offset": 509312,
+              "jp": "もう捕まって楽になろう",
+              "raw_hex": "82e082a495df82dc82c182c48a7982c982c882eb82a4",
+              "mes_id": null
+            }
+          ],
+          "option_count": 2,
+          "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+        },
+        {
+          "file": "M2_04_00.BIN",
+          "call_offset": 65016,
+          "target_va": 1912576,
+          "block_start": 64984,
+          "code_hex": "2d2000022d2840007a00063c601ec6247a00023c801e42242d3840002d400000c04b070c00000000",
+          "argument_values": [
+            8003168,
+            8003200,
+            0,
+            null,
+            null,
+            null
+          ],
+          "runtime_verified": false,
+          "options": [
+            {
+              "record_offset": 385760,
+              "pointer_offset": 385764,
+              "text_offset": 510016,
+              "jp": "青山さんの言う通り、街に残ろう",
+              "raw_hex": "90c28e5282b382f182cc8cbe82a492ca82e881418a5882c98e6382eb82a4",
+              "mes_id": null
+            },
+            {
+              "record_offset": 385792,
+              "pointer_offset": 385796,
+              "text_offset": 510048,
+              "jp": "逮捕されてもいい、このまま街から脱出しよう",
+              "raw_hex": "91df95df82b382ea82c482e082a282a2814182b182cc82dc82dc8a5882a982e792458f6f82b582e682a4",
+              "mes_id": null
+            }
+          ],
+          "option_count": 2,
+          "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+        },
+        {
+          "file": "M2_04_00.BIN",
+          "call_offset": 66108,
+          "target_va": 1912576,
+          "block_start": 66068,
+          "code_hex": "2d2000022d2840007a00063ce01ec6247a00023c001f42242d3840007a00083c201f08252d480000c04b070c00000000",
+          "argument_values": [
+            8003296,
+            8003328,
+            8003360,
+            0,
+            null,
+            null
+          ],
+          "runtime_verified": false,
+          "options": [
+            {
+              "record_offset": 385888,
+              "pointer_offset": 385892,
+              "text_offset": 510224,
+              "jp": "ここまでありがとう　青山さん…　とつぶやく",
+              "raw_hex": "82b182b182dc82c582a082e882aa82c682a4814090c28e5282b382f18163814082c682c282d482e282ad",
+              "mes_id": null
+            },
+            {
+              "record_offset": 385920,
+              "pointer_offset": 385924,
+              "text_offset": 510272,
+              "jp": "青山さん…　ごめんなさい…　とささやく",
+              "raw_hex": "90c28e5282b382f18163814082b282df82f182c882b382a28163814082c682b382b382e282ad",
+              "mes_id": null
+            },
+            {
+              "record_offset": 385952,
+              "pointer_offset": 385956,
+              "text_offset": 510320,
+              "jp": "これでいいんだ…　と納得する",
+              "raw_hex": "82b182ea82c582a282a282f182be8163814082c6945b93be82b782e9",
+              "mes_id": null
+            }
+          ],
+          "option_count": 3,
+          "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+        }
+      ],
+      "unresolved": []
+    }
+  ]
+}

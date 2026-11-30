@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "language": "ru",
+  "scope": "User-approved temporary English inventory buttons/tabs in the Russian build, 2026-11-29. Separate RU manifest; does not change RU text/font or EN targets.",
+  "archives": [
+    "IMENU_PL01.DAT",
+    "IMENU_PL02.DAT",
+    "IMENU_PL03.DAT",
+    "IMENU_PL04.DAT",
+    "IMENU_PL05.DAT",
+    "IMENU_PL06.DAT"
+  ],
+  "textures": [
+    {
+      "member": "TEX/29601.TM2",
+      "role": "main tabs, active",
+      "width": 192,
+      "height": 136,
+      "image_type": 5
+    },
+    {
+      "member": "TEX/29602.TM2",
+      "role": "main tabs, inactive",
+      "width": 192,
+      "height": 136,
+      "image_type": 5
+    },
+    {
+      "member": "TEX/29605.TM2",
+      "role": "white menu captions",
+      "width": 240,
+      "height": 128,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29606.TM2",
+      "role": "Use/Equip/Give/Talent/Discard/Compass buttons, active",
+      "width": 192,
+      "height": 144,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29607.TM2",
+      "role": "same action buttons, inactive",
+      "width": 192,
+      "height": 144,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29620.TM2",
+      "role": "inventory section captions",
+      "width": 208,
+      "height": 192,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29621.TM2",
+      "role": "Info white captions",
+      "width": 224,
+      "height": 128,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29622.TM2",
+      "role": "Assemble/Info action buttons normal",
+      "width": 192,
+      "height": 144,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29623.TM2",
+      "role": "Assemble/Info action buttons dimmed",
+      "width": 192,
+      "height": 144,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29624.TM2",
+      "role": "Options/Relationship/Return/Pause normal",
+      "width": 160,
+      "height": 192,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29625.TM2",
+      "role": "Options/Relationship/Return/Pause dimmed",
+      "width": 160,
+      "height": 192,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29631.TM2",
+      "role": "Yes/No buttons",
+      "width": 128,
+      "height": 96,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29632.TM2",
+      "role": "Talent actions normal",
+      "width": 160,
+      "height": 240,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29633.TM2",
+      "role": "Talent actions dimmed",
+      "width": 160,
+      "height": 240,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29634.TM2",
+      "role": "standalone Give normal",
+      "width": 92,
+      "height": 48,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29637.TM2",
+      "role": "standalone Give dimmed",
+      "width": 92,
+      "height": 48,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29639.TM2",
+      "role": "Solve normal",
+      "width": 160,
+      "height": 48,
+      "image_type": 4,
+      "palette_type": 1,
+      "donor_palette_conversion": "rgba32_to_rgba16"
+    },
+    {
+      "member": "TEX/29640.TM2",
+      "role": "Solve dimmed",
+      "width": 160,
+      "height": 48,
+      "image_type": 4,
+      "palette_type": 1,
+      "donor_palette_conversion": "rgba32_to_rgba16"
+    },
+    {
+      "member": "TEX/29641.TM2",
+      "role": "standalone Large Map normal",
+      "width": 96,
+      "height": 48,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29642.TM2",
+      "role": "standalone Large Map dimmed",
+      "width": 96,
+      "height": 48,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29643.TM2",
+      "role": "standalone Equip normal",
+      "width": 96,
+      "height": 48,
+      "image_type": 4
+    },
+    {
+      "member": "TEX/29644.TM2",
+      "role": "standalone Equip dimmed",
+      "width": 96,
+      "height": 48,
+      "image_type": 4
+    }
+  ],
+  "patch_policy": "Copy only indexed image bytes and palette. Preserve JP TIM2 headers, TEX0, padding, archive tables, member sizes/offsets, and every other member.",
+  "header_difference": "Observed TEX0.TBW differs (JP zero, US four). Preserve the JP loader configuration rather than copying the full US header.",
+  "status": "temporary_english_integrated_runtime_pending",
+  "runtime_verified": false,
+  "limitations": [
+    "Temporary English UI images, not Russian artwork.",
+    "No EN runtime acceptance is counted as RU testing.",
+    "TP graphic and unrelated images are not included.",
+    "Solve palettes are quantized to the native JP RGBA16 format."
+  ]
+}

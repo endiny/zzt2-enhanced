@@ -1,0 +1,20 @@
+{
+  "segment": "S20",
+  "scope": "Author read connected EN/JP; two independent editorial findings accepted; sharedS02consistency journal separately.",
+  "changes": [
+    {
+      "key": "M5_01_00.BIN:MES_05_01_00_154_EVE",
+      "jp": "命の心配はなさそうですが、\n 看病はしてあげてください",
+      "before": "Her life doesn't seem to be in danger,\nbut please nurse her.",
+      "after": "Her life doesn't seem to be in danger,\nbut please take care of her.",
+      "reason_ru": "Please nurse her допустимо словарно, но звучит излишне профессионально/буквально в просьбе 看病はしてあげてください. Корректное US please take care of her естественно сохраняет уход за больной, без нового диагноза/лечения. Сохранена неуверенность life does not seem to be in danger, а не категорическое healthsafe."
+    },
+    {
+      "key": "M5_01_00.BIN:MES_05_01_00_293_EVE",
+      "jp": "私は感動しました！\n少しだけでもお手伝いさせてください！",
+      "before": "I'm moved!\nLet me help, even if only a little!",
+      "after": "I'm impressed!\nLet me help, even if only a little!",
+      "reason_ru": "I am moved — буквальная тяжёлая формула. Удачное US I am impressed соответствует 感動 после292modeldoctor, сохраняет восхищение альтруизмом. Остальная просьба少しだけでも остаётся; UScarrythis не добавляется без исходного действия."
+    }
+  ]
+}

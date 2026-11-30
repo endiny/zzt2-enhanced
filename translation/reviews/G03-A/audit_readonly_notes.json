@@ -1,0 +1,23 @@
+{
+  "mode": "read_only_code_and_existing_report_inspection_no_shared_edits",
+  "script": "scripts/audit_remaining_tug_sources.py",
+  "findings": [
+    {
+      "id": "AUDIT-EXT-HASH",
+      "severity": "metadata_completeness",
+      "status": "coordinator_followup",
+      "missing_external_authority_paths": [
+        "translation/chapter1/area01_unmarked.json",
+        "translation/chapter1/area01_unmarked_shared.json",
+        "translation/chapter1/resource_item_candidates.json",
+        "translation/scenes/area01_banquet.json",
+        "translation/scenes/memory_card_messages.json"
+      ],
+      "reason_ru": "Per-segment checkers читают и проверяют эти authority targets, но audit.paths добавляет external_prepared ref только для TITLE. Durable source_file_sha256 не фиксирует некоторые прочитанные external cards. Это не провал текущего sourcecheck, но последующие изменения этих cards не выявляются сравнением только SHA checkpoint."
+    }
+  ],
+  "notes": [
+    "Combined candidate counts are base+new entries; external existing TITLE profile is separately listed, not counted in combined entries/unique pointers. Keep report wording explicit about this scope.",
+    "No semantic, renderer, buffer or timing approval inferred by code."
+  ]
+}

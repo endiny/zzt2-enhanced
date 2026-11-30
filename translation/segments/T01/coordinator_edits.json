@@ -1,0 +1,91 @@
+{
+  "changes": [
+    {
+      "finding": "T01-R01",
+      "source": "translation/segments/T01/scene.json",
+      "key": "M1_99_00.BIN:MES_01_99_00_000_EVE",
+      "jp": "いらっしゃいませ\n富坂市民災害センターへようこそ",
+      "before": "Welcome.\nWelcome to the Tomisaka Civic Disaster Center.",
+      "after": "Welcome to the Tomisaka Civic Disaster Center."
+    },
+    {
+      "finding": "T01-R02",
+      "source": "translation/segments/T01/scene.json",
+      "key": "M1_99_00.BIN:MES_01_99_00_211_EVE",
+      "jp": "あなたは当センターを完全に攻略されました\nおめでとうございます！",
+      "before": "You've completely mastered our center.\nCongratulations!",
+      "after": "You've mastered everything at our center.\nCongratulations!"
+    },
+    {
+      "finding": "T01-R03",
+      "source": "translation/segments/T01/scene.json",
+      "key": "M1_99_00.BIN:MES_01_99_00_093_EVE",
+      "jp": "ジオくんがあんなところに…",
+      "before": "Geo is up there...",
+      "after": "Geo is over there..."
+    },
+    {
+      "finding": "T01-R04",
+      "source": "translation/segments/T01/scene.json",
+      "key": "M1_99_00.BIN:MES_01_99_00_226_EVE",
+      "jp": "ぶら下がって　降りてみてください",
+      "before": "Try hanging down and dropping off.",
+      "after": "Try hanging on, then dropping down."
+    },
+    {
+      "finding": "T01-R04",
+      "source": "translation/segments/T01/scene.json",
+      "key": "AREA01.BIN:MES_NPC157_A01_054_VTALK",
+      "jp": "ぶら下がって、降りてみてください",
+      "before": "Try hanging down and dropping off.",
+      "after": "Try hanging on, then dropping down."
+    },
+    {
+      "finding": "T01-R05",
+      "source": "translation/segments/T01/scene.json",
+      "key": "AREA01.BIN:MES_NPC157_A01_038_VTALK",
+      "jp": "足場のない場所に走って移動すると\n「ジャンプ」することができます",
+      "before": "Run toward a gap in the footing\nto \"Jump.\"",
+      "after": "Run toward a gap\nto \"Jump.\""
+    },
+    {
+      "finding": "T01-R06",
+      "source": "translation/segments/T01/unmarked.json",
+      "key": "M1_99_00.BIN:record@0x0006A780",
+      "jp": "ジオシティの設備を全面に押し出した、\n企業向けのＶＴＲのようだ",
+      "before": "It seems to be a corporate promotional video\nshowcasing Geo City's facilities.",
+      "after": "It seems to be a promotional video for businesses,\nshowcasing Geo City's facilities."
+    },
+    {
+      "finding": "T01-R07",
+      "source": "translation/segments/T01/unmarked.json",
+      "key": "M1_99_00.BIN:record@0x0006AB80",
+      "jp": "掃除に使ったのか\n黒くにごった水が入っている",
+      "before": "It's full of dark, cloudy water,\nperhaps used for cleaning.",
+      "after": "There's dark, cloudy water inside,\nperhaps used for cleaning."
+    },
+    {
+      "finding": "T01-R08",
+      "source": "translation/chapter1/area01_unmarked_shared.json",
+      "key": "AREA01.BIN:record@0x00018140",
+      "jp": "妻と子供は無事だろうか…",
+      "before": "I wonder if my family is safe...",
+      "after": "I wonder if my wife and child are safe..."
+    }
+  ],
+  "source_sha256_changes": {
+    "translation/segments/T01/scene.json": {
+      "before": "583b3cd134db6c0a38f9e84bad9a97c5d913dd89076b4dc860ceae4f8082cd22",
+      "after": "13ba6f85652a625920bf82baae6fd7b04c89756d562908b935e1955f9b3a5b7c"
+    },
+    "translation/segments/T01/unmarked.json": {
+      "before": "c8bf27faa25e604feffda973dfc7e32fc9c3d7c0e535bad1de8b26db782c3080",
+      "after": "39b29df92aa94f7c95d59f515ce8becfd3f80f0dbf2838b3af089193c5d7752e"
+    },
+    "translation/chapter1/area01_unmarked_shared.json": {
+      "before": "230d9dc71ef680fb17412fadd4a6dc534f6e0b23af1bec03f0ae77098a56a656",
+      "after": "9ea0b4d64a9b3cdd26484650830e378ffa9b7afa14407e8a7eb1f9a875c9f07b"
+    }
+  },
+  "independent_recheck": "pending"
+}

@@ -1,0 +1,202 @@
+{
+  "segment": "S04",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "baseline_review": "translation/reviews/S04/coverage.json",
+  "manual_jp_recheck": "completed_all_coordinator_edits",
+  "source_jp_unchanged": true,
+  "no_other_target_changes": true,
+  "actual_target_changes": 15,
+  "reviewed_edit_records": 16,
+  "entries": [
+    {
+      "key": "MES_01_05_01_337_EVE",
+      "jp": "ちっ　手のかかる女だなあ",
+      "target_en": "Tch. You're such a pain.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x000357C0",
+      "jp": "おいしそうなスイーツを見ても\n食欲がわいてこないわ",
+      "target_en": "Even these delicious-looking desserts\ndon't make me feel hungry.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x00035820",
+      "jp": "こんな所をあさるなんて私にはできない…\n本当の犯罪者になってしまうわ…",
+      "target_en": "I can't go rummaging around in here...\nI'd become an actual criminal...",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x00035AC0",
+      "jp": "さすがクリスマスイブだな…\n結構混んでたみたいだ",
+      "target_en": "Just what you'd expect on Christmas Eve...\nLooks like it was pretty crowded.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x00035DC0",
+      "jp": "きめの細かいモニターだな\n『ＥＥＺＯ』ってメーカーが発売したものだ",
+      "target_en": "That monitor has a sharp picture.\nIt's made by a company called \"EEZO.\"",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x0003B910",
+      "jp": "ちっ　手のかかる女だなあ",
+      "target_en": "Tch. You're such a pain.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x0003C8B0",
+      "jp": "もう少し食べ物を探してみるよ",
+      "target_en": "I'll look for food a little longer.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x0003D2C0",
+      "jp": "苦しそうにしている藤宮の看病を優先させる",
+      "target_en": "Focus on caring for Fujimiya, who looks unwell.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x0003D2E0",
+      "jp": "苦しそうにしている春香の看病を優先させる",
+      "target_en": "Focus on caring for Haruka, who looks unwell.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344510",
+      "jp": "これから料理を始めます",
+      "target_en": "Cooking will now begin.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344570",
+      "jp": "追加する",
+      "target_en": "Add.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344590",
+      "jp": "やめておく",
+      "target_en": "Leave it.",
+      "changed": false,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "SLPS_256.06:record@0x003445F0",
+      "jp": "料理をとりやめます",
+      "target_en": "Cooking will be canceled.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344610",
+      "jp": "料理する",
+      "target_en": "Cook.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "ITEM_0053:description",
+      "jp": "しばらくの間ＴＰが回復し続ける\n調理が必要なジオシティ完成記念グッズ",
+      "target_en": "A souvenir celebrating Geo City's completion. Requires cooking.\nRestores BT continuously for a while.",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "ITEM_0411:description",
+      "jp": "寒い夜にはたまらない、大切な人の真心が\n伝わるコンパス　さあ召し上がれ",
+      "target_en": "A compass that conveys the heartfelt care of someone dear to you.\nIrresistible on a cold night. Help yourself!",
+      "changed": true,
+      "result": "accepted_after_manual_JP_recheck"
+    }
+  ],
+  "final_source_hashes": {
+    "translation/segments/S04/author_source_check.json": "9a8e4092728684fcd57d255e53cd2aa6e2b733e6f1f55295d6d9e227813f3122",
+    "translation/segments/S04/choice_audit.json": "ef525c449e45af60dbb6e1ce74a3e064e5344dfb3e535cc1016020fd36ef58d3",
+    "translation/segments/S04/coordinator-choice-evidence.json": "8448c0140eff77516904842eb698c785c8457916f2736e4ac0e76c2e83260d45",
+    "translation/segments/S04/coordinator_edits.json": "a643350dd41c12b94649275fae4210c259efdd5003f3f71e0c82034b317f5a54",
+    "translation/segments/S04/global_dependencies.json": "cb80f1086dd0de7f4c7d344bb97b66de798ff17238a1292c6961c3700504c9d8",
+    "translation/segments/S04/items.json": "2f5576a41d63ec0ce86a6ce4c175934ad2938e7c9121a6a52845bc30b61eb3eb",
+    "translation/segments/S04/manifest.json": "3d1038d517e6be7d72592ee81eb2a9cfb27aaeabfaf5d6caaf8b8f2468d47ef5",
+    "translation/segments/S04/scene.json": "9de5c35bf369461f01f585be4e5302a195617d6748ff70e7ed90b3b91e04ce30",
+    "translation/segments/S04/shared_context.json": "af538ca7ff674945fcdf3ec1644559f708c41929333fc8328499104279799510",
+    "translation/segments/S04/unmarked.json": "4f8a3565be763b9325a3f4bd9aa686841f86eacecb2db9e213ecee843661721d"
+  },
+  "reviewed_jp_target_sha256": "5c7ae9fed9b44f43f286bd2a585000c16a757e89b1361790b7e04058eb0e281e",
+  "source_validation": {
+    "segment": "S04",
+    "mes": 148,
+    "unmarked": 139,
+    "resolved_choice_calls": 14,
+    "unresolved_choice_calls": [
+      {
+        "file": "M1_05_01.BIN",
+        "call_offset": 41000,
+        "target_va": 1912576,
+        "block_start": 40972,
+        "code_hex": "2d2040022d2840004400063cf034c6244400073c1035e7242d400000c04b070c00000000",
+        "argument_values": [
+          4470000,
+          4470032,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "M1_05_01.BIN",
+        "call_offset": 41304,
+        "target_va": 1912576,
+        "block_start": 41276,
+        "code_hex": "2d2040022d2840004400063c9035c6244400073c1035e7242d400000c04b070c00000000",
+        "argument_values": [
+          4470160,
+          4470032,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      }
+    ],
+    "items": 22,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 9,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 3,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_checked": false,
+  "remaining_questions": [
+    "0x3C630 that man script-context pending",
+    "shared S21 text does not approve S21 runtime or translation",
+    "six adjacent cooking stages remain context candidates, not traced runtime"
+  ]
+}

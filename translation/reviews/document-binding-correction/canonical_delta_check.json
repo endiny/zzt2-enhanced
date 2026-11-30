@@ -1,0 +1,246 @@
+{
+  "review": "independent C",
+  "stage": "canonical_correction_verified_runtime_pending",
+  "baseline_files": 9,
+  "file_checks": [
+    {
+      "source": "translation/segments/S07/manifest.json",
+      "baseline_sha256": "0a69d3e26fa1357bfd6750ddadf6f559eb33d175732a4f5b2abefddf403e0fab",
+      "current_sha256": "254059d7467cec366e3fb8906fc6487d652799ee612904d49f2b9eac73093ebe",
+      "only_expected_changes": true
+    },
+    {
+      "source": "translation/segments/S07/items.json",
+      "baseline_sha256": "a85e7d4d380c8d1c8798b66f0a707cfd208cce8e35f74fb94ef1db7f3e19c47e",
+      "current_sha256": "619dfa28b7d02573a8ce99c0ab42082bd5c40a3503ef3f96d6bb145d0883157d",
+      "only_expected_changes": true
+    },
+    {
+      "source": "translation/segments/S08/manifest.json",
+      "baseline_sha256": "a8bc2e8d3a97e36f6b1a232711b3de5e2d7a5e9eec6d78b07adbb3120429fc38",
+      "current_sha256": "824880e5c3d07b8cfe5842559247b406c7720e3e0c157e7f3f075d6619960c1a",
+      "only_expected_changes": true
+    },
+    {
+      "source": "translation/segments/S08/items.json",
+      "baseline_sha256": "7bb4fb9f3d514ce110294803f94a62fb21ccdc4af037ffc11e6e69d50d2685de",
+      "current_sha256": "d839cd3aa7946512ff028d2a2510d1d4e9d8e7a5c8b86bd4dbf9849778a33b62",
+      "only_expected_changes": true
+    },
+    {
+      "source": "translation/segments/S10/manifest.json",
+      "baseline_sha256": "fdb151dc1f280dbd35c487b7f11c5304cc6b81d5d5b77cdaf6208cac00bb627a",
+      "current_sha256": "3375421fcb104d367fa2176ea767845a4ddcd9cd2e67c689fb97ed8284b008a1",
+      "only_expected_changes": true
+    },
+    {
+      "source": "translation/segments/S12/manifest.json",
+      "baseline_sha256": "543f48aef11a1e142928c6bd39cc3f0e59614b1881989c39c95f3b57952369eb",
+      "current_sha256": "803a9a306b7842cd14888a38c306f4f0e3a11dbb6b0246c1d15070c3c19660a0",
+      "only_expected_changes": true
+    },
+    {
+      "source": "translation/segments/S12/items.json",
+      "baseline_sha256": "1db44a0cf97d2c7fdebab6c781fd39db058919eaca69401306e51b54bcb45f5c",
+      "current_sha256": "8fe41cbe8bce1d8c69f04366c56460602b03dfe9dcdb5a852f8715c7b2d040ee",
+      "only_expected_changes": true
+    },
+    {
+      "source": "translation/segments/S14/manifest.json",
+      "baseline_sha256": "6cd0398d420691fc1fade2be2418d7536a8c08217f486a55effced76bc20533d",
+      "current_sha256": "bc2c1623a5334ae7f37a99ecb180784585c3f84bff207bed37a18805cd811b34",
+      "only_expected_changes": true
+    },
+    {
+      "source": "translation/segments/S23/manifest.json",
+      "baseline_sha256": "2ede4fd7d49edb75e5ba519c194e6d846f7a69540ed80ba465b1da1da836678f",
+      "current_sha256": "278ed57202086d7a812c6c466e60abed8966ceba0fe9a974f7ac6d8472dad264",
+      "only_expected_changes": true
+    }
+  ],
+  "existing_document_checks": [
+    {
+      "source": "translation/segments/S08/items.json",
+      "old_key": "ITEM_0076:read",
+      "current_key": "ITEM_0076:read",
+      "record_offset": 2937328,
+      "JP_EN_US_and_all_original_nonremapped_fields_unchanged": true
+    },
+    {
+      "source": "translation/segments/S08/items.json",
+      "old_key": "ITEM_0066:read",
+      "current_key": "ITEM_0168:read",
+      "record_offset": 2937392,
+      "JP_EN_US_and_all_original_nonremapped_fields_unchanged": true
+    },
+    {
+      "source": "translation/segments/S08/items.json",
+      "old_key": "ITEM_0338:read",
+      "current_key": "ITEM_0338:read",
+      "record_offset": 2937424,
+      "JP_EN_US_and_all_original_nonremapped_fields_unchanged": true
+    },
+    {
+      "source": "translation/segments/S08/items.json",
+      "old_key": "ITEM_0339:read",
+      "current_key": "ITEM_0339:read",
+      "record_offset": 2937456,
+      "JP_EN_US_and_all_original_nonremapped_fields_unchanged": true
+    },
+    {
+      "source": "translation/segments/S12/items.json",
+      "old_key": "ITEM_0229:read",
+      "current_key": "ITEM_0229:read",
+      "record_offset": 2937488,
+      "JP_EN_US_and_all_original_nonremapped_fields_unchanged": true
+    },
+    {
+      "source": "translation/segments/S12/items.json",
+      "old_key": "ITEM_0145:read",
+      "current_key": "ITEM_0264:read",
+      "record_offset": 2937520,
+      "JP_EN_US_and_all_original_nonremapped_fields_unchanged": true
+    }
+  ],
+  "new_field_coverage": [
+    {
+      "key": "ITEM_0168:name",
+      "authority": "translation/segments/S08/items.json",
+      "jp": "メッセージカード",
+      "source_en": "Message Card ",
+      "target_en": "Message Card",
+      "original_JP_record": {
+        "offset": 3571728,
+        "text": "メッセージカード",
+        "raw_hex": "83818362835a815b8357834a815b8368",
+        "pointer_offset": 2966504
+      },
+      "original_US_record": {
+        "offset": 3578496,
+        "text": "Message Card ",
+        "raw_hex": "4d657373616765204361726420",
+        "pointer_offset": 2968424
+      },
+      "review": "JP-first thenUS/EN manually read; semantic/editorial accepted with explicit older-brother role context; dynamic command retained"
+    },
+    {
+      "key": "ITEM_0168:description",
+      "authority": "translation/segments/S08/items.json",
+      "jp": "メッセージカード",
+      "source_en": "A message card. ",
+      "target_en": "A message card.",
+      "original_JP_record": {
+        "offset": 3571728,
+        "text": "メッセージカード",
+        "raw_hex": "83818362835a815b8357834a815b8368",
+        "pointer_offset": 2966508
+      },
+      "original_US_record": {
+        "offset": 3578512,
+        "text": "A message card. ",
+        "raw_hex": "41206d65737361676520636172642e20",
+        "pointer_offset": 2968428
+      },
+      "review": "JP-first thenUS/EN manually read; semantic/editorial accepted with explicit older-brother role context; dynamic command retained"
+    },
+    {
+      "key": "ITEM_0264:name",
+      "authority": "translation/segments/S12/items.json",
+      "jp": "[PIL,2]兄の手紙",
+      "source_en": "David's Letter",
+      "target_en": "Letter from [PIL,2]'s Older Brother",
+      "original_JP_record": {
+        "offset": 3572752,
+        "text": "[PIL,2]兄の手紙",
+        "raw_hex": "5b50494c2c325d8c5a82cc8ee88e86",
+        "pointer_offset": 2967568
+      },
+      "original_US_record": {
+        "offset": 3579840,
+        "text": "David's Letter",
+        "raw_hex": "44617669642773204c6574746572",
+        "pointer_offset": 2969488
+      },
+      "review": "JP-first thenUS/EN manually read; semantic/editorial accepted with explicit older-brother role context; dynamic command retained"
+    },
+    {
+      "key": "ITEM_0264:description",
+      "authority": "translation/segments/S12/items.json",
+      "jp": "[PIL,2]聡からの手紙",
+      "source_en": "A letter from David [PIL,2].",
+      "target_en": "A letter from [PIL,2] Satoshi.",
+      "original_JP_record": {
+        "offset": 3572768,
+        "text": "[PIL,2]聡からの手紙",
+        "raw_hex": "5b50494c2c325d918f82a982e782cc8ee88e86",
+        "pointer_offset": 2967572
+      },
+      "original_US_record": {
+        "offset": 3579856,
+        "text": "A letter from David [PIL,2].",
+        "raw_hex": "41206c65747465722066726f6d204461766964205b50494c2c325d2e",
+        "pointer_offset": 2969492
+      },
+      "review": "JP-first thenUS/EN manually read; semantic/editorial accepted with explicit older-brother role context; dynamic command retained"
+    }
+  ],
+  "new_literal": {
+    "key": "ITEM_0145:read",
+    "record_offset": 2937936,
+    "source_en": null,
+    "text": "01000001 10011001 \n10101011 01010011 \n10100101 11010001 \n01001001 10101101 \n11001101 00010001 \n01000011 10010001 \n11101001 00001001 \n01001101 10010001 ",
+    "raw_hex": "3031303030303031203130303131303031200a3130313031303131203031303130303131200a3130313030313031203131303130303031200a3031303031303031203130313031313031200a3131303031313031203030303130303031200a3031303030303131203130303130303031200a3131313031303031203030303031303031200a303130303131303120313030313030303120",
+    "bytes_without_NUL": 151,
+    "newlines": 7,
+    "final_character": "ASCII space",
+    "trailing_newline": false,
+    "JP_target_original_bytes_identical": true,
+    "source_literal_not_speculatively_decoded": true
+  },
+  "external_document_references": [
+    {
+      "segment": "S10",
+      "key": "ITEM_0168:read",
+      "source": "translation/segments/S08/items.json",
+      "record_offset": 2937392,
+      "resolved_unique": true
+    },
+    {
+      "segment": "S12",
+      "key": "ITEM_0145:read",
+      "source": "translation/segments/S07/items.json",
+      "record_offset": 2937936,
+      "resolved_unique": true
+    },
+    {
+      "segment": "S14",
+      "key": "ITEM_0168:read",
+      "source": "translation/segments/S08/items.json",
+      "record_offset": 2937392,
+      "resolved_unique": true
+    },
+    {
+      "segment": "S23",
+      "key": "ITEM_0145:read",
+      "source": "translation/segments/S07/items.json",
+      "record_offset": 2937936,
+      "resolved_unique": true
+    }
+  ],
+  "historical_aliases": [
+    {
+      "source": "translation/segments/S08/items.json",
+      "old_key": "ITEM_0066:read",
+      "record_offset": 2937392,
+      "new_key": "ITEM_0168:read"
+    },
+    {
+      "source": "translation/segments/S12/items.json",
+      "old_key": "ITEM_0145:read",
+      "record_offset": 2937520,
+      "new_key": "ITEM_0264:read"
+    }
+  ],
+  "scope": "Only9baseline canonical files changed as specified; all existing item rows exactly unchanged, all existing document JP/EN/US and nonremapped metadata unchanged. Two scoped aliases distinguish historical145letter from current145literal. No other existing EN targets changed.",
+  "runtime_verified": false
+}

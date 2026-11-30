@@ -1,0 +1,88 @@
+{
+  "english_editorial_scope": "All103MES+104unmarked+16item fields+2documents read with JP and local branches; R01-R08 accepted. Repeat JP review complete in reviews/S01/recheck.json.",
+  "changes": [
+    {
+      "key": "MES_01_02_00_477_EVE",
+      "jp": "なんだと？\n固いこと言わずに、乗せてくれよ！",
+      "before": "What?! Don't be so rigid. Let me on!",
+      "after": "What?! Don't be such a stickler. Let me on!",
+      "reason_ru": "S01-R07: разговорная передача 固いこと言わずに без добавления событий."
+    },
+    {
+      "key": "MES_01_02_00_531_EVE",
+      "jp": "えっ？　そ、そうでしょうか？",
+      "before": "What!? Do you really think so?",
+      "after": "What!? D-do you really think so?",
+      "reason_ru": "S01-R08: восстановлена запинка そ、."
+    },
+    {
+      "key": "MES_01_02_00_546_EVE",
+      "jp": "ただいま、殺人犯を追跡中なのです",
+      "before": "We're pursuing a murder suspect right now.",
+      "after": "We're pursuing a murderer right now.",
+      "reason_ru": "S01-C02: 殺人犯 не выражает предположительность suspect; воспроизведены слова полицейского."
+    },
+    {
+      "key": "MES_01_02_00_553_EVE",
+      "jp": "殺人犯か…　物騒だな…\nとにかく北口に向かおう！",
+      "before": "A murder suspect... That's dangerous... Anyway, let's head to the north entrance!",
+      "after": "A murderer... That's dangerous... Anyway, let's head to the north entrance!",
+      "reason_ru": "S01-C02: термин синхронизирован с MES546 и вариантом0x52520."
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00051CC0",
+      "jp": "余計なことを言いやがって…",
+      "before": "You just had to say that...",
+      "after": "You just had to run your mouth...",
+      "reason_ru": "S01-R01: сохранён презрительный тон やがって, без нового оскорбления."
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00052520",
+      "jp": "殺人犯か…　物騒だな…",
+      "before": "A murder suspect... That's dangerous...",
+      "after": "A murderer... That's dangerous...",
+      "reason_ru": "S01-C02: 殺人犯 передано как murderer; сохранена категоричность говорящего, реальная виновность не устанавливается."
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00052C20",
+      "jp": "そ、そう言われてもここからはとても…\n地下におりるのも危険ですし…",
+      "before": "E-even if you say that, there's no way to get there from here... Going underground is dangerous, too...",
+      "after": "I-I don't see how we could help from here... Going underground is dangerous, too...",
+      "reason_ru": "S01-R03: растерянный ответ на просьбу, без категорического отрицания пути; соседний обход учтён."
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00052CE0",
+      "jp": "そ、そう言われましても…",
+      "before": "E-even if you say that...",
+      "after": "I-I don't know what to tell you...",
+      "reason_ru": "S01-R04: естественный нерешительный ответ вместо кальки."
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00052F20",
+      "jp": "彼女が悲しい顔をしているじゃないか",
+      "before": "Look, you're upsetting her.",
+      "after": "Look how sad she looks.",
+      "reason_ru": "S01-R02: наблюдение о выражении лица; устранена невыраженная причинность."
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00053200",
+      "jp": "気がとがめるので開けない",
+      "before": "I'd feel guilty, so leave it alone.",
+      "after": "I'd feel guilty, so I won't open it.",
+      "reason_ru": "S01-R05: решение героя выражено с единым субъектом."
+    },
+    {
+      "key": "MES_01_02_00_454_EVE",
+      "jp": "よし！　出してくれ！\n西インターチェンジに向かうぞ！",
+      "before": "All right! Let's go! We're heading to the west interchange!",
+      "after": "All right! Let's go! We're heading to the West Interchange!",
+      "reason_ru": "Межсегментное имя West Interchange; только регистр. Повторная JP-сверка назначена."
+    }
+  ],
+  "metadata_changed": [
+    "ITEM_0109:read:reason"
+  ],
+  "open_context": [
+    "MES_01_02_00_374_EVE: omitted object/gender; her retained pending script evidence"
+  ]
+}

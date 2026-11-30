@@ -1,0 +1,51 @@
+{
+  "segment": "U01",
+  "reviewer": "independent C",
+  "status": "full175key_review_completed_no_required_target_changes",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "U01-C01",
+      "status": "location_readings_project_only",
+      "reason_ru": "Новые Izumi New Town/Hasuno Building/Crepe An/Rai Park24 и другие чтения являются проектными. 庵 допускает вопрос чтения; официальное латинское название не доказано. Источник географии сохранён вместо US локализаций; это не внешняя историческая верификация."
+    },
+    {
+      "id": "U01-C02",
+      "status": "diagnostic_strings_visibility_unknown",
+      "keys": [
+        "MCMENU.BIN:record@0x00004BB0",
+        "MCMENU.BIN:record@0x00004CB0",
+        "MCMENU.BIN:record@0x00004FF0"
+      ],
+      "reason_ru": "Название не задано и диагностические ограничения 10 fullwidth/8 characters переведены как исходные строки. Их обычная видимость и назначение renderer неизвестны; не выдавать их за установленные универсальные лимиты."
+    },
+    {
+      "id": "U01-C03",
+      "status": "original_name_instruction_not_engine_limit",
+      "keys": [
+        "TITLE.BIN:record@0x0000D000",
+        "TITLE.BIN:record@0x0000D020",
+        "TITLE.BIN:record@0x0000D040"
+      ],
+      "reason_ru": "Четырёхсимвольная инструкция точно сохранена по JP. Текущий defaults-only режим пропускает редактор; этот перевод не реализует кастомный редактор и не доказывает безопасный текущий ASCII-buffer. Dynamic PIL сохранены, фиксированные story labels не заменяют динамические поля."
+    },
+    {
+      "id": "U01-C04",
+      "status": "actual_MCMENU_profiles_pending",
+      "reason_ru": "wrap_ui34 — диагностическое предложение, не approval всех save labels/высоты/новых страниц. Полные названия, этажи, room003 против03, dynamicPIL, mc/mn, временные команды сохранены; actual width/linecount/buffers/timing pending."
+    },
+    {
+      "id": "U01-C05",
+      "status": "no_graphical_scope_claim",
+      "reason_ru": "175 structural records —134 новых+41 прежняяauthority. Эта приёмка не переводит графические кнопки/прочиеформаты и не доказывает активацию всех сцен, режима редактора или содержимого сохранения."
+    }
+  ],
+  "positive_checks": [
+    "All chapter-clear numbers, dynamic surnames, story and clear states retained.",
+    "Source floors/building/room numbers and03versus003 preserved, US omissions corrected.",
+    "All memorycard warnings/actions/system/game/save distinctions and mc/mn commands read in connected context; no added US reset/internal-browser steps.",
+    "Option color+brightness restored; inversion translated despite US retainingJP.",
+    "Profile occupation/study-year/jobchange count restored; no importedUSCapitalIsland detail.",
+    "Correct existingUS retained where matchingJP."
+  ]
+}

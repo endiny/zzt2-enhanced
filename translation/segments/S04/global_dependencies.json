@@ -1,0 +1,241 @@
+{
+  "segment": "S04",
+  "owner_queue": "G03",
+  "status": "draft",
+  "entries": [
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344510",
+      "record_offset": 3425552,
+      "offset": 3686544,
+      "pointer_offsets": [
+        3425556
+      ],
+      "jp": "これから料理を始めます",
+      "jp_raw_hex": "82b182ea82a982e797bf979d82f08e6e82df82dc82b7",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Cooking will now begin.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "reason": "Связный общий блок приготовления пищи. Прямые вызовы S04 подтверждают варианты Add/Leave it/Cook; соседние стадии — контекстные зависимости, runtime не проверен. S04-R09: これから料理を始めます — объявление начала, не приказ Start cooking now. Нейтральное сообщение не добавляет субъекта I/we. Точный вызывающий путь пока только соседний cooking-context candidate, поэтому не превращать эту редактуру в утверждение runtime.",
+      "binding_status": "adjacent_cooking_context_candidate",
+      "post_review_status": "changed_pending_independent_recheck"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344530",
+      "record_offset": 3425584,
+      "offset": 3686576,
+      "pointer_offsets": [
+        3425588
+      ],
+      "jp": "料理に使う材料を選んでください",
+      "jp_raw_hex": "97bf979d82c98e6782a48dde97bf82f0914982f182c582ad82be82b382a2",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Choose the ingredients to use.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "reason": "Связный общий блок приготовления пищи. Прямые вызовы S04 подтверждают варианты Add/Leave it/Cook; соседние стадии — контекстные зависимости, runtime не проверен.",
+      "binding_status": "adjacent_cooking_context_candidate"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344550",
+      "record_offset": 3425616,
+      "offset": 3686608,
+      "pointer_offsets": [
+        3425620
+      ],
+      "jp": "もうひとつ材料を追加しますか？",
+      "jp_raw_hex": "82e082a482d082c682c28dde97bf82f092c789c182b582dc82b782a98148",
+      "record_flags": 16908287,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Add another ingredient?",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "reason": "Связный общий блок приготовления пищи. Прямые вызовы S04 подтверждают варианты Add/Leave it/Cook; соседние стадии — контекстные зависимости, runtime не проверен.",
+      "binding_status": "adjacent_cooking_context_candidate"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344570",
+      "record_offset": 3425648,
+      "offset": 3686640,
+      "pointer_offsets": [
+        3425652
+      ],
+      "jp": "追加する",
+      "jp_raw_hex": "92c789c182b782e9",
+      "record_flags": 16973823,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Add.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "reason": "Связный общий блок приготовления пищи. Прямые вызовы S04 подтверждают варианты Add/Leave it/Cook; соседние стадии — контекстные зависимости, runtime не проверен. S04-R11: единая цель для exact ELF-key S02/S04; やめておく не утверждает отмену всей готовки.",
+      "binding_status": "source_bound_direct_call",
+      "post_review_status": "changed_pending_independent_recheck"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344590",
+      "record_offset": 3425680,
+      "offset": 3686656,
+      "pointer_offsets": [
+        3425684
+      ],
+      "jp": "やめておく",
+      "jp_raw_hex": "82e282df82c482a882ad",
+      "record_flags": 16973823,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Leave it.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "reason": "Связный общий блок приготовления пищи. Прямые вызовы S04 подтверждают варианты Add/Leave it/Cook; соседние стадии — контекстные зависимости, runtime не проверен. S04-R11: единая цель для exact ELF-key S02/S04; やめておく не утверждает отмену всей готовки.",
+      "binding_status": "source_bound_direct_call",
+      "post_review_status": "changed_pending_independent_recheck"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x003445B0",
+      "record_offset": 3425712,
+      "offset": 3686672,
+      "pointer_offsets": [
+        3425716
+      ],
+      "jp": "材料の用意ができました\n料理を始めますか？",
+      "jp_raw_hex": "8dde97bf82cc977088d382aa82c582ab82dc82b582bd0a97bf979d82f08e6e82df82dc82b782a98148",
+      "record_flags": 16908287,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "The ingredients are ready.\nStart cooking?",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "reason": "Связный общий блок приготовления пищи. Прямые вызовы S04 подтверждают варианты Add/Leave it/Cook; соседние стадии — контекстные зависимости, runtime не проверен.",
+      "binding_status": "adjacent_cooking_context_candidate"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x003445D0",
+      "record_offset": 3425744,
+      "offset": 3686720,
+      "pointer_offsets": [
+        3425748
+      ],
+      "jp": "【[COOK]】が\nできあがりました",
+      "jp_raw_hex": "81795b434f4f4b5d817a82aa0a82c582ab82a082aa82e882dc82b582bd",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "\"[COOK]\"\nis ready.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "reason": "Связный общий блок приготовления пищи. Прямые вызовы S04 подтверждают варианты Add/Leave it/Cook; соседние стадии — контекстные зависимости, runtime не проверен.",
+      "binding_status": "adjacent_cooking_context_candidate"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x003445F0",
+      "record_offset": 3425776,
+      "offset": 3686752,
+      "pointer_offsets": [
+        3425780
+      ],
+      "jp": "料理をとりやめます",
+      "jp_raw_hex": "97bf979d82f082c682e882e282df82dc82b7",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Cooking will be canceled.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "reason": "Связный общий блок приготовления пищи. Прямые вызовы S04 подтверждают варианты Add/Leave it/Cook; соседние стадии — контекстные зависимости, runtime не проверен. S04-R10: 料理をとりやめます — сообщение об отмене, не императив/пункт выбора Cancel cooking. Флаги этого record отличаются от option records344570/344590/344610. Нейтральное объявление сохраняет отсутствие субъекта; точный вызывающий путь остаётся отдельной проверкой.",
+      "binding_status": "adjacent_cooking_context_candidate",
+      "post_review_status": "changed_pending_independent_recheck"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344610",
+      "record_offset": 3425808,
+      "offset": 3686776,
+      "pointer_offsets": [
+        3425812
+      ],
+      "jp": "料理する",
+      "jp_raw_hex": "97bf979d82b782e9",
+      "record_flags": 16973823,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Cook.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+      "meaning_status": "draft",
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "reason": "Связный общий блок приготовления пищи. Прямые вызовы S04 подтверждают варианты Add/Leave it/Cook; соседние стадии — контекстные зависимости, runtime не проверен. S04-R11: единая цель для exact ELF-key S02/S04; やめておく не утверждает отмену всей готовки.",
+      "binding_status": "source_bound_direct_call",
+      "post_review_status": "changed_pending_independent_recheck"
+    }
+  ],
+  "source_file": "SLPS_256.06",
+  "source_path": "extracted/jp/disc/SLPS_256.06",
+  "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "direct_choice_groups": [
+    {
+      "file": "M1_05_01.BIN",
+      "call_offset": 41000,
+      "option_keys": [
+        "SLPS_256.06:record@0x00344570",
+        "SLPS_256.06:record@0x00344590"
+      ]
+    },
+    {
+      "file": "M1_05_01.BIN",
+      "call_offset": 41304,
+      "option_keys": [
+        "SLPS_256.06:record@0x00344610",
+        "SLPS_256.06:record@0x00344590"
+      ]
+    }
+  ],
+  "limitation": "Overlay auditor cannot follow ELF records. Caller constants and ELF record bytes bound locally; no global target/queue files changed."
+}

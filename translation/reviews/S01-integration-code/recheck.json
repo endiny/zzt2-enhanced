@@ -1,0 +1,27 @@
+{
+  "status": "R01_fix_accepted_additional_metadata_finding_R02_open",
+  "reviewer": "independent C",
+  "checks": {
+    "catalog_tests": "23 passed",
+    "original_reproducer_new_unit_omitted_mode": "rejected Unregistered or modified frozen",
+    "original_reproducer_new_unit_explicit_frozen": "rejected Unregistered or modified frozen",
+    "current_baseline_spec": "exact equality with build/build_spec.json2073",
+    "immutable_snapshot": "2073 unique units/instructions match current baseline; compile does not write guard",
+    "file_selector": "strict equal unit check in both sections",
+    "profile_change": "forces wrapper, unknown bounds rejected; output max bounds mismatch R02",
+    "snapshot_overwrite": "freeze_layouts refuses existing path; compile/sync do not invoke it"
+  },
+  "reviewed_sha256": {
+    "scripts/en_catalog.py": "fc0d3280e0b69200945b4bb041c918f0ab6838efd9b2b98c699a29c8daf4f133",
+    "scripts/build.py": "1538dc1d56d9cb333866414f2a4108b449705ec1540f0c82670674f39f96906c",
+    "tests/test_en_catalog.py": "f7d50339c9b88a8dcfbd8ee79308b34fd8c38a387df5a27f1e462fa19dd8ca56",
+    "translation/bindings/en_frozen_layouts.json": "8b6df9e1e6b2dd96c9058a2a4e26a30ac312983ea9c5d25700c4323525127454",
+    "translation/recipes/en_current.json": "92ea1904294e04f8e6a3a4e94b108eff4bb74de0e499a7a0ec9b587e3191b348",
+    "translation/layout/en_profiles.json": "088e8d11604d20960f6b746bfc8d34c06001d04c93aa5c8f8dd32465dde9664d"
+  },
+  "code_changed": false,
+  "PO_changed": false,
+  "ISO_written": false,
+  "runtime_verified": false,
+  "next": "Root applies R02 then focused recheck and baseline2073 comparison."
+}

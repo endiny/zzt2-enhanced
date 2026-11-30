@@ -1,0 +1,149 @@
+{
+  "reviewer": "/root/reviewer",
+  "segment": "S01",
+  "review_date": "2026-11-28",
+  "status": "full_manual_review_completed_findings_resolved_one_context_question_pending",
+  "findings": [
+    {
+      "id": "S01-R01",
+      "keys": [
+        "M1_02_00.BIN:record@0x00051CC0"
+      ],
+      "jp": "余計なことを言いやがって…",
+      "current_en": "You just had to say that...",
+      "suggested_en": "You just had to run your mouth...",
+      "category": "tone",
+      "priority": "medium",
+      "reason_ru": "Презрительное やがって исчезло: вариант стал таким же нейтральным, как более мягкая MES498 (余計なことを… まったく…). Сохранить раздражённое, пренебрежительное обвинение без выдуманных оскорблений.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S01/recheck.json"
+    },
+    {
+      "id": "S01-R02",
+      "keys": [
+        "M1_02_00.BIN:record@0x00052F20"
+      ],
+      "jp": "彼女が悲しい顔をしているじゃないか",
+      "current_en": "Look, you're upsetting her.",
+      "suggested_en": "Look how sad she looks.",
+      "category": "meaning",
+      "priority": "medium",
+      "reason_ru": "JP указывает на грустное выражение лица. EN превращает наблюдение в прямое причинное обвинение собеседника; такой субъект причины в исходной реплике отсутствует. Соседние реплики требуют слезть с полицейской машины, но сами по себе не доказывают эту причинность.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S01/recheck.json"
+    },
+    {
+      "id": "S01-R03",
+      "keys": [
+        "M1_02_00.BIN:record@0x00052C20"
+      ],
+      "jp": "そ、そう言われてもここからはとても…\n地下におりるのも危険ですし…",
+      "current_en": "E-even if you say that, there's no way to get there from here... Going underground is dangerous, too...",
+      "suggested_en": "I-I don't see how we could help from here... Going underground is dangerous, too...",
+      "category": "meaning_and_editorial",
+      "priority": "medium",
+      "reason_ru": "Even if you say that — калька ответа на настойчивую просьбу о помощи. Далее JP оставляет невозможность/затруднение оборванным; EN категорически утверждает отсутствие пути. В следующей записи предложен возможный обход через地下街. Рекомендуется передать растерянность и невозможность помочь отсюда, не объявляя маршрут доказанно отсутствующим.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S01/recheck.json"
+    },
+    {
+      "id": "S01-R04",
+      "keys": [
+        "M1_02_00.BIN:record@0x00052CE0"
+      ],
+      "jp": "そ、そう言われましても…",
+      "current_en": "E-even if you say that...",
+      "suggested_en": "I-I don't know what to tell you...",
+      "category": "editorial",
+      "priority": "medium",
+      "reason_ru": "Естественный ответ растерянного человека на настойчивую просьбу, а не условное придаточное о чужих словах. Сохранены запинка, вежливая нерешительность и оборванность; конкретная причина отказа не добавлена.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S01/recheck.json"
+    },
+    {
+      "id": "S01-R05",
+      "keys": [
+        "M1_02_00.BIN:record@0x00053200"
+      ],
+      "jp": "気がとがめるので開けない",
+      "current_en": "I'd feel guilty, so leave it alone.",
+      "suggested_en": "I'd feel guilty, so I won't open it.",
+      "category": "editorial",
+      "priority": "medium",
+      "reason_ru": "Внутреннее решение героя начинается с I и заканчивается внезапным приказом подразумеваемому you. JP даёт собственное решение не открывать из-за угрызений совести. Пара вариантов こっそり開ける/堂々と開ける и реакция …やめておこう проверены совместно.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S01/recheck.json"
+    },
+    {
+      "id": "S01-R06",
+      "keys": [
+        "ITEM_0109:read:reason"
+      ],
+      "jp": "ＺＺスポーツ\n\n絶対本命　タナベルマンゴー！",
+      "current_reason_excerpt": "Число пассажиров и дата сохранены.",
+      "suggested_reason_ru": "Прямой перевод полного JP-документа о лошади губернатора и скачках; дата и число пассажиров относятся к ITEM_0128:read и здесь отсутствуют. Tanabel Mango остаётся рабочей романизацией, не официальным подтверждённым написанием.",
+      "category": "review_metadata",
+      "priority": "low",
+      "reason_ru": "В reason попало обоснование соседнего станционного журнала. Сам перевод спортивной газеты этой ошибки не содержит.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S01/recheck.json"
+    },
+    {
+      "id": "S01-R07",
+      "keys": [
+        "MES_01_02_00_477_EVE"
+      ],
+      "jp": "なんだと？\n固いこと言わずに、乗せてくれよ！",
+      "current_en": "What?! Don't be so rigid. Let me on!",
+      "suggested_en": "What?! Don't be such a stickler. Let me on!",
+      "category": "editorial",
+      "priority": "low",
+      "reason_ru": "Rigid понятно, но звучит формально в устах раздражённого пассажира. Stickler естественно передаёт придирчивое соблюдение правил и не добавляет основания или нового события. Возможна другая равноценная разговорная редактура.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S01/recheck.json"
+    },
+    {
+      "id": "S01-R08",
+      "keys": [
+        "MES_01_02_00_531_EVE"
+      ],
+      "jp": "えっ？　そ、そうでしょうか？",
+      "current_en": "What!? Do you really think so?",
+      "suggested_en": "What!? D-do you really think so?",
+      "category": "tone",
+      "priority": "low",
+      "reason_ru": "В тревожной реакции на предположение, что человек не успел выбраться, потеряна явная запинка そ、. Сохранить её, как уже сделано в544/593 и564.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S01/recheck.json"
+    }
+  ],
+  "context_questions": [
+    {
+      "keys": [
+        "MES_01_02_00_374_EVE"
+      ],
+      "jp": "どうした？　見つけたのか？",
+      "question_ru": "EN сохраняет her из US. В JP объект опущен; без подтверждения сцены нельзя утверждать, что речь о Фудзимии, разыскиваемой женщине или ином объекте. Это не доказанная ошибка; нейтральный Did you find them? допустим лишь если подтверждён поиск человека. Проверить говорящего/адресата и событие до окончательного утверждения пола.",
+      "status": "context_pending"
+    },
+    {
+      "keys": [
+        "MES_01_02_00_546_EVE",
+        "MES_01_02_00_553_EVE",
+        "M1_02_00.BIN:record@0x00052520"
+      ],
+      "jp": "殺人犯",
+      "question_ru": "Текущий murder suspect сохраняет US, тогда как JP прямо называет разыскиваемого убийцей. Полицейская погоня может естественно называться pursuit of a murder suspect, но осторожная юридическая модальность в JP не выражена. Рекомендация для точного сохранения регистра исходника: murderer; согласовать во всех трёх местах. Не устанавливать реальную виновность персонажа из этой реплики.",
+      "status": "resolved_verified",
+      "resolution": "murderer accepted in all3keys after JP recheck; speaker assertion does not establish actual guilt"
+    }
+  ]
+}

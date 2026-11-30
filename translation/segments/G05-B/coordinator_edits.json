@@ -1,0 +1,23 @@
+{
+  "finding": "G05-B-R01",
+  "changes": [
+    {
+      "key": "CHAR_040.surname",
+      "jp": "主任ウェイター",
+      "source_en": "Waiter",
+      "before": "Senior Waiter",
+      "after": "Waiter in Charge"
+    },
+    {
+      "key": "CHAR_042.surname",
+      "jp": "主任ウェイトレス",
+      "source_en": "Waitress",
+      "before": "Senior Waitress",
+      "after": "Waitress in Charge"
+    }
+  ],
+  "reason_ru": "主任 отмечает ответственную/руководящую должностную функцию. Senior может быть действительным служебным титулом, поэтому draft не назван явной смысловой ошибкой; однако без подтверждения внутренней градации оно допускает чтение «опытнее/старше по стажу». In Charge прямо передаёт функцию и не добавляет возраст или длительность работы. Эти названия не определяют точный ранг относительно チーフ/Head Waiter и не должны использоваться как доказательство иерархии. Меняются только surname-поля; generic display/given остаются Waiter/Waitress.",
+  "before_file_sha256": "9715da7a385c059002602abef361d8d456aa6484e969e0aa2ea62c10369427fb",
+  "after_file_sha256": "5e59e42fde55785a303b2daaa7c77790c4f5d6c6aac53b2e421a34b98e46ad56",
+  "independent_recheck": "accepted_translation/reviews/G05-B/recheck.json"
+}

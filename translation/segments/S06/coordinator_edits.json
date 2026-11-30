@@ -1,0 +1,103 @@
+{
+  "scope": "All213MES+71unmarked+8item fields read with JP, conversations/branches. All10findings accepted; intentional blank554 retained.",
+  "changes": [
+    {
+      "key": "MES_01_06_00_329_EVE",
+      "jp": "当たり前だよ　君はそれくらいひどいことを\n今までしたんだから！",
+      "before": "Of course! What you've done to her\nis that terrible!",
+      "after": "Of course! After all the terrible things\nyou've done to her!",
+      "finding": "S06-R01"
+    },
+    {
+      "key": "MES_01_06_00_351_EVE",
+      "jp": "ここまで来て、何言ってるんだ\nさあ行こう",
+      "before": "You've come all this way. What are you saying?\nCome on, let's go.",
+      "after": "You've come all this way. What are you talking about?\nCome on, let's go.",
+      "finding": "S06-R02"
+    },
+    {
+      "key": "MES_01_06_00_363_EVE",
+      "jp": "とにかく、行って顔を見せてあげようよ",
+      "before": "Let's just go and let her see your face.",
+      "after": "Let's just go in so she can see you.",
+      "finding": "S06-R03"
+    },
+    {
+      "key": "MES_01_06_00_371_EVE",
+      "jp": "その通りですって…",
+      "before": "You're right, you say...?",
+      "after": "You... agree with me...?",
+      "finding": "S06-R04"
+    },
+    {
+      "key": "MES_01_06_00_390_EVE",
+      "jp": "苦しくて、つらくて、どうしていいのか、\nわからないのよね",
+      "before": "You're hurting, and it's so painful,\nand you don't know what to do, do you?",
+      "after": "You're hurting and struggling,\nand you don't know what to do, do you?",
+      "finding": "S06-R10"
+    },
+    {
+      "key": "MES_01_06_00_394_EVE",
+      "jp": "私、いけない娘だった…　自分でも、\n自分でもどうしていいのかわからなくて…",
+      "before": "I was a bad daughter... Even I...\nEven I didn't know what to do...",
+      "after": "I was a bad daughter... I didn't...\nI didn't even know what to do...",
+      "finding": "S06-R05"
+    },
+    {
+      "key": "MES_01_06_00_406_EVE",
+      "jp": "君の役に立てたならうれしいよ",
+      "before": "I'm glad if I could help you.",
+      "after": "If I was any help, I'm glad.",
+      "finding": "S06-R06"
+    },
+    {
+      "key": "M1_06_00.BIN:record@0x00045E20",
+      "jp": "ここまで来て、何言ってるんだ",
+      "before": "You've come all this way. What are you saying?",
+      "after": "You've come all this way. What are you talking about?",
+      "finding": "S06-R02"
+    },
+    {
+      "key": "M1_06_00.BIN:record@0x00046960",
+      "jp": "君の役に立てたならうれしいよ",
+      "before": "I'm glad if I could help you.",
+      "after": "If I was any help, I'm glad.",
+      "finding": "S06-R06"
+    },
+    {
+      "key": "M1_06_00.BIN:record@0x000479C0",
+      "jp": "富坂市民公園へ行くんですよね…？",
+      "before": "We're going to Tomisaka Citizens' Park, right...?",
+      "after": "We're going to Tomisaka Civic Park, right...?",
+      "finding": "S06-R07"
+    },
+    {
+      "key": "M1_06_00.BIN:record@0x00047A80",
+      "jp": "人間大砲だ…\nとてつもなく大きい",
+      "before": "A cannon for shooting people...\nIt's enormous.",
+      "after": "A cannon for a human cannonball act...\nIt's enormous.",
+      "finding": "S06-R09"
+    },
+    {
+      "key": "M1_06_00.BIN:record@0x00047AC0",
+      "jp": "剣差しだ\n…ニセモノみたいだ",
+      "before": "A sword for the sword act.\n...It looks fake.",
+      "after": "Equipment for the sword act.\n...It looks fake.",
+      "finding": "S06-R08"
+    },
+    {
+      "key": "M1_06_00.BIN:record@0x00047B20",
+      "jp": "富坂市民公園の案内図だ",
+      "before": "A map of Tomisaka Citizens' Park.",
+      "after": "A map of Tomisaka Civic Park.",
+      "finding": "S06-R07"
+    }
+  ],
+  "independent_recheck": "pending",
+  "open_context": [
+    "Clown hat reward exactID",
+    "Soup transport interaction exactID",
+    "Sword act object visual binding",
+    "Contact animation411"
+  ]
+}

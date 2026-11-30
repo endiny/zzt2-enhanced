@@ -1,0 +1,57 @@
+{
+  "counts": {
+    "documents": 33,
+    "reader_labels": 2,
+    "active_documents": 7,
+    "raw_PO_buffer_fail_documents": 4,
+    "laid_buffer_fail_documents": 0,
+    "raw_parser_content_loss_documents": 3,
+    "laid_parser_content_loss_documents": 0,
+    "include_documents": 33
+  },
+  "integrity": {
+    "all33_current_PO_targets_unchanged": true,
+    "all33_normalized_targets_equal": true,
+    "all33_command_sequences_equal": true,
+    "all33_original_page_command_counts_equal": true,
+    "all_laid_pages_canary_after419_intact": true,
+    "all_laid_native_copied_contents_equal_full_expected": true,
+    "no_source_profile_or_recipe_mutation": true,
+    "total_laid_pages": 104,
+    "max_laid_page_bytes_with_nul": 288
+  },
+  "raw_overflow_units": [
+    {
+      "unit": "chapter1/items_catalog::ITEM_0086:read",
+      "maxbytes": 590,
+      "pages": [
+        0
+      ]
+    },
+    {
+      "unit": "chapter1/items_catalog::ITEM_0087:read",
+      "maxbytes": 490,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0338:read",
+      "maxbytes": 797,
+      "pages": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0339:read",
+      "maxbytes": 694,
+      "pages": [
+        1
+      ]
+    }
+  ],
+  "active_frozen_buffer_fails": [],
+  "candidate_sha256": "d67e873fc2d09c390903b9402dd0c30d2ac56b1949ed33ec1a7c309cd8b548c6"
+}

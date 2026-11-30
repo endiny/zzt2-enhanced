@@ -1,0 +1,52 @@
+{
+  "segment": "G05-D",
+  "status": "full51field_review_and_two_target_recheck_completed",
+  "findings": [
+    {
+      "id": "G05-D-R01",
+      "category": "source_context_specificity",
+      "severity": "minor",
+      "status": "resolved_verified_conservative_rendering",
+      "keys": [
+        "CHAR_074.surname",
+        "CHAR_074.given"
+      ],
+      "jp": "藤宮家車番",
+      "source_en": "Driver",
+      "target_en": "Fujimiya Family Driver",
+      "proposed_en": "Fujimiya Family Car Attendant",
+      "reason_ru": "JP поле говорит 車番, а не 運転手. Driver опирается на US и возможный контекст, но независимого JP/script/scene подтверждения именно вождения не найдено в просмотренном banquet/S01. Это не доказательство, что Driver неверно; требуется не выдавать US-уточнение за уже подтверждённый смысл JP. Предлагается более широкое Car Attendant, сохраняющее принадлежность семье и автомобильную функцию без утверждения вождения. Если root найдёт прямой JP-контекст, текущий Driver можно принять с точной ссылкой. Generic display Man не менять; ни chauffeur, ни valet, ни охрана конкретного типа не объявляются доказанными.",
+      "lexical_limit": "No authoritative game-specific lexical source found externally; proposal is conservative contextual rendering, not a claimed dictionary definition of the exact internal tag."
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "G05-D-C01",
+      "status": "internal_literal_designators_preserved",
+      "keys": [
+        "CHAR_064.given",
+        "CHAR_070.given",
+        "CHAR_079.surname",
+        "CHAR_079.given"
+      ],
+      "reason_ru": "Цифра2, NPC135, три человека/одна группа и E сохранены, classification literal/visibility unknown. Не превращать их в реальные личности. Несоответствие generic Press и internal guest group в разных полях — исходное, не исправлять догадкой."
+    },
+    {
+      "id": "G05-D-C02",
+      "status": "consumer_layout_runtime_pending",
+      "reason_ru": "Фактические consumer fields, доступность NPC, source-role mapping к сцене, окна/буферы/globalaliases/timing неизвестны. Смысловые field distinctions не являются runtime доказательством."
+    },
+    {
+      "id": "G05-D-C03",
+      "status": "specific_vehicle_duty_unknown",
+      "reason_ru": "Более широкая формулировка Car Attendant принята. Точные обязанности персонажа, наличие вождения, охраны или valet-service не установлены; изменение не является новым script/runtime proof."
+    }
+  ],
+  "positive_checks": [
+    "Selfish negative trait preserved.",
+    "Generic field disclosure not replaced by family/role detail.",
+    "Apparent busyness, calm/friendly demeanor, mixed men/women group meaning retained.",
+    "Newscaster corrects literal US Caster naturally.",
+    "No proper identities invented from markers or source byte order."
+  ]
+}

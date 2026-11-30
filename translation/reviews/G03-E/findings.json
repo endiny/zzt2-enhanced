@@ -1,0 +1,44 @@
+{
+  "segment": "G03-E",
+  "status": "two_findings_resolved_no_pending_target_findings",
+  "findings": [
+    {
+      "id": "G03-E-R01",
+      "severity": "minor",
+      "category": "connected_English",
+      "key": "SLPS_256.06:record@0x00335D00",
+      "jp": "羽代川の決壊は広がる一方です。",
+      "source_en": "Torrential rainfall causing mass",
+      "before": "The breach in the Haneshiro River's banks continues to widen.",
+      "proposed_en": "and the breach in the Haneshiro River's banks continues to widen.",
+      "reason_ru": "ПредыдущийEN заканчивается запятой; нынешнее The начинает независимую клаузу с заглавной буквы и создаёт comma splice. JP6/7 — одно связное предложение. Добавить and/lowercase, сохранив два исходных record.",
+      "status": "resolved_verified",
+      "accepted_en": "and the breach in the Haneshiro River's banks continues to widen."
+    },
+    {
+      "id": "G03-E-R02",
+      "severity": "minor",
+      "category": "JP_modality_precision",
+      "key": "SLPS_256.06:record@0x003361C0",
+      "jp": "車での移動は困難である様子。",
+      "source_en": "under water, making driving",
+      "before": "making travel by car difficult.",
+      "proposed_en": "and travel by car appears difficult.",
+      "reason_ru": "JP様子 сохраняет наблюдательную неуверенность: по-видимому, движение на машине затруднено. ENmaking...difficult сообщает это категорически и превращает связь в более явную причинность. С and...appears сохраняется связь с предыдущим almost-submerged clause и исходная степень уверенности.",
+      "status": "resolved_verified",
+      "accepted_en": "and travel by car appears difficult."
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "G03-E-C01",
+      "status": "automatic_unknown_layout_timing_blocker",
+      "reason_ru": "СвязныйJP/ENпрочитан поцелымрепортажам. Length/LF/автопагинация/renderer/озвучка иреальныепоказы неизмерены; отсутствие новыхpagecommandsнепринимаетсязанеподвижныйтайминг."
+    },
+    {
+      "id": "G03-E-C02",
+      "status": "US_group_correspondence_only",
+      "reason_ru": "USперераспределяетсодержание междурядами; точныебайты/offsetsдоказываютисточник, несемантическуюэквивалентностьотдельногоrow. Места/степеньзатопления/реальныеусловия/предупреждениясверенывцелыхJPблоках."
+    }
+  ]
+}

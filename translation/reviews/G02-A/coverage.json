@@ -1,0 +1,279 @@
+{
+  "segment": "G02-A",
+  "reviewer": "/root/author_u independent of root author",
+  "method": "Full assigned JP group read before targets, then complete US/EN comparison and connected menus/labels, then original source checker. No source checker treated as semantic approval.",
+  "coverage": [
+    {
+      "key": "SLPS_256.06:record@0x002DC080",
+      "jp": "羽代川が決壊　市の西部では大規模な\n浸水により、行方不明者が多数出た模様",
+      "source_en": "The Hudson River has flooded and a large portion of the city's\nwest side is submerged. The death toll is quickly rising.",
+      "target_en": "The Haneshiro River has burst its banks. Many people are reportedly missing\ndue to widespread flooding in the western part of the city.",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC0A0",
+      "jp": "市の西部に緊急避難命令が発令されました\nレスキュー隊による救助活動も始まっています",
+      "source_en": "A mandatory evacuation order has been issued for the city's west side.\nSearch and rescue crews have been dispatched, with efforts ongoing.",
+      "target_en": "An emergency evacuation order has been issued for the western part of the city.\nRescue teams have also begun rescue operations.",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC0C0",
+      "jp": "乗りますか？",
+      "source_en": "Do you wish to ride it?",
+      "target_en": "Do you wish to ride it?",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC120",
+      "jp": "ここでは降りれません",
+      "source_en": "You cannot get off here.",
+      "target_en": "You cannot get off here.",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC140",
+      "jp": "降りますか？",
+      "source_en": "Do you wish to get off?",
+      "target_en": "Do you wish to get off?",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC160",
+      "jp": "降りる",
+      "source_en": "Yes",
+      "target_en": "Yes",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC180",
+      "jp": "降りない",
+      "source_en": "No",
+      "target_en": "No",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC1A0",
+      "jp": "[C,5]アクションボタンで、ジェットスキーを\n乗り降りすることができます[C,15]",
+      "source_en": "[C,5]Press the action button to\nget ON or OFF the Jet Ski.",
+      "target_en": "[C,5]Press the Action button to get on\nor off the jet ski.[C,15]",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC1C0",
+      "jp": "[C,5]また、しがみつきボタンを押すと\n急停止することができます[C,15]",
+      "source_en": "[C,5]Press the R1 button to stop.",
+      "target_en": "[C,5]You can also make a sudden stop\nby pressing the Cling button.[C,15]",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC1E0",
+      "jp": "タイヤを交換しますか？",
+      "source_en": "Do you want to change the tire?",
+      "target_en": "Do you want to change the tire?",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC200",
+      "jp": "交換する",
+      "source_en": "Yes",
+      "target_en": "Yes",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC220",
+      "jp": "交換しない",
+      "source_en": "No",
+      "target_en": "No",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC240",
+      "jp": "車を運転できません",
+      "source_en": "You cannot drive the vehicle.",
+      "target_en": "You cannot drive the vehicle.",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC260",
+      "jp": "タイヤがありません",
+      "source_en": "Vehicle doesn't have any tires.",
+      "target_en": "No tires are available.",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC280",
+      "jp": "タイヤ交換には離れすぎています",
+      "source_en": "You're too far from vehicle to \nchange the tires.",
+      "target_en": "You're too far away to change the tire.",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC2A0",
+      "jp": "速度がついているため降りられません",
+      "source_en": "The vehicle has to come to a\ncomplete stop before exiting.",
+      "target_en": "You can't get out while moving at speed.",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC2C0",
+      "jp": "[C,5]ガラス破片がある場所では\nタイヤがパンクしてしまいます[C,15]",
+      "source_en": "[C,5]Tires may become flat when\ndriven over glass.[C,15]",
+      "target_en": "[C,5]Your tires will go flat\nwhere there are glass shards.[C,15]",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC2E0",
+      "jp": "[C,5]タイヤがパンクすると\n移動速度が遅くなってしまいます[C,15]",
+      "source_en": "[C,5]Flat tires will drastically \nreducing driving speed.[C,15]",
+      "target_en": "[C,5]A flat tire will slow you down.[C,15]",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC300",
+      "jp": "[C,5]パンクしたタイヤを交換する場合は\n他の車のそばで○ボタンを押します[C,15]",
+      "source_en": "[C,5]Press the O button next to \nanother car to swap tires.[C,15]",
+      "target_en": "[C,5]To replace a flat tire, press the ○ button\nnext to another vehicle.[C,15]",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC320",
+      "jp": "[C,5]タクシーで衝突してしまうと\nどんどん壊れていきます[C,15]",
+      "source_en": "[C,5]The TAXI will sustain a lot of \ndamage during collisions.[C,15]",
+      "target_en": "[C,5]Collisions will cause increasing\ndamage to the taxi.[C,15]",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC340",
+      "jp": "[C,5]壊れた場合は　修理工場に行くことで\n修理することができます[C,15]",
+      "source_en": "[C,5]Your TAXI can be fixed at a repair\nshop if the damage is minimal.[C,15]",
+      "target_en": "[C,5]If it gets damaged, you can have it repaired\nby going to a repair shop.[C,15]",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC360",
+      "jp": "[C,5]タクシーの窓が壊れると\n雨に濡れてしまいます[C,15]",
+      "source_en": "[C,5] Avoid breaking the windows\nin order to stay dry.[C,15]",
+      "target_en": "[C,5]If the taxi's windows break,\nyou will get wet in the rain.[C,15]",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC380",
+      "jp": "[C,5]タクシーに乗車したままでも\nゴミ箱を開くことができます[C,15]",
+      "source_en": "[C,5]You can open garbage cans\nwhile still inside the TAXI.[C,15]",
+      "target_en": "[C,5]You can open garbage cans\nwhile still inside the taxi.[C,15]",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC3A0",
+      "jp": "[C,5]エアベッドから降りると\n畳まれた状態で持ち運びできます。[C,15]",
+      "source_en": "[C,5]Air Mattress can be deflated to carry.[C,15]",
+      "target_en": "[C,5]After getting off the air mattress,\nyou can fold it up and carry it.[C,15]",
+      "verdict": "minor_precision_suggestion",
+      "finding": "G02-A-R01",
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC3C0",
+      "jp": "ボートを使用しますか？",
+      "source_en": "Do you wish to use the boat?",
+      "target_en": "Do you wish to use the boat?",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC3E0",
+      "jp": "使う",
+      "source_en": "Yes",
+      "target_en": "Yes",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC400",
+      "jp": "やめておく",
+      "source_en": "No",
+      "target_en": "No",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    }
+  ],
+  "total": 27,
+  "runtime_verified": false
+}

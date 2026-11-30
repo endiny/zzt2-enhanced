@@ -1,0 +1,126 @@
+{
+  "segment": "S07",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "status": "full_manual_review_completed_findings_resolved_context_questions_pending",
+  "findings": [
+    {
+      "id": "S07-R01",
+      "keys": [
+        "MES_01_09_00_035_EVE"
+      ],
+      "jp": "凶悪なウイルスだ…　だが、このディスクを\n公開できれば、ぼうやは世界の救世主だ",
+      "current_en": "It's a vicious virus... But if you can make this disc\npublic, son, you'll be the savior of the world.",
+      "suggested_en": "It's a vicious virus... But if you can make what's on this disc public, son, you'll be the savior of the world.",
+      "reason_ru": "Make this disc public звучит как буквальное обнародование физического диска. 公開 здесь относится к содержащейся на нём информации; make what is on this disc public естественно раскрывает ту же метонимию, не добавляя research/cure/данные о конкретном лечении. Публичность и громкое обещание спасения мира сохраняются.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S07/recheck.json"
+    },
+    {
+      "id": "S07-R02",
+      "keys": [
+        "M1_09_00.BIN:record@0x00037E60"
+      ],
+      "jp": "気にしていられない！　とにかく急ごう！",
+      "current_en": "I can't worry about that! We have to hurry!",
+      "suggested_en": "There's no time to worry about that! We have to hurry!",
+      "reason_ru": "I cannot worry about that звучит как эмоциональная неспособность беспокоиться. 気にしていられない в связке с とにかく急ごう означает, что нельзя задерживаться на этом. No time естественно передаёт практическое торопливое пренебрежение, не делая героя заботливее.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S07/recheck.json"
+    },
+    {
+      "id": "S07-R03",
+      "keys": [
+        "ITEM_0416:description"
+      ],
+      "jp": "富坂市のシンボルタワー\n「メディアタワー」のコンパス",
+      "current_en": "A compass of Media Tower, the landmark tower of Tomisaka.",
+      "suggested_en": "A compass featuring Media Tower, the landmark tower of Tomisaka.",
+      "reason_ru": "A compass of Media Tower — неестественная связь предмета и изображённой достопримечательности. Featuring сохраняет содержание без неподтверждённого утверждения конкретного способа моделирования/изготовления.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S07/recheck.json"
+    },
+    {
+      "id": "S07-R04",
+      "keys": [
+        "ITEM_0463:description"
+      ],
+      "jp": "茹でても、刺身でも美味しい冬の味覚、\nタラバガニ型のコンパス",
+      "current_en": "A compass shaped like a king crab, a winter delicacy delicious both boiled and as sashimi.",
+      "suggested_en": "A compass shaped like a king crab, a winter delicacy that's delicious both boiled and as sashimi.",
+      "reason_ru": "A winter delicacy delicious both... — тяжёлая конструкция. That is оформляет естественное придаточное, сохраняя обе формы подачи и сезонность. Не превращать описание компаса в новый съедобный предмет.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S07/recheck.json"
+    },
+    {
+      "id": "S07-R05",
+      "keys": [
+        "context.md:current_counts",
+        "author-notes.md:current_counts"
+      ],
+      "jp": "После переноса ITEM0053/0181 в зависимости:7локальных предметов/14полей,5внешних зависимостей.",
+      "current_en": "Карточка и журнал описывают9локальных предметов/18полей и3внешние зависимости как текущий результат.",
+      "suggested_en": "Append a dated coordinator reconciliation note:7local items/14fields,5external dependencies; preserve the9/18author snapshot explicitly as historical.",
+      "reason_ru": "История автора верна для его первоначального snapshot, но текущий manifest/items после дедупликации другой. Нельзя выдавать author-source-check старого snapshot за проверку текущего; нужна явная отметка перехода, без удаления истории.",
+      "category": "review_metadata",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S07/recheck.json"
+    }
+  ],
+  "context_questions": [
+    {
+      "keys": [
+        "MES_01_09_00_028_EVE"
+      ],
+      "jp": "だ、だめだ！　そちらには行けん！\n逃げるんだ！",
+      "current_en": "N-no! I can't get over there!\nRun!",
+      "note_ru": "JP опускает субъект 行けん; そちら указывает к стороне адресата и допускает чтение I cannot get over there. Metadata0x1000016 соответствует ID22 (отец), что согласуется с текущим чтением, но не доказывает положение/движение в кадре. US you cannot go there/wrong way тоже не доказательство. Оставить текущий target до script/runtime и смягчить reason, который пока категорически утверждает субъект JP.",
+      "status": "script_direction_subject_pending"
+    },
+    {
+      "keys": [
+        "ITEM_0145"
+      ],
+      "jp": {
+        "name": "データディスク",
+        "description": "[PIL,2]聡の残したデータが\n記録されているディスク"
+      },
+      "note_ru": "Проверены name/description и сохранён PIL,2 с английским порядком Satoshi[PIL,2]. Satoshi — предложенное чтение聡. Сюжетный диск033–051 не привязан кодом к ID0145; модель отсутствует, source_mes_keys лишь тематические. Статус textual_candidate сохраняется, source_bound/runtime_available не присваиваются.",
+      "status": "exact_grant_ID_pending"
+    },
+    {
+      "keys": [
+        "Hasuno Building",
+        "Carton-kun",
+        "Satoshi",
+        "Zettai Zetsumei Toshi3"
+      ],
+      "jp": "蓮野ビル / カートンくん / 聡 / 絶体絶命都市３",
+      "note_ru": "Рабочие передачи и романизации прочитаны и не объявлены официальными. Heave-ho вITEM0415 сохраняет четыреどっこい и усилие, а не автоматически заменяет их на выдуманный звук chug. Шкафные management records не объявлены читаемым документом.",
+      "status": "proposed_terms_not_official"
+    },
+    {
+      "keys": [
+        "M1_07_00.BIN",
+        "M1_09_00.BIN"
+      ],
+      "jp": "Выборы и переходы",
+      "note_ru": "Direct call audit:0в обоих файлах. Перечитаны все похожие на выборы unmarked и реакции, но состав/порядок меню не доказан этим способом;0не значит отсутствие выбора в игре. Скриптовые переходыS06→S07/M1_09 тоже не установлены по номеру ресурса.",
+      "status": "menu_and_boundary_script_pending"
+    }
+  ]
+}

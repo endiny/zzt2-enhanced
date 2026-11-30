@@ -1,0 +1,85 @@
+{
+  "segment": "S05",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "baseline_review": "translation/reviews/S05/coverage.json",
+  "manual_jp_recheck": "completed_all6changed_targets_including_south_side",
+  "source_jp_unchanged": true,
+  "no_other_target_changes": true,
+  "entries": [
+    {
+      "key": "M1_05_02.BIN:record@0x00037660",
+      "jp": "あんなところにあるなんて…",
+      "target_en": "I can't believe it's in a place like that...",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_05_02_053_EVE",
+      "jp": "はい！　[PL]さん！",
+      "target_en": "Yes, [PL]!",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_05_02_063_EVE",
+      "jp": "はい\n私は南側の方を探してきますね",
+      "target_en": "Okay! I'll search the south side.",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_05_02_086_EVE",
+      "jp": "はい！　[PL]さん！",
+      "target_en": "Yes, [PL]!",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_05_02_087_EVE",
+      "jp": "はい！　[PIF,1]さん！",
+      "target_en": "Yes, [PIF,1]!",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_05_02_091_EVE",
+      "jp": "はい！　[PIF,1]さん！",
+      "target_en": "Yes, [PIF,1]!",
+      "result": "accepted_after_manual_JP_recheck"
+    }
+  ],
+  "final_source_hashes": {
+    "translation/segments/S05/author-source-check.json": "6b9bc3af1d29dba2d76cdd980270031fef9cea1d1d39b7e596dfb7381eb20c2f",
+    "translation/segments/S05/choice-evidence.json": "4aaee28174181b392100645fdbe2e641ab36d9ace727f77308b5cf578e496651",
+    "translation/segments/S05/coordinator_edits.json": "4aa4a8e98465bdf86de0e4415efe731be815a4f9e70443332526309fef4e0a01",
+    "translation/segments/S05/items.json": "faecf23f924959e9250f1381528dddb96b3300a70b21372b0aec4c9f70cf4c28",
+    "translation/segments/S05/manifest.json": "10ca97a57638bbadc11c89c2d5474b13127988228985f6a54ee2f448646a0054",
+    "translation/segments/S05/scene.json": "9f1b3486551472f1c8cf69348f62f4ba99de7895bda63ff4e6f4b84f8bc5b305",
+    "translation/segments/S05/source-hashes.json": "6b39ac255bd959d498b2589e2ee06f60e8b7c7808c621eb588d6ca2d0022f15b",
+    "translation/segments/S05/unmarked.json": "b2578380a029d3a8a742f26d1501996cfbb9fe44042b37cfdaf45bb0ca2dd1ac"
+  },
+  "reviewed_jp_target_sha256": "28570fce00edb8bc273ed639744c3907cf786b8c4b5720f9113f65fb3f4c1c15",
+  "source_validation": {
+    "segment": "S05",
+    "mes": 43,
+    "unmarked": 27,
+    "resolved_choice_calls": 4,
+    "unresolved_choice_calls": [],
+    "items": 5,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 8,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "remaining_questions": [
+    "S04/S05/S06 scripted boundaries and item availability not established by semantic review"
+  ],
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_checked": false
+}

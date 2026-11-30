@@ -1,0 +1,17 @@
+{
+  "segment": "G03-D",
+  "status": "full_manual_review_no_required_target_findings",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "G03-D-C01",
+      "status": "automatic_unknown_layout_timing_blocker",
+      "reason_ru": "СвязныйJP/ENпрочитан поцелымрепортажам. Length/LF/автопагинация/renderer/озвучка иреальныепоказы неизмерены; отсутствие новыхpagecommandsнепринимаетсязанеподвижныйтайминг."
+    },
+    {
+      "id": "G03-D-C02",
+      "status": "US_group_correspondence_only",
+      "reason_ru": "USперераспределяетсодержание междурядами; точныебайты/offsetsдоказываютисточник, несемантическуюэквивалентностьотдельногоrow. Места/степеньзатопления/реальныеусловия/предупреждениясверенывцелыхJPблоках."
+    }
+  ]
+}

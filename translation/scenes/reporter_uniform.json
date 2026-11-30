@@ -1,0 +1,647 @@
+{
+  "scene_id": "reporter_uniform",
+  "source_file": "M1_01_00.BIN",
+  "status": "meaning_checked_except_proposed_names",
+  "context": "Просьба репортёра об униформе, согласие/отказ, доставка/отсутствие вещи и поздние состояния. Это тематический набор, а не доказанная последовательность исполнения.",
+  "speaker_status": "Honda identifies herself in MES010; speaker assignment for other entries not proven by text alone",
+  "layout_status": "unwrapped_full_meaning_not_in_build",
+  "groups": [
+    {
+      "key": "reporter_uniform_states",
+      "entries": [
+        {
+          "id": "MES_01_01_00_498_EVE",
+          "jp": "ここ…　水漏れしてるけど　大丈夫？",
+          "source_en": "Look over here. Water is leaking.\nWhat should we do?",
+          "target_en": "There's a leak here... Is everything all right?",
+          "reason": "大丈夫 — вопрос, всё ли в порядке; US заменяет его предложением решить, что делать.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 971888,
+            "jp_text_pointer_offset": 653508,
+            "jp_raw_hex": "82b182b1816381409085985282ea82b582c482e982af82c7814091e58fe495768148",
+            "us_text_offset": 972256,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_101_EVE",
+          "jp": "そう…",
+          "source_en": "Oh, okay.",
+          "target_en": "I see...",
+          "reason": "Краткая реакцияそう, без нового факта.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972008,
+            "jp_text_pointer_offset": 653604,
+            "jp_raw_hex": "82bb82a48163",
+            "us_text_offset": 972376,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_499_EVE",
+          "jp": "あ　ねぇ\nちょっと頼みたいことがあるんだけど",
+          "source_en": "Well, I have a small favor to ask you.",
+          "target_en": "Oh, hey. I have a small favor to ask you.",
+          "reason": "Сохранён смысл US и обращение JP.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972048,
+            "jp_text_pointer_offset": 653636,
+            "jp_raw_hex": "82a0814082cb82a50a82bf82e582c182c6978a82dd82bd82a282b182c682aa82a082e982f182be82af82c7",
+            "us_text_offset": 972432,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_106_EVE",
+          "jp": "そうなの…？",
+          "source_en": "Is that true?",
+          "target_en": "Really...?",
+          "reason": "Естественный вопрос-переспросそうなの, без добавления недоверия к правдивости.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972120,
+            "jp_text_pointer_offset": 653668,
+            "jp_raw_hex": "82bb82a482c882cc81638148",
+            "us_text_offset": 972504,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_503_EVE",
+          "jp": "ねぇ　ちょっといい？\n急いで頼みたいことがあるんだけど…",
+          "source_en": "Hey, do you have a minute? \nI have a favor to ask you.",
+          "target_en": "Hey, do you have a minute? I have an urgent favor to ask...",
+          "reason": "Восстановлена срочность急いで, опущенная US. Независимая сверка: естественное английское have a favor to ask вместо тяжёлого need to ask you an urgent favor.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972176,
+            "jp_text_pointer_offset": 653700,
+            "jp_raw_hex": "82cb82a5814082bf82e582c182c682a282a281480a8b7d82a282c5978a82dd82bd82a282b182c682aa82a082e982f182be82af82c78163",
+            "us_text_offset": 972560,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_110_EVE",
+          "jp": "はい",
+          "source_en": "A favor?",
+          "target_en": "Yes?",
+          "reason": "はい — отклик на обращение; US повторяет вопрос о просьбе, которого в JP нет.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 965272,
+            "jp_text_pointer_offset": 653732,
+            "jp_raw_hex": "82cd82a2",
+            "us_text_offset": 972648,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_009_EVE",
+          "jp": "あのね\nウエイトレスの服　持ってきてくれない？",
+          "source_en": "Will you bring me an extra uniform?",
+          "target_en": "Could you bring me a waitress uniform?",
+          "reason": "Указана женская униформаウエイトレス, без добавленияextra.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972304,
+            "jp_text_pointer_offset": 653764,
+            "jp_raw_hex": "82a082cc82cb0a8345834783438367838c835882cc959e81408e9d82c182c482ab82c482ad82ea82c882a28148",
+            "us_text_offset": 972704,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_476_EVE",
+          "jp": "えぇ！？",
+          "source_en": "What!?",
+          "target_en": "What!?",
+          "reason": "Сохранён соответствующий US возглас.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972376,
+            "jp_text_pointer_offset": 653796,
+            "jp_raw_hex": "82a682a581498148",
+            "us_text_offset": 972776,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_010_EVE",
+          "jp": "私、「週刊報都」の\n本多っていう記者なんだけど",
+          "source_en": "My name is Sophia Briggs. \nI'm a reporter for Capitol Magazine. ",
+          "target_en": "I'm Honda, a reporter for Weekly Hoto.",
+          "reason": "Восстановлены фамилия本多 и название週刊報都; чтениеHoto рабочее и требует подтверждения.",
+          "questions": [
+            "本多 -> Honda взято из рабочего словаря со статусомproposed; чтение週刊報都 -> Hoto также не подтверждено. Weekly Hoto — рабочее название для черновика, не официально установленное написание. До включения в сборку подтвердить чтение либо явно принять проектное написание."
+          ],
+          "meaning_status": "meaning_checked_name_proposed",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972432,
+            "jp_text_pointer_offset": 653828,
+            "jp_raw_hex": "8e84814181758f548aa795f19373817682cc0a967b91bd82c182c482a282a48b4c8ed282c882f182be82af82c7",
+            "us_text_offset": 972816,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_244_EVE",
+          "jp": "こういう豪華なパーティーの\n厨房を取材したいのよ",
+          "source_en": "I'm writing an article that focuses on \nthe people working behind the scenes.",
+          "target_en": "I'd like to write about the kitchen at a lavish party like this.",
+          "reason": "JP именно о厨房 и豪華なパーティー, не вообще о людях за кулисами.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972512,
+            "jp_text_pointer_offset": 653860,
+            "jp_raw_hex": "82b182a482a282a48d8b89d882c88370815b83658342815b82cc0a907e965b82f08ee68dde82b582bd82a282cc82e6",
+            "us_text_offset": 972928,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_011_EVE",
+          "jp": "ね　お願い！　ちょっと借りるだけだから",
+          "source_en": "Please! \nI just need it for ten minutes.",
+          "target_en": "Please! I only need to borrow it for a little while.",
+          "reason": "ちょっと借りるだけ — ненадолго одолжить; десятьминут добавлены в US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972592,
+            "jp_text_pointer_offset": 653892,
+            "jp_raw_hex": "82cb814082a88ae882a28149814082bf82e582c182c68ed882e882e982be82af82be82a982e7",
+            "us_text_offset": 973040,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_251_EVE",
+          "jp": "わかりました　まかせてください",
+          "source_en": "Okay. I'll try and get one for you.",
+          "target_en": "All right. Leave it to me.",
+          "reason": "まかせてください выражает уверенное согласие; UStry добавляет сомнение.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972768,
+            "jp_text_pointer_offset": 654020,
+            "jp_raw_hex": "82ed82a982e882dc82b582bd814082dc82a982b982c482ad82be82b382a2",
+            "us_text_offset": 973216,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_418_EVE",
+          "jp": "ありがとう！　助かるわ",
+          "source_en": "Thanks, I owe you big time.",
+          "target_en": "Thank you! That'll be a big help.",
+          "reason": "助かる — это поможет, без усиления про долг.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972832,
+            "jp_text_pointer_offset": 654052,
+            "jp_raw_hex": "82a082e882aa82c682a4814981408f9582a982e982ed",
+            "us_text_offset": 973296,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_311_EVE",
+          "jp": "ねぇ　その水差し　置いていったら？\n私が見といてあげるわよ",
+          "source_en": "Why don't you leave the pitcher here?\nI'll watch it for you.",
+          "target_en": "Why don't you leave the pitcher here? I'll watch it for you.",
+          "reason": "Сохранён соответствующий US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972896,
+            "jp_text_pointer_offset": 654084,
+            "jp_raw_hex": "82cb82a5814082bb82cc90858db782b58140927582a282c482a282c182bd82e781480a8e8482aa8ca982c682a282c482a082b082e982ed82e6",
+            "us_text_offset": 973360,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_554_EVE",
+          "jp": "ねぇ　その水差し　置いていったら？",
+          "source_en": "Why don't you leave the pitcher here? \n",
+          "target_en": "Why don't you leave the pitcher here?",
+          "reason": "Сохранён соответствующий US без лишнегоLF.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 972992,
+            "jp_text_pointer_offset": 654116,
+            "jp_raw_hex": "82cb82a5814082bb82cc90858db782b58140927582a282c482a282c182bd82e78148",
+            "us_text_offset": 973456,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_095_EVE",
+          "jp": "ここは目立つから\nあそこで待ってるわ",
+          "source_en": "I'll be waiting for you... ",
+          "target_en": "I'd stand out here, so I'll wait over there.",
+          "reason": "Восстановлены причина目立つ и направлениеあそこで, отсутствующие в US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973072,
+            "jp_text_pointer_offset": 654148,
+            "jp_raw_hex": "82b182b182cd96da97a782c282a982e70a82a082bb82b182c591d282c182c482e982ed",
+            "us_text_offset": 973536,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_063_EVE",
+          "jp": "それじゃ　よろしくね",
+          "source_en": "Okay, see you soon.",
+          "target_en": "All right, I'm counting on you.",
+          "reason": "よろしくね здесь завершает просьбу; JP не содержит обещания скоро увидеться.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973152,
+            "jp_text_pointer_offset": 654180,
+            "jp_raw_hex": "82bb82ea82b682e1814082e682eb82b582ad82cb",
+            "us_text_offset": 973600,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_253_EVE",
+          "jp": "ちょっと　それはできないですね…",
+          "source_en": "I can't do that.",
+          "target_en": "I'm afraid I can't do that...",
+          "reason": "Вежливый отказ, соответствующийちょっと…できないですね.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973216,
+            "jp_text_pointer_offset": 654212,
+            "jp_raw_hex": "82bf82e582c182c6814082bb82ea82cd82c582ab82c882a282c582b782cb8163",
+            "us_text_offset": 973664,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_368_EVE",
+          "jp": "そう　残念だわ…",
+          "source_en": "Okay, I understand.",
+          "target_en": "I see. That's too bad...",
+          "reason": "残念 — сожаление, а не просто понимание.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973296,
+            "jp_text_pointer_offset": 654244,
+            "jp_raw_hex": "82bb82a481408e63944f82be82ed8163",
+            "us_text_offset": 973728,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_456_EVE",
+          "jp": "うー……ん…",
+          "source_en": "Umm...",
+          "target_en": "Hmm...",
+          "reason": "Нерешительная реакция; не добавляется содержание.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973352,
+            "jp_text_pointer_offset": 654276,
+            "jp_raw_hex": "82a4815b8163816382f18163",
+            "us_text_offset": 973784,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_109_EVE",
+          "jp": "いいでしょ？　迷惑かけないから",
+          "source_en": "Please!\nI won't cause you any trouble.",
+          "target_en": "Please? I won't cause you any trouble.",
+          "reason": "Сохранён соответствующий US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973408,
+            "jp_text_pointer_offset": 654308,
+            "jp_raw_hex": "82a282a282c582b582e58148814096c0986682a982af82c882a282a982e7",
+            "us_text_offset": 973824,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_500_EVE",
+          "jp": "まあいいわ　気が変わったらお願いね",
+          "source_en": "Okay, but if you change your mind,\nplease let me know.",
+          "target_en": "All right. Let me know if you change your mind.",
+          "reason": "Сохранён соответствующий US с естественным порядком слов.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973472,
+            "jp_text_pointer_offset": 654340,
+            "jp_raw_hex": "82dc82a082a282a282ed81408b4382aa95cf82ed82c182bd82e782a88ae882a282cb",
+            "us_text_offset": 973904,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_501_EVE",
+          "jp": "どう？\n制服　手に入りそう？",
+          "source_en": "So how did it go?\nDo you think you can get it?",
+          "target_en": "Well? Do you think you can get the uniform?",
+          "reason": "Восстановлен явный предмет制服; USit по смыслу подходит, но вне одного окна неясно.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973552,
+            "jp_text_pointer_offset": 654372,
+            "jp_raw_hex": "82c782a481480a90a7959e81408ee882c993fc82e882bb82a48148",
+            "us_text_offset": 974000,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_107_EVE",
+          "jp": "持ってきました！",
+          "source_en": "Here it is.",
+          "target_en": "I brought it!",
+          "reason": "持ってきました — сообщение о доставке; смысл USHereitясен, сохранена явная формулировка JP.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973680,
+            "jp_text_pointer_offset": 654468,
+            "jp_raw_hex": "8e9d82c182c482ab82dc82b582bd8149",
+            "us_text_offset": 974072,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_108_EVE",
+          "jp": "ありがとう！\nあなたに頼んでよかったわ",
+          "source_en": "Thanks! \nI'm so glad I found you.",
+          "target_en": "Thank you! I'm glad I asked you.",
+          "reason": "あなたに頼んでよかった — рада, что обратилась за помощью, не что нашла.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973744,
+            "jp_text_pointer_offset": 654500,
+            "jp_raw_hex": "82a082e882aa82c682a481490a82a082c882bd82c9978a82f182c582e682a982c182bd82ed",
+            "us_text_offset": 974192,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_365_EVE",
+          "jp": "はい　これ　お礼ね",
+          "source_en": "Here, take this.\nThank you for everything.",
+          "target_en": "Here, this is to thank you.",
+          "reason": "お礼 указывает на передачу благодарности/вознаграждения; предмет не угадывается.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973824,
+            "jp_text_pointer_offset": 654532,
+            "jp_raw_hex": "82cd82a2814082b182ea814082a897e782cb",
+            "us_text_offset": 974272,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_130_EVE",
+          "jp": "それじゃ　お仕事がんばってね",
+          "source_en": "Keep up the good work. ",
+          "target_en": "Keep up the good work.",
+          "reason": "Сохранён соответствующий US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973936,
+            "jp_text_pointer_offset": 654596,
+            "jp_raw_hex": "82bb82ea82b682e1814082a88e648e9682aa82f182ce82c182c482cb",
+            "us_text_offset": 974400,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_438_EVE",
+          "jp": "なによ　持ってないじゃない",
+          "source_en": "What happened?\nI don't see anything. ",
+          "target_en": "Hey, you don't have it!",
+          "reason": "持ってない — прямо указывает на отсутствие вещи, без добавленного вопросаWhathappened.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 974000,
+            "jp_text_pointer_offset": 654628,
+            "jp_raw_hex": "82c882c982e681408e9d82c182c482c882a282b682e182c882a2",
+            "us_text_offset": 974464,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_439_EVE",
+          "jp": "しっかりしてよ\nお願いね",
+          "source_en": "Oh, please. \nI'm counting on you.",
+          "target_en": "Come on. I'm counting on you.",
+          "reason": "しっかりしてよ — призыв собраться; просьбаお願いね сохранена.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 974064,
+            "jp_text_pointer_offset": 654660,
+            "jp_raw_hex": "82b582c182a982e882b582c482e60a82a88ae882a282cb",
+            "us_text_offset": 974544,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_255_EVE",
+          "jp": "期待してるわ\nがんばってね",
+          "source_en": "I know you can do it.",
+          "target_en": "I'm counting on you. Good luck.",
+          "reason": "期待してる иがんばってね сохранены без обещания успеха.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 974128,
+            "jp_text_pointer_offset": 654692,
+            "jp_raw_hex": "8afa91d282b582c482e982ed0a82aa82f182ce82c182c482cb",
+            "us_text_offset": 974624,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_354_EVE",
+          "jp": "そう　残念だわ…",
+          "source_en": "Oh, well!\nThat's too bad.",
+          "target_en": "I see. That's too bad...",
+          "reason": "Та же JPстрока, что368; единая редакция без добавленного восклицания.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 973296,
+            "jp_text_pointer_offset": 654724,
+            "jp_raw_hex": "82bb82a481408e63944f82be82ed8163",
+            "us_text_offset": 974688,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_440_EVE",
+          "jp": "仕事中ごめんなさいね\nそれじゃ",
+          "source_en": "I'm sorry that I bothered your work. \nI'll get out of your way. ",
+          "target_en": "Sorry to interrupt your work. See you.",
+          "reason": "Извинение за прерывание работы и завершение, без неестественного USbotheredyourwork.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 974224,
+            "jp_text_pointer_offset": 654756,
+            "jp_raw_hex": "8e648e96928682b282df82f182c882b382a282cb0a82bb82ea82b682e1",
+            "us_text_offset": 974752,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_502_EVE",
+          "jp": "どう？　頼まれてくれる？",
+          "source_en": "So what do you say? \nWill you do this for me?",
+          "target_en": "Well? Will you do me this favor?",
+          "reason": "Сохранён вопрос о согласии на просьбу.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 974288,
+            "jp_text_pointer_offset": 654788,
+            "jp_raw_hex": "82c782a481488140978a82dc82ea82c482ad82ea82e98148",
+            "us_text_offset": 974864,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_089_EVE",
+          "jp": "あ　さっきのウエイターさん",
+          "source_en": "Hey, you!",
+          "target_en": "Oh, the waiter from earlier.",
+          "reason": "Восстановлено узнаваниеさっきのウエイター, опущенное USHeyyou.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 974352,
+            "jp_text_pointer_offset": 654820,
+            "jp_raw_hex": "82a0814082b382c182ab82cc834583478343835e815b82b382f1",
+            "us_text_offset": 974936,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_146_EVE",
+          "jp": "ありがとう\nあなたのおかげで　いい記事が書けそうよ",
+          "source_en": "Thanks for your help. \nI'll be able to write a good article.",
+          "target_en": "Thanks for your help. I think I'll be able to write a good article.",
+          "reason": "Сохранены отдельная благодарностьありがとう, помощьあなたのおかげで и предположительное書けそう. Независимая сверка: использована корректная основа US с восстановленной модальностью I think; отсутствие уверенности в уже написанной статье.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 974416,
+            "jp_text_pointer_offset": 654852,
+            "jp_raw_hex": "82a082e882aa82c682a40a82a082c882bd82cc82a882a982b082c5814082a282a28b4c8e9682aa8f9182af82bb82a482e6",
+            "us_text_offset": 974992,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        },
+        {
+          "id": "MES_01_01_00_149_EVE",
+          "jp": "それじゃ　急ぐから",
+          "source_en": "Excuse me.\nI have to go now.",
+          "target_en": "Well, I'd better hurry.",
+          "reason": "急ぐ — спешит; без отдельной добавленной просьбы пропустить.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 974512,
+            "jp_text_pointer_offset": 654884,
+            "jp_raw_hex": "82bb82ea82b682e181408b7d82ae82a982e7",
+            "us_text_offset": 975088,
+            "pair_basis": "unique_file_and_mes_id"
+          }
+        }
+      ]
+    }
+  ],
+  "review": {
+    "reviewer": "independent_agent_chapter1_review",
+    "date": "2026-11-27",
+    "records_checked": 36,
+    "source_bytes_checked": true,
+    "jp_pointers_checked": true,
+    "source_us_pairs_checked": true,
+    "runtime_verified": false,
+    "changes": [
+      "MES503: more natural urgent favor wording without losing urgency.",
+      "MES146: explicit thanks plus assistance and tentative ability, reusing the correct US wording."
+    ],
+    "open_questions": [
+      "本多/Honda and 週刊報都/Hoto readings remain proposed.",
+      "Exact state transitions, speakers apart from the self-identification, item reward and menu wiring are not established by text order."
+    ],
+    "report": "docs/reviews/reporter-uniform-review.md"
+  }
+}

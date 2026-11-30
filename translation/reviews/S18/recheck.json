@@ -1,0 +1,176 @@
+{
+  "segment": "S18",
+  "reviewer": "/root/reviewer",
+  "status": "all3edited_targets_independently_verified",
+  "checks": [
+    {
+      "key": "ITEM_0259:read",
+      "jp": "富坂商新聞 「きらめき」 １２月号\n\n＜富商十大ニュース募集のお知らせ＞\n毎年恒例の富商十大ニュースを\n今年も皆さんからの投票で決定します。\n\n２０１０年、一番印象に残った\n富商にまつわるニュースは何か？\n\n投票結果は来月号で発表しますので、\n皆さんお楽しみに。\n\n＜今月の富商有名人＞\n今月紹介するのは１－Ａ の綾乃さん。\n\nその容姿と性格で有名な彼女ですが、\n実は、大手建設会社の御令嬢。\n正真正銘のお嬢様です。\n\n趣味は乗馬だそうで、\n５才の頃から続けているとのこと。\n今では自ら調教も行うそうです。\n\n＜不審者に注意！＞\n最近、学校の周囲で不審者が\n目撃されています。\n下校の際には友達同士声をかけあい、\nひとりでは帰らないようにして下さい。",
+      "target_en": "Tomisaka Commercial School Newspaper\n\"Kirameki\" - December Issue\n\n<Vote for Tomisho's Top Ten News Stories>\nOnce again, your votes will decide our annual\ntop ten Tomisho news stories.\n\nWhich story about Tomisho left the greatest\nimpression on you in 2010?\n\nWe'll announce the results in next month's issue.\nLook forward to it!\n\n<This Month's Tomisho Celebrity>\nThis month, we're featuring Ayano from Class 1-A.\n\nShe's famous for her looks and personality,\nbut her family is actually connected\nto a major construction company.\nShe's a true daughter of privilege.\n\nHer hobby is horse riding, which she says\nshe's been doing since she was five.\nShe now even trains horses herself.\n\n<Beware of Suspicious People!>\nRecently, a suspicious person has been seen\naround the school.\nWhen going home, arrange to leave with friends.\nPlease don't go home alone.",
+      "status": "resolved_verified",
+      "reason_ru": "大手建設会社の御令嬢 указывает на дочь/молодую женщину из связанной с компанией привилегированной семьи; конкретный статус owner не выражен. Даже если читать эллипсис как дочь главы компании, глава не обязательно владелец. Предложенные два предложения совместно сохраняют family/company/daughter/privilege из御令嬢+正真正銘のお嬢様 без придуманного владения, имени родителя, наследства или должности. Остальная газета неизменна."
+    },
+    {
+      "key": "M4_02_00.BIN:MES_04_02_00_175_EVE",
+      "jp": "ひょっとして、先生のせいでこの街は…",
+      "target_en": "Could you be to blame for what's happened to this city...?",
+      "status": "resolved_verified",
+      "reason_ru": "This city is like this — тяжёлый повторthis в живом вопросе. To blame передаёт негативное先生のせい, could сохраняетひょっとして/вопрос/оборванность; событие кризиса уже общий контекст, конкретная причина/curse/method не добавляется. Исправляются совместно реплика и вариант, реакция176не меняется."
+    },
+    {
+      "key": "M4_02_00.BIN:record@0x00056230",
+      "jp": "ひょっとして、先生のせいでこの街は…",
+      "target_en": "Could you be to blame for what's happened to this city...?",
+      "status": "resolved_verified",
+      "reason_ru": "This city is like this — тяжёлый повторthis в живом вопросе. To blame передаёт негативное先生のせい, could сохраняетひょっとして/вопрос/оборванность; событие кризиса уже общий контекст, конкретная причина/curse/method не добавляется. Исправляются совместно реплика и вариант, реакция176не меняется."
+    }
+  ],
+  "all376JP_unchanged": true,
+  "only3journaled_targets_changed": true,
+  "whole_newspaper_reread": true,
+  "connected_context": "175question matches option56230;176reaction strange responsibility retains blame withoutnewcurse. Wholepaper: top10/votes2010/nextmonth/class1A/companyfamilyprivilege/ridingfrom5/trainshorses/suspiciousperson/travelwithfriends all rechecked.",
+  "native_buffer_check": {
+    "segment": "S18",
+    "target_source": "translation/segments/S18/items.json",
+    "target_sha256": "bbf7b0e2890ce49a032121fe16d5c27035f47280a4ade8583201f806d8493507",
+    "method": "Original JP MIPS paging code with candidate text injected into isolated runner memory.",
+    "input_stage": "full_unwrapped_author_or_editorial_text",
+    "buffer_capacity": 419,
+    "documents": [
+      {
+        "key": "ITEM_0259:read",
+        "pages": [
+          {
+            "page": 0,
+            "bytes_with_nul": 266,
+            "exceeds_419": false,
+            "logical_lines": 11
+          },
+          {
+            "page": 1,
+            "bytes_with_nul": 266,
+            "exceeds_419": false,
+            "logical_lines": 11
+          },
+          {
+            "page": 2,
+            "bytes_with_nul": 214,
+            "exceeds_419": false,
+            "logical_lines": 8
+          }
+        ],
+        "raw_buffer_blocker": false,
+        "dynamic_expansion_budget_pending": false,
+        "actual_window_width_and_wrapping_pending": true
+      },
+      {
+        "key": "ITEM_0257:read",
+        "pages": [
+          {
+            "page": 0,
+            "bytes_with_nul": 183,
+            "exceeds_419": false,
+            "logical_lines": 11
+          },
+          {
+            "page": 1,
+            "bytes_with_nul": 262,
+            "exceeds_419": false,
+            "logical_lines": 7
+          }
+        ],
+        "raw_buffer_blocker": false,
+        "dynamic_expansion_budget_pending": true,
+        "actual_window_width_and_wrapping_pending": true
+      },
+      {
+        "key": "ITEM_0256:read",
+        "pages": [
+          {
+            "page": 0,
+            "bytes_with_nul": 285,
+            "exceeds_419": false,
+            "logical_lines": 10
+          }
+        ],
+        "raw_buffer_blocker": false,
+        "dynamic_expansion_budget_pending": false,
+        "actual_window_width_and_wrapping_pending": true
+      },
+      {
+        "key": "ITEM_0258:read",
+        "pages": [
+          {
+            "page": 0,
+            "bytes_with_nul": 196,
+            "exceeds_419": false,
+            "logical_lines": 8
+          }
+        ],
+        "raw_buffer_blocker": false,
+        "dynamic_expansion_budget_pending": false,
+        "actual_window_width_and_wrapping_pending": true
+      }
+    ],
+    "layout_checked": false,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "source_check": {
+    "segment": "S18",
+    "mes": 197,
+    "unmarked": 135,
+    "resolved_choice_calls": 19,
+    "unresolved_choice_calls": [],
+    "items": 15,
+    "documents": 4,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 5,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "final_source_sha256": {
+    "translation/segments/S18/author_source_check.json": "cc8f257fa0d7f916c56ba3e598902633537eecd3e1435512478c62901c32bf22",
+    "translation/segments/S18/choice-extension-evidence.json": "9336eb98d25d23a85926d4a99c1542ad7c510bd5ed21ffc91beffa596eed7247",
+    "translation/segments/S18/context.md": "18fa77b3313c03d0f8ce1bdd10f07b6bd0dcaeaa0ae05556af8b3b367fe353d2",
+    "translation/segments/S18/coordinator_edits.json": "e461060a35f77ccd039bf1f6578e784371ab85bec1512b3c6c6b9a63821330a1",
+    "translation/segments/S18/document-buffer-evidence.json": "804b050a1e45c6afb1b205041fd7008644f98363fd8d1b4459c42d0e1a4eb4ce",
+    "translation/segments/S18/documents.py": "db99373dceb76ee0032da69d35a31261d0cca70dcd4f76d37e70ae88e5152fe2",
+    "translation/segments/S18/item-scope-evidence.json": "1b13baf574f5c6638d378b61426bab61d78b2af6495d9e7a6095532e21b4fa31",
+    "translation/segments/S18/item-targets.tsv": "d93a66b725db565597e81b28e6ae7f4fbaed4c82d1915bc570e59fad6e78946c",
+    "translation/segments/S18/items.json": "bbf7b0e2890ce49a032121fe16d5c27035f47280a4ade8583201f806d8493507",
+    "translation/segments/S18/manifest.json": "39a1b7f3ae1941bc3722448eba615048bc60cddcab9fecc08128a16b6a81822e",
+    "translation/segments/S18/mes-targets.tsv": "d0386aa2295d501ae5823373ff71746caee5e2939aef5c2e8775e3a6b65be922",
+    "translation/segments/S18/prepare_draft.py": "c9ea747309f8db07409b6d01db550950cb00588690b9f0e5a3f92d0a6c7bc4c2",
+    "translation/segments/S18/scene-card.md": "18fa77b3313c03d0f8ce1bdd10f07b6bd0dcaeaa0ae05556af8b3b367fe353d2",
+    "translation/segments/S18/scene.json": "673b60127a57319b52fb9902cd163a97e145b27532fcdf8e23ab34073e683fde",
+    "translation/segments/S18/source-hashes.json": "59bde84009348ee37e85d9e03d4228ef81c569e2b91e002d01f14cfa1ecd78db",
+    "translation/segments/S18/timing_status.json": "290d8fb704550e16b2ad025ea1a19df6b6524aa0f814bd69b91a835ea87bfda6",
+    "translation/segments/S18/unmarked-targets.tsv": "7f0a3159cc879d6b1c0dc7907aa30b3d96476acda75d93fe62b6aba3d10b0333",
+    "translation/segments/S18/unmarked.json": "05bf882b2de62b328636b64ea6fd7a73c05f2778e9a6817ce7a0782dc74fb774",
+    "translation/segments/S13/items.json": "ff1a016a7aa71385142abafd8fad1585329c012b6cc3e5af30cf1370da08217c",
+    "translation/segments/S10/items.json": "249c73d11e3fbb2d9d8b026a63b0d3608a0228060eda5d06f4b1967f8dcff892",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M4_02_00.BIN": "1299eb72243e46f2f3825f21eb1ea395b295633c94a6d624032c1a9d227f4c26",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA04.BIN": "6ef9eb19b56762e8c6112c5006718424cbec34645e7bf0544549dda39b9b68d3",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M4_02_00.BIN": "07b015a3cf37abf246ddfebee7c7d940c579d57a53e30ca0c937c9071a3a9cb8",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA04.BIN": "a1b49e2d198fd023de2222b1fe21d4557e038414a617f2a525d37af456527c89"
+  },
+  "canonical_JP_target_sha256": "98fa3248d3290057d5600be7f4bbd3aa61288431019a9124c3e186f056442231",
+  "context_questions_retained": true,
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

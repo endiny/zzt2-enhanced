@@ -1,0 +1,47 @@
+{
+  "segment": "S22",
+  "reviewer": "independent C",
+  "status": "full_review_completed_no_required_target_edits_context_exceptions_open",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "S22-C01",
+      "category": "context_source",
+      "status": "context_pending",
+      "key": "M5_07_00.BIN:MES_05_07_00_039_EVE",
+      "jp": "…邪魔だな… おい！ 捨てて来い",
+      "target_en": "...It's in the way... Hey! Throw it out.",
+      "reason_ru": "JP опускает референт. Script/visual proof у автора и рецензента нет; it остаётся черновым связным чтением, а не подтверждением предмета или человека. Не придумывать тело, смерть или личность. Координатор подтвердил отсутствие script/visual proof."
+    },
+    {
+      "id": "S22-C02",
+      "category": "context_source",
+      "status": "context_pending",
+      "key": "M5_06_00.BIN:record@0x00028C80",
+      "jp": "（あのトンネルの向こうが変電所だ！ 急いで潜り抜けるしか道はなさそうだな）",
+      "reason_ru": "Dive through допустимо по 潜り抜ける в водном контексте, но физический маршрут и подводность отдельно не доказаны. Не объявлять навигацию проверенной."
+    }
+  ],
+  "editorial_decisions": [
+    {
+      "key": "M5_07_00.BIN:MES_05_07_00_074_EVE",
+      "jp": "渡すくらいなら、僕の手で…！",
+      "target_en": "Rather than hand it over, I'll destroy it myself...!",
+      "decision_ru": "Destroy — контекстное восстановление эллипсиса в связке073/074 и ветвях электрического уничтожения, не самостоятельный глагол JP. Окончание с многоточием сохранено, новый мотив не добавлен."
+    },
+    {
+      "keys": [
+        "M5_07_00.BIN:MES_05_07_00_147_EVE",
+        "M5_07_00.BIN:MES_05_07_00_148_EVE"
+      ],
+      "decision_ru": "Перестановка двух частей вопроса допустима для связного EN.149/059/150/151 сохраняют общий вопрос через утверждение и последующий вопрос EN.152–157 сохраняют перечисление и общую無念; триAnswer me и финальная просьба сохранены. Синхронизация отдельных слотов с JP-озвучкой не проверена, новые показы не разрешены."
+    }
+  ],
+  "runtime_questions": [
+    "Original timing/voice intervals unknown.",
+    "Actual window width/wrapping/dynamic names budget unknown.",
+    "Base checker unresolved stack call tracked separately; code/pointers checked, callee/stack execution not independently rerun.",
+    "Item164 absent-model textual candidate, exact numeric grant/use unproven.",
+    "No integration/build/playtest performed."
+  ]
+}

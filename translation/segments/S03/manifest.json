@@ -1,0 +1,63 @@
+{
+  "segment": "S03",
+  "scene_sources": [
+    "translation/segments/S03/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S03/unmarked.json"
+  ],
+  "item_source": "translation/segments/S03/items.json",
+  "status": "draft_author_complete_independent_review_pending",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "source_sha256": {
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_05_00.BIN": "d62d9c91f2123d3ad2faabf7b3f9442ac36f3ba8bd86dcfad69b46db366e9c68",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_05_00.BIN": "c9e126c6771ee86363509ddd5b9e3de9ebd1c091f6e6da25f31d968833f2ffb1",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "required_item_keys": [
+    "ITEM_0537",
+    "ITEM_0520",
+    "ITEM_0529",
+    "ITEM_0209",
+    "ITEM_0121",
+    "ITEM_0410"
+  ],
+  "required_document_keys": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0004",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0131",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    }
+  ],
+  "counts": {
+    "mes": 76,
+    "unmarked": 63,
+    "item_candidates": 6,
+    "item_fields": 12,
+    "documents": 0
+  },
+  "open_checks": [
+    "Полная независимая JP-рецензия и отдельная редактура EN.",
+    "Выдачи/использование шести item ID.",
+    "Один direct choice call 0x6E74 имеет stack arguments, не разрешён текущим аудитором.",
+    "Реальные профили окон/буферы/динамическая ширина.",
+    "Открытый общий риск PIL state/save; константной подмены нет."
+  ]
+}

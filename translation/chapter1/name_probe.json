@@ -1,0 +1,19 @@
+{
+  "player_name_patch": "defaults_only_v1",
+  "scope": "Temporary user-requested defaults-only probe; custom name editing deferred, existing custom names ignored without changing save layout.",
+  "entries": [
+    {
+      "file": "TITLE.BIN",
+      "id": "TITLE_PLAYER_SHINOHARA_PROFILE",
+      "offset": 57552,
+      "pointer_offsets": [52804],
+      "expected_jp": "アルバイトウエイター　大学４年生",
+      "target_en": "College senior, part-time waiter",
+      "kind": "player_profile",
+      "source_us": "College senior (waiter)",
+      "review_note": "Reuse US College senior for 大学４年生, retain JP part-time qualification absent in US. Compact one-line label, 32 ASCII characters; no meaning omitted. Native TITLE profile 0x751910: all glyphs at Y=0, FONTALL ink right edge <=255 of 256; cursor wraps only after final glyph. Screenshot confirms intended PLAYER row, final game fit pending.",
+      "max_line_length": 32,
+      "max_lines": 1
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "segment": "G03-A",
+  "status": "full_manual_review_no_required_target_findings",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "G03-A-C01",
+      "status": "layout_consumer_timing_pending",
+      "reason_ru": "Фактические окна/буферы/пагинация/timing и потребители не подтверждены; source check не доказывает runtime."
+    },
+    {
+      "id": "G03-A-C02",
+      "status": "cross_package_editorial_followup_no_semantic_blocker",
+      "keys": [
+        "SLPS_256.06:record@0x00319E90",
+        "SLPS_256.06:record@0x0031A030"
+      ],
+      "reason_ru": "Search/Examine и Descend/Drop Down совпадают по смыслу, но будущая общая терминологическая редактура должна сверить labels с T01. T01 — авторская работа этого reviewer, его независимая приёмка отдельно C; draft T01 не объявляется authority для обязательной правки G03-A."
+    }
+  ]
+}

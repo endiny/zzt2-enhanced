@@ -1,0 +1,37 @@
+{
+  "segment": "G05-H",
+  "reviewer": "independent C",
+  "status": "6fields_accepted_semantic_editorial_scope_only",
+  "reviewed_keys": [
+    "CHAR_017.display",
+    "CHAR_017.surname",
+    "CHAR_017.given",
+    "CHAR_018.display",
+    "CHAR_018.surname",
+    "CHAR_018.given"
+  ],
+  "pending_target_findings": 0,
+  "canonical_sha256": {
+    "translation/segments/G05-H/names.json": "ee843a038b3c2fe623a45c3898730ccaace83687fe738da98dcb57bd3ce54533",
+    "translation/segments/G05-H/manifest.json": "617010ed52e025877d8bb70222c309fec8221cc631ad24ae69330698e288fc48"
+  },
+  "source_check": {
+    "segment": "G05-H",
+    "character_records": 2,
+    "fields": 6,
+    "original_hashes_bytes_pointers_and_US_checked": true,
+    "duplicate_pointer_fields": 0,
+    "local_shared_offset_target_splits": [],
+    "meaning_review": "manual_separate",
+    "layout_status": "pending_actual_Give_and_other_consumers",
+    "runtime_verified": false,
+    "build_checked": false,
+    "iso_written": false
+  },
+  "coverage": "coverage.json",
+  "findings": "findings.json",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "continuation": "Root acceptance ledger at exact SHA; future edits need JP recheck."
+}

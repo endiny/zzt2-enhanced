@@ -1,0 +1,147 @@
+{
+  "status": "3inactive_alias_conflicts_resolved",
+  "reviewer": "independent C",
+  "decisions": [
+    {
+      "file": "SLPS_256.06",
+      "pointer_offset": 2998404,
+      "original_offset": 3597920,
+      "JP": "羽代川が決壊　市の西部では大規模な\n浸水により、行方不明者が多数出た模様",
+      "source_US": {
+        "text": "The Hudson River has flooded and a large portion of the city's\nwest side is submerged. The death toll is quickly rising.",
+        "offset": 3603904,
+        "pointer_offsets": [
+          3000324
+        ],
+        "NUL_SHA256": "f2da167674988bca255af67a43cc2f5a55755778d05aba8a601577380cb37d80",
+        "role": "auxiliary_source; JP primary"
+      },
+      "canonical_unit": "segments/G02-A/messages::SLPS_256.06:record@0x002DC080",
+      "canonical_EN": "The Haneshiro River has burst its banks. Many people are reportedly missing\ndue to widespread flooding in the western part of the city.",
+      "canonical_target_SHA256": "4afa155c6f7f529d32cb4eb2665ea1ddd8bafb2a8873bfdff3e2bf29bda73d7f",
+      "all_aliases_same_source": true,
+      "variants": [
+        {
+          "unit": "scenes/news_bulletins::SLPS_256.06@0x0036E660",
+          "JP": "羽代川が決壊　市の西部では大規模な\n浸水により、行方不明者が多数出た模様",
+          "EN": "The 羽代川 has breached its banks. Extensive flooding in the western part of the city has reportedly left many people missing.",
+          "selected": false,
+          "target_SHA256": "e8a155a4435f0e75181914328b74be86b64afb6f528e639e2420657ad6dfcf4f"
+        },
+        {
+          "unit": "segments/G02-A/messages::SLPS_256.06:record@0x002DC080",
+          "JP": "羽代川が決壊　市の西部では大規模な\n浸水により、行方不明者が多数出た模様",
+          "EN": "The Haneshiro River has burst its banks. Many people are reportedly missing\ndue to widespread flooding in the western part of the city.",
+          "selected": true,
+          "target_SHA256": "4afa155c6f7f529d32cb4eb2665ea1ddd8bafb2a8873bfdff3e2bf29bda73d7f"
+        }
+      ],
+      "decision_reason_ru": "G02-A сохраняет 決壊, западную часть, крупное затопление, многочисленных пропавших и 模様. Haneshiro River согласован с проектным словарём; старый news-unit сохраняет JP-написание внутри EN. US ошибочно говорит о растущих погибших вместо пропавших; выбранная цель этого не переносит.",
+      "status": "independently_selected_for_single_pointer_in_playtest_recipe",
+      "PO_edit_required": false,
+      "runtime_verified": false
+    },
+    {
+      "file": "SLPS_256.06",
+      "pointer_offset": 2998436,
+      "original_offset": 3598000,
+      "JP": "市の西部に緊急避難命令が発令されました\nレスキュー隊による救助活動も始まっています",
+      "source_US": {
+        "text": "A mandatory evacuation order has been issued for the city's west side.\nSearch and rescue crews have been dispatched, with efforts ongoing.",
+        "offset": 3604032,
+        "pointer_offsets": [
+          3000356
+        ],
+        "NUL_SHA256": "f98e3e6bc533194d9715e1fc7045425327c328b68b1107c6504190f09346c1dc",
+        "role": "auxiliary_source; JP primary"
+      },
+      "canonical_unit": "segments/G02-A/messages::SLPS_256.06:record@0x002DC0A0",
+      "canonical_EN": "An emergency evacuation order has been issued for the western part of the city.\nRescue teams have also begun rescue operations.",
+      "canonical_target_SHA256": "92c9f3aa5c0f38e8cf8962f36d0e7b691b86fbe056050a5f4b5feed80dc9c434",
+      "all_aliases_same_source": true,
+      "variants": [
+        {
+          "unit": "scenes/news_bulletins::SLPS_256.06@0x0036E6B0",
+          "JP": "市の西部に緊急避難命令が発令されました\nレスキュー隊による救助活動も始まっています",
+          "EN": "An emergency evacuation order has been issued for the western part of the city.\nRescue teams have also begun operations.",
+          "selected": false,
+          "target_SHA256": "b36642867da7143f57a48ea50ff8537005e775351ef28b7911cdf7e7a51bfbe4"
+        },
+        {
+          "unit": "segments/G02-A/messages::SLPS_256.06:record@0x002DC0A0",
+          "JP": "市の西部に緊急避難命令が発令されました\nレスキュー隊による救助活動も始まっています",
+          "EN": "An emergency evacuation order has been issued for the western part of the city.\nRescue teams have also begun rescue operations.",
+          "selected": true,
+          "target_SHA256": "92c9f3aa5c0f38e8cf8962f36d0e7b691b86fbe056050a5f4b5feed80dc9c434"
+        }
+      ],
+      "decision_reason_ru": "Оба варианта по смыслу допустимы. Каноническим выбран полный позднее независимо reviewed G02-A authority, явно сохраняющий 救助活動 rescue operations. Не добавляет US search и не требует переписывания хорошей старой версии в PO.",
+      "status": "independently_selected_for_single_pointer_in_playtest_recipe",
+      "PO_edit_required": false,
+      "runtime_verified": false
+    },
+    {
+      "file": "SLPS_256.06",
+      "pointer_offset": 3425684,
+      "original_offset": 3686656,
+      "JP": "やめておく",
+      "source_US": {
+        "text": "No",
+        "offset": 3690624,
+        "pointer_offsets": [
+          3427028
+        ],
+        "NUL_SHA256": "511a5d61e579e32d7a0329f681e54c26440084a69a7ce1c3c3f837a96e06aa29",
+        "pair_evidence": "translation/reviews/G03-W/bounded_scope.json, complete JP/US cooking group read and source-bound earlier"
+      },
+      "canonical_unit": "segments/S04/global_dependencies::SLPS_256.06:record@0x00344590",
+      "canonical_EN": "Leave it.",
+      "canonical_target_SHA256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570",
+      "all_aliases_same_source": true,
+      "variants": [
+        {
+          "unit": "segments/S02/common-dependencies::SLPS_256.06:record@0x00344590",
+          "JP": "やめておく",
+          "EN": "Cancel.",
+          "selected": false,
+          "target_SHA256": "19b2968909917c72c3adefd17c9ace1e38c910be1e2feb408ec6fc16e687be86"
+        },
+        {
+          "unit": "segments/S02/items::SLPS_256.06:record@0x00344590",
+          "JP": "やめておく",
+          "EN": "Leave it.",
+          "selected": false,
+          "target_SHA256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570"
+        },
+        {
+          "unit": "segments/S04/global_dependencies::SLPS_256.06:record@0x00344590",
+          "JP": "やめておく",
+          "EN": "Leave it.",
+          "selected": true,
+          "target_SHA256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570"
+        }
+      ],
+      "decision_reason_ru": "やめておく — оставить/не делать сейчас. В связанном cooking-menu Add/Leave it/Cook не утверждается отмена всего приготовления. S04 current authority согласован с S02items и ранее принятой G03-W dependency; S02common Cancel является исторической копией. US No подтверждает отрицательную опцию, но не отмену всей готовки.",
+      "status": "independently_selected_for_single_pointer_in_playtest_recipe",
+      "PO_edit_required": false,
+      "runtime_verified": false
+    }
+  ],
+  "active_conflicts_policy": "33active conflict pointers remain existing EN per root instruction; not reapproved or rewritten by this3decision review.",
+  "scope_SHA256": "65f810a43223ba7d3780355d8944500889b98fe2e0e607e22cead0ba0cd7bc25",
+  "source_US_ELF_SHA256": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+  "JPsourceSHA256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "context_references": [
+    "translation/reviews/G02-A/final_receipt.json",
+    "translation/reviews/G03-W/bounded_scope.json",
+    "translation/reviews/G03-W/final_receipt.json",
+    "translation/reviews/S04/",
+    "translation/glossary/places.csv"
+  ],
+  "code_changed": false,
+  "PO_changed": false,
+  "legacy_targets_changed": false,
+  "ISO_written": false,
+  "layout_runtime_approved": false,
+  "next": "Root selects canonical_unit per pointer in candidate recipe and records alias receipts; do not synchronize historic PO alternatives silently."
+}

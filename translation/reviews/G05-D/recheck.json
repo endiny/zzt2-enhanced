@@ -1,0 +1,87 @@
+{
+  "segment": "G05-D",
+  "reviewer": "independent C",
+  "date": "2026-11-29",
+  "status": "two_changed_fields_rechecked_other49_and_all51bindings_unchanged",
+  "changes": [
+    {
+      "key": "CHAR_074.surname",
+      "jp": "藤宮家車番",
+      "source_en": "Driver",
+      "before": "Fujimiya Family Driver",
+      "after": "Fujimiya Family Car Attendant"
+    },
+    {
+      "key": "CHAR_074.given",
+      "jp": "藤宮家車番",
+      "source_en": "Driver",
+      "before": "Fujimiya Family Driver",
+      "after": "Fujimiya Family Car Attendant"
+    }
+  ],
+  "connected_context": [
+    {
+      "key": "CHAR_073.display",
+      "jp": "男性",
+      "source_en": "Man",
+      "target_en": "Man"
+    },
+    {
+      "key": "CHAR_073.surname",
+      "jp": "藤宮家執事",
+      "source_en": "Butler",
+      "target_en": "Fujimiya Family Butler"
+    },
+    {
+      "key": "CHAR_073.given",
+      "jp": "藤宮家執事",
+      "source_en": "Butler",
+      "target_en": "Fujimiya Family Butler"
+    },
+    {
+      "key": "CHAR_074.display",
+      "jp": "男性",
+      "source_en": "Man",
+      "target_en": "Man"
+    },
+    {
+      "key": "CHAR_074.surname",
+      "jp": "藤宮家車番",
+      "source_en": "Driver",
+      "target_en": "Fujimiya Family Car Attendant"
+    },
+    {
+      "key": "CHAR_074.given",
+      "jp": "藤宮家車番",
+      "source_en": "Driver",
+      "target_en": "Fujimiya Family Car Attendant"
+    }
+  ],
+  "manual_verdict": "Broad car-attendant role and family attribution reread JP/US/EN. New wording avoids unverified specific driver/chauffeur/valet claim. Generic Man remains generic; adjacent Butler distinct. Exact game duty still not independently identified.",
+  "all51_JP_US_complete_bindings_unchanged": true,
+  "other49_targets_unchanged": true,
+  "manifest_SHA_unchanged": true,
+  "source_check": {
+    "segment": "G05-D",
+    "character_records": 17,
+    "fields": 51,
+    "original_hashes_bytes_pointers_and_US_checked": true,
+    "duplicate_pointer_fields": 0,
+    "local_shared_offset_target_splits": [
+      3610600
+    ],
+    "meaning_review": "manual_separate",
+    "layout_status": "pending_actual_Give_and_other_consumers",
+    "runtime_verified": false,
+    "build_checked": false,
+    "iso_written": false
+  },
+  "canonical_sha256": {
+    "translation/segments/G05-D/names.json": "02e021625491dd8de6cecf2f04b6f699a5401c1e30344717b25f2af86f9278dd",
+    "translation/segments/G05-D/manifest.json": "e398b99086496f24e7bb48ccaa7510ae20f157363ec03fd4fd94665f09c906e9"
+  },
+  "journal_sha256": "eb811524a6f09ca3c799d242a87c3f7b2a9e4dd1520a8106602199d5212c88a1",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

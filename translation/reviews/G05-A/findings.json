@@ -1,0 +1,34 @@
+{
+  "segment": "G05-A",
+  "reviewer": "independent C",
+  "status": "full39field_review_completed_no_required_target_findings",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "G05-A-C01",
+      "status": "runtime_field_selection_pending",
+      "reason_ru": "Названия display/surname/given — поля таблицы, не доказательство выбора конкретного поля consumer Give. Все39проверены по отдельности, однако13IDs не объявляются одновременно доступными получателями. Статическая таблица не подтверждает выдачу/наличиеNPCвсцене."
+    },
+    {
+      "id": "G05-A-C02",
+      "status": "actual_profiles_and_alias_handling_pending",
+      "reason_ru": "Ширина и строковые буферы consumer Give и других мест не измерены. Длинные отличительные признаки не сокращены.0localshared-offsettarget-splits подтверждает только локальную совместимость; глобальное использование alias и реальное размещение требуют проверки при интеграции."
+    },
+    {
+      "id": "G05-A-C03",
+      "status": "glossary_editorial_followup_only",
+      "reason_ru": "Guest соответствует контексту банкета и уже употреблён в начальных EN-источниках. В прочитанном chapter1_terms.json отдельной Guest/Customer статьи пока нет; root может добавить это решение в общий словарь. Это не смысловой blocker и не новая правка проверенных targets."
+    }
+  ],
+  "editorial_decisions": [
+    "Guest describes banquet attendees, not Customer as a shop/client label.",
+    "Generic display roles stay generic; distinct surname/given descriptions are not promoted into display.",
+    "Family group labels do not invent parents/spouses; child gender left neutral.",
+    "Drunk, apprentice, newcomer, lost-item, venue-gaze and demeanor distinctions retained.",
+    "Correct US Man/Woman/Kid/Cook/Officer preserved where matching JP; no invented proper names."
+  ],
+  "runtime_questions": [
+    "manual_candidate is not confirmed runtime timing.",
+    "No active bank/ISO/build or original/RU edits."
+  ]
+}

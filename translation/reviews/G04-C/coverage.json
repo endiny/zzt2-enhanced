@@ -1,0 +1,729 @@
+{
+  "segment": "G04-C",
+  "reviewer": "/root/author_u independent of author_t01",
+  "method": "All40JP item names/descriptions read together first, then complete US/EN pair comparison and document-title context. All80fields manually covered; sourcechecker separate.",
+  "coverage": [
+    {
+      "key": "ITEM_0211.name",
+      "jp": "柘植の携帯",
+      "source_en": "Schiller's Phone",
+      "target_en": "Tsuge's Phone",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0211.description",
+      "jp": "柘植の携帯",
+      "source_en": "Schiller's cell phone. ",
+      "target_en": "Tsuge's cell phone.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0212.name",
+      "jp": "壊れたオルゴール",
+      "source_en": "Broken Music Box",
+      "target_en": "Broken Music Box",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0212.description",
+      "jp": "壊れたオルゴール",
+      "source_en": "A broken music box.",
+      "target_en": "A broken music box.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0125.name",
+      "jp": "本多のIDカード",
+      "source_en": "Briggs' ID Card",
+      "target_en": "Honda's ID Card",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0125.description",
+      "jp": "本多のIDカード",
+      "source_en": "An ID card belonging to Briggs.",
+      "target_en": "An ID card belonging to Honda.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0230.name",
+      "jp": "D V D",
+      "source_en": "DVD",
+      "target_en": "DVD",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0230.description",
+      "jp": "D V D",
+      "source_en": "A DVD.",
+      "target_en": "A DVD.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0234.name",
+      "jp": "[PIL,2]の社員証",
+      "source_en": "[PIL,2]'s Card",
+      "target_en": "[PIL,2]'s Employee ID",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0234.description",
+      "jp": "[PIL,2]聡の社員証",
+      "source_en": "David [PIL,2]'s ID card.",
+      "target_en": "[PIL,2] Satoshi's employee ID.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0016.name",
+      "jp": "置かれたゴミ袋（白）HALF",
+      "source_en": "Half Full Bag",
+      "target_en": "Placed White Trash Bag (Half Full)",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0016.description",
+      "jp": "",
+      "source_en": "",
+      "target_en": "",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0017.name",
+      "jp": "置かれたゴミ袋（白）FULL",
+      "source_en": "Full Garbage Bag",
+      "target_en": "Placed White Trash Bag (Full)",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0017.description",
+      "jp": "",
+      "source_en": "",
+      "target_en": "",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0045.name",
+      "jp": "ミネラルウォーター",
+      "source_en": "Mineral water ",
+      "target_en": "Mineral Water",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0045.description",
+      "jp": "ミネラルウォーター",
+      "source_en": "Water that contains minerals.",
+      "target_en": "Mineral water.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0135.name",
+      "jp": "黒い傘",
+      "source_en": "Black Umbrella ",
+      "target_en": "Black Umbrella",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0135.description",
+      "jp": "一般によく使われる雨を防ぐ道具",
+      "source_en": "A standard black umbrella.",
+      "target_en": "A commonly used tool for keeping the rain off.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0246.name",
+      "jp": "宝石女の雨傘",
+      "source_en": "Phillis' Umbrella",
+      "target_en": "Bejeweled Woman's Umbrella",
+      "verdict": "minor_NPC_label_context_question",
+      "finding": "G04-C-R01",
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0246.description",
+      "jp": "宝石女専用",
+      "source_en": "An umbrella belonging to Phllis.",
+      "target_en": "For the bejeweled woman's exclusive use.",
+      "verdict": "minor_NPC_label_context_question",
+      "finding": "G04-C-R01",
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0800.name",
+      "jp": "ライターオイルＡ",
+      "source_en": "Lighter Fluid A",
+      "target_en": "Lighter Fluid A",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0800.description",
+      "jp": "ライター用の補充オイルＡ",
+      "source_en": "Type A lighter fluid.",
+      "target_en": "Type A refill fluid for a lighter.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0801.name",
+      "jp": "ライターオイルＢ",
+      "source_en": "Lighter Fluid B",
+      "target_en": "Lighter Fluid B",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0801.description",
+      "jp": "ライター用の補充オイルＢ",
+      "source_en": "Type B lighter fluid.",
+      "target_en": "Type B refill fluid for a lighter.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0019.name",
+      "jp": "燃料",
+      "source_en": "Fuel ",
+      "target_en": "Fuel",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0019.description",
+      "jp": "燃料",
+      "source_en": "A source of fuel. ",
+      "target_en": "A source of fuel.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0113.name",
+      "jp": "不燃物",
+      "source_en": "Nonflammables",
+      "target_en": "Nonflammables",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0113.description",
+      "jp": "不燃物",
+      "source_en": "Nonflammable material.",
+      "target_en": "Nonflammable material.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0114.name",
+      "jp": "可燃ゴミ",
+      "source_en": "Flammables",
+      "target_en": "Flammable Garbage",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0114.description",
+      "jp": "ライターを所持していれば着火して\n服を乾かしＴＰを半分回復させるゴミ",
+      "source_en": "Burnable garbage for warming body and\ndrying clothes. Restores BT by 50%.",
+      "target_en": "Garbage that you can light if you have a lighter, drying your clothes and restoring half your BT.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0115.name",
+      "jp": "可燃ゴミ（大）",
+      "source_en": "Large Flammables",
+      "target_en": "Large Flammable Garbage",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0115.description",
+      "jp": "ライターを所持していれば着火して\nあたたまることができる大型ゴミ",
+      "source_en": "Large waste that can be burned with\na lighter to keep yourself warm.",
+      "target_en": "Large garbage that you can light if you have a lighter, allowing you to warm up.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0079.name",
+      "jp": "チラシ",
+      "source_en": "Brochure ",
+      "target_en": "Flyer",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0079.description",
+      "jp": "ＰＡＰＣＯのチラシ",
+      "source_en": "A brochure for ICON Shopping Mall.",
+      "target_en": "A PAPCO flyer.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0093.name",
+      "jp": "ジオくんの心得２",
+      "source_en": "Geo Policy 2",
+      "target_en": "Geo's Guidelines 2",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0093.description",
+      "jp": "ジオくんの心得２",
+      "source_en": "Second Geo guidelines. ",
+      "target_en": "Geo's guidelines 2.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0094.name",
+      "jp": "ジオくんの心得３",
+      "source_en": "Geo Policy 3",
+      "target_en": "Geo's Guidelines 3",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0094.description",
+      "jp": "ジオくんの心得３",
+      "source_en": "Third Geo guidelines.",
+      "target_en": "Geo's guidelines 3.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0096.name",
+      "jp": "災害の達人認定書",
+      "source_en": "Diploma",
+      "target_en": "Disaster Master Certificate",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0096.description",
+      "jp": "災害の達人の称号獲得の認定書",
+      "source_en": "Certificate for completing all training\ncourses at the Del Ray Relief Center.",
+      "target_en": "A certificate recognizing the title of \"Disaster Master.\"",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0110.name",
+      "jp": "週刊マガジーン",
+      "source_en": "Grove Magazine ",
+      "target_en": "Weekly Magazeen",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0110.description",
+      "jp": "週刊誌です",
+      "source_en": "A weekly magazine. ",
+      "target_en": "A weekly magazine.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0116.name",
+      "jp": "藤宮のスナップ",
+      "source_en": "Stephanie Photo",
+      "target_en": "Fujimiya's Snapshot",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0116.description",
+      "jp": "藤宮春香のスナップ写真",
+      "source_en": "A photograph of Stephanie McMurrough.",
+      "target_en": "A snapshot of Haruka Fujimiya.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0129.name",
+      "jp": "２１ドラッグ広告",
+      "source_en": "Drug Store Ad",
+      "target_en": "21 Drug Advertisement",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0129.description",
+      "jp": "目指せ業界１位！\nあなたの薬箱　２１ドラッグ！",
+      "source_en": "“The best service in town!\nYour neighborhood drug store.\"",
+      "target_en": "Aiming for number one in the industry!\nYour medicine cabinet: 21 Drug!",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0133.name",
+      "jp": "根岸の書類",
+      "source_en": "Jaden's File",
+      "target_en": "Negishi's Documents",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0133.description",
+      "jp": "根岸の書類",
+      "source_en": "A document by Jaden Bradford. ",
+      "target_en": "Documents belonging to Negishi.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0169.name",
+      "jp": "紙メモ",
+      "source_en": "Note",
+      "target_en": "Note",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0169.description",
+      "jp": "紙メモ",
+      "source_en": "A note. ",
+      "target_en": "A note.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0170.name",
+      "jp": "資料",
+      "source_en": "Document",
+      "target_en": "Document",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0170.description",
+      "jp": "資料",
+      "source_en": "A reference document.",
+      "target_en": "A reference document.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0171.name",
+      "jp": "コードチャート",
+      "source_en": "Code Chart ",
+      "target_en": "Code Chart",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0171.description",
+      "jp": "コードチャート",
+      "source_en": "A code chart.",
+      "target_en": "A code chart.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0172.name",
+      "jp": "機密資料",
+      "source_en": "Secret Document",
+      "target_en": "Confidential Documents",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0172.description",
+      "jp": "機密資料",
+      "source_en": "A very confidential document. ",
+      "target_en": "Confidential documents.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0173.name",
+      "jp": "藤宮からの手紙",
+      "source_en": "Stephanie Letter",
+      "target_en": "Letter from Fujimiya",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0173.description",
+      "jp": "藤宮からの手紙",
+      "source_en": "A letter from Stephanie McMurrough.",
+      "target_en": "A letter from Fujimiya.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0204.name",
+      "jp": "GEO-ガイド",
+      "source_en": "Geo Guide",
+      "target_en": "GEO Guide",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0204.description",
+      "jp": "ジオセクションガイド",
+      "source_en": "A guide for Downtown Geo.",
+      "target_en": "A guide to the Geo Section.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0233.name",
+      "jp": "新富製薬の施設図",
+      "source_en": "NorCal Map",
+      "target_en": "Shintomi Pharmaceuticals Facility Plan",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0233.description",
+      "jp": "施設の構造について案内が記されている",
+      "source_en": "A map of NorCal Pharmaceutical.",
+      "target_en": "A guide showing the layout of the facility.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0238.name",
+      "jp": "聡のメール控え",
+      "source_en": "David's E-mail",
+      "target_en": "Satoshi's Email Copy",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0238.description",
+      "jp": "[PIL,2]聡のパソコンに残っていた\nメール文章の控え",
+      "source_en": "A copy of an e-mail left on\nDavid [PIL,2]'s PC.",
+      "target_en": "A copy of the email text left on\n[PIL,2] Satoshi's computer.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0239.name",
+      "jp": "[PIL,5]のメール控え",
+      "source_en": "[PIL,5]'s E-mail",
+      "target_en": "[PIL,5]'s Email Copy",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0239.description",
+      "jp": "[PIL,5][PIF,5]のパソコンに残っていた\nメール文章の控え",
+      "source_en": "A copy of an e-mail left on\n[PIF,5] [PIL,5]'s PC.",
+      "target_en": "A copy of the email text left on\n[PIL,5] [PIF,5]'s computer.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0153.name",
+      "jp": "ドラム缶の焚き火",
+      "source_en": "Bonfire ",
+      "target_en": "Drum Bonfire",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0153.description",
+      "jp": "ドラム缶の焚き火",
+      "source_en": "A bonfire in an empty oil drum.",
+      "target_en": "A bonfire in a drum.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0998.name",
+      "jp": "あたたまりポイント",
+      "source_en": "Survival Point",
+      "target_en": "Warming Point",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0998.description",
+      "jp": "あたたまりポイントのNULL版",
+      "source_en": "A non-useable survival point.",
+      "target_en": "The NULL version of a Warming Point.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0120.name",
+      "jp": "ソフトトップ",
+      "source_en": "Soft-top",
+      "target_en": "Soft-top",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0120.description",
+      "jp": "窓の代わりに装着し\n車内を雨から守るパーツ",
+      "source_en": "A part used on top of the\nvehicle's window section.",
+      "target_en": "A part fitted in place of a window\nto protect the vehicle's interior from rain.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0400.name",
+      "jp": "最初のコンパス",
+      "source_en": "Standard Compass",
+      "target_en": "Starting Compass",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0400.description",
+      "jp": "最初から持っているコンパス",
+      "source_en": "An ordinary compass already owned by \nthe character.",
+      "target_en": "A compass you have from the start.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0401.name",
+      "jp": "市民災害センターコンパス",
+      "source_en": "Relief Center Compass",
+      "target_en": "Civic Disaster Center Compass",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0401.description",
+      "jp": "富坂市民災害センターの\n訓練を修了するともらえるコンパス",
+      "source_en": "A compass rewarded from completing the\ntraining at the Del Ray Relief Center.",
+      "target_en": "A compass received for completing training at the Tomisaka Civic Disaster Center.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0437.name",
+      "jp": "およよコンパス",
+      "source_en": "Kiddo Compass",
+      "target_en": "Oyoyo Compass",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0437.description",
+      "jp": "「ぐっすん」の相棒「およよ」のコンパス\nまれに「ぐっすん」と間違えられるらしい",
+      "source_en": "A compass designed to resemble the\nfamous cartoon character, Kiddo.",
+      "target_en": "A compass of \"Oyoyo,\" the partner of \"Gussun.\" On rare occasions, Oyoyo is apparently mistaken for Gussun.",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0999.name",
+      "jp": "？？？",
+      "source_en": "???",
+      "target_en": "???",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    },
+    {
+      "key": "ITEM_0999.description",
+      "jp": "",
+      "source_en": "",
+      "target_en": "",
+      "verdict": "accepted_JP_US_EN_scope",
+      "finding": null,
+      "manually_read": true
+    }
+  ],
+  "total_fields": 80,
+  "runtime_verified": false
+}

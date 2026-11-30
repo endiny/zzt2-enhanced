@@ -1,0 +1,57 @@
+{
+  "segment": "G03-A",
+  "reviewer": "/root/author_t01 independent of root G03 author",
+  "status": "three_headings_JP_US_connected_context_rechecked_accepted",
+  "changes": [
+    {
+      "key": "SLPS_256.06:record@0x00319E90",
+      "jp": "調べる・話す",
+      "source_en": "Search and Talk",
+      "before": "Search and Talk",
+      "after": "Examine and Talk"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319FB0",
+      "jp": "ぶら下がる・よじ登る",
+      "source_en": "Hang and Climb",
+      "before": "Hang and Climb",
+      "after": "Hang and Climb Up"
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031A030",
+      "jp": "ぶら下がる・降りる",
+      "source_en": "Hang and Descend",
+      "before": "Hang and Descend",
+      "after": "Hang and Drop Down"
+    }
+  ],
+  "manual_verdict_ru": "調べる/話す соответствует Examine and Talk. ぶら下がる/よじ登る сохраняет hanging и подъём вверх в Climb Up. ぶら下がる/降りる в связанном наборе hanging/release инструкций соответствует Hang and Drop Down. Generic labels/commands/neighbors не изменены. Это независимая рецензия root G03, не самостоятельное одобрение авторского T01 этого reviewer; root получил отдельные C/nativeU проверки T01.",
+  "other_52_targets_unchanged": true,
+  "all_55_JP_US_non_editorial_metadata_unchanged": true,
+  "only_allowed_metadata_edits": [
+    "us_decision",
+    "reason"
+  ],
+  "manifest_unchanged": true,
+  "canonical_sha256": {
+    "translation/segments/G03-A/messages.json": "85b2e24e3928154f0477a1a6f6d27ae77a2256546ca8160c9cdecbb2b17e0e5c",
+    "translation/segments/G03-A/manifest.json": "50f7ea11f0da4f84c3d7ab77bb0019acde73e29a1d288d51f60bd59cfae7fc41"
+  },
+  "source_check": {
+    "segment": "G03-A",
+    "local_entries": 55,
+    "external_authorities": 0,
+    "pointer_fields": 55,
+    "source_bindings_checked": true,
+    "encoding_blockers": [],
+    "original_records_preserved_without_new_target": [],
+    "meaning_review": "manual_separate",
+    "actual_window_layout": "pending",
+    "dynamic_expansion_buffers": "pending",
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "layout_checked": false,
+  "runtime_verified": false
+}

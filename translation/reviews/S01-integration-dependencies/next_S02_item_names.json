@@ -1,0 +1,544 @@
+{
+  "scope": "Read-only next candidates; same generic item-definition+8 list consumer; exact PO targets unchanged",
+  "active_recipe_entries_at_audit": 2079,
+  "formula": "step=max(7,(metric*15+23)//24); fullquad=max(prefix_steps+15); metric=12+nibble; fullquad height18",
+  "evidence": "item_name_list_profile_evidence.json",
+  "candidates": [
+    {
+      "unit": "segments/S02/items::ITEM_0041.name",
+      "target_en": "Energy Drink",
+      "jp": "栄養ドリンク",
+      "pointer_offsets": [
+        2946972
+      ],
+      "offset": 3547368,
+      "full_quad_right_exclusive": 111,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "8968977b8368838a8393834e00",
+      "source_name_sha256_with_nul": "705fa4878784a0b4b1b07f703cbac2492a89904e5fe8cb93db7d0c0ee49dff45",
+      "target_sha256": "31adc9243b8bc59d26aecc1f11d946e1e235625c501652e29f28c2de4d237dd3",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0041.name",
+          "target_en": "Energy Drink",
+          "target_sha256": "31adc9243b8bc59d26aecc1f11d946e1e235625c501652e29f28c2de4d237dd3",
+          "jp": "栄養ドリンク"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0054.name",
+      "target_en": "Cheese",
+      "jp": "チーズ",
+      "pointer_offsets": [
+        2947200
+      ],
+      "offset": 3547720,
+      "full_quad_right_exclusive": 59,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "8360815b835900",
+      "source_name_sha256_with_nul": "b538c6dcb004c8506937aad41961b93cc9b22751edbd1f0d39702ae156d97818",
+      "target_sha256": "6e5a59d4fd56f798e609d28e3d6300b2d80bfbb76d27711c0c24006a129d4e17",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0054.name",
+          "target_en": "Cheese",
+          "target_sha256": "6e5a59d4fd56f798e609d28e3d6300b2d80bfbb76d27711c0c24006a129d4e17",
+          "jp": "チーズ"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0055.name",
+      "target_en": "Butter",
+      "jp": "バター",
+      "pointer_offsets": [
+        2947276
+      ],
+      "offset": 3547784,
+      "full_quad_right_exclusive": 57,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "836f835e815b00",
+      "source_name_sha256_with_nul": "21605c647ef5b4b97052eb5d042eebd9e9f76e2fb7fabb9960ec1e6c02db6af7",
+      "target_sha256": "05af0612360ece1d46dc7891bfe40dd051161f5fb12df61c88f038cde44e60f6",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0055.name",
+          "target_en": "Butter",
+          "target_sha256": "05af0612360ece1d46dc7891bfe40dd051161f5fb12df61c88f038cde44e60f6",
+          "jp": "バター"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0056.name",
+      "target_en": "Egg",
+      "jp": "卵",
+      "pointer_offsets": [
+        2947352
+      ],
+      "offset": 3547856,
+      "full_quad_right_exclusive": 33,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "979100",
+      "source_name_sha256_with_nul": "caf8ecc61258557ae30f7eae0aadc3c3f4b728633c76fd05b15a8aa62de049f3",
+      "target_sha256": "37c50c935cd2a9ad065faec4824b7484acfd2b235c52368ccdb05d1f50240af0",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0056.name",
+          "target_en": "Egg",
+          "target_sha256": "37c50c935cd2a9ad065faec4824b7484acfd2b235c52368ccdb05d1f50240af0",
+          "jp": "卵"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0057.name",
+      "target_en": "Garlic",
+      "jp": "ガーリック",
+      "pointer_offsets": [
+        2947428
+      ],
+      "offset": 3547928,
+      "full_quad_right_exclusive": 57,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "834b815b838a8362834e00",
+      "source_name_sha256_with_nul": "7bacb3b9e01bef8744ff2541e4f349bc4033234428df6941fe831d82f05cfc2c",
+      "target_sha256": "4e7bcd0c8d5b25bdb683b29be3304f89cf6a516eada88f227fe04018b876fdfb",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0057.name",
+          "target_en": "Garlic",
+          "target_sha256": "4e7bcd0c8d5b25bdb683b29be3304f89cf6a516eada88f227fe04018b876fdfb",
+          "jp": "ガーリック"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0176.name",
+      "target_en": "Wakame Soup",
+      "jp": "ワカメスープ",
+      "pointer_offsets": [
+        2947808
+      ],
+      "offset": 3548472,
+      "full_quad_right_exclusive": 111,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "838f834a83818358815b837600",
+      "source_name_sha256_with_nul": "ce171fea4f08235fdc75ea8e0a01b37274f88d932f1f509f0ab81b243fe79eb6",
+      "target_sha256": "3bc378455220787b15465bd8f68e74d64da9b6b207cbc68d219bd12311f60ed7",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0176.name",
+          "target_en": "Wakame Soup",
+          "target_sha256": "3bc378455220787b15465bd8f68e74d64da9b6b207cbc68d219bd12311f60ed7",
+          "jp": "ワカメスープ"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0179.name",
+      "target_en": "Oden",
+      "jp": "おでん",
+      "pointer_offsets": [
+        2948036
+      ],
+      "offset": 3548824,
+      "full_quad_right_exclusive": 45,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "82a882c582f100",
+      "source_name_sha256_with_nul": "47efc1e09fb88628b171c780deb15ef50b926dd4539c928cc03fbeae83f8b7e1",
+      "target_sha256": "849ea0d7dafd6be1e0b4cba4f283a6cb440640bdd21cdf74d9c9e708d3e34fc5",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0179.name",
+          "target_en": "Oden",
+          "target_sha256": "849ea0d7dafd6be1e0b4cba4f283a6cb440640bdd21cdf74d9c9e708d3e34fc5",
+          "jp": "おでん"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0540.name",
+      "target_en": "Chef's Hat",
+      "jp": "コック帽",
+      "pointer_offsets": [
+        2949404
+      ],
+      "offset": 3550720,
+      "full_quad_right_exclusive": 92,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "83528362834e965800",
+      "source_name_sha256_with_nul": "dafae6d2011888bb9aaaf1de968962374c4a986038c357efb6a234b0e5a22bc3",
+      "target_sha256": "821bdb0b33214ca2dd155b5a90f50a8e89eb0670ccc37dd215ce7b27517c80c7",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0540.name",
+          "target_en": "Chef's Hat",
+          "target_sha256": "821bdb0b33214ca2dd155b5a90f50a8e89eb0670ccc37dd215ce7b27517c80c7",
+          "jp": "コック帽"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0547.name",
+      "target_en": "Riding Jacket",
+      "jp": "ライダースーツ",
+      "pointer_offsets": [
+        2950392
+      ],
+      "offset": 3551936,
+      "full_quad_right_exclusive": 117,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "83898343835f815b8358815b836300",
+      "source_name_sha256_with_nul": "0c932f9449157a61c3f073e18daf298672abd9c82b853f5cb05fdfdcef5829f6",
+      "target_sha256": "7f77b0447fe49f05581171c3410b4002dc4f35fd80496f0857eb15857430fe18",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0547.name",
+          "target_en": "Riding Jacket",
+          "target_sha256": "7f77b0447fe49f05581171c3410b4002dc4f35fd80496f0857eb15857430fe18",
+          "jp": "ライダースーツ"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0605.name",
+      "target_en": "Fur Cape",
+      "jp": "ファーケープ",
+      "pointer_offsets": [
+        2951076
+      ],
+      "offset": 3552928,
+      "full_quad_right_exclusive": 75,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "83748340815b8350815b837600",
+      "source_name_sha256_with_nul": "1c112ce505626599c535155c385b29b42235e5885045e2871658ed21df38d27f",
+      "target_sha256": "b698e569cc9a0110029eb86e78bea177ae8b76f87343ed86b0d28d3d3514fa0d",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0605.name",
+          "target_en": "Fur Cape",
+          "target_sha256": "b698e569cc9a0110029eb86e78bea177ae8b76f87343ed86b0d28d3d3514fa0d",
+          "jp": "ファーケープ"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0518.name",
+      "target_en": "Track Top (M)",
+      "jp": "ジャージ服",
+      "pointer_offsets": [
+        2951456
+      ],
+      "offset": 3553472,
+      "full_quad_right_exclusive": 123,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "83578383815b8357959e00",
+      "source_name_sha256_with_nul": "a353b5aca0594459c47b56531cdb0954314519d37cde042b5d4399385543784f",
+      "target_sha256": "bef55172b24848bea1608098ff80aaaf179caca9826803e9bdd432a147bf7c1d",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0518.name",
+          "target_en": "Track Top (M)",
+          "target_sha256": "bef55172b24848bea1608098ff80aaaf179caca9826803e9bdd432a147bf7c1d",
+          "jp": "ジャージ服"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0525.name",
+      "target_en": "Workout Pants",
+      "jp": "ジャージズボン",
+      "pointer_offsets": [
+        2952900
+      ],
+      "offset": 3555472,
+      "full_quad_right_exclusive": 123,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "83578383815b83578359837b839300",
+      "source_name_sha256_with_nul": "b584918c888cbb169b98ec951f4a2fbab71e60295840adb1705cc56781c3af5e",
+      "target_sha256": "cca492794e9b429c3882fcacdea57aeee634a2c0b86379cbd019f068044f2aa5",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0525.name",
+          "target_en": "Workout Pants",
+          "target_sha256": "cca492794e9b429c3882fcacdea57aeee634a2c0b86379cbd019f068044f2aa5",
+          "jp": "ジャージズボン"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0514.name",
+      "target_en": "Ear Muffs",
+      "jp": "イヤーウォーマー",
+      "pointer_offsets": [
+        2955484
+      ],
+      "offset": 3558880,
+      "full_quad_right_exclusive": 85,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "83438384815b83458348815b837d815b00",
+      "source_name_sha256_with_nul": "06d8508f5b9b75ba10623acd2780337018f130977c68f10dd37dfac6891c993d",
+      "target_sha256": "04578f91975efc2a40e9510525aa16b6358e0ba3a93cda41d49565778db95843",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0514.name",
+          "target_en": "Ear Muffs",
+          "target_sha256": "04578f91975efc2a40e9510525aa16b6358e0ba3a93cda41d49565778db95843",
+          "jp": "イヤーウォーマー"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0534.name",
+      "target_en": "Wading Pants",
+      "jp": "ビニールズボン",
+      "pointer_offsets": [
+        2956472
+      ],
+      "offset": 3560152,
+      "full_quad_right_exclusive": 116,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "8372836a815b838b8359837b839300",
+      "source_name_sha256_with_nul": "7637e9253ac2f6c01559e60f93fff6a19974a516881e50ca9dd27a6c33ce93a6",
+      "target_sha256": "88b26706f9d826eb617fb6686bbd0f5e45498b68d92d7d785ebb230646bd07ea",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0534.name",
+          "target_en": "Wading Pants",
+          "target_sha256": "88b26706f9d826eb617fb6686bbd0f5e45498b68d92d7d785ebb230646bd07ea",
+          "jp": "ビニールズボン"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0134.name",
+      "target_en": "Waist Pouch",
+      "jp": "ウエストポーチ",
+      "pointer_offsets": [
+        2957156
+      ],
+      "offset": 3560976,
+      "full_quad_right_exclusive": 106,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "8345834783588367837c815b836000",
+      "source_name_sha256_with_nul": "0f3b9cce46abdf24227029aa27548bbd11736cd9094f6dc6f708c16ea91c1840",
+      "target_sha256": "b342f60c20038a35327f1db599d83fde494caffef4010ab7b6df10817ceea0fd",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0134.name",
+          "target_en": "Waist Pouch",
+          "target_sha256": "b342f60c20038a35327f1db599d83fde494caffef4010ab7b6df10817ceea0fd",
+          "jp": "ウエストポーチ"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0035.name",
+      "target_en": "Crowbar",
+      "jp": "バール",
+      "pointer_offsets": [
+        2958220
+      ],
+      "offset": 3562376,
+      "full_quad_right_exclusive": 73,
+      "fits_133": true,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "836f815b838b00",
+      "source_name_sha256_with_nul": "f1a557bd3591bfe622737da25c405146b2424bcaab7fcf7b05475f9dfa5e99a1",
+      "target_sha256": "bae103eef86e0965c0f07992e82ebf884049b8fdbfee522e6bfde88defb678e2",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0035.name",
+          "target_en": "Crowbar",
+          "target_sha256": "bae103eef86e0965c0f07992e82ebf884049b8fdbfee522e6bfde88defb678e2",
+          "jp": "バール"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0407.name",
+      "target_en": "Trot Vehicle Cmp.",
+      "jp": "トロットビークルコンパス",
+      "pointer_offsets": [
+        2968936
+      ],
+      "offset": 3574656,
+      "full_quad_right_exclusive": 160,
+      "fits_133": false,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "8367838d836283678372815b834e838b835283938370835800",
+      "source_name_sha256_with_nul": "3c331c75072371823f1ce7611f934921327bde7d2cc013ee425e9548d22f7a91",
+      "target_sha256": "2d0703299114d2689921bd089671b6d037d7405efa241af20a36b79183c5de44",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0407.name",
+          "target_en": "Trot Vehicle Cmp.",
+          "target_sha256": "2d0703299114d2689921bd089671b6d037d7405efa241af20a36b79183c5de44",
+          "jp": "トロットビークルコンパス"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0408.name",
+      "target_en": "Fisherman Compass",
+      "jp": "釣り人のコンパス",
+      "pointer_offsets": [
+        2969012
+      ],
+      "offset": 3574784,
+      "full_quad_right_exclusive": 160,
+      "fits_133": false,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "92de82e8906c82cc835283938370835800",
+      "source_name_sha256_with_nul": "afef17e0c3030f38863f638cf2e562169682b2107acdd1bbd576217e985dfee6",
+      "target_sha256": "4fbc8e96fd3f245349cb63781f69e72a5b2959d237397a2e00a3a6b050d5502f",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0408.name",
+          "target_en": "Fisherman Compass",
+          "target_sha256": "4fbc8e96fd3f245349cb63781f69e72a5b2959d237397a2e00a3a6b050d5502f",
+          "jp": "釣り人のコンパス"
+        }
+      ],
+      "alias_target_agreement": true
+    },
+    {
+      "unit": "segments/S02/items::ITEM_0409.name",
+      "target_en": "Jet Ski Compass",
+      "jp": "ジェットスキーコンパス",
+      "pointer_offsets": [
+        2969088
+      ],
+      "offset": 3574912,
+      "full_quad_right_exclusive": 138,
+      "fits_133": false,
+      "active_pointer_overlap": false,
+      "fuzzy": false,
+      "po_profile": null,
+      "source_name_raw_hex_with_nul": "83578346836283678358834c815b835283938370835800",
+      "source_name_sha256_with_nul": "bade0752ce3dfae95c78b539cd935fb27540030473a25172c714805b55797118",
+      "target_sha256": "fc031d4b4e7beb28b5d6f903ad3878eecc7b249681efe65a034df60e3da7f9fc",
+      "aliases": [
+        {
+          "unit": "segments/S02/items::ITEM_0409.name",
+          "target_en": "Jet Ski Compass",
+          "target_sha256": "fc031d4b4e7beb28b5d6f903ad3878eecc7b249681efe65a034df60e3da7f9fc",
+          "jp": "ジェットスキーコンパス"
+        }
+      ],
+      "alias_target_agreement": true
+    }
+  ],
+  "runtime_verified": false,
+  "iso_written": false,
+  "source_elf_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "input_sha256": {
+    "translation/bindings/en_catalog.json": "0d0dcd4588e25a282c719c16f7e8e9c40f1c2a54be14d716163261d085ba6cb9",
+    "translation/catalogs/en/segments/S02/items.po": "65cf2843a39dedc594c062d99736a281566fe93ad68c2042491e5795a53116d7"
+  },
+  "acceptance_evidence": {
+    "full_independent_JP_US_EN": "translation/reviews/S02/coverage.json (38 item fields among275 keys)",
+    "coordinator_and_delta_recheck": "translation/segments/S02/acceptance.json; translation/reviews/S02/recheck.json",
+    "clothing_consistency": "translation/reviews/S02/clothing_consistency_recheck.json",
+    "later_short_name_delta": "translation/ui/item_name_shortening_changes.json (user authorized; historical review receipt not rewritten)",
+    "new_manual_review_claimed": false
+  },
+  "approved_units": [
+    "segments/S02/items::ITEM_0041.name",
+    "segments/S02/items::ITEM_0054.name",
+    "segments/S02/items::ITEM_0055.name",
+    "segments/S02/items::ITEM_0056.name",
+    "segments/S02/items::ITEM_0057.name",
+    "segments/S02/items::ITEM_0176.name",
+    "segments/S02/items::ITEM_0179.name",
+    "segments/S02/items::ITEM_0540.name",
+    "segments/S02/items::ITEM_0547.name",
+    "segments/S02/items::ITEM_0605.name",
+    "segments/S02/items::ITEM_0518.name",
+    "segments/S02/items::ITEM_0525.name",
+    "segments/S02/items::ITEM_0514.name",
+    "segments/S02/items::ITEM_0534.name",
+    "segments/S02/items::ITEM_0134.name",
+    "segments/S02/items::ITEM_0035.name"
+  ],
+  "hold_units": [
+    "segments/S02/items::ITEM_0407.name",
+    "segments/S02/items::ITEM_0408.name",
+    "segments/S02/items::ITEM_0409.name"
+  ],
+  "limitations": [
+    "Only item NAME consumer profile; descriptions/docs/other panels not covered.",
+    "Model availability is not grant/use proof.",
+    "Not game playtest or ISO integration; coordinator performs build/readback."
+  ]
+}

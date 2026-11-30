@@ -1,0 +1,32 @@
+*.[iI][sS][oO]
+# Original/patched game containers and executables must be supplied/generated locally.
+*.[dD][aA][tT]
+*.[fF][aA][tT]
+*.[bB][iI][nN]
+*.[eE][lL][fF]
+*.[tT][mM]2
+*.[tT][bB][lL]
+*.[iI][mM][dD]
+SLPS_*
+SLUS_*
+__pycache__/
+*.py[cod]
+.venv/
+/project.local.json
+/extracted/
+# Reproducible outputs only; recipes and PO sources live in translation/.
+/build/
+/analysis/
+/manifests/jp.json
+/manifests/undub.json
+/manifests/comparison.json
+/assets/ru/fonts/MSMINCHO.TTF
+/assets/graphics/references/
+/assets/graphics/map-prototype/native-font-reference.png
+# Generated source/candidate texture previews are local review artifacts.
+/translation/reviews/**/*.png
+/translation/reviews/**/*.jpg
+/translation/reviews/en-warm-menu/candidate/
+/tools/vendor/
+/tools/bin/
+/tools/python/

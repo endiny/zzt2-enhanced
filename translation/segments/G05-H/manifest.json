@@ -1,0 +1,30 @@
+{
+  "segment": "G05-H",
+  "parent": "G05",
+  "source": "translation/segments/G05-H/names.json",
+  "character_ids": [
+    17,
+    18
+  ],
+  "required_keys": [
+    "CHAR_017.display",
+    "CHAR_017.surname",
+    "CHAR_017.given",
+    "CHAR_018.display",
+    "CHAR_018.surname",
+    "CHAR_018.given"
+  ],
+  "original_sha256": {
+    "jp": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "undub": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "stage": "draft",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "open_checks": [
+    "Full independent JP/US review then English edit and JP recheck of changes.",
+    "Actual consumers, field selection, availability, width/buffers/global aliases unknown.",
+    "Literal NPC/internal suffix markers do not prove visible character identities.",
+    "Role meanings needing context:50age/familiarity;74car duty;79internal group;92guide;96moaning;106/107demeanor;112mettle;121lying state."
+  ]
+}

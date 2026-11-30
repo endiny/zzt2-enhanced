@@ -1,0 +1,69 @@
+{
+  "case": "M1_02_00.BIN:choice_call@0x00012918",
+  "status": "conditional_geometry_confirmed_profile_assignment_hold",
+  "reviewer": "independent C",
+  "source_checks": {
+    "original_ELF_and_overlay_SHA": true,
+    "fresh_PO_resolver_bindings": 2,
+    "original_source_records": 2,
+    "menu_slice_and_terminator": true,
+    "native_instruction_guard_spans": 33
+  },
+  "options": [
+    {
+      "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+      "laid_UTF8_SHA256": "d317936bca29e64744ac664e628743386e9e7334c7716564b8602843c5a11d24",
+      "bytes": 18,
+      "measure_full_cells": 9,
+      "native_last_quad": 228,
+      "scaled_last_quad": 240
+    },
+    {
+      "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+      "laid_UTF8_SHA256": "ba414fddd7ebf065621adf1d7f946d50808611484e3984ab26f8cc76488aab25",
+      "bytes": 33,
+      "measure_full_cells": 18,
+      "native_last_quad": 408,
+      "scaled_last_quad": 429
+    }
+  ],
+  "geometry": {
+    "width": 432,
+    "scaled_max_last_quad": 429,
+    "native_max_last_quad": 408,
+    "margin": 3,
+    "grid_byte_columns": 50,
+    "grid_rows": 30,
+    "no_added_rows_or_pages": true
+  },
+  "independent_source_reasoning": [
+    "193520 tracks byte columns and returns n//2+2*(n%2), explicit LF increments rows; plain ASCII case avoids commands and CP932 ambiguities.",
+    "1D3190 stores measure per option;1D4080..1D40A4 finds max, setters1977D0/197750 assign dynamic viewport dimensions before197850 relayout.",
+    "198A80 style parameter indexes8-byte config/template pairs,1D35D0 creates window id2; checked style0 config yields quad24,step24/26,grid50x30.",
+    "330720 initializer clears window48 and sets4C=1;32F3E0 mode0 ASCII uses half step12; full final quad24 still counted.",
+    "scaled_v2 helper computes nonnegative extra advance ceil(metric*quad/24)-floor(step/2); at24/24 gives metric advances. Both native and enabled branch fit this conditional viewport."
+  ],
+  "hold_questions": [
+    {
+      "id": "CHOICE12918-C01",
+      "status": "hold",
+      "detail": "No full scene-mode provenance proves style0 at actual call12918. Native common initializer exists, but198A80 also has caller207CC4 witha0=3. AuthorT agrees conditional_style_path_hold. Style3 having similar X dimensions does not by itself prove actual loaded state."
+    },
+    {
+      "id": "CHOICE12918-C02",
+      "status": "hold",
+      "detail": "Prompt494 remains separately unapproved; no partial menu/ISO integration approved."
+    }
+  ],
+  "author_script_review": "Reads precomputed source evidence, hashes source files and copies target fields; geometry is hard-coded to style0 parameters. It does not trace actual scene style. Independent review therefore confirms source bytes/arithmetic conditional only, not runtime configuration. Script not executed because it writes author review directory.",
+  "input_SHA256": {
+    "translation\\reviews\\S01-integration-layout\\choice_12918_profile_evidence.json": "aa0f18809aa4338070e803d9b931409cbd5bb72fb2444119b304f7439ebb27ec",
+    "translation/reviews/S01-integration-layout/probe_choice_12918.py": "5ab0b577f9bcbf9206d22d12ac6039e9c0c7d32609643b5df24e2cfb1722322f",
+    "scripts/imenu_spacing_patch.py": "b679b306e95c482541d86eacfc8d36d67b8d24622986de3c785df760f9555982"
+  },
+  "PO_changed": false,
+  "profile_assigned": false,
+  "recipe_changed": false,
+  "ISO_written": false,
+  "runtime_verified": false
+}

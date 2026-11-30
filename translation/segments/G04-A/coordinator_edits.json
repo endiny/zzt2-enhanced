@@ -1,0 +1,21 @@
+{
+  "changes": [
+    {
+      "finding": "G04-A-R01",
+      "key": "ITEM_0628.description",
+      "jp": "セレブを演出する\nカカトの高い女性用の靴",
+      "before": "High-heeled women's shoes that project a celebrity image.",
+      "after": "High-heeled women's shoes that create an upscale look."
+    },
+    {
+      "finding": "G04-A-R02",
+      "key": "ITEM_0632.description",
+      "jp": "学生が愛用する女子用の靴",
+      "before": "A pair of shoes worn by girl students.",
+      "after": "Girls' shoes favored by students."
+    }
+  ],
+  "before_file_sha256": "cdcac98ea42f0af6257cfae6ee015d5b4be81c93d69517e7d36ac07dd20fe93d",
+  "after_file_sha256": "eac625c3d83d5cc3288c3be92c7359e9f7bdfc703596d2a89ca0dc34ced7b6b1",
+  "independent_recheck": "pending"
+}

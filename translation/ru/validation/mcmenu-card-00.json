@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-27",
+  "scope": "MCMENU_CARD_00 only",
+  "user_verdict": "норм",
+  "evidence": "docs/ru/evidence/mcmenu-card-00-accepted.png",
+  "evidence_sha256": "95766fa1bdfd03b9a26b0d07c4f0a5fbe2f10b8057366410c94cc7016ce248e7",
+  "current_probe_iso_sha256": "4608363b32b9d1d02602ce8533c94498332bc61e66774861bacad79579534f75",
+  "observed": [
+    "Readable Cyrillic including lowercase ё and й",
+    "Compact letter spacing and centered lines",
+    "Both paragraphs and final line visible; no visible clipping or row overlap"
+  ],
+  "not_verified": [
+    "Other MCMENU states",
+    "Full alphabet FONT TEST",
+    "Dialogue choices",
+    "FONT_IMENU/inventory",
+    "Other rendering profiles"
+  ],
+  "status": "user_accepted_gameplay_frame"
+}

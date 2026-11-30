@@ -1,0 +1,132 @@
+{
+  "segment": "S15",
+  "reviewer": "/root/reviewer",
+  "status": "full_review_and_changed_targets_recheck_completed",
+  "findings": [
+    {
+      "id": "S15-R01",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "M3_06_00.BIN:MES_03_06_00_000_EVE",
+        "M3_06_00.BIN:MES_03_06_00_008_EVE"
+      ],
+      "jp": [
+        "着いたわね…　新富製薬…\n相変わらず立派な建物ねえ",
+        "この建物に行ってくれる？\nはい　地図"
+      ],
+      "current_en": [
+        "Here we are... Shintomi Pharmaceuticals...\nAn impressive building as ever.",
+        "Can you take me to this building?\nHere, a map."
+      ],
+      "source_en": [
+        "Here we are! I had no idea that \nNorCal Pharmaceutical was this big.",
+        "Can you take me to this building?\nHere's a map."
+      ],
+      "proposed_en": [
+        "Here we are... Shintomi Pharmaceuticals...\nThe building's as impressive as ever.",
+        "Can you take me to this building?\nHere's a map."
+      ],
+      "reason_ru": "An impressive building as ever — тяжёлая английская конструкция, нормальная степень сравнения as impressive as ever сохраняет 相変わらず立派. Here, a map звучит переводным обрывком; корректное US Here is a map полностью соответствует はい 地図 и сохраняется. Новое знание/впечатление впервые не добавляются.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Here we are... Shintomi Pharmaceuticals...\nThe building's as impressive as ever.",
+        "Can you take me to this building?\nHere's a map."
+      ]
+    },
+    {
+      "id": "S15-R02",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "M3_06_00.BIN:MES_03_06_00_032_EVE",
+        "M3_06_00.BIN:MES_03_06_00_040_EVE",
+        "M3_06_00.BIN:MES_03_06_00_041_EVE",
+        "M3_06_00.BIN:MES_03_06_00_070_EVE"
+      ],
+      "jp": [
+        "やれやれ　分かったよ\n根岸って男を連れてくればいいんだな？",
+        "運賃を２倍払うなら\n根岸って男を連れてきてやってもいいぜ？",
+        "ガソリン１年分くれるなら\n根岸って男を連れてきてやってもいいぜ？",
+        "デートしてくれるなら\n根岸って男を連れてきてやってもいいぜ？"
+      ],
+      "current_en": [
+        "Good grief, all right.\nI just need to bring this Negishi here, right?",
+        "If you pay double the fare,\nI might bring this Negishi here for you.",
+        "If you give me a year's worth of gas,\nI might bring this Negishi here for you.",
+        "If you go on a date with me,\nI might bring this Negishi here for you."
+      ],
+      "source_en": [
+        "Okay, all I need to do is bring \nJaden here, right?",
+        "I'll bring Jaden Bradford if you pay \nme double what you owe me.",
+        "I'll bring Jaden Bradford if you pay \nmy gas for a year.",
+        "I'll bring Jaden Bradford if you'd \ngo out on a date with me."
+      ],
+      "proposed_en": [
+        "Good grief, all right.\nI just need to bring that guy Negishi here, right?",
+        "If you pay double the fare,\nI might bring that Negishi guy here for you.",
+        "If you give me a year's worth of gas,\nI might bring that Negishi guy here for you.",
+        "If you go on a date with me,\nI might bring that Negishi guy here for you."
+      ],
+      "reason_ru": "Bring this Negishi без guy/man звучит неестественно для современного разговорного водителя. 根岸って男 буквально называет парня/мужчину по имени, guy сохраняет разговорность и отсутствие личного знакомства. Условия double fare/year gas/date и заносчивое might не сглаживаются; не заменять требования на просьбу или благотворительность.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Good grief, all right.\nI just need to bring that guy Negishi here, right?",
+        "If you pay double the fare,\nI might bring that Negishi guy here for you.",
+        "If you give me a year's worth of gas,\nI might bring that Negishi guy here for you.",
+        "If you go on a date with me,\nI might bring that Negishi guy here for you."
+      ]
+    },
+    {
+      "id": "S15-R03",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "M3_06_01.BIN:MES_03_06_01_001_EVE"
+      ],
+      "jp": [
+        "た　助かったわ…\nなんで　もっと早く来てくれないのよ！"
+      ],
+      "current_en": [
+        "I-I'm saved...\nWhy didn't you come sooner?!"
+      ],
+      "source_en": [
+        "Thank God... \nWhat took you guys so long? "
+      ],
+      "proposed_en": [
+        "Y-you saved me...\nWhy didn't you come sooner?!"
+      ],
+      "reason_ru": "I am saved — буквальная, неестественная в этом живом разговоре формула. You saved me — нормальный английский отклик на завершённое спасение 助かった; you может относиться к присутствующим спасателям без назначения одного виновника спасения. Запинка/резкий упрёк за опоздание сохранены, благодарность002 остаётся отдельной.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Y-you saved me...\nWhy didn't you come sooner?!"
+      ]
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "S15-C01",
+      "keys": [
+        "M3_06_00.BIN:record@0x000346B0",
+        "M3_06_00.BIN:record@0x000346D0",
+        "M3_06_01.BIN:record@0x00021AF0"
+      ],
+      "status": "context_pending",
+      "reason_ru": "水道 может быть tap/piping/water supply, 計器 gauge/instrument; что именно乗り込む неизвестно. Нынешние tap/gauge рабочие предметные чтения, не независимая визуальная привязка. Не придумывать новый транспорт или способ решения."
+    },
+    {
+      "id": "S15-C02",
+      "keys": [
+        "ITEM_0436:name",
+        "ITEM_0436:description"
+      ],
+      "status": "project_romanization",
+      "reason_ru": "Emiri передаётえみり, Aphrodite передаётアフロディーテ; официальная латиница не установлена. Bunny girl сохраняется без эвфемизма Hostess. Имя не переносить в сюжет до раскрытия."
+    },
+    {
+      "id": "S15-C03",
+      "status": "source_runtime_pending",
+      "reason_ru": "4новых+7внешних моделей не доказывают получение/использование. Материалы изMES058/014/067 не дают точный список document IDs; static keycard resource не открывает все двери по умолчанию. Нет назначенных читаемых документов, отсутствие прочих dispatch не доказано. Timingunknown/реальные окна/буферы/динамика pending."
+    }
+  ]
+}

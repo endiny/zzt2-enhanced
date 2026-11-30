@@ -1,0 +1,114 @@
+{
+  "segment": "G05-B",
+  "reviewer": "independent C",
+  "date": "2026-11-29",
+  "status": "two_targets_JP_rechecked_no_other_target_or_binding_changes",
+  "changes": [
+    {
+      "key": "CHAR_040.surname",
+      "jp": "主任ウェイター",
+      "source_en": "Waiter",
+      "before": "Senior Waiter",
+      "after": "Waiter in Charge"
+    },
+    {
+      "key": "CHAR_042.surname",
+      "jp": "主任ウェイトレス",
+      "source_en": "Waitress",
+      "before": "Senior Waitress",
+      "after": "Waitress in Charge"
+    }
+  ],
+  "connected_role_group": [
+    {
+      "key": "CHAR_038.display",
+      "jp": "ウェイター",
+      "source_en": "Waiter",
+      "target_en": "Waiter"
+    },
+    {
+      "key": "CHAR_038.surname",
+      "jp": "チーフウェイター",
+      "source_en": "Head Waiter",
+      "target_en": "Head Waiter"
+    },
+    {
+      "key": "CHAR_038.given",
+      "jp": "チーフウェイター",
+      "source_en": "Head Waiter",
+      "target_en": "Head Waiter"
+    },
+    {
+      "key": "CHAR_040.display",
+      "jp": "ウェイター",
+      "source_en": "Waiter",
+      "target_en": "Waiter"
+    },
+    {
+      "key": "CHAR_040.surname",
+      "jp": "主任ウェイター",
+      "source_en": "Waiter",
+      "target_en": "Waiter in Charge"
+    },
+    {
+      "key": "CHAR_040.given",
+      "jp": "ウェイター",
+      "source_en": "Waiter",
+      "target_en": "Waiter"
+    },
+    {
+      "key": "CHAR_042.display",
+      "jp": "ウェイトレス",
+      "source_en": "Waitress",
+      "target_en": "Waitress"
+    },
+    {
+      "key": "CHAR_042.surname",
+      "jp": "主任ウェイトレス",
+      "source_en": "Waitress",
+      "target_en": "Waitress in Charge"
+    },
+    {
+      "key": "CHAR_042.given",
+      "jp": "ウェイトレス",
+      "source_en": "Waitress",
+      "target_en": "Waitress"
+    }
+  ],
+  "manual_verdict": "主任 role responsibility and male/female service distinction reread independently. In Charge conveys role without added age/tenure; generic display/given remain Waiter/Waitress. Head Waiter remains only sourceチーフfields, no hierarchy inferred.",
+  "all39_JP_US_complete_bindings_unchanged_and_freshly_verified": true,
+  "other37_targets_unchanged": true,
+  "manifest_SHA_unchanged": true,
+  "target_differences": [
+    "CHAR_040.surname",
+    "CHAR_042.surname"
+  ],
+  "updated_two_reasons_read": true,
+  "source_check": {
+    "segment": "G05-B",
+    "character_records": 13,
+    "fields": 39,
+    "original_hashes_bytes_pointers_and_US_checked": true,
+    "duplicate_pointer_fields": 0,
+    "local_shared_offset_target_splits": [],
+    "meaning_review": "manual_separate",
+    "layout_status": "pending_actual_Give_and_other_consumers",
+    "runtime_verified": false,
+    "build_checked": false,
+    "iso_written": false
+  },
+  "canonical_sha256": {
+    "translation/segments/G05-B/names.json": "5e59e42fde55785a303b2daaa7c77790c4f5d6c6aac53b2e421a34b98e46ad56",
+    "translation/segments/G05-B/manifest.json": "eedfa963d01f9861027f7a82ed312475e44032b715c59ea9af41d90aa740e6d0"
+  },
+  "journal_sha256": "3c58e4fb176fa8899b1d93a4fbf675c97c2b559b3fceb13e49cb6392ec8423eb",
+  "scene_card_sha256": "3e1d72a7dfa280a57a74c3d1a63462c8850a787fb5eef50d9e2901be60adffa1",
+  "tests": {
+    "previous": "5focusedtests_passed_before_text_edits",
+    "rerun": false,
+    "reason": "No shared code change; source validator SHA unchanged; post-edit sourcecheckB passed."
+  },
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

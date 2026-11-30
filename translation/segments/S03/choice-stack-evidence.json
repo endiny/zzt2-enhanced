@@ -1,0 +1,14 @@
+{
+  "file": "M1_05_00.BIN",
+  "call_offset": 28276,
+  "source_sha256": "d62d9c91f2123d3ad2faabf7b3f9442ac36f3ba8bd86dcfad69b46db366e9c68",
+  "code_hex_prefix": "7700033cd00e63240000a3ff0800a0ff",
+  "decoded_prefix": ["lui v1,0x77", "addiu v1,v1,0x0ed0", "sd v1,0(sp)", "sd zero,8(sp)"],
+  "register_option_record_offsets": [184976, 185008, 185040, 185072, 185104, 185136],
+  "candidate_stack_option_record_offset": 185168,
+  "candidate_stack_option_key": "M1_05_00.BIN:record@0x0002D350",
+  "candidate_stack_option_jp": "ここぞとばかりに抱きしめる",
+  "status": "caller_stack_constant_evidence_callee_varargs_not_independently_verified",
+  "runtime_verified": false,
+  "limitation": "The shared audit still reports unresolved; confirm callee stack varargs and ABI before promoting to proven seven-option composition. No target text changed."
+}

@@ -1,0 +1,211 @@
+{
+  "segment": "T01",
+  "reviewer": "independent C",
+  "author": "author_t01",
+  "manual_review_complete": true,
+  "scope": {
+    "new_MES": 236,
+    "new_unmarked": 120,
+    "external_MES": 185,
+    "external_unmarked": 140,
+    "total_text_keys": 681,
+    "findings": 8,
+    "affected_targets": 9
+  },
+  "findings": [
+    {
+      "id": "T01-R01",
+      "type": "editorial",
+      "status": "accepted_after_second_JP_check",
+      "reason_ru": "Служебное приветствие и welcome естественно объединяются в одно английское приветствие без потери смысла.",
+      "entries": [
+        {
+          "key": "M1_99_00.BIN:MES_01_99_00_000_EVE",
+          "category": "new_MES",
+          "authority": null,
+          "jp": "いらっしゃいませ\n富坂市民災害センターへようこそ",
+          "source_en": "Welcome to the Del Ray Relief Center. ",
+          "target_en": "Welcome.\nWelcome to the Tomisaka Civic Disaster Center.",
+          "proposed_en": "Welcome to the Tomisaka Civic Disaster Center."
+        }
+      ]
+    },
+    {
+      "id": "T01-R02",
+      "type": "editorial",
+      "status": "accepted_after_second_JP_check",
+      "reason_ru": "Mastered our center звучит как овладение зданием. Everything сохраняет полноту 完全に и смысл прохождения центра без добавленного US performed flawlessly.",
+      "entries": [
+        {
+          "key": "M1_99_00.BIN:MES_01_99_00_211_EVE",
+          "category": "new_MES",
+          "authority": null,
+          "jp": "あなたは当センターを完全に攻略されました\nおめでとうございます！",
+          "source_en": "Congratulations! You have mastered all \nsimulations and performed flawlessly.",
+          "target_en": "You've completely mastered our center.\nCongratulations!",
+          "proposed_en": "You've mastered everything at our center.\nCongratulations!"
+        }
+      ]
+    },
+    {
+      "id": "T01-R03",
+      "type": "meaning",
+      "status": "accepted_after_second_JP_check",
+      "reason_ru": "あんなところに указывает на место, но не утверждает высоту. Независимого визуального подтверждения up нет; нейтральное over there сохраняет указание.",
+      "entries": [
+        {
+          "key": "M1_99_00.BIN:MES_01_99_00_093_EVE",
+          "category": "new_MES",
+          "authority": null,
+          "jp": "ジオくんがあんなところに…",
+          "source_en": "Geo is so far away...",
+          "target_en": "Geo is up there...",
+          "proposed_en": "Geo is over there..."
+        }
+      ]
+    },
+    {
+      "id": "T01-R04",
+      "type": "editorial",
+      "status": "accepted_after_second_JP_check",
+      "reason_ru": "Связный контекст объясняет зависание и последующий спуск. Hanging down / dropping off неестественны и расходятся с названием действия Drop Down; предложена последовательность без нового объекта.",
+      "entries": [
+        {
+          "key": "M1_99_00.BIN:MES_01_99_00_226_EVE",
+          "category": "new_MES",
+          "authority": null,
+          "jp": "ぶら下がって　降りてみてください",
+          "source_en": "Try to hang and get down.",
+          "target_en": "Try hanging down and dropping off.",
+          "proposed_en": "Try hanging on, then dropping down."
+        },
+        {
+          "key": "AREA01.BIN:MES_NPC157_A01_054_VTALK",
+          "category": "new_MES",
+          "authority": null,
+          "jp": "ぶら下がって、降りてみてください",
+          "source_en": "Try to hang and get down.",
+          "target_en": "Try hanging down and dropping off.",
+          "proposed_en": "Try hanging on, then dropping down."
+        }
+      ]
+    },
+    {
+      "id": "T01-R05",
+      "type": "editorial",
+      "status": "accepted_after_second_JP_check",
+      "reason_ru": "Gap in the footing является неестественной калькой. Gap уже передаёт отсутствие опоры в месте движения; инструкция и действие сохраняются.",
+      "entries": [
+        {
+          "key": "AREA01.BIN:MES_NPC157_A01_038_VTALK",
+          "category": "new_MES",
+          "authority": null,
+          "jp": "足場のない場所に走って移動すると\n「ジャンプ」することができます",
+          "source_en": "Run toward an edge to \"Jump\" over it.",
+          "target_en": "Run toward a gap in the footing\nto \"Jump.\"",
+          "proposed_en": "Run toward a gap\nto \"Jump.\""
+        }
+      ]
+    },
+    {
+      "id": "T01-R06",
+      "type": "meaning",
+      "status": "accepted_after_second_JP_check",
+      "reason_ru": "企業向け задаёт аудиторию предприятий; corporate promotional video может обозначать происхождение ролика вместо его аудитории. Предположение ようだ сохраняется.",
+      "entries": [
+        {
+          "key": "M1_99_00.BIN:record@0x0006A780",
+          "category": "new_unmarked",
+          "authority": null,
+          "jp": "ジオシティの設備を全面に押し出した、\n企業向けのＶＴＲのようだ",
+          "source_en": "It looks like a bad infomercial...",
+          "target_en": "It seems to be a corporate promotional video\nshowcasing Geo City's facilities.",
+          "proposed_en": "It seems to be a promotional video for businesses,\nshowcasing Geo City's facilities."
+        }
+      ]
+    },
+    {
+      "id": "T01-R07",
+      "type": "meaning_minor",
+      "status": "accepted_after_second_JP_check",
+      "reason_ru": "入っている сообщает наличие, но не наполненность до краёв. Минимальная правка убирает недоказанное full; предположение об уборке сохраняется.",
+      "entries": [
+        {
+          "key": "M1_99_00.BIN:record@0x0006AB80",
+          "category": "new_unmarked",
+          "authority": null,
+          "jp": "掃除に使ったのか\n黒くにごった水が入っている",
+          "source_en": "There's dirty water in it.",
+          "target_en": "It's full of dark, cloudy water,\nperhaps used for cleaning.",
+          "proposed_en": "There's dark, cloudy water inside,\nperhaps used for cleaning."
+        }
+      ]
+    },
+    {
+      "id": "T01-R08",
+      "type": "meaning",
+      "status": "accepted_after_second_JP_check",
+      "reason_ru": "Существующий US обобщает явно названных 妻と子供 до family. Сохраняем обе роли. Число 子供 грамматически не установлено; singular child здесь минимальный вариант, а не подтверждение состава семьи. При отдельном доказательстве числа пересмотреть child/children.",
+      "entries": [
+        {
+          "key": "AREA01.BIN:record@0x00018140",
+          "category": "existing_unmarked_authority",
+          "authority": "translation/chapter1/area01_unmarked_shared.json",
+          "jp": "妻と子供は無事だろうか…",
+          "source_en": "I wonder if my family is safe...",
+          "target_en": "I wonder if my family is safe...",
+          "proposed_en": "I wonder if my wife and child are safe..."
+        }
+      ]
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "C01",
+      "category": "encoding",
+      "status": "blocker",
+      "detail": "32 локальные записи сохраняют исходные ○×△□→. Банковая/шрифтовая поддержка не доказана."
+    },
+    {
+      "id": "C02",
+      "category": "source_execution",
+      "status": "pending",
+      "detail": "23 статически разрешённых вызова и 14 неразрешённых; реальные загруженные overlay и поведение не подтверждены."
+    },
+    {
+      "id": "C03",
+      "category": "layout_runtime",
+      "status": "pending",
+      "detail": "Реальные окна, динамические имена, выделение строк, буферы и автоматический тайминг не проверены. Новые displays/pages не одобрены."
+    },
+    {
+      "id": "C04",
+      "category": "source_context",
+      "status": "pending",
+      "detail": "Различия управления между JP и US и между JP-инструкциями сохранены; фактическое управление в игре не проверено."
+    },
+    {
+      "id": "C05",
+      "category": "terminology",
+      "status": "proposed_not_official",
+      "detail": "Английские локальные названия учреждений и изданий являются проектными решениями, не объявлены официальными."
+    }
+  ],
+  "canonical_snapshot_sha256": {
+    "translation/segments/T01/scene.json": "583b3cd134db6c0a38f9e84bad9a97c5d913dd89076b4dc860ceae4f8082cd22",
+    "translation/segments/T01/unmarked.json": "c8bf27faa25e604feffda973dfc7e32fc9c3d7c0e535bad1de8b26db782c3080",
+    "translation/segments/T01/manifest.json": "07b80eadd4bf2fc891894c679f70314226c6e19bd799b6970853670e9c2c21a4",
+    "translation/segments/T01/choice-evidence.json": "a6388e37724f25d2155bf11049cc30010397bd59cd85a1b33b0b6a5cac00022d",
+    "translation/scenes/area01_banquet.json": "18a392ac5d55f575b3dff6fd4d5b78ea93d8e2f61c7c8148a00c3f21e122d015",
+    "translation/chapter1/area01_unmarked.json": "210807e6c53a7b1b036074d574b73cbf858f7da7dd5a25497cec0ac81e1bb194",
+    "translation/chapter1/area01_unmarked_shared.json": "230d9dc71ef680fb17412fadd4a6dc534f6e0b23af1bec03f0ae77098a56a656",
+    "translation/chapter1/resource_item_candidates.json": "aae9198ca19dbeff8a92db4e3cc1a0e71531ab7b443a0129b853a9e118218767"
+  },
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "next": "Root edits findings, then independent second JP check of changed targets and unchanged baseline.",
+  "recheck": "recheck.json",
+  "pending_target_findings": 0,
+  "historical_snapshot_note": "Baseline coverage and original canonical snapshot intentionally retained; final SHA in final_receipt.json."
+}

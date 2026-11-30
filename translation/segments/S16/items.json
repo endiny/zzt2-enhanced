@@ -1,0 +1,758 @@
+{
+  "segment": "S16",
+  "status": "draft",
+  "items": [
+    {
+      "key": "ITEM_0508",
+      "item_id": 508,
+      "global_table_index": 43,
+      "category": 1,
+      "model": "item_0508_coat_d_pl01_map.imd",
+      "record_offset": 2949996,
+      "jp": {
+        "name": "緑のコート",
+        "description": "通気性や保温性に優れた\n綿１００％の上着"
+      },
+      "source_en": {
+        "name": "Cotton Jacket",
+        "description": "100% cotton jacket that's a good heat\ninsulator, but still allows ventilation."
+      },
+      "target_en": {
+        "name": "Green Coat",
+        "description": "A coat made entirely of cotton, with excellent breathability and heat retention."
+      },
+      "fields": {
+        "name": {
+          "offset": 3551416,
+          "pointer_offset": 2950012,
+          "jp_raw_hex": "97ce82cc8352815b8367",
+          "source_en_offset": 3556312,
+          "source_en_pointer_offset": 2951932,
+          "source_en_raw_hex": "436f74746f6e204a61636b6574"
+        },
+        "description": {
+          "offset": 3551440,
+          "pointer_offset": 2950016,
+          "jp_raw_hex": "92ca8b4390ab82e295db89b790ab82c9974482ea82bd0a96c88250824f824f819382cc8fe39285",
+          "source_en_offset": 3556336,
+          "source_en_pointer_offset": 2951936,
+          "source_en_raw_hex": "3130302520636f74746f6e206a61636b657420746861742773206120676f6f6420686561740a696e73756c61746f722c20627574207374696c6c20616c6c6f77732076656e74696c6174696f6e2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0508",
+        "item_id": 508,
+        "jp": {
+          "index": 43,
+          "item_id": 508,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2949996,
+          "name": {
+            "offset": 3551416,
+            "text": "緑のコート",
+            "raw_hex": "97ce82cc8352815b8367",
+            "pointer_offset": 2950012
+          },
+          "description": {
+            "offset": 3551440,
+            "text": "通気性や保温性に優れた\n綿１００％の上着",
+            "raw_hex": "92ca8b4390ab82e295db89b790ab82c9974482ea82bd0a96c88250824f824f819382cc8fe39285",
+            "pointer_offset": 2950016
+          },
+          "model": {
+            "offset": 3551488,
+            "text": "item_0508_coat_d_pl01_map.imd",
+            "raw_hex": "6974656d5f303530385f636f61745f645f706c30315f6d61702e696d64",
+            "pointer_offset": 2950040
+          }
+        },
+        "source_en": {
+          "index": 43,
+          "item_id": 508,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2951916,
+          "name": {
+            "offset": 3556312,
+            "text": "Cotton Jacket",
+            "raw_hex": "436f74746f6e204a61636b6574",
+            "pointer_offset": 2951932
+          },
+          "description": {
+            "offset": 3556336,
+            "text": "100% cotton jacket that's a good heat\ninsulator, but still allows ventilation.",
+            "raw_hex": "3130302520636f74746f6e206a61636b657420746861742773206120676f6f6420686561740a696e73756c61746f722c20627574207374696c6c20616c6c6f77732076656e74696c6174696f6e2e",
+            "pointer_offset": 2951936
+          },
+          "model": {
+            "offset": 3556416,
+            "text": "item_0508_coat_d_pl01_map.imd",
+            "raw_hex": "6974656d5f303530385f636f61745f645f706c30315f6d61702e696d64",
+            "pointer_offset": 2951960
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_09_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "Entirely of cotton preserves100percent JP; avoids literal100% cotton being misread as printf % c by token checker. No content removed.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0161",
+      "item_id": 161,
+      "global_table_index": 185,
+      "category": 3,
+      "model": "item_0161_JERIKAN_EMPTY.imd",
+      "record_offset": 2960788,
+      "jp": {
+        "name": "ジェリ缶（空）",
+        "description": "灯油やガソリンを入れるタンク"
+      },
+      "source_en": {
+        "name": "Empty Fuel Tank",
+        "description": "A tank for storing kerosene or gasoline."
+      },
+      "target_en": {
+        "name": "Empty Jerrycan",
+        "description": "A tank for storing kerosene or gasoline."
+      },
+      "fields": {
+        "name": {
+          "offset": 3565608,
+          "pointer_offset": 2960804,
+          "jp_raw_hex": "83578346838a8aca81698bf3816a",
+          "source_en_offset": 3571472,
+          "source_en_pointer_offset": 2962724,
+          "source_en_raw_hex": "456d707479204675656c2054616e6b"
+        },
+        "description": {
+          "offset": 3565632,
+          "pointer_offset": 2960808,
+          "jp_raw_hex": "939496fb82e2834b835c838a839382f093fc82ea82e9835e8393834e",
+          "source_en_offset": 3571488,
+          "source_en_pointer_offset": 2962728,
+          "source_en_raw_hex": "412074616e6b20666f722073746f72696e67206b65726f73656e65206f72206761736f6c696e652e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0161",
+        "item_id": 161,
+        "jp": {
+          "index": 185,
+          "item_id": 161,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2960788,
+          "name": {
+            "offset": 3565608,
+            "text": "ジェリ缶（空）",
+            "raw_hex": "83578346838a8aca81698bf3816a",
+            "pointer_offset": 2960804
+          },
+          "description": {
+            "offset": 3565632,
+            "text": "灯油やガソリンを入れるタンク",
+            "raw_hex": "939496fb82e2834b835c838a839382f093fc82ea82e9835e8393834e",
+            "pointer_offset": 2960808
+          },
+          "model": {
+            "offset": 3565664,
+            "text": "item_0161_JERIKAN_EMPTY.imd",
+            "raw_hex": "6974656d5f303136315f4a4552494b414e5f454d5054592e696d64",
+            "pointer_offset": 2960832
+          }
+        },
+        "source_en": {
+          "index": 185,
+          "item_id": 161,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2962708,
+          "name": {
+            "offset": 3571472,
+            "text": "Empty Fuel Tank",
+            "raw_hex": "456d707479204675656c2054616e6b",
+            "pointer_offset": 2962724
+          },
+          "description": {
+            "offset": 3571488,
+            "text": "A tank for storing kerosene or gasoline.",
+            "raw_hex": "412074616e6b20666f722073746f72696e67206b65726f73656e65206f72206761736f6c696e652e",
+            "pointer_offset": 2962728
+          },
+          "model": {
+            "offset": 3571536,
+            "text": "item_0161_JERIKAN_EMPTY.imd",
+            "raw_hex": "6974656d5f303136315f4a4552494b414e5f454d5054592e696d64",
+            "pointer_offset": 2962752
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_11_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0439",
+      "item_id": 439,
+      "global_table_index": 324,
+      "category": 14,
+      "model": "ITEM_0439_COMPASS.imd",
+      "record_offset": 2971352,
+      "jp": {
+        "name": "カジキマグロのコンパス",
+        "description": "ダイナミックなカジキマグロの動きを再現\nした貴重なコンパス"
+      },
+      "source_en": {
+        "name": "Blue Marlin Compass",
+        "description": "A rare compass that simulates the \ndynamic nature of the blue marlin."
+      },
+      "target_en": {
+        "name": "Marlin Compass",
+        "description": "A rare compass that captures the dynamic movement of a marlin."
+      },
+      "fields": {
+        "name": {
+          "offset": 3578896,
+          "pointer_offset": 2971368,
+          "jp_raw_hex": "834a8357834c837d834f838d82cc8352839383708358",
+          "source_en_offset": 3585888,
+          "source_en_pointer_offset": 2973288,
+          "source_en_raw_hex": "426c7565204d61726c696e20436f6d70617373"
+        },
+        "description": {
+          "offset": 3578928,
+          "pointer_offset": 2971372,
+          "jp_raw_hex": "835f83438369837e8362834e82c8834a8357834c837d834f838d82cc93ae82ab82f08dc48cbb0a82b582bd8b4d8f6482c88352839383708358",
+          "source_en_offset": 3585920,
+          "source_en_pointer_offset": 2973292,
+          "source_en_raw_hex": "41207261726520636f6d7061737320746861742073696d756c6174657320746865200a64796e616d6963206e6174757265206f662074686520626c7565206d61726c696e2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0439",
+        "item_id": 439,
+        "jp": {
+          "index": 324,
+          "item_id": 439,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971352,
+          "name": {
+            "offset": 3578896,
+            "text": "カジキマグロのコンパス",
+            "raw_hex": "834a8357834c837d834f838d82cc8352839383708358",
+            "pointer_offset": 2971368
+          },
+          "description": {
+            "offset": 3578928,
+            "text": "ダイナミックなカジキマグロの動きを再現\nした貴重なコンパス",
+            "raw_hex": "835f83438369837e8362834e82c8834a8357834c837d834f838d82cc93ae82ab82f08dc48cbb0a82b582bd8b4d8f6482c88352839383708358",
+            "pointer_offset": 2971372
+          },
+          "model": {
+            "offset": 3578992,
+            "text": "ITEM_0439_COMPASS.imd",
+            "raw_hex": "4954454d5f303433395f434f4d504153532e696d64",
+            "pointer_offset": 2971396
+          }
+        },
+        "source_en": {
+          "index": 324,
+          "item_id": 439,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973272,
+          "name": {
+            "offset": 3585888,
+            "text": "Blue Marlin Compass",
+            "raw_hex": "426c7565204d61726c696e20436f6d70617373",
+            "pointer_offset": 2973288
+          },
+          "description": {
+            "offset": 3585920,
+            "text": "A rare compass that simulates the \ndynamic nature of the blue marlin.",
+            "raw_hex": "41207261726520636f6d7061737320746861742073696d756c6174657320746865200a64796e616d6963206e6174757265206f662074686520626c7565206d61726c696e2e",
+            "pointer_offset": 2973292
+          },
+          "model": {
+            "offset": 3586000,
+            "text": "ITEM_0439_COMPASS.imd",
+            "raw_hex": "4954454d5f303433395f434f4d504153532e696d64",
+            "pointer_offset": 2973316
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_11_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0440",
+      "item_id": 440,
+      "global_table_index": 325,
+      "category": 14,
+      "model": "ITEM_0440_COMPASS.imd",
+      "record_offset": 2971428,
+      "jp": {
+        "name": "ボーダーコンパス",
+        "description": "人気プロスノーボーダー、岡崎章吾の\nジャンプトリックの瞬間をとらえたコンパス"
+      },
+      "source_en": {
+        "name": "Snowboarder Compass",
+        "description": "A compass capturing the moment of a \njump trick performed by a snowboarder."
+      },
+      "target_en": {
+        "name": "Snowboarder Cmp.",
+        "description": "A compass capturing the instant of a jump trick by popular professional snowboarder Shogo Okazaki."
+      },
+      "fields": {
+        "name": {
+          "offset": 3579024,
+          "pointer_offset": 2971444,
+          "jp_raw_hex": "837b815b835f815b8352839383708358",
+          "source_en_offset": 3586032,
+          "source_en_pointer_offset": 2973364,
+          "source_en_raw_hex": "536e6f77626f617264657220436f6d70617373"
+        },
+        "description": {
+          "offset": 3579056,
+          "pointer_offset": 2971448,
+          "jp_raw_hex": "906c8b438376838d8358836d815b837b815b835f815b814189aa8de88fcd8ce182cc0a83578383839383768367838a8362834e82cc8f758ad482f082c682e782a682bd8352839383708358",
+          "source_en_offset": 3586064,
+          "source_en_pointer_offset": 2973368,
+          "source_en_raw_hex": "4120636f6d7061737320636170747572696e6720746865206d6f6d656e74206f662061200a6a756d7020747269636b20706572666f726d6564206279206120736e6f77626f61726465722e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0440",
+        "item_id": 440,
+        "jp": {
+          "index": 325,
+          "item_id": 440,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971428,
+          "name": {
+            "offset": 3579024,
+            "text": "ボーダーコンパス",
+            "raw_hex": "837b815b835f815b8352839383708358",
+            "pointer_offset": 2971444
+          },
+          "description": {
+            "offset": 3579056,
+            "text": "人気プロスノーボーダー、岡崎章吾の\nジャンプトリックの瞬間をとらえたコンパス",
+            "raw_hex": "906c8b438376838d8358836d815b837b815b835f815b814189aa8de88fcd8ce182cc0a83578383839383768367838a8362834e82cc8f758ad482f082c682e782a682bd8352839383708358",
+            "pointer_offset": 2971448
+          },
+          "model": {
+            "offset": 3579136,
+            "text": "ITEM_0440_COMPASS.imd",
+            "raw_hex": "4954454d5f303434305f434f4d504153532e696d64",
+            "pointer_offset": 2971472
+          }
+        },
+        "source_en": {
+          "index": 325,
+          "item_id": 440,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973348,
+          "name": {
+            "offset": 3586032,
+            "text": "Snowboarder Compass",
+            "raw_hex": "536e6f77626f617264657220436f6d70617373",
+            "pointer_offset": 2973364
+          },
+          "description": {
+            "offset": 3586064,
+            "text": "A compass capturing the moment of a \njump trick performed by a snowboarder.",
+            "raw_hex": "4120636f6d7061737320636170747572696e6720746865206d6f6d656e74206f662061200a6a756d7020747269636b20706572666f726d6564206279206120736e6f77626f61726465722e",
+            "pointer_offset": 2973368
+          },
+          "model": {
+            "offset": 3586144,
+            "text": "ITEM_0440_COMPASS.imd",
+            "raw_hex": "4954454d5f303434305f434f4d504153532e696d64",
+            "pointer_offset": 2973392
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_11_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0162",
+      "item_id": 162,
+      "global_table_index": 186,
+      "category": 3,
+      "model": "item_0162_JERIKAN_FULL.imd",
+      "record_offset": 2960864,
+      "jp": {
+        "name": "ジェリ缶（ガ）",
+        "description": "ガソリンが入ったジェリ缶"
+      },
+      "source_en": {
+        "name": "Gasoline Tank",
+        "description": "A fuel tank containing gasoline."
+      },
+      "target_en": {
+        "name": "Gas Jerrycan",
+        "description": "A jerrycan filled with gasoline."
+      },
+      "fields": {
+        "name": {
+          "offset": 3565696,
+          "pointer_offset": 2960880,
+          "jp_raw_hex": "83578346838a8aca8169834b816a",
+          "source_en_offset": 3571568,
+          "source_en_pointer_offset": 2962800,
+          "source_en_raw_hex": "4761736f6c696e652054616e6b"
+        },
+        "description": {
+          "offset": 3565712,
+          "pointer_offset": 2960884,
+          "jp_raw_hex": "834b835c838a839382aa93fc82c182bd83578346838a8aca",
+          "source_en_offset": 3571584,
+          "source_en_pointer_offset": 2962804,
+          "source_en_raw_hex": "41206675656c2074616e6b20636f6e7461696e696e67206761736f6c696e652e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0162",
+        "item_id": 162,
+        "jp": {
+          "index": 186,
+          "item_id": 162,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2960864,
+          "name": {
+            "offset": 3565696,
+            "text": "ジェリ缶（ガ）",
+            "raw_hex": "83578346838a8aca8169834b816a",
+            "pointer_offset": 2960880
+          },
+          "description": {
+            "offset": 3565712,
+            "text": "ガソリンが入ったジェリ缶",
+            "raw_hex": "834b835c838a839382aa93fc82c182bd83578346838a8aca",
+            "pointer_offset": 2960884
+          },
+          "model": {
+            "offset": 3565744,
+            "text": "item_0162_JERIKAN_FULL.imd",
+            "raw_hex": "6974656d5f303136325f4a4552494b414e5f46554c4c2e696d64",
+            "pointer_offset": 2960908
+          }
+        },
+        "source_en": {
+          "index": 186,
+          "item_id": 162,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2962784,
+          "name": {
+            "offset": 3571568,
+            "text": "Gasoline Tank",
+            "raw_hex": "4761736f6c696e652054616e6b",
+            "pointer_offset": 2962800
+          },
+          "description": {
+            "offset": 3571584,
+            "text": "A fuel tank containing gasoline.",
+            "raw_hex": "41206675656c2074616e6b20636f6e7461696e696e67206761736f6c696e652e",
+            "pointer_offset": 2962804
+          },
+          "model": {
+            "offset": 3571632,
+            "text": "item_0162_JERIKAN_FULL.imd",
+            "raw_hex": "6974656d5f303136325f4a4552494b414e5f46554c4c2e696d64",
+            "pointer_offset": 2962828
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated",
+      "model_status": "absent_textual_candidate",
+      "source_mes_keys": [
+        "MES_03_11_00_153_EVE",
+        "MES_03_11_00_154_EVE"
+      ],
+      "source_unmarked_keys": [
+        "M3_11_00.BIN:record@0x00017900"
+      ],
+      "item_binding_questions": [
+        "Fuel dialogue153/154 and notification17900 mention refill/jerrycan gasoline; exact replacement ID/grant/use code untraced. Added associated filled state as textual candidate, not model or runtime proof."
+      ]
+    }
+  ],
+  "documents": [],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0004",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0053",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0058",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0180",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0181",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0182",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0503",
+      "source": "translation/segments/S01/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0504",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0549",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0600",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0607",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0608",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0609",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0619",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0625",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0634",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0635",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0514",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0535",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0551",
+      "source": "translation/segments/S12/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0134",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0138",
+      "source": "translation/chapter1/items_catalog.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0063",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0132",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0015",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0119",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0025",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0037",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0249",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0189",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0229",
+      "source": "translation/segments/S12/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0411",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0438",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0454",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0455",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0456",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0059",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    }
+  ],
+  "runtime_verified": false
+}

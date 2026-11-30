@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "revision": 4,
+  "language": "en",
+  "status": "integrated_runtime_pending",
+  "archives": ["TTBL/GLOBAL.DAT", "TTBL/INFO.DAT"],
+  "members": [12522, 12523, 12524, 12535, 12578],
+  "map_title": "US image/CLUT, JP header",
+  "district": {"slot": 0, "x": 8, "lines": ["Nirasawa", "District"], "reading_status": "proposed_project_reading", "other_slots": "unchanged JP"},
+  "font": "FONTALL",
+  "card": {
+    "title": {"text": "Local Update", "x": 17, "y": 7, "size": 20},
+    "damage": {"text": "Damage", "x": 34, "y": 148, "size": 16},
+    "weather": {"text": "Weather", "x": 34, "y": 177, "size": 16},
+    "slash_x": 92,
+    "erase_rectangles": [[16, 8, 91, 28], [35, 146, 84, 164], [35, 175, 84, 192]],
+    "paper_sample_x": 118
+  },
+  "values": "US image/CLUT12535 with JP header; all original slots retained",
+  "sprite_value_x_delta": 12,
+  "damage_first_x_delta": 16,
+  "value_y_delta": {"damage": 4, "weather": 3},
+  "value_glyphs": {"rain_y": 80, "flood_y": 0, "snow_y": 25},
+  "string_rendered_elements": "location/current/four dates now explicitly requested; surname unchanged",
+  "iso_integration": "native_map_v1, EN ISO built by user request on2026-11-29; see build/build_report.json",
+  "ai_mockup": "assets/graphics/map-prototype/map-screen-en-prototype.png is NOT a game asset; never use as input"
+}

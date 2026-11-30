@@ -1,0 +1,30 @@
+{
+  "segment": "S16",
+  "coordinator": "/root",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+  "english_editorial_review": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+  "source_validation": "passed_separately",
+  "review_sources": [
+    "translation/reviews/S16/coverage.json",
+    "translation/reviews/S16/findings.json",
+    "translation/reviews/S16/recheck.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/S16/scene.json": "29b4375f516b6c35b1cd8806d0f44a06443ea82d1f496588fb2e3598a19269f8",
+    "translation/segments/S16/unmarked.json": "74358a41872aed43e59d09cbb69d3bf4aee971a66f49c8708db2fb9e43fd78b4",
+    "translation/segments/S16/items.json": "d150472b52c7d455e5ddd9a19620d2960d78d98a3e473bd456eaabd7b798bc8d",
+    "translation/segments/S16/global_dependencies.json": "cd1fdeafbd6342d9885246f2e4884d036ecaef5cd0f4b7b8a1ac1b1abba23a44"
+  },
+  "layout_status": "pending_actual_profiles_wrapping_dynamic_width_buffers",
+  "timing_status": "unknown_intervals_block_layout_acceptance",
+  "timing_source": "translation/segments/S16/timing_status.json",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Manual stages only; context questions remain in reviews.",
+  "open_checks_source": [
+    "translation/segments/S16/scene-card.md",
+    "translation/reviews/S16/"
+  ]
+}

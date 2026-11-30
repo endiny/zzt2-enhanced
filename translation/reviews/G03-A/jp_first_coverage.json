@@ -1,0 +1,447 @@
+{
+  "segment": "G03-A",
+  "reviewer": "/root/author_t01 independent of root-authored G03",
+  "method": "Each JP record first read without EN, then all US/EN compared manually; script formats the recorded manual result only.",
+  "keys": [
+    {
+      "key": "SLPS_256.06:record@0x002DA880",
+      "jp": "ＰＡＵＳＥ",
+      "source_en": "PAUSE",
+      "target_en": "PAUSE",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DA8A0",
+      "jp": "ＣＯＮＴＩＮＵＥ",
+      "source_en": "CONTINUE",
+      "target_en": "CONTINUE",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DA8C0",
+      "jp": "ＥＸＩＴ",
+      "source_en": "EXIT",
+      "target_en": "EXIT",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DA8E0",
+      "jp": "ＹＥＳ",
+      "source_en": "Yes",
+      "target_en": "Yes",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DA900",
+      "jp": "ＮＯ",
+      "source_en": "No",
+      "target_en": "No",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DA920",
+      "jp": "ＥＸＩＴ？",
+      "source_en": "Do you wish to exit?",
+      "target_en": "Do you wish to exit?",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DA940",
+      "jp": "通常画面に戻ります",
+      "source_en": "Return to game.",
+      "target_en": "Return to game.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DA960",
+      "jp": "ゲームを終了してタイトル画面に戻ります",
+      "source_en": "End game and return to Title Screen.",
+      "target_en": "End game and return to Title Screen.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DA980",
+      "jp": "ゲームを終了して選択画面に戻ります",
+      "source_en": "End game and return to Main Menu.",
+      "target_en": "End game and return to the selection screen.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319B84",
+      "jp": " ",
+      "source_en": null,
+      "target_en": " ",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319E50",
+      "jp": "タイトル画面へ戻ります",
+      "source_en": "Return to Title Screen?",
+      "target_en": "Return to the Title Screen.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Pause/return labels checked individually; declarative JP return text distinguished from US question. Original whitespace preserved without invented content."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319E70",
+      "jp": "基本移動",
+      "source_en": "Basic Movement",
+      "target_en": "Basic Movement",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319E90",
+      "jp": "調べる・話す",
+      "source_en": "Search and Talk",
+      "target_en": "Search and Talk",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319EB0",
+      "jp": "アイテムを取る",
+      "source_en": "Pick up an Item",
+      "target_en": "Pick up an Item",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319ED0",
+      "jp": "アイテムを使う",
+      "source_en": "Use an Item",
+      "target_en": "Use an Item",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319EF0",
+      "jp": "濡れる",
+      "source_en": "",
+      "target_en": "Getting Wet",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319F10",
+      "jp": "あたたまりポイント",
+      "source_en": "Survival Point",
+      "target_en": "Warming Points",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319F30",
+      "jp": "叫ぶ",
+      "source_en": "Shout",
+      "target_en": "Shout",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319F50",
+      "jp": "運ぶ",
+      "source_en": "Carry",
+      "target_en": "Carry",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319F70",
+      "jp": "ほふく",
+      "source_en": "Crawl",
+      "target_en": "Crawl",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319F90",
+      "jp": "ジャンプ",
+      "source_en": "Jump",
+      "target_en": "Jump",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319FB0",
+      "jp": "ぶら下がる・よじ登る",
+      "source_en": "Hang and Climb",
+      "target_en": "Hang and Climb",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319FD0",
+      "jp": "段差を登る",
+      "source_en": "Go Over Objects",
+      "target_en": "Climb a Step",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00319FF0",
+      "jp": "はしご",
+      "source_en": "Ladder",
+      "target_en": "Ladder",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031A010",
+      "jp": "歩く",
+      "source_en": "Walk",
+      "target_en": "Walk",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031A030",
+      "jp": "ぶら下がる・降りる",
+      "source_en": "Hang and Descend",
+      "target_en": "Hang and Descend",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031A050",
+      "jp": "水流",
+      "source_en": "Deal with the Current",
+      "target_en": "Water Currents",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031A070",
+      "jp": "しがみつく",
+      "source_en": "Cling",
+      "target_en": "Cling",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031A090",
+      "jp": "しがみつき移動",
+      "source_en": "Cling and Move",
+      "target_en": "Cling and Move",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031A0D0",
+      "jp": "次の部屋にお入りください",
+      "source_en": "Proceed to the next room.",
+      "target_en": "Proceed to the next room.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031A110",
+      "jp": "富坂市民災害センターで、　　　　\n災害を疑似体験することができます",
+      "source_en": "Experience a realistic disaster \nsimulation at the Relief Center.",
+      "target_en": "You can experience simulated disasters\nat the Tomisaka Civic Disaster Center.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Tutorial/action headings and civic disaster-center description read as group; actual renderer and cross-package label spelling remain separate."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031A9E0",
+      "jp": "お互い限界が近いみたい",
+      "source_en": "We're both pushing our limits.",
+      "target_en": "We both seem close to our limits.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AA00",
+      "jp": "大丈夫ですか　もう少しがんばりましょう",
+      "source_en": "Are you all right? \nHang in there.",
+      "target_en": "Are you all right? Let's keep going a little longer.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AA20",
+      "jp": "大丈夫ですか　元気出してください",
+      "source_en": "Are you okay?\nKeep it up.",
+      "target_en": "Are you okay? Keep your spirits up.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AA40",
+      "jp": "大丈夫ですか　無理は禁物ですよ",
+      "source_en": "Are you all right? \nYou shouldn't push so hard. ",
+      "target_en": "Are you all right? You shouldn't push so hard.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AA60",
+      "jp": "ありがとう　何とかなりそうです",
+      "source_en": "Thank you. \nI think I'll be fine.",
+      "target_en": "Thank you. I think I'll be fine.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AA80",
+      "jp": "どこかであたたまらないと…危険ですね",
+      "source_en": "We really need to find a place\nto warm up...\n",
+      "target_en": "If we don't warm up somewhere... we'll be in danger.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AAA0",
+      "jp": "ありがとう　元気が出てきました",
+      "source_en": "Thank you.\nI'm feeling better.",
+      "target_en": "Thank you. I'm feeling better.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AAC0",
+      "jp": "ありがとう　命拾いしました",
+      "source_en": "Thank you. \nYou saved my life.",
+      "target_en": "Thank you. You saved my life.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AAE0",
+      "jp": "動けるうちに　温かい場所を探しましょう",
+      "source_en": "Let's find a place to warm up while\nwe can still move.",
+      "target_en": "Let's find a place to warm up while we can still move.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AB00",
+      "jp": "ふざけてないで　安全な場所へ行きましょう",
+      "source_en": "Stop messing around.\nLet's find a safe place.",
+      "target_en": "Stop messing around. Let's find a safe place.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AB20",
+      "jp": "[PIL,1]さん　どういうつもりですか？",
+      "source_en": "What are you thinking?",
+      "target_en": "[PIL,1], what are you thinking?",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AB40",
+      "jp": "[PIF,1]さん　どういうつもりですか？",
+      "source_en": "[PIF,1], what are you thinking?",
+      "target_en": "[PIF,1], what are you thinking?",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AB60",
+      "jp": "[PIL,1]さん…あったか…い",
+      "source_en": "You...are...warm...",
+      "target_en": "[PIL,1]... You're... warm...",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031AB80",
+      "jp": "[PIF,1]さん…あったか…い",
+      "source_en": "[PIF,1]... You...are...warm...",
+      "target_en": "[PIF,1]... You're... warm...",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0031ABA0",
+      "jp": "しっかりして…お願い…",
+      "source_en": "Come on...",
+      "target_en": "Hang in there... Please...",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Full companion-reaction group checked: uncertainty, both-participant scope, help/warmth/danger/reproach, PIL/PIF and pauses retained."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0032EBD0",
+      "jp": "ボートがある。\n運びますか？",
+      "source_en": "There is an inflatable boat.\nDo you wish to carry it?",
+      "target_en": "There's a boat.\nDo you wish to carry it?",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Boat/stretcher carry/place prompts and all Yes/No answers checked together; no added inflatable or here in final stretcher question."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0032EBF0",
+      "jp": "はい",
+      "source_en": "Yes",
+      "target_en": "Yes",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Boat/stretcher carry/place prompts and all Yes/No answers checked together; no added inflatable or here in final stretcher question."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0032EC10",
+      "jp": "いいえ",
+      "source_en": "No",
+      "target_en": "No",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Boat/stretcher carry/place prompts and all Yes/No answers checked together; no added inflatable or here in final stretcher question."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0032EC30",
+      "jp": "ボートをここに降ろしますか？",
+      "source_en": "Do you want to place the boat here?",
+      "target_en": "Do you want to place the boat here?",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Boat/stretcher carry/place prompts and all Yes/No answers checked together; no added inflatable or here in final stretcher question."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0032EC50",
+      "jp": "はい",
+      "source_en": "Yes",
+      "target_en": "Yes",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Boat/stretcher carry/place prompts and all Yes/No answers checked together; no added inflatable or here in final stretcher question."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0032EC70",
+      "jp": "いいえ",
+      "source_en": "No",
+      "target_en": "No",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Boat/stretcher carry/place prompts and all Yes/No answers checked together; no added inflatable or here in final stretcher question."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0032EC90",
+      "jp": "ここに降ろすことはできません。",
+      "source_en": "You cannot place the boat here.",
+      "target_en": "You cannot place the boat here.",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Boat/stretcher carry/place prompts and all Yes/No answers checked together; no added inflatable or here in final stretcher question."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0032ECB0",
+      "jp": "担架を運びますか？",
+      "source_en": "Do you want to carry the stretcher?",
+      "target_en": "Do you want to carry the stretcher?",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Boat/stretcher carry/place prompts and all Yes/No answers checked together; no added inflatable or here in final stretcher question."
+    },
+    {
+      "key": "SLPS_256.06:record@0x0032ECD0",
+      "jp": "担架を降ろしますか？",
+      "source_en": "Do you want to place stretcher here?",
+      "target_en": "Do you want to put the stretcher down?",
+      "verdict": "accepted_for_semantic_editorial_scope",
+      "manual_note": "Boat/stretcher carry/place prompts and all Yes/No answers checked together; no added inflatable or here in final stretcher question."
+    }
+  ]
+}

@@ -1,0 +1,1672 @@
+{
+  "segment": "S18",
+  "status": "draft",
+  "items": [
+    {
+      "key": "ITEM_0606",
+      "item_id": 606,
+      "global_table_index": 58,
+      "category": 1,
+      "model": "item_0606_coat_r_pl02_map.imd",
+      "record_offset": 2951136,
+      "jp": {
+        "name": "毛皮のコート",
+        "description": "上質な毛皮を豪勢に使い\n気品に満ちた女性用の上着"
+      },
+      "source_en": {
+        "name": "Fur Coat",
+        "description": "An elegant coat made with lots\nof fine animal hair.  "
+      },
+      "target_en": {
+        "name": "Fur Coat",
+        "description": "An elegant women's coat made with lavish amounts of fine fur."
+      },
+      "fields": {
+        "name": {
+          "offset": 3553040,
+          "pointer_offset": 2951152,
+          "jp_raw_hex": "96d194e782cc8352815b8367",
+          "source_en_offset": 3558048,
+          "source_en_pointer_offset": 2953072,
+          "source_en_raw_hex": "46757220436f6174"
+        },
+        "description": {
+          "offset": 3553056,
+          "pointer_offset": 2951156,
+          "jp_raw_hex": "8fe38ebf82c896d194e782f08d8b90a882c98e6782a20a8b43956982c9969e82bf82bd8f9790ab977082cc8fe39285",
+          "source_en_offset": 3558064,
+          "source_en_pointer_offset": 2953076,
+          "source_en_raw_hex": "416e20656c6567616e7420636f6174206d6164652077697468206c6f74730a6f662066696e6520616e696d616c20686169722e2020"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0606",
+        "item_id": 606,
+        "jp": {
+          "index": 58,
+          "item_id": 606,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2951136,
+          "name": {
+            "offset": 3553040,
+            "text": "毛皮のコート",
+            "raw_hex": "96d194e782cc8352815b8367",
+            "pointer_offset": 2951152
+          },
+          "description": {
+            "offset": 3553056,
+            "text": "上質な毛皮を豪勢に使い\n気品に満ちた女性用の上着",
+            "raw_hex": "8fe38ebf82c896d194e782f08d8b90a882c98e6782a20a8b43956982c9969e82bf82bd8f9790ab977082cc8fe39285",
+            "pointer_offset": 2951156
+          },
+          "model": {
+            "offset": 3553104,
+            "text": "item_0606_coat_r_pl02_map.imd",
+            "raw_hex": "6974656d5f303630365f636f61745f725f706c30325f6d61702e696d64",
+            "pointer_offset": 2951180
+          }
+        },
+        "source_en": {
+          "index": 58,
+          "item_id": 606,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2953056,
+          "name": {
+            "offset": 3558048,
+            "text": "Fur Coat",
+            "raw_hex": "46757220436f6174",
+            "pointer_offset": 2953072
+          },
+          "description": {
+            "offset": 3558064,
+            "text": "An elegant coat made with lots\nof fine animal hair.  ",
+            "raw_hex": "416e20656c6567616e7420636f6174206d6164652077697468206c6f74730a6f662066696e6520616e696d616c20686169722e2020",
+            "pointer_offset": 2953076
+          },
+          "model": {
+            "offset": 3558128,
+            "text": "item_0606_coat_r_pl02_map.imd",
+            "raw_hex": "6974656d5f303630365f636f61745f725f706c30325f6d61702e696d64",
+            "pointer_offset": 2953100
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0513",
+      "item_id": 513,
+      "global_table_index": 114,
+      "category": 1,
+      "model": "item_0513_other_d_pl01_map.imd",
+      "record_offset": 2955392,
+      "jp": {
+        "name": "ウサギ耳",
+        "description": "身につける者の心を弾ませる\nウサギの被り物"
+      },
+      "source_en": {
+        "name": "Bunny Ears",
+        "description": "A costume accessory, which has\nfun written all over them."
+      },
+      "target_en": {
+        "name": "Bunny Ears",
+        "description": "A rabbit headpiece that lifts the wearer's spirits."
+      },
+      "fields": {
+        "name": {
+          "offset": 3558784,
+          "pointer_offset": 2955408,
+          "jp_raw_hex": "83458354834d8ea8",
+          "source_en_offset": 3563728,
+          "source_en_pointer_offset": 2957328,
+          "source_en_raw_hex": "42756e6e792045617273"
+        },
+        "description": {
+          "offset": 3558800,
+          "pointer_offset": 2955412,
+          "jp_raw_hex": "906782c982c282af82e98ed282cc905382f0926582dc82b982e90a83458354834d82cc94ed82e895a8",
+          "source_en_offset": 3563744,
+          "source_en_pointer_offset": 2957332,
+          "source_en_raw_hex": "4120636f7374756d65206163636573736f72792c207768696368206861730a66756e207772697474656e20616c6c206f766572207468656d2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0513",
+        "item_id": 513,
+        "jp": {
+          "index": 114,
+          "item_id": 513,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2955392,
+          "name": {
+            "offset": 3558784,
+            "text": "ウサギ耳",
+            "raw_hex": "83458354834d8ea8",
+            "pointer_offset": 2955408
+          },
+          "description": {
+            "offset": 3558800,
+            "text": "身につける者の心を弾ませる\nウサギの被り物",
+            "raw_hex": "906782c982c282af82e98ed282cc905382f0926582dc82b982e90a83458354834d82cc94ed82e895a8",
+            "pointer_offset": 2955412
+          },
+          "model": {
+            "offset": 3558848,
+            "text": "item_0513_other_d_pl01_map.imd",
+            "raw_hex": "6974656d5f303531335f6f746865725f645f706c30315f6d61702e696d64",
+            "pointer_offset": 2955436
+          }
+        },
+        "source_en": {
+          "index": 114,
+          "item_id": 513,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2957312,
+          "name": {
+            "offset": 3563728,
+            "text": "Bunny Ears",
+            "raw_hex": "42756e6e792045617273",
+            "pointer_offset": 2957328
+          },
+          "description": {
+            "offset": 3563744,
+            "text": "A costume accessory, which has\nfun written all over them.",
+            "raw_hex": "4120636f7374756d65206163636573736f72792c207768696368206861730a66756e207772697474656e20616c6c206f766572207468656d2e",
+            "pointer_offset": 2957332
+          },
+          "model": {
+            "offset": 3563808,
+            "text": "item_0513_other_d_pl01_map.imd",
+            "raw_hex": "6974656d5f303531335f6f746865725f645f706c30315f6d61702e696d64",
+            "pointer_offset": 2957356
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0232",
+      "item_id": 232,
+      "global_table_index": 140,
+      "category": 2,
+      "model": "ITEM_0232_SPORTS_BAG_map.imd",
+      "record_offset": 2957368,
+      "jp": {
+        "name": "スポーツバッグ",
+        "description": "富坂商業高校指定のスポーツバッグ\n肩にかけて持ち運ぶ生徒が多いらしい"
+      },
+      "source_en": {
+        "name": "Sports Bag ",
+        "description": "A sports bag, which belonged to a\nDel Ray High School student."
+      },
+      "target_en": {
+        "name": "Sports Bag",
+        "description": "The designated sports bag for Tomisaka Commercial High School. Many students apparently carry it over their shoulders."
+      },
+      "fields": {
+        "name": {
+          "offset": 3561336,
+          "pointer_offset": 2957384,
+          "jp_raw_hex": "8358837c815b8363836f8362834f",
+          "source_en_offset": 3566680,
+          "source_en_pointer_offset": 2959304,
+          "source_en_raw_hex": "53706f7274732042616720"
+        },
+        "description": {
+          "offset": 3561360,
+          "pointer_offset": 2957388,
+          "jp_raw_hex": "95788de28fa48bc68d828d5a8e7792e882cc8358837c815b8363836f8362834f0a8ca882c982a982af82c48e9d82bf895e82d490b6936b82aa91bd82a282e782b582a2",
+          "source_en_offset": 3566704,
+          "source_en_pointer_offset": 2959308,
+          "source_en_raw_hex": "412073706f727473206261672c2077686963682062656c6f6e67656420746f20610a44656c205261792048696768205363686f6f6c2073747564656e742e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0232",
+        "item_id": 232,
+        "jp": {
+          "index": 140,
+          "item_id": 232,
+          "category": 2,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2957368,
+          "name": {
+            "offset": 3561336,
+            "text": "スポーツバッグ",
+            "raw_hex": "8358837c815b8363836f8362834f",
+            "pointer_offset": 2957384
+          },
+          "description": {
+            "offset": 3561360,
+            "text": "富坂商業高校指定のスポーツバッグ\n肩にかけて持ち運ぶ生徒が多いらしい",
+            "raw_hex": "95788de28fa48bc68d828d5a8e7792e882cc8358837c815b8363836f8362834f0a8ca882c982a982af82c48e9d82bf895e82d490b6936b82aa91bd82a282e782b582a2",
+            "pointer_offset": 2957388
+          },
+          "model": {
+            "offset": 3561440,
+            "text": "ITEM_0232_SPORTS_BAG_map.imd",
+            "raw_hex": "4954454d5f303233325f53504f5254535f4241475f6d61702e696d64",
+            "pointer_offset": 2957412
+          }
+        },
+        "source_en": {
+          "index": 140,
+          "item_id": 232,
+          "category": 2,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2959288,
+          "name": {
+            "offset": 3566680,
+            "text": "Sports Bag ",
+            "raw_hex": "53706f7274732042616720",
+            "pointer_offset": 2959304
+          },
+          "description": {
+            "offset": 3566704,
+            "text": "A sports bag, which belonged to a\nDel Ray High School student.",
+            "raw_hex": "412073706f727473206261672c2077686963682062656c6f6e67656420746f20610a44656c205261792048696768205363686f6f6c2073747564656e742e",
+            "pointer_offset": 2959308
+          },
+          "model": {
+            "offset": 3566768,
+            "text": "ITEM_0232_SPORTS_BAG_map.imd",
+            "raw_hex": "4954454d5f303233325f53504f5254535f4241475f6d61702e696d64",
+            "pointer_offset": 2959332
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0151",
+      "item_id": 151,
+      "global_table_index": 147,
+      "category": 3,
+      "model": "item_0151_MOP.imd",
+      "record_offset": 2957900,
+      "jp": {
+        "name": "モップ",
+        "description": "トイレの床をキレイにみがく\n清掃用のモップ"
+      },
+      "source_en": {
+        "name": "Mop",
+        "description": "A scrubbing mop for cleaning floors. "
+      },
+      "target_en": {
+        "name": "Mop",
+        "description": "A cleaning mop for scrubbing restroom floors."
+      },
+      "fields": {
+        "name": {
+          "offset": 3561944,
+          "pointer_offset": 2957916,
+          "jp_raw_hex": "838283628376",
+          "source_en_offset": 3567416,
+          "source_en_pointer_offset": 2959836,
+          "source_en_raw_hex": "4d6f70"
+        },
+        "description": {
+          "offset": 3561952,
+          "pointer_offset": 2957920,
+          "jp_raw_hex": "83678343838c82cc8fb082f0834c838c834382c982dd82aa82ad0a90b4917c977082cc838283628376",
+          "source_en_offset": 3567424,
+          "source_en_pointer_offset": 2959840,
+          "source_en_raw_hex": "4120736372756262696e67206d6f7020666f7220636c65616e696e6720666c6f6f72732e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0151",
+        "item_id": 151,
+        "jp": {
+          "index": 147,
+          "item_id": 151,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2957900,
+          "name": {
+            "offset": 3561944,
+            "text": "モップ",
+            "raw_hex": "838283628376",
+            "pointer_offset": 2957916
+          },
+          "description": {
+            "offset": 3561952,
+            "text": "トイレの床をキレイにみがく\n清掃用のモップ",
+            "raw_hex": "83678343838c82cc8fb082f0834c838c834382c982dd82aa82ad0a90b4917c977082cc838283628376",
+            "pointer_offset": 2957920
+          },
+          "model": {
+            "offset": 3562000,
+            "text": "item_0151_MOP.imd",
+            "raw_hex": "6974656d5f303135315f4d4f502e696d64",
+            "pointer_offset": 2957944
+          }
+        },
+        "source_en": {
+          "index": 147,
+          "item_id": 151,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2959820,
+          "name": {
+            "offset": 3567416,
+            "text": "Mop",
+            "raw_hex": "4d6f70",
+            "pointer_offset": 2959836
+          },
+          "description": {
+            "offset": 3567424,
+            "text": "A scrubbing mop for cleaning floors. ",
+            "raw_hex": "4120736372756262696e67206d6f7020666f7220636c65616e696e6720666c6f6f72732e20",
+            "pointer_offset": 2959840
+          },
+          "model": {
+            "offset": 3567472,
+            "text": "item_0151_MOP.imd",
+            "raw_hex": "6974656d5f303135315f4d4f502e696d64",
+            "pointer_offset": 2959864
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0254",
+      "item_id": 254,
+      "global_table_index": 210,
+      "category": 3,
+      "model": "ITEM_0254_SYOUKA_HOSE.imd",
+      "record_offset": 2962688,
+      "jp": {
+        "name": "消火ホース",
+        "description": "消火栓の扉の内側に取り付けられていた"
+      },
+      "source_en": {
+        "name": "Fire Hose ",
+        "description": "A water hose that was once\nattached to a fire hydrant."
+      },
+      "target_en": {
+        "name": "Fire Hose",
+        "description": "It was attached to the inside of the fire-hydrant cabinet door."
+      },
+      "fields": {
+        "name": {
+          "offset": 3567896,
+          "pointer_offset": 2962704,
+          "jp_raw_hex": "8fc189ce837a815b8358",
+          "source_en_offset": 3574024,
+          "source_en_pointer_offset": 2964624,
+          "source_en_raw_hex": "4669726520486f736520"
+        },
+        "description": {
+          "offset": 3567920,
+          "pointer_offset": 2962708,
+          "jp_raw_hex": "8fc189ce90f082cc94e082cc93e091a482c98ee682e8957482af82e782ea82c482a282bd",
+          "source_en_offset": 3574048,
+          "source_en_pointer_offset": 2964628,
+          "source_en_raw_hex": "4120776174657220686f7365207468617420776173206f6e63650a617474616368656420746f206120666972652068796472616e742e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0254",
+        "item_id": 254,
+        "jp": {
+          "index": 210,
+          "item_id": 254,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2962688,
+          "name": {
+            "offset": 3567896,
+            "text": "消火ホース",
+            "raw_hex": "8fc189ce837a815b8358",
+            "pointer_offset": 2962704
+          },
+          "description": {
+            "offset": 3567920,
+            "text": "消火栓の扉の内側に取り付けられていた",
+            "raw_hex": "8fc189ce90f082cc94e082cc93e091a482c98ee682e8957482af82e782ea82c482a282bd",
+            "pointer_offset": 2962708
+          },
+          "model": {
+            "offset": 3567968,
+            "text": "ITEM_0254_SYOUKA_HOSE.imd",
+            "raw_hex": "4954454d5f303235345f53594f554b415f484f53452e696d64",
+            "pointer_offset": 2962732
+          }
+        },
+        "source_en": {
+          "index": 210,
+          "item_id": 254,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2964608,
+          "name": {
+            "offset": 3574024,
+            "text": "Fire Hose ",
+            "raw_hex": "4669726520486f736520",
+            "pointer_offset": 2964624
+          },
+          "description": {
+            "offset": 3574048,
+            "text": "A water hose that was once\nattached to a fire hydrant.",
+            "raw_hex": "4120776174657220686f7365207468617420776173206f6e63650a617474616368656420746f206120666972652068796472616e742e",
+            "pointer_offset": 2964628
+          },
+          "model": {
+            "offset": 3574112,
+            "text": "ITEM_0254_SYOUKA_HOSE.imd",
+            "raw_hex": "4954454d5f303235345f53594f554b415f484f53452e696d64",
+            "pointer_offset": 2964652
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0255",
+      "item_id": 255,
+      "global_table_index": 211,
+      "category": 3,
+      "model": "ITEM_0255_SALAD_OIL.imd",
+      "record_offset": 2962764,
+      "jp": {
+        "name": "サラダ油",
+        "description": "不純物の少ない食用の油"
+      },
+      "source_en": {
+        "name": "Vegetable Oil",
+        "description": "Edible oil that contains few impurities."
+      },
+      "target_en": {
+        "name": "Vegetable Oil",
+        "description": "Edible oil with few impurities."
+      },
+      "fields": {
+        "name": {
+          "offset": 3568000,
+          "pointer_offset": 2962780,
+          "jp_raw_hex": "83548389835f96fb",
+          "source_en_offset": 3574144,
+          "source_en_pointer_offset": 2964700,
+          "source_en_raw_hex": "566567657461626c65204f696c"
+        },
+        "description": {
+          "offset": 3568016,
+          "pointer_offset": 2962784,
+          "jp_raw_hex": "95738f8395a882cc8fad82c882a29048977082cc96fb",
+          "source_en_offset": 3574160,
+          "source_en_pointer_offset": 2964704,
+          "source_en_raw_hex": "456469626c65206f696c207468617420636f6e7461696e732066657720696d70757269746965732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0255",
+        "item_id": 255,
+        "jp": {
+          "index": 211,
+          "item_id": 255,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2962764,
+          "name": {
+            "offset": 3568000,
+            "text": "サラダ油",
+            "raw_hex": "83548389835f96fb",
+            "pointer_offset": 2962780
+          },
+          "description": {
+            "offset": 3568016,
+            "text": "不純物の少ない食用の油",
+            "raw_hex": "95738f8395a882cc8fad82c882a29048977082cc96fb",
+            "pointer_offset": 2962784
+          },
+          "model": {
+            "offset": 3568048,
+            "text": "ITEM_0255_SALAD_OIL.imd",
+            "raw_hex": "4954454d5f303235355f53414c41445f4f494c2e696d64",
+            "pointer_offset": 2962808
+          }
+        },
+        "source_en": {
+          "index": 211,
+          "item_id": 255,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2964684,
+          "name": {
+            "offset": 3574144,
+            "text": "Vegetable Oil",
+            "raw_hex": "566567657461626c65204f696c",
+            "pointer_offset": 2964700
+          },
+          "description": {
+            "offset": 3574160,
+            "text": "Edible oil that contains few impurities.",
+            "raw_hex": "456469626c65206f696c207468617420636f6e7461696e732066657720696d70757269746965732e",
+            "pointer_offset": 2964704
+          },
+          "model": {
+            "offset": 3574208,
+            "text": "ITEM_0255_SALAD_OIL.imd",
+            "raw_hex": "4954454d5f303235355f53414c41445f4f494c2e696d64",
+            "pointer_offset": 2964728
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0256",
+      "item_id": 256,
+      "global_table_index": 270,
+      "category": 11,
+      "model": "ITEM_0256_GAKKYU_NISSI.imd",
+      "record_offset": 2967248,
+      "jp": {
+        "name": "学級日誌",
+        "description": "富坂商業高等学校　普通科\n１年Ａ組の学級日誌"
+      },
+      "source_en": {
+        "name": "Class Journal",
+        "description": "A journal for classroom A at\nDel Ray High School.  "
+      },
+      "target_en": {
+        "name": "Class Journal",
+        "description": "The class journal for Year 1, Class A of the general course at Tomisaka Commercial High School."
+      },
+      "fields": {
+        "name": {
+          "offset": 3572336,
+          "pointer_offset": 2967264,
+          "jp_raw_hex": "8a778b8993fa8e8f",
+          "source_en_offset": 3579424,
+          "source_en_pointer_offset": 2969184,
+          "source_en_raw_hex": "436c617373204a6f75726e616c"
+        },
+        "description": {
+          "offset": 3572352,
+          "pointer_offset": 2967268,
+          "jp_raw_hex": "95788de28fa48bc68d8293998a778d5a8140958192ca89c80a8250944e8260916782cc8a778b8993fa8e8f",
+          "source_en_offset": 3579440,
+          "source_en_pointer_offset": 2969188,
+          "source_en_raw_hex": "41206a6f75726e616c20666f7220636c617373726f6f6d20412061740a44656c205261792048696768205363686f6f6c2e2020"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0256",
+        "item_id": 256,
+        "jp": {
+          "index": 270,
+          "item_id": 256,
+          "category": 11,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2967248,
+          "name": {
+            "offset": 3572336,
+            "text": "学級日誌",
+            "raw_hex": "8a778b8993fa8e8f",
+            "pointer_offset": 2967264
+          },
+          "description": {
+            "offset": 3572352,
+            "text": "富坂商業高等学校　普通科\n１年Ａ組の学級日誌",
+            "raw_hex": "95788de28fa48bc68d8293998a778d5a8140958192ca89c80a8250944e8260916782cc8a778b8993fa8e8f",
+            "pointer_offset": 2967268
+          },
+          "model": {
+            "offset": 3572400,
+            "text": "ITEM_0256_GAKKYU_NISSI.imd",
+            "raw_hex": "4954454d5f303235365f47414b4b59555f4e495353492e696d64",
+            "pointer_offset": 2967292
+          }
+        },
+        "source_en": {
+          "index": 270,
+          "item_id": 256,
+          "category": 11,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2969168,
+          "name": {
+            "offset": 3579424,
+            "text": "Class Journal",
+            "raw_hex": "436c617373204a6f75726e616c",
+            "pointer_offset": 2969184
+          },
+          "description": {
+            "offset": 3579440,
+            "text": "A journal for classroom A at\nDel Ray High School.  ",
+            "raw_hex": "41206a6f75726e616c20666f7220636c617373726f6f6d20412061740a44656c205261792048696768205363686f6f6c2e2020",
+            "pointer_offset": 2969188
+          },
+          "model": {
+            "offset": 3579504,
+            "text": "ITEM_0256_GAKKYU_NISSI.imd",
+            "raw_hex": "4954454d5f303235365f47414b4b59555f4e495353492e696d64",
+            "pointer_offset": 2969212
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0257",
+      "item_id": 257,
+      "global_table_index": 271,
+      "category": 11,
+      "model": "ITEM_0257_TUUCHIHYO.imd",
+      "record_offset": 2967324,
+      "jp": {
+        "name": "通知表",
+        "description": "[PIL,4][PIF,4]の通知表"
+      },
+      "source_en": {
+        "name": "Report Card",
+        "description": "[PIF,4] [PIL,4]'s report card."
+      },
+      "target_en": {
+        "name": "Report Card",
+        "description": "[PIL,4] [PIF,4]'s report card."
+      },
+      "fields": {
+        "name": {
+          "offset": 3572432,
+          "pointer_offset": 2967340,
+          "jp_raw_hex": "92ca926d955c",
+          "source_en_offset": 3579536,
+          "source_en_pointer_offset": 2969260,
+          "source_en_raw_hex": "5265706f72742043617264"
+        },
+        "description": {
+          "offset": 3572448,
+          "pointer_offset": 2967344,
+          "jp_raw_hex": "5b50494c2c345d5b5049462c345d82cc92ca926d955c",
+          "source_en_offset": 3579552,
+          "source_en_pointer_offset": 2969264,
+          "source_en_raw_hex": "5b5049462c345d205b50494c2c345d2773207265706f727420636172642e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0257",
+        "item_id": 257,
+        "jp": {
+          "index": 271,
+          "item_id": 257,
+          "category": 11,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2967324,
+          "name": {
+            "offset": 3572432,
+            "text": "通知表",
+            "raw_hex": "92ca926d955c",
+            "pointer_offset": 2967340
+          },
+          "description": {
+            "offset": 3572448,
+            "text": "[PIL,4][PIF,4]の通知表",
+            "raw_hex": "5b50494c2c345d5b5049462c345d82cc92ca926d955c",
+            "pointer_offset": 2967344
+          },
+          "model": {
+            "offset": 3572480,
+            "text": "ITEM_0257_TUUCHIHYO.imd",
+            "raw_hex": "4954454d5f303235375f54555543484948594f2e696d64",
+            "pointer_offset": 2967368
+          }
+        },
+        "source_en": {
+          "index": 271,
+          "item_id": 257,
+          "category": 11,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2969244,
+          "name": {
+            "offset": 3579536,
+            "text": "Report Card",
+            "raw_hex": "5265706f72742043617264",
+            "pointer_offset": 2969260
+          },
+          "description": {
+            "offset": 3579552,
+            "text": "[PIF,4] [PIL,4]'s report card.",
+            "raw_hex": "5b5049462c345d205b50494c2c345d2773207265706f727420636172642e",
+            "pointer_offset": 2969264
+          },
+          "model": {
+            "offset": 3579584,
+            "text": "ITEM_0257_TUUCHIHYO.imd",
+            "raw_hex": "4954454d5f303235375f54555543484948594f2e696d64",
+            "pointer_offset": 2969288
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0258",
+      "item_id": 258,
+      "global_table_index": 272,
+      "category": 11,
+      "model": "ITEM_0258_KOUENKAI_NO_OSIRASE.imd",
+      "record_offset": 2967400,
+      "jp": {
+        "name": "講演会のお知らせ",
+        "description": "富坂商業　ＰＴＡに向けた\n田辺知事による講演会のお知らせ"
+      },
+      "source_en": {
+        "name": "Lecture Handout",
+        "description": "A brochure for the upcoming lecture\nby Mayor Goldstein."
+      },
+      "target_en": {
+        "name": "Lecture Notice",
+        "description": "A notice of Governor Tanabe's lecture for the Tomisaka Commercial High School PTA."
+      },
+      "fields": {
+        "name": {
+          "offset": 3572512,
+          "pointer_offset": 2967416,
+          "jp_raw_hex": "8d75898989ef82cc82a8926d82e782b9",
+          "source_en_offset": 3579616,
+          "source_en_pointer_offset": 2969336,
+          "source_en_raw_hex": "4c6563747572652048616e646f7574"
+        },
+        "description": {
+          "offset": 3572544,
+          "pointer_offset": 2967420,
+          "jp_raw_hex": "95788de28fa48bc68140826f8273826082c98cfc82af82bd0a936395d3926d8e9682c982e682e98d75898989ef82cc82a8926d82e782b9",
+          "source_en_offset": 3579632,
+          "source_en_pointer_offset": 2969340,
+          "source_en_raw_hex": "412062726f636875726520666f7220746865207570636f6d696e67206c6563747572650a6279204d61796f7220476f6c64737465696e2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0258",
+        "item_id": 258,
+        "jp": {
+          "index": 272,
+          "item_id": 258,
+          "category": 11,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2967400,
+          "name": {
+            "offset": 3572512,
+            "text": "講演会のお知らせ",
+            "raw_hex": "8d75898989ef82cc82a8926d82e782b9",
+            "pointer_offset": 2967416
+          },
+          "description": {
+            "offset": 3572544,
+            "text": "富坂商業　ＰＴＡに向けた\n田辺知事による講演会のお知らせ",
+            "raw_hex": "95788de28fa48bc68140826f8273826082c98cfc82af82bd0a936395d3926d8e9682c982e682e98d75898989ef82cc82a8926d82e782b9",
+            "pointer_offset": 2967420
+          },
+          "model": {
+            "offset": 3572608,
+            "text": "ITEM_0258_KOUENKAI_NO_OSIRASE.imd",
+            "raw_hex": "4954454d5f303235385f4b4f55454e4b41495f4e4f5f4f5349524153452e696d64",
+            "pointer_offset": 2967444
+          }
+        },
+        "source_en": {
+          "index": 272,
+          "item_id": 258,
+          "category": 11,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2969320,
+          "name": {
+            "offset": 3579616,
+            "text": "Lecture Handout",
+            "raw_hex": "4c6563747572652048616e646f7574",
+            "pointer_offset": 2969336
+          },
+          "description": {
+            "offset": 3579632,
+            "text": "A brochure for the upcoming lecture\nby Mayor Goldstein.",
+            "raw_hex": "412062726f636875726520666f7220746865207570636f6d696e67206c6563747572650a6279204d61796f7220476f6c64737465696e2e",
+            "pointer_offset": 2969340
+          },
+          "model": {
+            "offset": 3579696,
+            "text": "ITEM_0258_KOUENKAI_NO_OSIRASE.imd",
+            "raw_hex": "4954454d5f303235385f4b4f55454e4b41495f4e4f5f4f5349524153452e696d64",
+            "pointer_offset": 2969364
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0259",
+      "item_id": 259,
+      "global_table_index": 273,
+      "category": 11,
+      "model": "ITEM_0259_KOUNAI_SINBUN.imd",
+      "record_offset": 2967476,
+      "jp": {
+        "name": "校内新聞",
+        "description": "富坂商業　新聞部が作成した校内新聞"
+      },
+      "source_en": {
+        "name": "Campus Newspaper ",
+        "description": "Del Ray High school newspaper."
+      },
+      "target_en": {
+        "name": "School Paper",
+        "description": "The school newspaper produced by Tomisaka Commercial High School's newspaper club."
+      },
+      "fields": {
+        "name": {
+          "offset": 3572648,
+          "pointer_offset": 2967492,
+          "jp_raw_hex": "8d5a93e0905695b7",
+          "source_en_offset": 3579744,
+          "source_en_pointer_offset": 2969412,
+          "source_en_raw_hex": "43616d707573204e657773706170657220"
+        },
+        "description": {
+          "offset": 3572672,
+          "pointer_offset": 2967496,
+          "jp_raw_hex": "95788de28fa48bc68140905695b7959482aa8dec90ac82b582bd8d5a93e0905695b7",
+          "source_en_offset": 3579776,
+          "source_en_pointer_offset": 2969416,
+          "source_en_raw_hex": "44656c205261792048696768207363686f6f6c206e65777370617065722e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0259",
+        "item_id": 259,
+        "jp": {
+          "index": 273,
+          "item_id": 259,
+          "category": 11,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2967476,
+          "name": {
+            "offset": 3572648,
+            "text": "校内新聞",
+            "raw_hex": "8d5a93e0905695b7",
+            "pointer_offset": 2967492
+          },
+          "description": {
+            "offset": 3572672,
+            "text": "富坂商業　新聞部が作成した校内新聞",
+            "raw_hex": "95788de28fa48bc68140905695b7959482aa8dec90ac82b582bd8d5a93e0905695b7",
+            "pointer_offset": 2967496
+          },
+          "model": {
+            "offset": 3572720,
+            "text": "ITEM_0259_KOUNAI_SINBUN.imd",
+            "raw_hex": "4954454d5f303235395f4b4f554e41495f53494e42554e2e696d64",
+            "pointer_offset": 2967520
+          }
+        },
+        "source_en": {
+          "index": 273,
+          "item_id": 259,
+          "category": 11,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2969396,
+          "name": {
+            "offset": 3579744,
+            "text": "Campus Newspaper ",
+            "raw_hex": "43616d707573204e657773706170657220",
+            "pointer_offset": 2969412
+          },
+          "description": {
+            "offset": 3579776,
+            "text": "Del Ray High school newspaper.",
+            "raw_hex": "44656c205261792048696768207363686f6f6c206e65777370617065722e",
+            "pointer_offset": 2969416
+          },
+          "model": {
+            "offset": 3579808,
+            "text": "ITEM_0259_KOUNAI_SINBUN.imd",
+            "raw_hex": "4954454d5f303235395f4b4f554e41495f53494e42554e2e696d64",
+            "pointer_offset": 2969440
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0442",
+      "item_id": 442,
+      "global_table_index": 327,
+      "category": 14,
+      "model": "ITEM_0442_COMPASS.imd",
+      "record_offset": 2971580,
+      "jp": {
+        "name": "ピンセットコンパス",
+        "description": "富坂商業高校化学教師、\n辺見泰造愛用のピンセット型コンパス"
+      },
+      "source_en": {
+        "name": "Tweezers Compass",
+        "description": "A compass shaped like the tweezers \nused by Mr. Savage\n"
+      },
+      "target_en": {
+        "name": "Tweezers Compass",
+        "description": "A tweezers-shaped compass favored by Taizo Henmi, a chemistry teacher at Tomisaka Commercial High School."
+      },
+      "fields": {
+        "name": {
+          "offset": 3579312,
+          "pointer_offset": 2971596,
+          "jp_raw_hex": "83738393835a836283678352839383708358",
+          "source_en_offset": 3586304,
+          "source_en_pointer_offset": 2973516,
+          "source_en_raw_hex": "547765657a65727320436f6d70617373"
+        },
+        "description": {
+          "offset": 3579344,
+          "pointer_offset": 2971600,
+          "jp_raw_hex": "95788de28fa48bc68d828d5a89bb8a778bb38e7481410a95d38ca991d791a288a4977082cc83738393835a836283678c5e8352839383708358",
+          "source_en_offset": 3586336,
+          "source_en_pointer_offset": 2973520,
+          "source_en_raw_hex": "4120636f6d7061737320736861706564206c696b652074686520747765657a657273200a75736564206279204d722e205361766167650a"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0442",
+        "item_id": 442,
+        "jp": {
+          "index": 327,
+          "item_id": 442,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971580,
+          "name": {
+            "offset": 3579312,
+            "text": "ピンセットコンパス",
+            "raw_hex": "83738393835a836283678352839383708358",
+            "pointer_offset": 2971596
+          },
+          "description": {
+            "offset": 3579344,
+            "text": "富坂商業高校化学教師、\n辺見泰造愛用のピンセット型コンパス",
+            "raw_hex": "95788de28fa48bc68d828d5a89bb8a778bb38e7481410a95d38ca991d791a288a4977082cc83738393835a836283678c5e8352839383708358",
+            "pointer_offset": 2971600
+          },
+          "model": {
+            "offset": 3579408,
+            "text": "ITEM_0442_COMPASS.imd",
+            "raw_hex": "4954454d5f303434325f434f4d504153532e696d64",
+            "pointer_offset": 2971624
+          }
+        },
+        "source_en": {
+          "index": 327,
+          "item_id": 442,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973500,
+          "name": {
+            "offset": 3586304,
+            "text": "Tweezers Compass",
+            "raw_hex": "547765657a65727320436f6d70617373",
+            "pointer_offset": 2973516
+          },
+          "description": {
+            "offset": 3586336,
+            "text": "A compass shaped like the tweezers \nused by Mr. Savage\n",
+            "raw_hex": "4120636f6d7061737320736861706564206c696b652074686520747765657a657273200a75736564206279204d722e205361766167650a",
+            "pointer_offset": 2973520
+          },
+          "model": {
+            "offset": 3586400,
+            "text": "ITEM_0442_COMPASS.imd",
+            "raw_hex": "4954454d5f303434325f434f4d504153532e696d64",
+            "pointer_offset": 2973544
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0443",
+      "item_id": 443,
+      "global_table_index": 328,
+      "category": 14,
+      "model": "ITEM_0443_COMPASS.imd",
+      "record_offset": 2971656,
+      "jp": {
+        "name": "三角定規コンパス",
+        "description": "大型の直角三角形型のコンパス"
+      },
+      "source_en": {
+        "name": "Triangle Compass",
+        "description": "A compass designed in the shape \nof a triangle."
+      },
+      "target_en": {
+        "name": "Set Square Cmp.",
+        "description": "A large compass shaped like a right triangle."
+      },
+      "fields": {
+        "name": {
+          "offset": 3579440,
+          "pointer_offset": 2971672,
+          "jp_raw_hex": "8e4f8a7092e88b4b8352839383708358",
+          "source_en_offset": 3586432,
+          "source_en_pointer_offset": 2973592,
+          "source_en_raw_hex": "547269616e676c6520436f6d70617373"
+        },
+        "description": {
+          "offset": 3579472,
+          "pointer_offset": 2971676,
+          "jp_raw_hex": "91e58c5e82cc92bc8a708e4f8a708c608c5e82cc8352839383708358",
+          "source_en_offset": 3586464,
+          "source_en_pointer_offset": 2973596,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420696e20746865207368617065200a6f66206120747269616e676c652e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0443",
+        "item_id": 443,
+        "jp": {
+          "index": 328,
+          "item_id": 443,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971656,
+          "name": {
+            "offset": 3579440,
+            "text": "三角定規コンパス",
+            "raw_hex": "8e4f8a7092e88b4b8352839383708358",
+            "pointer_offset": 2971672
+          },
+          "description": {
+            "offset": 3579472,
+            "text": "大型の直角三角形型のコンパス",
+            "raw_hex": "91e58c5e82cc92bc8a708e4f8a708c608c5e82cc8352839383708358",
+            "pointer_offset": 2971676
+          },
+          "model": {
+            "offset": 3579504,
+            "text": "ITEM_0443_COMPASS.imd",
+            "raw_hex": "4954454d5f303434335f434f4d504153532e696d64",
+            "pointer_offset": 2971700
+          }
+        },
+        "source_en": {
+          "index": 328,
+          "item_id": 443,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973576,
+          "name": {
+            "offset": 3586432,
+            "text": "Triangle Compass",
+            "raw_hex": "547269616e676c6520436f6d70617373",
+            "pointer_offset": 2973592
+          },
+          "description": {
+            "offset": 3586464,
+            "text": "A compass designed in the shape \nof a triangle.",
+            "raw_hex": "4120636f6d706173732064657369676e656420696e20746865207368617065200a6f66206120747269616e676c652e",
+            "pointer_offset": 2973596
+          },
+          "model": {
+            "offset": 3586512,
+            "text": "ITEM_0443_COMPASS.imd",
+            "raw_hex": "4954454d5f303434335f434f4d504153532e696d64",
+            "pointer_offset": 2973620
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0445",
+      "item_id": 445,
+      "global_table_index": 330,
+      "category": 14,
+      "model": "ITEM_0445_COMPASS.imd",
+      "record_offset": 2971808,
+      "jp": {
+        "name": "コンパスコンパス",
+        "description": "コンパス型のコンパス"
+      },
+      "source_en": {
+        "name": "Beam Compass",
+        "description": "A compass designed to resemble this \ntool used to draw circles."
+      },
+      "target_en": {
+        "name": "Drawing Compass Cmp.",
+        "description": "A compass shaped like a drawing compass."
+      },
+      "fields": {
+        "name": {
+          "offset": 3579680,
+          "pointer_offset": 2971824,
+          "jp_raw_hex": "83528393837083588352839383708358",
+          "source_en_offset": 3586632,
+          "source_en_pointer_offset": 2973744,
+          "source_en_raw_hex": "4265616d20436f6d70617373"
+        },
+        "description": {
+          "offset": 3579712,
+          "pointer_offset": 2971828,
+          "jp_raw_hex": "83528393837083588c5e82cc8352839383708358",
+          "source_en_offset": 3586656,
+          "source_en_pointer_offset": 2973748,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c652074686973200a746f6f6c207573656420746f206472617720636972636c65732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0445",
+        "item_id": 445,
+        "jp": {
+          "index": 330,
+          "item_id": 445,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971808,
+          "name": {
+            "offset": 3579680,
+            "text": "コンパスコンパス",
+            "raw_hex": "83528393837083588352839383708358",
+            "pointer_offset": 2971824
+          },
+          "description": {
+            "offset": 3579712,
+            "text": "コンパス型のコンパス",
+            "raw_hex": "83528393837083588c5e82cc8352839383708358",
+            "pointer_offset": 2971828
+          },
+          "model": {
+            "offset": 3579744,
+            "text": "ITEM_0445_COMPASS.imd",
+            "raw_hex": "4954454d5f303434355f434f4d504153532e696d64",
+            "pointer_offset": 2971852
+          }
+        },
+        "source_en": {
+          "index": 330,
+          "item_id": 445,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973728,
+          "name": {
+            "offset": 3586632,
+            "text": "Beam Compass",
+            "raw_hex": "4265616d20436f6d70617373",
+            "pointer_offset": 2973744
+          },
+          "description": {
+            "offset": 3586656,
+            "text": "A compass designed to resemble this \ntool used to draw circles.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c652074686973200a746f6f6c207573656420746f206472617720636972636c65732e",
+            "pointer_offset": 2973748
+          },
+          "model": {
+            "offset": 3586720,
+            "text": "ITEM_0445_COMPASS.imd",
+            "raw_hex": "4954454d5f303434355f434f4d504153532e696d64",
+            "pointer_offset": 2973772
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0446",
+      "item_id": 446,
+      "global_table_index": 331,
+      "category": 14,
+      "model": "ITEM_0446_COMPASS.imd",
+      "record_offset": 2971884,
+      "jp": {
+        "name": "焼きそばパンコンパス",
+        "description": "ロールパンにソース焼きそばを挟んだ、\n惣菜パンの形のコンパス\n紅ショウガのある方が北"
+      },
+      "source_en": {
+        "name": "Hot Dog Compass",
+        "description": "A compass designed to represent \nan all time favorite food."
+      },
+      "target_en": {
+        "name": "Yakisoba Bun Cmp.",
+        "description": "A compass shaped like a savory roll filled with sauce-fried noodles. The side with the red pickled ginger points north."
+      },
+      "fields": {
+        "name": {
+          "offset": 3579776,
+          "pointer_offset": 2971900,
+          "jp_raw_hex": "8fc482ab82bb82ce837083938352839383708358",
+          "source_en_offset": 3586752,
+          "source_en_pointer_offset": 2973820,
+          "source_en_raw_hex": "486f7420446f6720436f6d70617373"
+        },
+        "description": {
+          "offset": 3579808,
+          "pointer_offset": 2971904,
+          "jp_raw_hex": "838d815b838b8370839382c9835c815b83588fc482ab82bb82ce82f08bb282f182be81410a91798dd88370839382cc8c6082cc83528393837083580a8d67835683878345834b82cc82a082e995fb82aa966b",
+          "source_en_offset": 3586768,
+          "source_en_pointer_offset": 2973824,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726570726573656e74200a616e20616c6c2074696d65206661766f7269746520666f6f642e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0446",
+        "item_id": 446,
+        "jp": {
+          "index": 331,
+          "item_id": 446,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971884,
+          "name": {
+            "offset": 3579776,
+            "text": "焼きそばパンコンパス",
+            "raw_hex": "8fc482ab82bb82ce837083938352839383708358",
+            "pointer_offset": 2971900
+          },
+          "description": {
+            "offset": 3579808,
+            "text": "ロールパンにソース焼きそばを挟んだ、\n惣菜パンの形のコンパス\n紅ショウガのある方が北",
+            "raw_hex": "838d815b838b8370839382c9835c815b83588fc482ab82bb82ce82f08bb282f182be81410a91798dd88370839382cc8c6082cc83528393837083580a8d67835683878345834b82cc82a082e995fb82aa966b",
+            "pointer_offset": 2971904
+          },
+          "model": {
+            "offset": 3579904,
+            "text": "ITEM_0446_COMPASS.imd",
+            "raw_hex": "4954454d5f303434365f434f4d504153532e696d64",
+            "pointer_offset": 2971928
+          }
+        },
+        "source_en": {
+          "index": 331,
+          "item_id": 446,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973804,
+          "name": {
+            "offset": 3586752,
+            "text": "Hot Dog Compass",
+            "raw_hex": "486f7420446f6720436f6d70617373",
+            "pointer_offset": 2973820
+          },
+          "description": {
+            "offset": 3586768,
+            "text": "A compass designed to represent \nan all time favorite food.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726570726573656e74200a616e20616c6c2074696d65206661766f7269746520666f6f642e",
+            "pointer_offset": 2973824
+          },
+          "model": {
+            "offset": 3586832,
+            "text": "ITEM_0446_COMPASS.imd",
+            "raw_hex": "4954454d5f303434365f434f4d504153532e696d64",
+            "pointer_offset": 2973848
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0449",
+      "item_id": 449,
+      "global_table_index": 334,
+      "category": 14,
+      "model": "ITEM_0449_COMPASS.imd",
+      "record_offset": 2972112,
+      "jp": {
+        "name": "スペランカー先生コンパス",
+        "description": "ヘルメットをかぶった、体調の悪そうな\n先生型のコンパス"
+      },
+      "source_en": {
+        "name": "Hardhat Compass",
+        "description": "A compass designed after the \nhard-working construction worker."
+      },
+      "target_en": {
+        "name": "Spelunker Teacher Cmp.",
+        "description": "A compass shaped like a sickly-looking teacher wearing a helmet."
+      },
+      "fields": {
+        "name": {
+          "offset": 3580128,
+          "pointer_offset": 2972128,
+          "jp_raw_hex": "8358837983898393834a815b90e690b68352839383708358",
+          "source_en_offset": 3587104,
+          "source_en_pointer_offset": 2974048,
+          "source_en_raw_hex": "4861726468617420436f6d70617373"
+        },
+        "description": {
+          "offset": 3580160,
+          "pointer_offset": 2972132,
+          "jp_raw_hex": "8377838b83818362836782f082a982d482c182bd814191cc92b282cc88ab82bb82a482c80a90e690b68c5e82cc8352839383708358",
+          "source_en_offset": 3587120,
+          "source_en_pointer_offset": 2974052,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420616674657220746865200a686172642d776f726b696e6720636f6e737472756374696f6e20776f726b65722e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0449",
+        "item_id": 449,
+        "jp": {
+          "index": 334,
+          "item_id": 449,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972112,
+          "name": {
+            "offset": 3580128,
+            "text": "スペランカー先生コンパス",
+            "raw_hex": "8358837983898393834a815b90e690b68352839383708358",
+            "pointer_offset": 2972128
+          },
+          "description": {
+            "offset": 3580160,
+            "text": "ヘルメットをかぶった、体調の悪そうな\n先生型のコンパス",
+            "raw_hex": "8377838b83818362836782f082a982d482c182bd814191cc92b282cc88ab82bb82a482c80a90e690b68c5e82cc8352839383708358",
+            "pointer_offset": 2972132
+          },
+          "model": {
+            "offset": 3580224,
+            "text": "ITEM_0449_COMPASS.imd",
+            "raw_hex": "4954454d5f303434395f434f4d504153532e696d64",
+            "pointer_offset": 2972156
+          }
+        },
+        "source_en": {
+          "index": 334,
+          "item_id": 449,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974032,
+          "name": {
+            "offset": 3587104,
+            "text": "Hardhat Compass",
+            "raw_hex": "4861726468617420436f6d70617373",
+            "pointer_offset": 2974048
+          },
+          "description": {
+            "offset": 3587120,
+            "text": "A compass designed after the \nhard-working construction worker.",
+            "raw_hex": "4120636f6d706173732064657369676e656420616674657220746865200a686172642d776f726b696e6720636f6e737472756374696f6e20776f726b65722e",
+            "pointer_offset": 2974052
+          },
+          "model": {
+            "offset": 3587184,
+            "text": "ITEM_0449_COMPASS.imd",
+            "raw_hex": "4954454d5f303434395f434f4d504153532e696d64",
+            "pointer_offset": 2974076
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_02_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    }
+  ],
+  "documents": [
+    {
+      "file": "SLPS_256.06",
+      "key": "ITEM_0259:read",
+      "record_offset": 2937648,
+      "offset": 3541584,
+      "pointer_offsets": [
+        2937652
+      ],
+      "jp": "富坂商新聞 「きらめき」 １２月号\n\n＜富商十大ニュース募集のお知らせ＞\n毎年恒例の富商十大ニュースを\n今年も皆さんからの投票で決定します。\n\n２０１０年、一番印象に残った\n富商にまつわるニュースは何か？\n\n投票結果は来月号で発表しますので、\n皆さんお楽しみに。\n\n＜今月の富商有名人＞\n今月紹介するのは１－Ａ の綾乃さん。\n\nその容姿と性格で有名な彼女ですが、\n実は、大手建設会社の御令嬢。\n正真正銘のお嬢様です。\n\n趣味は乗馬だそうで、\n５才の頃から続けているとのこと。\n今では自ら調教も行うそうです。\n\n＜不審者に注意！＞\n最近、学校の周囲で不審者が\n目撃されています。\n下校の際には友達同士声をかけあい、\nひとりでは帰らないようにして下さい。",
+      "jp_raw_hex": "95788de28fa4905695b720817582ab82e782df82ab817620825082518c8e8d860a0a818395788fa48f5c91e5836a8385815b835895e58f5782cc82a8926d82e782b981840a9688944e8d5097e182cc95788fa48f5c91e5836a8385815b835882f00a8da1944e82e08a4682b382f182a982e782cc938a955b82c58c8892e882b582dc82b781420a0a8251824f8250824f944e814188ea94d488f38fdb82c98e6382c182bd0a95788fa482c982dc82c282ed82e9836a8385815b835882cd89bd82a981480a0a938a955b8c8b89ca82cd97888c8e8d8682c594ad955c82b582dc82b782cc82c581410a8a4682b382f182a88a7982b582dd82c981420a0a81838da18c8e82cc95788fa4974c96bc906c81840a8da18c8e8fd089ee82b782e982cc82cd8250817c82602082cc88bb945482b382f181420a0a82bb82cc97658e7082c690ab8a6982c5974c96bc82c894de8f9782c582b782aa81410a8ec082cd814191e58ee88c9a90dd89ef8ed082cc8ce497df8fec81420a90b3905e90b396c182cc82a88fec976c82c582b781420a0a8eef96a182cd8fe6946e82be82bb82a482c581410a82548dcb82cc8da082a982e791b182af82c482a282e982c682cc82b182c681420a8da182c582cd8ea982e792b28bb382e08d7382a482bb82a482c582b781420a0a8183957390528ed282c9928d88d3814981840a8dc58bdf81418a778d5a82cc8efc88cd82c5957390528ed282aa0a96da8c8282b382ea82c482a282dc82b781420a89ba8d5a82cc8ddb82c982cd9746924293af8e6d90ba82f082a982af82a082a281410a82d082c682e882c582cd8b4182e782c882a282e682a482c982b582c489ba82b382a28142",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "item_id": 259,
+      "source_record_key": "SLPS_256.06:record@0x002CD330",
+      "target_en": "Tomisaka Commercial School Paper\n\"Kirameki\" - December Issue\n\n<Vote for Tomisho's Top Ten News Stories>\nOnce again, your votes will decide our annual\ntop ten Tomisho news stories.\n\nWhich story about Tomisho left the greatest\nimpression on you in 2010?\n\nWe'll announce the results in next month's issue.\nLook forward to it!\n\n<This Month's Tomisho Celebrity>\nThis month, we're featuring Ayano from Class 1-A.\n\nShe's famous for her looks and personality,\nbut her family is actually connected\nto a major construction company.\nShe's a true daughter of privilege.\n\nHer hobby is horse riding, which she says\nshe's been doing since she was five.\nShe now even trains horses herself.\n\n<Beware of Suspicious People!>\nRecently, a suspicious person has been seen\naround the school.\nWhen going home, arrange to leave with friends.\nPlease don't go home alone.",
+      "source_en": null,
+      "source_en_pair_status": "no_document_US_pair_established_not_same_offset_assumption",
+      "meaning_status": "draft",
+      "reason": "Kirameki/Tomisho project rendering of quoted newspaper title/school abbreviation; full content, no approved pagination. Construction-company daughter status is preserved; ownership relation needs independent check.",
+      "item_binding_status": "content_title_candidate_read_dispatch_pending",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "layout_status": "unwrapped_full_text_native_buffers_pending"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "ITEM_0257:read",
+      "record_offset": 2937680,
+      "offset": 3542208,
+      "pointer_offsets": [
+        2937684
+      ],
+      "jp": "＜通知表＞\n１－Ａ　２７番\n[PIL,4]　[PIF,4]\n\n【所見】\n授業や学校行事に対して、\nいつも真剣に取り組んでおり、\n充実した学校生活を送ることが\nできたのではないかと思います。\n\n\n\nこの１年間で友人も多くできたようで、\n休み時間には数多くの生徒が\n[PIF,4]さんの周りに集まり、\n楽しげな笑い声が絶えませんでした。\n\n引っ込み思案なところもありますが、\n活発な友人が多いようなので、\n次第に積極性も出てくるのでは\nないかと期待しています。",
+      "jp_raw_hex": "818392ca926d955c81840a8250817c826081408251825694d40a5b50494c2c345d81405b5049462c345d0a0a81798f8a8ca9817a0a8ef68bc682e28a778d5a8d738e9682c991ce82b582c481410a82a282c282e0905e8c9582c98ee682e8916782f182c582a882e881410a8f5b8ec082b582bd8a778d5a90b68a8882f0919782e982b182c682aa0a82c582ab82bd82cc82c582cd82c882a282a982c68e7682a282dc82b781420a0a0a0a82b182cc8250944e8ad482c59746906c82e091bd82ad82c582ab82bd82e682a482c581410a8b7882dd8e9e8ad482c982cd909491bd82ad82cc90b6936b82aa0a5b5049462c345d82b382f182cc8efc82e882c98f5782dc82e881410a8a7982b582b082c88fce82a290ba82aa90e282a682dc82b982f182c582b582bd81420a0a88f882c18d9e82dd8e7688c482c882c682b182eb82e082a082e882dc82b782aa81410a8a8894ad82c89746906c82aa91bd82a282e682a482c882cc82c581410a8e9f91e682c990cf8bc990ab82e08f6f82c482ad82e982cc82c582cd0a82c882a282a982c68afa91d282b582c482a282dc82b78142",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "item_id": 257,
+      "source_record_key": "SLPS_256.06:record@0x002CD350",
+      "target_en": "<Report Card>\nClass 1-A, No. 27\n[PIL,4] [PIF,4]\n\nComments:\nYou have always approached lessons and school events\nwith dedication. I believe you have been able\nto enjoy a fulfilling school life.\n\n\n\nYou seem to have made many friends over the past year.\nDuring breaks, many students gathered around you,\n[PIF,4], and cheerful laughter never ceased.\n\nAlthough you can be shy, you seem to have\nmany lively friends. I hope you will gradually\nbecome more outgoing.",
+      "source_en": null,
+      "source_en_pair_status": "no_document_US_pair_established_not_same_offset_assumption",
+      "meaning_status": "draft",
+      "reason": "Preserves the teacher-written assessment and apparent friends/laughter, not confirmed truth about the bullying. Both names remain dynamic in original order.",
+      "item_binding_status": "content_title_candidate_read_dispatch_pending",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "layout_status": "unwrapped_full_text_native_buffers_pending"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "ITEM_0256:read",
+      "record_offset": 2937712,
+      "offset": 3542624,
+      "pointer_offsets": [
+        2937716
+      ],
+      "jp": "＜学級日誌＞\n１２月２０日\n今日は先生に相談に乗ってもらえて\nすごく気が楽になりました。\n帰ったら両親に僕の正直な気持ちを\n話してみたいと思います。\n両親は怒るかも知れないけど、\n先生が言ってくれた通り、こんな風に\n我慢を続けるのは良くないと思うから。\n辺見先生、ありがとう。",
+      "jp_raw_hex": "81838a778b8993fa8e8f81840a825082518c8e8251824f93fa0a8da193fa82cd90e690b682c9918a926b82c98fe682c182c482e082e782a682c40a82b782b282ad8b4382aa8a7982c982c882e882dc82b582bd81420a8b4182c182bd82e797bc906582c9966c82cc90b392bc82c88b438e9d82bf82f00a986282b582c482dd82bd82a282c68e7682a282dc82b781420a97bc906582cd937b82e982a982e0926d82ea82c882a282af82c781410a90e690b682aa8cbe82c182c482ad82ea82bd92ca82e8814182b182f182c8959782c90a89e4969d82f091b182af82e982cc82cd97c782ad82c882a282c68e7682a482a982e781420a95d38ca990e690b6814182a082e882aa82c682a48142",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "item_id": 256,
+      "source_record_key": "SLPS_256.06:record@0x002CD370",
+      "target_en": "<Class Journal>\nDecember 20\nTalking things over with my teacher today\nhas really put my mind at ease.\nWhen I get home, I want to tell my parents\nhow I honestly feel.\nThey might get angry, but as my teacher said,\nI don't think it's good to keep putting up\nwith things like this.\nThank you, Mr. Henmi.",
+      "source_en": null,
+      "source_en_pair_status": "no_document_US_pair_established_not_same_offset_assumption",
+      "meaning_status": "draft",
+      "reason": "Preserves feelings/parents may be angry/advice/endurance. Do not identify the writer with Nishizaki from item alone.",
+      "item_binding_status": "content_title_candidate_read_dispatch_pending",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "layout_status": "unwrapped_full_text_native_buffers_pending"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "ITEM_0258:read",
+      "record_offset": 2937744,
+      "offset": 3542896,
+      "pointer_offsets": [
+        2937748
+      ],
+      "jp": "ジオフロンティア計画完成記念講演\n\n「強い指導者となるために」\n\n講演者　田辺　宗一郎　知事\n日時　　２０１１年１月１６日１７時～\n会場　　富坂市民ホール",
+      "jp_raw_hex": "835783498374838d83938365834283418c7689e68aae90ac8b4c944f8d7589890a0a81758bad82a28e7793b18ed282c682c882e982bd82df82c981760a0a8d7589898ed28140936395d381408f4088ea98598140926d8e960a93fa8e9e814081408251824f82508250944e82508c8e8250825593fa825082568e9e81600a89ef8fea8140814095788de28e7396af837a815b838b",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "item_id": 258,
+      "source_record_key": "SLPS_256.06:record@0x002CD390",
+      "target_en": "Lecture Commemorating the Completion\nof the Geo Frontier Project\n\n\"How to Become a Strong Leader\"\n\nSpeaker: Governor Soichiro Tanabe\nDate: January 16, 2011, from 5 p.m.\nVenue: Tomisaka Civic Hall",
+      "source_en": null,
+      "source_en_pair_status": "no_document_US_pair_established_not_same_offset_assumption",
+      "meaning_status": "draft",
+      "reason": "Exact date/year/time, project and Governor title retained. Civic Hall distinct from Civic Park; no claim lecture happened.",
+      "item_binding_status": "content_title_candidate_read_dispatch_pending",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "layout_status": "unwrapped_full_text_native_buffers_pending"
+    }
+  ],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0511",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0025",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0188",
+      "source": "translation/segments/S10/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0189",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    }
+  ],
+  "runtime_verified": false
+}

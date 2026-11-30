@@ -1,0 +1,2735 @@
+{
+  "canonical_sha256": {
+    "translation/segments/G04-C/items.json": "0fc1cc7ea311ce05851edf03c0b274fde1c95244174f0743c99f3e7c7c777a14",
+    "translation/segments/G04-C/manifest.json": "9fc42a343c3a507bfc8ae78cb554102c35ef76a63744c442574ac730f40d5783"
+  },
+  "items": [
+    {
+      "key": "ITEM_0211",
+      "item_id": 211,
+      "jp_record": {
+        "index": 205,
+        "item_id": 211,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2962308,
+        "name": {
+          "offset": 3567608,
+          "text": "柘植の携帯",
+          "raw_hex": "92d1904182cc8c6791d1",
+          "pointer_offset": 2962324
+        },
+        "description": {
+          "offset": 3567608,
+          "text": "柘植の携帯",
+          "raw_hex": "92d1904182cc8c6791d1",
+          "pointer_offset": 2962328
+        },
+        "model": {
+          "offset": 3567632,
+          "text": "ITEM_0211_TUGE_KEITAI.imd",
+          "raw_hex": "4954454d5f303231315f545547455f4b45495441492e696d64",
+          "pointer_offset": 2962352
+        }
+      },
+      "source_en_record": {
+        "index": 205,
+        "item_id": 211,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2964228,
+        "name": {
+          "offset": 3573600,
+          "text": "Schiller's Phone",
+          "raw_hex": "536368696c6c657227732050686f6e65",
+          "pointer_offset": 2964244
+        },
+        "description": {
+          "offset": 3573632,
+          "text": "Schiller's cell phone. ",
+          "raw_hex": "536368696c6c657227732063656c6c2070686f6e652e20",
+          "pointer_offset": 2964248
+        },
+        "model": {
+          "offset": 3573664,
+          "text": "ITEM_0211_TUGE_KEITAI.imd",
+          "raw_hex": "4954454d5f303231315f545547455f4b45495441492e696d64",
+          "pointer_offset": 2964272
+        }
+      },
+      "jp_record_hex": "890c890c0100ffffd300000003000000785f4600785f46000000803f000001000100000000002c7204000000905f4600000000000000803f0000803fffffffff00000000f8af480000000000",
+      "us_record_hex": "890c890c0100ffffd300000003000000e0764600007746000000803f000001000100000000002c720400000020774600000000000000803f0000803fffffffff0000000078c4480000000000",
+      "target_en": {
+        "name": "Tsuge's Phone",
+        "description": "Tsuge's cell phone."
+      },
+      "reason": {
+        "name": "Tsuge follows original JP/project glossary, not US Schiller. No new role or behavior inferred.",
+        "description": "Tsuge follows original JP/project glossary, not US Schiller. No new role or behavior inferred."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0212",
+      "item_id": 212,
+      "jp_record": {
+        "index": 206,
+        "item_id": 212,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2962384,
+        "name": {
+          "offset": 3567664,
+          "text": "壊れたオルゴール",
+          "raw_hex": "89f382ea82bd8349838b8353815b838b",
+          "pointer_offset": 2962400
+        },
+        "description": {
+          "offset": 3567664,
+          "text": "壊れたオルゴール",
+          "raw_hex": "89f382ea82bd8349838b8353815b838b",
+          "pointer_offset": 2962404
+        },
+        "model": {
+          "offset": 3567696,
+          "text": "ITEM_0212_MUSIC_BOX_BROKEN.imd",
+          "raw_hex": "4954454d5f303231325f4d555349435f424f585f42524f4b454e2e696d64",
+          "pointer_offset": 2962428
+        }
+      },
+      "source_en_record": {
+        "index": 206,
+        "item_id": 212,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2964304,
+        "name": {
+          "offset": 3573696,
+          "text": "Broken Music Box",
+          "raw_hex": "42726f6b656e204d7573696320426f78",
+          "pointer_offset": 2964320
+        },
+        "description": {
+          "offset": 3573728,
+          "text": "A broken music box.",
+          "raw_hex": "412062726f6b656e206d7573696320626f782e",
+          "pointer_offset": 2964324
+        },
+        "model": {
+          "offset": 3573760,
+          "text": "ITEM_0212_MUSIC_BOX_BROKEN.imd",
+          "raw_hex": "4954454d5f303231325f4d555349435f424f585f42524f4b454e2e696d64",
+          "pointer_offset": 2964348
+        }
+      },
+      "jp_record_hex": "8a0c8a0c0100ffffd400000003000000b05f4600b05f46000000803f000001000100000000002c7205000000d05f4600000000000000803f0000803fffffffff00000000fcaf480000000000",
+      "us_record_hex": "8a0c8a0c0100ffffd40000000300000040774600607746000000803f000001000100000000002c720500000080774600000000000000803f0000803fffffffff000000007cc4480000000000",
+      "target_en": {
+        "name": "Broken Music Box",
+        "description": "A broken music box."
+      },
+      "reason": {
+        "name": "US name/description match JP broken music box; retained.",
+        "description": "US name/description match JP broken music box; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0125",
+      "item_id": 125,
+      "jp_record": {
+        "index": 207,
+        "item_id": 125,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2962460,
+        "name": {
+          "offset": 3567728,
+          "text": "本多のIDカード",
+          "raw_hex": "967b91bd82cc4944834a815b8368",
+          "pointer_offset": 2962476
+        },
+        "description": {
+          "offset": 3567728,
+          "text": "本多のIDカード",
+          "raw_hex": "967b91bd82cc4944834a815b8368",
+          "pointer_offset": 2962480
+        },
+        "model": {
+          "offset": 3567744,
+          "text": "ITEM_0125_ID_CARD.imd",
+          "raw_hex": "4954454d5f303132355f49445f434152442e696d64",
+          "pointer_offset": 2962504
+        }
+      },
+      "source_en_record": {
+        "index": 207,
+        "item_id": 125,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2964380,
+        "name": {
+          "offset": 3573792,
+          "text": "Briggs' ID Card",
+          "raw_hex": "427269676773272049442043617264",
+          "pointer_offset": 2964396
+        },
+        "description": {
+          "offset": 3573808,
+          "text": "An ID card belonging to Briggs.",
+          "raw_hex": "416e20494420636172642062656c6f6e67696e6720746f204272696767732e",
+          "pointer_offset": 2964400
+        },
+        "model": {
+          "offset": 3573840,
+          "text": "ITEM_0125_ID_CARD.imd",
+          "raw_hex": "4954454d5f303132355f49445f434152442e696d64",
+          "pointer_offset": 2964424
+        }
+      },
+      "jp_record_hex": "8b0c8b0c0100ffff7d00000003000000f05f4600f05f46000000803f000001000100000000003a310000000000604600000000000000803f0000803fffffffff0000000000b0480000000000",
+      "us_record_hex": "8b0c8b0c0100ffff7d00000003000000a0774600b07746000000803f000001000100000000003a3100000000d0774600000000000000803f0000803fffffffff0000000080c4480000000000",
+      "target_en": {
+        "name": "Honda's ID Card",
+        "description": "An ID card belonging to Honda."
+      },
+      "reason": {
+        "name": "Honda follows JP/project glossary, not US Briggs; ID ownership only.",
+        "description": "Honda follows JP/project glossary, not US Briggs; ID ownership only."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0230",
+      "item_id": 230,
+      "jp_record": {
+        "index": 208,
+        "item_id": 230,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2962536,
+        "name": {
+          "offset": 3567768,
+          "text": "D V D",
+          "raw_hex": "4420562044",
+          "pointer_offset": 2962552
+        },
+        "description": {
+          "offset": 3567768,
+          "text": "D V D",
+          "raw_hex": "4420562044",
+          "pointer_offset": 2962556
+        },
+        "model": {
+          "offset": 3567776,
+          "text": "ITEM_0230_DVD.imd",
+          "raw_hex": "4954454d5f303233305f4456442e696d64",
+          "pointer_offset": 2962580
+        }
+      },
+      "source_en_record": {
+        "index": 208,
+        "item_id": 230,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2964456,
+        "name": {
+          "offset": 3573864,
+          "text": "DVD",
+          "raw_hex": "445644",
+          "pointer_offset": 2964472
+        },
+        "description": {
+          "offset": 3573872,
+          "text": "A DVD.",
+          "raw_hex": "41204456442e",
+          "pointer_offset": 2964476
+        },
+        "model": {
+          "offset": 3573888,
+          "text": "ITEM_0230_DVD.imd",
+          "raw_hex": "4954454d5f303233305f4456442e696d64",
+          "pointer_offset": 2964500
+        }
+      },
+      "jp_record_hex": "8c0c8c0c0100ffffe60000000300000018604600186046000000803f000000000000000000003a310000000020604600000000000000803f0000803fffffffff0000000004b0480000000000",
+      "us_record_hex": "8c0c8c0c0100ffffe600000003000000e8774600f07746000000803f000000000000000000003a310000000000784600000000000000803f0000803fffffffff0000000084c4480000000000",
+      "target_en": {
+        "name": "DVD",
+        "description": "A DVD."
+      },
+      "reason": {
+        "name": "JP literal spaced DVD normalized to readable DVD; good US description retained.",
+        "description": "JP literal spaced DVD normalized to readable DVD; good US description retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0234",
+      "item_id": 234,
+      "jp_record": {
+        "index": 212,
+        "item_id": 234,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2962840,
+        "name": {
+          "offset": 3568080,
+          "text": "[PIL,2]の社員証",
+          "raw_hex": "5b50494c2c325d82cc8ed088f58fd8",
+          "pointer_offset": 2962856
+        },
+        "description": {
+          "offset": 3568096,
+          "text": "[PIL,2]聡の社員証",
+          "raw_hex": "5b50494c2c325d918f82cc8ed088f58fd8",
+          "pointer_offset": 2962860
+        },
+        "model": {
+          "offset": 3568128,
+          "text": "ITEM_0234_PL02_SYAINSYOU.imd",
+          "raw_hex": "4954454d5f303233345f504c30325f535941494e53594f552e696d64",
+          "pointer_offset": 2962884
+        }
+      },
+      "source_en_record": {
+        "index": 212,
+        "item_id": 234,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2964760,
+        "name": {
+          "offset": 3574232,
+          "text": "[PIL,2]'s Card",
+          "raw_hex": "5b50494c2c325d27732043617264",
+          "pointer_offset": 2964776
+        },
+        "description": {
+          "offset": 3574256,
+          "text": "David [PIL,2]'s ID card.",
+          "raw_hex": "4461766964205b50494c2c325d277320494420636172642e",
+          "pointer_offset": 2964780
+        },
+        "model": {
+          "offset": 3574288,
+          "text": "ITEM_0234_PL02_SYAINSYOU.imd",
+          "raw_hex": "4954454d5f303233345f504c30325f535941494e53594f552e696d64",
+          "pointer_offset": 2964804
+        }
+      },
+      "jp_record_hex": "900c900c0100ffffea0000000300000050614600606146000000803f000000000100000000003a310000000080614600010000009a99193f9a99193fffffffff0000000014b0480000000000",
+      "us_record_hex": "900c900c0100ffffea0000000300000058794600707946000000803f000000000100000000003a310000000090794600010000009a99193f9a99193fffffffff0000000094c4480000000000",
+      "target_en": {
+        "name": "[PIL,2]'s Employee ID",
+        "description": "[PIL,2] Satoshi's employee ID."
+      },
+      "reason": {
+        "name": "Restore employee-specific ID and Satoshi project reading; exact PIL2 unchanged and current partial fixed-name order followed.",
+        "description": "Restore employee-specific ID and Satoshi project reading; exact PIL2 unchanged and current partial fixed-name order followed."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0016",
+      "item_id": 16,
+      "jp_record": {
+        "index": 215,
+        "item_id": 16,
+        "category": 9,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2963068,
+        "name": {
+          "offset": 3568352,
+          "text": "置かれたゴミ袋（白）HALF",
+          "raw_hex": "927582a982ea82bd8353837e91dc81699492816a48414c46",
+          "pointer_offset": 2963084
+        },
+        "description": {
+          "offset": 3549768,
+          "text": "",
+          "raw_hex": "",
+          "pointer_offset": 2963088
+        },
+        "model": {
+          "offset": 3568384,
+          "text": "ITEM_0016_GOMIBUKURO_WHITE_HALF.imd",
+          "raw_hex": "4954454d5f303031365f474f4d4942554b55524f5f57484954455f48414c462e696d64",
+          "pointer_offset": 2963112
+        }
+      },
+      "source_en_record": {
+        "index": 215,
+        "item_id": 16,
+        "category": 9,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2964988,
+        "name": {
+          "offset": 3574512,
+          "text": "Half Full Bag",
+          "raw_hex": "48616c662046756c6c20426167",
+          "pointer_offset": 2965004
+        },
+        "description": {
+          "offset": 3554560,
+          "text": "",
+          "raw_hex": "",
+          "pointer_offset": 2965008
+        },
+        "model": {
+          "offset": 3574528,
+          "text": "ITEM_0016_GOMIBUKURO_WHITE_HALF.imd",
+          "raw_hex": "4954454d5f303031365f474f4d4942554b55524f5f57484954455f48414c462e696d64",
+          "pointer_offset": 2965032
+        }
+      },
+      "jp_record_hex": "930c930c0100ffff100000000900000060624600c81946000000803f000001000000000000003a310000000080624600000000000000803f0000803fffffffff0000000010e43c0000000000",
+      "us_record_hex": "930c930c0100ffff1000000009000000707a4600802c46000000803f000001000000000000003a3100000000807a4600000000000000803f0000803fffffffff0000000090eb3c0000000000",
+      "target_en": {
+        "name": "Placed White Trash Bag (Half Full)",
+        "description": ""
+      },
+      "reason": {
+        "name": "Literal placed/white/HALF state marker preserved in name; original description empty in both editions, no invented effect.",
+        "description": "Literal placed/white/HALF state marker preserved in name; original description empty in both editions, no invented effect."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "source_empty_description_intentionally_preserved": true,
+      "classification_status": "literal_source_state_or_placeholder_preserved_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0017",
+      "item_id": 17,
+      "jp_record": {
+        "index": 216,
+        "item_id": 17,
+        "category": 9,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2963144,
+        "name": {
+          "offset": 3568432,
+          "text": "置かれたゴミ袋（白）FULL",
+          "raw_hex": "927582a982ea82bd8353837e91dc81699492816a46554c4c",
+          "pointer_offset": 2963160
+        },
+        "description": {
+          "offset": 3549768,
+          "text": "",
+          "raw_hex": "",
+          "pointer_offset": 2963164
+        },
+        "model": {
+          "offset": 3568464,
+          "text": "ITEM_0017_GOMIBUKURO_WHITE_FULL.imd",
+          "raw_hex": "4954454d5f303031375f474f4d4942554b55524f5f57484954455f46554c4c2e696d64",
+          "pointer_offset": 2963188
+        }
+      },
+      "source_en_record": {
+        "index": 216,
+        "item_id": 17,
+        "category": 9,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2965064,
+        "name": {
+          "offset": 3574576,
+          "text": "Full Garbage Bag",
+          "raw_hex": "46756c6c204761726261676520426167",
+          "pointer_offset": 2965080
+        },
+        "description": {
+          "offset": 3554560,
+          "text": "",
+          "raw_hex": "",
+          "pointer_offset": 2965084
+        },
+        "model": {
+          "offset": 3574608,
+          "text": "ITEM_0017_GOMIBUKURO_WHITE_FULL.imd",
+          "raw_hex": "4954454d5f303031375f474f4d4942554b55524f5f57484954455f46554c4c2e696d64",
+          "pointer_offset": 2965108
+        }
+      },
+      "jp_record_hex": "940c940c0100ffff1100000009000000b0624600c81946000000803f000001000000000000003a3100000000d0624600000000000000803f0000803fffffffff0000000030e43c0000000000",
+      "us_record_hex": "940c940c0100ffff1100000009000000b07a4600802c46000000803f000001000000000000003a3100000000d07a4600000000000000803f0000803fffffffff00000000b0eb3c0000000000",
+      "target_en": {
+        "name": "Placed White Trash Bag (Full)",
+        "description": ""
+      },
+      "reason": {
+        "name": "Literal placed/white/FULL state marker preserved in name; original description empty in both editions.",
+        "description": "Literal placed/white/FULL state marker preserved in name; original description empty in both editions."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "source_empty_description_intentionally_preserved": true,
+      "classification_status": "literal_source_state_or_placeholder_preserved_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0045",
+      "item_id": 45,
+      "jp_record": {
+        "index": 218,
+        "item_id": 45,
+        "category": 5,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2963296,
+        "name": {
+          "offset": 3568576,
+          "text": "ミネラルウォーター",
+          "raw_hex": "837e836c8389838b83458348815b835e815b",
+          "pointer_offset": 2963312
+        },
+        "description": {
+          "offset": 3568576,
+          "text": "ミネラルウォーター",
+          "raw_hex": "837e836c8389838b83458348815b835e815b",
+          "pointer_offset": 2963316
+        },
+        "model": {
+          "offset": 3568608,
+          "text": "ITEM_0045_PETBOTTLE_B.imd",
+          "raw_hex": "4954454d5f303034355f504554424f54544c455f422e696d64",
+          "pointer_offset": 2963340
+        }
+      },
+      "source_en_record": {
+        "index": 218,
+        "item_id": 45,
+        "category": 5,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2965216,
+        "name": {
+          "offset": 3574760,
+          "text": "Mineral water ",
+          "raw_hex": "4d696e6572616c20776174657220",
+          "pointer_offset": 2965232
+        },
+        "description": {
+          "offset": 3574784,
+          "text": "Water that contains minerals.",
+          "raw_hex": "5761746572207468617420636f6e7461696e73206d696e6572616c732e",
+          "pointer_offset": 2965236
+        },
+        "model": {
+          "offset": 3574816,
+          "text": "ITEM_0045_PETBOTTLE_B.imd",
+          "raw_hex": "4954454d5f303034355f504554424f54544c455f422e696d64",
+          "pointer_offset": 2965260
+        }
+      },
+      "jp_record_hex": "960c960c0100ffff2d0000000500000040634600406346000000803f0100010000000000000030720200000060634600030000000000803f0000803fffffffff000000001cb0480000000000",
+      "us_record_hex": "960c960c0100ffff2d00000005000000687b4600807b46000000803f01000100000000000000307202000000a07b4600030000000000803f0000803fffffffff000000009cc4480000000000",
+      "target_en": {
+        "name": "Mineral Water",
+        "description": "Mineral water."
+      },
+      "reason": {
+        "name": "JP simply mineral water; no extra definition required. Name/description kept natural and equivalent.",
+        "description": "JP simply mineral water; no extra definition required. Name/description kept natural and equivalent."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0135",
+      "item_id": 135,
+      "jp_record": {
+        "index": 230,
+        "item_id": 135,
+        "category": 13,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2964208,
+        "name": {
+          "offset": 3569712,
+          "text": "黒い傘",
+          "raw_hex": "8d9582a28e50",
+          "pointer_offset": 2964224
+        },
+        "description": {
+          "offset": 3569728,
+          "text": "一般によく使われる雨を防ぐ道具",
+          "raw_hex": "88ea94ca82c982e682ad8e6782ed82ea82e9894a82f0966882ae93b98bef",
+          "pointer_offset": 2964228
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2964252
+        }
+      },
+      "source_en_record": {
+        "index": 230,
+        "item_id": 135,
+        "category": 13,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2966128,
+        "name": {
+          "offset": 3575936,
+          "text": "Black Umbrella ",
+          "raw_hex": "426c61636b20556d6272656c6c6120",
+          "pointer_offset": 2966144
+        },
+        "description": {
+          "offset": 3575952,
+          "text": "A standard black umbrella.",
+          "raw_hex": "41207374616e6461726420626c61636b20756d6272656c6c612e",
+          "pointer_offset": 2966148
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2966172
+        }
+      },
+      "jp_record_hex": "a70ca80c0100ffff870000000d000000b0674600c06746000000803f00000100000000000000317206000000e0674600000000000000803f0000803f1100090000000000b0e53c0000000000",
+      "us_record_hex": "a70ca80c0100ffff870000000d00000000804600108046000000803f0000010000000000000031720600000030804600000000000000803f0000803f110009000000000030ed3c0000000000",
+      "target_en": {
+        "name": "Black Umbrella",
+        "description": "A commonly used tool for keeping the rain off."
+      },
+      "reason": {
+        "name": "Restore generic commonly used rain-prevention tool description; black retained in name.",
+        "description": "Restore generic commonly used rain-prevention tool description; black retained in name."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0246",
+      "item_id": 246,
+      "jp_record": {
+        "index": 231,
+        "item_id": 246,
+        "category": 13,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2964284,
+        "name": {
+          "offset": 3569784,
+          "text": "宝石女の雨傘",
+          "raw_hex": "95f390ce8f9782cc894a8e50",
+          "pointer_offset": 2964300
+        },
+        "description": {
+          "offset": 3569800,
+          "text": "宝石女専用",
+          "raw_hex": "95f390ce8f9790ea9770",
+          "pointer_offset": 2964304
+        },
+        "model": {
+          "offset": 3569824,
+          "text": "ITEM_0246_KASA_NORMAL_open_npc10.imd",
+          "raw_hex": "4954454d5f303234365f4b4153415f4e4f524d414c5f6f70656e5f6e706331302e696d64",
+          "pointer_offset": 2964328
+        }
+      },
+      "source_en_record": {
+        "index": 231,
+        "item_id": 246,
+        "category": 13,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2966204,
+        "name": {
+          "offset": 3576016,
+          "text": "Phillis' Umbrella",
+          "raw_hex": "5068696c6c69732720556d6272656c6c61",
+          "pointer_offset": 2966220
+        },
+        "description": {
+          "offset": 3576048,
+          "text": "An umbrella belonging to Phllis.",
+          "raw_hex": "416e20756d6272656c6c612062656c6f6e67696e6720746f2050686c6c69732e",
+          "pointer_offset": 2966224
+        },
+        "model": {
+          "offset": 3576096,
+          "text": "ITEM_0246_KASA_NORMAL_open_npc10.imd",
+          "raw_hex": "4954454d5f303234365f4b4153415f4e4f524d414c5f6f70656e5f6e706331302e696d64",
+          "pointer_offset": 2966248
+        }
+      },
+      "jp_record_hex": "a90ca90c0100fffff60000000d000000f8674600086846000000803f000001000000000000003a310000000020684600000000000000803f0000803f1100090000000000c0e53c0000000000",
+      "us_record_hex": "a90ca90c0100fffff60000000d00000050804600708046000000803f000001000000000000003a3100000000a0804600000000000000803f0000803f110009000000000040ed3c0000000000",
+      "target_en": {
+        "name": "Bejeweled Woman's Umbrella",
+        "description": "For the bejeweled woman's exclusive use."
+      },
+      "reason": {
+        "name": "JP descriptive woman-with-jewels role deliberately retained, not US Phillis proper name. Exclusive intended use does not prove runtime restriction.",
+        "description": "JP descriptive woman-with-jewels role deliberately retained, not US Phillis proper name. Exclusive intended use does not prove runtime restriction."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0800",
+      "item_id": 800,
+      "jp_record": {
+        "index": 233,
+        "item_id": 800,
+        "category": 8,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2964436,
+        "name": {
+          "offset": 3569952,
+          "text": "ライターオイルＡ",
+          "raw_hex": "83898343835e815b83498343838b8260",
+          "pointer_offset": 2964452
+        },
+        "description": {
+          "offset": 3569984,
+          "text": "ライター用の補充オイルＡ",
+          "raw_hex": "83898343835e815b977082cc95e28f5b83498343838b8260",
+          "pointer_offset": 2964456
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2964480
+        }
+      },
+      "source_en_record": {
+        "index": 233,
+        "item_id": 800,
+        "category": 8,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2966356,
+        "name": {
+          "offset": 3576224,
+          "text": "Lighter Fluid A",
+          "raw_hex": "4c69676874657220466c7569642041",
+          "pointer_offset": 2966372
+        },
+        "description": {
+          "offset": 3576240,
+          "text": "Type A lighter fluid.",
+          "raw_hex": "547970652041206c69676874657220666c7569642e",
+          "pointer_offset": 2966376
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2966400
+        }
+      },
+      "jp_record_hex": "ab0cab0c0100ffff2003000008000000a0684600c06846000000803f00000100000000000000307204000000e0674600000000000000803f0000803fffffffff00000000e0e53c0000000000",
+      "us_record_hex": "ab0cab0c0100ffff200300000800000020814600308146000000803f0000010000000000000030720400000030804600000000000000803f0000803fffffffff0000000060ed3c0000000000",
+      "target_en": {
+        "name": "Lighter Fluid A",
+        "description": "Type A refill fluid for a lighter."
+      },
+      "reason": {
+        "name": "Restore refill purpose, type A unchanged.",
+        "description": "Restore refill purpose, type A unchanged."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0801",
+      "item_id": 801,
+      "jp_record": {
+        "index": 234,
+        "item_id": 801,
+        "category": 8,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2964512,
+        "name": {
+          "offset": 3570016,
+          "text": "ライターオイルＢ",
+          "raw_hex": "83898343835e815b83498343838b8261",
+          "pointer_offset": 2964528
+        },
+        "description": {
+          "offset": 3570048,
+          "text": "ライター用の補充オイルＢ",
+          "raw_hex": "83898343835e815b977082cc95e28f5b83498343838b8261",
+          "pointer_offset": 2964532
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2964556
+        }
+      },
+      "source_en_record": {
+        "index": 234,
+        "item_id": 801,
+        "category": 8,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2966432,
+        "name": {
+          "offset": 3576272,
+          "text": "Lighter Fluid B",
+          "raw_hex": "4c69676874657220466c7569642042",
+          "pointer_offset": 2966448
+        },
+        "description": {
+          "offset": 3576288,
+          "text": "Type B lighter fluid.",
+          "raw_hex": "547970652042206c69676874657220666c7569642e",
+          "pointer_offset": 2966452
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2966476
+        }
+      },
+      "jp_record_hex": "ac0cac0c0100ffff2103000008000000e0684600006946000000803f00000100000000000000307204000000e0674600000000000000803f0000803fffffffff00000000f0e53c0000000000",
+      "us_record_hex": "ac0cac0c0100ffff210300000800000050814600608146000000803f0000010000000000000030720400000030804600000000000000803f0000803fffffffff0000000070ed3c0000000000",
+      "target_en": {
+        "name": "Lighter Fluid B",
+        "description": "Type B refill fluid for a lighter."
+      },
+      "reason": {
+        "name": "Restore refill purpose, type B unchanged.",
+        "description": "Restore refill purpose, type B unchanged."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0019",
+      "item_id": 19,
+      "jp_record": {
+        "index": 238,
+        "item_id": 19,
+        "category": 7,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2964816,
+        "name": {
+          "offset": 3570256,
+          "text": "燃料",
+          "raw_hex": "945297bf",
+          "pointer_offset": 2964832
+        },
+        "description": {
+          "offset": 3570256,
+          "text": "燃料",
+          "raw_hex": "945297bf",
+          "pointer_offset": 2964836
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2964860
+        }
+      },
+      "source_en_record": {
+        "index": 238,
+        "item_id": 19,
+        "category": 7,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2966736,
+        "name": {
+          "offset": 3576480,
+          "text": "Fuel ",
+          "raw_hex": "4675656c20",
+          "pointer_offset": 2966752
+        },
+        "description": {
+          "offset": 3576496,
+          "text": "A source of fuel. ",
+          "raw_hex": "4120736f75726365206f66206675656c2e20",
+          "pointer_offset": 2966756
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2966780
+        }
+      },
+      "jp_record_hex": "b00cb00c0100ffff1300000007000000d0694600d06946000000803f000001000000000001003a3100000000e0674600000000000000803f0000803fffffffff0000000020b0480000000000",
+      "us_record_hex": "b00cb00c0100ffff130000000700000020824600308246000000803f000001000000000001003a310000000030804600000000000000803f0000803fffffffff00000000a0c4480000000000",
+      "target_en": {
+        "name": "Fuel",
+        "description": "A source of fuel."
+      },
+      "reason": {
+        "name": "US matches literal fuel; retained.",
+        "description": "US matches literal fuel; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0113",
+      "item_id": 113,
+      "jp_record": {
+        "index": 239,
+        "item_id": 113,
+        "category": 7,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2964892,
+        "name": {
+          "offset": 3570264,
+          "text": "不燃物",
+          "raw_hex": "9573945295a8",
+          "pointer_offset": 2964908
+        },
+        "description": {
+          "offset": 3570264,
+          "text": "不燃物",
+          "raw_hex": "9573945295a8",
+          "pointer_offset": 2964912
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2964936
+        }
+      },
+      "source_en_record": {
+        "index": 239,
+        "item_id": 113,
+        "category": 7,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2966812,
+        "name": {
+          "offset": 3576520,
+          "text": "Nonflammables",
+          "raw_hex": "4e6f6e666c616d6d61626c6573",
+          "pointer_offset": 2966828
+        },
+        "description": {
+          "offset": 3576544,
+          "text": "Nonflammable material.",
+          "raw_hex": "4e6f6e666c616d6d61626c65206d6174657269616c2e",
+          "pointer_offset": 2966832
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2966856
+        }
+      },
+      "jp_record_hex": "b10cb10c0100ffff7100000007000000d8694600d86946000000803f010001000100000000003a3106000000e0674600000000000000803f0000803fffffffff0000000024b0480000000000",
+      "us_record_hex": "b10cb10c0100ffff710000000700000048824600608246000000803f010001000100000000003a310600000030804600000000000000803f0000803fffffffff00000000a4c4480000000000",
+      "target_en": {
+        "name": "Nonflammables",
+        "description": "Nonflammable material."
+      },
+      "reason": {
+        "name": "US matches nonflammable material; retained.",
+        "description": "US matches nonflammable material; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0114",
+      "item_id": 114,
+      "jp_record": {
+        "index": 240,
+        "item_id": 114,
+        "category": 7,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2964968,
+        "name": {
+          "offset": 3570272,
+          "text": "可燃ゴミ",
+          "raw_hex": "89c294528353837e",
+          "pointer_offset": 2964984
+        },
+        "description": {
+          "offset": 3570288,
+          "text": "ライターを所持していれば着火して\n服を乾かしＴＰを半分回復させるゴミ",
+          "raw_hex": "83898343835e815b82f08f8a8e9d82b582c482a282ea82ce928589ce82b582c40a959e82f08aa382a982b58273826f82f094bc95aa89f1959c82b382b982e98353837e",
+          "pointer_offset": 2964988
+        },
+        "model": {
+          "offset": 3570368,
+          "text": "ITEM_0114_KANENBUTSU_S.imd",
+          "raw_hex": "4954454d5f303131345f4b414e454e42555453555f532e696d64",
+          "pointer_offset": 2965012
+        }
+      },
+      "source_en_record": {
+        "index": 240,
+        "item_id": 114,
+        "category": 7,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2966888,
+        "name": {
+          "offset": 3576568,
+          "text": "Flammables",
+          "raw_hex": "466c616d6d61626c6573",
+          "pointer_offset": 2966904
+        },
+        "description": {
+          "offset": 3576592,
+          "text": "Burnable garbage for warming body and\ndrying clothes. Restores BT by 50%.",
+          "raw_hex": "4275726e61626c65206761726261676520666f72207761726d696e6720626f647920616e640a647279696e6720636c6f746865732e20526573746f726573204254206279203530252e",
+          "pointer_offset": 2966908
+        },
+        "model": {
+          "offset": 3576672,
+          "text": "ITEM_0114_KANENBUTSU_S.imd",
+          "raw_hex": "4954454d5f303131345f4b414e454e42555453555f532e696d64",
+          "pointer_offset": 2966932
+        }
+      },
+      "jp_record_hex": "b20cb20c0100ffff7200000007000000e0694600f06946000000803f01000100000000000100117206000000406a4600030000000000003f0000003fffffffff0000000028b0480000000000",
+      "us_record_hex": "b20cb20c0100ffff720000000700000078824600908246000000803f01000100000000000100117206000000e0824600030000000000003f0000003fffffffff00000000a8c4480000000000",
+      "target_en": {
+        "name": "Flammable Garbage",
+        "description": "Garbage that you can light if you have a lighter, drying your clothes and restoring half your BT."
+      },
+      "reason": {
+        "name": "Restore possession of lighter as condition, clothes drying and half-BT recovery; no blanket unconditional warmth effect.",
+        "description": "Restore possession of lighter as condition, clothes drying and half-BT recovery; no blanket unconditional warmth effect."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0115",
+      "item_id": 115,
+      "jp_record": {
+        "index": 241,
+        "item_id": 115,
+        "category": 7,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2965044,
+        "name": {
+          "offset": 3570400,
+          "text": "可燃ゴミ（大）",
+          "raw_hex": "89c294528353837e816991e5816a",
+          "pointer_offset": 2965060
+        },
+        "description": {
+          "offset": 3570416,
+          "text": "ライターを所持していれば着火して\nあたたまることができる大型ゴミ",
+          "raw_hex": "83898343835e815b82f08f8a8e9d82b582c482a282ea82ce928589ce82b582c40a82a082bd82bd82dc82e982b182c682aa82c582ab82e991e58c5e8353837e",
+          "pointer_offset": 2965064
+        },
+        "model": {
+          "offset": 3570480,
+          "text": "ITEM_0115_KANENBUTSU_L.imd",
+          "raw_hex": "4954454d5f303131355f4b414e454e42555453555f4c2e696d64",
+          "pointer_offset": 2965088
+        }
+      },
+      "source_en_record": {
+        "index": 241,
+        "item_id": 115,
+        "category": 7,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2966964,
+        "name": {
+          "offset": 3576704,
+          "text": "Large Flammables",
+          "raw_hex": "4c6172676520466c616d6d61626c6573",
+          "pointer_offset": 2966980
+        },
+        "description": {
+          "offset": 3576736,
+          "text": "Large waste that can be burned with\na lighter to keep yourself warm.",
+          "raw_hex": "4c6172676520776173746520746861742063616e206265206275726e656420776974680a61206c69676874657220746f206b65657020796f757273656c66207761726d2e",
+          "pointer_offset": 2966984
+        },
+        "model": {
+          "offset": 3576816,
+          "text": "ITEM_0115_KANENBUTSU_L.imd",
+          "raw_hex": "4954454d5f303131355f4b414e454e42555453555f4c2e696d64",
+          "pointer_offset": 2967008
+        }
+      },
+      "jp_record_hex": "b30cb30c0100ffff7300000007000000606a4600706a46000000803f01000100000000000100117205000000b06a4600020000003333333f3333333fffffffff000000002cb0480000000000",
+      "us_record_hex": "b30cb30c0100ffff730000000700000000834600208346000000803f0100010000000000010011720500000070834600020000003333333f3333333fffffffff00000000acc4480000000000",
+      "target_en": {
+        "name": "Large Flammable Garbage",
+        "description": "Large garbage that you can light if you have a lighter, allowing you to warm up."
+      },
+      "reason": {
+        "name": "Preserve lighter possession condition and warming purpose for large garbage; existing US mostly matches, natural wording aligned with114.",
+        "description": "Preserve lighter possession condition and warming purpose for large garbage; existing US mostly matches, natural wording aligned with114."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0079",
+      "item_id": 79,
+      "jp_record": {
+        "index": 245,
+        "item_id": 79,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2965348,
+        "name": {
+          "offset": 3570744,
+          "text": "チラシ",
+          "raw_hex": "836083898356",
+          "pointer_offset": 2965364
+        },
+        "description": {
+          "offset": 3538080,
+          "text": "ＰＡＰＣＯのチラシ",
+          "raw_hex": "826f8260826f8262826e82cc836083898356",
+          "pointer_offset": 2965368
+        },
+        "model": {
+          "offset": 3570752,
+          "text": "ITEM_0079_TIRASI_01.imd",
+          "raw_hex": "4954454d5f303037395f5449524153495f30312e696d64",
+          "pointer_offset": 2965392
+        }
+      },
+      "source_en_record": {
+        "index": 245,
+        "item_id": 79,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2967268,
+        "name": {
+          "offset": 3577176,
+          "text": "Brochure ",
+          "raw_hex": "42726f636875726520",
+          "pointer_offset": 2967284
+        },
+        "description": {
+          "offset": 3577200,
+          "text": "A brochure for ICON Shopping Mall.",
+          "raw_hex": "412062726f636875726520666f722049434f4e2053686f7070696e67204d616c6c2e",
+          "pointer_offset": 2967288
+        },
+        "model": {
+          "offset": 3577248,
+          "text": "ITEM_0079_TIRASI_01.imd",
+          "raw_hex": "4954454d5f303037395f5449524153495f30312e696d64",
+          "pointer_offset": 2967312
+        }
+      },
+      "jp_record_hex": "b70cb70c0100ffff4f0000000b000000b86b460020ec450000000000000001000100000001002c7201000000c06b4600050000000000803f0000803fffffffff0000000048b0480000000000",
+      "us_record_hex": "b70cb70c0100ffff4f0000000b000000d8844600f084460000000000000001000100000001002c720100000020854600050000000000803f0000803fffffffff00000000c8c4480000000000",
+      "target_en": {
+        "name": "Flyer",
+        "description": "A PAPCO flyer."
+      },
+      "reason": {
+        "name": "Original PAPCO branding and flyer form, not US ICON Shopping Mall. ASCII rendering follows original fullwidth letters.",
+        "description": "Original PAPCO branding and flyer form, not US ICON Shopping Mall. ASCII rendering follows original fullwidth letters."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0093",
+      "item_id": 93,
+      "jp_record": {
+        "index": 251,
+        "item_id": 93,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2965804,
+        "name": {
+          "offset": 3571056,
+          "text": "ジオくんの心得２",
+          "raw_hex": "8357834982ad82f182cc905393be8251",
+          "pointer_offset": 2965820
+        },
+        "description": {
+          "offset": 3571056,
+          "text": "ジオくんの心得２",
+          "raw_hex": "8357834982ad82f182cc905393be8251",
+          "pointer_offset": 2965824
+        },
+        "model": {
+          "offset": 3571088,
+          "text": "ITEM_0086_PAPER_GEO_02.imd",
+          "raw_hex": "4954454d5f303038365f50415045525f47454f5f30322e696d64",
+          "pointer_offset": 2965848
+        }
+      },
+      "source_en_record": {
+        "index": 251,
+        "item_id": 93,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2967724,
+        "name": {
+          "offset": 3577704,
+          "text": "Geo Policy 2",
+          "raw_hex": "47656f20506f6c6963792032",
+          "pointer_offset": 2967740
+        },
+        "description": {
+          "offset": 3577728,
+          "text": "Second Geo guidelines. ",
+          "raw_hex": "5365636f6e642047656f2067756964656c696e65732e20",
+          "pointer_offset": 2967744
+        },
+        "model": {
+          "offset": 3577760,
+          "text": "ITEM_0086_PAPER_GEO_02.imd",
+          "raw_hex": "4954454d5f303038365f50415045525f47454f5f30322e696d64",
+          "pointer_offset": 2967768
+        }
+      },
+      "jp_record_hex": "bd0cbd0c0100ffff5d0000000b000000f06c4600f06c460000000000000001000100000001001b7206000000106d4600050000000000803f0000803fffffffff0000000078b0480000000000",
+      "us_record_hex": "bd0cbd0c0100ffff5d0000000b000000e88646000087460000000000000001000100000001001b720600000020874600050000000000803f0000803fffffffff00000000f8c4480000000000",
+      "target_en": {
+        "name": "Geo's Guidelines 2",
+        "description": "Geo's guidelines 2."
+      },
+      "reason": {
+        "name": "Match existing ITEM0086 Geo's Guidelines title, retain sequel2.",
+        "description": "Match existing ITEM0086 Geo's Guidelines title, retain sequel2."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0094",
+      "item_id": 94,
+      "jp_record": {
+        "index": 252,
+        "item_id": 94,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2965880,
+        "name": {
+          "offset": 3571120,
+          "text": "ジオくんの心得３",
+          "raw_hex": "8357834982ad82f182cc905393be8252",
+          "pointer_offset": 2965896
+        },
+        "description": {
+          "offset": 3571120,
+          "text": "ジオくんの心得３",
+          "raw_hex": "8357834982ad82f182cc905393be8252",
+          "pointer_offset": 2965900
+        },
+        "model": {
+          "offset": 3571152,
+          "text": "ITEM_0086_PAPER_GEO_03.imd",
+          "raw_hex": "4954454d5f303038365f50415045525f47454f5f30332e696d64",
+          "pointer_offset": 2965924
+        }
+      },
+      "source_en_record": {
+        "index": 252,
+        "item_id": 94,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2967800,
+        "name": {
+          "offset": 3577792,
+          "text": "Geo Policy 3",
+          "raw_hex": "47656f20506f6c6963792033",
+          "pointer_offset": 2967816
+        },
+        "description": {
+          "offset": 3577808,
+          "text": "Third Geo guidelines.",
+          "raw_hex": "54686972642047656f2067756964656c696e65732e",
+          "pointer_offset": 2967820
+        },
+        "model": {
+          "offset": 3577840,
+          "text": "ITEM_0086_PAPER_GEO_03.imd",
+          "raw_hex": "4954454d5f303038365f50415045525f47454f5f30332e696d64",
+          "pointer_offset": 2967844
+        }
+      },
+      "jp_record_hex": "be0cbe0c0100ffff5e0000000b000000306d4600306d460000000000000001000100000001002b7206000000506d4600050000000000803f0000803fffffffff0000000080b0480000000000",
+      "us_record_hex": "be0cbe0c0100ffff5e0000000b000000408746005087460000000000000001000100000001002b720600000070874600050000000000803f0000803fffffffff0000000000c5480000000000",
+      "target_en": {
+        "name": "Geo's Guidelines 3",
+        "description": "Geo's guidelines 3."
+      },
+      "reason": {
+        "name": "Match existing ITEM0086 title, retain sequel3.",
+        "description": "Match existing ITEM0086 title, retain sequel3."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0096",
+      "item_id": 96,
+      "jp_record": {
+        "index": 253,
+        "item_id": 96,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2965956,
+        "name": {
+          "offset": 3571184,
+          "text": "災害の達人認定書",
+          "raw_hex": "8dd08a5182cc9242906c944692e88f91",
+          "pointer_offset": 2965972
+        },
+        "description": {
+          "offset": 3571216,
+          "text": "災害の達人の称号獲得の認定書",
+          "raw_hex": "8dd08a5182cc9242906c82cc8fcc8d868a6c93be82cc944692e88f91",
+          "pointer_offset": 2965976
+        },
+        "model": {
+          "offset": 3571248,
+          "text": "item_0096_SAIGAI_NO_TATUJIN.imd",
+          "raw_hex": "6974656d5f303039365f5341494741495f4e4f5f544154554a494e2e696d64",
+          "pointer_offset": 2966000
+        }
+      },
+      "source_en_record": {
+        "index": 253,
+        "item_id": 96,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2967876,
+        "name": {
+          "offset": 3577872,
+          "text": "Diploma",
+          "raw_hex": "4469706c6f6d61",
+          "pointer_offset": 2967892
+        },
+        "description": {
+          "offset": 3577888,
+          "text": "Certificate for completing all training\ncourses at the Del Ray Relief Center.",
+          "raw_hex": "436572746966696361746520666f7220636f6d706c6574696e6720616c6c20747261696e696e670a636f7572736573206174207468652044656c205261792052656c6965662043656e7465722e",
+          "pointer_offset": 2967896
+        },
+        "model": {
+          "offset": 3577968,
+          "text": "item_0096_SAIGAI_NO_TATUJIN.imd",
+          "raw_hex": "6974656d5f303039365f5341494741495f4e4f5f544154554a494e2e696d64",
+          "pointer_offset": 2967920
+        }
+      },
+      "jp_record_hex": "bf0cbf0c0100ffff600000000b000000706d4600906d460000000000000001000100000001002c7200000000b06d4600010000003333333f3333333fffffffff0000000088b0480000000000",
+      "us_record_hex": "bf0cbf0c0100ffff600000000b00000090874600a087460000000000000001000100000001002c7200000000f0874600010000003333333f3333333fffffffff0000000008c5480000000000",
+      "target_en": {
+        "name": "Disaster Master Certificate",
+        "description": "A certificate recognizing the title of \"Disaster Master.\""
+      },
+      "reason": {
+        "name": "Restore explicit Disaster Master title award, consistent T01 grade; no invented complete-all-courses/US center claim.",
+        "description": "Restore explicit Disaster Master title award, consistent T01 grade; no invented complete-all-courses/US center claim."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0110",
+      "item_id": 110,
+      "jp_record": {
+        "index": 255,
+        "item_id": 110,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966108,
+        "name": {
+          "offset": 3571360,
+          "text": "週刊マガジーン",
+          "raw_hex": "8f548aa7837d834b8357815b8393",
+          "pointer_offset": 2966124
+        },
+        "description": {
+          "offset": 3571376,
+          "text": "週刊誌です",
+          "raw_hex": "8f548aa78e8f82c582b7",
+          "pointer_offset": 2966128
+        },
+        "model": {
+          "offset": 3571392,
+          "text": "ITEM_0088_PAPER_TUTORIAL.imd",
+          "raw_hex": "4954454d5f303038385f50415045525f5455544f5249414c2e696d64",
+          "pointer_offset": 2966152
+        }
+      },
+      "source_en_record": {
+        "index": 255,
+        "item_id": 110,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968028,
+        "name": {
+          "offset": 3578080,
+          "text": "Grove Magazine ",
+          "raw_hex": "47726f7665204d6167617a696e6520",
+          "pointer_offset": 2968044
+        },
+        "description": {
+          "offset": 3578096,
+          "text": "A weekly magazine. ",
+          "raw_hex": "41207765656b6c79206d6167617a696e652e20",
+          "pointer_offset": 2968048
+        },
+        "model": {
+          "offset": 3578128,
+          "text": "ITEM_0088_PAPER_TUTORIAL.imd",
+          "raw_hex": "4954454d5f303038385f50415045525f5455544f5249414c2e696d64",
+          "pointer_offset": 2968072
+        }
+      },
+      "jp_record_hex": "c10cc10c0100ffff6e0000000b000000206e4600306e460000000000000001000100000001002c7203000000406e4600050000000000803f0000803fffffffff0000000098b0480000000000",
+      "us_record_hex": "c10cc10c0100ffff6e0000000b000000608846007088460000000000000001000100000001002c720300000090884600050000000000803f0000803fffffffff0000000018c5480000000000",
+      "target_en": {
+        "name": "Weekly Magazeen",
+        "description": "A weekly magazine."
+      },
+      "reason": {
+        "name": "Originalマガジーン product title rendered Magazeen, not US Grove; proposed English branding only. Good weekly-magazine description retained.",
+        "description": "Originalマガジーン product title rendered Magazeen, not US Grove; proposed English branding only. Good weekly-magazine description retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0116",
+      "item_id": 116,
+      "jp_record": {
+        "index": 256,
+        "item_id": 116,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966184,
+        "name": {
+          "offset": 3571424,
+          "text": "藤宮のスナップ",
+          "raw_hex": "93a18b7b82cc8358836983628376",
+          "pointer_offset": 2966200
+        },
+        "description": {
+          "offset": 3571440,
+          "text": "藤宮春香のスナップ写真",
+          "raw_hex": "93a18b7b8f748d8182cc83588369836283768eca905e",
+          "pointer_offset": 2966204
+        },
+        "model": {
+          "offset": 3571472,
+          "text": "ITEM_0116_PHOTO_FUJIMIYA_02.imd",
+          "raw_hex": "4954454d5f303131365f50484f544f5f46554a494d4959415f30322e696d64",
+          "pointer_offset": 2966228
+        }
+      },
+      "source_en_record": {
+        "index": 256,
+        "item_id": 116,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968104,
+        "name": {
+          "offset": 3577280,
+          "text": "Stephanie Photo",
+          "raw_hex": "5374657068616e69652050686f746f",
+          "pointer_offset": 2968120
+        },
+        "description": {
+          "offset": 3577296,
+          "text": "A photograph of Stephanie McMurrough.",
+          "raw_hex": "412070686f746f6772617068206f66205374657068616e6965204d634d7572726f7567682e",
+          "pointer_offset": 2968124
+        },
+        "model": {
+          "offset": 3578160,
+          "text": "ITEM_0116_PHOTO_FUJIMIYA_02.imd",
+          "raw_hex": "4954454d5f303131365f50484f544f5f46554a494d4959415f30322e696d64",
+          "pointer_offset": 2968148
+        }
+      },
+      "jp_record_hex": "c20cc20c0100ffff740000000b000000606e4600706e46000000000000000100010000000100197200000000906e4600050000000000803f0000803fffffffff00000000a0b0480000000000",
+      "us_record_hex": "c20cc20c0100ffff740000000b00000040854600508546000000000000000100010000000100197200000000b0884600050000000000803f0000803fffffffff0000000020c5480000000000",
+      "target_en": {
+        "name": "Fujimiya's Snapshot",
+        "description": "A snapshot of Haruka Fujimiya."
+      },
+      "reason": {
+        "name": "Name remains surname-only; description explicitly has full Haruka Fujimiya in JP. No US Stephanie substituted.",
+        "description": "Name remains surname-only; description explicitly has full Haruka Fujimiya in JP. No US Stephanie substituted."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0129",
+      "item_id": 129,
+      "jp_record": {
+        "index": 258,
+        "item_id": 129,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966336,
+        "name": {
+          "offset": 3571584,
+          "text": "２１ドラッグ広告",
+          "raw_hex": "82518250836883898362834f8d4c8d90",
+          "pointer_offset": 2966352
+        },
+        "description": {
+          "offset": 3571616,
+          "text": "目指せ業界１位！\nあなたの薬箱　２１ドラッグ！",
+          "raw_hex": "96da8e7782b98bc68a45825088ca81490a82a082c882bd82cc96f294a0814082518250836883898362834f8149",
+          "pointer_offset": 2966356
+        },
+        "model": {
+          "offset": 3571664,
+          "text": "ITEM_0129_21_DRUG_STORE.imd",
+          "raw_hex": "4954454d5f303132395f32315f445255475f53544f52452e696d64",
+          "pointer_offset": 2966380
+        }
+      },
+      "source_en_record": {
+        "index": 258,
+        "item_id": 129,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968256,
+        "name": {
+          "offset": 3578304,
+          "text": "Drug Store Ad",
+          "raw_hex": "447275672053746f7265204164",
+          "pointer_offset": 2968272
+        },
+        "description": {
+          "offset": 3578320,
+          "text": "“The best service in town!\nYour neighborhood drug store.\"",
+          "raw_hex": "81675468652062657374207365727669636520696e20746f776e210a596f7572206e65696768626f72686f6f6420647275672073746f72652e22",
+          "pointer_offset": 2968276
+        },
+        "model": {
+          "offset": 3578384,
+          "text": "ITEM_0129_21_DRUG_STORE.imd",
+          "raw_hex": "4954454d5f303132395f32315f445255475f53544f52452e696d64",
+          "pointer_offset": 2968300
+        }
+      },
+      "jp_record_hex": "c40cc40c0100ffff810000000b000000006f4600206f460000000000000001000100000001002c7202000000506f4600050000000000803f0000803fffffffff00000000b0b0480000000000",
+      "us_record_hex": "c40cc40c0100ffff810000000b000000408946005089460000000000000001000100000001002c720200000090894600050000000000803f0000803fffffffff0000000030c5480000000000",
+      "target_en": {
+        "name": "21 Drug Advertisement",
+        "description": "Aiming for number one in the industry!\nYour medicine cabinet: 21 Drug!"
+      },
+      "reason": {
+        "name": "Restore brand21Drug, aspiring number-one slogan and medicine-cabinet metaphor; US best-service/neighborhood slogan differs.",
+        "description": "Restore brand21Drug, aspiring number-one slogan and medicine-cabinet metaphor; US best-service/neighborhood slogan differs."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0133",
+      "item_id": 133,
+      "jp_record": {
+        "index": 259,
+        "item_id": 133,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966412,
+        "name": {
+          "offset": 3541104,
+          "text": "根岸の書類",
+          "raw_hex": "8daa8add82cc8f9197de",
+          "pointer_offset": 2966428
+        },
+        "description": {
+          "offset": 3541104,
+          "text": "根岸の書類",
+          "raw_hex": "8daa8add82cc8f9197de",
+          "pointer_offset": 2966432
+        },
+        "model": {
+          "offset": 3571696,
+          "text": "ITEM_0133_negisi_file.imd",
+          "raw_hex": "4954454d5f303133335f6e65676973695f66696c652e696d64",
+          "pointer_offset": 2966456
+        }
+      },
+      "source_en_record": {
+        "index": 259,
+        "item_id": 133,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968332,
+        "name": {
+          "offset": 3578416,
+          "text": "Jaden's File",
+          "raw_hex": "4a6164656e27732046696c65",
+          "pointer_offset": 2968348
+        },
+        "description": {
+          "offset": 3578432,
+          "text": "A document by Jaden Bradford. ",
+          "raw_hex": "4120646f63756d656e74206279204a6164656e2042726164666f72642e20",
+          "pointer_offset": 2968352
+        },
+        "model": {
+          "offset": 3578464,
+          "text": "ITEM_0133_negisi_file.imd",
+          "raw_hex": "4954454d5f303133335f6e65676973695f66696c652e696d64",
+          "pointer_offset": 2968376
+        }
+      },
+      "jp_record_hex": "c50cc50c0100ffff850000000b000000f0f74500f0f7450000000000000001000100000001002d7201000000706f4600010000000000803f0000803fffffffff00000000b8b0480000000000",
+      "us_record_hex": "c50cc50c0100ffff850000000b000000b0894600c089460000000000000001000100000001002d7201000000e0894600010000000000803f0000803fffffffff0000000038c5480000000000",
+      "target_en": {
+        "name": "Negishi's Documents",
+        "description": "Documents belonging to Negishi."
+      },
+      "reason": {
+        "name": "JP Negishi ownership, not US Jaden authorship; no unsupported author claim.",
+        "description": "JP Negishi ownership, not US Jaden authorship; no unsupported author claim."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0169",
+      "item_id": 169,
+      "jp_record": {
+        "index": 261,
+        "item_id": 169,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966564,
+        "name": {
+          "offset": 3571792,
+          "text": "紙メモ",
+          "raw_hex": "8e8683818382",
+          "pointer_offset": 2966580
+        },
+        "description": {
+          "offset": 3571792,
+          "text": "紙メモ",
+          "raw_hex": "8e8683818382",
+          "pointer_offset": 2966584
+        },
+        "model": {
+          "offset": 3571808,
+          "text": "item_0169_SIHEN.imd",
+          "raw_hex": "6974656d5f303136395f534948454e2e696d64",
+          "pointer_offset": 2966608
+        }
+      },
+      "source_en_record": {
+        "index": 261,
+        "item_id": 169,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968484,
+        "name": {
+          "offset": 3578576,
+          "text": "Note",
+          "raw_hex": "4e6f7465",
+          "pointer_offset": 2968500
+        },
+        "description": {
+          "offset": 3578584,
+          "text": "A note. ",
+          "raw_hex": "41206e6f74652e20",
+          "pointer_offset": 2968504
+        },
+        "model": {
+          "offset": 3578608,
+          "text": "item_0169_SIHEN.imd",
+          "raw_hex": "6974656d5f303136395f534948454e2e696d64",
+          "pointer_offset": 2968528
+        }
+      },
+      "jp_record_hex": "c70cc70c0100ffffa90000000b000000d06f4600d06f46000000000000000100010000000100167205000000e06f4600000000000000803f0000803f1200ffff01000000c8b0480000000000",
+      "us_record_hex": "c70cc70c0100ffffa90000000b000000508a4600588a46000000000000000100010000000100167205000000708a4600000000000000803f0000803f1200ffff0100000048c5480000000000",
+      "target_en": {
+        "name": "Note",
+        "description": "A note."
+      },
+      "reason": {
+        "name": "US matches generic note; retained.",
+        "description": "US matches generic note; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0170",
+      "item_id": 170,
+      "jp_record": {
+        "index": 262,
+        "item_id": 170,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966640,
+        "name": {
+          "offset": 3571832,
+          "text": "資料",
+          "raw_hex": "8e9197bf",
+          "pointer_offset": 2966656
+        },
+        "description": {
+          "offset": 3571832,
+          "text": "資料",
+          "raw_hex": "8e9197bf",
+          "pointer_offset": 2966660
+        },
+        "model": {
+          "offset": 3571840,
+          "text": "item_0170_SIRYOU.imd",
+          "raw_hex": "6974656d5f303137305f534952594f552e696d64",
+          "pointer_offset": 2966684
+        }
+      },
+      "source_en_record": {
+        "index": 262,
+        "item_id": 170,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968560,
+        "name": {
+          "offset": 3578632,
+          "text": "Document",
+          "raw_hex": "446f63756d656e74",
+          "pointer_offset": 2968576
+        },
+        "description": {
+          "offset": 3578656,
+          "text": "A reference document.",
+          "raw_hex": "41207265666572656e636520646f63756d656e742e",
+          "pointer_offset": 2968580
+        },
+        "model": {
+          "offset": 3578688,
+          "text": "item_0170_SIRYOU.imd",
+          "raw_hex": "6974656d5f303137305f534952594f552e696d64",
+          "pointer_offset": 2968604
+        }
+      },
+      "jp_record_hex": "c80cc90c0100ffffaa0000000b000000f86f4600f86f4600000000000000010001000000010016720600000000704600000000000000803f0000803fffffffff00000000d0b0480000000000",
+      "us_record_hex": "c80cc90c0100ffffaa0000000b000000888a4600a08a46000000000000000100010000000100167206000000c08a4600000000000000803f0000803fffffffff0000000050c5480000000000",
+      "target_en": {
+        "name": "Document",
+        "description": "A reference document."
+      },
+      "reason": {
+        "name": "US reference-document rendering corresponds to資料; retained.",
+        "description": "US reference-document rendering corresponds to資料; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0171",
+      "item_id": 171,
+      "jp_record": {
+        "index": 263,
+        "item_id": 171,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966716,
+        "name": {
+          "offset": 3571864,
+          "text": "コードチャート",
+          "raw_hex": "8352815b836883608383815b8367",
+          "pointer_offset": 2966732
+        },
+        "description": {
+          "offset": 3571864,
+          "text": "コードチャート",
+          "raw_hex": "8352815b836883608383815b8367",
+          "pointer_offset": 2966736
+        },
+        "model": {
+          "offset": 3571888,
+          "text": "item_0171_CODECHART.imd",
+          "raw_hex": "6974656d5f303137315f434f444543484152542e696d64",
+          "pointer_offset": 2966760
+        }
+      },
+      "source_en_record": {
+        "index": 263,
+        "item_id": 171,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968636,
+        "name": {
+          "offset": 3578712,
+          "text": "Code Chart ",
+          "raw_hex": "436f646520436861727420",
+          "pointer_offset": 2968652
+        },
+        "description": {
+          "offset": 3578728,
+          "text": "A code chart.",
+          "raw_hex": "4120636f64652063686172742e",
+          "pointer_offset": 2968656
+        },
+        "model": {
+          "offset": 3578752,
+          "text": "item_0171_CODECHART.imd",
+          "raw_hex": "6974656d5f303137315f434f444543484152542e696d64",
+          "pointer_offset": 2968680
+        }
+      },
+      "jp_record_hex": "ca0cca0c0100ffffab0000000b0000001870460018704600000000000000010001000000010017720000000030704600000000000000803f0000803fffffffff00000000d8b0480000000000",
+      "us_record_hex": "ca0cca0c0100ffffab0000000b000000d88a4600e88a46000000000000000100010000000100177200000000008b4600000000000000803f0000803fffffffff0000000058c5480000000000",
+      "target_en": {
+        "name": "Code Chart",
+        "description": "A code chart."
+      },
+      "reason": {
+        "name": "US code chart matches JP; retained.",
+        "description": "US code chart matches JP; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0172",
+      "item_id": 172,
+      "jp_record": {
+        "index": 264,
+        "item_id": 172,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966792,
+        "name": {
+          "offset": 3571912,
+          "text": "機密資料",
+          "raw_hex": "8b4096a78e9197bf",
+          "pointer_offset": 2966808
+        },
+        "description": {
+          "offset": 3571912,
+          "text": "機密資料",
+          "raw_hex": "8b4096a78e9197bf",
+          "pointer_offset": 2966812
+        },
+        "model": {
+          "offset": 3571936,
+          "text": "item_0172_KIMITU_SIRYOU.imd",
+          "raw_hex": "6974656d5f303137325f4b494d4954555f534952594f552e696d64",
+          "pointer_offset": 2966836
+        }
+      },
+      "source_en_record": {
+        "index": 264,
+        "item_id": 172,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968712,
+        "name": {
+          "offset": 3578784,
+          "text": "Secret Document",
+          "raw_hex": "53656372657420446f63756d656e74",
+          "pointer_offset": 2968728
+        },
+        "description": {
+          "offset": 3578800,
+          "text": "A very confidential document. ",
+          "raw_hex": "41207665727920636f6e666964656e7469616c20646f63756d656e742e20",
+          "pointer_offset": 2968732
+        },
+        "model": {
+          "offset": 3578832,
+          "text": "item_0172_KIMITU_SIRYOU.imd",
+          "raw_hex": "6974656d5f303137325f4b494d4954555f534952594f552e696d64",
+          "pointer_offset": 2968756
+        }
+      },
+      "jp_record_hex": "cb0ccb0c0100ffffac0000000b0000004870460048704600000000000000010001000000010017720100000060704600010000000000803f0000803fffffffff00000000e0b0480000000000",
+      "us_record_hex": "cb0ccb0c0100ffffac0000000b000000208b4600308b46000000000000000100010000000100177201000000508b4600010000000000803f0000803fffffffff0000000060c5480000000000",
+      "target_en": {
+        "name": "Confidential Documents",
+        "description": "Confidential documents."
+      },
+      "reason": {
+        "name": "Confidential materials, no added US very-intensifier.",
+        "description": "Confidential materials, no added US very-intensifier."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0173",
+      "item_id": 173,
+      "jp_record": {
+        "index": 265,
+        "item_id": 173,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966868,
+        "name": {
+          "offset": 3564192,
+          "text": "藤宮からの手紙",
+          "raw_hex": "93a18b7b82a982e782cc8ee88e86",
+          "pointer_offset": 2966884
+        },
+        "description": {
+          "offset": 3564192,
+          "text": "藤宮からの手紙",
+          "raw_hex": "93a18b7b82a982e782cc8ee88e86",
+          "pointer_offset": 2966888
+        },
+        "model": {
+          "offset": 3571968,
+          "text": "item_0173_FUJIMIYA_LETTER.imd",
+          "raw_hex": "6974656d5f303137335f46554a494d4959415f4c45545445522e696d64",
+          "pointer_offset": 2966912
+        }
+      },
+      "source_en_record": {
+        "index": 265,
+        "item_id": 173,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968788,
+        "name": {
+          "offset": 3578864,
+          "text": "Stephanie Letter",
+          "raw_hex": "5374657068616e6965204c6574746572",
+          "pointer_offset": 2968804
+        },
+        "description": {
+          "offset": 3578896,
+          "text": "A letter from Stephanie McMurrough.",
+          "raw_hex": "41206c65747465722066726f6d205374657068616e6965204d634d7572726f7567682e",
+          "pointer_offset": 2968808
+        },
+        "model": {
+          "offset": 3578944,
+          "text": "item_0173_FUJIMIYA_LETTER.imd",
+          "raw_hex": "6974656d5f303137335f46554a494d4959415f4c45545445522e696d64",
+          "pointer_offset": 2968832
+        }
+      },
+      "jp_record_hex": "cc0ccc0c0100ffffad0000000b0000002052460020524600000000000000010001000000010011720200000080704600010000000000803f0000803fffffffff00000000e8b0480000000000",
+      "us_record_hex": "cc0ccc0c0100ffffad0000000b000000708b4600908b46000000000000000100010000000100117202000000c08b4600010000000000803f0000803fffffffff0000000068c5480000000000",
+      "target_en": {
+        "name": "Letter from Fujimiya",
+        "description": "A letter from Fujimiya."
+      },
+      "reason": {
+        "name": "JP says only Fujimiya, not specific Stephanie/full name; no new gender or relationship inferred.",
+        "description": "JP says only Fujimiya, not specific Stephanie/full name; no new gender or relationship inferred."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0204",
+      "item_id": 204,
+      "jp_record": {
+        "index": 266,
+        "item_id": 204,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966944,
+        "name": {
+          "offset": 3572000,
+          "text": "GEO-ガイド",
+          "raw_hex": "47454f2d834b83438368",
+          "pointer_offset": 2966960
+        },
+        "description": {
+          "offset": 3572016,
+          "text": "ジオセクションガイド",
+          "raw_hex": "83578349835a834e835683878393834b83438368",
+          "pointer_offset": 2966964
+        },
+        "model": {
+          "offset": 3572048,
+          "text": "ITEM_0204_GEO_GUIDEBOOK.imd",
+          "raw_hex": "4954454d5f303230345f47454f5f4755494445424f4f4b2e696d64",
+          "pointer_offset": 2966988
+        }
+      },
+      "source_en_record": {
+        "index": 266,
+        "item_id": 204,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968864,
+        "name": {
+          "offset": 3578976,
+          "text": "Geo Guide",
+          "raw_hex": "47656f204775696465",
+          "pointer_offset": 2968880
+        },
+        "description": {
+          "offset": 3578992,
+          "text": "A guide for Downtown Geo.",
+          "raw_hex": "4120677569646520666f7220446f776e746f776e2047656f2e",
+          "pointer_offset": 2968884
+        },
+        "model": {
+          "offset": 3579024,
+          "text": "ITEM_0204_GEO_GUIDEBOOK.imd",
+          "raw_hex": "4954454d5f303230345f47454f5f4755494445424f4f4b2e696d64",
+          "pointer_offset": 2968908
+        }
+      },
+      "jp_record_hex": "cd0ccd0c0100ffffcc0000000b000000a0704600b070460000000000000001000100000001001d7204000000d0704600000000000000803f0000803fffffffff00000000f0b0480000000000",
+      "us_record_hex": "cd0ccd0c0100ffffcc0000000b000000e08b4600f08b460000000000000001000100000001001d7204000000108c4600000000000000803f0000803fffffffff0000000070c5480000000000",
+      "target_en": {
+        "name": "GEO Guide",
+        "description": "A guide to the Geo Section."
+      },
+      "reason": {
+        "name": "Original GEO title and Geo Section setting, not US Downtown Geo.",
+        "description": "Original GEO title and Geo Section setting, not US Downtown Geo."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0233",
+      "item_id": 233,
+      "jp_record": {
+        "index": 275,
+        "item_id": 233,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2967628,
+        "name": {
+          "offset": 3572800,
+          "text": "新富製薬の施設図",
+          "raw_hex": "9056957890bb96f282cc8e7b90dd907d",
+          "pointer_offset": 2967644
+        },
+        "description": {
+          "offset": 3572832,
+          "text": "施設の構造について案内が記されている",
+          "raw_hex": "8e7b90dd82cc8d5c91a282c982c282a282c488c493e082aa8b4c82b382ea82c482a282e9",
+          "pointer_offset": 2967648
+        },
+        "model": {
+          "offset": 3572880,
+          "text": "ITEM_0233_SINTOMISEIYAKU_SISETUZU.imd",
+          "raw_hex": "4954454d5f303233335f53494e544f4d4953454959414b555f5349534554555a552e696d64",
+          "pointer_offset": 2967672
+        }
+      },
+      "source_en_record": {
+        "index": 275,
+        "item_id": 233,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2969548,
+        "name": {
+          "offset": 3579888,
+          "text": "NorCal Map",
+          "raw_hex": "4e6f7243616c204d6170",
+          "pointer_offset": 2969564
+        },
+        "description": {
+          "offset": 3579904,
+          "text": "A map of NorCal Pharmaceutical.",
+          "raw_hex": "41206d6170206f66204e6f7243616c20506861726d61636575746963616c2e",
+          "pointer_offset": 2969568
+        },
+        "model": {
+          "offset": 3579936,
+          "text": "ITEM_0233_SINTOMISEIYAKU_SISETUZU.imd",
+          "raw_hex": "4954454d5f303233335f53494e544f4d4953454959414b555f5349534554555a552e696d64",
+          "pointer_offset": 2969592
+        }
+      },
+      "jp_record_hex": "d60cd60c0100ffffe90000000b000000c0734600e073460000000000000001000100000001003a310000000010744600030000003333333f3333333fffffffff0000000038b1480000000000",
+      "us_record_hex": "d60cd60c0100ffffe90000000b000000708f4600808f460000000000000001000100000001003a3100000000a08f4600030000003333333f3333333fffffffff00000000b8c5480000000000",
+      "target_en": {
+        "name": "Shintomi Pharmaceuticals Facility Plan",
+        "description": "A guide showing the layout of the facility."
+      },
+      "reason": {
+        "name": "Restore full Shintomi Pharmaceuticals company, facility-plan form and structural-layout purpose; no US NorCal branding.",
+        "description": "Restore full Shintomi Pharmaceuticals company, facility-plan form and structural-layout purpose; no US NorCal branding."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0238",
+      "item_id": 238,
+      "jp_record": {
+        "index": 277,
+        "item_id": 238,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2967780,
+        "name": {
+          "offset": 3573032,
+          "text": "聡のメール控え",
+          "raw_hex": "918f82cc8381815b838b8d5482a6",
+          "pointer_offset": 2967796
+        },
+        "description": {
+          "offset": 3573056,
+          "text": "[PIL,2]聡のパソコンに残っていた\nメール文章の控え",
+          "raw_hex": "5b50494c2c325d918f82cc8370835c8352839382c98e6382c182c482a282bd0a8381815b838b95b68fcd82cc8d5482a6",
+          "pointer_offset": 2967800
+        },
+        "model": {
+          "offset": 3573120,
+          "text": "ITEM_0238_PL02_MAIL_HIKAE.imd",
+          "raw_hex": "4954454d5f303233385f504c30325f4d41494c5f48494b41452e696d64",
+          "pointer_offset": 2967824
+        }
+      },
+      "source_en_record": {
+        "index": 277,
+        "item_id": 238,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2969700,
+        "name": {
+          "offset": 3580088,
+          "text": "David's E-mail",
+          "raw_hex": "4461766964277320452d6d61696c",
+          "pointer_offset": 2969716
+        },
+        "description": {
+          "offset": 3580112,
+          "text": "A copy of an e-mail left on\nDavid [PIL,2]'s PC.",
+          "raw_hex": "4120636f7079206f6620616e20652d6d61696c206c656674206f6e0a4461766964205b50494c2c325d27732050432e",
+          "pointer_offset": 2969720
+        },
+        "model": {
+          "offset": 3580160,
+          "text": "ITEM_0238_PL02_MAIL_HIKAE.imd",
+          "raw_hex": "4954454d5f303233385f504c30325f4d41494c5f48494b41452e696d64",
+          "pointer_offset": 2969744
+        }
+      },
+      "jp_record_hex": "d80cd80c0100ffffee0000000b000000a8744600c074460000000000000000000000000000003a310000000000754600030000003333333f3333333fffffffff0000000048b1480000000000",
+      "us_record_hex": "d80cd80c0100ffffee0000000b000000389046005090460000000000000000000000000000003a310000000080904600030000003333333f3333333fffffffff00000000c8c5480000000000",
+      "target_en": {
+        "name": "Satoshi's Email Copy",
+        "description": "A copy of the email text left on\n[PIL,2] Satoshi's computer."
+      },
+      "reason": {
+        "name": "Restore copy-of-email distinction and original Satoshi; exact PIL2 unchanged, no US David.",
+        "description": "Restore copy-of-email distinction and original Satoshi; exact PIL2 unchanged, no US David."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0239",
+      "item_id": 239,
+      "jp_record": {
+        "index": 278,
+        "item_id": 239,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2967856,
+        "name": {
+          "offset": 3573152,
+          "text": "[PIL,5]のメール控え",
+          "raw_hex": "5b50494c2c355d82cc8381815b838b8d5482a6",
+          "pointer_offset": 2967872
+        },
+        "description": {
+          "offset": 3573184,
+          "text": "[PIL,5][PIF,5]のパソコンに残っていた\nメール文章の控え",
+          "raw_hex": "5b50494c2c355d5b5049462c355d82cc8370835c8352839382c98e6382c182c482a282bd0a8381815b838b95b68fcd82cc8d5482a6",
+          "pointer_offset": 2967876
+        },
+        "model": {
+          "offset": 3573248,
+          "text": "ITEM_0239_PL05_MAIL_HIKAE.imd",
+          "raw_hex": "4954454d5f303233395f504c30355f4d41494c5f48494b41452e696d64",
+          "pointer_offset": 2967900
+        }
+      },
+      "source_en_record": {
+        "index": 278,
+        "item_id": 239,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2969776,
+        "name": {
+          "offset": 3580192,
+          "text": "[PIL,5]'s E-mail",
+          "raw_hex": "5b50494c2c355d277320452d6d61696c",
+          "pointer_offset": 2969792
+        },
+        "description": {
+          "offset": 3580224,
+          "text": "A copy of an e-mail left on\n[PIF,5] [PIL,5]'s PC.",
+          "raw_hex": "4120636f7079206f6620616e20652d6d61696c206c656674206f6e0a5b5049462c355d205b50494c2c355d27732050432e",
+          "pointer_offset": 2969796
+        },
+        "model": {
+          "offset": 3580288,
+          "text": "ITEM_0239_PL05_MAIL_HIKAE.imd",
+          "raw_hex": "4954454d5f303233395f504c30355f4d41494c5f48494b41452e696d64",
+          "pointer_offset": 2969820
+        }
+      },
+      "jp_record_hex": "d90cd90c0100ffffef0000000b000000207546004075460000000000000000000000000000003a310000000080754600030000003333333f3333333fffffffff0000000050b1480000000000",
+      "us_record_hex": "d90cd90c0100ffffef0000000b000000a0904600c090460000000000000000000000000000003a310000000000914600030000003333333f3333333fffffffff00000000d0c5480000000000",
+      "target_en": {
+        "name": "[PIL,5]'s Email Copy",
+        "description": "A copy of the email text left on\n[PIL,5] [PIF,5]'s computer."
+      },
+      "reason": {
+        "name": "Preserve PIL5 then PIF5 as original command order, not US reversal; copy-of-email and PC source retained.",
+        "description": "Preserve PIL5 then PIF5 as original command order, not US reversal; copy-of-email and PC source retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0153",
+      "item_id": 153,
+      "jp_record": {
+        "index": 282,
+        "item_id": 153,
+        "category": 10,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2968160,
+        "name": {
+          "offset": 3573536,
+          "text": "ドラム缶の焚き火",
+          "raw_hex": "8368838983808aca82cc95b082ab89ce",
+          "pointer_offset": 2968176
+        },
+        "description": {
+          "offset": 3573536,
+          "text": "ドラム缶の焚き火",
+          "raw_hex": "8368838983808aca82cc95b082ab89ce",
+          "pointer_offset": 2968180
+        },
+        "model": {
+          "offset": 3573568,
+          "text": "ITEM_0999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f303939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2968204
+        }
+      },
+      "source_en_record": {
+        "index": 282,
+        "item_id": 153,
+        "category": 10,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2970080,
+        "name": {
+          "offset": 3580640,
+          "text": "Bonfire ",
+          "raw_hex": "426f6e6669726520",
+          "pointer_offset": 2970096
+        },
+        "description": {
+          "offset": 3580656,
+          "text": "A bonfire in an empty oil drum.",
+          "raw_hex": "4120626f6e6669726520696e20616e20656d707479206f696c206472756d2e",
+          "pointer_offset": 2970100
+        },
+        "model": {
+          "offset": 3580688,
+          "text": "ITEM_0999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f303939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2970124
+        }
+      },
+      "jp_record_hex": "dd0cdd0c0100ffff990000000a000000a0764600a07646000000a041020000000000000000002e7206000000c0764600000000000000803f0000803fffffffff0000000070b1480000000000",
+      "us_record_hex": "dd0cdd0c0100ffff990000000a00000060924600709246000000a041020000000000000000002e720600000090924600000000000000803f0000803fffffffff00000000f0c5480000000000",
+      "target_en": {
+        "name": "Drum Bonfire",
+        "description": "A bonfire in a drum."
+      },
+      "reason": {
+        "name": "JP drum bonfire does not state empty or oil contents; no US added oil-barrel claim.",
+        "description": "JP drum bonfire does not state empty or oil contents; no US added oil-barrel claim."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0998",
+      "item_id": 998,
+      "jp_record": {
+        "index": 283,
+        "item_id": 998,
+        "category": 10,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2968236,
+        "name": {
+          "offset": 3573600,
+          "text": "あたたまりポイント",
+          "raw_hex": "82a082bd82bd82dc82e8837c834383938367",
+          "pointer_offset": 2968252
+        },
+        "description": {
+          "offset": 3573632,
+          "text": "あたたまりポイントのNULL版",
+          "raw_hex": "82a082bd82bd82dc82e8837c83438393836782cc4e554c4c94c5",
+          "pointer_offset": 2968256
+        },
+        "model": {
+          "offset": 3573568,
+          "text": "ITEM_0999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f303939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2968280
+        }
+      },
+      "source_en_record": {
+        "index": 283,
+        "item_id": 998,
+        "category": 10,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2970156,
+        "name": {
+          "offset": 3580712,
+          "text": "Survival Point",
+          "raw_hex": "537572766976616c20506f696e74",
+          "pointer_offset": 2970172
+        },
+        "description": {
+          "offset": 3580736,
+          "text": "A non-useable survival point.",
+          "raw_hex": "41206e6f6e2d75736561626c6520737572766976616c20706f696e742e",
+          "pointer_offset": 2970176
+        },
+        "model": {
+          "offset": 3580688,
+          "text": "ITEM_0999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f303939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2970200
+        }
+      },
+      "jp_record_hex": "de0cde0c0100ffffe60300000a000000e076460000774600cdcccc3d000000000000000000002e7206000000c0764600000000000000803f0000803fffffffff0000000078b1480000000000",
+      "us_record_hex": "de0cde0c0100ffffe60300000a000000a8924600c0924600cdcccc3d000000000000000000002e720600000090924600000000000000803f0000803fffffffff00000000f8c5480000000000",
+      "target_en": {
+        "name": "Warming Point",
+        "description": "The NULL version of a Warming Point."
+      },
+      "reason": {
+        "name": "Source explicitly NULL version; preserve diagnostic placeholder rather than invent unuseable gameplay restriction.",
+        "description": "Source explicitly NULL version; preserve diagnostic placeholder rather than invent unuseable gameplay restriction."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "literal_source_state_or_placeholder_preserved_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0120",
+      "item_id": 120,
+      "jp_record": {
+        "index": 284,
+        "item_id": 120,
+        "category": 12,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2968312,
+        "name": {
+          "offset": 3573664,
+          "text": "ソフトトップ",
+          "raw_hex": "835c83748367836783628376",
+          "pointer_offset": 2968328
+        },
+        "description": {
+          "offset": 3573680,
+          "text": "窓の代わりに装着し\n車内を雨から守るパーツ",
+          "raw_hex": "918b82cc91e382ed82e882c99195928582b50a8ed493e082f0894a82a982e78ee782e98370815b8363",
+          "pointer_offset": 2968332
+        },
+        "model": {
+          "offset": 3573728,
+          "text": "ITEM_0120_TAXI_GOMIBUKURO_WINDOW.imd",
+          "raw_hex": "4954454d5f303132305f544158495f474f4d4942554b55524f5f57494e444f572e696d64",
+          "pointer_offset": 2968356
+        }
+      },
+      "source_en_record": {
+        "index": 284,
+        "item_id": 120,
+        "category": 12,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2970232,
+        "name": {
+          "offset": 3580768,
+          "text": "Soft-top",
+          "raw_hex": "536f66742d746f70",
+          "pointer_offset": 2970248
+        },
+        "description": {
+          "offset": 3580784,
+          "text": "A part used on top of the\nvehicle's window section.",
+          "raw_hex": "4120706172742075736564206f6e20746f70206f66207468650a76656869636c6527732077696e646f772073656374696f6e2e",
+          "pointer_offset": 2970252
+        },
+        "model": {
+          "offset": 3580848,
+          "text": "ITEM_0120_TAXI_GOMIBUKURO_WINDOW.imd",
+          "raw_hex": "4954454d5f303132305f544158495f474f4d4942554b55524f5f57494e444f572e696d64",
+          "pointer_offset": 2970276
+        }
+      },
+      "jp_record_hex": "df0cdf0c0100ffff780000000c00000020774600307746000000803f000001000000000000002d720600000060774600030000003333f33f3333f33fffffffff0000000040e2480000000000",
+      "us_record_hex": "df0cdf0c0100ffff780000000c000000e0924600f09246000000803f000001000000000000002d720600000030934600030000003333f33f3333f33fffffffff00000000c0f6480000000000",
+      "target_en": {
+        "name": "Soft-top",
+        "description": "A part fitted in place of a window\nto protect the vehicle's interior from rain."
+      },
+      "reason": {
+        "name": "Restore replacement of window and protection of cabin from rain; US window-section position is incomplete.",
+        "description": "Restore replacement of window and protection of cabin from rain; US window-section position is incomplete."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0400",
+      "item_id": 400,
+      "jp_record": {
+        "index": 285,
+        "item_id": 400,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2968388,
+        "name": {
+          "offset": 3573768,
+          "text": "最初のコンパス",
+          "raw_hex": "8dc58f8982cc8352839383708358",
+          "pointer_offset": 2968404
+        },
+        "description": {
+          "offset": 3573792,
+          "text": "最初から持っているコンパス",
+          "raw_hex": "8dc58f8982a982e78e9d82c182c482a282e98352839383708358",
+          "pointer_offset": 2968408
+        },
+        "model": {
+          "offset": 3573824,
+          "text": "ITEM_0400_COMPASS_00.imd",
+          "raw_hex": "4954454d5f303430305f434f4d504153535f30302e696d64",
+          "pointer_offset": 2968432
+        }
+      },
+      "source_en_record": {
+        "index": 285,
+        "item_id": 400,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2970308,
+        "name": {
+          "offset": 3580896,
+          "text": "Standard Compass",
+          "raw_hex": "5374616e6461726420436f6d70617373",
+          "pointer_offset": 2970324
+        },
+        "description": {
+          "offset": 3580928,
+          "text": "An ordinary compass already owned by \nthe character.",
+          "raw_hex": "416e206f7264696e61727920636f6d7061737320616c7265616479206f776e6564206279200a746865206368617261637465722e",
+          "pointer_offset": 2970328
+        },
+        "model": {
+          "offset": 3580992,
+          "text": "ITEM_0400_COMPASS_00.imd",
+          "raw_hex": "4954454d5f303430305f434f4d504153535f30302e696d64",
+          "pointer_offset": 2970352
+        }
+      },
+      "jp_record_hex": "e00ce00c0100ffff900100000e00000088774600a077460000000000000001000100000000003a3100000000c077460008000000cdcccc3d0000803fffffffff000000000000000000000000",
+      "us_record_hex": "e00ce00c0100ffff900100000e000000609346008093460000000000000001000100000000003a3100000000c093460008000000cdcccc3d0000803fffffffff000000000000000000000000",
+      "target_en": {
+        "name": "Starting Compass",
+        "description": "A compass you have from the start."
+      },
+      "reason": {
+        "name": "Source from-start possession, not invented ordinary/standard performance claim.",
+        "description": "Source from-start possession, not invented ordinary/standard performance claim."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0401",
+      "item_id": 401,
+      "jp_record": {
+        "index": 286,
+        "item_id": 401,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2968464,
+        "name": {
+          "offset": 3573856,
+          "text": "市民災害センターコンパス",
+          "raw_hex": "8e7396af8dd08a51835a8393835e815b8352839383708358",
+          "pointer_offset": 2968480
+        },
+        "description": {
+          "offset": 3573888,
+          "text": "富坂市民災害センターの\n訓練を修了するともらえるコンパス",
+          "raw_hex": "95788de28e7396af8dd08a51835a8393835e815b82cc0a8c5097fb82f08f4397b982b782e982c682e082e782a682e98352839383708358",
+          "pointer_offset": 2968484
+        },
+        "model": {
+          "offset": 3573952,
+          "text": "ITEM_0401_COMPASS.imd",
+          "raw_hex": "4954454d5f303430315f434f4d504153532e696d64",
+          "pointer_offset": 2968508
+        }
+      },
+      "source_en_record": {
+        "index": 286,
+        "item_id": 401,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2970384,
+        "name": {
+          "offset": 3581024,
+          "text": "Relief Center Compass",
+          "raw_hex": "52656c6965662043656e74657220436f6d70617373",
+          "pointer_offset": 2970400
+        },
+        "description": {
+          "offset": 3581056,
+          "text": "A compass rewarded from completing the\ntraining at the Del Ray Relief Center.",
+          "raw_hex": "4120636f6d706173732072657761726465642066726f6d20636f6d706c6574696e67207468650a747261696e696e67206174207468652044656c205261792052656c6965662043656e7465722e",
+          "pointer_offset": 2970404
+        },
+        "model": {
+          "offset": 3581136,
+          "text": "ITEM_0401_COMPASS.imd",
+          "raw_hex": "4954454d5f303430315f434f4d504153532e696d64",
+          "pointer_offset": 2970428
+        }
+      },
+      "jp_record_hex": "e10ce10c0100ffff910100000e000000e07746000078460000000000000001000100000000003a31000000004078460008000000cdcccc3d0000803fffffffff000000000000000000000000",
+      "us_record_hex": "e10ce10c0100ffff910100000e000000e09346000094460000000000000001000100000000003a31000000005094460008000000cdcccc3d0000803fffffffff000000000000000000000000",
+      "target_en": {
+        "name": "Civic Disaster Center Compass",
+        "description": "A compass received for completing training at the Tomisaka Civic Disaster Center."
+      },
+      "reason": {
+        "name": "Original civic disaster center and completing training; align with T01 project center name. No source-level shortening to Cmp.",
+        "description": "Original civic disaster center and completing training; align with T01 project center name. No source-level shortening to Cmp."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0437",
+      "item_id": 437,
+      "jp_record": {
+        "index": 322,
+        "item_id": 437,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2971200,
+        "name": {
+          "offset": 3578616,
+          "text": "およよコンパス",
+          "raw_hex": "82a882e682e68352839383708358",
+          "pointer_offset": 2971216
+        },
+        "description": {
+          "offset": 3578640,
+          "text": "「ぐっすん」の相棒「およよ」のコンパス\nまれに「ぐっすん」と間違えられるらしい",
+          "raw_hex": "817582ae82c182b782f1817682cc918a965f817582a882e682e6817682cc83528393837083580a82dc82ea82c9817582ae82c182b782f1817682c68ad488e182a682e782ea82e982e782b582a2",
+          "pointer_offset": 2971220
+        },
+        "model": {
+          "offset": 3578720,
+          "text": "ITEM_0437_COMPASS.imd",
+          "raw_hex": "4954454d5f303433375f434f4d504153532e696d64",
+          "pointer_offset": 2971244
+        }
+      },
+      "source_en_record": {
+        "index": 322,
+        "item_id": 437,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2973120,
+        "name": {
+          "offset": 3585608,
+          "text": "Kiddo Compass",
+          "raw_hex": "4b6964646f20436f6d70617373",
+          "pointer_offset": 2973136
+        },
+        "description": {
+          "offset": 3585632,
+          "text": "A compass designed to resemble the\nfamous cartoon character, Kiddo.",
+          "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65207468650a66616d6f757320636172746f6f6e206368617261637465722c204b6964646f2e",
+          "pointer_offset": 2973140
+        },
+        "model": {
+          "offset": 3585712,
+          "text": "ITEM_0437_COMPASS.imd",
+          "raw_hex": "4954454d5f303433375f434f4d504153532e696d64",
+          "pointer_offset": 2973164
+        }
+      },
+      "jp_record_hex": "050d050d0100ffffb50100000e000000788a4600908a460000000000000001000100000000003a3100000000e08a460008000000cdcccc3d0000803fffffffff000000000000000000000000",
+      "us_record_hex": "050d050d0100ffffb50100000e000000c8a54600e0a5460000000000000001000100000000003a310000000030a6460008000000cdcccc3d0000803fffffffff000000000000000000000000",
+      "target_en": {
+        "name": "Oyoyo Compass",
+        "description": "A compass of \"Oyoyo,\" the partner of \"Gussun.\" On rare occasions, Oyoyo is apparently mistaken for Gussun."
+      },
+      "reason": {
+        "name": "Original Oyoyo/Gussun names, partner relation and rare mistaken identity; US cartoon/Kiddo substitution omitted. Romanizations are project proposals, not verified official branding.",
+        "description": "Original Oyoyo/Gussun names, partner relation and rare mistaken identity; US cartoon/Kiddo substitution omitted. Romanizations are project proposals, not verified official branding."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0999",
+      "item_id": 999,
+      "jp_record": {
+        "index": 350,
+        "item_id": 999,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2973328,
+        "name": {
+          "offset": 3582184,
+          "text": "？？？",
+          "raw_hex": "814881488148",
+          "pointer_offset": 2973344
+        },
+        "description": {
+          "offset": 3549768,
+          "text": "",
+          "raw_hex": "",
+          "pointer_offset": 2973348
+        },
+        "model": {
+          "offset": 3573568,
+          "text": "ITEM_0999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f303939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2973372
+        }
+      },
+      "source_en_record": {
+        "index": 350,
+        "item_id": 999,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2975248,
+        "name": {
+          "offset": 3589000,
+          "text": "???",
+          "raw_hex": "3f3f3f",
+          "pointer_offset": 2975264
+        },
+        "description": {
+          "offset": 3554560,
+          "text": "",
+          "raw_hex": "",
+          "pointer_offset": 2975268
+        },
+        "model": {
+          "offset": 3580688,
+          "text": "ITEM_0999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f303939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2975292
+        }
+      },
+      "jp_record_hex": "210d210d0100ffffe70300000f00000068984600c819460000000000000000000000000000002e7206000000c0764600000000000000803f0000803fffffffff0000000080b1480000000000",
+      "us_record_hex": "210d210d0100ffffe70300000f00000008b34600802c460000000000000000000000000000002e720600000090924600000000000000803f0000803fffffffff0000000000c6480000000000",
+      "target_en": {
+        "name": "???",
+        "description": ""
+      },
+      "reason": {
+        "name": "Literal unknown marker retained as ASCII???; source description empty, unknown runtime visibility and no invented identity.",
+        "description": "Literal unknown marker retained as ASCII???; source description empty, unknown runtime visibility and no invented identity."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "source_empty_description_intentionally_preserved": true,
+      "classification_status": "literal_source_state_or_placeholder_preserved_runtime_visibility_unknown"
+    }
+  ]
+}

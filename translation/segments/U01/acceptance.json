@@ -1,0 +1,33 @@
+{
+  "segment": "U01",
+  "parent": "U01",
+  "manual_stage_ledger": true,
+  "manual_review_recording": "Records actual completed independent JP/US review, English editorial and changed-target JP rechecks; never inferred from source checks.",
+  "local_target_fields": 134,
+  "jp_meaning_review": "full_independent_complete_changed_targets_rechecked",
+  "english_editorial_review": "connected_EN_read_separately_from_static_source_checks",
+  "review_sources": [
+    "translation/reviews/U01/final_receipt.json"
+  ],
+  "review_receipt_sha256": {
+    "translation/reviews/U01/final_receipt.json": "6b159f5cfe953bdc4bb312c10f55050f31fb2910623eb437d8f8c2294f4102b0"
+  },
+  "reviewed_target_file_sha256": {
+    "translation/segments/U01/unmarked.json": "638b67b169788e7e1d8cd59591d252b7387b0d667b25884692e2378b2b73686c"
+  },
+  "current_manifest_sha256": "18fc918c3d02a241c95024322b7d6af7686597b6f7dfd32a25c865b968d9f70b",
+  "source_context_file_sha256": {
+    "translation/segments/U01/manifest.json": "18fc918c3d02a241c95024322b7d6af7686597b6f7dfd32a25c865b968d9f70b",
+    "translation/segments/U01/scene.json": "51064873041c27e76cbdb41cfb7b4f5965ec153f6af74a293e6b392c3f6f24df",
+    "translation/segments/U01/unmarked.json": "638b67b169788e7e1d8cd59591d252b7387b0d667b25884692e2378b2b73686c",
+    "translation/segments/U01/items.json": "bf72aa8754553329c85f34b18a9873992c4cb3cdc7aee03495544dffca4109bf",
+    "translation/segments/U01/source-hashes.json": "f4143b3071aee0d8df3913ce78666a1f8e2d35c4f32de6b38ead7dc9d35bd1ab"
+  },
+  "source_validation": "passed_exact_original_bindings_and_complete_assigned_scope",
+  "timing_status": "pending_actual_intervals_and_consumers",
+  "layout_status": "pending_actual_widths_fonts_rows_buffers_dynamic_expansion_and_page_count",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Pending/draft words in author journals and earlier receipts are history; current manual review chain is listed here. No fit/visibility/runtime approval."
+}

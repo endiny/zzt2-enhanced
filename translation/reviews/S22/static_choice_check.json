@@ -1,0 +1,113 @@
+{
+  "segment": "S22",
+  "call_offset": 40888,
+  "file": "M5_07_00.BIN",
+  "code_bytes_match": true,
+  "all_ten_argument_record_addresses_and_original_pointers_and_JP_bytes_match": true,
+  "final_declared_argument_zero": true,
+  "options": [
+    {
+      "record_offset": 173888,
+      "pointer_offset": 173892,
+      "text_offset": 192336,
+      "jp": "[PIL,1][PIF,1]！",
+      "raw_hex": "5b50494c2c315d5b5049462c315d8149",
+      "mes_id": null,
+      "file": "M5_07_00.BIN",
+      "key": "M5_07_00.BIN:record@0x0002A740"
+    },
+    {
+      "record_offset": 173920,
+      "pointer_offset": 173924,
+      "text_offset": 192360,
+      "jp": "青山透！",
+      "raw_hex": "90c28e5293a78149",
+      "mes_id": null,
+      "file": "M5_07_00.BIN",
+      "key": "M5_07_00.BIN:record@0x0002A760"
+    },
+    {
+      "record_offset": 173952,
+      "pointer_offset": 173956,
+      "text_offset": 192376,
+      "jp": "根岸俊介！",
+      "raw_hex": "8daa8add8f7289ee8149",
+      "mes_id": null,
+      "file": "M5_07_00.BIN",
+      "key": "M5_07_00.BIN:record@0x0002A780"
+    },
+    {
+      "record_offset": 173984,
+      "pointer_offset": 173988,
+      "text_offset": 192400,
+      "jp": "[PIL,3][PIF,3]！",
+      "raw_hex": "5b50494c2c335d5b5049462c335d8149",
+      "mes_id": null,
+      "file": "M5_07_00.BIN",
+      "key": "M5_07_00.BIN:record@0x0002A7A0"
+    },
+    {
+      "record_offset": 174016,
+      "pointer_offset": 174020,
+      "text_offset": 192424,
+      "jp": "河村先生！",
+      "raw_hex": "89cd91ba90e690b68149",
+      "mes_id": null,
+      "file": "M5_07_00.BIN",
+      "key": "M5_07_00.BIN:record@0x0002A7C0"
+    },
+    {
+      "record_offset": 174048,
+      "pointer_offset": 174052,
+      "text_offset": 192440,
+      "jp": "辺見先生！",
+      "raw_hex": "95d38ca990e690b68149",
+      "mes_id": null,
+      "file": "M5_07_00.BIN",
+      "key": "M5_07_00.BIN:record@0x0002A7E0"
+    },
+    {
+      "record_offset": 174080,
+      "pointer_offset": 174084,
+      "text_offset": 192456,
+      "jp": "秋本刑事！",
+      "raw_hex": "8f48967b8c598e968149",
+      "mes_id": null,
+      "file": "M5_07_00.BIN",
+      "key": "M5_07_00.BIN:record@0x0002A800"
+    },
+    {
+      "record_offset": 174112,
+      "pointer_offset": 174116,
+      "text_offset": 192480,
+      "jp": "藤宮春香のお父さん！",
+      "raw_hex": "93a18b7b8f748d8182cc82a8958382b382f18149",
+      "mes_id": null,
+      "file": "M5_07_00.BIN",
+      "key": "M5_07_00.BIN:record@0x0002A820"
+    },
+    {
+      "record_offset": 174144,
+      "pointer_offset": 174148,
+      "text_offset": 192504,
+      "jp": "[PIL,2]聡！",
+      "raw_hex": "5b50494c2c325d918f8149",
+      "mes_id": null,
+      "file": "M5_07_00.BIN",
+      "key": "M5_07_00.BIN:record@0x0002A840"
+    },
+    {
+      "record_offset": 174176,
+      "pointer_offset": 174180,
+      "text_offset": 192520,
+      "jp": "田辺知事！",
+      "raw_hex": "936395d3926d8e968149",
+      "mes_id": null,
+      "file": "M5_07_00.BIN",
+      "key": "M5_07_00.BIN:record@0x0002A860"
+    }
+  ],
+  "scope": "Original code slice and supplied argument addresses/record pointers/raw JP verified independently. Stack execution/argument derivation and varargs callee not re-executed by this reviewer. Base checker unresolved call is tracked separately; this evidence is not runtime proof.",
+  "sha256": "092316af2d1d340a82e7a58bb41092667cba1d9f3a19239983f6c7fcf6a4247f",
+  "runtime_verified": false
+}

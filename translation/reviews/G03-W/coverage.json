@@ -1,0 +1,3324 @@
+{
+  "segment": "G03-W",
+  "author": "root",
+  "reviewer": "independent C",
+  "date": "2026-11-29",
+  "status": "full51key_review_completed_one_minor_editorial_suggestion_pending",
+  "counts": {
+    "new_local": 42,
+    "external_authorities": 9,
+    "total_keys": 51
+  },
+  "entries": [
+    {
+      "key": "SLPS_256.06:record@0x003064D0",
+      "category": "new_local_ELF",
+      "jp": "ふぅ…　体があたたまった",
+      "source_en": "My body feels warm.",
+      "target_en": "Phew... My body feels warm.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003064D0",
+        "record_offset": 3171536,
+        "offset": 3607600,
+        "pointer_offsets": [
+          3171540
+        ],
+        "record_va": 4215888,
+        "text_pointer_va": 4651952,
+        "record_flags": 16842751,
+        "text": "ふぅ…　体があたたまった",
+        "raw_hex": "82d382a38163814091cc82aa82a082bd82bd82dc82c182bd",
+        "NUL_offset": 3607624
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306C50",
+        "record_offset": 3173456,
+        "offset": 3613792,
+        "pointer_offsets": [
+          3173460
+        ],
+        "record_va": 4217808,
+        "text_pointer_va": 4658144,
+        "record_flags": 16842751,
+        "text": "My body feels warm.",
+        "raw_hex": "4d7920626f6479206665656c73207761726d2e",
+        "NUL_offset": 3613811
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003064D0",
+        "record_offset": 3171536,
+        "offset": 3607600,
+        "pointer_offsets": [
+          3171540
+        ],
+        "jp": "ふぅ…　体があたたまった",
+        "jp_raw_hex": "82d382a38163814091cc82aa82a082bd82bd82dc82c182bd",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001b0fb46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "My body feels warm.",
+        "source_en_offset": 3613792,
+        "source_en_pointer_offsets": [
+          3173460
+        ],
+        "source_en_raw_hex": "4d7920626f6479206665656c73207761726d2e",
+        "source_en_record_offset": 3173456,
+        "source_en_record_hex": "ffff0001e01347000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Phew... My body feels warm.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003064F0",
+      "category": "new_local_ELF",
+      "jp": "ふぅ、おいしかった…",
+      "source_en": "That was tasty food.",
+      "target_en": "Phew, that was delicious...",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003064F0",
+        "record_offset": 3171568,
+        "offset": 3607632,
+        "pointer_offsets": [
+          3171572
+        ],
+        "record_va": 4215920,
+        "text_pointer_va": 4651984,
+        "record_flags": 16842751,
+        "text": "ふぅ、おいしかった…",
+        "raw_hex": "82d382a3814182a882a282b582a982c182bd8163",
+        "NUL_offset": 3607652
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306C70",
+        "record_offset": 3173488,
+        "offset": 3613824,
+        "pointer_offsets": [
+          3173492
+        ],
+        "record_va": 4217840,
+        "text_pointer_va": 4658176,
+        "record_flags": 16842751,
+        "text": "That was tasty food.",
+        "raw_hex": "546861742077617320746173747920666f6f642e",
+        "NUL_offset": 3613844
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003064F0",
+        "record_offset": 3171568,
+        "offset": 3607632,
+        "pointer_offsets": [
+          3171572
+        ],
+        "jp": "ふぅ、おいしかった…",
+        "jp_raw_hex": "82d382a3814182a882a282b582a982c182bd8163",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001d0fb46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "That was tasty food.",
+        "source_en_offset": 3613824,
+        "source_en_pointer_offsets": [
+          3173492
+        ],
+        "source_en_raw_hex": "546861742077617320746173747920666f6f642e",
+        "source_en_record_offset": 3173488,
+        "source_en_record_hex": "ffff0001001447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Phew, that was delicious...",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306510",
+      "category": "new_local_ELF",
+      "jp": "何をしますか？",
+      "source_en": "What do you wish to do?",
+      "target_en": "What do you wish to do?",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306510",
+        "record_offset": 3171600,
+        "offset": 3607656,
+        "pointer_offsets": [
+          3171604
+        ],
+        "record_va": 4215952,
+        "text_pointer_va": 4652008,
+        "record_flags": 16842751,
+        "text": "何をしますか？",
+        "raw_hex": "89bd82f082b582dc82b782a98148",
+        "NUL_offset": 3607670
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306C90",
+        "record_offset": 3173520,
+        "offset": 3613856,
+        "pointer_offsets": [
+          3173524
+        ],
+        "record_va": 4217872,
+        "text_pointer_va": 4658208,
+        "record_flags": 16842751,
+        "text": "What do you wish to do?",
+        "raw_hex": "5768617420646f20796f75207769736820746f20646f3f",
+        "NUL_offset": 3613879
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306510",
+        "record_offset": 3171600,
+        "offset": 3607656,
+        "pointer_offsets": [
+          3171604
+        ],
+        "jp": "何をしますか？",
+        "jp_raw_hex": "89bd82f082b582dc82b782a98148",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001e8fb46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "What do you wish to do?",
+        "source_en_offset": 3613856,
+        "source_en_pointer_offsets": [
+          3173524
+        ],
+        "source_en_raw_hex": "5768617420646f20796f75207769736820746f20646f3f",
+        "source_en_record_offset": 3173520,
+        "source_en_record_hex": "ffff0001201447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "What do you wish to do?",
+        "us_decision": "retained",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306530",
+      "category": "new_local_ELF",
+      "jp": "何を食べますか？",
+      "source_en": "What do you wish to eat?",
+      "target_en": "What do you wish to eat?",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306530",
+        "record_offset": 3171632,
+        "offset": 3607680,
+        "pointer_offsets": [
+          3171636
+        ],
+        "record_va": 4215984,
+        "text_pointer_va": 4652032,
+        "record_flags": 16842751,
+        "text": "何を食べますか？",
+        "raw_hex": "89bd82f0904882d782dc82b782a98148",
+        "NUL_offset": 3607696
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306CB0",
+        "record_offset": 3173552,
+        "offset": 3613888,
+        "pointer_offsets": [
+          3173556
+        ],
+        "record_va": 4217904,
+        "text_pointer_va": 4658240,
+        "record_flags": 16842751,
+        "text": "What do you wish to eat?",
+        "raw_hex": "5768617420646f20796f75207769736820746f206561743f",
+        "NUL_offset": 3613912
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306530",
+        "record_offset": 3171632,
+        "offset": 3607680,
+        "pointer_offsets": [
+          3171636
+        ],
+        "jp": "何を食べますか？",
+        "jp_raw_hex": "89bd82f0904882d782dc82b782a98148",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000100fc46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "What do you wish to eat?",
+        "source_en_offset": 3613888,
+        "source_en_pointer_offsets": [
+          3173556
+        ],
+        "source_en_raw_hex": "5768617420646f20796f75207769736820746f206561743f",
+        "source_en_record_offset": 3173552,
+        "source_en_record_hex": "ffff0001401447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "What do you wish to eat?",
+        "us_decision": "retained",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306550",
+      "category": "new_local_ELF",
+      "jp": "誰と食べますか？",
+      "source_en": "Whom do you wish to eat with?",
+      "target_en": "Whom do you wish to eat with?",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306550",
+        "record_offset": 3171664,
+        "offset": 3607712,
+        "pointer_offsets": [
+          3171668
+        ],
+        "record_va": 4216016,
+        "text_pointer_va": 4652064,
+        "record_flags": 16842751,
+        "text": "誰と食べますか？",
+        "raw_hex": "924e82c6904882d782dc82b782a98148",
+        "NUL_offset": 3607728
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306CD0",
+        "record_offset": 3173584,
+        "offset": 3613920,
+        "pointer_offsets": [
+          3173588
+        ],
+        "record_va": 4217936,
+        "text_pointer_va": 4658272,
+        "record_flags": 16842751,
+        "text": "Whom do you wish to eat with?",
+        "raw_hex": "57686f6d20646f20796f75207769736820746f2065617420776974683f",
+        "NUL_offset": 3613949
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306550",
+        "record_offset": 3171664,
+        "offset": 3607712,
+        "pointer_offsets": [
+          3171668
+        ],
+        "jp": "誰と食べますか？",
+        "jp_raw_hex": "924e82c6904882d782dc82b782a98148",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000120fc46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Whom do you wish to eat with?",
+        "source_en_offset": 3613920,
+        "source_en_pointer_offsets": [
+          3173588
+        ],
+        "source_en_raw_hex": "57686f6d20646f20796f75207769736820746f2065617420776974683f",
+        "source_en_record_offset": 3173584,
+        "source_en_record_hex": "ffff0001601447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Whom do you wish to eat with?",
+        "us_decision": "retained",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306570",
+      "category": "new_local_ELF",
+      "jp": "このストーブは壊れていて使えないようだ",
+      "source_en": "The stove is broken.",
+      "target_en": "This stove seems to be broken and unusable.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306570",
+        "record_offset": 3171696,
+        "offset": 3607744,
+        "pointer_offsets": [
+          3171700
+        ],
+        "record_va": 4216048,
+        "text_pointer_va": 4652096,
+        "record_flags": 16842751,
+        "text": "このストーブは壊れていて使えないようだ",
+        "raw_hex": "82b182cc83588367815b837582cd89f382ea82c482a282c48e6782a682c882a282e682a482be",
+        "NUL_offset": 3607782
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306CF0",
+        "record_offset": 3173616,
+        "offset": 3613952,
+        "pointer_offsets": [
+          3173620
+        ],
+        "record_va": 4217968,
+        "text_pointer_va": 4658304,
+        "record_flags": 16842751,
+        "text": "The stove is broken.",
+        "raw_hex": "5468652073746f76652069732062726f6b656e2e",
+        "NUL_offset": 3613972
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306570",
+        "record_offset": 3171696,
+        "offset": 3607744,
+        "pointer_offsets": [
+          3171700
+        ],
+        "jp": "このストーブは壊れていて使えないようだ",
+        "jp_raw_hex": "82b182cc83588367815b837582cd89f382ea82c482a282c48e6782a682c882a282e682a482be",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000140fc46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "The stove is broken.",
+        "source_en_offset": 3613952,
+        "source_en_pointer_offsets": [
+          3173620
+        ],
+        "source_en_raw_hex": "5468652073746f76652069732062726f6b656e2e",
+        "source_en_record_offset": 3173616,
+        "source_en_record_hex": "ffff0001801447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "This stove seems to be broken and unusable.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306590",
+      "category": "new_local_ELF",
+      "jp": "トッピングを選択してください",
+      "source_en": "Please select a topping.",
+      "target_en": "Please select a topping.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306590",
+        "record_offset": 3171728,
+        "offset": 3607792,
+        "pointer_offsets": [
+          3171732
+        ],
+        "record_va": 4216080,
+        "text_pointer_va": 4652144,
+        "record_flags": 16842751,
+        "text": "トッピングを選択してください",
+        "raw_hex": "8367836283738393834f82f0914991f082b582c482ad82be82b382a2",
+        "NUL_offset": 3607820
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306D10",
+        "record_offset": 3173648,
+        "offset": 3613984,
+        "pointer_offsets": [
+          3173652
+        ],
+        "record_va": 4218000,
+        "text_pointer_va": 4658336,
+        "record_flags": 16842751,
+        "text": "Please select a topping.",
+        "raw_hex": "506c656173652073656c656374206120746f7070696e672e",
+        "NUL_offset": 3614008
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306590",
+        "record_offset": 3171728,
+        "offset": 3607792,
+        "pointer_offsets": [
+          3171732
+        ],
+        "jp": "トッピングを選択してください",
+        "jp_raw_hex": "8367836283738393834f82f0914991f082b582c482ad82be82b382a2",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000170fc46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Please select a topping.",
+        "source_en_offset": 3613984,
+        "source_en_pointer_offsets": [
+          3173652
+        ],
+        "source_en_raw_hex": "506c656173652073656c656374206120746f7070696e672e",
+        "source_en_record_offset": 3173648,
+        "source_en_record_hex": "ffff0001a01447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Please select a topping.",
+        "us_decision": "retained",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003065B0",
+      "category": "new_local_ELF",
+      "jp": "ふぅ、体があたたまりました\nごちそうさまでした",
+      "source_en": "Mmm...\nThank you for the food.",
+      "target_en": "Phew, I'm warm now.\nThank you for the meal.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003065B0",
+        "record_offset": 3171760,
+        "offset": 3607824,
+        "pointer_offsets": [
+          3171764
+        ],
+        "record_va": 4216112,
+        "text_pointer_va": 4652176,
+        "record_flags": 16777222,
+        "text": "ふぅ、体があたたまりました\nごちそうさまでした",
+        "raw_hex": "82d382a3814191cc82aa82a082bd82bd82dc82e882dc82b582bd0a82b282bf82bb82a482b382dc82c582b582bd",
+        "NUL_offset": 3607869
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306D30",
+        "record_offset": 3173680,
+        "offset": 3614016,
+        "pointer_offsets": [
+          3173684
+        ],
+        "record_va": 4218032,
+        "text_pointer_va": 4658368,
+        "record_flags": 16777222,
+        "text": "Mmm...\nThank you for the food.",
+        "raw_hex": "4d6d6d2e2e2e0a5468616e6b20796f7520666f722074686520666f6f642e",
+        "NUL_offset": 3614046
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003065B0",
+        "record_offset": 3171760,
+        "offset": 3607824,
+        "pointer_offsets": [
+          3171764
+        ],
+        "jp": "ふぅ、体があたたまりました\nごちそうさまでした",
+        "jp_raw_hex": "82d382a3814191cc82aa82a082bd82bd82dc82e882dc82b582bd0a82b282bf82bb82a482b382dc82c582b582bd",
+        "record_flags": 16777222,
+        "original_record_hex": "0600000190fc46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Mmm...\nThank you for the food.",
+        "source_en_offset": 3614016,
+        "source_en_pointer_offsets": [
+          3173684
+        ],
+        "source_en_raw_hex": "4d6d6d2e2e2e0a5468616e6b20796f7520666f722074686520666f6f642e",
+        "source_en_record_offset": 3173680,
+        "source_en_record_hex": "06000001c01447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Phew, I'm warm now.\nThank you for the meal.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003065D0",
+      "category": "new_local_ELF",
+      "jp": "あ、これ大好きなんです\nごちそうそうさまでした",
+      "source_en": "This is my favorite.\nThank you so much!",
+      "target_en": "Oh, this is my favorite.\nThank you for the meal.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003065D0",
+        "record_offset": 3171792,
+        "offset": 3607872,
+        "pointer_offsets": [
+          3171796
+        ],
+        "record_va": 4216144,
+        "text_pointer_va": 4652224,
+        "record_flags": 16777222,
+        "text": "あ、これ大好きなんです\nごちそうそうさまでした",
+        "raw_hex": "82a0814182b182ea91e58d4482ab82c882f182c582b70a82b282bf82bb82a482bb82a482b382dc82c582b582bd",
+        "NUL_offset": 3607917
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306D50",
+        "record_offset": 3173712,
+        "offset": 3614048,
+        "pointer_offsets": [
+          3173716
+        ],
+        "record_va": 4218064,
+        "text_pointer_va": 4658400,
+        "record_flags": 16777222,
+        "text": "This is my favorite.\nThank you so much!",
+        "raw_hex": "54686973206973206d79206661766f726974652e0a5468616e6b20796f7520736f206d75636821",
+        "NUL_offset": 3614087
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003065D0",
+        "record_offset": 3171792,
+        "offset": 3607872,
+        "pointer_offsets": [
+          3171796
+        ],
+        "jp": "あ、これ大好きなんです\nごちそうそうさまでした",
+        "jp_raw_hex": "82a0814182b182ea91e58d4482ab82c882f182c582b70a82b282bf82bb82a482bb82a482b382dc82c582b582bd",
+        "record_flags": 16777222,
+        "original_record_hex": "06000001c0fc46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "This is my favorite.\nThank you so much!",
+        "source_en_offset": 3614048,
+        "source_en_pointer_offsets": [
+          3173716
+        ],
+        "source_en_raw_hex": "54686973206973206d79206661766f726974652e0a5468616e6b20796f7520736f206d75636821",
+        "source_en_record_offset": 3173712,
+        "source_en_record_hex": "06000001e01447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Oh, this is my favorite.\nThank you for the meal.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "minor_editorial_suggestion_pending",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003065F0",
+      "category": "new_local_ELF",
+      "jp": "あ、これ苦手なんですよ…\n……ごちそうさまでした",
+      "source_en": "Eww, I don't like this...\nBut, thank you.",
+      "target_en": "Oh, I'm not fond of this...\n...Thank you for the meal.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003065F0",
+        "record_offset": 3171824,
+        "offset": 3607920,
+        "pointer_offsets": [
+          3171828
+        ],
+        "record_va": 4216176,
+        "text_pointer_va": 4652272,
+        "record_flags": 16777222,
+        "text": "あ、これ苦手なんですよ…\n……ごちそうさまでした",
+        "raw_hex": "82a0814182b182ea8bea8ee882c882f182c582b782e681630a8163816382b282bf82bb82a482b382dc82c582b582bd",
+        "NUL_offset": 3607967
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306D70",
+        "record_offset": 3173744,
+        "offset": 3614096,
+        "pointer_offsets": [
+          3173748
+        ],
+        "record_va": 4218096,
+        "text_pointer_va": 4658448,
+        "record_flags": 16777222,
+        "text": "Eww, I don't like this...\nBut, thank you.",
+        "raw_hex": "4577772c204920646f6e2774206c696b6520746869732e2e2e0a4275742c207468616e6b20796f752e",
+        "NUL_offset": 3614137
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003065F0",
+        "record_offset": 3171824,
+        "offset": 3607920,
+        "pointer_offsets": [
+          3171828
+        ],
+        "jp": "あ、これ苦手なんですよ…\n……ごちそうさまでした",
+        "jp_raw_hex": "82a0814182b182ea8bea8ee882c882f182c582b782e681630a8163816382b282bf82bb82a482b382dc82c582b582bd",
+        "record_flags": 16777222,
+        "original_record_hex": "06000001f0fc46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Eww, I don't like this...\nBut, thank you.",
+        "source_en_offset": 3614096,
+        "source_en_pointer_offsets": [
+          3173748
+        ],
+        "source_en_raw_hex": "4577772c204920646f6e2774206c696b6520746869732e2e2e0a4275742c207468616e6b20796f752e",
+        "source_en_record_offset": 3173744,
+        "source_en_record_hex": "06000001101547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Oh, I'm not fond of this...\n...Thank you for the meal.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306610",
+      "category": "new_local_ELF",
+      "jp": "ここであたたまるには\n燃料が必要です",
+      "source_en": "Fuel is needed.",
+      "target_en": "You need fuel to warm up here.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306610",
+        "record_offset": 3171856,
+        "offset": 3607968,
+        "pointer_offsets": [
+          3171860
+        ],
+        "record_va": 4216208,
+        "text_pointer_va": 4652320,
+        "record_flags": 16842751,
+        "text": "ここであたたまるには\n燃料が必要です",
+        "raw_hex": "82b182b182c582a082bd82bd82dc82e982c982cd0a945297bf82aa954b977682c582b7",
+        "NUL_offset": 3608003
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306D90",
+        "record_offset": 3173776,
+        "offset": 3614144,
+        "pointer_offsets": [
+          3173780
+        ],
+        "record_va": 4218128,
+        "text_pointer_va": 4658496,
+        "record_flags": 16842751,
+        "text": "Fuel is needed.",
+        "raw_hex": "4675656c206973206e65656465642e",
+        "NUL_offset": 3614159
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306610",
+        "record_offset": 3171856,
+        "offset": 3607968,
+        "pointer_offsets": [
+          3171860
+        ],
+        "jp": "ここであたたまるには\n燃料が必要です",
+        "jp_raw_hex": "82b182b182c582a082bd82bd82dc82e982c982cd0a945297bf82aa954b977682c582b7",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000120fd46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Fuel is needed.",
+        "source_en_offset": 3614144,
+        "source_en_pointer_offsets": [
+          3173780
+        ],
+        "source_en_raw_hex": "4675656c206973206e65656465642e",
+        "source_en_record_offset": 3173776,
+        "source_en_record_hex": "ffff0001401547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "You need fuel to warm up here.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306630",
+      "category": "new_local_ELF",
+      "jp": "「[WPI]」を\nセットしてください",
+      "source_en": "Please set \"[WPI].\"",
+      "target_en": "Please set \"[WPI]\" in place.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306630",
+        "record_offset": 3171888,
+        "offset": 3608016,
+        "pointer_offsets": [
+          3171892
+        ],
+        "record_va": 4216240,
+        "text_pointer_va": 4652368,
+        "record_flags": 16842751,
+        "text": "「[WPI]」を\nセットしてください",
+        "raw_hex": "81755b5750495d817682f00a835a8362836782b582c482ad82be82b382a2",
+        "NUL_offset": 3608046
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306DB0",
+        "record_offset": 3173808,
+        "offset": 3614160,
+        "pointer_offsets": [
+          3173812
+        ],
+        "record_va": 4218160,
+        "text_pointer_va": 4658512,
+        "record_flags": 16842751,
+        "text": "Please set \"[WPI].\"",
+        "raw_hex": "506c656173652073657420225b5750495d2e22",
+        "NUL_offset": 3614179
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306630",
+        "record_offset": 3171888,
+        "offset": 3608016,
+        "pointer_offsets": [
+          3171892
+        ],
+        "jp": "「[WPI]」を\nセットしてください",
+        "jp_raw_hex": "81755b5750495d817682f00a835a8362836782b582c482ad82be82b382a2",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000150fd46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Please set \"[WPI].\"",
+        "source_en_offset": 3614160,
+        "source_en_pointer_offsets": [
+          3173812
+        ],
+        "source_en_raw_hex": "506c656173652073657420225b5750495d2e22",
+        "source_en_record_offset": 3173808,
+        "source_en_record_hex": "ffff0001501547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Please set \"[WPI]\" in place.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306650",
+      "category": "new_local_ELF",
+      "jp": "点火していないのであたたまれません",
+      "source_en": "Lighter is needed to turn it on.",
+      "target_en": "You can't warm up because it hasn't been lit.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306650",
+        "record_offset": 3171920,
+        "offset": 3608048,
+        "pointer_offsets": [
+          3171924
+        ],
+        "record_va": 4216272,
+        "text_pointer_va": 4652400,
+        "record_flags": 16842751,
+        "text": "点火していないのであたたまれません",
+        "raw_hex": "935f89ce82b582c482a282c882a282cc82c582a082bd82bd82dc82ea82dc82b982f1",
+        "NUL_offset": 3608082
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306DD0",
+        "record_offset": 3173840,
+        "offset": 3614192,
+        "pointer_offsets": [
+          3173844
+        ],
+        "record_va": 4218192,
+        "text_pointer_va": 4658544,
+        "record_flags": 16842751,
+        "text": "Lighter is needed to turn it on.",
+        "raw_hex": "4c696768746572206973206e656564656420746f207475726e206974206f6e2e",
+        "NUL_offset": 3614224
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306650",
+        "record_offset": 3171920,
+        "offset": 3608048,
+        "pointer_offsets": [
+          3171924
+        ],
+        "jp": "点火していないのであたたまれません",
+        "jp_raw_hex": "935f89ce82b582c482a282c882a282cc82c582a082bd82bd82dc82ea82dc82b982f1",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000170fd46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Lighter is needed to turn it on.",
+        "source_en_offset": 3614192,
+        "source_en_pointer_offsets": [
+          3173844
+        ],
+        "source_en_raw_hex": "4c696768746572206973206e656564656420746f207475726e206974206f6e2e",
+        "source_en_record_offset": 3173840,
+        "source_en_record_hex": "ffff0001701547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "You can't warm up because it hasn't been lit.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306670",
+      "category": "new_local_ELF",
+      "jp": "点火できるアイテムを使用して\n点火してください",
+      "source_en": "An item is needed to turn it on.",
+      "target_en": "Use an item that can light it\nto start the fire.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306670",
+        "record_offset": 3171952,
+        "offset": 3608096,
+        "pointer_offsets": [
+          3171956
+        ],
+        "record_va": 4216304,
+        "text_pointer_va": 4652448,
+        "record_flags": 16842751,
+        "text": "点火できるアイテムを使用して\n点火してください",
+        "raw_hex": "935f89ce82c582ab82e9834183438365838082f08e67977082b582c40a935f89ce82b582c482ad82be82b382a2",
+        "NUL_offset": 3608141
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306DF0",
+        "record_offset": 3173872,
+        "offset": 3614240,
+        "pointer_offsets": [
+          3173876
+        ],
+        "record_va": 4218224,
+        "text_pointer_va": 4658592,
+        "record_flags": 16842751,
+        "text": "An item is needed to turn it on.",
+        "raw_hex": "416e206974656d206973206e656564656420746f207475726e206974206f6e2e",
+        "NUL_offset": 3614272
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306670",
+        "record_offset": 3171952,
+        "offset": 3608096,
+        "pointer_offsets": [
+          3171956
+        ],
+        "jp": "点火できるアイテムを使用して\n点火してください",
+        "jp_raw_hex": "935f89ce82c582ab82e9834183438365838082f08e67977082b582c40a935f89ce82b582c482ad82be82b382a2",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001a0fd46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "An item is needed to turn it on.",
+        "source_en_offset": 3614240,
+        "source_en_pointer_offsets": [
+          3173876
+        ],
+        "source_en_raw_hex": "416e206974656d206973206e656564656420746f207475726e206974206f6e2e",
+        "source_en_record_offset": 3173872,
+        "source_en_record_hex": "ffff0001a01547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Use an item that can light it\nto start the fire.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306690",
+      "category": "new_local_ELF",
+      "jp": "「[WPI]」を\n燃料としてセットしました",
+      "source_en": "[WPI] is set as fuel.",
+      "target_en": "\"[WPI]\" has been set as fuel.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306690",
+        "record_offset": 3171984,
+        "offset": 3608144,
+        "pointer_offsets": [
+          3171988
+        ],
+        "record_va": 4216336,
+        "text_pointer_va": 4652496,
+        "record_flags": 16842751,
+        "text": "「[WPI]」を\n燃料としてセットしました",
+        "raw_hex": "81755b5750495d817682f00a945297bf82c682b582c4835a8362836782b582dc82b582bd",
+        "NUL_offset": 3608180
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306E10",
+        "record_offset": 3173904,
+        "offset": 3614288,
+        "pointer_offsets": [
+          3173908
+        ],
+        "record_va": 4218256,
+        "text_pointer_va": 4658640,
+        "record_flags": 16842751,
+        "text": "[WPI] is set as fuel.",
+        "raw_hex": "5b5750495d20697320736574206173206675656c2e",
+        "NUL_offset": 3614309
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306690",
+        "record_offset": 3171984,
+        "offset": 3608144,
+        "pointer_offsets": [
+          3171988
+        ],
+        "jp": "「[WPI]」を\n燃料としてセットしました",
+        "jp_raw_hex": "81755b5750495d817682f00a945297bf82c682b582c4835a8362836782b582dc82b582bd",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001d0fd46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "[WPI] is set as fuel.",
+        "source_en_offset": 3614288,
+        "source_en_pointer_offsets": [
+          3173908
+        ],
+        "source_en_raw_hex": "5b5750495d20697320736574206173206675656c2e",
+        "source_en_record_offset": 3173904,
+        "source_en_record_hex": "ffff0001d01547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "\"[WPI]\" has been set as fuel.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003066B0",
+      "category": "new_local_ELF",
+      "jp": "点火しました",
+      "source_en": "It's turned on.",
+      "target_en": "It's lit.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003066B0",
+        "record_offset": 3172016,
+        "offset": 3608184,
+        "pointer_offsets": [
+          3172020
+        ],
+        "record_va": 4216368,
+        "text_pointer_va": 4652536,
+        "record_flags": 16842751,
+        "text": "点火しました",
+        "raw_hex": "935f89ce82b582dc82b582bd",
+        "NUL_offset": 3608196
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306E30",
+        "record_offset": 3173936,
+        "offset": 3614320,
+        "pointer_offsets": [
+          3173940
+        ],
+        "record_va": 4218288,
+        "text_pointer_va": 4658672,
+        "record_flags": 16842751,
+        "text": "It's turned on.",
+        "raw_hex": "49742773207475726e6564206f6e2e",
+        "NUL_offset": 3614335
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003066B0",
+        "record_offset": 3172016,
+        "offset": 3608184,
+        "pointer_offsets": [
+          3172020
+        ],
+        "jp": "点火しました",
+        "jp_raw_hex": "935f89ce82b582dc82b582bd",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001f8fd46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "It's turned on.",
+        "source_en_offset": 3614320,
+        "source_en_pointer_offsets": [
+          3173940
+        ],
+        "source_en_raw_hex": "49742773207475726e6564206f6e2e",
+        "source_en_record_offset": 3173936,
+        "source_en_record_hex": "ffff0001f01547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "It's lit.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003066D0",
+      "category": "new_local_ELF",
+      "jp": "点火しました",
+      "source_en": "It's turned on.",
+      "target_en": "It's lit.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003066D0",
+        "record_offset": 3172048,
+        "offset": 3608184,
+        "pointer_offsets": [
+          3172052
+        ],
+        "record_va": 4216400,
+        "text_pointer_va": 4652536,
+        "record_flags": 16842751,
+        "text": "点火しました",
+        "raw_hex": "935f89ce82b582dc82b582bd",
+        "NUL_offset": 3608196
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306E50",
+        "record_offset": 3173968,
+        "offset": 3614320,
+        "pointer_offsets": [
+          3173972
+        ],
+        "record_va": 4218320,
+        "text_pointer_va": 4658672,
+        "record_flags": 16842751,
+        "text": "It's turned on.",
+        "raw_hex": "49742773207475726e6564206f6e2e",
+        "NUL_offset": 3614335
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003066D0",
+        "record_offset": 3172048,
+        "offset": 3608184,
+        "pointer_offsets": [
+          3172052
+        ],
+        "jp": "点火しました",
+        "jp_raw_hex": "935f89ce82b582dc82b582bd",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001f8fd46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "It's turned on.",
+        "source_en_offset": 3614320,
+        "source_en_pointer_offsets": [
+          3173972
+        ],
+        "source_en_raw_hex": "49742773207475726e6564206f6e2e",
+        "source_en_record_offset": 3173968,
+        "source_en_record_hex": "ffff0001f01547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "It's lit.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003066F0",
+      "category": "new_local_ELF",
+      "jp": "燃料がセットされていないため\n点火できません",
+      "source_en": "Fuel must be used to turn it on.",
+      "target_en": "You can't light it because\nno fuel has been set in place.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003066F0",
+        "record_offset": 3172080,
+        "offset": 3608208,
+        "pointer_offsets": [
+          3172084
+        ],
+        "record_va": 4216432,
+        "text_pointer_va": 4652560,
+        "record_flags": 16842751,
+        "text": "燃料がセットされていないため\n点火できません",
+        "raw_hex": "945297bf82aa835a8362836782b382ea82c482a282c882a282bd82df0a935f89ce82c582ab82dc82b982f1",
+        "NUL_offset": 3608251
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306E70",
+        "record_offset": 3174000,
+        "offset": 3614336,
+        "pointer_offsets": [
+          3174004
+        ],
+        "record_va": 4218352,
+        "text_pointer_va": 4658688,
+        "record_flags": 16842751,
+        "text": "Fuel must be used to turn it on.",
+        "raw_hex": "4675656c206d757374206265207573656420746f207475726e206974206f6e2e",
+        "NUL_offset": 3614368
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003066F0",
+        "record_offset": 3172080,
+        "offset": 3608208,
+        "pointer_offsets": [
+          3172084
+        ],
+        "jp": "燃料がセットされていないため\n点火できません",
+        "jp_raw_hex": "945297bf82aa835a8362836782b382ea82c482a282c882a282bd82df0a935f89ce82c582ab82dc82b982f1",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000110fe46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Fuel must be used to turn it on.",
+        "source_en_offset": 3614336,
+        "source_en_pointer_offsets": [
+          3174004
+        ],
+        "source_en_raw_hex": "4675656c206d757374206265207573656420746f207475726e206974206f6e2e",
+        "source_en_record_offset": 3174000,
+        "source_en_record_hex": "ffff0001001647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "You can't light it because\nno fuel has been set in place.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306710",
+      "category": "new_local_ELF",
+      "jp": "アイテムを使って点火すると\nここであたたまることができます",
+      "source_en": "An item can be used to turn it on.",
+      "target_en": "You can warm up here\nif you light it with an item.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306710",
+        "record_offset": 3172112,
+        "offset": 3608256,
+        "pointer_offsets": [
+          3172116
+        ],
+        "record_va": 4216464,
+        "text_pointer_va": 4652608,
+        "record_flags": 16842751,
+        "text": "アイテムを使って点火すると\nここであたたまることができます",
+        "raw_hex": "834183438365838082f08e6782c182c4935f89ce82b782e982c60a82b182b182c582a082bd82bd82dc82e982b182c682aa82c582ab82dc82b7",
+        "NUL_offset": 3608313
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306E90",
+        "record_offset": 3174032,
+        "offset": 3614384,
+        "pointer_offsets": [
+          3174036
+        ],
+        "record_va": 4218384,
+        "text_pointer_va": 4658736,
+        "record_flags": 16842751,
+        "text": "An item can be used to turn it on.",
+        "raw_hex": "416e206974656d2063616e206265207573656420746f207475726e206974206f6e2e",
+        "NUL_offset": 3614418
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306710",
+        "record_offset": 3172112,
+        "offset": 3608256,
+        "pointer_offsets": [
+          3172116
+        ],
+        "jp": "アイテムを使って点火すると\nここであたたまることができます",
+        "jp_raw_hex": "834183438365838082f08e6782c182c4935f89ce82b782e982c60a82b182b182c582a082bd82bd82dc82e982b182c682aa82c582ab82dc82b7",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000140fe46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "An item can be used to turn it on.",
+        "source_en_offset": 3614384,
+        "source_en_pointer_offsets": [
+          3174036
+        ],
+        "source_en_raw_hex": "416e206974656d2063616e206265207573656420746f207475726e206974206f6e2e",
+        "source_en_record_offset": 3174032,
+        "source_en_record_hex": "ffff0001301647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "You can warm up here\nif you light it with an item.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306730",
+      "category": "new_local_ELF",
+      "jp": "タクシーの損傷が激しいため\nあたたまれません",
+      "source_en": "Unable to warm up...\nTaxi's heater is damaged.",
+      "target_en": "You can't warm up because\nthe taxi is badly damaged.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306730",
+        "record_offset": 3172144,
+        "offset": 3608320,
+        "pointer_offsets": [
+          3172148
+        ],
+        "record_va": 4216496,
+        "text_pointer_va": 4652672,
+        "record_flags": 16842751,
+        "text": "タクシーの損傷が激しいため\nあたたまれません",
+        "raw_hex": "835e834e8356815b82cc91b98f9d82aa8c8382b582a282bd82df0a82a082bd82bd82dc82ea82dc82b982f1",
+        "NUL_offset": 3608363
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306EB0",
+        "record_offset": 3174064,
+        "offset": 3614432,
+        "pointer_offsets": [
+          3174068
+        ],
+        "record_va": 4218416,
+        "text_pointer_va": 4658784,
+        "record_flags": 16842751,
+        "text": "Unable to warm up...\nTaxi's heater is damaged.",
+        "raw_hex": "556e61626c6520746f207761726d2075702e2e2e0a546178692773206865617465722069732064616d616765642e",
+        "NUL_offset": 3614478
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306730",
+        "record_offset": 3172144,
+        "offset": 3608320,
+        "pointer_offsets": [
+          3172148
+        ],
+        "jp": "タクシーの損傷が激しいため\nあたたまれません",
+        "jp_raw_hex": "835e834e8356815b82cc91b98f9d82aa8c8382b582a282bd82df0a82a082bd82bd82dc82ea82dc82b982f1",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000180fe46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Unable to warm up...\nTaxi's heater is damaged.",
+        "source_en_offset": 3614432,
+        "source_en_pointer_offsets": [
+          3174068
+        ],
+        "source_en_raw_hex": "556e61626c6520746f207761726d2075702e2e2e0a546178692773206865617465722069732064616d616765642e",
+        "source_en_record_offset": 3174064,
+        "source_en_record_hex": "ffff0001601647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "You can't warm up because\nthe taxi is badly damaged.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306750",
+      "category": "new_local_ELF",
+      "jp": "食材を持っていないので\n食事できません",
+      "source_en": "No ingredients available for cooking.",
+      "target_en": "You can't eat because\nyou have no ingredients.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306750",
+        "record_offset": 3172176,
+        "offset": 3608368,
+        "pointer_offsets": [
+          3172180
+        ],
+        "record_va": 4216528,
+        "text_pointer_va": 4652720,
+        "record_flags": 16842751,
+        "text": "食材を持っていないので\n食事できません",
+        "raw_hex": "90488dde82f08e9d82c182c482a282c882a282cc82c50a90488e9682c582ab82dc82b982f1",
+        "NUL_offset": 3608405
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306ED0",
+        "record_offset": 3174096,
+        "offset": 3614480,
+        "pointer_offsets": [
+          3174100
+        ],
+        "record_va": 4218448,
+        "text_pointer_va": 4658832,
+        "record_flags": 16842751,
+        "text": "No ingredients available for cooking.",
+        "raw_hex": "4e6f20696e6772656469656e747320617661696c61626c6520666f7220636f6f6b696e672e",
+        "NUL_offset": 3614517
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306750",
+        "record_offset": 3172176,
+        "offset": 3608368,
+        "pointer_offsets": [
+          3172180
+        ],
+        "jp": "食材を持っていないので\n食事できません",
+        "jp_raw_hex": "90488dde82f08e9d82c182c482a282c882a282cc82c50a90488e9682c582ab82dc82b982f1",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001b0fe46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "No ingredients available for cooking.",
+        "source_en_offset": 3614480,
+        "source_en_pointer_offsets": [
+          3174100
+        ],
+        "source_en_raw_hex": "4e6f20696e6772656469656e747320617661696c61626c6520666f7220636f6f6b696e672e",
+        "source_en_record_offset": 3174096,
+        "source_en_record_hex": "ffff0001901647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "You can't eat because\nyou have no ingredients.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306770",
+      "category": "new_local_ELF",
+      "jp": "調理器具を持っていないので\n食事できません",
+      "source_en": "No container available for cooking.",
+      "target_en": "You can't eat because\nyou have no cooking utensils.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306770",
+        "record_offset": 3172208,
+        "offset": 3608416,
+        "pointer_offsets": [
+          3172212
+        ],
+        "record_va": 4216560,
+        "text_pointer_va": 4652768,
+        "record_flags": 16842751,
+        "text": "調理器具を持っていないので\n食事できません",
+        "raw_hex": "92b2979d8aed8bef82f08e9d82c182c482a282c882a282cc82c50a90488e9682c582ab82dc82b982f1",
+        "NUL_offset": 3608457
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306EF0",
+        "record_offset": 3174128,
+        "offset": 3614528,
+        "pointer_offsets": [
+          3174132
+        ],
+        "record_va": 4218480,
+        "text_pointer_va": 4658880,
+        "record_flags": 16842751,
+        "text": "No container available for cooking.",
+        "raw_hex": "4e6f20636f6e7461696e657220617661696c61626c6520666f7220636f6f6b696e672e",
+        "NUL_offset": 3614563
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306770",
+        "record_offset": 3172208,
+        "offset": 3608416,
+        "pointer_offsets": [
+          3172212
+        ],
+        "jp": "調理器具を持っていないので\n食事できません",
+        "jp_raw_hex": "92b2979d8aed8bef82f08e9d82c182c482a282c882a282cc82c50a90488e9682c582ab82dc82b982f1",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001e0fe46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "No container available for cooking.",
+        "source_en_offset": 3614528,
+        "source_en_pointer_offsets": [
+          3174132
+        ],
+        "source_en_raw_hex": "4e6f20636f6e7461696e657220617661696c61626c6520666f7220636f6f6b696e672e",
+        "source_en_record_offset": 3174128,
+        "source_en_record_hex": "ffff0001c01647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "You can't eat because\nyou have no cooking utensils.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306790",
+      "category": "new_local_ELF",
+      "jp": "食材と調理器具を持っていないため\n食事できません",
+      "source_en": "No ingredients and container\navailable for cooking.\n",
+      "target_en": "You can't eat because\nyou have no ingredients or cooking utensils.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306790",
+        "record_offset": 3172240,
+        "offset": 3608464,
+        "pointer_offsets": [
+          3172244
+        ],
+        "record_va": 4216592,
+        "text_pointer_va": 4652816,
+        "record_flags": 16842751,
+        "text": "食材と調理器具を持っていないため\n食事できません",
+        "raw_hex": "90488dde82c692b2979d8aed8bef82f08e9d82c182c482a282c882a282bd82df0a90488e9682c582ab82dc82b982f1",
+        "NUL_offset": 3608511
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306F10",
+        "record_offset": 3174160,
+        "offset": 3614576,
+        "pointer_offsets": [
+          3174164
+        ],
+        "record_va": 4218512,
+        "text_pointer_va": 4658928,
+        "record_flags": 16842751,
+        "text": "No ingredients and container\navailable for cooking.\n",
+        "raw_hex": "4e6f20696e6772656469656e747320616e6420636f6e7461696e65720a617661696c61626c6520666f7220636f6f6b696e672e0a",
+        "NUL_offset": 3614628
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306790",
+        "record_offset": 3172240,
+        "offset": 3608464,
+        "pointer_offsets": [
+          3172244
+        ],
+        "jp": "食材と調理器具を持っていないため\n食事できません",
+        "jp_raw_hex": "90488dde82c692b2979d8aed8bef82f08e9d82c182c482a282c882a282bd82df0a90488e9682c582ab82dc82b982f1",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000110ff46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "No ingredients and container\navailable for cooking.\n",
+        "source_en_offset": 3614576,
+        "source_en_pointer_offsets": [
+          3174164
+        ],
+        "source_en_raw_hex": "4e6f20696e6772656469656e747320616e6420636f6e7461696e65720a617661696c61626c6520666f7220636f6f6b696e672e0a",
+        "source_en_record_offset": 3174160,
+        "source_en_record_hex": "ffff0001f01647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "You can't eat because\nyou have no ingredients or cooking utensils.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003067B0",
+      "category": "new_local_ELF",
+      "jp": "「[V0][V1]」が\n出来上がりました",
+      "source_en": "\"[V0] [V1]\" is cooked.",
+      "target_en": "\"[V0][V1]\" is ready.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003067B0",
+        "record_offset": 3172272,
+        "offset": 3608512,
+        "pointer_offsets": [
+          3172276
+        ],
+        "record_va": 4216624,
+        "text_pointer_va": 4652864,
+        "record_flags": 16842751,
+        "text": "「[V0][V1]」が\n出来上がりました",
+        "raw_hex": "81755b56305d5b56315d817682aa0a8f6f97888fe382aa82e882dc82b582bd",
+        "NUL_offset": 3608543
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306F30",
+        "record_offset": 3174192,
+        "offset": 3614640,
+        "pointer_offsets": [
+          3174196
+        ],
+        "record_va": 4218544,
+        "text_pointer_va": 4658992,
+        "record_flags": 16842751,
+        "text": "\"[V0] [V1]\" is cooked.",
+        "raw_hex": "225b56305d205b56315d2220697320636f6f6b65642e",
+        "NUL_offset": 3614662
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003067B0",
+        "record_offset": 3172272,
+        "offset": 3608512,
+        "pointer_offsets": [
+          3172276
+        ],
+        "jp": "「[V0][V1]」が\n出来上がりました",
+        "jp_raw_hex": "81755b56305d5b56315d817682aa0a8f6f97888fe382aa82e882dc82b582bd",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000140ff46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "\"[V0] [V1]\" is cooked.",
+        "source_en_offset": 3614640,
+        "source_en_pointer_offsets": [
+          3174196
+        ],
+        "source_en_raw_hex": "225b56305d205b56315d2220697320636f6f6b65642e",
+        "source_en_record_offset": 3174192,
+        "source_en_record_hex": "ffff0001301747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "\"[V0][V1]\" is ready.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003067D0",
+      "category": "new_local_ELF",
+      "jp": "「[V0]」を\n調理しました",
+      "source_en": "\"[V0]\" cooked.",
+      "target_en": "\"[V0]\" has been cooked.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003067D0",
+        "record_offset": 3172304,
+        "offset": 3608544,
+        "pointer_offsets": [
+          3172308
+        ],
+        "record_va": 4216656,
+        "text_pointer_va": 4652896,
+        "record_flags": 16842751,
+        "text": "「[V0]」を\n調理しました",
+        "raw_hex": "81755b56305d817682f00a92b2979d82b582dc82b582bd",
+        "NUL_offset": 3608567
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306F50",
+        "record_offset": 3174224,
+        "offset": 3614664,
+        "pointer_offsets": [
+          3174228
+        ],
+        "record_va": 4218576,
+        "text_pointer_va": 4659016,
+        "record_flags": 16842751,
+        "text": "\"[V0]\" cooked.",
+        "raw_hex": "225b56305d2220636f6f6b65642e",
+        "NUL_offset": 3614678
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003067D0",
+        "record_offset": 3172304,
+        "offset": 3608544,
+        "pointer_offsets": [
+          3172308
+        ],
+        "jp": "「[V0]」を\n調理しました",
+        "jp_raw_hex": "81755b56305d817682f00a92b2979d82b582dc82b582bd",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000160ff46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "\"[V0]\" cooked.",
+        "source_en_offset": 3614664,
+        "source_en_pointer_offsets": [
+          3174228
+        ],
+        "source_en_raw_hex": "225b56305d2220636f6f6b65642e",
+        "source_en_record_offset": 3174224,
+        "source_en_record_hex": "ffff0001481747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "\"[V0]\" has been cooked.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003067F0",
+      "category": "new_local_ELF",
+      "jp": "ふぅ～　体があたたまった",
+      "source_en": "I'm warm now.",
+      "target_en": "Phew... I'm warm now.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003067F0",
+        "record_offset": 3172336,
+        "offset": 3608576,
+        "pointer_offsets": [
+          3172340
+        ],
+        "record_va": 4216688,
+        "text_pointer_va": 4652928,
+        "record_flags": 16842751,
+        "text": "ふぅ～　体があたたまった",
+        "raw_hex": "82d382a38160814091cc82aa82a082bd82bd82dc82c182bd",
+        "NUL_offset": 3608600
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306F70",
+        "record_offset": 3174256,
+        "offset": 3614680,
+        "pointer_offsets": [
+          3174260
+        ],
+        "record_va": 4218608,
+        "text_pointer_va": 4659032,
+        "record_flags": 16842751,
+        "text": "I'm warm now.",
+        "raw_hex": "49276d207761726d206e6f772e",
+        "NUL_offset": 3614693
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003067F0",
+        "record_offset": 3172336,
+        "offset": 3608576,
+        "pointer_offsets": [
+          3172340
+        ],
+        "jp": "ふぅ～　体があたたまった",
+        "jp_raw_hex": "82d382a38160814091cc82aa82a082bd82bd82dc82c182bd",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000180ff46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "I'm warm now.",
+        "source_en_offset": 3614680,
+        "source_en_pointer_offsets": [
+          3174260
+        ],
+        "source_en_raw_hex": "49276d207761726d206e6f772e",
+        "source_en_record_offset": 3174256,
+        "source_en_record_hex": "ffff0001581747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Phew... I'm warm now.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306810",
+      "category": "new_local_ELF",
+      "jp": "はぁ～　おいしかった",
+      "source_en": "I'm full.",
+      "target_en": "Ah... That was delicious.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306810",
+        "record_offset": 3172368,
+        "offset": 3608608,
+        "pointer_offsets": [
+          3172372
+        ],
+        "record_va": 4216720,
+        "text_pointer_va": 4652960,
+        "record_flags": 16842751,
+        "text": "はぁ～　おいしかった",
+        "raw_hex": "82cd829f8160814082a882a282b582a982c182bd",
+        "NUL_offset": 3608628
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306F90",
+        "record_offset": 3174288,
+        "offset": 3614696,
+        "pointer_offsets": [
+          3174292
+        ],
+        "record_va": 4218640,
+        "text_pointer_va": 4659048,
+        "record_flags": 16842751,
+        "text": "I'm full.",
+        "raw_hex": "49276d2066756c6c2e",
+        "NUL_offset": 3614705
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306810",
+        "record_offset": 3172368,
+        "offset": 3608608,
+        "pointer_offsets": [
+          3172372
+        ],
+        "jp": "はぁ～　おいしかった",
+        "jp_raw_hex": "82cd829f8160814082a882a282b582a982c182bd",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001a0ff46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "I'm full.",
+        "source_en_offset": 3614696,
+        "source_en_pointer_offsets": [
+          3174292
+        ],
+        "source_en_raw_hex": "49276d2066756c6c2e",
+        "source_en_record_offset": 3174288,
+        "source_en_record_hex": "ffff0001681747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Ah... That was delicious.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306830",
+      "category": "new_local_ELF",
+      "jp": "う…　お腹はふくれたけど味が…",
+      "source_en": "At least I am full now.",
+      "target_en": "Ugh... I'm full, but the taste...",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306830",
+        "record_offset": 3172400,
+        "offset": 3608640,
+        "pointer_offsets": [
+          3172404
+        ],
+        "record_va": 4216752,
+        "text_pointer_va": 4652992,
+        "record_flags": 16842751,
+        "text": "う…　お腹はふくれたけど味が…",
+        "raw_hex": "82a48163814082a895a082cd82d382ad82ea82bd82af82c796a182aa8163",
+        "NUL_offset": 3608670
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306FB0",
+        "record_offset": 3174320,
+        "offset": 3614720,
+        "pointer_offsets": [
+          3174324
+        ],
+        "record_va": 4218672,
+        "text_pointer_va": 4659072,
+        "record_flags": 16842751,
+        "text": "At least I am full now.",
+        "raw_hex": "4174206c65617374204920616d2066756c6c206e6f772e",
+        "NUL_offset": 3614743
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306830",
+        "record_offset": 3172400,
+        "offset": 3608640,
+        "pointer_offsets": [
+          3172404
+        ],
+        "jp": "う…　お腹はふくれたけど味が…",
+        "jp_raw_hex": "82a48163814082a895a082cd82d382ad82ea82bd82af82c796a182aa8163",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001c0ff46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "At least I am full now.",
+        "source_en_offset": 3614720,
+        "source_en_pointer_offsets": [
+          3174324
+        ],
+        "source_en_raw_hex": "4174206c65617374204920616d2066756c6c206e6f772e",
+        "source_en_record_offset": 3174320,
+        "source_en_record_hex": "ffff0001801747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Ugh... I'm full, but the taste...",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306850",
+      "category": "new_local_ELF",
+      "jp": "！？　意外とおいしかった",
+      "source_en": "Hmm?! It wasn't that bad.",
+      "target_en": "Huh?! That was surprisingly good.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306850",
+        "record_offset": 3172432,
+        "offset": 3608672,
+        "pointer_offsets": [
+          3172436
+        ],
+        "record_va": 4216784,
+        "text_pointer_va": 4653024,
+        "record_flags": 16842751,
+        "text": "！？　意外とおいしかった",
+        "raw_hex": "81498148814088d38a4f82c682a882a282b582a982c182bd",
+        "NUL_offset": 3608696
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306FD0",
+        "record_offset": 3174352,
+        "offset": 3614752,
+        "pointer_offsets": [
+          3174356
+        ],
+        "record_va": 4218704,
+        "text_pointer_va": 4659104,
+        "record_flags": 16842751,
+        "text": "Hmm?! It wasn't that bad.",
+        "raw_hex": "486d6d3f21204974207761736e27742074686174206261642e",
+        "NUL_offset": 3614777
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306850",
+        "record_offset": 3172432,
+        "offset": 3608672,
+        "pointer_offsets": [
+          3172436
+        ],
+        "jp": "！？　意外とおいしかった",
+        "jp_raw_hex": "81498148814088d38a4f82c682a882a282b582a982c182bd",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001e0ff46000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Hmm?! It wasn't that bad.",
+        "source_en_offset": 3614752,
+        "source_en_pointer_offsets": [
+          3174356
+        ],
+        "source_en_raw_hex": "486d6d3f21204974207761736e27742074686174206261642e",
+        "source_en_record_offset": 3174352,
+        "source_en_record_hex": "ffff0001a01747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Huh?! That was surprisingly good.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306870",
+      "category": "new_local_ELF",
+      "jp": "ふぅ　満腹になったよ",
+      "source_en": "I'm very full.",
+      "target_en": "Phew, I'm full now.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306870",
+        "record_offset": 3172464,
+        "offset": 3608704,
+        "pointer_offsets": [
+          3172468
+        ],
+        "record_va": 4216816,
+        "text_pointer_va": 4653056,
+        "record_flags": 16842751,
+        "text": "ふぅ　満腹になったよ",
+        "raw_hex": "82d382a38140969e95a082c982c882c182bd82e6",
+        "NUL_offset": 3608724
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00306FF0",
+        "record_offset": 3174384,
+        "offset": 3614784,
+        "pointer_offsets": [
+          3174388
+        ],
+        "record_va": 4218736,
+        "text_pointer_va": 4659136,
+        "record_flags": 16842751,
+        "text": "I'm very full.",
+        "raw_hex": "49276d20766572792066756c6c2e",
+        "NUL_offset": 3614798
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306870",
+        "record_offset": 3172464,
+        "offset": 3608704,
+        "pointer_offsets": [
+          3172468
+        ],
+        "jp": "ふぅ　満腹になったよ",
+        "jp_raw_hex": "82d382a38140969e95a082c982c882c182bd82e6",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001000047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "I'm very full.",
+        "source_en_offset": 3614784,
+        "source_en_pointer_offsets": [
+          3174388
+        ],
+        "source_en_raw_hex": "49276d20766572792066756c6c2e",
+        "source_en_record_offset": 3174384,
+        "source_en_record_hex": "ffff0001c01747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Phew, I'm full now.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306890",
+      "category": "new_local_ELF",
+      "jp": "味はいまひとつだったね",
+      "source_en": "It was okay.",
+      "target_en": "The taste wasn't quite right.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306890",
+        "record_offset": 3172496,
+        "offset": 3608736,
+        "pointer_offsets": [
+          3172500
+        ],
+        "record_va": 4216848,
+        "text_pointer_va": 4653088,
+        "record_flags": 16842751,
+        "text": "味はいまひとつだったね",
+        "raw_hex": "96a182cd82a282dc82d082c682c282be82c182bd82cb",
+        "NUL_offset": 3608758
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00307010",
+        "record_offset": 3174416,
+        "offset": 3614800,
+        "pointer_offsets": [
+          3174420
+        ],
+        "record_va": 4218768,
+        "text_pointer_va": 4659152,
+        "record_flags": 16842751,
+        "text": "It was okay.",
+        "raw_hex": "497420776173206f6b61792e",
+        "NUL_offset": 3614812
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306890",
+        "record_offset": 3172496,
+        "offset": 3608736,
+        "pointer_offsets": [
+          3172500
+        ],
+        "jp": "味はいまひとつだったね",
+        "jp_raw_hex": "96a182cd82a282dc82d082c682c282be82c182bd82cb",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001200047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "It was okay.",
+        "source_en_offset": 3614800,
+        "source_en_pointer_offsets": [
+          3174420
+        ],
+        "source_en_raw_hex": "497420776173206f6b61792e",
+        "source_en_record_offset": 3174416,
+        "source_en_record_hex": "ffff0001d01747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "The taste wasn't quite right.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003068B0",
+      "category": "new_local_ELF",
+      "jp": "意外とおいしかったよ",
+      "source_en": "Not too bad.",
+      "target_en": "That was surprisingly good.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003068B0",
+        "record_offset": 3172528,
+        "offset": 3608768,
+        "pointer_offsets": [
+          3172532
+        ],
+        "record_va": 4216880,
+        "text_pointer_va": 4653120,
+        "record_flags": 16842751,
+        "text": "意外とおいしかったよ",
+        "raw_hex": "88d38a4f82c682a882a282b582a982c182bd82e6",
+        "NUL_offset": 3608788
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00307030",
+        "record_offset": 3174448,
+        "offset": 3614816,
+        "pointer_offsets": [
+          3174452
+        ],
+        "record_va": 4218800,
+        "text_pointer_va": 4659168,
+        "record_flags": 16842751,
+        "text": "Not too bad.",
+        "raw_hex": "4e6f7420746f6f206261642e",
+        "NUL_offset": 3614828
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003068B0",
+        "record_offset": 3172528,
+        "offset": 3608768,
+        "pointer_offsets": [
+          3172532
+        ],
+        "jp": "意外とおいしかったよ",
+        "jp_raw_hex": "88d38a4f82c682a882a282b582a982c182bd82e6",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001400047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Not too bad.",
+        "source_en_offset": 3614816,
+        "source_en_pointer_offsets": [
+          3174452
+        ],
+        "source_en_raw_hex": "4e6f7420746f6f206261642e",
+        "source_en_record_offset": 3174448,
+        "source_en_record_hex": "ffff0001e01747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "That was surprisingly good.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003068D0",
+      "category": "new_local_ELF",
+      "jp": "はぁ～　体があたたまりました",
+      "source_en": "Thank you so much.",
+      "target_en": "Ah... I'm warm now.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003068D0",
+        "record_offset": 3172560,
+        "offset": 3608800,
+        "pointer_offsets": [
+          3172564
+        ],
+        "record_va": 4216912,
+        "text_pointer_va": 4653152,
+        "record_flags": 16842751,
+        "text": "はぁ～　体があたたまりました",
+        "raw_hex": "82cd829f8160814091cc82aa82a082bd82bd82dc82e882dc82b582bd",
+        "NUL_offset": 3608828
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00307050",
+        "record_offset": 3174480,
+        "offset": 3614832,
+        "pointer_offsets": [
+          3174484
+        ],
+        "record_va": 4218832,
+        "text_pointer_va": 4659184,
+        "record_flags": 16842751,
+        "text": "Thank you so much.",
+        "raw_hex": "5468616e6b20796f7520736f206d7563682e",
+        "NUL_offset": 3614850
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003068D0",
+        "record_offset": 3172560,
+        "offset": 3608800,
+        "pointer_offsets": [
+          3172564
+        ],
+        "jp": "はぁ～　体があたたまりました",
+        "jp_raw_hex": "82cd829f8160814091cc82aa82a082bd82bd82dc82e882dc82b582bd",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001600047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Thank you so much.",
+        "source_en_offset": 3614832,
+        "source_en_pointer_offsets": [
+          3174484
+        ],
+        "source_en_raw_hex": "5468616e6b20796f7520736f206d7563682e",
+        "source_en_record_offset": 3174480,
+        "source_en_record_hex": "ffff0001f01747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Ah... I'm warm now.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003068F0",
+      "category": "new_local_ELF",
+      "jp": "とてもおいしかったです",
+      "source_en": "It was very good.",
+      "target_en": "It was very good.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003068F0",
+        "record_offset": 3172592,
+        "offset": 3608832,
+        "pointer_offsets": [
+          3172596
+        ],
+        "record_va": 4216944,
+        "text_pointer_va": 4653184,
+        "record_flags": 16842751,
+        "text": "とてもおいしかったです",
+        "raw_hex": "82c682c482e082a882a282b582a982c182bd82c582b7",
+        "NUL_offset": 3608854
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00307070",
+        "record_offset": 3174512,
+        "offset": 3614864,
+        "pointer_offsets": [
+          3174516
+        ],
+        "record_va": 4218864,
+        "text_pointer_va": 4659216,
+        "record_flags": 16842751,
+        "text": "It was very good.",
+        "raw_hex": "497420776173207665727920676f6f642e",
+        "NUL_offset": 3614881
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003068F0",
+        "record_offset": 3172592,
+        "offset": 3608832,
+        "pointer_offsets": [
+          3172596
+        ],
+        "jp": "とてもおいしかったです",
+        "jp_raw_hex": "82c682c482e082a882a282b582a982c182bd82c582b7",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001800047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "It was very good.",
+        "source_en_offset": 3614864,
+        "source_en_pointer_offsets": [
+          3174516
+        ],
+        "source_en_raw_hex": "497420776173207665727920676f6f642e",
+        "source_en_record_offset": 3174512,
+        "source_en_record_hex": "ffff0001101847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "It was very good.",
+        "us_decision": "retained",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306910",
+      "category": "new_local_ELF",
+      "jp": "………ありがとう",
+      "source_en": "Thanks...",
+      "target_en": "...Thank you.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306910",
+        "record_offset": 3172624,
+        "offset": 3608864,
+        "pointer_offsets": [
+          3172628
+        ],
+        "record_va": 4216976,
+        "text_pointer_va": 4653216,
+        "record_flags": 16842751,
+        "text": "………ありがとう",
+        "raw_hex": "81638163816382a082e882aa82c682a4",
+        "NUL_offset": 3608880
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00307090",
+        "record_offset": 3174544,
+        "offset": 3614888,
+        "pointer_offsets": [
+          3174548
+        ],
+        "record_va": 4218896,
+        "text_pointer_va": 4659240,
+        "record_flags": 16842751,
+        "text": "Thanks...",
+        "raw_hex": "5468616e6b732e2e2e",
+        "NUL_offset": 3614897
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306910",
+        "record_offset": 3172624,
+        "offset": 3608864,
+        "pointer_offsets": [
+          3172628
+        ],
+        "jp": "………ありがとう",
+        "jp_raw_hex": "81638163816382a082e882aa82c682a4",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001a00047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Thanks...",
+        "source_en_offset": 3614888,
+        "source_en_pointer_offsets": [
+          3174548
+        ],
+        "source_en_raw_hex": "5468616e6b732e2e2e",
+        "source_en_record_offset": 3174544,
+        "source_en_record_hex": "ffff0001281847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "...Thank you.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306930",
+      "category": "new_local_ELF",
+      "jp": "１人で食べる",
+      "source_en": "I'll eat by myself.",
+      "target_en": "I'll eat by myself.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306930",
+        "record_offset": 3172656,
+        "offset": 3608888,
+        "pointer_offsets": [
+          3172660
+        ],
+        "record_va": 4217008,
+        "text_pointer_va": 4653240,
+        "record_flags": 16842751,
+        "text": "１人で食べる",
+        "raw_hex": "8250906c82c5904882d782e9",
+        "NUL_offset": 3608900
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x003070B0",
+        "record_offset": 3174576,
+        "offset": 3614912,
+        "pointer_offsets": [
+          3174580
+        ],
+        "record_va": 4218928,
+        "text_pointer_va": 4659264,
+        "record_flags": 16842751,
+        "text": "I'll eat by myself.",
+        "raw_hex": "49276c6c20656174206279206d7973656c662e",
+        "NUL_offset": 3614931
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306930",
+        "record_offset": 3172656,
+        "offset": 3608888,
+        "pointer_offsets": [
+          3172660
+        ],
+        "jp": "１人で食べる",
+        "jp_raw_hex": "8250906c82c5904882d782e9",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001b80047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "I'll eat by myself.",
+        "source_en_offset": 3614912,
+        "source_en_pointer_offsets": [
+          3174580
+        ],
+        "source_en_raw_hex": "49276c6c20656174206279206d7973656c662e",
+        "source_en_record_offset": 3174576,
+        "source_en_record_hex": "ffff0001401847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "I'll eat by myself.",
+        "us_decision": "retained",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306950",
+      "category": "new_local_ELF",
+      "jp": "%sと食べる",
+      "source_en": "Eat with %s.",
+      "target_en": "Eat with %s.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306950",
+        "record_offset": 3172688,
+        "offset": 3608904,
+        "pointer_offsets": [
+          3172692
+        ],
+        "record_va": 4217040,
+        "text_pointer_va": 4653256,
+        "record_flags": 16842751,
+        "text": "%sと食べる",
+        "raw_hex": "257382c6904882d782e9",
+        "NUL_offset": 3608914
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x003070D0",
+        "record_offset": 3174608,
+        "offset": 3614936,
+        "pointer_offsets": [
+          3174612
+        ],
+        "record_va": 4218960,
+        "text_pointer_va": 4659288,
+        "record_flags": 16842751,
+        "text": "Eat with %s.",
+        "raw_hex": "45617420776974682025732e",
+        "NUL_offset": 3614948
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306950",
+        "record_offset": 3172688,
+        "offset": 3608904,
+        "pointer_offsets": [
+          3172692
+        ],
+        "jp": "%sと食べる",
+        "jp_raw_hex": "257382c6904882d782e9",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001c80047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Eat with %s.",
+        "source_en_offset": 3614936,
+        "source_en_pointer_offsets": [
+          3174612
+        ],
+        "source_en_raw_hex": "45617420776974682025732e",
+        "source_en_record_offset": 3174608,
+        "source_en_record_hex": "ffff0001581847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Eat with %s.",
+        "us_decision": "retained",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306970",
+      "category": "new_local_ELF",
+      "jp": "%sに全部あげる",
+      "source_en": "Give all the food to %s.",
+      "target_en": "Give all the food to %s.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306970",
+        "record_offset": 3172720,
+        "offset": 3608920,
+        "pointer_offsets": [
+          3172724
+        ],
+        "record_va": 4217072,
+        "text_pointer_va": 4653272,
+        "record_flags": 16842751,
+        "text": "%sに全部あげる",
+        "raw_hex": "257382c99153959482a082b082e9",
+        "NUL_offset": 3608934
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x003070F0",
+        "record_offset": 3174640,
+        "offset": 3614960,
+        "pointer_offsets": [
+          3174644
+        ],
+        "record_va": 4218992,
+        "text_pointer_va": 4659312,
+        "record_flags": 16842751,
+        "text": "Give all the food to %s.",
+        "raw_hex": "4769766520616c6c2074686520666f6f6420746f2025732e",
+        "NUL_offset": 3614984
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306970",
+        "record_offset": 3172720,
+        "offset": 3608920,
+        "pointer_offsets": [
+          3172724
+        ],
+        "jp": "%sに全部あげる",
+        "jp_raw_hex": "257382c99153959482a082b082e9",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001d80047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Give all the food to %s.",
+        "source_en_offset": 3614960,
+        "source_en_pointer_offsets": [
+          3174644
+        ],
+        "source_en_raw_hex": "4769766520616c6c2074686520666f6f6420746f2025732e",
+        "source_en_record_offset": 3174640,
+        "source_en_record_hex": "ffff0001701847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Give all the food to %s.",
+        "us_decision": "retained",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x00306990",
+      "category": "new_local_ELF",
+      "jp": "全員で食べる",
+      "source_en": "Share with everyone.",
+      "target_en": "Share with everyone.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00306990",
+        "record_offset": 3172752,
+        "offset": 3608936,
+        "pointer_offsets": [
+          3172756
+        ],
+        "record_va": 4217104,
+        "text_pointer_va": 4653288,
+        "record_flags": 16842751,
+        "text": "全員で食べる",
+        "raw_hex": "915388f582c5904882d782e9",
+        "NUL_offset": 3608948
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00307110",
+        "record_offset": 3174672,
+        "offset": 3614992,
+        "pointer_offsets": [
+          3174676
+        ],
+        "record_va": 4219024,
+        "text_pointer_va": 4659344,
+        "record_flags": 16842751,
+        "text": "Share with everyone.",
+        "raw_hex": "536861726520776974682065766572796f6e652e",
+        "NUL_offset": 3615012
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x00306990",
+        "record_offset": 3172752,
+        "offset": 3608936,
+        "pointer_offsets": [
+          3172756
+        ],
+        "jp": "全員で食べる",
+        "jp_raw_hex": "915388f582c5904882d782e9",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001e80047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Share with everyone.",
+        "source_en_offset": 3614992,
+        "source_en_pointer_offsets": [
+          3174676
+        ],
+        "source_en_raw_hex": "536861726520776974682065766572796f6e652e",
+        "source_en_record_offset": 3174672,
+        "source_en_record_hex": "ffff0001901847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Share with everyone.",
+        "us_decision": "retained",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003069B0",
+      "category": "new_local_ELF",
+      "jp": "「%s」に入れる",
+      "source_en": "Put into \"%s.\"",
+      "target_en": "Put into \"%s.\"",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003069B0",
+        "record_offset": 3172784,
+        "offset": 3608952,
+        "pointer_offsets": [
+          3172788
+        ],
+        "record_va": 4217136,
+        "text_pointer_va": 4653304,
+        "record_flags": 16842751,
+        "text": "「%s」に入れる",
+        "raw_hex": "81752573817682c993fc82ea82e9",
+        "NUL_offset": 3608966
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00307130",
+        "record_offset": 3174704,
+        "offset": 3615016,
+        "pointer_offsets": [
+          3174708
+        ],
+        "record_va": 4219056,
+        "text_pointer_va": 4659368,
+        "record_flags": 16842751,
+        "text": "Put into \"%s.\"",
+        "raw_hex": "50757420696e746f202225732e22",
+        "NUL_offset": 3615030
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003069B0",
+        "record_offset": 3172784,
+        "offset": 3608952,
+        "pointer_offsets": [
+          3172788
+        ],
+        "jp": "「%s」に入れる",
+        "jp_raw_hex": "81752573817682c993fc82ea82e9",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001f80047000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Put into \"%s.\"",
+        "source_en_offset": 3615016,
+        "source_en_pointer_offsets": [
+          3174708
+        ],
+        "source_en_raw_hex": "50757420696e746f202225732e22",
+        "source_en_record_offset": 3174704,
+        "source_en_record_hex": "ffff0001a81847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "Put into \"%s.\"",
+        "us_decision": "retained",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003069D0",
+      "category": "new_local_ELF",
+      "jp": "「[V0][V1]」を\n「[V2]」に入れました。",
+      "source_en": "Put \"[V0] and [V1]\"\ninto \"[V2].\"",
+      "target_en": "\"[V0][V1]\" has been put\ninto \"[V2]\".",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003069D0",
+        "record_offset": 3172816,
+        "offset": 3608976,
+        "pointer_offsets": [
+          3172820
+        ],
+        "record_va": 4217168,
+        "text_pointer_va": 4653328,
+        "record_flags": 16842751,
+        "text": "「[V0][V1]」を\n「[V2]」に入れました。",
+        "raw_hex": "81755b56305d5b56315d817682f00a81755b56325d817682c993fc82ea82dc82b582bd8142",
+        "NUL_offset": 3609013
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00307150",
+        "record_offset": 3174736,
+        "offset": 3615040,
+        "pointer_offsets": [
+          3174740
+        ],
+        "record_va": 4219088,
+        "text_pointer_va": 4659392,
+        "record_flags": 16842751,
+        "text": "Put \"[V0] and [V1]\"\ninto \"[V2].\"",
+        "raw_hex": "50757420225b56305d20616e64205b56315d220a696e746f20225b56325d2e22",
+        "NUL_offset": 3615072
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003069D0",
+        "record_offset": 3172816,
+        "offset": 3608976,
+        "pointer_offsets": [
+          3172820
+        ],
+        "jp": "「[V0][V1]」を\n「[V2]」に入れました。",
+        "jp_raw_hex": "81755b56305d5b56315d817682f00a81755b56325d817682c993fc82ea82dc82b582bd8142",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001100147000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Put \"[V0] and [V1]\"\ninto \"[V2].\"",
+        "source_en_offset": 3615040,
+        "source_en_pointer_offsets": [
+          3174740
+        ],
+        "source_en_raw_hex": "50757420225b56305d20616e64205b56315d220a696e746f20225b56325d2e22",
+        "source_en_record_offset": 3174736,
+        "source_en_record_hex": "ffff0001c01847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "\"[V0][V1]\" has been put\ninto \"[V2]\".",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    },
+    {
+      "key": "SLPS_256.06:record@0x003069F0",
+      "category": "new_local_ELF",
+      "jp": "チュートリアルでは使用できません",
+      "source_en": "Tutorial cannot be accessed.",
+      "target_en": "This cannot be used in the tutorial.",
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003069F0",
+        "record_offset": 3172848,
+        "offset": 3609024,
+        "pointer_offsets": [
+          3172852
+        ],
+        "record_va": 4217200,
+        "text_pointer_va": 4653376,
+        "record_flags": 16842751,
+        "text": "チュートリアルでは使用できません",
+        "raw_hex": "83608385815b8367838a8341838b82c582cd8e67977082c582ab82dc82b982f1",
+        "NUL_offset": 3609056
+      },
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00307170",
+        "record_offset": 3174768,
+        "offset": 3615088,
+        "pointer_offsets": [
+          3174772
+        ],
+        "record_va": 4219120,
+        "text_pointer_va": 4659440,
+        "record_flags": 16842751,
+        "text": "Tutorial cannot be accessed.",
+        "raw_hex": "5475746f7269616c2063616e6e6f742062652061636365737365642e",
+        "NUL_offset": 3615116
+      },
+      "source_record": {
+        "key": "SLPS_256.06:record@0x003069F0",
+        "record_offset": 3172848,
+        "offset": 3609024,
+        "pointer_offsets": [
+          3172852
+        ],
+        "jp": "チュートリアルでは使用できません",
+        "jp_raw_hex": "83608385815b8367838a8341838b82c582cd8e67977082c582ab82dc82b982f1",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001400147000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "source_en": "Tutorial cannot be accessed.",
+        "source_en_offset": 3615088,
+        "source_en_pointer_offsets": [
+          3174772
+        ],
+        "source_en_raw_hex": "5475746f7269616c2063616e6e6f742062652061636365737365642e",
+        "source_en_record_offset": 3174768,
+        "source_en_record_hex": "ffff0001f01847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full bounded JP and US group sequence/content independently read, then exact pointers/CP932/NUL verified; offsets not sole evidence.",
+        "target_en": "This cannot be used in the tutorial.",
+        "us_decision": "JP_correction_or_complete_English_edit",
+        "reason": "Read with the full JP warming/eating group: preserve stated cause, effect, reaction, politeness, and exact dynamic-command order; US adds or omits information in several records. Full meaning retained without assuming window limits.",
+        "status": "draft",
+        "timing": "unknown",
+        "build_status": "not_integrated",
+        "runtime_verified": false
+      },
+      "review": "FullJP_thenUS_EN_connected_group_read",
+      "verdict": "meaning_and_English_checked",
+      "runtime_verified": false
+    }
+  ],
+  "external_entries": [
+    {
+      "key": "SLPS_256.06:record@0x00344510",
+      "category": "external_authority",
+      "authority": "translation/segments/S04/global_dependencies.json",
+      "jp": "これから料理を始めます",
+      "target_en": "Cooking will now begin.",
+      "authority_source_en": null,
+      "independently_compared_US": "Begin cooking...",
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00344A50",
+        "record_offset": 3426896,
+        "offset": 3690512,
+        "pointer_offsets": [
+          3426900
+        ],
+        "record_va": 4471248,
+        "text_pointer_va": 4734864,
+        "record_flags": 16842751,
+        "text": "Begin cooking...",
+        "raw_hex": "426567696e20636f6f6b696e672e2e2e",
+        "NUL_offset": 3690528
+      },
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00344510",
+        "record_offset": 3425552,
+        "offset": 3686544,
+        "pointer_offsets": [
+          3425556
+        ],
+        "record_va": 4469904,
+        "text_pointer_va": 4730896,
+        "record_flags": 16842751,
+        "text": "これから料理を始めます",
+        "raw_hex": "82b182ea82a982e797bf979d82f08e6e82df82dc82b7",
+        "NUL_offset": 3686566
+      },
+      "review": "CurrentJP_EN_and_independently_sourced_US_read_as_whole_cooking_group; no_new_global_approval_from_US_null_metadata",
+      "verdict": "meaning_and_English_checked_in_dependency_context"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344530",
+      "category": "external_authority",
+      "authority": "translation/segments/S04/global_dependencies.json",
+      "jp": "料理に使う材料を選んでください",
+      "target_en": "Choose the ingredients to use.",
+      "authority_source_en": null,
+      "independently_compared_US": "Please select an ingredient.",
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00344A70",
+        "record_offset": 3426928,
+        "offset": 3690544,
+        "pointer_offsets": [
+          3426932
+        ],
+        "record_va": 4471280,
+        "text_pointer_va": 4734896,
+        "record_flags": 16842751,
+        "text": "Please select an ingredient.",
+        "raw_hex": "506c656173652073656c65637420616e20696e6772656469656e742e",
+        "NUL_offset": 3690572
+      },
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00344530",
+        "record_offset": 3425584,
+        "offset": 3686576,
+        "pointer_offsets": [
+          3425588
+        ],
+        "record_va": 4469936,
+        "text_pointer_va": 4730928,
+        "record_flags": 16842751,
+        "text": "料理に使う材料を選んでください",
+        "raw_hex": "97bf979d82c98e6782a48dde97bf82f0914982f182c582ad82be82b382a2",
+        "NUL_offset": 3686606
+      },
+      "review": "CurrentJP_EN_and_independently_sourced_US_read_as_whole_cooking_group; no_new_global_approval_from_US_null_metadata",
+      "verdict": "meaning_and_English_checked_in_dependency_context"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344550",
+      "category": "external_authority",
+      "authority": "translation/segments/S04/global_dependencies.json",
+      "jp": "もうひとつ材料を追加しますか？",
+      "target_en": "Add another ingredient?",
+      "authority_source_en": null,
+      "independently_compared_US": "Do you wish to add another ingredient?",
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00344A90",
+        "record_offset": 3426960,
+        "offset": 3690576,
+        "pointer_offsets": [
+          3426964
+        ],
+        "record_va": 4471312,
+        "text_pointer_va": 4734928,
+        "record_flags": 16908287,
+        "text": "Do you wish to add another ingredient?",
+        "raw_hex": "446f20796f75207769736820746f2061646420616e6f7468657220696e6772656469656e743f",
+        "NUL_offset": 3690614
+      },
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00344550",
+        "record_offset": 3425616,
+        "offset": 3686608,
+        "pointer_offsets": [
+          3425620
+        ],
+        "record_va": 4469968,
+        "text_pointer_va": 4730960,
+        "record_flags": 16908287,
+        "text": "もうひとつ材料を追加しますか？",
+        "raw_hex": "82e082a482d082c682c28dde97bf82f092c789c182b582dc82b782a98148",
+        "NUL_offset": 3686638
+      },
+      "review": "CurrentJP_EN_and_independently_sourced_US_read_as_whole_cooking_group; no_new_global_approval_from_US_null_metadata",
+      "verdict": "meaning_and_English_checked_in_dependency_context"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344570",
+      "category": "external_authority",
+      "authority": "translation/segments/S04/global_dependencies.json",
+      "jp": "追加する",
+      "target_en": "Add.",
+      "authority_source_en": null,
+      "independently_compared_US": "Yes",
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00344AB0",
+        "record_offset": 3426992,
+        "offset": 3690616,
+        "pointer_offsets": [
+          3426996
+        ],
+        "record_va": 4471344,
+        "text_pointer_va": 4734968,
+        "record_flags": 16973823,
+        "text": "Yes",
+        "raw_hex": "596573",
+        "NUL_offset": 3690619
+      },
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00344570",
+        "record_offset": 3425648,
+        "offset": 3686640,
+        "pointer_offsets": [
+          3425652
+        ],
+        "record_va": 4470000,
+        "text_pointer_va": 4730992,
+        "record_flags": 16973823,
+        "text": "追加する",
+        "raw_hex": "92c789c182b782e9",
+        "NUL_offset": 3686648
+      },
+      "review": "CurrentJP_EN_and_independently_sourced_US_read_as_whole_cooking_group; no_new_global_approval_from_US_null_metadata",
+      "verdict": "meaning_and_English_checked_in_dependency_context"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344590",
+      "category": "external_authority",
+      "authority": "translation/segments/S04/global_dependencies.json",
+      "jp": "やめておく",
+      "target_en": "Leave it.",
+      "authority_source_en": null,
+      "independently_compared_US": "No",
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00344AD0",
+        "record_offset": 3427024,
+        "offset": 3690624,
+        "pointer_offsets": [
+          3427028
+        ],
+        "record_va": 4471376,
+        "text_pointer_va": 4734976,
+        "record_flags": 16973823,
+        "text": "No",
+        "raw_hex": "4e6f",
+        "NUL_offset": 3690626
+      },
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00344590",
+        "record_offset": 3425680,
+        "offset": 3686656,
+        "pointer_offsets": [
+          3425684
+        ],
+        "record_va": 4470032,
+        "text_pointer_va": 4731008,
+        "record_flags": 16973823,
+        "text": "やめておく",
+        "raw_hex": "82e282df82c482a882ad",
+        "NUL_offset": 3686666
+      },
+      "review": "CurrentJP_EN_and_independently_sourced_US_read_as_whole_cooking_group; no_new_global_approval_from_US_null_metadata",
+      "verdict": "meaning_and_English_checked_in_dependency_context"
+    },
+    {
+      "key": "SLPS_256.06:record@0x003445B0",
+      "category": "external_authority",
+      "authority": "translation/segments/S04/global_dependencies.json",
+      "jp": "材料の用意ができました\n料理を始めますか？",
+      "target_en": "The ingredients are ready.\nStart cooking?",
+      "authority_source_en": null,
+      "independently_compared_US": "Do you wish to cook?",
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00344AF0",
+        "record_offset": 3427056,
+        "offset": 3690640,
+        "pointer_offsets": [
+          3427060
+        ],
+        "record_va": 4471408,
+        "text_pointer_va": 4734992,
+        "record_flags": 16908287,
+        "text": "Do you wish to cook?",
+        "raw_hex": "446f20796f75207769736820746f20636f6f6b3f",
+        "NUL_offset": 3690660
+      },
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003445B0",
+        "record_offset": 3425712,
+        "offset": 3686672,
+        "pointer_offsets": [
+          3425716
+        ],
+        "record_va": 4470064,
+        "text_pointer_va": 4731024,
+        "record_flags": 16908287,
+        "text": "材料の用意ができました\n料理を始めますか？",
+        "raw_hex": "8dde97bf82cc977088d382aa82c582ab82dc82b582bd0a97bf979d82f08e6e82df82dc82b782a98148",
+        "NUL_offset": 3686713
+      },
+      "review": "CurrentJP_EN_and_independently_sourced_US_read_as_whole_cooking_group; no_new_global_approval_from_US_null_metadata",
+      "verdict": "meaning_and_English_checked_in_dependency_context"
+    },
+    {
+      "key": "SLPS_256.06:record@0x003445D0",
+      "category": "external_authority",
+      "authority": "translation/segments/S04/global_dependencies.json",
+      "jp": "【[COOK]】が\nできあがりました",
+      "target_en": "\"[COOK]\"\nis ready.",
+      "authority_source_en": null,
+      "independently_compared_US": "[COOK] is ready.",
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00344B10",
+        "record_offset": 3427088,
+        "offset": 3690672,
+        "pointer_offsets": [
+          3427092
+        ],
+        "record_va": 4471440,
+        "text_pointer_va": 4735024,
+        "record_flags": 16842751,
+        "text": "[COOK] is ready.",
+        "raw_hex": "5b434f4f4b5d2069732072656164792e",
+        "NUL_offset": 3690688
+      },
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003445D0",
+        "record_offset": 3425744,
+        "offset": 3686720,
+        "pointer_offsets": [
+          3425748
+        ],
+        "record_va": 4470096,
+        "text_pointer_va": 4731072,
+        "record_flags": 16842751,
+        "text": "【[COOK]】が\nできあがりました",
+        "raw_hex": "81795b434f4f4b5d817a82aa0a82c582ab82a082aa82e882dc82b582bd",
+        "NUL_offset": 3686749
+      },
+      "review": "CurrentJP_EN_and_independently_sourced_US_read_as_whole_cooking_group; no_new_global_approval_from_US_null_metadata",
+      "verdict": "meaning_and_English_checked_in_dependency_context"
+    },
+    {
+      "key": "SLPS_256.06:record@0x003445F0",
+      "category": "external_authority",
+      "authority": "translation/segments/S04/global_dependencies.json",
+      "jp": "料理をとりやめます",
+      "target_en": "Cooking will be canceled.",
+      "authority_source_en": null,
+      "independently_compared_US": "Cooking canceled...",
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00344B30",
+        "record_offset": 3427120,
+        "offset": 3690704,
+        "pointer_offsets": [
+          3427124
+        ],
+        "record_va": 4471472,
+        "text_pointer_va": 4735056,
+        "record_flags": 16842751,
+        "text": "Cooking canceled...",
+        "raw_hex": "436f6f6b696e672063616e63656c65642e2e2e",
+        "NUL_offset": 3690723
+      },
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x003445F0",
+        "record_offset": 3425776,
+        "offset": 3686752,
+        "pointer_offsets": [
+          3425780
+        ],
+        "record_va": 4470128,
+        "text_pointer_va": 4731104,
+        "record_flags": 16842751,
+        "text": "料理をとりやめます",
+        "raw_hex": "97bf979d82f082c682e882e282df82dc82b7",
+        "NUL_offset": 3686770
+      },
+      "review": "CurrentJP_EN_and_independently_sourced_US_read_as_whole_cooking_group; no_new_global_approval_from_US_null_metadata",
+      "verdict": "meaning_and_English_checked_in_dependency_context"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344610",
+      "category": "external_authority",
+      "authority": "translation/segments/S04/global_dependencies.json",
+      "jp": "料理する",
+      "target_en": "Cook.",
+      "authority_source_en": null,
+      "independently_compared_US": "Cook",
+      "US_source": {
+        "file": "SLUS_215.01",
+        "key": "SLUS_215.01:record@0x00344B50",
+        "record_offset": 3427152,
+        "offset": 3690728,
+        "pointer_offsets": [
+          3427156
+        ],
+        "record_va": 4471504,
+        "text_pointer_va": 4735080,
+        "record_flags": 16973823,
+        "text": "Cook",
+        "raw_hex": "436f6f6b",
+        "NUL_offset": 3690732
+      },
+      "JP_source": {
+        "file": "SLPS_256.06",
+        "key": "SLPS_256.06:record@0x00344610",
+        "record_offset": 3425808,
+        "offset": 3686776,
+        "pointer_offsets": [
+          3425812
+        ],
+        "record_va": 4470160,
+        "text_pointer_va": 4731128,
+        "record_flags": 16973823,
+        "text": "料理する",
+        "raw_hex": "97bf979d82b782e9",
+        "NUL_offset": 3686784
+      },
+      "review": "CurrentJP_EN_and_independently_sourced_US_read_as_whole_cooking_group; no_new_global_approval_from_US_null_metadata",
+      "verdict": "meaning_and_English_checked_in_dependency_context"
+    }
+  ],
+  "source_sha256": {
+    "translation/segments/G03-W/author-notes.md": "1f668629e036502fbf6825783136ad982a1dac844a3024a8f2817b32545f95e6",
+    "translation/segments/G03-W/manifest.json": "f88d770366609be7375b4bb461eafe3efc4ba728e5254eac76f7b8103eff527c",
+    "translation/segments/G03-W/messages.json": "ff29b5b6c7638e51b1863ccfda36d386ca706a3e8dda8090c0fc8b14530930ba",
+    "translation/segments/G03-W/prepare_draft.py": "dc5c966eb19a9537d107c1bdcc43661dc5932cc2f620ef181865e09cb9b9f96d",
+    "translation/segments/G03-W/scene-card.md": "e8ddaad107233388b15f2d3915290c381bf207e052e50f2dd641486f4423a195",
+    "translation/segments/S04/global_dependencies.json": "cb80f1086dd0de7f4c7d344bb97b66de798ff17238a1292c6961c3700504c9d8",
+    "translation/segments/S02/items.json": "98f9150848fa3be90acae228c10949ccd153856a7d725acd19d599901470e22c",
+    "translation/segments/S02/common-dependencies.json": "83092d01ad10f3106504ff90bbd38bdd063ab33ce867123e6db4a3d4bfb549c1",
+    "translation/chapter1/unmarked_banquet.json": "804a5c62529066929cb108a8274ec587ca23b103de4c008297a3149604a560ef",
+    "scripts/check_global_segment_sources.py": "ecbdaffbcaaa65ce95020c4ea1f1c39c46bf4d51bcca7add7d21d6de8e7e4629",
+    "translation/glossary/chapter1_terms.json": "b84c49cc1bc76f22c9e437a284aa07f1363178ebd54a1b389f6e2d2c59cbbb41"
+  },
+  "original_sha256": {
+    "JP_ELF": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "US_ELF": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "source_check": {
+    "segment": "G03-W",
+    "local_entries": 42,
+    "external_authorities": 9,
+    "pointer_fields": 51,
+    "source_bindings_checked": true,
+    "encoding_blockers": [],
+    "meaning_review": "manual_separate",
+    "actual_window_layout": "pending",
+    "dynamic_expansion_buffers": "pending",
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "tests": {
+    "command": "python -B -m unittest discover -s tests -p test_global_segment_sources.py",
+    "result": "6passed"
+  },
+  "procedure": "Research first read all51JP plus complete bounded US content, independent pointer/raw/metadata binding. Fresh author review reread all42localJP first, then allUS/EN and9externalJP/currentEN/previouslyfoundUS; connected stages/reactions/missingcauses/effects/dynamiccommands/politeness checked. Research is not approval of own translation: all newEN authored by root.",
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "continuation": "Coordinator decides one minor target suggestion, then reviewer JP/connectedEN recheck and finalSHA. Visible option/renderer/dynamic composition blockers retained."
+}

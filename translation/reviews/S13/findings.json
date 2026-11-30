@@ -1,0 +1,193 @@
+{
+  "segment": "S13",
+  "reviewer": "/root/reviewer",
+  "status": "full_review_and_changed_targets_recheck_completed",
+  "findings": [
+    {
+      "id": "S13-R01",
+      "category": "meaning",
+      "severity": "major",
+      "keys": [
+        "M3_02_01.BIN:MES_03_02_01_104_EVE"
+      ],
+      "jp": [
+        "このままマンションに行くか、それとも\n勤め先の方に行くか、どうしようかなあ…"
+      ],
+      "current_en": [
+        "So, are you going to keep investigating\nhis apartment or his workplace?"
+      ],
+      "source_en": [
+        "Should I go to his apartment or office?"
+      ],
+      "proposed_en": [
+        "Should I go on to his apartment,\nor head to his workplace instead...?"
+      ],
+      "reason_ru": "どうしようかなあ — говорящая раздумывает, куда ей идти: このまま…行くか、それとも…行くか. Текущее are you going to меняет субъект/адресата, keep investigating добавляет продолжение расследования вместо выбора направления. US self-question соответствует JP, office расширено до workplace.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Should I go on to his apartment,\nor head to his workplace instead...?"
+      ]
+    },
+    {
+      "id": "S13-R02",
+      "category": "meaning",
+      "severity": "moderate",
+      "keys": [
+        "M3_02_00.BIN:MES_03_02_00_027_EVE",
+        "M3_02_00.BIN:MES_03_02_00_064_EVE"
+      ],
+      "jp": [
+        "名前は？　[PIL,3][PIF,3]か！",
+        "名前は？　[PIL,3][PIF,3]か！"
+      ],
+      "current_en": [
+        "[PIL,3] [PIF,3]...!\nI'll remember that name!",
+        "[PIL,3] [PIF,3]...!\nI'll remember that name!"
+      ],
+      "source_en": [
+        "Your name is...\n[PIF,3] [PIL,3], right?",
+        "Your name is...\n[PIF,3] [PIL,3], right?"
+      ],
+      "proposed_en": [
+        "Your name? [PIL,3] [PIF,3], is it?!",
+        "Your name? [PIL,3] [PIF,3], is it?!"
+      ],
+      "reason_ru": "Императивная угроза запомнить имя не выражена в JP 名前は？…か！. Соседняя033 отдельно сообщает будущий звонок в компанию. Сохранить вопрос/сверку имени, грубый тон и JP-порядок PIL→PIF; US-порядок не копировать.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Your name? [PIL,3] [PIF,3], is it?!",
+        "Your name? [PIL,3] [PIF,3], is it?!"
+      ]
+    },
+    {
+      "id": "S13-R03",
+      "category": "meaning",
+      "severity": "moderate",
+      "keys": [
+        "ITEM_0429:description"
+      ],
+      "jp": [
+        "伝説のパチプロ「銀玉の狼」の象徴である\n狼のマークが刻印された銀玉のコンパス"
+      ],
+      "current_en": [
+        "A silver ball with a wolf emblem, used by the legendary pachinko pro known as the Silver Ball Wolf."
+      ],
+      "source_en": [
+        "A compass designed to resemble a \nChinese therapy ball."
+      ],
+      "proposed_en": [
+        "A silver-ball compass engraved with a wolf emblem, the symbol of the legendary pachinko pro known as the Silver Ball Wolf."
+      ],
+      "reason_ru": "象徴である относится к wolf emblem — символу легендарного профессионала. Used by добавляет владение/использование самой вещью, а description перестаёт прямо называть compass. Восстановить компас/гравировку/символ, не объявлять проектное прозвище официальным.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "A silver-ball compass engraved with a wolf emblem, the symbol of the legendary pachinko pro known as the Silver Ball Wolf."
+      ]
+    },
+    {
+      "id": "S13-R04",
+      "category": "meaning",
+      "severity": "moderate",
+      "keys": [
+        "ITEM_0451:description"
+      ],
+      "jp": [
+        "最大射程３８万キロを誇る長射程タイプの\nコンパス　通称は「シューティングスター」"
+      ],
+      "current_en": [
+        "A long-range fighter with a maximum firing range of 380,000 km. Nicknamed \"Shooting Star\"."
+      ],
+      "source_en": [
+        "A compass created to resemble \nthe R-9D fighter."
+      ],
+      "proposed_en": [
+        "A long-range compass with a maximum firing range of 380,000 km. Nicknamed \"Shooting Star\"."
+      ],
+      "reason_ru": "Оригинал нарочно называетコンパス с射程. Fighter подменяет предмет прототипом из US и убирает шутку про дальнобойный компас. Сохранить380000km/射程/прозвище, не дописывать модельную энциклопедию.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "A long-range compass with a maximum firing range of 380,000 km. Nicknamed \"Shooting Star\"."
+      ]
+    },
+    {
+      "id": "S13-R05",
+      "category": "meaning_modality",
+      "severity": "minor",
+      "keys": [
+        "M3_01_00.BIN:MES_03_01_00_001_EVE"
+      ],
+      "jp": [
+        "ああ、ジオフロンティア計画の…\nでしょう？"
+      ],
+      "current_en": [
+        "Oh, right...\nThe Geo Frontier Project ceremony."
+      ],
+      "source_en": [
+        "Oh, you must be talking about the \nGeo Grand Opening Celebration?"
+      ],
+      "proposed_en": [
+        "Oh, the Geo Frontier Project ceremony... right?"
+      ],
+      "reason_ru": "でしょう？ — подтверждающий вопрос в ответ000, не просто уверенное называние. Ceremony опирается на предыдущую реплику, название проекта сохраняется.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Oh, the Geo Frontier Project ceremony... right?"
+      ]
+    },
+    {
+      "id": "S13-R06",
+      "category": "meaning_modality",
+      "severity": "minor",
+      "keys": [
+        "M3_01_00.BIN:MES_03_01_00_002_EVE"
+      ],
+      "jp": [
+        "確か、韮沢ジオセクションでやってるって\nテレビで言ってたよ"
+      ],
+      "current_en": [
+        "They said on TV it would be held\nat Nirasawa Geo Section."
+      ],
+      "source_en": [
+        "I heard about it on the news.\nIt's being held in Downtown Geo."
+      ],
+      "proposed_en": [
+        "If I remember right, they said on TV\nit's being held at Nirasawa Geo Section."
+      ],
+      "reason_ru": "確か отмечает вспоминаемую информацию/неуверенность, потерянную в категорическом They said. やってる в этой сцене — идёт/проводится, не обязательно ещё будущая церемония. Не добавлять конкретный выпуск новостей или Grand Opening из US.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "If I remember right, they said on TV\nit's being held at Nirasawa Geo Section."
+      ]
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "S13-C01",
+      "keys": [
+        "M3_02_01.BIN:record@0x0003B610",
+        "M3_02_01.BIN:record@0x0003BBB0"
+      ],
+      "status": "context_pending",
+      "reason_ru": "She/first-person I правдоподобны в пассажирской ветке, но голоса/сценарная привязка не доказаны; source file не назначает субъект. Не выдавать за подтверждённую ошибку или окончательно проверенный пол."
+    },
+    {
+      "id": "S13-C02",
+      "keys": [
+        "M3_01_00.BIN:record@0x00024900"
+      ],
+      "jp": "はぁ…　プレゼントだけとられたからって…",
+      "status": "context_pending",
+      "reason_ru": "Исходная оборванная реплика допускает догадку о подарке без взаимности, но кто взял/почему/отношения не раскрыты; текущий neutral they не разворачивает историю. Не дописывать girlfriend/dumped без доказательства."
+    },
+    {
+      "id": "S13-C03",
+      "status": "source_runtime_pending",
+      "reason_ru": "52 модели не подтверждают выдачи/применение; оба внешних документа не доказывают S13read-dispatch. Окна/буферы/динамические команды и timingunknown требуют отдельных проверок. Новые показы не добавлены."
+    },
+    {
+      "id": "S13-C04",
+      "status": "project_romanizations",
+      "reason_ru": "Residence Ichinotani, Umekawa/Hasuno/Chuo и Silver Ball Wolf — проектные передачи, не official claim. Genzo Tamura — ранее предложенное чтение."
+    }
+  ]
+}

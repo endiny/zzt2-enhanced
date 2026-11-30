@@ -1,0 +1,78 @@
+{
+  "segment": "S17",
+  "reviewer": "/root/reviewer",
+  "status": "both_edited_targets_independently_verified",
+  "checks": [
+    {
+      "key": "M3_15_00.BIN:MES_03_15_00_050_EVE",
+      "jp": "本多、君の悪い癖だぞ\n記者は物事を決め付けて見てはいけない",
+      "target_en": "Honda, that's a bad habit of yours.\nA reporter mustn't look at things with their mind already made up.",
+      "status": "resolved_verified",
+      "reason_ru": "Approach things with a fixed conclusion — тяжёлая калька. Новая конструкция сохраняет именно взгляд на факты с заранее принятым решением 決め付けて見て, а не только поспешность. Наставление старшего коллеги не превращается в отдельное раскрытие mentor/teacher; упрёк плохой привычке сохранён."
+    },
+    {
+      "key": "ITEM_0441:description",
+      "jp": "悲劇のカメラマン・デビッドゴールドマンを\n裏方として支えた女性のコンパス",
+      "target_en": "A compass featuring the woman who supported the ill-fated photographer David Goldman behind the scenes.",
+      "status": "resolved_verified",
+      "reason_ru": "A compass of the woman — буквальная, малоплавная конструкция. Featuring естественно связывает персонажа с сувенирным компасом, не добавляет отношения жены/любовницы/ученицы. Сохранены 悲劇/裏方/支えた, прямое JPимяDavidGoldman, неUSYukoDavid. Не добавляется неизвестное имя женщины или официальный латинский title."
+    }
+  ],
+  "all83JP_unchanged": true,
+  "only2journaled_targets_changed": true,
+  "connected_context": [
+    "049–051 conviction/reporterprejudgment/repeatedwarning",
+    "441JPillfatedDavidGoldman/behindsceneswoman, no familialrelationshiporcanonidentity"
+  ],
+  "source_check": {
+    "segment": "S17",
+    "mes": 60,
+    "unmarked": 19,
+    "resolved_choice_calls": 6,
+    "unresolved_choice_calls": [],
+    "items": 1,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 1,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "final_source_sha256": {
+    "translation/segments/S17/author_source_check.json": "d75c7f32073bcf1cc9e113a0093a00643ad180c99789b5630ae854510bd97764",
+    "translation/segments/S17/choice-extension-evidence.json": "eb573f86d5f898a119b83e1fee59efb2c1cea623330870e50c2df0eba635a418",
+    "translation/segments/S17/context.md": "bcdb71b6861230eced0c1c051dccf145f5454c901165a38f4864fb0c78694cab",
+    "translation/segments/S17/coordinator_edits.json": "183fe91dc96382758ded9f2d38d6da28498577cf22edb9f53ddb8fa4e814c5b5",
+    "translation/segments/S17/item-scope-evidence.json": "93faec306a26e24c3efec5c4735e8dd0a4cdc3314526dad8fc8ca46e593ebfa0",
+    "translation/segments/S17/item-targets.tsv": "91e047720961a3f31b8dbbab5de4c81291c9ebea832c575cdd7f8701d6737517",
+    "translation/segments/S17/items.json": "e9452f488ea32430707c6d14502f09b8b02c808232c341313d60ed1d6c8049ba",
+    "translation/segments/S17/manifest.json": "ac84eea88968f49008ebf4c9eccf1b1454eefb5c541bc2b50849408635df5e75",
+    "translation/segments/S17/mes-targets.tsv": "022780ccee6ed7ba0591f1ab4d03f47678bed9d9a3055457650c189c237fdaac",
+    "translation/segments/S17/prepare_draft.py": "cd9e787985b25695c2b617e72f8b305e8f9a91e6935f294ff6ef7ac694ac5f78",
+    "translation/segments/S17/scene-card.md": "bcdb71b6861230eced0c1c051dccf145f5454c901165a38f4864fb0c78694cab",
+    "translation/segments/S17/scene.json": "6cef9dde57e9b8a9904853e196c24a2e709e1f0b21a9a63733f75c8d3356876f",
+    "translation/segments/S17/source-hashes.json": "94e2492d0087e8b2fb0cfbd28fd1d864c1fd1148fab48341990b2006b077c7ce",
+    "translation/segments/S17/timing_status.json": "8986ace1016bbf51f7660a1d5c2229408c8c7b8327e09207df77a2daf38f8e4c",
+    "translation/segments/S17/unmarked-targets.tsv": "7287ed67284ed27b90e37d5e2009afc8745847da8eab8bf0477325dca5c7f2a9",
+    "translation/segments/S17/unmarked.json": "3f5c47d3c94f403437b0cc3875c20e8bd9be57be16f0d12e23024b5044f381e1",
+    "translation/segments/S13/items.json": "ff1a016a7aa71385142abafd8fad1585329c012b6cc3e5af30cf1370da08217c",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_15_00.BIN": "98b72f5ef77d2b486e1fa5ebabb3576f5c5ecd787b6a3d683e09f4ed16dc3fda",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_15_00.BIN": "9b08a1978cba64921220504267502b136dfc2400c5d4c3cd6d61a845d1898693"
+  },
+  "canonical_JP_target_sha256": "4465f955a97ee08737daf133afeb5a1711379abf0aee595311bcf60f4d944177",
+  "context_questions_retained": true,
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

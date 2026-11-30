@@ -1,0 +1,32 @@
+{
+  "segment": "U03",
+  "parent": "U03",
+  "manual_stage_ledger": true,
+  "manual_review_recording": "Records actual completed independent JP/US review, English editorial and changed-target JP rechecks; never inferred from source checks.",
+  "local_target_fields": 214,
+  "jp_meaning_review": "full_independent_complete_changed_targets_rechecked",
+  "english_editorial_review": "connected_EN_read_separately_from_static_source_checks",
+  "review_sources": [
+    "translation/reviews/U03/final_receipt.json"
+  ],
+  "review_receipt_sha256": {
+    "translation/reviews/U03/final_receipt.json": "2e7e36167c6d0142b96ab0a0b36199f8ceeeb9e0125483d5eb7761e5b996e687"
+  },
+  "reviewed_target_file_sha256": {
+    "translation/segments/U03/unmarked.json": "7e8aed988e302e2f168b349315c500656dcb4df413f18681bd29b43e73659c47"
+  },
+  "current_manifest_sha256": "e3bd3ffd7fb8a9cef3b6171279a5fbf19c7f2345a9bb1a9f88f5dc5bcdc098b9",
+  "source_context_file_sha256": {
+    "translation/segments/U03/unmarked.json": "7e8aed988e302e2f168b349315c500656dcb4df413f18681bd29b43e73659c47",
+    "translation/segments/U03/manifest.json": "e3bd3ffd7fb8a9cef3b6171279a5fbf19c7f2345a9bb1a9f88f5dc5bcdc098b9",
+    "translation/segments/U03/name_policy_edits.json": "b2bf151c6d9515ebbc53eab021b17ca9ff22135aa9116467ea01371ca26371a4",
+    "translation/segments/U03/mascot_policy_edits.json": "bd3919a9436f3e3192e1a5544b2c0e4f7e09f977d0fafb3a1267ea8ec86e36c9"
+  },
+  "source_validation": "passed_exact_original_bindings_and_complete_assigned_scope",
+  "timing_status": "pending_actual_intervals_and_consumers",
+  "layout_status": "pending_actual_widths_fonts_rows_buffers_dynamic_expansion_and_page_count",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Pending/draft words in author journals and earlier receipts are history; current manual review chain is listed here. No fit/visibility/runtime approval."
+}

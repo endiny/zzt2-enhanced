@@ -1,0 +1,1555 @@
+{
+  "segment": "A01",
+  "reviewer": "independent C",
+  "author": "/root",
+  "date": "2026-11-29",
+  "status": "full_manual_review_completed_context_and_runtime_exceptions_open",
+  "counts": {
+    "total_keys": 27,
+    "MES": 0,
+    "unmarked": 27
+  },
+  "entries": [
+    {
+      "key": "AREA02.BIN:record@0x000019B0",
+      "category": "unmarked",
+      "jp": "刑事さんもいなくなったことだし\n先を急ごう",
+      "target_en": "The detective's gone.\nLet's hurry!",
+      "source_en": "The detective's gone.\nLet's hurry!",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x000019B0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6576,
+        "offset": 7680,
+        "pointer_offsets": [
+          6580
+        ],
+        "jp": "刑事さんもいなくなったことだし\n先を急ごう",
+        "jp_raw_hex": "8c598e9682b382f182e082a282c882ad82c882c182bd82b182c682be82b50a90e682f08b7d82b282a4",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 7712,
+        "source_en_pointer_offsets": [
+          6580
+        ],
+        "source_en_raw_hex": "54686520646574656374697665277320676f6e652e0a4c6574277320687572727921"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x000019B0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6576,
+        "offset": 7712,
+        "pointer_offsets": [
+          6580
+        ],
+        "jp": "The detective's gone.\nLet's hurry!",
+        "jp_raw_hex": "54686520646574656374697665277320676f6e652e0a4c6574277320687572727921",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x000019D0",
+      "category": "unmarked",
+      "jp": "この広場って\nカップルが待ち合わせ場所に使うらしいね",
+      "target_en": "I heard couples use this plaza\nas a meeting place.",
+      "source_en": "I heard this place is used as a \nmeeting spot by couples.",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x000019D0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6608,
+        "offset": 7728,
+        "pointer_offsets": [
+          6612
+        ],
+        "jp": "この広場って\nカップルが待ち合わせ場所に使うらしいね",
+        "jp_raw_hex": "82b182cc8d4c8fea82c182c40a834a83628376838b82aa91d282bf8d8782ed82b98fea8f8a82c98e6782a482e782b582a282cb",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 7760,
+        "source_en_pointer_offsets": [
+          6612
+        ],
+        "source_en_raw_hex": "49206865617264207468697320706c61636520697320757365642061732061200a6d656574696e672073706f7420627920636f75706c65732e"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x000019D0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6608,
+        "offset": 7760,
+        "pointer_offsets": [
+          6612
+        ],
+        "jp": "I heard this place is used as a \nmeeting spot by couples.",
+        "jp_raw_hex": "49206865617264207468697320706c61636520697320757365642061732061200a6d656574696e672073706f7420627920636f75706c65732e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x000019F0",
+      "category": "unmarked",
+      "jp": "………こんな状況でなければなぁ",
+      "target_en": "...If only things weren't like this.",
+      "source_en": "I wish we weren't in this situation.",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x000019F0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6640,
+        "offset": 7792,
+        "pointer_offsets": [
+          6644
+        ],
+        "jp": "………こんな状況でなければなぁ",
+        "jp_raw_hex": "81638163816382b182f182c88ff38bb582c582c882af82ea82ce82c8829f",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 7824,
+        "source_en_pointer_offsets": [
+          6644
+        ],
+        "source_en_raw_hex": "49207769736820776520776572656e277420696e207468697320736974756174696f6e2e"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x000019F0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6640,
+        "offset": 7824,
+        "pointer_offsets": [
+          6644
+        ],
+        "jp": "I wish we weren't in this situation.",
+        "jp_raw_hex": "49207769736820776520776572656e277420696e207468697320736974756174696f6e2e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001A10",
+      "category": "unmarked",
+      "jp": "この橋を渡れば梅川区\nお兄さんのマンションはすぐそこだよ",
+      "target_en": "Umekawa Ward is across this bridge.\nYour brother's apartment is just ahead.",
+      "source_en": "Union District is the other side of this\nbridge. Your brother's place is close.",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001A10",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6672,
+        "offset": 7824,
+        "pointer_offsets": [
+          6676
+        ],
+        "jp": "この橋を渡れば梅川区\nお兄さんのマンションはすぐそこだよ",
+        "jp_raw_hex": "82b182cc8bb482f0936e82ea82ce947e90ec8be60a82a88c5a82b382f182cc837d839383568387839382cd82b782ae82bb82b182be82e6",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 7872,
+        "source_en_pointer_offsets": [
+          6676
+        ],
+        "source_en_raw_hex": "556e696f6e20446973747269637420697320746865206f746865722073696465206f6620746869730a6272696467652e20596f75722062726f74686572277320706c61636520697320636c6f73652e"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001A10",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6672,
+        "offset": 7872,
+        "pointer_offsets": [
+          6676
+        ],
+        "jp": "Union District is the other side of this\nbridge. Your brother's place is close.",
+        "jp_raw_hex": "556e696f6e20446973747269637420697320746865206f746865722073696465206f6620746869730a6272696467652e20596f75722062726f74686572277320706c61636520697320636c6f73652e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001A30",
+      "category": "unmarked",
+      "jp": "こんな丈夫な橋がグラつくなんて\n信じられないよ",
+      "target_en": "I can't believe a bridge this sturdy\nis wobbling.",
+      "source_en": "I can't believe a bridge like this \nis wobbling.",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001A30",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6704,
+        "offset": 7888,
+        "pointer_offsets": [
+          6708
+        ],
+        "jp": "こんな丈夫な橋がグラつくなんて\n信じられないよ",
+        "jp_raw_hex": "82b182f182c88fe4957682c88bb482aa834f838982c282ad82c882f182c40a904d82b682e782ea82c882a282e6",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 7952,
+        "source_en_pointer_offsets": [
+          6708
+        ],
+        "source_en_raw_hex": "492063616e27742062656c69657665206120627269646765206c696b652074686973200a697320776f62626c696e672e"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001A30",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6704,
+        "offset": 7952,
+        "pointer_offsets": [
+          6708
+        ],
+        "jp": "I can't believe a bridge like this \nis wobbling.",
+        "jp_raw_hex": "492063616e27742062656c69657665206120627269646765206c696b652074686973200a697320776f62626c696e672e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001A50",
+      "category": "unmarked",
+      "jp": "ここはもう危険だよ！　早く離れよう！",
+      "target_en": "It's dangerous here now! Let's get away, quickly!",
+      "source_en": "This place isn't safe any more! \nLet's get out of here!",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001A50",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6736,
+        "offset": 7936,
+        "pointer_offsets": [
+          6740
+        ],
+        "jp": "ここはもう危険だよ！　早く離れよう！",
+        "jp_raw_hex": "82b182b182cd82e082a48aeb8caf82be82e681498140918182ad97a382ea82e682a48149",
+        "record_flags": 16777224,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8016,
+        "source_en_pointer_offsets": [
+          6740
+        ],
+        "source_en_raw_hex": "5468697320706c6163652069736e2774207361666520616e79206d6f726521200a4c6574277320676574206f7574206f66206865726521"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001A50",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6736,
+        "offset": 8016,
+        "pointer_offsets": [
+          6740
+        ],
+        "jp": "This place isn't safe any more! \nLet's get out of here!",
+        "jp_raw_hex": "5468697320706c6163652069736e2774207361666520616e79206d6f726521200a4c6574277320676574206f7574206f66206865726521",
+        "record_flags": 16777224
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001A70",
+      "category": "unmarked",
+      "jp": "建物の中だと言ってもここは川の中央\nあまりゆっくりしていられないね",
+      "target_en": "We may be indoors, but we're in the middle of the river.\nWe can't stay too long.",
+      "source_en": "This building is in the middle of the \nriver. We shouldn't stay here too long.",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001A70",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6768,
+        "offset": 7984,
+        "pointer_offsets": [
+          6772
+        ],
+        "jp": "建物の中だと言ってもここは川の中央\nあまりゆっくりしていられないね",
+        "jp_raw_hex": "8c9a95a882cc928682be82c68cbe82c182c482e082b182b182cd90ec82cc9286899b0a82a082dc82e882e482c182ad82e882b582c482a282e782ea82c882a282cb",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8080,
+        "source_en_pointer_offsets": [
+          6772
+        ],
+        "source_en_raw_hex": "54686973206275696c64696e6720697320696e20746865206d6964646c65206f6620746865200a72697665722e2057652073686f756c646e27742073746179206865726520746f6f206c6f6e672e"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001A70",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6768,
+        "offset": 8080,
+        "pointer_offsets": [
+          6772
+        ],
+        "jp": "This building is in the middle of the \nriver. We shouldn't stay here too long.",
+        "jp_raw_hex": "54686973206275696c64696e6720697320696e20746865206d6964646c65206f6620746865200a72697665722e2057652073686f756c646e27742073746179206865726520746f6f206c6f6e672e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001A90",
+      "category": "unmarked",
+      "jp": "このトンネルなら雨に濡れずに\n対岸に渡れるね",
+      "target_en": "With this tunnel, we can cross\nto the other bank without getting wet.",
+      "source_en": "We won't get wet by going through \nthis tunnel.",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001A90",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6800,
+        "offset": 8064,
+        "pointer_offsets": [
+          6804
+        ],
+        "jp": "このトンネルなら雨に濡れずに\n対岸に渡れるね",
+        "jp_raw_hex": "82b182cc83678393836c838b82c882e7894a82c9944782ea82b882c90a91ce8add82c9936e82ea82e982cb",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8160,
+        "source_en_pointer_offsets": [
+          6804
+        ],
+        "source_en_raw_hex": "576520776f6e2774206765742077657420627920676f696e67207468726f756768200a746869732074756e6e656c2e"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001A90",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6800,
+        "offset": 8160,
+        "pointer_offsets": [
+          6804
+        ],
+        "jp": "We won't get wet by going through \nthis tunnel.",
+        "jp_raw_hex": "576520776f6e2774206765742077657420627920676f696e67207468726f756768200a746869732074756e6e656c2e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001AB0",
+      "category": "unmarked",
+      "jp": "僕…何か嫌な予感がするよ…\n早く通り抜けよう",
+      "target_en": "I've got a bad feeling about this...\nLet's get through quickly.",
+      "source_en": "I have a bad feeling about this...\nLet's get through here quickly.",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001AB0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6832,
+        "offset": 8112,
+        "pointer_offsets": [
+          6836
+        ],
+        "jp": "僕…何か嫌な予感がするよ…\n早く通り抜けよう",
+        "jp_raw_hex": "966c816389bd82a98c9982c8975c8ab482aa82b782e982e681630a918182ad92ca82e894b282af82e682a4",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8208,
+        "source_en_pointer_offsets": [
+          6836
+        ],
+        "source_en_raw_hex": "492068617665206120626164206665656c696e672061626f757420746869732e2e2e0a4c6574277320676574207468726f756768206865726520717569636b6c792e"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001AB0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6832,
+        "offset": 8208,
+        "pointer_offsets": [
+          6836
+        ],
+        "jp": "I have a bad feeling about this...\nLet's get through here quickly.",
+        "jp_raw_hex": "492068617665206120626164206665656c696e672061626f757420746869732e2e2e0a4c6574277320676574207468726f756768206865726520717569636b6c792e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001AD0",
+      "category": "unmarked",
+      "jp": "はは早く　ここここから出よう\nしし心臓に悪い………",
+      "target_en": "L-let's get out of h-here, quick!\nTh-this is bad for my heart...",
+      "source_en": "Let's get out of here quick. \nThis isn't good...",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001AD0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6864,
+        "offset": 8160,
+        "pointer_offsets": [
+          6868
+        ],
+        "jp": "はは早く　ここここから出よう\nしし心臓に悪い………",
+        "jp_raw_hex": "82cd82cd918182ad814082b182b182b182b182a982e78f6f82e682a40a82b582b59053919f82c988ab82a2816381638163",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8288,
+        "source_en_pointer_offsets": [
+          6868
+        ],
+        "source_en_raw_hex": "4c6574277320676574206f7574206f66206865726520717569636b2e200a546869732069736e277420676f6f642e2e2e"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001AD0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6864,
+        "offset": 8288,
+        "pointer_offsets": [
+          6868
+        ],
+        "jp": "Let's get out of here quick. \nThis isn't good...",
+        "jp_raw_hex": "4c6574277320676574206f7574206f66206865726520717569636b2e200a546869732069736e277420676f6f642e2e2e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001AF0",
+      "category": "unmarked",
+      "jp": "ととととにかく　ににに逃げよう！！",
+      "target_en": "A-anyway, l-let's r-run!!",
+      "source_en": "Ahhhhhh!\nLet's run away!",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001AF0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6896,
+        "offset": 8224,
+        "pointer_offsets": [
+          6900
+        ],
+        "jp": "ととととにかく　ににに逃げよう！！",
+        "jp_raw_hex": "82c682c682c682c682c982a982ad814082c982c982c993a682b082e682a481498149",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 7680,
+        "source_en_pointer_offsets": [
+          6900
+        ],
+        "source_en_raw_hex": "41686868686868210a4c657427732072756e206177617921"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001AF0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6896,
+        "offset": 7680,
+        "pointer_offsets": [
+          6900
+        ],
+        "jp": "Ahhhhhh!\nLet's run away!",
+        "jp_raw_hex": "41686868686868210a4c657427732072756e206177617921",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001B10",
+      "category": "unmarked",
+      "jp": "なななんでフェンスがこんな所に！\nそそそ外に出られないよ！！",
+      "target_en": "W-why is there a fence here!?\nW-we can't get out!!",
+      "source_en": "How come there is a fence there! \nWe can't get outside!",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001B10",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6928,
+        "offset": 8272,
+        "pointer_offsets": [
+          6932
+        ],
+        "jp": "なななんでフェンスがこんな所に！\nそそそ外に出られないよ！！",
+        "jp_raw_hex": "82c882c882c882f182c5837483468393835882aa82b182f182c88f8a82c981490a82bb82bb82bb8a4f82c98f6f82e782ea82c882a282e681498149",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8352,
+        "source_en_pointer_offsets": [
+          6932
+        ],
+        "source_en_raw_hex": "486f7720636f6d6520746865726520697320612066656e636520746865726521200a57652063616e277420676574206f75747369646521"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001B10",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6928,
+        "offset": 8352,
+        "pointer_offsets": [
+          6932
+        ],
+        "jp": "How come there is a fence there! \nWe can't get outside!",
+        "jp_raw_hex": "486f7720636f6d6520746865726520697320612066656e636520746865726521200a57652063616e277420676574206f75747369646521",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001B30",
+      "category": "unmarked",
+      "jp": "もうじき兄さんのマンションだね\n何かわかればいいのだけど…",
+      "target_en": "We're almost at your brother's apartment.\nI hope we can find something out...",
+      "source_en": "We're so close to your brother's place.\nI hope we'll find out something...",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001B30",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6960,
+        "offset": 8336,
+        "pointer_offsets": [
+          6964
+        ],
+        "jp": "もうじき兄さんのマンションだね\n何かわかればいいのだけど…",
+        "jp_raw_hex": "82e082a482b682ab8c5a82b382f182cc837d839383568387839382be82cb0a89bd82a982ed82a982ea82ce82a282a282cc82be82af82c78163",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8416,
+        "source_en_pointer_offsets": [
+          6964
+        ],
+        "source_en_raw_hex": "576527726520736f20636c6f736520746f20796f75722062726f74686572277320706c6163652e0a4920686f7065207765276c6c2066696e64206f757420736f6d657468696e672e2e2e"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001B30",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6960,
+        "offset": 8416,
+        "pointer_offsets": [
+          6964
+        ],
+        "jp": "We're so close to your brother's place.\nI hope we'll find out something...",
+        "jp_raw_hex": "576527726520736f20636c6f736520746f20796f75722062726f74686572277320706c6163652e0a4920686f7065207765276c6c2066696e64206f757420736f6d657468696e672e2e2e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001B50",
+      "category": "unmarked",
+      "jp": "急いで逃げよう！",
+      "target_en": "Let's hurry and get out!",
+      "source_en": "Hurry up and get out of here!",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001B50",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6992,
+        "offset": 8400,
+        "pointer_offsets": [
+          6996
+        ],
+        "jp": "急いで逃げよう！",
+        "jp_raw_hex": "8b7d82a282c593a682b082e682a48149",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8496,
+        "source_en_pointer_offsets": [
+          6996
+        ],
+        "source_en_raw_hex": "487572727920757020616e6420676574206f7574206f66206865726521"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001B50",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 6992,
+        "offset": 8496,
+        "pointer_offsets": [
+          6996
+        ],
+        "jp": "Hurry up and get out of here!",
+        "jp_raw_hex": "487572727920757020616e6420676574206f7574206f66206865726521",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001B70",
+      "category": "unmarked",
+      "jp": "さあ、早く行こう！",
+      "target_en": "Come on, let's hurry!",
+      "source_en": "Come on! Hurry!",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001B70",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 7024,
+        "offset": 8432,
+        "pointer_offsets": [
+          7028
+        ],
+        "jp": "さあ、早く行こう！",
+        "jp_raw_hex": "82b382a08141918182ad8d7382b182a48149",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8528,
+        "source_en_pointer_offsets": [
+          7028
+        ],
+        "source_en_raw_hex": "436f6d65206f6e2120487572727921"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001B70",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 7024,
+        "offset": 8528,
+        "pointer_offsets": [
+          7028
+        ],
+        "jp": "Come on! Hurry!",
+        "jp_raw_hex": "436f6d65206f6e2120487572727921",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001BD0",
+      "category": "unmarked",
+      "jp": "君の兄さんにはすまないことをした…\nもう少し早く捜査できていれば…！",
+      "target_en": "I failed your brother...\nIf only I'd investigated sooner...!",
+      "source_en": "I'm sorry about your brother's death.\nI assure you that we'll do our best...",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001BD0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 7120,
+        "offset": 8464,
+        "pointer_offsets": [
+          7124
+        ],
+        "jp": "君の兄さんにはすまないことをした…\nもう少し早く捜査できていれば…！",
+        "jp_raw_hex": "8c4e82cc8c5a82b382f182c982cd82b782dc82c882a282b182c682f082b582bd81630a82e082a48fad82b5918182ad917b8db882c582ab82c482a282ea82ce81638149",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8544,
+        "source_en_pointer_offsets": [
+          7124
+        ],
+        "source_en_raw_hex": "49276d20736f7272792061626f757420796f75722062726f7468657227732064656174682e0a492061737375726520796f752074686174207765276c6c20646f206f757220626573742e2e2e"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001BD0",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 7120,
+        "offset": 8544,
+        "pointer_offsets": [
+          7124
+        ],
+        "jp": "I'm sorry about your brother's death.\nI assure you that we'll do our best...",
+        "jp_raw_hex": "49276d20736f7272792061626f757420796f75722062726f7468657227732064656174682e0a492061737375726520796f752074686174207765276c6c20646f206f757220626573742e2e2e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA02.BIN:record@0x00001C30",
+      "category": "unmarked",
+      "jp": "さあ　早く！",
+      "target_en": "Come on! Hurry!",
+      "source_en": "Come on! Hurry!",
+      "jp_record": {
+        "key": "AREA02.BIN:record@0x00001C30",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 7216,
+        "offset": 8536,
+        "pointer_offsets": [
+          7220
+        ],
+        "jp": "さあ　早く！",
+        "jp_raw_hex": "82b382a08140918182ad8149",
+        "record_flags": 16777271,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 8624,
+        "source_en_pointer_offsets": [
+          7220
+        ],
+        "source_en_raw_hex": "436f6d65206f6e2120487572727921"
+      },
+      "source_en_record": {
+        "key": "AREA02.BIN:record@0x00001C30",
+        "file": "AREA02.BIN",
+        "source_file": "AREA02.BIN",
+        "record_offset": 7216,
+        "offset": 8624,
+        "pointer_offsets": [
+          7220
+        ],
+        "jp": "Come on! Hurry!",
+        "jp_raw_hex": "436f6d65206f6e2120487572727921",
+        "record_flags": 16777271
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA03.BIN:record@0x00002790",
+      "category": "unmarked",
+      "jp": "とにかく\n事故処理が済むまでお待ちください",
+      "target_en": "In any case, please wait\nuntil we've dealt with the accident.",
+      "source_en": "Please wait till we clear this accident.",
+      "jp_record": {
+        "key": "AREA03.BIN:record@0x00002790",
+        "file": "AREA03.BIN",
+        "source_file": "AREA03.BIN",
+        "record_offset": 10128,
+        "offset": 10688,
+        "pointer_offsets": [
+          10132
+        ],
+        "jp": "とにかく\n事故処理が済むまでお待ちください",
+        "jp_raw_hex": "82c682c982a982ad0a8e968ccc8f88979d82aa8dcf82de82dc82c582a891d282bf82ad82be82b382a2",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 10688,
+        "source_en_pointer_offsets": [
+          10132
+        ],
+        "source_en_raw_hex": "506c6561736520776169742074696c6c20776520636c6561722074686973206163636964656e742e"
+      },
+      "source_en_record": {
+        "key": "AREA03.BIN:record@0x00002790",
+        "file": "AREA03.BIN",
+        "source_file": "AREA03.BIN",
+        "record_offset": 10128,
+        "offset": 10688,
+        "pointer_offsets": [
+          10132
+        ],
+        "jp": "Please wait till we clear this accident.",
+        "jp_raw_hex": "506c6561736520776169742074696c6c20776520636c6561722074686973206163636964656e742e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA05.BIN:record@0x00000F90",
+      "category": "unmarked",
+      "jp": "まだ逃げ遅れた人がいたんですね\n無事に避難できればいいですけど…",
+      "target_en": "There were still people who hadn't escaped.\nI hope they can evacuate safely...",
+      "source_en": "Some people failed to escape.\nI hope they evacuate safely...",
+      "jp_record": {
+        "key": "AREA05.BIN:record@0x00000F90",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 3984,
+        "offset": 4864,
+        "pointer_offsets": [
+          3988
+        ],
+        "jp": "まだ逃げ遅れた人がいたんですね\n無事に避難できればいいですけど…",
+        "jp_raw_hex": "82dc82be93a682b0927882ea82bd906c82aa82a282bd82f182c582b782cb0a96b38e9682c994f093ef82c582ab82ea82ce82a282a282c582b782af82c78163",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 4864,
+        "source_en_pointer_offsets": [
+          3988
+        ],
+        "source_en_raw_hex": "536f6d652070656f706c65206661696c656420746f206573636170652e0a4920686f7065207468657920657661637561746520736166656c792e2e2e"
+      },
+      "source_en_record": {
+        "key": "AREA05.BIN:record@0x00000F90",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 3984,
+        "offset": 4864,
+        "pointer_offsets": [
+          3988
+        ],
+        "jp": "Some people failed to escape.\nI hope they evacuate safely...",
+        "jp_raw_hex": "536f6d652070656f706c65206661696c656420746f206573636170652e0a4920686f7065207468657920657661637561746520736166656c792e2e2e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA05.BIN:record@0x00000FB0",
+      "category": "unmarked",
+      "jp": "さあ　早く河村先生のところに行きましょう",
+      "target_en": "Come on, let's hurry to Dr. Kawamura.",
+      "source_en": "Let's go see Dr. Spritz right away.",
+      "jp_record": {
+        "key": "AREA05.BIN:record@0x00000FB0",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4016,
+        "offset": 4928,
+        "pointer_offsets": [
+          4020
+        ],
+        "jp": "さあ　早く河村先生のところに行きましょう",
+        "jp_raw_hex": "82b382a08140918182ad89cd91ba90e690b682cc82c682b182eb82c98d7382ab82dc82b582e582a4",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 4928,
+        "source_en_pointer_offsets": [
+          4020
+        ],
+        "source_en_raw_hex": "4c6574277320676f207365652044722e2053707269747a20726967687420617761792e"
+      },
+      "source_en_record": {
+        "key": "AREA05.BIN:record@0x00000FB0",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4016,
+        "offset": 4928,
+        "pointer_offsets": [
+          4020
+        ],
+        "jp": "Let's go see Dr. Spritz right away.",
+        "jp_raw_hex": "4c6574277320676f207365652044722e2053707269747a20726967687420617761792e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA05.BIN:record@0x00000FD0",
+      "category": "unmarked",
+      "jp": "[PL]さん　何か思い出せそうですか？",
+      "target_en": "[PL], do you feel like you can remember anything?",
+      "source_en": "[PL]... \nDo you remember anything?",
+      "jp_record": {
+        "key": "AREA05.BIN:record@0x00000FD0",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4048,
+        "offset": 4976,
+        "pointer_offsets": [
+          4052
+        ],
+        "jp": "[PL]さん　何か思い出せそうですか？",
+        "jp_raw_hex": "5b504c5d82b382f1814089bd82a98e7682a28f6f82b982bb82a482c582b782a98148",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 4976,
+        "source_en_pointer_offsets": [
+          4052
+        ],
+        "source_en_raw_hex": "5b504c5d2e2e2e200a446f20796f752072656d656d62657220616e797468696e673f"
+      },
+      "source_en_record": {
+        "key": "AREA05.BIN:record@0x00000FD0",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4048,
+        "offset": 4976,
+        "pointer_offsets": [
+          4052
+        ],
+        "jp": "[PL]... \nDo you remember anything?",
+        "jp_raw_hex": "5b504c5d2e2e2e200a446f20796f752072656d656d62657220616e797468696e673f",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA05.BIN:record@0x00000FF0",
+      "category": "unmarked",
+      "jp": "河村先生…\nどうしてこんなことに…",
+      "target_en": "Dr. Kawamura...\nHow could this happen...?",
+      "source_en": "Dr. Spritz...\nWhy is this happening...?",
+      "jp_record": {
+        "key": "AREA05.BIN:record@0x00000FF0",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4080,
+        "offset": 5024,
+        "pointer_offsets": [
+          4084
+        ],
+        "jp": "河村先生…\nどうしてこんなことに…",
+        "jp_raw_hex": "89cd91ba90e690b681630a82c782a482b582c482b182f182c882b182c682c98163",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 5024,
+        "source_en_pointer_offsets": [
+          4084
+        ],
+        "source_en_raw_hex": "44722e2053707269747a2e2e2e0a57687920697320746869732068617070656e696e672e2e2e3f"
+      },
+      "source_en_record": {
+        "key": "AREA05.BIN:record@0x00000FF0",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4080,
+        "offset": 5024,
+        "pointer_offsets": [
+          4084
+        ],
+        "jp": "Dr. Spritz...\nWhy is this happening...?",
+        "jp_raw_hex": "44722e2053707269747a2e2e2e0a57687920697320746869732068617070656e696e672e2e2e3f",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA05.BIN:record@0x00001010",
+      "category": "unmarked",
+      "jp": "これが聡さんの研究の結果なの…？",
+      "target_en": "Is this the result of Satoshi's research...?",
+      "source_en": "Is this the result of David's research?",
+      "jp_record": {
+        "key": "AREA05.BIN:record@0x00001010",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4112,
+        "offset": 5072,
+        "pointer_offsets": [
+          4116
+        ],
+        "jp": "これが聡さんの研究の結果なの…？",
+        "jp_raw_hex": "82b182ea82aa918f82b382f182cc8ca48b8682cc8c8b89ca82c882cc81638148",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 5072,
+        "source_en_pointer_offsets": [
+          4116
+        ],
+        "source_en_raw_hex": "497320746869732074686520726573756c74206f6620446176696427732072657365617263683f"
+      },
+      "source_en_record": {
+        "key": "AREA05.BIN:record@0x00001010",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4112,
+        "offset": 5072,
+        "pointer_offsets": [
+          4116
+        ],
+        "jp": "Is this the result of David's research?",
+        "jp_raw_hex": "497320746869732074686520726573756c74206f6620446176696427732072657365617263683f",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA05.BIN:record@0x00001030",
+      "category": "unmarked",
+      "jp": "すいません\n先に行っていてもらえますか",
+      "target_en": "Sorry,\nbut could you go on ahead?",
+      "source_en": "Sorry, but can you go ahead?",
+      "jp_record": {
+        "key": "AREA05.BIN:record@0x00001030",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4144,
+        "offset": 5120,
+        "pointer_offsets": [
+          4148
+        ],
+        "jp": "すいません\n先に行っていてもらえますか",
+        "jp_raw_hex": "82b782a282dc82b982f10a90e682c98d7382c182c482a282c482e082e782a682dc82b782a9",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 5120,
+        "source_en_pointer_offsets": [
+          4148
+        ],
+        "source_en_raw_hex": "536f7272792c206275742063616e20796f7520676f2061686561643f"
+      },
+      "source_en_record": {
+        "key": "AREA05.BIN:record@0x00001030",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4144,
+        "offset": 5120,
+        "pointer_offsets": [
+          4148
+        ],
+        "jp": "Sorry, but can you go ahead?",
+        "jp_raw_hex": "536f7272792c206275742063616e20796f7520676f2061686561643f",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA05.BIN:record@0x00001050",
+      "category": "unmarked",
+      "jp": "すぐに追いつきますので…",
+      "target_en": "I'll catch up right away...",
+      "source_en": "I'll catch up with you soon...",
+      "jp_record": {
+        "key": "AREA05.BIN:record@0x00001050",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4176,
+        "offset": 5168,
+        "pointer_offsets": [
+          4180
+        ],
+        "jp": "すぐに追いつきますので…",
+        "jp_raw_hex": "82b782ae82c992c782a282c282ab82dc82b782cc82c58163",
+        "record_flags": 16842751,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 5152,
+        "source_en_pointer_offsets": [
+          4180
+        ],
+        "source_en_raw_hex": "49276c6c206361746368207570207769746820796f7520736f6f6e2e2e2e"
+      },
+      "source_en_record": {
+        "key": "AREA05.BIN:record@0x00001050",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4176,
+        "offset": 5152,
+        "pointer_offsets": [
+          4180
+        ],
+        "jp": "I'll catch up with you soon...",
+        "jp_raw_hex": "49276c6c206361746368207570207769746820796f7520736f6f6e2e2e2e",
+        "record_flags": 16842751
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA05.BIN:record@0x000010C0",
+      "category": "unmarked",
+      "jp": "頼む！　君だけが頼りなんだ\nどうすればエキドナは処分できるんだ！？",
+      "target_en": "Please! You're the only one I can count on!\nHow can we dispose of Echidna!?",
+      "source_en": "How can we neutralize Echidna!?\nC'mon, you're the only one who knows.",
+      "jp_record": {
+        "key": "AREA05.BIN:record@0x000010C0",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4288,
+        "offset": 5216,
+        "pointer_offsets": [
+          4292
+        ],
+        "jp": "頼む！　君だけが頼りなんだ\nどうすればエキドナは処分できるんだ！？",
+        "jp_raw_hex": "978a82de814981408c4e82be82af82aa978a82e882c882f182be0a82c782a482b782ea82ce8347834c8368836982cd8f8895aa82c582ab82e982f182be81498148",
+        "record_flags": 16777228,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 5200,
+        "source_en_pointer_offsets": [
+          4292
+        ],
+        "source_en_raw_hex": "486f772063616e207765206e65757472616c697a652045636869646e61213f0a43276d6f6e2c20796f7527726520746865206f6e6c79206f6e652077686f206b6e6f77732e"
+      },
+      "source_en_record": {
+        "key": "AREA05.BIN:record@0x000010C0",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4288,
+        "offset": 5200,
+        "pointer_offsets": [
+          4292
+        ],
+        "jp": "How can we neutralize Echidna!?\nC'mon, you're the only one who knows.",
+        "jp_raw_hex": "486f772063616e207765206e65757472616c697a652045636869646e61213f0a43276d6f6e2c20796f7527726520746865206f6e6c79206f6e652077686f206b6e6f77732e",
+        "record_flags": 16777228
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    },
+    {
+      "key": "AREA05.BIN:record@0x00001160",
+      "category": "unmarked",
+      "jp": "患者さんがいるので一緒にいけませんが\n手伝えることがあれば言ってください",
+      "target_en": "I have a patient, so I can't go with you.\nBut tell me if there's anything I can help with.",
+      "source_en": "I'm with a patient right now, but let me \nknow if there's anything I can do.",
+      "jp_record": {
+        "key": "AREA05.BIN:record@0x00001160",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4448,
+        "offset": 5296,
+        "pointer_offsets": [
+          4452
+        ],
+        "jp": "患者さんがいるので一緒にいけませんが\n手伝えることがあれば言ってください",
+        "jp_raw_hex": "8ab38ed282b382f182aa82a282e982cc82c588ea8f8f82c982a282af82dc82b982f182aa0a8ee8936082a682e982b182c682aa82a082ea82ce8cbe82c182c482ad82be82b382a2",
+        "record_flags": 16777311,
+        "classification_status": "structural_record_candidate_not_runtime_proof",
+        "source_cstring_boundary": true,
+        "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+        "meaning_status": "draft",
+        "author_check_status": "jp_checked_by_author_not_independent",
+        "runtime_verified": false,
+        "source_en_offset": 5280,
+        "source_en_pointer_offsets": [
+          4452
+        ],
+        "source_en_raw_hex": "49276d207769746820612070617469656e74207269676874206e6f772c20627574206c6574206d65200a6b6e6f77206966207468657265277320616e797468696e6720492063616e20646f2e"
+      },
+      "source_en_record": {
+        "key": "AREA05.BIN:record@0x00001160",
+        "file": "AREA05.BIN",
+        "source_file": "AREA05.BIN",
+        "record_offset": 4448,
+        "offset": 5280,
+        "pointer_offsets": [
+          4452
+        ],
+        "jp": "I'm with a patient right now, but let me \nknow if there's anything I can do.",
+        "jp_raw_hex": "49276d207769746820612070617469656e74207269676874206e6f772c20627574206c6574206d65200a6b6e6f77206966207468657265277320616e797468696e6720492063616e20646f2e",
+        "record_flags": 16777311
+      },
+      "review": "Full_JP_then_US_EN_and_table_context_completed"
+    }
+  ],
+  "external_entries": [],
+  "source_sha256": {
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA02.BIN": "7caf8fc61a502234d129f5bd043b5f9c71f16c1e1d96180225e2ae689ba67bb4",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA03.BIN": "684668fc2c725e8463ea7b424444cf89c21609974b077468a41792777b5d38f1",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA05.BIN": "575e904cce82fb6957aaf9291b8c9c1eb2b58e2403a4007afc3815dab83e8efe",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA06.BIN": "958f484b2470b38fb69691fda278712d794c052ae25710c7f678793c61603f96",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA02.BIN": "99d94d69857cb749c0477c4805155695eea800644a5933bf4cb32fc5300780d0",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA03.BIN": "c2bfd2677f302b5727a8c3bb86e01474c28f3a84e1cdcb9e6d9af02718c91ba6",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA05.BIN": "dc4176654e8b5eaa3c21eb9e7661f3868df650f8abc6a8e4c3cce3496fc307b7",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA06.BIN": "591725376fe5024dfef2b20c7f35f745e72d31b5962e9774d92321283dea090b",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "translation/glossary/chapter1_terms.json": "293cb21e582aa0c32de6c8fcecf1f65fb29c7a85df09a8a2c1097f5cf47bf91b",
+    "translation/glossary/names.csv": "555f487704e6fef68ad7b5c246b20be4c5fbd544310b363f0de529d730e9dcba",
+    "translation/glossary/places.csv": "660c5c05083853bbcfab53d3aa59c7def7a630828a97771dcd57bd6385ac3568",
+    "translation/segments/A01/author_source_check.json": "1c8d7cb9d5d89dc9007c5c1d7e8adacd01d706c0e35aba1fbb51016075eb1f6f",
+    "translation/segments/A01/choice-dependency-evidence.json": "28b663e8a755aa7b1659ca490530eda601914e25f692f03e15ee2f4a95977bd5",
+    "translation/segments/A01/choice-extension-evidence.json": "23bf31abe504e5bf60e0202f8a92c9c79988a0cb8a851a8057633c20598d472c",
+    "translation/segments/A01/context.md": "a123b3779f17ffce2c9291a8a202ed3598884aab8ac1f36b128da4afe3dfec17",
+    "translation/segments/A01/item-scope-evidence.json": "0365953fbeb7dc774a84928fda3cf0edaf6ad5deff3159745aa8c61a8d1aacf9",
+    "translation/segments/A01/item-targets.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "translation/segments/A01/items.json": "1ab66179b89b3e7e4d2ef5fcb1c155981bfffa273685341b397693816474f74b",
+    "translation/segments/A01/manifest.json": "a7f283d86a57cf5fe58f1d00d99d1f84a345526372e93125ae6044448b2bf57b",
+    "translation/segments/A01/mes-targets.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "translation/segments/A01/prepare_draft.py": "24f9276eac85d85769688369e7945b2c8554843c7bedfed4f12ba75d3feaf81f",
+    "translation/segments/A01/scene-card.md": "a123b3779f17ffce2c9291a8a202ed3598884aab8ac1f36b128da4afe3dfec17",
+    "translation/segments/A01/scene.json": "7216c81530287ba9256e97198851ffdcf87bf2c5e088e2e6ccd1a829a1c87244",
+    "translation/segments/A01/source-hashes.json": "85ffe375f56b6d6a9767249a9e3b4ce03c6c872e0fb0e10171a9677069843da6",
+    "translation/segments/A01/timing_status.json": "d2405a6d5b103f642528ece1a6da63a75a1a78197a9b1d305b4f8e258a3dfc1f",
+    "translation/segments/A01/unmarked-targets.tsv": "895ff0b656b72cb3b4870a0c009e671469c2ac90136ab1b25ff4a17209594cef",
+    "translation/segments/A01/unmarked.json": "b9e43fe18f5339b9f5d53b053fda56d796c8f63a7268fa82f03d73c7b5118d9c",
+    "translation/segments/A01/us-pair-evidence.json": "ab50be0cb5b07de677807745de51f69640d37d34367303c3ac78ef0cd2bdc9f2"
+  },
+  "source_check": {
+    "segment": "A01",
+    "mes": 0,
+    "unmarked": 27,
+    "resolved_choice_calls": 0,
+    "unresolved_choice_calls": [
+      {
+        "file": "AREA02.BIN",
+        "call_offset": 3472,
+        "target_va": 1912576,
+        "block_start": 3448,
+        "code_hex": "7a00063c7a00073c2d2000022d2840004017c6246017e724c04b070c2d400000",
+        "argument_values": [
+          8001344,
+          8001376,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA02.BIN",
+        "call_offset": 4040,
+        "target_va": 1912576,
+        "block_start": 4016,
+        "code_hex": "7a00063c7a00073c2d2000022d2840008018c624a018e724c04b070c2d400000",
+        "argument_values": [
+          8001664,
+          8001696,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA03.BIN",
+        "call_offset": 1720,
+        "target_va": 1912576,
+        "block_start": 1688,
+        "code_hex": "7800063c7800073c7800083c2d2000022d2840005080c6247080e72490800825c04b070c2d480000",
+        "argument_values": [
+          7831632,
+          7831664,
+          7831696,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA03.BIN",
+        "call_offset": 3448,
+        "target_va": 1912576,
+        "block_start": 3416,
+        "code_hex": "7700063c7700073c7700083c2d2000022d28400080afc624a0afe724c0af0825c04b070c2d480000",
+        "argument_values": [
+          7778176,
+          7778208,
+          7778240,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA03.BIN",
+        "call_offset": 4280,
+        "target_va": 1912576,
+        "block_start": 4248,
+        "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+        "argument_values": [
+          7762128,
+          7762160,
+          7762192,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA03.BIN",
+        "call_offset": 4872,
+        "target_va": 1912576,
+        "block_start": 4840,
+        "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+        "argument_values": [
+          7762128,
+          7762160,
+          7762192,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA03.BIN",
+        "call_offset": 5336,
+        "target_va": 1912576,
+        "block_start": 5304,
+        "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+        "argument_values": [
+          7762128,
+          7762160,
+          7762192,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA03.BIN",
+        "call_offset": 5976,
+        "target_va": 1912576,
+        "block_start": 5944,
+        "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+        "argument_values": [
+          7762128,
+          7762160,
+          7762192,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA03.BIN",
+        "call_offset": 6440,
+        "target_va": 1912576,
+        "block_start": 6408,
+        "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+        "argument_values": [
+          7762128,
+          7762160,
+          7762192,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA03.BIN",
+        "call_offset": 7064,
+        "target_va": 1912576,
+        "block_start": 7032,
+        "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+        "argument_values": [
+          7762128,
+          7762160,
+          7762192,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA03.BIN",
+        "call_offset": 7688,
+        "target_va": 1912576,
+        "block_start": 7656,
+        "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+        "argument_values": [
+          7762128,
+          7762160,
+          7762192,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "AREA03.BIN",
+        "call_offset": 8152,
+        "target_va": 1912576,
+        "block_start": 8120,
+        "code_hex": "7600063c7600073c7600083c2d2000022d284000d070c624f070e72410710825c04b070c2d480000",
+        "argument_values": [
+          7762128,
+          7762160,
+          7762192,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      }
+    ],
+    "items": 0,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 0,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "JP_US_full_structural_tables": [
+    {
+      "file": "AREA02.BIN",
+      "edition": "jp",
+      "structural_count": 17,
+      "full_table_covered": true,
+      "sha256": "7caf8fc61a502234d129f5bd043b5f9c71f16c1e1d96180225e2ae689ba67bb4"
+    },
+    {
+      "file": "AREA02.BIN",
+      "edition": "undub",
+      "structural_count": 17,
+      "full_table_covered": true,
+      "sha256": "99d94d69857cb749c0477c4805155695eea800644a5933bf4cb32fc5300780d0"
+    },
+    {
+      "file": "AREA03.BIN",
+      "edition": "jp",
+      "structural_count": 1,
+      "full_table_covered": true,
+      "sha256": "684668fc2c725e8463ea7b424444cf89c21609974b077468a41792777b5d38f1"
+    },
+    {
+      "file": "AREA03.BIN",
+      "edition": "undub",
+      "structural_count": 1,
+      "full_table_covered": true,
+      "sha256": "c2bfd2677f302b5727a8c3bb86e01474c28f3a84e1cdcb9e6d9af02718c91ba6"
+    },
+    {
+      "file": "AREA05.BIN",
+      "edition": "jp",
+      "structural_count": 9,
+      "full_table_covered": true,
+      "sha256": "575e904cce82fb6957aaf9291b8c9c1eb2b58e2403a4007afc3815dab83e8efe"
+    },
+    {
+      "file": "AREA05.BIN",
+      "edition": "undub",
+      "structural_count": 9,
+      "full_table_covered": true,
+      "sha256": "dc4176654e8b5eaa3c21eb9e7661f3868df650f8abc6a8e4c3cce3496fc307b7"
+    },
+    {
+      "file": "AREA06.BIN",
+      "edition": "jp",
+      "structural_count": 0,
+      "full_table_covered": true,
+      "sha256": "958f484b2470b38fb69691fda278712d794c052ae25710c7f678793c61603f96"
+    },
+    {
+      "file": "AREA06.BIN",
+      "edition": "undub",
+      "structural_count": 0,
+      "full_table_covered": true,
+      "sha256": "591725376fe5024dfef2b20c7f35f745e72d31b5962e9774d92321283dea090b"
+    }
+  ],
+  "US_pair_method": "All JP and US text read independently by content and table neighborhoods; exact original records/pointers/bytes checked. Equal offsets not sole evidence; A02 station source records differ from JP offsets.",
+  "procedure": "Full JP-first then every US/EN, all title duplicates retained by full ID, connected English reread. Separate files/windows/voices not conflated.",
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "continuation": "No target edits requested; coordinator connected English reread and acceptance ledger with explicit exceptions.",
+  "external_choice_dependencies": "choice_dependency_check.json:12calls16candidate keys, read JP/EN and raw binding verified, loaded overlay unknown."
+}

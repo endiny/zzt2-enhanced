@@ -1,0 +1,147 @@
+{
+  "segment": "S14",
+  "reviewer": "/root/reviewer",
+  "status": "full_review_and_changed_targets_recheck_completed",
+  "findings": [
+    {
+      "id": "S14-R01",
+      "category": "meaning",
+      "severity": "moderate",
+      "keys": [
+        "M3_05_00.BIN:MES_03_05_00_112_EVE"
+      ],
+      "jp": [
+        "う～ん　どうも、いないみたいなのよねえ…\nでも、どうしても入らないといけないのよ"
+      ],
+      "current_en": [
+        "Hmm... There doesn't seem to be anyone...\nBut I absolutely have to get in."
+      ],
+      "source_en": [
+        "Well, actually I don't...\nBut, I really have to get inside."
+      ],
+      "proposed_en": [
+        "Hmm... I don't think so...\nBut I absolutely have to get in."
+      ],
+      "reason_ru": "Ответ на 中に、知り合いはいないんですか？ касается знакомых внутри, не отсутствия любых людей в здании. There does not seem to be anyone может создать факт пустого здания. Короткий ответ I do not think so сохраняет привязку к предыдущему вопросу/неуверенность, не добавляет раннего разоблачения обмана.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Hmm... I don't think so...\nBut I absolutely have to get in."
+      ]
+    },
+    {
+      "id": "S14-R02",
+      "category": "editorial_dynamic_names",
+      "severity": "moderate",
+      "keys": [
+        "M3_05_00.BIN:MES_03_05_00_193_EVE",
+        "M3_05_00.BIN:record@0x0003B410"
+      ],
+      "jp": [
+        "俺は[PIL,3][PIF,3]",
+        "俺は[PIL,3][PIF,3]"
+      ],
+      "current_en": [
+        "I'm [PIL,3][PIF,3].",
+        "I'm [PIL,3][PIF,3]."
+      ],
+      "source_en": [
+        "I'm [PIF,3] [PIL,3].",
+        null
+      ],
+      "proposed_en": [
+        "I'm [PIL,3] [PIF,3].",
+        "I'm [PIL,3] [PIF,3]."
+      ],
+      "reason_ru": "JP не требует пробела между фамилией и именем, английские латинские поля требуют разделителя, иначе получится TsugeAkira. Добавление буквального пробела сохраняет обе динамические команды и порядок PIL→PIF; это не константная подмена имени. S13 уже использует такой разделитель между теми же полями. Фактический runtime всё ещё требует проверки.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "I'm [PIL,3] [PIF,3].",
+        "I'm [PIL,3] [PIF,3]."
+      ]
+    },
+    {
+      "id": "S14-R03",
+      "category": "meaning_modality_editorial",
+      "severity": "minor",
+      "keys": [
+        "M3_05_00.BIN:MES_03_05_00_180_EVE"
+      ],
+      "jp": [
+        "街がこんなになった今なら…\nううん　今こそ…"
+      ],
+      "current_en": [
+        "Now that the city's like this...\nNo, precisely because it's like this..."
+      ],
+      "source_en": [
+        "Now, that the city is in chaos...\nThis is the perfect opportunity."
+      ],
+      "proposed_en": [
+        "Now that the city's like this...\nNo... now, of all times..."
+      ],
+      "reason_ru": "ううん 今こそ — самоисправление с выделением времени/момента. Precisely because it is like this формулирует причинное объяснение вместо точного now. Предлагаемый фрагмент читать вместе с181 This is my chance to get that evidence; прежние мотивы cover story/fame не добавляются.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Now that the city's like this...\nNo... now, of all times..."
+      ]
+    },
+    {
+      "id": "S14-R04",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "M3_05_00.BIN:record@0x0003A6D0"
+      ],
+      "jp": [
+        "巻き込まれた男まで冒涜する\n記事にはするなというだけだ"
+      ],
+      "current_en": [
+        "I'm just saying, don't write an article\nthat also desecrates the man who got caught up in this."
+      ],
+      "source_en": [
+        null
+      ],
+      "proposed_en": [
+        "I'm just saying, don't write an article\nthat dishonors even the man who got caught up in this."
+      ],
+      "reason_ru": "Desecrate обычно применяется к святыням/могилам/телам и здесь создаёт тяжёлую буквальность. Dishonor сохраняет резкость 冒涜, even возвращает まで; не смягчать до упоминания/простого неудобства и не добавлять доказанный факт смерти через memory.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "I'm just saying, don't write an article\nthat dishonors even the man who got caught up in this."
+      ]
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "S14-C01",
+      "keys": [
+        "M3_05_00.BIN:MES_03_05_00_119_EVE"
+      ],
+      "jp": "それがないと上司にどやされるのよ\nね、お願い！",
+      "status": "context_pending",
+      "reason_ru": "Субъекты/притяжательность босса опущены. Ближайший118брат делает his boss/chew him out правдоподобным, но не доказывает. Позднее журналистская роль допускает и её босса. US his вспомогателен, не независимоеJPдоказательство. Не утверждать выбранный his как окончательно подтверждённый факт; возможная нейтральная редактура потребует решения координатора."
+    },
+    {
+      "id": "S14-C02",
+      "keys": [
+        "M3_05_00.BIN:record@0x00034290"
+      ],
+      "jp": "選択したまま避難したのかな…",
+      "status": "source_context_blocker",
+      "reason_ru": "Выбранное selected буквально соответствует 選択, но смысл объекта не установлен. Вероятная опечатка 洗濯 homophone требует object/script proof; не исправлять JP и не объявлять нелепый EN финальным без решения. Соседние34270→342B0 и мужской34850→34890 относятся к разным осмотрам, byte adjacency не подтверждает объект."
+    },
+    {
+      "id": "S14-C03",
+      "keys": [
+        "M3_05_00.BIN:record@0x0003A610"
+      ],
+      "jp": "兄さんに会うまでそこで待ってなさいよ",
+      "status": "context_pending",
+      "reason_ru": "Кто говорит/кому и чей брат в этой reused-resource строке не доказано. Не склеивать с Honda deception или Yuko только по M3файлу. My brother допустимо как рабочее чтение, не независимый script proof."
+    },
+    {
+      "id": "S14-C04",
+      "status": "source_runtime_pending",
+      "reason_ru": "47 повторов прочитаны независимо, но это не доказывает Yuko/driver execution. 26моделей не доказывают grant/use/read; документ66данные внешнегоS08 не доказывает S14dispatch. Timingunknown, буферы/окна/динамические имена — pending."
+    }
+  ]
+}

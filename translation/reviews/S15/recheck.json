@@ -1,0 +1,119 @@
+{
+  "segment": "S15",
+  "reviewer": "/root/reviewer",
+  "status": "all7edited_targets_independently_verified",
+  "checks": [
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_000_EVE",
+      "jp": "着いたわね…　新富製薬…\n相変わらず立派な建物ねえ",
+      "target_en": "Here we are... Shintomi Pharmaceuticals...\nThe building's as impressive as ever.",
+      "status": "resolved_verified",
+      "reason_ru": "An impressive building as ever — тяжёлая английская конструкция, нормальная степень сравнения as impressive as ever сохраняет 相変わらず立派. Here, a map звучит переводным обрывком; корректное US Here is a map полностью соответствует はい 地図 и сохраняется. Новое знание/впечатление впервые не добавляются."
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_008_EVE",
+      "jp": "この建物に行ってくれる？\nはい　地図",
+      "target_en": "Can you take me to this building?\nHere's a map.",
+      "status": "resolved_verified",
+      "reason_ru": "An impressive building as ever — тяжёлая английская конструкция, нормальная степень сравнения as impressive as ever сохраняет 相変わらず立派. Here, a map звучит переводным обрывком; корректное US Here is a map полностью соответствует はい 地図 и сохраняется. Новое знание/впечатление впервые не добавляются."
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_032_EVE",
+      "jp": "やれやれ　分かったよ\n根岸って男を連れてくればいいんだな？",
+      "target_en": "Good grief, all right.\nI just need to bring that guy Negishi here, right?",
+      "status": "resolved_verified",
+      "reason_ru": "Bring this Negishi без guy/man звучит неестественно для современного разговорного водителя. 根岸って男 буквально называет парня/мужчину по имени, guy сохраняет разговорность и отсутствие личного знакомства. Условия double fare/year gas/date и заносчивое might не сглаживаются; не заменять требования на просьбу или благотворительность."
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_040_EVE",
+      "jp": "運賃を２倍払うなら\n根岸って男を連れてきてやってもいいぜ？",
+      "target_en": "If you pay double the fare,\nI might bring that Negishi guy here for you.",
+      "status": "resolved_verified",
+      "reason_ru": "Bring this Negishi без guy/man звучит неестественно для современного разговорного водителя. 根岸って男 буквально называет парня/мужчину по имени, guy сохраняет разговорность и отсутствие личного знакомства. Условия double fare/year gas/date и заносчивое might не сглаживаются; не заменять требования на просьбу или благотворительность."
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_041_EVE",
+      "jp": "ガソリン１年分くれるなら\n根岸って男を連れてきてやってもいいぜ？",
+      "target_en": "If you give me a year's worth of gas,\nI might bring that Negishi guy here for you.",
+      "status": "resolved_verified",
+      "reason_ru": "Bring this Negishi без guy/man звучит неестественно для современного разговорного водителя. 根岸って男 буквально называет парня/мужчину по имени, guy сохраняет разговорность и отсутствие личного знакомства. Условия double fare/year gas/date и заносчивое might не сглаживаются; не заменять требования на просьбу или благотворительность."
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_070_EVE",
+      "jp": "デートしてくれるなら\n根岸って男を連れてきてやってもいいぜ？",
+      "target_en": "If you go on a date with me,\nI might bring that Negishi guy here for you.",
+      "status": "resolved_verified",
+      "reason_ru": "Bring this Negishi без guy/man звучит неестественно для современного разговорного водителя. 根岸って男 буквально называет парня/мужчину по имени, guy сохраняет разговорность и отсутствие личного знакомства. Условия double fare/year gas/date и заносчивое might не сглаживаются; не заменять требования на просьбу или благотворительность."
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_001_EVE",
+      "jp": "た　助かったわ…\nなんで　もっと早く来てくれないのよ！",
+      "target_en": "Y-you saved me...\nWhy didn't you come sooner?!",
+      "status": "resolved_verified",
+      "reason_ru": "I am saved — буквальная, неестественная в этом живом разговоре формула. You saved me — нормальный английский отклик на завершённое спасение 助かった; you может относиться к присутствующим спасателям без назначения одного виновника спасения. Запинка/резкий упрёк за опоздание сохранены, благодарность002 остаётся отдельной."
+    }
+  ],
+  "all142JP_unchanged": true,
+  "only7journaled_targets_changed": true,
+  "connected_recheck": [
+    "Opening000/008/009 building known/map/building label",
+    "029–036/040/041/070/071 all demands, Negishi, conditions and sharp reply",
+    "M3_06_01 001–003 rescue relief/stammer, complaint, separate thanks/departure"
+  ],
+  "source_check": {
+    "segment": "S15",
+    "mes": 52,
+    "unmarked": 68,
+    "resolved_choice_calls": 11,
+    "unresolved_choice_calls": [],
+    "items": 4,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 7,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "final_source_sha256": {
+    "translation/segments/S15/author_source_check.json": "a5ce8af1a7a294eb17955fbb0d63aaa18ea10d84f7770741d47b678d18d8a4f1",
+    "translation/segments/S15/choice-extension-evidence.json": "e1059b0be5890d733e8fa125d9cf9fcd0d5e3ddb9d22ac69d662af1e04eed64e",
+    "translation/segments/S15/context.md": "30c0acfe364b2f8790044621ce5f0459efbc8a93f3273c1bb25442e44d2f8130",
+    "translation/segments/S15/coordinator_edits.json": "d8017f0144b23aa6085476b11afff77a01519277a64ed42f2d51ec9eeb6f5c30",
+    "translation/segments/S15/item-scope-evidence.json": "0b30f816e366781085cb63bf6a86a04994af0292f3bb0b1e426685b02f6d29d0",
+    "translation/segments/S15/item-targets.tsv": "422df79f9b30e51aa4d47b6db71062552914474bceba60594122a4f92f19ab63",
+    "translation/segments/S15/items.json": "b735b97dba1cd15b0be7103b649c15135f2939dc8bd7d7c225c2823a82fecfbd",
+    "translation/segments/S15/manifest.json": "e4b0dd4b8cc9ebf5742857dc8f340a2a186cfd8dcdae5694a6389a4b1dc6c14b",
+    "translation/segments/S15/mes-targets.tsv": "46a044cc883d32f4cdc87e46fd1cfae880351edad6ed0d67ee90cfa1d2c48c14",
+    "translation/segments/S15/prepare_draft.py": "2809087fff920348ec7042973bcb31b2c30b19c6b525431b22fc7d3fcbddf896",
+    "translation/segments/S15/scene-card.md": "30c0acfe364b2f8790044621ce5f0459efbc8a93f3273c1bb25442e44d2f8130",
+    "translation/segments/S15/scene.json": "ce5c3e6014836d72aa7248cba30c061cfdb69a17ee3302fc184a8717996e501d",
+    "translation/segments/S15/source-hashes.json": "7a0bc3541805003a10b34f717ca9977052ab5cf9ea6435eba6a684df2daf01c9",
+    "translation/segments/S15/timing_status.json": "1e63b041cbd20e9f2d4315fcbacc675ed0540176507b86601937f4cbcb0fafcb",
+    "translation/segments/S15/unmarked-targets.tsv": "2d850806088c374f4f85a076f9442b8fd6370a74ad422868a73caa504c71d7c1",
+    "translation/segments/S15/unmarked.json": "c2f069d48758e722d36d29b301b356bfcf5ad8f41636cc2c1cb63027218e20a5",
+    "translation/segments/S13/items.json": "ff1a016a7aa71385142abafd8fad1585329c012b6cc3e5af30cf1370da08217c",
+    "translation/segments/S07/items.json": "44d3b9ce4c8265afee316acf68702feaf5af2614f59000599b9a7a856ca61cf6",
+    "translation/segments/S04/items.json": "2f5576a41d63ec0ce86a6ce4c175934ad2938e7c9121a6a52845bc30b61eb3eb",
+    "translation/segments/S02/items.json": "a753a522ab8ae2ed798ad2eb4271a312c16be42ad8d7384a7f2afc7fa9017a18",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_06_00.BIN": "7b9f3212413c7e993ec8fa7ad3d0a150a4d95df6309f3c56e816703ef14da535",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_06_01.BIN": "bbd7c89140a38851a2a8dfc214faa7beb4c5f9a206015194414d0e0fda309e63",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_06_00.BIN": "30bd6ed4f52cd09b41bbb535b4ed58efb05c42eccbafecf326156a6d5126a67e",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_06_01.BIN": "2fa12cca19e84f9ee85721f6918abbe1c78eba532d8f6dd684bafeb05f64f7fe"
+  },
+  "canonical_JP_target_sha256": "627ab84a4fad04610807538526d42316a553e93a143d5db040bb03bd7e7e205c",
+  "context_questions_retained": true,
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

@@ -1,0 +1,119 @@
+{
+  "segment": "G01",
+  "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "read_overlay_sha256": "ce5f0bbd8b5abb88158b8e30c2bd58ebbf0c87738d99d00153dc67576688b093",
+  "links": [
+    {
+      "item_key": "ITEM_0096",
+      "document_key": "ITEM_0096:read",
+      "catalog_record_offset": 2965956,
+      "definition_offset": 2965964,
+      "association_pointer_offset": 2966024,
+      "association_offset": 3719432,
+      "association_action_id": 11911,
+      "document_record_va": 3981488,
+      "binding_status": "static_item_definition_to_document_record_confirmed",
+      "runtime_available": false,
+      "full_read_dispatch_executed": false
+    },
+    {
+      "item_key": "ITEM_0093",
+      "document_key": "ITEM_0093:read",
+      "catalog_record_offset": 2965804,
+      "definition_offset": 2965812,
+      "association_pointer_offset": 2965872,
+      "association_offset": 3719416,
+      "association_action_id": 11909,
+      "document_record_va": 3981520,
+      "binding_status": "static_item_definition_to_document_record_confirmed",
+      "runtime_available": false,
+      "full_read_dispatch_executed": false
+    },
+    {
+      "item_key": "ITEM_0110",
+      "document_key": "ITEM_0110:read",
+      "catalog_record_offset": 2966108,
+      "definition_offset": 2966116,
+      "association_pointer_offset": 2966176,
+      "association_offset": 3719448,
+      "association_action_id": 11913,
+      "document_record_va": 3981552,
+      "binding_status": "static_item_definition_to_document_record_confirmed",
+      "runtime_available": false,
+      "full_read_dispatch_executed": false
+    },
+    {
+      "item_key": "ITEM_0129",
+      "document_key": "ITEM_0129:read",
+      "catalog_record_offset": 2966336,
+      "definition_offset": 2966344,
+      "association_pointer_offset": 2966404,
+      "association_offset": 3719472,
+      "association_action_id": 11916,
+      "document_record_va": 3981616,
+      "binding_status": "static_item_definition_to_document_record_confirmed",
+      "runtime_available": false,
+      "full_read_dispatch_executed": false
+    },
+    {
+      "item_key": "ITEM_0079",
+      "document_key": "ITEM_0079:read",
+      "catalog_record_offset": 2965348,
+      "definition_offset": 2965356,
+      "association_pointer_offset": 2965416,
+      "association_offset": 3719368,
+      "association_action_id": 11903,
+      "document_record_va": 3981712,
+      "binding_status": "static_item_definition_to_document_record_confirmed",
+      "runtime_available": false,
+      "full_read_dispatch_executed": false
+    },
+    {
+      "item_key": "ITEM_0133",
+      "document_key": "ITEM_0133:read",
+      "catalog_record_offset": 2966412,
+      "definition_offset": 2966420,
+      "association_pointer_offset": 2966480,
+      "association_offset": 3719480,
+      "association_action_id": 11917,
+      "document_record_va": 3981904,
+      "binding_status": "static_item_definition_to_document_record_confirmed",
+      "runtime_available": false,
+      "full_read_dispatch_executed": false
+    },
+    {
+      "item_key": "ITEM_0233",
+      "document_key": "ITEM_0233:read",
+      "catalog_record_offset": 2967628,
+      "definition_offset": 2967636,
+      "association_pointer_offset": 2967696,
+      "association_offset": 3719608,
+      "association_action_id": 11933,
+      "document_record_va": 3981936,
+      "binding_status": "static_item_definition_to_document_record_confirmed",
+      "runtime_available": false,
+      "full_read_dispatch_executed": false
+    },
+    {
+      "item_key": "ITEM_0172",
+      "document_key": "ITEM_0172:read",
+      "catalog_record_offset": 2966792,
+      "definition_offset": 2966800,
+      "association_pointer_offset": 2966860,
+      "association_offset": 3719520,
+      "association_action_id": 11922,
+      "document_record_va": 3981968,
+      "binding_status": "static_item_definition_to_document_record_confirmed",
+      "runtime_available": false,
+      "full_read_dispatch_executed": false
+    }
+  ],
+  "non_inventory_documents": [],
+  "original_instruction_words_checked": 12,
+  "limitations": [
+    "Item acquisition/use IDs and executed branches not confirmed.",
+    "Selected runtime node+0xc population was not traced; this is not full dispatch execution.",
+    "Window dimensions, document wrapping and gameplay not checked."
+  ],
+  "iso_written": false
+}

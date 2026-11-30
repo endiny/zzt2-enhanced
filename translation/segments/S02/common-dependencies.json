@@ -1,0 +1,71 @@
+{
+  "segment": "S02",
+  "owner_segment": "G03",
+  "entries": [
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344570",
+      "record_offset": 3425648,
+      "offset": 3686640,
+      "pointer_offsets": [
+        3425652
+      ],
+      "jp": "追加する",
+      "jp_raw_hex": "92c789c182b782e9",
+      "record_flags": 16973823,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Add.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped",
+      "meaning_status": "draft",
+      "reason": "Общий выбор cooking, вызывается из S02; JP прямой перевод.",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344590",
+      "record_offset": 3425680,
+      "offset": 3686656,
+      "pointer_offsets": [
+        3425684
+      ],
+      "jp": "やめておく",
+      "jp_raw_hex": "82e282df82c482a882ad",
+      "record_flags": 16973823,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Cancel.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped",
+      "meaning_status": "draft",
+      "reason": "Общий выбор cooking, вызывается из S02; JP прямой перевод.",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344610",
+      "record_offset": 3425808,
+      "offset": 3686776,
+      "pointer_offsets": [
+        3425812
+      ],
+      "jp": "料理する",
+      "jp_raw_hex": "97bf979d82b782e9",
+      "record_flags": 16973823,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Cook.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped",
+      "meaning_status": "draft",
+      "reason": "Общий выбор cooking, вызывается из S02; JP прямой перевод.",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    }
+  ],
+  "proof": "Direct S02 calls argument VAs 0x4434F0/0x443510 and0x443590/0x443510 minus ELF base0xFEF80. See choice-evidence.json; catalog_choice_menus supports overlay records only.",
+  "needs_coordinator_integration": true
+}

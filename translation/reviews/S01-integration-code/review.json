@@ -1,0 +1,72 @@
+{
+  "status": "review_complete_changes_require_fix_then_recheck",
+  "reviewer": "independent C",
+  "scope": [
+    "compile_current optional recipe_path",
+    "profile-mode wrapping and guards",
+    "frozen whitespace preserve path",
+    "CLI recipe forwarding and preflight dispatch",
+    "19 catalog/resolver tests",
+    "downstream bank/window validation scope"
+  ],
+  "findings": "findings.json",
+  "open_findings": 1,
+  "checks": [
+    {
+      "name": "catalog/resolver suite",
+      "command": "python -B -X utf8 -m unittest discover -s tests -p test_en_catalog.py",
+      "result": "19 passed"
+    },
+    {
+      "name": "baseline preserve",
+      "method": "read-only compile_current() API, exact Python dict equality with build/build_spec.json",
+      "active_entries": 2073,
+      "result": "exact_equal",
+      "changed_active_units": 0,
+      "explicitly_profiled_units": 0
+    },
+    {
+      "name": "candidate dispatch",
+      "method": "mock subprocess.run in build.main with --recipe candidate --preflight",
+      "result": "compile receives candidate path; second command receives --preflight; both check=True; no actual subprocess/build writes"
+    },
+    {
+      "name": "guard bypass repro",
+      "method": "isolated temp CatalogTests fixture with fresh new unit; unknown rows/columns; own initial fingerprint; omitted mode",
+      "result": "unsafe compile succeeds, finding R01"
+    }
+  ],
+  "positive_checks": [
+    "Profile mode ignores initial fingerprint and always enters wrapper path. Missing rows/columns fail. Unknown mode fails. Both entries and executable_entries use same logic.",
+    "Active fuzzy, changed JP/commands, non-ASCII bank targets, stale profile metadata and source SHA/locator ambiguity have existing guards.",
+    "Default active recipe still selects2073, not9596. Prior PO rebuild is not new integration.",
+    "Default frozen normalized text equality restores exact initial whitespace, including preserved LF/leading/trailing spacing; full2073spec equality observed.",
+    "build --preflight forwards to prepare-only path and does not deliberately write ISO; compile stage uses fixed build/en_catalog/current_spec.json intermediate."
+  ],
+  "limitations": [
+    "No candidate S01 text/window/profile integration reviewed in this code scope; other agents research native windows/dependencies.",
+    "wrap_bank uses authoring columns/rows and estimated dynamic reserves, not proof of native buffer/window/timing.",
+    "IMENU special wrapper uses its existing384pixel budget; columns metadata is not a new native window discovery.",
+    "No ISO/preflight resource build executed during this review. CLI compilation/preflight may generate intermediates in build; API compile chosen to keep this review read-only.",
+    "Old frozen unknown bounds remain intentionally preserved only as baseline behavior; R01 requests preventing extension of that exemption to new entries."
+  ],
+  "reviewed_sha256": {
+    "scripts/en_catalog.py": "f9402afd2a72cf62e042b95a5c1fc28c1bcb9589a27eb8de9ab1309d96c3b147",
+    "scripts/build.py": "1538dc1d56d9cb333866414f2a4108b449705ec1540f0c82670674f39f96906c",
+    "tests/test_en_catalog.py": "03ec0679e4a1aab31aca5d554486029633f32a9984eb663a7bb3458dd57d9a00",
+    "scripts/compile_chapter1_bank.py": "b965e31db3591c0c145e9da512fcf5b05e440543cc512a3699dac20d4c174f55",
+    "scripts/imenu_text_layout.py": "80db5a43ff8bb098c9213c2c856ba485d3b0e953cebf9f6a16789b39d76d3fb0",
+    "scripts/global_text_bank.py": "183a35bdc55974489e0d2be6659a14128f17cce1ad97324780b0f0d17a82b533",
+    "scripts/build_chapter1.py": "16b30ee79198e798422cee31c53165f7ff913de9f5d1d90a75173aaf57f9368c",
+    "translation/recipes/en_current.json": "92ea1904294e04f8e6a3a4e94b108eff4bb74de0e499a7a0ec9b587e3191b348",
+    "translation/layout/en_profiles.json": "088e8d11604d20960f6b746bfc8d34c06001d04c93aa5c8f8dd32465dde9664d",
+    "translation/bindings/en_catalog.json": "b46748c8ee638025dfd595a407aa4256df045dcf858a48a974018448aaae1e87",
+    "docs/en-catalog-migration.md": "00d970bfe3b7d4955cf86036b08f3578974a5899189f1b556b35aaf87e13840a"
+  },
+  "code_changed": false,
+  "PO_changed": false,
+  "profiles_changed": false,
+  "ISO_written": false,
+  "runtime_verified": false,
+  "next": "Root fixes R01 / adds negative tests, then independent guard and2073baseline recheck. Candidate safe-subset review remains separate."
+}

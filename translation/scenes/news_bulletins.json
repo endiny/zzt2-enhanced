@@ -1,0 +1,107 @@
+{
+  "scene_id": "news_bulletins",
+  "source_file": "SLPS_256.06",
+  "source_path": "extracted/jp/disc/SLPS_256.06",
+  "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "status": "priority_two_ready_for_build_other_two_draft",
+  "context": "Новости, найденные в ELF: один общий заголовок и три отдельных сообщения. Заголовок и первое сообщение приоритетны по указанию пользователя. Связь с титульным экраном описана в docs/title-news.md; новая проверка показа в игре не выполнялась.",
+  "name_policy": {
+    "original_ja": "羽代川",
+    "romanization_status": "proposed_from_internal_asset_root",
+    "target_en_temporary_form": "Haneshiro River",
+    "notes": "Не заменять на локализованное Hudson. Haneshiro подтверждено как корень имени японских игровых моделей, но связь объекта с рекой ещё требует проверки. Не считать его утверждённым чтением только по сходству иероглифов. Root selected Haneshiro River as a proposed project spelling, with the remaining asset-to-river linkage uncertainty recorded; it is not asserted as official.",
+    "romanization_candidate": "Haneshiro River",
+    "candidate_evidence_status": "internal_asset_root_confirmed; link_to_JP_river_unconfirmed"
+  },
+  "reading_investigation": {
+    "primary_evidence": [
+      "SLPS_256.06: 18 вхождений 羽代, включая 羽代川 в новостях, названиях туннеля, описании компаса и сводках. В просмотренных строках фонетическая подпись отсутствует.",
+      "analysis/text/jp_text_candidates.csv: найдено название 羽代川 в ELF, ATLAS, нескольких сценарных оверлеях и MCMENU/RELATE; просмотренные совпадения дают иероглифы, а не чтение.",
+      "В байтах ELF отсутствуют CP932-последовательности はねしろ, ハネシロ, はじろ, ハジロ, はしろ, ハシロ. Проверка ограничена этими кандидатами и одним ELF; не означает отсутствия чтения во всей игре.",
+      "В JP M1_00_00.BIN непосредственно подтверждены ASCII-имена a1_0_haneshiro_01.IMD (начало 0xF720), a1_0_haneshiro_01_rain_msh.IMD (0xF8E0), a1_0_haneshiro_rittai_01.hfb (0xF940). Это первичный источник внутреннего корня haneshiro, а не заимствование из прежнего перевода.",
+      "Проверка ASCII-подстроки haneshiro (без учёта регистра) в JP ELF и всех extracted/jp/archives/ROOT/OVERLAY/DISC/*.BIN дала только эти три совпадения M1_00_00.BIN. В соседних именах моделей нет прямой японской подписи 羽代川. Принадлежность модели именно реке не проверена."
+    ],
+    "external_check": "Быстрый поиск веб-источника именно игрового чтения результата не дал. Внешние значения одноимённых фамилий не используются как доказательство произношения реки.",
+    "unresolved": "Haneshiro — сильный рабочий кандидат благодаря исходным именам моделей, но связь этих объектов именно с 羽代川 здесь не установлена. Нужна геометрия/карта этой модели либо японская озвучка/подпись с названием. После подтверждения соответствия допускается Haneshiro River со статусом proposed; пока в target_en сохранено точное JP."
+  },
+  "relationships": [
+    "Смысловые стадии: превышение предупредительного уровня и добровольная эвакуация; затем прорыв и сообщения о пропавших; затем экстренный приказ западной части города и работа спасателей. Это описание содержания трёх сообщений, а не доказанный таймлайн исполнения.",
+    "В JP-диапазоне [0x36E5E0, 0x36E800) находятся заголовок и три новости. После третьей, с 0x36E708, идут 乗りますか？ / 乗る / 乗らない, затем высадка и подсказки гидроцикла. Четвёртого тела новости в этом диапазоне не найдено.",
+    "Заголовок не объединён с первым текстом в одну физическую строку: это отдельные нуль-терминированные записи."
+  ],
+  "verification": {
+    "file_checks": "Все четыре JP и четыре US строки прочитаны непосредственно из указанных неизменённых ELF как нуль-терминированные CP932-данные; JP дополнительно сохранены raw_hex и проверены обратным кодированием. Приоритетные JP совпали с заданными пользователем строками.",
+    "runtime_checks": "Не выполнялись. Порядок показа, ширина, тайминг, отрисовка и триггеры не утверждаются.",
+    "layout": "Перевод не сокращался под исходные слоты; LF в target_en — редакционная связь с исходным двухчастным текстом, не проверенная игровая раскладка."
+  },
+  "entries": [
+    {
+      "key": "SLPS_256.06@0x0036E5E0",
+      "kind": "news_header",
+      "offset": "0x36E5E0",
+      "jp": "＜ニュース速報＞",
+      "jp_raw_hex": "8183836a8385815b835891ac95f18184",
+      "source_en": "<News>",
+      "source_en_file": "extracted/undub/disc/SLUS_215.01",
+      "source_en_offset": "0x36FD38",
+      "source_en_match_basis": "Тематически и содержательно соответствующий блок того же назначения: заголовок + три соседних US сообщения в том же порядке, затем вопросы посадки/высадки. Это сопоставление отдельных строк по содержанию, не вывод из равенства смещений.",
+      "target_en": "<Breaking News>",
+      "reason": "速報 — срочное сообщение; сохранено оформление заголовка угловыми скобками. US <News> не передаёт срочность.",
+      "questions": [],
+      "status": "meaning_checked"
+    },
+    {
+      "key": "SLPS_256.06@0x0036E600",
+      "kind": "river_alert",
+      "offset": "0x36E600",
+      "jp": "市内の中心を流れる羽代川の水が警戒水位を超えました\n厳重な警戒と共に　自主避難が始まっています",
+      "jp_raw_hex": "8e7393e082cc9286905382f097ac82ea82e9894891e390ec82cc908582aa8c7889fa908588ca82f092b482a682dc82b582bd0a8cb58f6482c88c7889fa82c68ba482c981408ea98ee594f093ef82aa8e6e82dc82c182c482a282dc82b7",
+      "source_en": "The Hudson River's water level has exceeded cautionary levels.\nA preliminary warning for evacuation has been issued.",
+      "source_en_file": "extracted/undub/disc/SLUS_215.01",
+      "source_en_offset": "0x36FD40",
+      "source_en_match_basis": "Тематически и содержательно соответствующий блок того же назначения: заголовок + три соседних US сообщения в том же порядке, затем вопросы посадки/высадки. Это сопоставление отдельных строк по содержанию, не вывод из равенства смещений.",
+      "target_en": "The Haneshiro River through downtown\nis above warning level. Voluntary evacuations\nhave begun amid heightened vigilance.",
+      "reason": "Сохранены положение реки в центре города, превышение警戒水位, повышенная бдительность и уже начавшаяся добровольная эвакуация 自主避難. Здесь ещё не сообщается ни о прорыве берегов, ни о приказе эвакуироваться. US заменяет факт добровольной эвакуации предварительным предупреждением и опускает расположение реки. 羽代川 временно сохранено иероглифами до подтверждения чтения; Hudson и предполагаемое Haneshiro не использованы. Root: chosen working reading Haneshiro River based on Japanese internal HANESHIRO model names, not Hudson. Three visual lines are experimental; meaning preserved. Layout correction: source code copies only two news lines; final wording keeps the location, warning-level state and voluntary evacuations under heightened vigilance in 60/59 ASCII columns.",
+      "questions": [
+        "Установить японское чтение 羽代川 по первичному источнику; иероглифы в target_en — временная запись имени в исследовательском draft, не итоговая латинская форма."
+      ],
+      "status": "meaning_checked_reading_proposed",
+      "layout_note": "2026-11-27: unchanged wording, three explicit lines 36/45/37; same-size engine patch changes selection, pagination and window height together. Runtime verification pending."
+    },
+    {
+      "key": "SLPS_256.06@0x0036E660",
+      "kind": "river_breach",
+      "offset": "0x36E660",
+      "jp": "羽代川が決壊　市の西部では大規模な\n浸水により、行方不明者が多数出た模様",
+      "jp_raw_hex": "894891e390ec82aa8c8889f381408e7382cc90bc959482c582cd91e58b4b96cd82c80a905a908582c982e682e881418d7395fb957396be8ed282aa91bd90948f6f82bd96cd976c",
+      "source_en": "The Hudson River has flooded and a large portion of the city's\nwest side is submerged. The death toll is quickly rising.",
+      "source_en_file": "extracted/undub/disc/SLUS_215.01",
+      "source_en_offset": "0x36FDC0",
+      "source_en_match_basis": "Тематически и содержательно соответствующий блок того же назначения: заголовок + три соседних US сообщения в том же порядке, затем вопросы посадки/высадки. Это сопоставление отдельных строк по содержанию, не вывод из равенства смещений.",
+      "target_en": "The 羽代川 has breached its banks. Extensive flooding in the western part of the city has reportedly left many people missing.",
+      "reason": "決壊 — прорыв, в отличие от одного превышения警戒水位 в первой новости. Сохранены западная часть города, крупное затопление, многочисленные пропавшие без вести и неопределённость 模様. US ошибочно заменяет пропавших без вести растущим числом погибших; это не переносится. Чтение 羽代川 не устанавливается по соседним строкам.",
+      "questions": [
+        "Подтвердить чтение 羽代川.",
+        "Проверить вывод новости в игре: физическое соседство не устанавливает точный триггер и порядок её смены."
+      ],
+      "status": "draft"
+    },
+    {
+      "key": "SLPS_256.06@0x0036E6B0",
+      "kind": "emergency_evacuation",
+      "offset": "0x36E6B0",
+      "jp": "市の西部に緊急避難命令が発令されました\nレスキュー隊による救助活動も始まっています",
+      "jp_raw_hex": "8e7382cc90bc959482c98bd98b7d94f093ef96bd97df82aa94ad97df82b382ea82dc82b582bd0a838c8358834c8385815b91e082c982e682e98b7e8f958a8893ae82e08e6e82dc82c182c482a282dc82b7",
+      "source_en": "A mandatory evacuation order has been issued for the city's west side.\nSearch and rescue crews have been dispatched, with efforts ongoing.",
+      "source_en_file": "extracted/undub/disc/SLUS_215.01",
+      "source_en_offset": "0x36FE40",
+      "source_en_match_basis": "Тематически и содержательно соответствующий блок того же назначения: заголовок + три соседних US сообщения в том же порядке, затем вопросы посадки/высадки. Это сопоставление отдельных строк по содержанию, не вывод из равенства смещений.",
+      "target_en": "An emergency evacuation order has been issued for the western part of the city.\nRescue teams have also begun operations.",
+      "reason": "Сохранён именно экстренный приказ об эвакуации и факт начала спасательных работ спасателями. Это более определённая мера, чем добровольная эвакуация в первом сообщении. US search and rescue расширяет вид работ словом search; оно не требуется JP.",
+      "questions": [
+        "Установить игровой момент показа и отношение к двум другим новостям по коду или проверке в игре."
+      ],
+      "status": "draft"
+    }
+  ]
+}

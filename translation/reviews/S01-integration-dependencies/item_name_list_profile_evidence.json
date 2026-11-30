@@ -1,0 +1,1836 @@
+{
+  "scope": "Only list descriptor734310 and renderer72E040; separate states remain pending",
+  "original_sources_sha256": {
+    "SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "IMENU.BIN": "7327769a0ae6d14edbd3f90ba267ecc0e6f8b2383e634984684322e2e93cdaf4"
+  },
+  "name_native_window": {
+    "slot": 6,
+    "size": [
+      15,
+      18
+    ],
+    "step": [
+      15,
+      18
+    ],
+    "native_clip_size": [
+      640,
+      448
+    ],
+    "actual_panel_is_not_native_window": true
+  },
+  "descriptor": {
+    "va": "0x734310",
+    "bytes": "00000000000000000000000001000100010001000f002f000000200040e0720050004b00510052005300540058005700560055005c005b005a0059005f0060005d005e00000000000000000000000000",
+    "callback": "0x72E040",
+    "origin": [
+      15,
+      47
+    ],
+    "row_delta": [
+      0,
+      32
+    ],
+    "source_constructor_va": "0x722884..0x7228F0",
+    "constructor_registers": {
+      "slot": 31,
+      "callback_argument_a1": "0x734310"
+    }
+  },
+  "sprite_tables": {
+    "set_by_IMENU": "0x733380..0x7333A0 and0x733978..0x733998",
+    "texture_records_va": "0x449B00",
+    "texture_stride": 20,
+    "sprite_pointers_va": "0x44C1E0",
+    "preserved_into_renderer": "0x33DC40→0x33DD2C→0x1C6810"
+  },
+  "sprites": [
+    {
+      "sprite_id": 75,
+      "pointer_field_va": "0x44c30c",
+      "sprite_record_va": "0x44b2b0",
+      "sprite_record_hex": "00004b00000018000000803f0000803f",
+      "type": 0,
+      "texture_record_id": 75,
+      "offset_xy": [
+        0,
+        24
+      ],
+      "scale_xy": [
+        1.0,
+        1.0
+      ],
+      "texture_record_va": "0x44a0dc",
+      "texture_record_hex": "a973000000000000b200c2000000000080000000",
+      "texture_id": 29609,
+      "uv": [
+        0,
+        0
+      ],
+      "size_wh": [
+        178,
+        194
+      ]
+    },
+    {
+      "sprite_id": 85,
+      "pointer_field_va": "0x44c334",
+      "sprite_record_va": "0x44b3f0",
+      "sprite_record_hex": "0000550028001f000000803f0000803f",
+      "type": 0,
+      "texture_record_id": 85,
+      "offset_xy": [
+        40,
+        31
+      ],
+      "scale_xy": [
+        1.0,
+        1.0
+      ],
+      "texture_record_va": "0x44a1a4",
+      "texture_record_hex": "aa73000000000000850012000000000080000000",
+      "texture_id": 29610,
+      "uv": [
+        0,
+        0
+      ],
+      "size_wh": [
+        133,
+        18
+      ]
+    },
+    {
+      "sprite_id": 86,
+      "pointer_field_va": "0x44c338",
+      "sprite_record_va": "0x44b410",
+      "sprite_record_hex": "0000560028001f000000803f0000803f",
+      "type": 0,
+      "texture_record_id": 86,
+      "offset_xy": [
+        40,
+        31
+      ],
+      "scale_xy": [
+        1.0,
+        1.0
+      ],
+      "texture_record_va": "0x44a1b8",
+      "texture_record_hex": "aa73000000001300850012000000000080000000",
+      "texture_id": 29610,
+      "uv": [
+        0,
+        19
+      ],
+      "size_wh": [
+        133,
+        18
+      ]
+    },
+    {
+      "sprite_id": 87,
+      "pointer_field_va": "0x44c33c",
+      "sprite_record_va": "0x44b430",
+      "sprite_record_hex": "0000570028001f000000803f0000803f",
+      "type": 0,
+      "texture_record_id": 87,
+      "offset_xy": [
+        40,
+        31
+      ],
+      "scale_xy": [
+        1.0,
+        1.0
+      ],
+      "texture_record_va": "0x44a1cc",
+      "texture_record_hex": "aa73000000002600850012000000000080000000",
+      "texture_id": 29610,
+      "uv": [
+        0,
+        38
+      ],
+      "size_wh": [
+        133,
+        18
+      ]
+    },
+    {
+      "sprite_id": 88,
+      "pointer_field_va": "0x44c340",
+      "sprite_record_va": "0x44b450",
+      "sprite_record_hex": "0000580028001f000000803f0000803f",
+      "type": 0,
+      "texture_record_id": 88,
+      "offset_xy": [
+        40,
+        31
+      ],
+      "scale_xy": [
+        1.0,
+        1.0
+      ],
+      "texture_record_va": "0x44a1e0",
+      "texture_record_hex": "aa7300000000b300850012000000000080000000",
+      "texture_id": 29610,
+      "uv": [
+        0,
+        179
+      ],
+      "size_wh": [
+        133,
+        18
+      ]
+    },
+    {
+      "sprite_id": 89,
+      "pointer_field_va": "0x44c344",
+      "sprite_record_va": "0x44b470",
+      "sprite_record_hex": "0000590028001f000000803f0000803f",
+      "type": 0,
+      "texture_record_id": 89,
+      "offset_xy": [
+        40,
+        31
+      ],
+      "scale_xy": [
+        1.0,
+        1.0
+      ],
+      "texture_record_va": "0x44a1f4",
+      "texture_record_hex": "aa73000000003900850012000000000080000000",
+      "texture_id": 29610,
+      "uv": [
+        0,
+        57
+      ],
+      "size_wh": [
+        133,
+        18
+      ]
+    },
+    {
+      "sprite_id": 90,
+      "pointer_field_va": "0x44c348",
+      "sprite_record_va": "0x44b490",
+      "sprite_record_hex": "00005a0028001f000000803f0000803f",
+      "type": 0,
+      "texture_record_id": 90,
+      "offset_xy": [
+        40,
+        31
+      ],
+      "scale_xy": [
+        1.0,
+        1.0
+      ],
+      "texture_record_va": "0x44a208",
+      "texture_record_hex": "aa73000000004c00850012000000000080000000",
+      "texture_id": 29610,
+      "uv": [
+        0,
+        76
+      ],
+      "size_wh": [
+        133,
+        18
+      ]
+    },
+    {
+      "sprite_id": 91,
+      "pointer_field_va": "0x44c34c",
+      "sprite_record_va": "0x44b4b0",
+      "sprite_record_hex": "00005b0028001f000000803f0000803f",
+      "type": 0,
+      "texture_record_id": 91,
+      "offset_xy": [
+        40,
+        31
+      ],
+      "scale_xy": [
+        1.0,
+        1.0
+      ],
+      "texture_record_va": "0x44a21c",
+      "texture_record_hex": "aa73000000005f00850012000000000080000000",
+      "texture_id": 29610,
+      "uv": [
+        0,
+        95
+      ],
+      "size_wh": [
+        133,
+        18
+      ]
+    },
+    {
+      "sprite_id": 92,
+      "pointer_field_va": "0x44c350",
+      "sprite_record_va": "0x44b4d0",
+      "sprite_record_hex": "00005c0028001f000000803f0000803f",
+      "type": 0,
+      "texture_record_id": 92,
+      "offset_xy": [
+        40,
+        31
+      ],
+      "scale_xy": [
+        1.0,
+        1.0
+      ],
+      "texture_record_va": "0x44a230",
+      "texture_record_hex": "aa7300000000c600850012000000000080000000",
+      "texture_id": 29610,
+      "uv": [
+        0,
+        198
+      ],
+      "size_wh": [
+        133,
+        18
+      ]
+    }
+  ],
+  "safe_area": {
+    "panel_origin_x": 15,
+    "panel_background_width": 178,
+    "panel_right_exclusive": 193,
+    "name_anchor_dx": 40,
+    "name_anchor_x": 55,
+    "original_label_width": 133,
+    "to_background_right": 138,
+    "recommended_conservative_budget": 133,
+    "native_engine_clips_at_panel_edge": false,
+    "panel_edge_is_visual_bounds": true,
+    "vertical_label_height": 18,
+    "font_quad_height": 18,
+    "row_stride": 32,
+    "full_quad_vertical_gap": 14
+  },
+  "S01_names": [
+    {
+      "unit": "segments/S01/items::ITEM_0503.name",
+      "target_en": "Santa Hat",
+      "advance_units": 76,
+      "fits_133_label_area": true,
+      "fits_138_to_background_edge": true,
+      "over_133": 0,
+      "over_138": 0,
+      "runtime_verified": false,
+      "full_quad_width": 15,
+      "full_quad_right_exclusive": 83,
+      "full_quad_bottom_exclusive": 18,
+      "quad_positions": [
+        {
+          "char": "S",
+          "relative_left": 0,
+          "relative_right_exclusive": 15,
+          "step": 9
+        },
+        {
+          "char": "a",
+          "relative_left": 9,
+          "relative_right_exclusive": 24,
+          "step": 8
+        },
+        {
+          "char": "n",
+          "relative_left": 17,
+          "relative_right_exclusive": 32,
+          "step": 9
+        },
+        {
+          "char": "t",
+          "relative_left": 26,
+          "relative_right_exclusive": 41,
+          "step": 8
+        },
+        {
+          "char": "a",
+          "relative_left": 34,
+          "relative_right_exclusive": 49,
+          "step": 8
+        },
+        {
+          "char": " ",
+          "relative_left": 42,
+          "relative_right_exclusive": 57,
+          "step": 8
+        },
+        {
+          "char": "H",
+          "relative_left": 50,
+          "relative_right_exclusive": 65,
+          "step": 10
+        },
+        {
+          "char": "a",
+          "relative_left": 60,
+          "relative_right_exclusive": 75,
+          "step": 8
+        },
+        {
+          "char": "t",
+          "relative_left": 68,
+          "relative_right_exclusive": 83,
+          "step": 8
+        }
+      ],
+      "fits_133_full_quad": true,
+      "fits_138_full_quad": true,
+      "absolute_full_quad_right_exclusive": 138,
+      "full_quad_over_133": 0,
+      "full_quad_over_138": 0,
+      "status": "static_list_fit_runtime_pending"
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0545.name",
+      "target_en": "Santa Coat",
+      "advance_units": 85,
+      "fits_133_label_area": true,
+      "fits_138_to_background_edge": true,
+      "over_133": 0,
+      "over_138": 0,
+      "runtime_verified": false,
+      "full_quad_width": 15,
+      "full_quad_right_exclusive": 92,
+      "full_quad_bottom_exclusive": 18,
+      "quad_positions": [
+        {
+          "char": "S",
+          "relative_left": 0,
+          "relative_right_exclusive": 15,
+          "step": 9
+        },
+        {
+          "char": "a",
+          "relative_left": 9,
+          "relative_right_exclusive": 24,
+          "step": 8
+        },
+        {
+          "char": "n",
+          "relative_left": 17,
+          "relative_right_exclusive": 32,
+          "step": 9
+        },
+        {
+          "char": "t",
+          "relative_left": 26,
+          "relative_right_exclusive": 41,
+          "step": 8
+        },
+        {
+          "char": "a",
+          "relative_left": 34,
+          "relative_right_exclusive": 49,
+          "step": 8
+        },
+        {
+          "char": " ",
+          "relative_left": 42,
+          "relative_right_exclusive": 57,
+          "step": 8
+        },
+        {
+          "char": "C",
+          "relative_left": 50,
+          "relative_right_exclusive": 65,
+          "step": 10
+        },
+        {
+          "char": "o",
+          "relative_left": 60,
+          "relative_right_exclusive": 75,
+          "step": 9
+        },
+        {
+          "char": "a",
+          "relative_left": 69,
+          "relative_right_exclusive": 84,
+          "step": 8
+        },
+        {
+          "char": "t",
+          "relative_left": 77,
+          "relative_right_exclusive": 92,
+          "step": 8
+        }
+      ],
+      "fits_133_full_quad": true,
+      "fits_138_full_quad": true,
+      "absolute_full_quad_right_exclusive": 147,
+      "full_quad_over_133": 0,
+      "full_quad_over_138": 0,
+      "status": "static_list_fit_runtime_pending"
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0558.name",
+      "target_en": "Santa Pants",
+      "advance_units": 92,
+      "fits_133_label_area": true,
+      "fits_138_to_background_edge": true,
+      "over_133": 0,
+      "over_138": 0,
+      "runtime_verified": false,
+      "full_quad_width": 15,
+      "full_quad_right_exclusive": 99,
+      "full_quad_bottom_exclusive": 18,
+      "quad_positions": [
+        {
+          "char": "S",
+          "relative_left": 0,
+          "relative_right_exclusive": 15,
+          "step": 9
+        },
+        {
+          "char": "a",
+          "relative_left": 9,
+          "relative_right_exclusive": 24,
+          "step": 8
+        },
+        {
+          "char": "n",
+          "relative_left": 17,
+          "relative_right_exclusive": 32,
+          "step": 9
+        },
+        {
+          "char": "t",
+          "relative_left": 26,
+          "relative_right_exclusive": 41,
+          "step": 8
+        },
+        {
+          "char": "a",
+          "relative_left": 34,
+          "relative_right_exclusive": 49,
+          "step": 8
+        },
+        {
+          "char": " ",
+          "relative_left": 42,
+          "relative_right_exclusive": 57,
+          "step": 8
+        },
+        {
+          "char": "P",
+          "relative_left": 50,
+          "relative_right_exclusive": 65,
+          "step": 9
+        },
+        {
+          "char": "a",
+          "relative_left": 59,
+          "relative_right_exclusive": 74,
+          "step": 8
+        },
+        {
+          "char": "n",
+          "relative_left": 67,
+          "relative_right_exclusive": 82,
+          "step": 9
+        },
+        {
+          "char": "t",
+          "relative_left": 76,
+          "relative_right_exclusive": 91,
+          "step": 8
+        },
+        {
+          "char": "s",
+          "relative_left": 84,
+          "relative_right_exclusive": 99,
+          "step": 8
+        }
+      ],
+      "fits_133_full_quad": true,
+      "fits_138_full_quad": true,
+      "absolute_full_quad_right_exclusive": 154,
+      "full_quad_over_133": 0,
+      "full_quad_over_138": 0,
+      "status": "static_list_fit_runtime_pending"
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0560.name",
+      "target_en": "Santa Boots",
+      "advance_units": 93,
+      "fits_133_label_area": true,
+      "fits_138_to_background_edge": true,
+      "over_133": 0,
+      "over_138": 0,
+      "runtime_verified": false,
+      "full_quad_width": 15,
+      "full_quad_right_exclusive": 100,
+      "full_quad_bottom_exclusive": 18,
+      "quad_positions": [
+        {
+          "char": "S",
+          "relative_left": 0,
+          "relative_right_exclusive": 15,
+          "step": 9
+        },
+        {
+          "char": "a",
+          "relative_left": 9,
+          "relative_right_exclusive": 24,
+          "step": 8
+        },
+        {
+          "char": "n",
+          "relative_left": 17,
+          "relative_right_exclusive": 32,
+          "step": 9
+        },
+        {
+          "char": "t",
+          "relative_left": 26,
+          "relative_right_exclusive": 41,
+          "step": 8
+        },
+        {
+          "char": "a",
+          "relative_left": 34,
+          "relative_right_exclusive": 49,
+          "step": 8
+        },
+        {
+          "char": " ",
+          "relative_left": 42,
+          "relative_right_exclusive": 57,
+          "step": 8
+        },
+        {
+          "char": "B",
+          "relative_left": 50,
+          "relative_right_exclusive": 65,
+          "step": 9
+        },
+        {
+          "char": "o",
+          "relative_left": 59,
+          "relative_right_exclusive": 74,
+          "step": 9
+        },
+        {
+          "char": "o",
+          "relative_left": 68,
+          "relative_right_exclusive": 83,
+          "step": 9
+        },
+        {
+          "char": "t",
+          "relative_left": 77,
+          "relative_right_exclusive": 92,
+          "step": 8
+        },
+        {
+          "char": "s",
+          "relative_left": 85,
+          "relative_right_exclusive": 100,
+          "step": 8
+        }
+      ],
+      "fits_133_full_quad": true,
+      "fits_138_full_quad": true,
+      "absolute_full_quad_right_exclusive": 155,
+      "full_quad_over_133": 0,
+      "full_quad_over_138": 0,
+      "status": "static_list_fit_runtime_pending"
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0111.name",
+      "target_en": "Crank Handle",
+      "advance_units": 104,
+      "fits_133_label_area": true,
+      "fits_138_to_background_edge": true,
+      "over_133": 0,
+      "over_138": 0,
+      "runtime_verified": false,
+      "full_quad_width": 15,
+      "full_quad_right_exclusive": 110,
+      "full_quad_bottom_exclusive": 18,
+      "quad_positions": [
+        {
+          "char": "C",
+          "relative_left": 0,
+          "relative_right_exclusive": 15,
+          "step": 10
+        },
+        {
+          "char": "r",
+          "relative_left": 10,
+          "relative_right_exclusive": 25,
+          "step": 8
+        },
+        {
+          "char": "a",
+          "relative_left": 18,
+          "relative_right_exclusive": 33,
+          "step": 8
+        },
+        {
+          "char": "n",
+          "relative_left": 26,
+          "relative_right_exclusive": 41,
+          "step": 9
+        },
+        {
+          "char": "k",
+          "relative_left": 35,
+          "relative_right_exclusive": 50,
+          "step": 8
+        },
+        {
+          "char": " ",
+          "relative_left": 43,
+          "relative_right_exclusive": 58,
+          "step": 8
+        },
+        {
+          "char": "H",
+          "relative_left": 51,
+          "relative_right_exclusive": 66,
+          "step": 10
+        },
+        {
+          "char": "a",
+          "relative_left": 61,
+          "relative_right_exclusive": 76,
+          "step": 8
+        },
+        {
+          "char": "n",
+          "relative_left": 69,
+          "relative_right_exclusive": 84,
+          "step": 9
+        },
+        {
+          "char": "d",
+          "relative_left": 78,
+          "relative_right_exclusive": 93,
+          "step": 9
+        },
+        {
+          "char": "l",
+          "relative_left": 87,
+          "relative_right_exclusive": 102,
+          "step": 8
+        },
+        {
+          "char": "e",
+          "relative_left": 95,
+          "relative_right_exclusive": 110,
+          "step": 9
+        }
+      ],
+      "fits_133_full_quad": true,
+      "fits_138_full_quad": true,
+      "absolute_full_quad_right_exclusive": 165,
+      "full_quad_over_133": 0,
+      "full_quad_over_138": 0,
+      "status": "static_list_fit_runtime_pending"
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0109.name",
+      "target_en": "ZZ Sports",
+      "advance_units": 77,
+      "fits_133_label_area": true,
+      "fits_138_to_background_edge": true,
+      "over_133": 0,
+      "over_138": 0,
+      "runtime_verified": false,
+      "full_quad_width": 15,
+      "full_quad_right_exclusive": 84,
+      "full_quad_bottom_exclusive": 18,
+      "quad_positions": [
+        {
+          "char": "Z",
+          "relative_left": 0,
+          "relative_right_exclusive": 15,
+          "step": 9
+        },
+        {
+          "char": "Z",
+          "relative_left": 9,
+          "relative_right_exclusive": 24,
+          "step": 9
+        },
+        {
+          "char": " ",
+          "relative_left": 18,
+          "relative_right_exclusive": 33,
+          "step": 8
+        },
+        {
+          "char": "S",
+          "relative_left": 26,
+          "relative_right_exclusive": 41,
+          "step": 9
+        },
+        {
+          "char": "p",
+          "relative_left": 35,
+          "relative_right_exclusive": 50,
+          "step": 9
+        },
+        {
+          "char": "o",
+          "relative_left": 44,
+          "relative_right_exclusive": 59,
+          "step": 9
+        },
+        {
+          "char": "r",
+          "relative_left": 53,
+          "relative_right_exclusive": 68,
+          "step": 8
+        },
+        {
+          "char": "t",
+          "relative_left": 61,
+          "relative_right_exclusive": 76,
+          "step": 8
+        },
+        {
+          "char": "s",
+          "relative_left": 69,
+          "relative_right_exclusive": 84,
+          "step": 8
+        }
+      ],
+      "fits_133_full_quad": true,
+      "fits_138_full_quad": true,
+      "absolute_full_quad_right_exclusive": 139,
+      "full_quad_over_133": 0,
+      "full_quad_over_138": 0,
+      "status": "static_list_fit_runtime_pending"
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0128.name",
+      "target_en": "Nirasawa Stn. Log",
+      "advance_units": 149,
+      "fits_133_label_area": false,
+      "fits_138_to_background_edge": false,
+      "over_133": 16,
+      "over_138": 11,
+      "runtime_verified": false,
+      "full_quad_width": 15,
+      "full_quad_right_exclusive": 155,
+      "full_quad_bottom_exclusive": 18,
+      "quad_positions": [
+        {
+          "char": "N",
+          "relative_left": 0,
+          "relative_right_exclusive": 15,
+          "step": 10
+        },
+        {
+          "char": "i",
+          "relative_left": 10,
+          "relative_right_exclusive": 25,
+          "step": 8
+        },
+        {
+          "char": "r",
+          "relative_left": 18,
+          "relative_right_exclusive": 33,
+          "step": 8
+        },
+        {
+          "char": "a",
+          "relative_left": 26,
+          "relative_right_exclusive": 41,
+          "step": 8
+        },
+        {
+          "char": "s",
+          "relative_left": 34,
+          "relative_right_exclusive": 49,
+          "step": 8
+        },
+        {
+          "char": "a",
+          "relative_left": 42,
+          "relative_right_exclusive": 57,
+          "step": 8
+        },
+        {
+          "char": "w",
+          "relative_left": 50,
+          "relative_right_exclusive": 65,
+          "step": 14
+        },
+        {
+          "char": "a",
+          "relative_left": 64,
+          "relative_right_exclusive": 79,
+          "step": 8
+        },
+        {
+          "char": " ",
+          "relative_left": 72,
+          "relative_right_exclusive": 87,
+          "step": 8
+        },
+        {
+          "char": "S",
+          "relative_left": 80,
+          "relative_right_exclusive": 95,
+          "step": 9
+        },
+        {
+          "char": "t",
+          "relative_left": 89,
+          "relative_right_exclusive": 104,
+          "step": 8
+        },
+        {
+          "char": "n",
+          "relative_left": 97,
+          "relative_right_exclusive": 112,
+          "step": 9
+        },
+        {
+          "char": ".",
+          "relative_left": 106,
+          "relative_right_exclusive": 121,
+          "step": 8
+        },
+        {
+          "char": " ",
+          "relative_left": 114,
+          "relative_right_exclusive": 129,
+          "step": 8
+        },
+        {
+          "char": "L",
+          "relative_left": 122,
+          "relative_right_exclusive": 137,
+          "step": 9
+        },
+        {
+          "char": "o",
+          "relative_left": 131,
+          "relative_right_exclusive": 146,
+          "step": 9
+        },
+        {
+          "char": "g",
+          "relative_left": 140,
+          "relative_right_exclusive": 155,
+          "step": 9
+        }
+      ],
+      "fits_133_full_quad": false,
+      "fits_138_full_quad": false,
+      "absolute_full_quad_right_exclusive": 210,
+      "full_quad_over_133": 22,
+      "full_quad_over_138": 17,
+      "status": "layout_hold"
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0406.name",
+      "target_en": "Monorail Compass",
+      "advance_units": 145,
+      "fits_133_label_area": false,
+      "fits_138_to_background_edge": false,
+      "over_133": 12,
+      "over_138": 7,
+      "runtime_verified": false,
+      "full_quad_width": 15,
+      "full_quad_right_exclusive": 152,
+      "full_quad_bottom_exclusive": 18,
+      "quad_positions": [
+        {
+          "char": "M",
+          "relative_left": 0,
+          "relative_right_exclusive": 15,
+          "step": 13
+        },
+        {
+          "char": "o",
+          "relative_left": 13,
+          "relative_right_exclusive": 28,
+          "step": 9
+        },
+        {
+          "char": "n",
+          "relative_left": 22,
+          "relative_right_exclusive": 37,
+          "step": 9
+        },
+        {
+          "char": "o",
+          "relative_left": 31,
+          "relative_right_exclusive": 46,
+          "step": 9
+        },
+        {
+          "char": "r",
+          "relative_left": 40,
+          "relative_right_exclusive": 55,
+          "step": 8
+        },
+        {
+          "char": "a",
+          "relative_left": 48,
+          "relative_right_exclusive": 63,
+          "step": 8
+        },
+        {
+          "char": "i",
+          "relative_left": 56,
+          "relative_right_exclusive": 71,
+          "step": 8
+        },
+        {
+          "char": "l",
+          "relative_left": 64,
+          "relative_right_exclusive": 79,
+          "step": 8
+        },
+        {
+          "char": " ",
+          "relative_left": 72,
+          "relative_right_exclusive": 87,
+          "step": 8
+        },
+        {
+          "char": "C",
+          "relative_left": 80,
+          "relative_right_exclusive": 95,
+          "step": 10
+        },
+        {
+          "char": "o",
+          "relative_left": 90,
+          "relative_right_exclusive": 105,
+          "step": 9
+        },
+        {
+          "char": "m",
+          "relative_left": 99,
+          "relative_right_exclusive": 114,
+          "step": 13
+        },
+        {
+          "char": "p",
+          "relative_left": 112,
+          "relative_right_exclusive": 127,
+          "step": 9
+        },
+        {
+          "char": "a",
+          "relative_left": 121,
+          "relative_right_exclusive": 136,
+          "step": 8
+        },
+        {
+          "char": "s",
+          "relative_left": 129,
+          "relative_right_exclusive": 144,
+          "step": 8
+        },
+        {
+          "char": "s",
+          "relative_left": 137,
+          "relative_right_exclusive": 152,
+          "step": 8
+        }
+      ],
+      "fits_133_full_quad": false,
+      "fits_138_full_quad": false,
+      "absolute_full_quad_right_exclusive": 207,
+      "full_quad_over_133": 19,
+      "full_quad_over_138": 14,
+      "status": "layout_hold"
+    }
+  ],
+  "layout_stage": "static source-derived panel evidence; runtime not tested",
+  "targets_edited": false,
+  "iso_written": false,
+  "additional_instruction_blocks": [
+    {
+      "file": "elf",
+      "start": "0x33dc40",
+      "end_exclusive": "0x33dc58",
+      "instructions": [
+        {
+          "va": "0x33dc40",
+          "word": "0xaf84c664",
+          "decode": "sw $a0, -0x399c($gp)"
+        },
+        {
+          "va": "0x33dc44",
+          "word": "0xaf85c660",
+          "decode": "sw $a1, -0x39a0($gp)"
+        },
+        {
+          "va": "0x33dc48",
+          "word": "0xaf86c65c",
+          "decode": "sw $a2, -0x39a4($gp)"
+        },
+        {
+          "va": "0x33dc4c",
+          "word": "0xaf87c658",
+          "decode": "sw $a3, -0x39a8($gp)"
+        },
+        {
+          "va": "0x33dc50",
+          "word": "0x3e00008",
+          "decode": "jr $ra"
+        },
+        {
+          "va": "0x33dc54",
+          "word": "0xaf88c654",
+          "decode": "sw $t0, -0x39ac($gp)"
+        }
+      ]
+    },
+    {
+      "file": "elf",
+      "start": "0x33dd14",
+      "end_exclusive": "0x33dd34",
+      "instructions": [
+        {
+          "va": "0x33dd14",
+          "word": "0xc0711dc",
+          "decode": "jal 0x1c4770"
+        },
+        {
+          "va": "0x33dd18",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x33dd1c",
+          "word": "0x8f85c660",
+          "decode": "lw $a1, -0x39a0($gp)"
+        },
+        {
+          "va": "0x33dd20",
+          "word": "0x8f86c65c",
+          "decode": "lw $a2, -0x39a4($gp)"
+        },
+        {
+          "va": "0x33dd24",
+          "word": "0x8f87c658",
+          "decode": "lw $a3, -0x39a8($gp)"
+        },
+        {
+          "va": "0x33dd28",
+          "word": "0x8f88c654",
+          "decode": "lw $t0, -0x39ac($gp)"
+        },
+        {
+          "va": "0x33dd2c",
+          "word": "0xc071a04",
+          "decode": "jal 0x1c6810"
+        },
+        {
+          "va": "0x33dd30",
+          "word": "0x8f84c664",
+          "decode": "lw $a0, -0x399c($gp)"
+        }
+      ]
+    },
+    {
+      "file": "elf",
+      "start": "0x1c6810",
+      "end_exclusive": "0x1c6878",
+      "instructions": [
+        {
+          "va": "0x1c6810",
+          "word": "0x8f89b8dc",
+          "decode": "lw $t1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c6814",
+          "word": "0x8d230000",
+          "decode": "lw $v1, ($t1)"
+        },
+        {
+          "va": "0x1c6818",
+          "word": "0xad230014",
+          "decode": "sw $v1, 0x14($t1)"
+        },
+        {
+          "va": "0x1c681c",
+          "word": "0x8f89b8dc",
+          "decode": "lw $t1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c6820",
+          "word": "0x8d230004",
+          "decode": "lw $v1, 4($t1)"
+        },
+        {
+          "va": "0x1c6824",
+          "word": "0xad230018",
+          "decode": "sw $v1, 0x18($t1)"
+        },
+        {
+          "va": "0x1c6828",
+          "word": "0x8f89b8dc",
+          "decode": "lw $t1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c682c",
+          "word": "0x8d230008",
+          "decode": "lw $v1, 8($t1)"
+        },
+        {
+          "va": "0x1c6830",
+          "word": "0xad23001c",
+          "decode": "sw $v1, 0x1c($t1)"
+        },
+        {
+          "va": "0x1c6834",
+          "word": "0x8f89b8dc",
+          "decode": "lw $t1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c6838",
+          "word": "0x8d23000c",
+          "decode": "lw $v1, 0xc($t1)"
+        },
+        {
+          "va": "0x1c683c",
+          "word": "0xad230020",
+          "decode": "sw $v1, 0x20($t1)"
+        },
+        {
+          "va": "0x1c6840",
+          "word": "0x8f89b8dc",
+          "decode": "lw $t1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c6844",
+          "word": "0x8d230010",
+          "decode": "lw $v1, 0x10($t1)"
+        },
+        {
+          "va": "0x1c6848",
+          "word": "0xad230024",
+          "decode": "sw $v1, 0x24($t1)"
+        },
+        {
+          "va": "0x1c684c",
+          "word": "0x8f83b8dc",
+          "decode": "lw $v1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c6850",
+          "word": "0xac640000",
+          "decode": "sw $a0, ($v1)"
+        },
+        {
+          "va": "0x1c6854",
+          "word": "0x8f83b8dc",
+          "decode": "lw $v1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c6858",
+          "word": "0xac650004",
+          "decode": "sw $a1, 4($v1)"
+        },
+        {
+          "va": "0x1c685c",
+          "word": "0x8f83b8dc",
+          "decode": "lw $v1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c6860",
+          "word": "0xac660008",
+          "decode": "sw $a2, 8($v1)"
+        },
+        {
+          "va": "0x1c6864",
+          "word": "0x8f83b8dc",
+          "decode": "lw $v1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c6868",
+          "word": "0xac67000c",
+          "decode": "sw $a3, 0xc($v1)"
+        },
+        {
+          "va": "0x1c686c",
+          "word": "0x8f83b8dc",
+          "decode": "lw $v1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c6870",
+          "word": "0x3e00008",
+          "decode": "jr $ra"
+        },
+        {
+          "va": "0x1c6874",
+          "word": "0xac680010",
+          "decode": "sw $t0, 0x10($v1)"
+        }
+      ]
+    },
+    {
+      "file": "elf",
+      "start": "0x1c5c2c",
+      "end_exclusive": "0x1c5c44",
+      "instructions": [
+        {
+          "va": "0x1c5c2c",
+          "word": "0x8f89b8dc",
+          "decode": "lw $t1, -0x4724($gp)"
+        },
+        {
+          "va": "0x1c5c30",
+          "word": "0x51880",
+          "decode": "sll $v1, $a1, 2"
+        },
+        {
+          "va": "0x1c5c34",
+          "word": "0x651821",
+          "decode": "addu $v1, $v1, $a1"
+        },
+        {
+          "va": "0x1c5c38",
+          "word": "0x8d020000",
+          "decode": "lw $v0, ($t0)"
+        },
+        {
+          "va": "0x1c5c3c",
+          "word": "0x31880",
+          "decode": "sll $v1, $v1, 2"
+        },
+        {
+          "va": "0x1c5c40",
+          "word": "0x8d25000c",
+          "decode": "lw $a1, 0xc($t1)"
+        }
+      ]
+    },
+    {
+      "file": "elf",
+      "start": "0x1c4b8c",
+      "end_exclusive": "0x1c4c48",
+      "instructions": [
+        {
+          "va": "0x1c4b8c",
+          "word": "0x86030000",
+          "decode": "lh $v1, ($s0)"
+        },
+        {
+          "va": "0x1c4b90",
+          "word": "0x1460002d",
+          "decode": "bnez $v1, 0x1c4c48"
+        },
+        {
+          "va": "0x1c4b94",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1c4b98",
+          "word": "0x86050006",
+          "decode": "lh $a1, 6($s0)"
+        },
+        {
+          "va": "0x1c4b9c",
+          "word": "0x44801000",
+          "decode": "mtc1 $zero, $f2"
+        },
+        {
+          "va": "0x1c4ba0",
+          "word": "0x86030004",
+          "decode": "lh $v1, 4($s0)"
+        },
+        {
+          "va": "0x1c4ba4",
+          "word": "0x27a40080",
+          "decode": "addiu $a0, $sp, 0x80"
+        },
+        {
+          "va": "0x1c4ba8",
+          "word": "0x44850800",
+          "decode": "mtc1 $a1, $f1"
+        },
+        {
+          "va": "0x1c4bac",
+          "word": "0x44830000",
+          "decode": "mtc1 $v1, $f0"
+        },
+        {
+          "va": "0x1c4bb0",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1c4bb4",
+          "word": "0x46800860",
+          "decode": "cvt.s.w $f1, $f1"
+        },
+        {
+          "va": "0x1c4bb8",
+          "word": "0x46800020",
+          "decode": "cvt.s.w $f0, $f0"
+        },
+        {
+          "va": "0x1c4bbc",
+          "word": "0x4405a000",
+          "decode": "mfc1 $a1, $f20"
+        },
+        {
+          "va": "0x1c4bc0",
+          "word": "0x44031000",
+          "decode": "mfc1 $v1, $f2"
+        },
+        {
+          "va": "0x1c4bc4",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1c4bc8",
+          "word": "0x70a32c88",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4bcc",
+          "word": "0x44060800",
+          "decode": "mfc1 $a2, $f1"
+        },
+        {
+          "va": "0x1c4bd0",
+          "word": "0x44030000",
+          "decode": "mfc1 $v1, $f0"
+        },
+        {
+          "va": "0x1c4bd4",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1c4bd8",
+          "word": "0x70c33488",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4bdc",
+          "word": "0x70a63389",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4be0",
+          "word": "0x7c860000",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4be4",
+          "word": "0x27a300a0",
+          "decode": "addiu $v1, $sp, 0xa0"
+        },
+        {
+          "va": "0x1c4be8",
+          "word": "0xd8880000",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4bec",
+          "word": "0xd8640000",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4bf0",
+          "word": "0xd8650010",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4bf4",
+          "word": "0xd8660020",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4bf8",
+          "word": "0xd8670030",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4bfc",
+          "word": "0xcc800000",
+          "decode": "pref 0, ($a0)"
+        },
+        {
+          "va": "0x1c4c00",
+          "word": "0x4be821bc",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4c04",
+          "word": "0x4be828bd",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4c08",
+          "word": "0x4be830be",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4c0c",
+          "word": "0x4be03a4b",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4c10",
+          "word": "0x12800006",
+          "decode": "beqz $s4, 0x1c4c2c"
+        },
+        {
+          "va": "0x1c4c14",
+          "word": "0xf8890000",
+          "decode": "R5900/VU raw word; generic Capstone suppressed"
+        },
+        {
+          "va": "0x1c4c18",
+          "word": "0xc7a00080",
+          "decode": "lwc1 $f0, 0x80($sp)"
+        },
+        {
+          "va": "0x1c4c1c",
+          "word": "0x46000024",
+          "decode": "cvt.w.s $f0, $f0"
+        },
+        {
+          "va": "0x1c4c20",
+          "word": "0x44030000",
+          "decode": "mfc1 $v1, $f0"
+        },
+        {
+          "va": "0x1c4c24",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1c4c28",
+          "word": "0xae830000",
+          "decode": "sw $v1, ($s4)"
+        },
+        {
+          "va": "0x1c4c2c",
+          "word": "0x12600006",
+          "decode": "beqz $s3, 0x1c4c48"
+        },
+        {
+          "va": "0x1c4c30",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1c4c34",
+          "word": "0xc7a00084",
+          "decode": "lwc1 $f0, 0x84($sp)"
+        },
+        {
+          "va": "0x1c4c38",
+          "word": "0x46000024",
+          "decode": "cvt.w.s $f0, $f0"
+        },
+        {
+          "va": "0x1c4c3c",
+          "word": "0x44030000",
+          "decode": "mfc1 $v1, $f0"
+        },
+        {
+          "va": "0x1c4c40",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x1c4c44",
+          "word": "0xae630000",
+          "decode": "sw $v1, ($s3)"
+        }
+      ]
+    },
+    {
+      "file": "imenu",
+      "start": "0x722884",
+      "end_exclusive": "0x7228f4",
+      "instructions": [
+        {
+          "va": "0x722884",
+          "word": "0x8e080008",
+          "decode": "lw $t0, 8($s0)"
+        },
+        {
+          "va": "0x722888",
+          "word": "0x3c030073",
+          "decode": "lui $v1, 0x73"
+        },
+        {
+          "va": "0x72288c",
+          "word": "0x26270088",
+          "decode": "addiu $a3, $s1, 0x88"
+        },
+        {
+          "va": "0x722890",
+          "word": "0x3c020073",
+          "decode": "lui $v0, 0x73"
+        },
+        {
+          "va": "0x722894",
+          "word": "0x2404001f",
+          "decode": "addiu $a0, $zero, 0x1f"
+        },
+        {
+          "va": "0x722898",
+          "word": "0x2405ffff",
+          "decode": "addiu $a1, $zero, -1"
+        },
+        {
+          "va": "0x72289c",
+          "word": "0x24060013",
+          "decode": "addiu $a2, $zero, 0x13"
+        },
+        {
+          "va": "0x7228a0",
+          "word": "0xac684310",
+          "decode": "sw $t0, 0x4310($v1)"
+        },
+        {
+          "va": "0x7228a4",
+          "word": "0xc0cf6bc",
+          "decode": "jal 0x33daf0"
+        },
+        {
+          "va": "0x7228a8",
+          "word": "0xac474318",
+          "decode": "sw $a3, 0x4318($v0)"
+        },
+        {
+          "va": "0x7228ac",
+          "word": "0x3c030073",
+          "decode": "lui $v1, 0x73"
+        },
+        {
+          "va": "0x7228b0",
+          "word": "0x3c020073",
+          "decode": "lui $v0, 0x73"
+        },
+        {
+          "va": "0x7228b4",
+          "word": "0x84634324",
+          "decode": "lh $v1, 0x4324($v1)"
+        },
+        {
+          "va": "0x7228b8",
+          "word": "0x2404001f",
+          "decode": "addiu $a0, $zero, 0x1f"
+        },
+        {
+          "va": "0x7228bc",
+          "word": "0x84424326",
+          "decode": "lh $v0, 0x4326($v0)"
+        },
+        {
+          "va": "0x7228c0",
+          "word": "0x282d",
+          "decode": "move $a1, $zero"
+        },
+        {
+          "va": "0x7228c4",
+          "word": "0x44830800",
+          "decode": "mtc1 $v1, $f1"
+        },
+        {
+          "va": "0x7228c8",
+          "word": "0x44820000",
+          "decode": "mtc1 $v0, $f0"
+        },
+        {
+          "va": "0x7228cc",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x7228d0",
+          "word": "0x46800b20",
+          "decode": "cvt.s.w $f12, $f1"
+        },
+        {
+          "va": "0x7228d4",
+          "word": "0xc0cf5b4",
+          "decode": "jal 0x33d6d0"
+        },
+        {
+          "va": "0x7228d8",
+          "word": "0x46800360",
+          "decode": "cvt.s.w $f13, $f0"
+        },
+        {
+          "va": "0x7228dc",
+          "word": "0x3c020073",
+          "decode": "lui $v0, 0x73"
+        },
+        {
+          "va": "0x7228e0",
+          "word": "0x3c060073",
+          "decode": "lui $a2, 0x73"
+        },
+        {
+          "va": "0x7228e4",
+          "word": "0x8c45432c",
+          "decode": "lw $a1, 0x432c($v0)"
+        },
+        {
+          "va": "0x7228e8",
+          "word": "0x24c64310",
+          "decode": "addiu $a2, $a2, 0x4310"
+        },
+        {
+          "va": "0x7228ec",
+          "word": "0xc0cf500",
+          "decode": "jal 0x33d400"
+        },
+        {
+          "va": "0x7228f0",
+          "word": "0x2404001f",
+          "decode": "addiu $a0, $zero, 0x1f"
+        }
+      ]
+    },
+    {
+      "file": "imenu",
+      "start": "0x733370",
+      "end_exclusive": "0x7333a4",
+      "instructions": [
+        {
+          "va": "0x733370",
+          "word": "0xc084e28",
+          "decode": "jal 0x2138a0"
+        },
+        {
+          "va": "0x733374",
+          "word": "0x0",
+          "decode": "nop "
+        },
+        {
+          "va": "0x733378",
+          "word": "0xc084e14",
+          "decode": "jal 0x213850"
+        },
+        {
+          "va": "0x73337c",
+          "word": "0x40802d",
+          "decode": "move $s0, $v0"
+        },
+        {
+          "va": "0x733380",
+          "word": "0x3c040045",
+          "decode": "lui $a0, 0x45"
+        },
+        {
+          "va": "0x733384",
+          "word": "0x3c050045",
+          "decode": "lui $a1, 0x45"
+        },
+        {
+          "va": "0x733388",
+          "word": "0x3c060045",
+          "decode": "lui $a2, 0x45"
+        },
+        {
+          "va": "0x73338c",
+          "word": "0x200382d",
+          "decode": "move $a3, $s0"
+        },
+        {
+          "va": "0x733390",
+          "word": "0x40402d",
+          "decode": "move $t0, $v0"
+        },
+        {
+          "va": "0x733394",
+          "word": "0x24849b00",
+          "decode": "addiu $a0, $a0, -0x6500"
+        },
+        {
+          "va": "0x733398",
+          "word": "0x24a5c1e0",
+          "decode": "addiu $a1, $a1, -0x3e20"
+        },
+        {
+          "va": "0x73339c",
+          "word": "0xc0cf710",
+          "decode": "jal 0x33dc40"
+        },
+        {
+          "va": "0x7333a0",
+          "word": "0x24c6c540",
+          "decode": "addiu $a2, $a2, -0x3ac0"
+        }
+      ]
+    },
+    {
+      "file": "imenu",
+      "start": "0x72e380",
+      "end_exclusive": "0x72e3a8",
+      "instructions": [
+        {
+          "va": "0x72e380",
+          "word": "0x1518c0",
+          "decode": "sll $v1, $s5, 3"
+        },
+        {
+          "va": "0x72e384",
+          "word": "0x161040",
+          "decode": "sll $v0, $s6, 1"
+        },
+        {
+          "va": "0x72e388",
+          "word": "0x2831821",
+          "decode": "addu $v1, $s4, $v1"
+        },
+        {
+          "va": "0x72e38c",
+          "word": "0x86280014",
+          "decode": "lh $t0, 0x14($s1)"
+        },
+        {
+          "va": "0x72e390",
+          "word": "0x621021",
+          "decode": "addu $v0, $v1, $v0"
+        },
+        {
+          "va": "0x72e394",
+          "word": "0x2785a2f8",
+          "decode": "addiu $a1, $gp, -0x5d08"
+        },
+        {
+          "va": "0x72e398",
+          "word": "0x8444002c",
+          "decode": "lh $a0, 0x2c($v0)"
+        },
+        {
+          "va": "0x72e39c",
+          "word": "0x260302d",
+          "decode": "move $a2, $s3"
+        },
+        {
+          "va": "0x72e3a0",
+          "word": "0xc0d0ca0",
+          "decode": "jal 0x343280"
+        },
+        {
+          "va": "0x72e3a4",
+          "word": "0x240382d",
+          "decode": "move $a3, $s2"
+        }
+      ]
+    }
+  ],
+  "continuation": {
+    "bounded_checkpoint": "Stop after six fit/two hold; no profiles/targets/build edits.",
+    "name_next": "Resolve/adjust two held names in a separately authorized layout implementation and test this exact list in game; then research other consumers independently.",
+    "descriptions_next": "Continue1D24F0→1D0C50→197140 to prove scrolling/queue and final window mutations; initial descriptor is not final behavior.",
+    "acquisition_next": "Trace actual grants/use and selected runtime node+0xc/read dispatch separately from static model/doc links."
+  }
+}

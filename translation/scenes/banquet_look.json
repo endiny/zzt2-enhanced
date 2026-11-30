@@ -1,0 +1,2218 @@
+{
+  "scene_id": "banquet_look",
+  "source_file": "M1_01_00.BIN",
+  "status": "meaning_checked_with_proposed_names",
+  "context": "Все106распознанныхLOOKпервойлокации. ЭторазныеNPC,реакции и состояния,неединыйразговор. Источникнумерации неустанавливаетпорядокисполнения.",
+  "speaker_status": "unknown_unless_confirmed_by_script",
+  "layout_status": "unwrapped_full_meaning_not_in_build",
+  "groups": [
+    {
+      "key": "all_banquet_look_states",
+      "entries": [
+        {
+          "id": "MES_01_01_00_006_LOOK",
+          "jp": "いやぁ　まったく　すばらしい都市ですなぁ\n地下から空を見上げたときは感動しましたよ",
+          "source_en": "I was pretty impressed when I saw\nthe sky from the underground.",
+          "target_en": "Oh, this really is a wonderful city. Looking up at the sky from underground was quite moving.",
+          "reason": "Восстановлены похвалагороду и эмоциональноевпечатление, не толькоUSimpressed.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 992384,
+            "jp_text_pointer_offset": 664708,
+            "jp_raw_hex": "82a282e2829f814082dc82c182bd82ad814082b782ce82e782b582a293738e7382c582b782c8829f0a926e89ba82a982e78bf382f08ca98fe382b082bd82c682ab82cd8ab493ae82b582dc82b582bd82e6",
+            "us_text_offset": 992848,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_007_LOOK",
+          "jp": "これほど大きな事業を成し遂げるなんて\nさすがは田辺知事ですね",
+          "source_en": "It's a great achievement for the Mayor \nto have accomplished such a project.",
+          "target_en": "Completing a project of this size... That's Governor Tanabe for you.",
+          "reason": "Сохраненыさすが иJPдолжность/фамилия.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 992512,
+            "jp_text_pointer_offset": 664740,
+            "jp_raw_hex": "82b182ea82d982c791e582ab82c88e968bc682f090ac82b5908b82b082e982c882f182c40a82b382b782aa82cd936395d3926d8e9682c582b782cb",
+            "us_text_offset": 992944,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_232_LOOK",
+          "jp": "現在の富坂市の発展は、\n知事なくしては考えられないでしょうな",
+          "source_en": "The development of Del Ray wouldn't have\nbeen possible without Mayor Goldstein.",
+          "target_en": "I don't think Tomisaka would have developed this far without the governor.",
+          "reason": "Независимая сверка: this far возвращает достигнутую нынешнюю степень развития 現在の発展, а I don't think сохраняет оценочность でしょう. Имя города восстановлено по JP; латинское чтение проектное.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 992608,
+            "jp_text_pointer_offset": 664772,
+            "jp_raw_hex": "8cbb8ddd82cc95788de28e7382cc94ad935782cd81410a926d8e9682c882ad82b582c482cd8d6c82a682e782ea82c882a282c582b582e582a482c8",
+            "us_text_offset": 993056,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_233_LOOK",
+          "jp": "田辺知事はもともと医者でしてね\n風土病の権威なんですよ",
+          "source_en": "The Mayor used to be a medical doctor.\nHe's an authority in endemic diseases.",
+          "target_en": "Governor Tanabe was originally a doctor, you know. He's an authority on endemic diseases.",
+          "reason": "Сохранён USсмысл; восстановленытитул/фамилия.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 992704,
+            "jp_text_pointer_offset": 664804,
+            "jp_raw_hex": "936395d3926d8e9682cd82e082c682e082c688e38ed282c582b582c482cb0a95979379956182cc8ca088d082c882f182c582b782e6",
+            "us_text_offset": 993168,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_234_LOOK",
+          "jp": "若い頃に風土病が蔓延した村に\n単身乗り込んで治療をしたって話ですよ",
+          "source_en": "I heard he went to a village and was \nable to treat a huge outbreak.",
+          "target_en": "I've heard that when he was young, he went alone to a village where an endemic disease had spread and treated the people.",
+          "reason": "Независимая сверка: 蔓延 — распространение болезни, без добавленного усиления ravaged. Сохранены молодой возраст, одиночный приезд, лечение и пересказ истории.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 992800,
+            "jp_text_pointer_offset": 664836,
+            "jp_raw_hex": "8ee182a28da082c995979379956182aa96a0898482b582bd91ba82c90a925090678fe682e88d9e82f182c58ea197c382f082b582bd82c182c4986282c582b782e6",
+            "us_text_offset": 993280,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_235_LOOK",
+          "jp": "できる人はやっぱり違いますね…",
+          "source_en": "I think there's a big difference between\npeople like him and ordinary people.",
+          "target_en": "People like him really are a cut above...",
+          "reason": "Похваласпособномучеловеку, безUSвыдуманнойдлиннойклассификации.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 992912,
+            "jp_text_pointer_offset": 664868,
+            "jp_raw_hex": "82c582ab82e9906c82cd82e282c182cf82e888e182a282dc82b782cb8163",
+            "us_text_offset": 993392,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_236_LOOK",
+          "jp": "田辺知事のやることには　夢がありますよね",
+          "source_en": "I think Mayor Goldstein is a visionary\nand indisputably a futurist.",
+          "target_en": "There's real vision behind everything Governor Tanabe does.",
+          "reason": "夢 — мечта/воодушевляющаяперспектива, неUSбесспорныйфутурист. Редакция естественности 2026-11-28: 夢があります — воодушевляющий масштаб/замысел, естественное vision; не добавлены US futurist и indisputably.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 992976,
+            "jp_text_pointer_offset": 664900,
+            "jp_raw_hex": "936395d3926d8e9682cc82e282e982b182c682c982cd814096b282aa82a082e882dc82b782e682cb",
+            "us_text_offset": 993504,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings",
+          "wording_reviews": [
+            {
+              "date": "2026-11-28",
+              "previous_target_en": "There's a sense of possibility in everything Governor Tanabe does.",
+              "reason": "夢があります — воодушевляющий масштаб/замысел, естественное vision; не добавлены US futurist и indisputably."
+            }
+          ]
+        },
+        {
+          "id": "MES_01_01_00_237_LOOK",
+          "jp": "普通に地下都市を造ると言っても　これほど\nワクワクするものにはならないでしょうな",
+          "source_en": "I don't think anyone but Mayor Goldstein\ncould have completed such a project.",
+          "target_en": "An ordinary underground city wouldn't be nearly this exciting.",
+          "reason": "Обычнаяподземнаязастройка несоздала бытакоговосторга; USподставляетисключительнуюспособностьполитика.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 993056,
+            "jp_text_pointer_offset": 664932,
+            "jp_raw_hex": "958192ca82c9926e89ba93738e7382f091a282e982c68cbe82c182c482e0814082b182ea82d982c70a838f834e838f834e82b782e982e082cc82c982cd82c882e782c882a282c582b582e582a482c8",
+            "us_text_offset": 993616,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_238_LOOK",
+          "jp": "そしてそれを実現する行動力・統率力\nいやあ　本当にすばらしい",
+          "source_en": "His dedication and leadership abilities\nare truly exceptional.",
+          "target_en": "And he has the drive and leadership to make it happen. Truly remarkable.",
+          "reason": "Сохранены行動力,統率力 и связьそれ с предыдущейтемой.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 993168,
+            "jp_text_pointer_offset": 664964,
+            "jp_raw_hex": "82bb82b582c482bb82ea82f08ec08cbb82b782e98d7393ae97cd8145939d97a697cd0a82a282e282a08140967b939682c982b782ce82e782b582a2",
+            "us_text_offset": 993728,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_242_LOOK",
+          "jp": "ずいぶん工事が遅れていたらしいですが\n何とか間に合ったようですね",
+          "source_en": "I heard there was a lot of construction\ndelays, but he completed on time.",
+          "target_en": "I hear construction was badly delayed, but it looks like they managed to finish in time.",
+          "reason": "Сохраненыらしい,よう иなんとか, бездобавленноголичногозавершениягубернатором.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 993264,
+            "jp_text_pointer_offset": 664996,
+            "jp_raw_hex": "82b882a282d482f18d488e9682aa927882ea82c482a282bd82e782b582a282c582b782aa0a89bd82c682a98ad482c98d8782c182bd82e682a482c582b782cb",
+            "us_text_offset": 993824,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_251_LOOK",
+          "jp": "内装がまだのところはあるみたいですね\nでも施設自体は完成していますよ",
+          "source_en": "I don't think the interior is finished,\nbut the construction is done.",
+          "target_en": "It seems some of the interior is still unfinished. But the facility itself is complete.",
+          "reason": "Сохраненычастьместиуверенностьвготовностисамойпостройки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 993360,
+            "jp_text_pointer_offset": 665028,
+            "jp_raw_hex": "93e0919582aa82dc82be82cc82c682b182eb82cd82a082e982dd82bd82a282c582b782cb0a82c582e08e7b90dd8ea991cc82cd8aae90ac82b582c482a282dc82b782e6",
+            "us_text_offset": 993936,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_244_LOOK",
+          "jp": "田辺知事もメンツがありますからな\n年を越すのは避けたかったんでしょう",
+          "source_en": "Mayor Goldstein wanted the project done\nby the end of the year no matter what.",
+          "target_en": "Governor Tanabe has his reputation to think of. I suppose he wanted it done before the end of the year.",
+          "reason": "Восстановленымотивсохранениялица и предположениеでしょう.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 993472,
+            "jp_text_pointer_offset": 665060,
+            "jp_raw_hex": "936395d3926d8e9682e083818393836382aa82a082e882dc82b782a982e782c80a944e82f0897a82b782cc82cd94f082af82bd82a982c182bd82f182c582b582e582a4",
+            "us_text_offset": 994048,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_442_LOOK",
+          "jp": "富坂市は最近　雨続きですな…",
+          "source_en": "It's been raining a lot in Del Ray...",
+          "target_en": "It's been raining nonstop in Tomisaka lately...",
+          "reason": "Сохранено雨続き,JPгородвместоDelRay.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 993584,
+            "jp_text_pointer_offset": 665092,
+            "jp_raw_hex": "95788de28e7382cd8dc58bdf8140894a91b182ab82c582b782c88163",
+            "us_text_offset": 994160,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_443_LOOK",
+          "jp": "子供の頃から　ここに住んでいますが\nこんなに降るのは初めてですよ",
+          "source_en": "I've lived here since I was a child and\nI've never seen it rain like this.",
+          "target_en": "I've lived here since I was a child, and I've never seen it rain like this.",
+          "reason": "Сохранён соответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 993648,
+            "jp_text_pointer_offset": 665124,
+            "jp_raw_hex": "8e718b9f82cc8da082a982e7814082b182b182c98f5a82f182c582a282dc82b782aa0a82b182f182c882c98d7e82e982cc82cd8f8982df82c482c582b782e6",
+            "us_text_offset": 994240,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_444_LOOK",
+          "jp": "地下の街は大丈夫なんですか？\n水が流れ込んだりとか…",
+          "source_en": "How's the underground city? \nI hope it doesn't flood.",
+          "target_en": "Is the underground city safe? What if water starts flowing in...?",
+          "reason": "Сохранён вопрособопасности, неответилиутверждение.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 993744,
+            "jp_text_pointer_offset": 665156,
+            "jp_raw_hex": "926e89ba82cc8a5882cd91e58fe4957682c882f182c582b782a981480a908582aa97ac82ea8d9e82f182be82e882c682a98163",
+            "us_text_offset": 994352,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_450_LOOK",
+          "jp": "海が流れ込んでこないかぎり\nジオシティは大丈夫ですよ",
+          "source_en": "As long as seawater doesn't get in,\nGeo City will be fine.",
+          "target_en": "As long as seawater doesn't get in, Geo City will be fine.",
+          "reason": "Сохранён соответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 993840,
+            "jp_text_pointer_offset": 665188,
+            "jp_raw_hex": "8a4382aa97ac82ea8d9e82f182c582b182c882a282a982ac82e80a8357834983568365834282cd91e58fe4957682c582b782e6",
+            "us_text_offset": 994448,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_445_LOOK",
+          "jp": "そうだ、予防接種には行かれましたか？\nインフルエンザ　流行っているらしいですよ",
+          "source_en": "Did you get your flu shot?\nI heard it's really going around.",
+          "target_en": "By the way, have you had your flu shot? I hear the flu's going around.",
+          "reason": "Сохраненывопросипересказслуха.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 993936,
+            "jp_text_pointer_offset": 665220,
+            "jp_raw_hex": "82bb82a482be8141975c966890da8eed82c982cd8d7382a982ea82dc82b582bd82a981480a834383938374838b834783938355814097ac8d7382c182c482a282e982e782b582a282c582b782e6",
+            "us_text_offset": 994544,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_446_LOOK",
+          "jp": "そういえば　うちの子供の学校、\nこのまえ学級閉鎖がありましたよ",
+          "source_en": "Speaking of that, my kid's classes \nat school have been cancelled.",
+          "target_en": "Speaking of that, my child's class was closed the other day.",
+          "reason": "Сохраненыоднозакрытие,класс и недавниймомент; не всяшкола.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994048,
+            "jp_text_pointer_offset": 665252,
+            "jp_raw_hex": "82bb82a482a282a682ce814082a482bf82cc8e718b9f82cc8a778d5a81410a82b182cc82dc82a68a778b8995c28dbd82aa82a082e882dc82b582bd82e6",
+            "us_text_offset": 994640,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_447_LOOK",
+          "jp": "そんなに大変なんですか？\nただねぇ　年末で忙しくて…",
+          "source_en": "Is it really that bad? \nI don't have the time to get a shot.",
+          "target_en": "Is it really that bad? It's just that I'm so busy at the end of the year...",
+          "reason": "Восстановленыреференскконцугода и оборванноеобъяснение.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994144,
+            "jp_text_pointer_offset": 665284,
+            "jp_raw_hex": "82bb82f182c882c991e595cf82c882f182c582b782a981480a82bd82be82cb82a58140944e969682c5965a82b582ad82c48163",
+            "us_text_offset": 994752,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_068_LOOK",
+          "jp": "…先ほどちょっと揺れたような…？",
+          "source_en": ".... Did you just feel that!?\nThe ground shook.",
+          "target_en": "...Did it just shake a little...?",
+          "reason": "Сохранённеуверенныйвопрос, неUSутверждениеземлетрясения.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994240,
+            "jp_text_pointer_offset": 665316,
+            "jp_raw_hex": "816390e682d982c782bf82e582c182c6976882ea82bd82e682a482c881638148",
+            "us_text_offset": 994848,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_069_LOOK",
+          "jp": "そうですか？\n少し飲み過ぎなんじゃありません？",
+          "source_en": "What!?\nHow many drinks have you had?",
+          "target_en": "Really? Maybe you've had a little too much to drink?",
+          "reason": "Сохранённамёкчерезпредположение, неUSвопросскольковыпито.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994320,
+            "jp_text_pointer_offset": 665348,
+            "jp_raw_hex": "82bb82a482c582b782a981480a8fad82b588f982dd89df82ac82c882f182b682e182a082e882dc82b982f18148",
+            "us_text_offset": 994928,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_071_LOOK",
+          "jp": "そういえばこの会場、非常時には\nシェルターとしても使えるらしいですよ",
+          "source_en": "I heard this hall could be used \nas an emergency shelter.",
+          "target_en": "By the way, I hear this hall can also be used as a shelter in an emergency.",
+          "reason": "Сохранён соответствующийUS сそういえば.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994400,
+            "jp_text_pointer_offset": 665380,
+            "jp_raw_hex": "82bb82a482a282a682ce82b182cc89ef8fea814194f18fed8e9e82c982cd0a83568346838b835e815b82c682b582c482e08e6782a682e982e782b582a282c582b782e6",
+            "us_text_offset": 995008,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_072_LOOK",
+          "jp": "安心ですね…　とは言っても\nそんなこと起きない方がいいですよねぇ",
+          "source_en": "It's a good idea, but I pray it's \nnever used in that way.",
+          "target_en": "That's reassuring... Though I'd rather nothing like that happened.",
+          "reason": "Сохраненызаверениеипожелание, безUSмолитвы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994512,
+            "jp_text_pointer_offset": 665412,
+            "jp_raw_hex": "88c0905382c582b782cb8163814082c682cd8cbe82c182c482e00a82bb82f182c882b182c68b4e82ab82c882a295fb82aa82a282a282c582b782e682cb82a5",
+            "us_text_offset": 995104,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_260_LOOK",
+          "jp": "今揺れませんでしたか？",
+          "source_en": "Did you feel the earthquake?",
+          "target_en": "Did it just shake?",
+          "reason": "JPговоритотолчке, непоставленномдиагнозеземлетрясения.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994608,
+            "jp_text_pointer_offset": 665444,
+            "jp_raw_hex": "8da1976882ea82dc82b982f182c582b582bd82a98148",
+            "us_text_offset": 995200,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_261_LOOK",
+          "jp": "え　ええ　でも　大丈夫ですよ\nそんな簡単に壊れるものでもないでしょう",
+          "source_en": "Yeah, but we're gonna be fine.\nI'm sure this building is safe.",
+          "target_en": "Y-yes, but it'll be all right. Surely it wouldn't fall apart that easily.",
+          "reason": "Сохраненызапинка,успокоение и предположительноесуждение.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994672,
+            "jp_text_pointer_offset": 665476,
+            "jp_raw_hex": "82a6814082a682a6814082c582e0814091e58fe4957682c582b782e60a82bb82f182c88ac8925082c989f382ea82e982e082cc82c582e082c882a282c582b582e582a4",
+            "us_text_offset": 995264,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_073_LOOK",
+          "jp": "昨日　山の方で土砂崩れがあったでしょう",
+          "source_en": "Did you hear the news about the\nmudslide yesterday?",
+          "target_en": "There was a landslide up in the mountains yesterday, remember?",
+          "reason": "Восстановленыгоры и отсылкакнедавнемусобытию.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994784,
+            "jp_text_pointer_offset": 665508,
+            "jp_raw_hex": "8df093fa81408e5282cc95fb82c593798dbb95f682ea82aa82a082c182bd82c582b582e582a4",
+            "us_text_offset": 995360,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_074_LOOK",
+          "jp": "ニュースで見ました\nでもけが人が出なかったのは幸いでしたな",
+          "source_en": "I saw it on TV.\nI'm so glad nobody was hurt.",
+          "target_en": "I saw it on the news. It's lucky no one was hurt.",
+          "reason": "Сохранён соответствующийUS, newsнеограниченоTV.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994864,
+            "jp_text_pointer_offset": 665540,
+            "jp_raw_hex": "836a8385815b835882c58ca982dc82b582bd0a82c582e082af82aa906c82aa8f6f82c882a982c182bd82cc82cd8d4b82a282c582b582bd82c8",
+            "us_text_offset": 995456,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_075_LOOK",
+          "jp": "まったく　いつまで降るんでしょうねぇ…",
+          "source_en": "I wonder how long this rain will last...",
+          "target_en": "Honestly, how much longer is this rain going to last...?",
+          "reason": "Сохранён соответствующийUSсдосадойまったく.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 994960,
+            "jp_text_pointer_offset": 665572,
+            "jp_raw_hex": "82dc82c182bd82ad814082a282c282dc82c58d7e82e982f182c582b582e582a482cb82a58163",
+            "us_text_offset": 995536,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_258_LOOK",
+          "jp": "そちらの社長は？　欠席ですか？",
+          "source_en": "Where's your CEO?\nI don't see him here.\n",
+          "target_en": "What about your company president? Aren't they attending?",
+          "reason": "Независимая сверка: 欠席ですか спрашивает об отсутствии на мероприятии, а не о будущем прибытии. Пол президента не установлен в JP; singular they не закрепляет US him.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995040,
+            "jp_text_pointer_offset": 665604,
+            "jp_raw_hex": "82bb82bf82e782cc8ed092b782cd814881408c8790c882c582b782a98148",
+            "us_text_offset": 995616,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_259_LOOK",
+          "jp": "流行のインフルエンザにかかりまして…\n皆様によろしくと",
+          "source_en": "He's at home sick with the flu. \nHe sends everyone his greetings.",
+          "target_en": "They caught the flu going around... They send everyone their regards.",
+          "reason": "Независимая сверка: пол президента не установлен в JP; согласованы singular they с258/008. Сохранены болезнь и привет, без US местонахождения дома.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995104,
+            "jp_text_pointer_offset": 665636,
+            "jp_raw_hex": "97ac8d7382cc834383938374838b83478393835582c982a982a982e882dc82b582c481630a8a46976c82c982e682eb82b582ad82c6",
+            "us_text_offset": 995696,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_008_LOOK",
+          "jp": "今年のは感染力が強いらしいから\n休んで賢明でしたよ",
+          "source_en": "I've heard it's really contagious this\nyear, it's good that he didn't come.",
+          "target_en": "I hear it's very contagious this year, so it was wise of them to stay away.",
+          "reason": "Независимая сверка: singular they согласовано с неназванным по полу президентом компании из258/259. Сохранены сведения сらしい и оценка решения не приходить.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995200,
+            "jp_text_pointer_offset": 665668,
+            "jp_raw_hex": "8da1944e82cc82cd8ab490f597cd82aa8bad82a282e782b582a282a982e70a8b7882f182c58cab96be82c582b582bd82e6",
+            "us_text_offset": 995808,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_076_LOOK",
+          "jp": "秘書が呼びに来たときの田辺知事の態度\nおかしくなかったか？",
+          "source_en": "Do you think Mayor Goldstein acted weird \nwhen his secretary came and got him?",
+          "target_en": "Didn't Governor Tanabe act strangely when his secretary came to get him?",
+          "reason": "Сохраненывопросинаблюдение,JPтитул/фамилия.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995344,
+            "jp_text_pointer_offset": 665732,
+            "jp_raw_hex": "94e98f9182aa8cc482d182c9978882bd82c682ab82cc936395d3926d8e9682cc91d493780a82a882a982b582ad82c882a982c182bd82a98148",
+            "us_text_offset": 995952,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_077_LOOK",
+          "jp": "そうか？　年末で忙しいだけだろ",
+          "source_en": "No, not really... I think he's very \nbusy and has a lot going on right now.",
+          "target_en": "Did he? He's probably just busy with the end of the year.",
+          "reason": "Сохраненывероятность иконецгода.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995440,
+            "jp_text_pointer_offset": 665764,
+            "jp_raw_hex": "82bb82a482a981488140944e969682c5965a82b582a282be82af82be82eb",
+            "us_text_offset": 996064,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_078_LOOK",
+          "jp": "知事\nちょっと焦ってたような気がするんだが…",
+          "source_en": "I think the Mayor was a little upset...",
+          "target_en": "I thought the governor seemed a little flustered...",
+          "reason": "焦る — встревожен/растерян, неспростоогорчёнUSupset.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995504,
+            "jp_text_pointer_offset": 665796,
+            "jp_raw_hex": "926d8e960a82bf82e582c182c68fc582c182c482bd82e682a482c88b4382aa82b782e982f182be82aa8163",
+            "us_text_offset": 996176,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_079_LOOK",
+          "jp": "あの知事が焦ったりするかよ\nそれこそ気のせいだよ",
+          "source_en": "Do you really think so?\nI don't think it's possible.",
+          "target_en": "Him, flustered? You're imagining things.",
+          "reason": "Восстановленыриторическийвопрос и прямое気のせい.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995584,
+            "jp_text_pointer_offset": 665828,
+            "jp_raw_hex": "82a082cc926d8e9682aa8fc582c182bd82e882b782e982a982e60a82bb82ea82b182bb8b4382cc82b982a282be82e6",
+            "us_text_offset": 996256,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_179_LOOK",
+          "jp": "よし！　うまくできた\nえっと　次は…",
+          "source_en": "Good! Well done...\nWhat's next?",
+          "target_en": "All right! That turned out well. Now, what's next...?",
+          "reason": "うまくできた можетсамооценкаработы; неадресуетсядругомуwell done.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995664,
+            "jp_text_pointer_offset": 665860,
+            "jp_raw_hex": "82e682b58149814082a482dc82ad82c582ab82bd0a82a682c182c681408e9f82cd8163",
+            "us_text_offset": 996352,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_176_LOOK",
+          "jp": "今　忙しいんだ\n後にしてくれないか",
+          "source_en": "I'm busy now...\nCome back later.",
+          "target_en": "I'm busy now. Could you come back later?",
+          "reason": "Сохранена просьбаUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995744,
+            "jp_text_pointer_offset": 665892,
+            "jp_raw_hex": "8da18140965a82b582a282f182be0a8ce382c982b582c482ad82ea82c882a282a9",
+            "us_text_offset": 996416,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_181_LOOK",
+          "jp": "こ　この皿洗ったら止まりそうです！",
+          "source_en": "It looks like the water \npressure is dropping.",
+          "target_en": "I-I think the water will stop once I've washed this plate!",
+          "reason": "Независимая сверка: 洗ったら задаёт момент после/по завершении мытья этой тарелки, а не by the time с возможным прекращением раньше. Сохранены запинка, тарелка и предположительное そう.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995824,
+            "jp_text_pointer_offset": 665924,
+            "jp_raw_hex": "82b1814082b182cc8e4d90f482c182bd82e78e7e82dc82e882bb82a482c582b78149",
+            "us_text_offset": 996496,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_293_LOOK",
+          "jp": "水？　今それどころじゃないんだ\n料理長に聞いてくれ",
+          "source_en": "What? I'm too busy! \nGo ask the head chef.",
+          "target_en": "Water? I can't deal with that now. Ask the head chef.",
+          "reason": "Восстановленвопросоводе;сохраненоUSпоручение.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 995904,
+            "jp_text_pointer_offset": 665956,
+            "jp_raw_hex": "9085814881408da182bb82ea82c782b182eb82b682e182c882a282f182be0a97bf979d92b782c995b782a282c482ad82ea",
+            "us_text_offset": 996576,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_294_LOOK",
+          "jp": "料理長？\nあぁ　そこで電話してるよ",
+          "source_en": "The head chef?\nHe's on the phone over there.",
+          "target_en": "The head chef? He's on the phone over there.",
+          "reason": "Сохранён соответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996000,
+            "jp_text_pointer_offset": 665988,
+            "jp_raw_hex": "97bf979d92b781480a82a0829f814082bb82b182c59364986282b582c482e982e6",
+            "us_text_offset": 996656,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_182_LOOK",
+          "jp": "水漏れ？　何言ってるんだ\nこっちは水道が止まって大変なんだよ！",
+          "source_en": "I can't help you with that now.\nWe have our own water problem.",
+          "target_en": "A leak? What are you talking about? We've got enough trouble with the water cut off here!",
+          "reason": "Восстановленоотключениеводы и реакция,USразмываетдосвоейпроблемы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996128,
+            "jp_text_pointer_offset": 666052,
+            "jp_raw_hex": "9085985282ea8148814089bd8cbe82c182c482e982f182be0a82b182c182bf82cd908593b982aa8e7e82dc82c182c491e595cf82c882f182be82e68149",
+            "us_text_offset": 996800,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_183_LOOK",
+          "jp": "通路で水漏れ？　水道の水が漏れてるのか？",
+          "source_en": "Why is water leaking into the aisle?\nThere must be a broken pipe.",
+          "target_en": "A leak in the corridor? Is it water from the pipes?",
+          "reason": "Сохраненыдвавопроса; USдобавляетуверенностьвполомке.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996224,
+            "jp_text_pointer_offset": 666084,
+            "jp_raw_hex": "92ca984882c59085985282ea81488140908593b982cc908582aa985282ea82c482e982cc82a98148",
+            "us_text_offset": 996896,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_058_LOOK",
+          "jp": "会場へ？　何かあるのかね？",
+          "source_en": "Huh, back to the hall?\nWhat's going on?",
+          "target_en": "To the hall? Is something going on?",
+          "reason": "СохранёнсоответствующийUSбезнеподтверждённоговозвратаback.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996304,
+            "jp_text_pointer_offset": 666116,
+            "jp_raw_hex": "89ef8fea82d68148814089bd82a982a082e982cc82a982cb8148",
+            "us_text_offset": 997008,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_059_LOOK",
+          "jp": "とりあえず　皆さん　行きましょうか",
+          "source_en": "Well, I guess we should go then.",
+          "target_en": "Well, let's all go for now.",
+          "reason": "Сохраненыприглашениевсемитекущеерешениеとりあえず.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996368,
+            "jp_text_pointer_offset": 666148,
+            "jp_raw_hex": "82c682e882a082a682b881408a4682b382f181408d7382ab82dc82b582e582a482a9",
+            "us_text_offset": 997088,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_060_LOOK",
+          "jp": "会場に行けばよいのかね？\nわかったよ",
+          "source_en": "I need to go back to the hall? \nOh, all right.",
+          "target_en": "We should go to the hall? All right.",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996448,
+            "jp_text_pointer_offset": 666180,
+            "jp_raw_hex": "89ef8fea82c98d7382af82ce82e682a282cc82a982cb81480a82ed82a982c182bd82e6",
+            "us_text_offset": 997168,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_269_LOOK",
+          "jp": "なんでしょう\n何か発表でもあるんでしょうか",
+          "source_en": "I wonder if they're planning on making \nsome sort of announcement.",
+          "target_en": "I wonder what's going on. Are they making some sort of announcement?",
+          "reason": "Сохраненысвязанныевопросы,USвцеломподходит.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996528,
+            "jp_text_pointer_offset": 666212,
+            "jp_raw_hex": "82c882f182c582b582e582a40a89bd82a994ad955c82c582e082a082e982f182c582b582e582a482a9",
+            "us_text_offset": 997248,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_061_LOOK",
+          "jp": "そうだ、さっき[C,7]トイレ[C,15]に\n[C,7]田辺先生の秘書[C,15]の方が入って行ったぞ",
+          "source_en": "I just saw [C,7]Mayor Goldstein's assistant[C,15]\ngoing into the [C,7]restroom[C,15].",
+          "target_en": "Oh, [C,7]Governor Tanabe's secretary[C,15] just went into the [C,7]restroom[C,15].",
+          "reason": "JPцветовыекомандысемантическиподсвечиваюттуалет и секретаря; порядокидентичныхC7/C15сохраняется, расположениефразанглийское.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996608,
+            "jp_text_pointer_offset": 666244,
+            "jp_raw_hex": "82bb82a482be814182b382c182ab5b432c375d83678343838c5b432c31355d82c90a5b432c375d936395d390e690b682cc94e98f915b432c31355d82cc95fb82aa93fc82c182c48d7382c182bd82bc",
+            "us_text_offset": 997360,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_062_LOOK",
+          "jp": "その方にも　声をかけたらどうだい",
+          "source_en": "Why don't you go get him, too?",
+          "target_en": "Why don't you let that person know, too?",
+          "reason": "その方 невысказываетпол;US himнепереносится.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996720,
+            "jp_text_pointer_offset": 666276,
+            "jp_raw_hex": "82bb82cc95fb82c982e0814090ba82f082a982af82bd82e782c782a482be82a2",
+            "us_text_offset": 997488,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_481_LOOK",
+          "jp": "…ところで\nそのリュックは何か意味があるのかい？",
+          "source_en": "....What's up with the backpack?",
+          "target_en": "...By the way, is there some reason you're wearing that backpack?",
+          "reason": "Сохранёнвопрособуместности/смыслерюкзака.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996800,
+            "jp_text_pointer_offset": 666308,
+            "jp_raw_hex": "816382c682b182eb82c50a82bb82cc838a83858362834e82cd89bd82a988d396a182aa82a082e982cc82a982a28148",
+            "us_text_offset": 997552,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_482_LOOK",
+          "jp": "？　なんだ君　そんなもの背負って\nふざけているのかね？",
+          "source_en": "Hey! \nWhat's the backpack for?",
+          "target_en": "What? Why are you wearing that? Are you fooling around?",
+          "reason": "Восстановленупрёкふざけている,безинтерпретациипричины.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996880,
+            "jp_text_pointer_offset": 666340,
+            "jp_raw_hex": "8148814082c882f182be8c4e814082bb82f182c882e082cc9477958982c182c40a82d382b482af82c482a282e982cc82a982cb8148",
+            "us_text_offset": 997632,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_483_LOOK",
+          "jp": "会場に行けばよいのかね\nわかったよ",
+          "source_en": "I need to go back to the hall?\nOh, okay!",
+          "target_en": "We should go to the hall? All right.",
+          "reason": "JPпочтидословноповторяет060; единаяредакция.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 996976,
+            "jp_text_pointer_offset": 666372,
+            "jp_raw_hex": "89ef8fea82c98d7382af82ce82e682a282cc82a982cb0a82ed82a982c182bd82e6",
+            "us_text_offset": 997696,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_335_LOOK",
+          "jp": "どうしてこんなことに…",
+          "source_en": "Why is this happening...?",
+          "target_en": "Why is this happening...?",
+          "reason": "Независимая сверка: корректный US сохранён; прежняя перефразировка How did it come to this не требовалась.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 997056,
+            "jp_text_pointer_offset": 666404,
+            "jp_raw_hex": "82c782a482b582c482b182f182c882b182c682c98163",
+            "us_text_offset": 997776,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_339_LOOK",
+          "jp": "あぁ…　もうダメなんだ",
+          "source_en": "Oh no! \nWe're all going to die!",
+          "target_en": "Oh... It's hopeless.",
+          "reason": "JPговоритобезнадёжности,недобавляетUSвсемсмерть.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 997120,
+            "jp_text_pointer_offset": 666436,
+            "jp_raw_hex": "82a0829f8163814082e082a4835f838182c882f182be",
+            "us_text_offset": 997840,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_340_LOOK",
+          "jp": "そうだな…\nおしまいだ…",
+          "source_en": "You're right!\nIt's all over!",
+          "target_en": "Yes... It's all over...",
+          "reason": "СохранёнсмыслUSспаузами.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 997184,
+            "jp_text_pointer_offset": 666468,
+            "jp_raw_hex": "82bb82a482be82c881630a82a882b582dc82a282be8163",
+            "us_text_offset": 997904,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_341_LOOK",
+          "jp": "情けないこと言わないで！\nこっちまで不安になるじゃないの！",
+          "source_en": "Stop it!\nYou're freaking me out!",
+          "target_en": "Don't talk like that! You're making me anxious, too!",
+          "reason": "Сохранёнупрёкивлияниенаговорящего.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 997248,
+            "jp_text_pointer_offset": 666500,
+            "jp_raw_hex": "8fee82af82c882a282b182c68cbe82ed82c882a282c581490a82b182c182bf82dc82c5957388c082c982c882e982b682e182c882a282cc8149",
+            "us_text_offset": 997968,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_346_LOOK",
+          "jp": "私のドレスが汚れてしまいましたわ…\n弁償していただきましょう！",
+          "source_en": "Look at my new dress! It's filthy... \nI better get the cleaning reimbursed.",
+          "target_en": "My dress is filthy... You'll have to compensate me!",
+          "reason": "JPтребуетвозмещения,неуточняетUSстоимостьчистки/newdress.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 997344,
+            "jp_text_pointer_offset": 666532,
+            "jp_raw_hex": "8e8482cc8368838c835882aa899882ea82c482b582dc82a282dc82b582bd82ed81630a95d98f9e82b582c482a282bd82be82ab82dc82b582e582a48149",
+            "us_text_offset": 998048,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_347_LOOK",
+          "jp": "そんなこと言っている場合じゃないのに…",
+          "source_en": "This isn't the time for that...",
+          "target_en": "This isn't the time for that...",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 997440,
+            "jp_text_pointer_offset": 666564,
+            "jp_raw_hex": "82bb82f182c882b182c68cbe82c182c482a282e98fea8d8782b682e182c882a282cc82c98163",
+            "us_text_offset": 998160,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_348_LOOK",
+          "jp": "このさき　どうなるのかしら…",
+          "source_en": "I wonder what's going to happen next...",
+          "target_en": "I wonder what's going to happen next...",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 997520,
+            "jp_text_pointer_offset": 666596,
+            "jp_raw_hex": "82b182cc82b382ab814082c782a482c882e982cc82a982b582e78163",
+            "us_text_offset": 998224,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_349_LOOK",
+          "jp": "最新の技術で作られているんだ\nきっと大丈夫だよ…",
+          "source_en": "It's okay... this facility was constructed\nusing cutting-edge technology.",
+          "target_en": "It was built with the latest technology. I'm sure we'll be all right...",
+          "reason": "СохранёнопущенныйUSвыводуспокоения.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 997584,
+            "jp_text_pointer_offset": 666628,
+            "jp_raw_hex": "8dc5905682cc8b5a8f7082c58dec82e782ea82c482a282e982f182be0a82ab82c182c691e58fe4957682be82e68163",
+            "us_text_offset": 998304,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_390_LOOK",
+          "jp": "あと　ちょっとなんだけどなー\n壁の穴…",
+          "source_en": "Wow, I can see everything...",
+          "target_en": "Just a little more... That hole in the wall...",
+          "reason": "JPнеутверждаетUSIcanseeeverything;точноедействиепоэтойфразенеустановлено.",
+          "questions": [
+            "Фрагментарная фраза о дыре в стене не устанавливает, что именно осталось сделать; целевой текст не добавляет действие или US утверждение о видимости всего."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 997664,
+            "jp_text_pointer_offset": 666660,
+            "jp_raw_hex": "82a082c6814082bf82e582c182c682c882f182be82af82c782c8815b0a95c782cc8c8a8163",
+            "us_text_offset": 998416,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_391_LOOK",
+          "jp": "あっ！　…と　…いや　なんでもないよ",
+          "source_en": "Huh, what!?\nNo, it's nothing.",
+          "target_en": "Oh! Uh... No, it's nothing.",
+          "reason": "Сохраненыотговоркаизапинки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 997744,
+            "jp_text_pointer_offset": 666692,
+            "jp_raw_hex": "82a082c181498140816382c68140816382a282e2814082c882f182c582e082c882a282e6",
+            "us_text_offset": 998480,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_406_LOOK",
+          "jp": "え？\nなっ…　なんのこと？",
+          "source_en": "Huh!?\nWhat are you talking about?",
+          "target_en": "Huh? W-what are you talking about?",
+          "reason": "СохранёнсоответствующийUSсзапинкой.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 998176,
+            "jp_text_pointer_offset": 667236,
+            "jp_raw_hex": "82a681480a82c882c18163814082c882f182cc82b182c68148",
+            "us_text_offset": 998976,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_407_LOOK",
+          "jp": "ちょっとやめてくれよ！\n君だってのぞいたんだろ！",
+          "source_en": "Hey, stop! \nYou saw it, didn't you?",
+          "target_en": "Hey, stop it! You peeked too, right?",
+          "reason": "のぞく — подглядывать, анепростоUSsawit.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 998240,
+            "jp_text_pointer_offset": 667268,
+            "jp_raw_hex": "82bf82e582c182c682e282df82c482ad82ea82e681490a8c4e82be82c182c482cc82bc82a282bd82f182be82eb8149",
+            "us_text_offset": 999056,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_408_LOOK",
+          "jp": "だろ？\n男だったらやっぱり…",
+          "source_en": "Ha, ha!\nI knew you would like it.",
+          "target_en": "Right? I mean, if you're a man...",
+          "reason": "Сохраненанезавершённаягендернаяреплика,безUSсмехаиутвержденияпонравилось.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 998320,
+            "jp_text_pointer_offset": 667300,
+            "jp_raw_hex": "82be82eb81480a926a82be82c182bd82e782e282c182cf82e88163",
+            "us_text_offset": 999136,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_409_LOOK",
+          "jp": "みんなには内緒だぞ",
+          "source_en": "Don't tell anyone!",
+          "target_en": "Don't tell anyone!",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 998384,
+            "jp_text_pointer_offset": 667332,
+            "jp_raw_hex": "82dd82f182c882c982cd93e08f8f82be82bc",
+            "us_text_offset": 999216,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_515_LOOK",
+          "jp": "年末はやっぱり忙しいなあ",
+          "source_en": "We're always busy this time of the year.",
+          "target_en": "It really is busy at the end of the year.",
+          "reason": "Сохранёнконецгода.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 998928,
+            "jp_text_pointer_offset": 667684,
+            "jp_raw_hex": "944e969682cd82e282c182cf82e8965a82b582a282c882a0",
+            "us_text_offset": 999856,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_516_LOOK",
+          "jp": "ああ　早く嫁と子供にも\nおいしいご飯食べさせてやりたいなあ",
+          "source_en": "...I just want to go home and \nspend time with my family.",
+          "target_en": "Yeah. I can't wait to treat my wife and kids to a good meal, too.",
+          "reason": "Независимая сверка: 食べさせる означает дать поесть/накормить, но не утверждает, что говорящий сам приготовит еду. Сохранены жена, дети, хорошая еда, желание сделать это скорее и も. Редакция естественности 2026-11-28: おいしいご飯食べさせてやりたい: естественное treat ... to a good meal. Не утверждается, что он готовит сам или ведёт семью в ресторан.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 998992,
+            "jp_text_pointer_offset": 667716,
+            "jp_raw_hex": "82a082a08140918182ad89c582c68e718b9f82c982e00a82a882a282b582a282b294d1904882d782b382b982c482e282e882bd82a282c882a0",
+            "us_text_offset": 999936,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "wording_reviews": [
+            {
+              "date": "2026-11-28",
+              "previous_target_en": "Yeah. I can't wait to give my wife and kids a good meal, too.",
+              "reason": "おいしいご飯食べさせてやりたい: естественное treat ... to a good meal. Не утверждается, что он готовит сам или ведёт семью в ресторан."
+            }
+          ]
+        },
+        {
+          "id": "MES_01_01_00_517_LOOK",
+          "jp": "これだけ大きなパーティーは初めてだから\nちょっと緊張するなぁ",
+          "source_en": "I've never cooked for \na party of this size.",
+          "target_en": "I've never been at a party this big before. I'm a little nervous.",
+          "reason": "Независимая сверка: JP не устанавливает профессию или работу на приёме. Не утверждается ни US cooked, ни прежнее draft worked; сохранены впервые такой крупный приём и волнение.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 999088,
+            "jp_text_pointer_offset": 667748,
+            "jp_raw_hex": "82b182ea82be82af91e582ab82c88370815b83658342815b82cd8f8982df82c482be82a982e70a82bf82e582c182c68bd992a382b782e982c8829f",
+            "us_text_offset": 1000032,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_518_LOOK",
+          "jp": "ああ　早く帰って\nビールが飲みたい",
+          "source_en": "I just want to go home and\ndrink some beer.",
+          "target_en": "Ah, I just want to go home and drink some beer.",
+          "reason": "Независимая сверка: сохранены корректные слова US drink some beer вместо необязательной замены на have a beer. Добавлено соответствующее JP ああ междометие.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 999184,
+            "jp_text_pointer_offset": 667780,
+            "jp_raw_hex": "82a082a08140918182ad8b4182c182c40a8372815b838b82aa88f982dd82bd82a2",
+            "us_text_offset": 1000112,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_139_LOOK",
+          "jp": "富坂市“ジオシティ”のミニチュアモデルだ\nこれによると…",
+          "source_en": "According to this, it's a miniature \nmodel of \"Geo City.\"",
+          "target_en": "A miniature model of Tomisaka's \"Geo City.\" According to this...",
+          "reason": "Сохранёнгород и началообъясненияпоследующих188/189.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1000048,
+            "jp_text_pointer_offset": 668388,
+            "jp_raw_hex": "95788de28e73816783578349835683658342816882cc837e836a83608385834183828366838b82be0a82b182ea82c982e682e982c68163",
+            "us_text_offset": 1001088,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_188_LOOK",
+          "jp": "富坂市には“ジオセクション”という\n巨大な地下建造物がいくつかあり…",
+          "source_en": "There are several underground structures\nin Del Ray called \"Geo Districts.\"",
+          "target_en": "Tomisaka has several huge underground structures called \"Geo Sections\"...",
+          "reason": "СохраненыJPтермин иразмер;неUSGeoDistricts.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1000144,
+            "jp_text_pointer_offset": 668420,
+            "jp_raw_hex": "95788de28e7382c982cd816783578349835a834e835683878393816882c682a282a40a8b9091e582c8926e89ba8c9a91a295a882aa82a282ad82c282a982a082e88163",
+            "us_text_offset": 1001184,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_189_LOOK",
+          "jp": "今いるここは…　その中の\n“韮沢ジオセクション”という場所か…",
+          "source_en": "I'm currently in \"Downtown Geo.\"",
+          "target_en": "And this place is... the \"Nirasawa Geo Section,\" one of them...",
+          "reason": "ВосстановленJPтопоним韮沢,неUSDowntownGeo; чтениеNirasawa proposed.",
+          "questions": [
+            "Nirasawa is a proposed reading of 韮沢; verify before final terminology approval.",
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1000256,
+            "jp_text_pointer_offset": 668452,
+            "jp_raw_hex": "8da182a282e982b182b182cd8163814082bb82cc928682cc0a8167944291f283578349835a834e835683878393816882c682a282a48fea8f8a82a98163",
+            "us_text_offset": 1001296,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_205_LOOK",
+          "jp": "えーっと…",
+          "source_en": "Well...",
+          "target_en": "Well...",
+          "reason": "Независимая сверка: корректное US выражение нерешительности сохранено вместо необязательной замены на Um.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 976680,
+            "jp_text_pointer_offset": 668580,
+            "jp_raw_hex": "82a6815b82c182c68163",
+            "us_text_offset": 989000,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_267_LOOK",
+          "jp": "…何か難しいことが書いてある",
+          "source_en": "...I don't understand what it says.",
+          "target_en": "...It says something complicated.",
+          "reason": "難しい — сложно, неутверждениенепониманиявсего.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1000512,
+            "jp_text_pointer_offset": 668612,
+            "jp_raw_hex": "816389bd82a993ef82b582a282b182c682aa8f9182a282c482a082e9",
+            "us_text_offset": 1001584,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_281_LOOK",
+          "jp": "おいっ！　何してる",
+          "source_en": "Hey! \nWhat are you doing?",
+          "target_en": "Hey! What are you doing?",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1001488,
+            "jp_text_pointer_offset": 669380,
+            "jp_raw_hex": "82a882a282c18149814089bd82b582c482e9",
+            "us_text_offset": 1002672,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_282_LOOK",
+          "jp": "スタッフの避難はお客様の後だぞ",
+          "source_en": "The staff can't evacuate \nuntil all the guests are out.",
+          "target_en": "Staff evacuate after the guests.",
+          "reason": "Сохранёнпорядокэвакуациибезновыхусловий.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1001552,
+            "jp_text_pointer_offset": 669412,
+            "jp_raw_hex": "8358835e8362837482cc94f093ef82cd82a88b71976c82cc8ce382be82bc",
+            "us_text_offset": 1002736,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_064_LOOK",
+          "jp": "入ってます\nうう…　食べ過ぎた…",
+          "source_en": "I'm in here...\nUgh... I ate too much...",
+          "target_en": "Occupied. Ugh... I ate too much...",
+          "reason": "СохранёнсоответствующийUSсестественнымответомизтуалета.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1001760,
+            "jp_text_pointer_offset": 669636,
+            "jp_raw_hex": "93fc82c182c482dc82b70a82a482a481638140904882d789df82ac82bd8163",
+            "us_text_offset": 1003024,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_065_LOOK",
+          "jp": "も、もう少し…",
+          "source_en": "Just a little more...",
+          "target_en": "J-just a little longer...",
+          "reason": "Сохраненызапинкаипросьбаподождать,неещёколичество.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1001816,
+            "jp_text_pointer_offset": 669668,
+            "jp_raw_hex": "82e0814182e082a48fad82b58163",
+            "us_text_offset": 1003104,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_175_LOOK",
+          "jp": "ダメだ！開かない！！",
+          "source_en": "Oh, no! \nI can't open it!",
+          "target_en": "No good! It won't open!",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1002544,
+            "jp_text_pointer_offset": 670180,
+            "jp_raw_hex": "835f838182be81498a4a82a982c882a281498149",
+            "us_text_offset": 1003904,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_278_LOOK",
+          "jp": "…ん？",
+          "source_en": "...Huh?",
+          "target_en": "...Huh?",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1003120,
+            "jp_text_pointer_offset": 670692,
+            "jp_raw_hex": "816382f18148",
+            "us_text_offset": 1004656,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_280_LOOK",
+          "jp": "立ち聞きするんじゃない！　向こうへ行け！",
+          "source_en": "Get out of here.",
+          "target_en": "Don't eavesdrop! Go away!",
+          "reason": "Восстановлензапретподслушивать.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1003232,
+            "jp_text_pointer_offset": 670756,
+            "jp_raw_hex": "97a782bf95b782ab82b782e982f182b682e182c882a2814981408cfc82b182a482d68d7382af8149",
+            "us_text_offset": 1004752,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_459_LOOK",
+          "jp": "おまえには関係ない話だ　あっちへ行け！",
+          "source_en": "It's none of your business. \nGo away!",
+          "target_en": "It's none of your business. Go away!",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1003360,
+            "jp_text_pointer_offset": 670820,
+            "jp_raw_hex": "82a882dc82a682c982cd8ad68c5782c882a2986282be814082a082c182bf82d68d7382af8149",
+            "us_text_offset": 1004864,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_460_LOOK",
+          "jp": "ほら　仕事にもどれ！",
+          "source_en": "Come on! \nGo back to work!",
+          "target_en": "Come on! Go back to work!",
+          "reason": "Независимая сверка: корректный US сохранён; замена Go на Get не требовалась.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1003472,
+            "jp_text_pointer_offset": 670884,
+            "jp_raw_hex": "82d982e781408e648e9682c982e082c782ea8149",
+            "us_text_offset": 1004976,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_325_LOOK",
+          "jp": "ダメだ！\n聞こえないようだ…",
+          "source_en": "Oh, no! \nThey can't hear me...",
+          "target_en": "No good! They can't seem to hear me...",
+          "reason": "Сохраненопредположениеようだ;адресатнейтральныйthey.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1005168,
+            "jp_text_pointer_offset": 672388,
+            "jp_raw_hex": "835f838182be81490a95b782b182a682c882a282e682a482be8163",
+            "us_text_offset": 1006704,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_334_LOOK",
+          "jp": "藤宮さんの声だ…！",
+          "source_en": "It's Stephanie...!",
+          "target_en": "That's Fujimiya's voice...!",
+          "reason": "Сохранёнфактопознанияголоса,непростоUSперсонаж.",
+          "questions": [
+            "Латинские написания имён/топонимов остаются проектными; смысл JP и источник строки проверены отдельно от официального чтения."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006096,
+            "jp_text_pointer_offset": 673188,
+            "jp_raw_hex": "93a18b7b82b382f182cc90ba82be81638149",
+            "us_text_offset": 1007872,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build",
+          "name_status": "proposed_latin_spellings"
+        },
+        {
+          "id": "MES_01_01_00_467_LOOK",
+          "jp": "どうかしましたかー？",
+          "source_en": "What's going on?",
+          "target_en": "Is something wrong?",
+          "reason": "Сохранёнвопрососостоянии,необщийWhatisgoingon.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006160,
+            "jp_text_pointer_offset": 673220,
+            "jp_raw_hex": "82c782a482a982b582dc82b582bd82a9815b8148",
+            "us_text_offset": 991568,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_468_LOOK",
+          "jp": "何か見つかりましたかー？",
+          "source_en": "Did you find anything?",
+          "target_en": "Did you find anything?",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006224,
+            "jp_text_pointer_offset": 673252,
+            "jp_raw_hex": "89bd82a98ca982c282a982e882dc82b582bd82a9815b8148",
+            "us_text_offset": 1007968,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_478_LOOK",
+          "jp": "おい　何をしているんだ？！",
+          "source_en": "Hey! What are you doing?",
+          "target_en": "Hey! What are you doing?!",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006304,
+            "jp_text_pointer_offset": 673380,
+            "jp_raw_hex": "82a882a2814089bd82f082b582c482a282e982f182be81488149",
+            "us_text_offset": 1008064,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_480_LOOK",
+          "jp": "ウエイターさん　何か探し物かね",
+          "source_en": "Are you looking for something?",
+          "target_en": "Waiter, are you looking for something?",
+          "reason": "Восстановленообращение.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006368,
+            "jp_text_pointer_offset": 673412,
+            "jp_raw_hex": "834583478343835e815b82b382f1814089bd82a9925482b595a882a982cb",
+            "us_text_offset": 1008128,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_484_LOOK",
+          "jp": "おいっ！　静かにしないか！",
+          "source_en": "You! Be quiet!",
+          "target_en": "Hey! Keep it down!",
+          "reason": "СохранёнприказнетребующийUSYou.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006432,
+            "jp_text_pointer_offset": 673444,
+            "jp_raw_hex": "82a882a282c18149814090c382a982c982b582c882a282a98149",
+            "us_text_offset": 1008184,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_485_LOOK",
+          "jp": "そこのウエイター！　うるさいぞ！",
+          "source_en": "Shut up!",
+          "target_en": "You there, waiter! You're making too much noise!",
+          "reason": "Восстановленобращениеизамечание,безрезкогоUSShutup.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006496,
+            "jp_text_pointer_offset": 673476,
+            "jp_raw_hex": "82bb82b182cc834583478343835e815b8149814082a482e982b382a282bc8149",
+            "us_text_offset": 1008232,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_492_LOOK",
+          "jp": "なにしてるんだ？　ちゃんと仕事しろ！",
+          "source_en": "What are you doing?\nGet to work!",
+          "target_en": "What are you doing? Do your job properly!",
+          "reason": "Сохраненоちゃんと.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006576,
+            "jp_text_pointer_offset": 673508,
+            "jp_raw_hex": "82c882c982b582c482e982f182be8148814082bf82e182f182c68e648e9682b582eb8149",
+            "us_text_offset": 1008288,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_493_LOOK",
+          "jp": "何か用かー！？",
+          "source_en": "What do you want?",
+          "target_en": "Do you need something?!",
+          "reason": "何か用 — цельобращения,необязательнораздражённоеWhatdoyouwant.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006648,
+            "jp_text_pointer_offset": 673540,
+            "jp_raw_hex": "89bd82a9977082a9815b81498148",
+            "us_text_offset": 1008368,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_437_LOOK",
+          "jp": "ちょっと　ちょっと！",
+          "source_en": "What are you doing?",
+          "target_en": "Hey, wait a moment!",
+          "reason": "Привлечениевнимания,неUSвопросодействии.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006928,
+            "jp_text_pointer_offset": 673924,
+            "jp_raw_hex": "82bf82e582c182c6814082bf82e582c182c68149",
+            "us_text_offset": 1008704,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_438_LOOK",
+          "jp": "制服　そんなに濡らしちゃって",
+          "source_en": "Your uniform is soaking wet.",
+          "target_en": "Your uniform is soaking wet.",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1006992,
+            "jp_text_pointer_offset": 673956,
+            "jp_raw_hex": "90a7959e814082bb82f182c882c9944782e782b582bf82e182c182c4",
+            "us_text_offset": 1008768,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_440_LOOK",
+          "jp": "濡れたままでいると体に悪いからね\nちゃんと暖かい場所で乾かすんだよ",
+          "source_en": "Leaving your wet clothes on is not good.\nYou should dry them.",
+          "target_en": "Staying wet is bad for you. Be sure to dry off somewhere warm.",
+          "reason": "Восстановленотёплоеместодлясушки,несделанмедицинскийсоветвнеигры.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1007056,
+            "jp_text_pointer_offset": 673988,
+            "jp_raw_hex": "944782ea82bd82dc82dc82c582a282e982c691cc82c988ab82a282a982e782cb0a82bf82e182f182c6926782a982a28fea8f8a82c58aa382a982b782f182be82e6",
+            "us_text_offset": 1008864,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_199_LOOK",
+          "jp": "ただいま　ジオシティ完成披露パーティーを\n開催しております",
+          "source_en": "We're hosting the Geo City Grand \nOpening Celebration.",
+          "target_en": "We're currently holding a celebration to mark the completion of Geo City.",
+          "reason": "Сохраненозавершение/презентация,необязательнопервыйденьоткрытия.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1007232,
+            "jp_text_pointer_offset": 674084,
+            "jp_raw_hex": "82bd82be82a282dc8140835783498356836583428aae90ac94e298498370815b83658342815b82f00a8a4a8dc382b582c482a882e882dc82b7",
+            "us_text_offset": 1009008,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_265_LOOK",
+          "jp": "ここだけの話…",
+          "source_en": "This is between us...",
+          "target_en": "This is between us...",
+          "reason": "Независимая сверка: сохранён соответствующий JP корректный US; перефразирование Just between us не требовалось.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1007320,
+            "jp_text_pointer_offset": 674116,
+            "jp_raw_hex": "82b182b182be82af82cc98628163",
+            "us_text_offset": 1009104,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_200_LOOK",
+          "jp": "チーフウエイターさんて\nカッコイイですよね…",
+          "source_en": "The head waiter is so good looking.\nDon't you think?",
+          "target_en": "The head waiter is so good-looking, isn't he...?",
+          "reason": "Сохранёнвопросительноподтверждающийтон.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1007376,
+            "jp_text_pointer_offset": 674148,
+            "jp_raw_hex": "8360815b8374834583478343835e815b82b382f182c40a834a836283528343834382c582b782e682cb8163",
+            "us_text_offset": 1009168,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_201_LOOK",
+          "jp": "本日はおいで頂き　ありがとうございます\nこちらにご記帳を…",
+          "source_en": "Welcome...\nPlease sign the guest book.",
+          "target_en": "Thank you for coming today. Please sign the guest book here...",
+          "reason": "Восстановленаблагодарностьинезавершённость.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1007456,
+            "jp_text_pointer_offset": 674180,
+            "jp_raw_hex": "967b93fa82cd82a882a282c592b882ab814082a082e882aa82c682a482b282b482a282dc82b70a82b182bf82e782c982b28b4c92a082f08163",
+            "us_text_offset": 1009264,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_519_LOOK",
+          "jp": "…ってあなたウエイターじゃない！\nだまされるところだったわよ",
+          "source_en": "Wait a minute...\nYou're not a guest, get back to work!",
+          "target_en": "Wait, you're a waiter! You almost had me fooled.",
+          "reason": "Восстановленыузнавание и почтиобманули;USдобавляетприказработать.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1007552,
+            "jp_text_pointer_offset": 674212,
+            "jp_raw_hex": "816382c182c482a082c882bd834583478343835e815b82b682e182c882a281490a82be82dc82b382ea82e982c682b182eb82be82c182bd82ed82e6",
+            "us_text_offset": 1009344,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_520_LOOK",
+          "jp": "あっ　ウエイターさん\nお疲れ様です",
+          "source_en": "How's it going?",
+          "target_en": "Oh, hello! Thanks for your hard work.",
+          "reason": "Независимая сверка: естественный вежливый приветственный отклик работнику, без неестественного английского вокатива hello, waiter. お疲れ様です передано благодарным признанием работы; не добавлен вопрос US How's it going.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1007648,
+            "jp_text_pointer_offset": 674244,
+            "jp_raw_hex": "82a082c18140834583478343835e815b82b382f10a82a894e682ea976c82c582b7",
+            "us_text_offset": 1009440,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_525_LOOK",
+          "jp": "いったい　どうしたのかしら",
+          "source_en": "What on earth is going on?",
+          "target_en": "What on earth is going on?",
+          "reason": "СохранёнсоответствующийUS.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1007808,
+            "jp_text_pointer_offset": 674308,
+            "jp_raw_hex": "82a282c182bd82a2814082c782a482b582bd82cc82a982b582e7",
+            "us_text_offset": 1009568,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_526_LOOK",
+          "jp": "まったく\nせっかくのパーティーだっていうのに",
+          "source_en": "This is gonna ruin the party.",
+          "target_en": "Honestly, and this was supposed to be such a nice party...",
+          "reason": "Сохранёнсмыслдосадыいったい иせっかく.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1007872,
+            "jp_text_pointer_offset": 674340,
+            "jp_raw_hex": "82dc82c182bd82ad0a82b982c182a982ad82cc8370815b83658342815b82be82c182c482a282a482cc82c9",
+            "us_text_offset": 1009632,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_527_LOOK",
+          "jp": "なんでしょう\n何か発表でもあるのでしょうか",
+          "source_en": "I wonder if they're planning on making \nsome sort of announcement.",
+          "target_en": "I wonder what's going on. Are they making some sort of announcement?",
+          "reason": "ТажеJPмысльчто269LOOK,единаяредакция.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1007952,
+            "jp_text_pointer_offset": 674372,
+            "jp_raw_hex": "82c882f182c582b582e582a40a89bd82a994ad955c82c582e082a082e982cc82c582b582e582a482a9",
+            "us_text_offset": 997248,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        },
+        {
+          "id": "MES_01_01_00_528_LOOK",
+          "jp": "もうパーティーは終わりって事か？\nそれならもっと食っとくんだったよ",
+          "source_en": "Don't tell me the party is over already. \nI should have eaten earlier.",
+          "target_en": "Is the party over already? I should have eaten more, then.",
+          "reason": "もっと — большееды,неUSраньше.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 1008032,
+            "jp_text_pointer_offset": 674404,
+            "jp_raw_hex": "82e082a48370815b83658342815b82cd8f4982ed82e882c182c48e9682a981480a82bb82ea82c882e782e082c182c6904882c182c682ad82f182be82c182bd82e6",
+            "us_text_offset": 1009728,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "consistency_status": "independently_checked_within_source_context",
+          "runtime_status": "not_checked",
+          "layout_status": "unwrapped_not_in_build"
+        }
+      ]
+    }
+  ],
+  "independent_review": {
+    "date": "2026-11-27",
+    "scope": "106 JP LOOK, complete ID set; meaning, related lines, natural English, JP/US bytes and commands",
+    "runtime_verified": false,
+    "build_verified": false,
+    "source_jp_file": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+    "source_en_file": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+    "source_jp_sha256": "d02e23d6eedd99421bf8b5204ed1e9c7ce11b744130ebcaddc85b2a9db4084de",
+    "source_en_sha256": "77817d7e13952cc4251ec6fc3838a2f5c14021049a4c1f613fdc7caf21ed4750"
+  },
+  "proposed_place_terms": [
+    {
+      "jp": "富坂市",
+      "target_en": "Tomisaka",
+      "status": "proposed",
+      "basis": "точный JP топоним; латинское чтение не объявляется официальным"
+    },
+    {
+      "jp": "ジオセクション",
+      "target_en": "Geo Section",
+      "status": "proposed",
+      "basis": "проектное английское написание JP катаканы; US Geo District не заменяет JP термин"
+    },
+    {
+      "jp": "韮沢ジオセクション",
+      "target_en": "Nirasawa Geo Section",
+      "status": "proposed",
+      "basis": "точный JP топоним, самостоятельное чтение 韮沢 пока не подтверждено первичным источником"
+    }
+  ]
+}

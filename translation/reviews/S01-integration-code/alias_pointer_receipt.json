@@ -1,0 +1,517 @@
+{
+  "scope": "Real pointer_patch on original byte copies in memory; S01 shared-JP-offset aliases only. Current PO text + freshly resolved original locators; no wrapping or integration.",
+  "reviewer": "independent C",
+  "status": "13pairs26pointers_passed",
+  "counts": {
+    "alias_pairs": 13,
+    "entries": 26,
+    "unique_pointer_fields": 26,
+    "distinct_EN_pairs": 1,
+    "all_source_guards": 26,
+    "all_bank_pointer_readbacks": 26
+  },
+  "sources": [
+    {
+      "file": "M1_02_00.BIN",
+      "original_SHA256": "52fdffef8bf3a8769d727fc2f1731a8b459d09862ef35c8caf67aa3877749215",
+      "patched_memory_SHA256": "0b9665ecbc04008dec36172891e1940a40d4c0ddebb0d5d0fd9d67ccdbe799a9",
+      "size": 476032,
+      "pointer_count": 26,
+      "all_other_bytes_identical": true
+    }
+  ],
+  "bank": {
+    "base_va": 8806016,
+    "size": 490,
+    "SHA256": "a74a503209cb8ebcb979c8092c83c29f26d2eebdaa9481c2e1b1e21c65991b7d",
+    "built_in_memory_only": true
+  },
+  "pairs": [
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 467760,
+      "jp": "あ　[PL]さん…\n私…",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_227_EVE",
+          "id": "MES_01_02_00_227_EVE",
+          "pointer_offset": 337668,
+          "original_pointer_va": 8085168,
+          "expected_original_pointer_va": 8085168,
+          "bank_pointer_va": 8806016,
+          "target_en": "Oh, [PL]... I...",
+          "target_ASCII_SHA256": "7181020546ca5aece0198d14db69bbd4f4602fd5f4260b34b98585dae88e08d1",
+          "source_JP_NUL_SHA256": "1dc32ba631073ac1763752272ca6cbe31eb4754e1542857042e7a542eda65903",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_588_EVE",
+          "id": "MES_01_02_00_588_EVE",
+          "pointer_offset": 337700,
+          "original_pointer_va": 8085168,
+          "expected_original_pointer_va": 8085168,
+          "bank_pointer_va": 8806016,
+          "target_en": "Oh, [PL]... I...",
+          "target_ASCII_SHA256": "7181020546ca5aece0198d14db69bbd4f4602fd5f4260b34b98585dae88e08d1",
+          "source_JP_NUL_SHA256": "1dc32ba631073ac1763752272ca6cbe31eb4754e1542857042e7a542eda65903",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 468240,
+      "jp": "[PIL,1]さん、何しようとしてたんですか",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_557_EVE",
+          "id": "MES_01_02_00_557_EVE",
+          "pointer_offset": 337956,
+          "original_pointer_va": 8085648,
+          "expected_original_pointer_va": 8085648,
+          "bank_pointer_va": 8806036,
+          "target_en": "[PIL,1], what were you about to do?",
+          "target_ASCII_SHA256": "49bf2b0fea5fd9829e1c9c72a807220e8db268523531476da437eefa77dfeb7e",
+          "source_JP_NUL_SHA256": "1db85ae091cdef140c8d404d05b83a5fe5b9b75b6484b28d284b9526046f2155",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_591_EVE",
+          "id": "MES_01_02_00_591_EVE",
+          "pointer_offset": 337988,
+          "original_pointer_va": 8085648,
+          "expected_original_pointer_va": 8085648,
+          "bank_pointer_va": 8806036,
+          "target_en": "[PIL,1], what were you about to do?",
+          "target_ASCII_SHA256": "49bf2b0fea5fd9829e1c9c72a807220e8db268523531476da437eefa77dfeb7e",
+          "source_JP_NUL_SHA256": "1db85ae091cdef140c8d404d05b83a5fe5b9b75b6484b28d284b9526046f2155",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 468352,
+      "jp": "匂いをかいでいただけだよ",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_561_EVE",
+          "id": "MES_01_02_00_561_EVE",
+          "pointer_offset": 338116,
+          "original_pointer_va": 8085760,
+          "expected_original_pointer_va": 8085760,
+          "bank_pointer_va": 8806072,
+          "target_en": "I was just sniffing.",
+          "target_ASCII_SHA256": "a49c131e2db418a3723f462a1ea0104afeeb9bc71b2be6eee0bd2973d204594b",
+          "source_JP_NUL_SHA256": "07fb590e2d4b05f9a92b30866a8de939ea4ae6db39d5e9b6256c812bf218eba6",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052860",
+          "id": "M1_02_00.BIN:record@0x00052860",
+          "pointer_offset": 338020,
+          "original_pointer_va": 8085760,
+          "expected_original_pointer_va": 8085760,
+          "bank_pointer_va": 8806072,
+          "target_en": "I was just sniffing.",
+          "target_ASCII_SHA256": "a49c131e2db418a3723f462a1ea0104afeeb9bc71b2be6eee0bd2973d204594b",
+          "source_JP_NUL_SHA256": "07fb590e2d4b05f9a92b30866a8de939ea4ae6db39d5e9b6256c812bf218eba6",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 468384,
+      "jp": "き、気のせいだよ",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_564_EVE",
+          "id": "MES_01_02_00_564_EVE",
+          "pointer_offset": 338180,
+          "original_pointer_va": 8085792,
+          "expected_original_pointer_va": 8085792,
+          "bank_pointer_va": 8806096,
+          "target_en": "Y-you're imagining things.",
+          "target_ASCII_SHA256": "de0fd771f700bbd7bb1703618fe319ee1b82bcdc1c1e183dbb659dc583329377",
+          "source_JP_NUL_SHA256": "1b25161c877b63f54fc0c89a9a5147748aec38449d83eff9af0c648ea3f3410c",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052880",
+          "id": "M1_02_00.BIN:record@0x00052880",
+          "pointer_offset": 338052,
+          "original_pointer_va": 8085792,
+          "expected_original_pointer_va": 8085792,
+          "bank_pointer_va": 8806096,
+          "target_en": "Y-you're imagining things.",
+          "target_ASCII_SHA256": "de0fd771f700bbd7bb1703618fe319ee1b82bcdc1c1e183dbb659dc583329377",
+          "source_JP_NUL_SHA256": "1b25161c877b63f54fc0c89a9a5147748aec38449d83eff9af0c648ea3f3410c",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 468672,
+      "jp": "[PL]さんたら…！\n何言ってるんですか　こんな時に…",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_567_EVE",
+          "id": "MES_01_02_00_567_EVE",
+          "pointer_offset": 338276,
+          "original_pointer_va": 8086080,
+          "expected_original_pointer_va": 8086080,
+          "bank_pointer_va": 8806124,
+          "target_en": "Oh, [PL]...! What are you saying at a time like this...?",
+          "target_ASCII_SHA256": "3c5574ffb64edfc030fd8055eea6acf783a8e4efa183d13ba89047f1232db6b2",
+          "source_JP_NUL_SHA256": "a5a2d7355499b0b408b81f49b8ab2acf02c9f7f34e6b872ac547cf588164d9ec",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_592_EVE",
+          "id": "MES_01_02_00_592_EVE",
+          "pointer_offset": 338308,
+          "original_pointer_va": 8086080,
+          "expected_original_pointer_va": 8086080,
+          "bank_pointer_va": 8806124,
+          "target_en": "Oh, [PL]...! What are you saying at a time like this...?",
+          "target_ASCII_SHA256": "3c5574ffb64edfc030fd8055eea6acf783a8e4efa183d13ba89047f1232db6b2",
+          "source_JP_NUL_SHA256": "a5a2d7355499b0b408b81f49b8ab2acf02c9f7f34e6b872ac547cf588164d9ec",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 462944,
+      "jp": "[PL]さん、ありがとう　でも…",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_589_EVE",
+          "id": "MES_01_02_00_589_EVE",
+          "pointer_offset": 335236,
+          "original_pointer_va": 8080352,
+          "expected_original_pointer_va": 8080352,
+          "bank_pointer_va": 8806184,
+          "target_en": "[PL], thanks, but...",
+          "target_ASCII_SHA256": "b48b7fd9a5a4594e98a45f721babebb9501f711a13bb1c9f0ba733455c63d2fc",
+          "source_JP_NUL_SHA256": "c07fa142f01e364375d9fbc291212db366c46cdfb2cfe5a68e1c4256a1dbf7b1",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_501_EVE",
+          "id": "MES_01_02_00_501_EVE",
+          "pointer_offset": 335204,
+          "original_pointer_va": 8080352,
+          "expected_original_pointer_va": 8080352,
+          "bank_pointer_va": 8806184,
+          "target_en": "[PL], thanks, but...",
+          "target_ASCII_SHA256": "b48b7fd9a5a4594e98a45f721babebb9501f711a13bb1c9f0ba733455c63d2fc",
+          "source_JP_NUL_SHA256": "c07fa142f01e364375d9fbc291212db366c46cdfb2cfe5a68e1c4256a1dbf7b1",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 462448,
+      "jp": "これはやっぱり重傷の患者さんを\n優先すべきですよ",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_493_EVE",
+          "id": "MES_01_02_00_493_EVE",
+          "pointer_offset": 334948,
+          "original_pointer_va": 8079856,
+          "expected_original_pointer_va": 8079856,
+          "bank_pointer_va": 8806208,
+          "target_en": "Seriously injured patients should get priority.",
+          "target_ASCII_SHA256": "087e5bbc8729fa11d8aedde15407b31d56d22a4ca021e29a890df1cd5b58cc76",
+          "source_JP_NUL_SHA256": "b9504435f0adc68b5f89e33ae4d26467d03ae0967b7cbbe571096efcd5d9939c",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_508_EVE",
+          "id": "MES_01_02_00_508_EVE",
+          "pointer_offset": 335460,
+          "original_pointer_va": 8079856,
+          "expected_original_pointer_va": 8079856,
+          "bank_pointer_va": 8806208,
+          "target_en": "Seriously injured patients should get priority.",
+          "target_ASCII_SHA256": "087e5bbc8729fa11d8aedde15407b31d56d22a4ca021e29a890df1cd5b58cc76",
+          "source_JP_NUL_SHA256": "b9504435f0adc68b5f89e33ae4d26467d03ae0967b7cbbe571096efcd5d9939c",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 462528,
+      "jp": "私たちは電車で\n逃げればいいじゃないですか",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_494_EVE",
+          "id": "MES_01_02_00_494_EVE",
+          "pointer_offset": 334980,
+          "original_pointer_va": 8079936,
+          "expected_original_pointer_va": 8079936,
+          "bank_pointer_va": 8806256,
+          "target_en": "We should use the train to evacuate.",
+          "target_ASCII_SHA256": "2dd8115c6b8e232f8e6bd2fc1dbb72e13b684b43e3095591d16981ca639b3b08",
+          "source_JP_NUL_SHA256": "4ebac51a6ead70bb8ad62753e544d163a7c72cb6c71b067bfd58efda39acaeda",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_509_EVE",
+          "id": "MES_01_02_00_509_EVE",
+          "pointer_offset": 335492,
+          "original_pointer_va": 8079936,
+          "expected_original_pointer_va": 8079936,
+          "bank_pointer_va": 8806296,
+          "target_en": "We can take the train to evacuate.",
+          "target_ASCII_SHA256": "a2275285383a4a88e763045b7b8a2ca0b45786e58ed0f69c39c844cbea6a73dd",
+          "source_JP_NUL_SHA256": "4ebac51a6ead70bb8ad62753e544d163a7c72cb6c71b067bfd58efda39acaeda",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": false,
+      "same_bank_address": false
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 464672,
+      "jp": "じゃあ、逃げ遅れてるかもしれないね",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_530_EVE",
+          "id": "MES_01_02_00_530_EVE",
+          "pointer_offset": 336196,
+          "original_pointer_va": 8082080,
+          "expected_original_pointer_va": 8082080,
+          "bank_pointer_va": 8806332,
+          "target_en": "Then maybe they haven't managed to get out.",
+          "target_ASCII_SHA256": "bc91b3a070c843a9f5f565777ca428d6816a5eddcfe6e56ddf1163fa3eef9adf",
+          "source_JP_NUL_SHA256": "8d92604330726a60f5fdff5cbd751bb93744e309c865eddf8b5af5b39470743d",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052060",
+          "id": "M1_02_00.BIN:record@0x00052060",
+          "pointer_offset": 335972,
+          "original_pointer_va": 8082080,
+          "expected_original_pointer_va": 8082080,
+          "bank_pointer_va": 8806332,
+          "target_en": "Then maybe they haven't managed to get out.",
+          "target_ASCII_SHA256": "bc91b3a070c843a9f5f565777ca428d6816a5eddcfe6e56ddf1163fa3eef9adf",
+          "source_JP_NUL_SHA256": "8d92604330726a60f5fdff5cbd751bb93744e309c865eddf8b5af5b39470743d",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 464720,
+      "jp": "いいからぼくらも逃げようよ",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_534_EVE",
+          "id": "MES_01_02_00_534_EVE",
+          "pointer_offset": 336324,
+          "original_pointer_va": 8082128,
+          "expected_original_pointer_va": 8082128,
+          "bank_pointer_va": 8806376,
+          "target_en": "Come on, let's get out of here too.",
+          "target_ASCII_SHA256": "08cc95ba3fa5c2a571025bbea5734bbd587c7310b25a605d243d31cf048c6acd",
+          "source_JP_NUL_SHA256": "53a3cbeeae46c921cf32d63edbd80084fd7bd22e4b0c53c421d278d491ffab47",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052080",
+          "id": "M1_02_00.BIN:record@0x00052080",
+          "pointer_offset": 336004,
+          "original_pointer_va": 8082128,
+          "expected_original_pointer_va": 8082128,
+          "bank_pointer_va": 8806376,
+          "target_en": "Come on, let's get out of here too.",
+          "target_ASCII_SHA256": "08cc95ba3fa5c2a571025bbea5734bbd587c7310b25a605d243d31cf048c6acd",
+          "source_JP_NUL_SHA256": "53a3cbeeae46c921cf32d63edbd80084fd7bd22e4b0c53c421d278d491ffab47",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 464752,
+      "jp": "でも、そんなに親しい知り合いなの？",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_537_EVE",
+          "id": "MES_01_02_00_537_EVE",
+          "pointer_offset": 336420,
+          "original_pointer_va": 8082160,
+          "expected_original_pointer_va": 8082160,
+          "bank_pointer_va": 8806412,
+          "target_en": "But are you really that close to them?",
+          "target_ASCII_SHA256": "091397fe4655d6bbef6af1891dc9ea344c13d26d296dd59e415e0efdd22e83da",
+          "source_JP_NUL_SHA256": "947c7de103652146b6a9490e051659481e480b22da73440de9b0a7745f8b8f6f",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x000520A0",
+          "id": "M1_02_00.BIN:record@0x000520A0",
+          "pointer_offset": 336036,
+          "original_pointer_va": 8082160,
+          "expected_original_pointer_va": 8082160,
+          "bank_pointer_va": 8806412,
+          "target_en": "But are you really that close to them?",
+          "target_ASCII_SHA256": "091397fe4655d6bbef6af1891dc9ea344c13d26d296dd59e415e0efdd22e83da",
+          "source_JP_NUL_SHA256": "947c7de103652146b6a9490e051659481e480b22da73440de9b0a7745f8b8f6f",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 464800,
+      "jp": "それって、君の大切な人なのかい？",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_540_EVE",
+          "id": "MES_01_02_00_540_EVE",
+          "pointer_offset": 336516,
+          "original_pointer_va": 8082208,
+          "expected_original_pointer_va": 8082208,
+          "bank_pointer_va": 8806452,
+          "target_en": "Is this someone important to you?",
+          "target_ASCII_SHA256": "2cdaa0d415fa6dfdb0261ce392ffa04fc6b54009dd75b6e4a6b258d4430a751f",
+          "source_JP_NUL_SHA256": "68e2fd4097d34b0acf3439d574d9d52311da1faed859aa3f407f83d10669c321",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x000520C0",
+          "id": "M1_02_00.BIN:record@0x000520C0",
+          "pointer_offset": 336068,
+          "original_pointer_va": 8082208,
+          "expected_original_pointer_va": 8082208,
+          "bank_pointer_va": 8806452,
+          "target_en": "Is this someone important to you?",
+          "target_ASCII_SHA256": "2cdaa0d415fa6dfdb0261ce392ffa04fc6b54009dd75b6e4a6b258d4430a751f",
+          "source_JP_NUL_SHA256": "68e2fd4097d34b0acf3439d574d9d52311da1faed859aa3f407f83d10669c321",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "shared_JP_offset": 465904,
+      "jp": "い、行きましょう、[PL]さん",
+      "entries": [
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_544_EVE",
+          "id": "MES_01_02_00_544_EVE",
+          "pointer_offset": 336644,
+          "original_pointer_va": 8083312,
+          "expected_original_pointer_va": 8083312,
+          "bank_pointer_va": 8806488,
+          "target_en": "L-let's go, [PL].",
+          "target_ASCII_SHA256": "8c1f0599df812c44b49e8a5a42dd3ae37e09cce8720def85602c65b7cdf020b2",
+          "source_JP_NUL_SHA256": "7fd7bb33006ddf64e22a1f2b62c5d621d999aa83d83ddda5c7c045e900cb2b65",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        },
+        {
+          "unit": "segments/S01/scene::MES_01_02_00_593_EVE",
+          "id": "MES_01_02_00_593_EVE",
+          "pointer_offset": 336676,
+          "original_pointer_va": 8083312,
+          "expected_original_pointer_va": 8083312,
+          "bank_pointer_va": 8806488,
+          "target_en": "L-let's go, [PL].",
+          "target_ASCII_SHA256": "8c1f0599df812c44b49e8a5a42dd3ae37e09cce8720def85602c65b7cdf020b2",
+          "source_JP_NUL_SHA256": "7fd7bb33006ddf64e22a1f2b62c5d621d999aa83d83ddda5c7c045e900cb2b65",
+          "source_guard_passed": true,
+          "patched_pointer_and_bank_readback_passed": true
+        }
+      ],
+      "identical_EN": true,
+      "same_bank_address": true
+    }
+  ],
+  "special_494_509": {
+    "same_JP_offset": true,
+    "distinct_EN": true,
+    "distinct_bank_addresses": true,
+    "addresses": [
+      8806256,
+      8806296
+    ]
+  },
+  "negative_checks": [
+    "changed_original_JP_rejected",
+    "changed_original_pointer_rejected",
+    "two_targets_one_pointer_rejected"
+  ],
+  "input_SHA256": {
+    "scripts/en_catalog.py": "cf4c078acbdd19d5a219ada81808ec6d94a710eafb622a4fbbbd20b58e4912c0",
+    "scripts/build_chapter1.py": "16b30ee79198e798422cee31c53165f7ff913de9f5d1d90a75173aaf57f9368c",
+    "scripts/global_text_bank.py": "183a35bdc55974489e0d2be6659a14128f17cce1ad97324780b0f0d17a82b533",
+    "translation/bindings/en_catalog.json": "b46748c8ee638025dfd595a407aa4256df045dcf858a48a974018448aaae1e87",
+    "translation/catalogs/en/segments/S01/scene.po": "e840be4046af7f9468a6bd0601e3501f130207e650ddb14fc9dbd8f2d05d5561",
+    "translation/catalogs/en/segments/S01/unmarked.po": "dab4a05d9922f1e1f1e07aeb737b11c7d1417ca64e5f6b4236dfedaa05adbbc8"
+  },
+  "all_non_pointer_bytes_identical": true,
+  "layout_checked": false,
+  "encoding_scope": "ASCII26 targets accepted by real build_bank; no conclusion for other units.",
+  "recipe_changed": false,
+  "PO_changed": false,
+  "original_files_changed": false,
+  "ISO_written": false,
+  "runtime_verified": false,
+  "limitation": "Separate pointers can intentionally split one shared JP string. This does not prove window fit, dynamic widths, timing, choice execution, object grant/use or integration readiness."
+}

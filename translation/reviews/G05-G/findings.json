@@ -1,0 +1,148 @@
+{
+  "segment": "G05-G",
+  "target_findings": [
+    {
+      "id": "G05-G-R01",
+      "type": "meaning_context",
+      "status": "accepted_after_second_JP_check",
+      "reason_ru": "Для этих полных ID ни автор, ни рецензент не имеют прямого banquet-контекста. Guest сужает широкое 客 до гостя мероприятия/принимающей стороны. Возвращаем корректный US Customer в подробных полях; generic Man/Woman не расширяем. Узкое подтверждённое правило для A128 не отменяется.",
+      "entries": [
+        {
+          "key": "CHAR_168.surname",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_168.given",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_169.surname",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_169.given",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_170.surname",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_170.given",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_171.surname",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_171.given",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_172.surname",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_172.given",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_173.surname",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_173.given",
+          "jp": "男性客",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest",
+          "proposed_en": "Male Customer"
+        },
+        {
+          "key": "CHAR_176.surname",
+          "jp": "女性客",
+          "source_en": "Female Customer",
+          "target_en": "Female Guest",
+          "proposed_en": "Female Customer"
+        },
+        {
+          "key": "CHAR_176.given",
+          "jp": "女性客",
+          "source_en": "Female Customer",
+          "target_en": "Female Guest",
+          "proposed_en": "Female Customer"
+        }
+      ]
+    }
+  ],
+  "pending_target_findings": 0,
+  "context_questions": [
+    {
+      "id": "G05-G-C01",
+      "status": "unproved_banquet_assumption_removed_Customer_accepted_actual_context_pending",
+      "keys": [
+        "CHAR_168.surname",
+        "CHAR_168.given",
+        "CHAR_169.surname",
+        "CHAR_169.given",
+        "CHAR_170.surname",
+        "CHAR_170.given",
+        "CHAR_171.surname",
+        "CHAR_171.given",
+        "CHAR_172.surname",
+        "CHAR_172.given",
+        "CHAR_173.surname",
+        "CHAR_173.given",
+        "CHAR_176.surname",
+        "CHAR_176.given"
+      ],
+      "jp": "男性客 / 女性客",
+      "source_en": "Male Customer / Female Customer",
+      "target_en": "Male Guest / Female Guest",
+      "detail": "Guest is acceptable for banquet attendees, but current card does not establish banquet context for these exact IDs. Narrow glossary rule is not a blanket customer replacement. Asked root for scene/consumer evidence; do not claim these14 context-resolved yet."
+    },
+    {
+      "id": "G05-G-C02",
+      "status": "layout_runtime_pending",
+      "detail": "Actual field selection, window width/buffers/availability and runtime not established."
+    }
+  ],
+  "canonical_sha256": {
+    "translation/segments/G05-G/names.json": "08a6acaaf514d98f0dd7a52a3647c541625342557b1d09f74049df878ac214ce",
+    "translation/segments/G05-G/manifest.json": "c1042cf80a38d0a2927b18951e35d5dcbc2541d103345e895f63b6730090ed88"
+  },
+  "final_snapshot_reference": "final_receipt.json"
+}

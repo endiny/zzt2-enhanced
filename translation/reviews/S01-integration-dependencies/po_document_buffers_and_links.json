@@ -1,0 +1,59 @@
+{
+  "input": "current PO msgstr + locked original bytes; no legacy target read",
+  "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "documents": [
+    {
+      "unit": "segments/S01/items::ITEM_0128:read",
+      "target_sha256": "56857241a620d714c046973610d44351b38234976d63c590046ad95afb16e162",
+      "original_text_offset": 3537488,
+      "pointer_offsets": [
+        2937236
+      ],
+      "document_record_offset": 2937232,
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 246,
+          "exceeds_419": false
+        }
+      ],
+      "item_definition_offset": 2966268,
+      "association_pointer_offset": 2966328,
+      "association_offset": 3719464,
+      "action_id": 11915,
+      "document_record_va": 3981584,
+      "static_link_confirmed": true,
+      "grants_proven": false,
+      "full_read_dispatch_executed": false
+    },
+    {
+      "unit": "segments/S01/items::ITEM_0109:read",
+      "target_sha256": "d3b2a0ac99ac49de799c499634bb5f9dd9d4eb64eb9f8cea94e282400ba6656e",
+      "original_text_offset": 3537840,
+      "pointer_offsets": [
+        2937300
+      ],
+      "document_record_offset": 2937296,
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 289,
+          "exceeds_419": false
+        }
+      ],
+      "item_definition_offset": 2966040,
+      "association_pointer_offset": 2966100,
+      "association_offset": 3719440,
+      "action_id": 11912,
+      "document_record_va": 3981648,
+      "static_link_confirmed": true,
+      "grants_proven": false,
+      "full_read_dispatch_executed": false
+    }
+  ],
+  "layout_checked": false,
+  "runtime_verified": false,
+  "iso_written": false,
+  "original_instruction_guards_passed": 12,
+  "read_overlay_sha256": "ce5f0bbd8b5abb88158b8e30c2bd58ebbf0c87738d99d00153dc67576688b093"
+}

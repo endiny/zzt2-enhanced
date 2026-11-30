@@ -1,0 +1,70 @@
+{
+  "scope": "Read-only player-card bottom profile source search; graphic locator is a separate agent task",
+  "existing_prepared_profile": {
+    "unit": "chapter1/name_probe::TITLE_PLAYER_SHINOHARA_PROFILE",
+    "catalog": "chapter1/name_probe.po",
+    "file": "TITLE.BIN",
+    "JP": "アルバイトウエイター　大学４年生",
+    "EN": "College senior, part-time waiter",
+    "source_US": "College senior (waiter)",
+    "offset": 57552,
+    "pointer_offsets": [
+      52804
+    ],
+    "selector": {
+      "kind": "jp_pointer_occurrences",
+      "occurrences": [
+        0
+      ],
+      "source_version_locked": true
+    },
+    "target_sha256": "f553d32369f3f36711a65ffab284c018a478251d82ad48132d8854dde1847754",
+    "original_JP_with_NUL_hex": "8341838b836f83438367834583478343835e815b814091e58a778253944e90b600",
+    "source_file_sha256": "1271044e6b10386f2a8b4714913932421438c3da2877492bc5df8bc93894ba97",
+    "active": true,
+    "source_review": "translation/reviews/U01/coverage.json existing_prepared_authority TITLE recordCE40",
+    "proves_black_intro_card_consumer": false
+  },
+  "raw_overlay_search": {
+    "files": 79,
+    "bytes_examined": 13540992,
+    "encoding": "CP932 exact byte sequences",
+    "queries": [
+      "職業",
+      "年齢",
+      "アルバイト学生",
+      "アルバイト　学生",
+      "大学４年生",
+      "22才",
+      "２２才",
+      "22歳",
+      "２２歳"
+    ],
+    "hits": [
+      {
+        "source": "extracted/jp/archives/ROOT/OVERLAY/DISC/TITLE.BIN",
+        "query": "大学４年生",
+        "offset": 57574,
+        "raw_match_hex": "91e58a778253944e90b6",
+        "containing_NUL_string_cp932": "アルバイトウエイター　大学４年生",
+        "context_raw_hex": "834583478343835e815b814091e58a778253944e90b6000000000000000000000000000000008e45906c8e968c8f97658b5e8ed2814091e58a778251944e90b6000000000000835e834e8356815b895e935d8ee88140935d90458c6f8cb1825289f10000000095788de28fa48bc68d82"
+      }
+    ],
+    "absence_does_not_alone_prove_bitmap": true
+  },
+  "black_card_translation_proposal": {
+    "input_from_user_screenshot_quote": "アルバイト学生(男性22才)",
+    "meaning": "A student who has a part-time job; not reduced study load",
+    "proposed_EN": "Student with a Part-Time Job (Male, 22)",
+    "short_multiline_option": [
+      "Student / Part-Time Worker",
+      "Male, 22"
+    ],
+    "do_not_use": "Part-Time Student",
+    "do_not_import_waiter_or_college_senior_from_other_screen_without_matching_JP": true,
+    "source_resource_confirmation": "pending independent exactTIM2locator",
+    "independent_review": "/root/reviewer separately reviewing; not self-accepted"
+  },
+  "ISO_written": false,
+  "PO_or_scripts_changed": false
+}

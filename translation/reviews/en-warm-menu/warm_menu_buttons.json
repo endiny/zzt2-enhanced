@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "scope": "Exact user screenshot WARM menu; reuse two US caption atlases and two verified Look Around UV widths only.",
+  "archive_group": "WARM",
+  "archives": [
+    "WARM.DAT"
+  ],
+  "textures": [
+    {
+      "member": "TEX/12506.TM2",
+      "role": "normal white menu labels",
+      "width": 280,
+      "height": 152,
+      "image_type": 4,
+      "palette_type": 3
+    },
+    {
+      "member": "TEX/12507.TM2",
+      "role": "selected orange menu labels",
+      "width": 280,
+      "height": 152,
+      "image_type": 4,
+      "palette_type": 3
+    }
+  ],
+  "elf_uv_patches": [
+    {
+      "id": "warm_look_around_width_12506",
+      "file": "SLPS_256.06",
+      "va": "0x405b80",
+      "offset": 3173376,
+      "old_hex": "6600",
+      "new_hex": "8000",
+      "bytes": 2,
+      "meaning": "US Look Around crop width128 replaces JP102; preserve u/v/height/coordinates",
+      "source_record": {
+        "texture_id": 12506,
+        "JP_record_file_offset": 3173368,
+        "JP_record_va": "0x405b78",
+        "US_record_file_offset": 3175288,
+        "JP_record_hex": "da3000006e005a00660015000000000080000000",
+        "US_record_hex": "da3000006e005a00800015000000000080000000",
+        "uv_JP": [
+          110,
+          90,
+          102,
+          21
+        ],
+        "uv_US": [
+          110,
+          90,
+          128,
+          21
+        ],
+        "different_i16_fields": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "warm_look_around_width_12507",
+      "file": "SLPS_256.06",
+      "va": "0x405ba8",
+      "offset": 3173416,
+      "old_hex": "6600",
+      "new_hex": "8000",
+      "bytes": 2,
+      "meaning": "US Look Around crop width128 replaces JP102; preserve u/v/height/coordinates",
+      "source_record": {
+        "texture_id": 12507,
+        "JP_record_file_offset": 3173408,
+        "JP_record_va": "0x405ba0",
+        "US_record_file_offset": 3175328,
+        "JP_record_hex": "db3000006e005a00660015000000000080000000",
+        "US_record_hex": "db3000006e005a00800015000000000080000000",
+        "uv_JP": [
+          110,
+          90,
+          102,
+          21
+        ],
+        "uv_US": [
+          110,
+          90,
+          128,
+          21
+        ],
+        "different_i16_fields": [
+          4
+        ]
+      }
+    }
+  ],
+  "source_labels": {
+    "あたたまる": "Warm up",
+    "食事する": "Eat",
+    "アイテムメニュー": "Item Menu",
+    "セーブ": "Save",
+    "閉じる": "Close",
+    "見回す": "Look Around",
+    "カーナビ": "Navigation"
+  },
+  "integrator_note": "Existing inventory helper hardcodesIMENU and donorTBW2/4; adapt narrowly for thisWARM pair and verifiedTBW6, preserveJPheader rather than global relaxation.",
+  "excluded_members": [
+    "TEX/11660.TM2",
+    "TEX/12509.TM2",
+    "TEX/29203.TM2",
+    "TEX/29207.TM2",
+    "TEX/29208.TM2",
+    "TEX/29210.TM2",
+    "TEX/29212.TM2"
+  ]
+}

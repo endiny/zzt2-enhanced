@@ -1,0 +1,28 @@
+{
+  "all_keys": [
+    "ITEM_0004",
+    "ITEM_0051",
+    "ITEM_0119",
+    "ITEM_0447",
+    "ITEM_0448",
+    "ITEM_0449",
+    "ITEM_0043"
+  ],
+  "new_keys": [
+    "ITEM_0447",
+    "ITEM_0448",
+    "ITEM_0043"
+  ],
+  "external_sources": {
+    "ITEM_0004": "translation/chapter1/resource_item_candidates.json",
+    "ITEM_0051": "translation/chapter1/resource_item_candidates.json",
+    "ITEM_0119": "translation/chapter1/resource_item_candidates.json",
+    "ITEM_0449": "translation/segments/S18/items.json"
+  },
+  "expected_queue_item_keys": [
+    "ITEM_0447",
+    "ITEM_0448",
+    "ITEM_0449"
+  ],
+  "resource_model_is_not_grant": true
+}

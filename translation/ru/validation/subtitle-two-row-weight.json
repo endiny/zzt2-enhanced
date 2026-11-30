@@ -1,0 +1,20 @@
+{
+  "date_local": "2026-11-28",
+  "reported_failure": "MES_01_00_00_005_EVE lost third row before the next timed subtitle",
+  "previous_iso_sha256": "90dc39f0e9f25ba618fd9c7a2b310284ca76ee63cdd77c8ec8830dd221ac0fc7",
+  "iso": "build/ZZT2_JP_Russian_Probe.iso",
+  "iso_sha256": "5243e4c2ed6fdd230b3866671d6d0f32f5d07524c438b6fc8bcc263a36adc579",
+  "iso_bytes": 2316529664,
+  "elf_sha256": "9d2e84f1858bda3022352bdee3a548c875d63033e43a847a0ba0acdcf2766b16",
+  "entries": 1924,
+  "held_with_original_jp": 65,
+  "rewritten_full_subtitle_targets": 15,
+  "maximum_included_mes_rows": 2,
+  "fontall_runtime_dat_sha256": "8ca7ae9247eca649b7d6d408721f9969ad0e201ac6467a157b72595409722053",
+  "font_metrics": "Accepted advances and all 66 ink boxes unchanged; bounded edge coverage strengthens FONTALL; FONT_IMENU unchanged",
+  "tests_passed": 65,
+  "source_check": "1893 manual RU targets and frozen JP source references checked",
+  "file_check": "Every ISO byte checked against source plus exact changes; ISO9660 and all RU resources read back",
+  "runtime_verified": false,
+  "next_playtest": "Full boot; introductory 005 and 006; 232_LOOK on bright background; other edited lines"
+}

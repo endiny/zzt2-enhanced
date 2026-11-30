@@ -1,0 +1,65 @@
+{
+  "segment": "S09",
+  "scene_sources": [
+    "translation/segments/S09/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S09/unmarked.json"
+  ],
+  "item_source": "translation/segments/S09/items.json",
+  "source_files": [
+    "M2_03_00.BIN",
+    "M2_04_00.BIN"
+  ],
+  "required_item_keys": [
+    "ITEM_0539",
+    "ITEM_0629",
+    "ITEM_0421",
+    "ITEM_0422"
+  ],
+  "required_document_keys": [],
+  "required_inventory_ui_keys": [],
+  "expected_queue_item_keys": [
+    "ITEM_0421",
+    "ITEM_0422",
+    "ITEM_0539",
+    "ITEM_0605",
+    "ITEM_0629"
+  ],
+  "external_item_dependencies": [
+    "ITEM_0137",
+    "ITEM_0139",
+    "ITEM_0015",
+    "ITEM_0037",
+    "ITEM_0051",
+    "ITEM_0063",
+    "ITEM_0092",
+    "ITEM_0119",
+    "ITEM_0122",
+    "ITEM_0131",
+    "ITEM_0189",
+    "ITEM_0195",
+    "ITEM_0404",
+    "ITEM_0405",
+    "ITEM_0419",
+    "ITEM_0420",
+    "ITEM_0511",
+    "ITEM_0512",
+    "ITEM_0528",
+    "ITEM_0533",
+    "ITEM_0536",
+    "ITEM_0605"
+  ],
+  "status": "draft",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "source_hashes": "translation/segments/S09/source-hashes.json",
+  "open_checks": [
+    "Independent full JP review, English editorial pass and JP recheck of edits.",
+    "Shintomi Pharmaceuticals/new news name readings are project proposals.",
+    "Source/item/command checks do not prove actual windows or played branches.",
+    "Actual pickup/use/read dispatch, common theft/warming messages and documents require binding.",
+    "Current2067defaults_only_v1 belongs to another engine task; no S09 integration."
+  ]
+}

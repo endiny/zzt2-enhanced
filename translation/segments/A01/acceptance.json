@@ -1,0 +1,29 @@
+{
+  "segment": "A01",
+  "coordinator": "/root",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+  "english_editorial_review": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+  "source_validation": "passed_separately",
+  "review_sources": [
+    "translation/reviews/A01/coverage.json",
+    "translation/reviews/A01/findings.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/A01/scene.json": "7216c81530287ba9256e97198851ffdcf87bf2c5e088e2e6ccd1a829a1c87244",
+    "translation/segments/A01/unmarked.json": "b9e43fe18f5339b9f5d53b053fda56d796c8f63a7268fa82f03d73c7b5118d9c",
+    "translation/segments/A01/items.json": "1ab66179b89b3e7e4d2ef5fcb1c155981bfffa273685341b397693816474f74b"
+  },
+  "layout_status": "pending_actual_profiles_wrapping_dynamic_width_buffers",
+  "timing_status": "unknown_intervals_block_layout_acceptance",
+  "timing_source": "translation/segments/A01/timing_status.json",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Manual stages only; context questions remain in reviews.",
+  "choice_scope_status": "12_external_overlay_calls_candidates_verified_loaded_overlay_identity_pending",
+  "open_checks_source": [
+    "translation/segments/A01/scene-card.md",
+    "translation/reviews/A01/"
+  ]
+}

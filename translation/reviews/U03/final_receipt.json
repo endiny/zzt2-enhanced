@@ -1,0 +1,76 @@
+{
+  "segment": "U03",
+  "reviewer": "independent C",
+  "author": "author_u",
+  "status": "214keys_accepted_semantic_editorial_scope_only",
+  "counts": {
+    "new_unmarked": 214,
+    "independently_read_JP_US_EN": 214,
+    "target_findings_resolved": 2,
+    "second_JP_rechecked_targets": 2,
+    "policy_targets_separately_checked": 19,
+    "pending_target_findings": 0
+  },
+  "canonical_sha256": {
+    "translation/segments/U03/unmarked.json": "7e8aed988e302e2f168b349315c500656dcb4df413f18681bd29b43e73659c47",
+    "translation/segments/U03/manifest.json": "e3bd3ffd7fb8a9cef3b6171279a5fbf19c7f2345a9bb1a9f88f5dc5bcdc098b9",
+    "translation/segments/U03/name_policy_edits.json": "b2bf151c6d9515ebbc53eab021b17ca9ff22135aa9116467ea01371ca26371a4",
+    "translation/segments/U03/mascot_policy_edits.json": "bd3919a9436f3e3192e1a5544b2c0e4f7e09f977d0fafb3a1267ea8ec86e36c9"
+  },
+  "coverage": "coverage.json",
+  "findings": "findings.json",
+  "recheck": "recheck.json",
+  "policy_recheck": "policy_recheck.json",
+  "source_check": {
+    "segment": "U03",
+    "mes": 0,
+    "unmarked": 214,
+    "resolved_choice_calls": 0,
+    "unresolved_choice_calls": [],
+    "items": 0,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 0,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "external_prepared_mes": 0,
+    "external_prepared_unmarked": 0,
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "context_questions": [
+    {
+      "id": "C01",
+      "key": "RELATE.BIN:record@0x00001660",
+      "status": "context_pending",
+      "detail": "Exact home owner and journey subject not proved; proposed neutralization does not resolve them."
+    },
+    {
+      "id": "C02",
+      "key": "RELATE.BIN:record@0x00002440",
+      "status": "source_inconsistency_pending",
+      "detail": "Only PIL2 in JP, no fixed Satoshi. No inferred correction from adjacent profiles or US."
+    },
+    {
+      "id": "C03",
+      "status": "layout_runtime_pending",
+      "detail": "Actual relation screen profile stages, width/font/rows, dynamic names, buffers, pagination and automatic timing unverified. No new page commands introduced; no guarantee renderer output stays same."
+    },
+    {
+      "id": "C04",
+      "status": "proposed_names_not_official",
+      "detail": "Fushiyama Ward reading and project Latin names not asserted official."
+    }
+  ],
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "continuation": "Root acceptance ledger at exact final SHA. Source owner/incomplete name questions remain, along with actual profile/window/runtime checks."
+}

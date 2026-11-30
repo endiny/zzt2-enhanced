@@ -1,0 +1,33 @@
+{
+  "segment": "S12",
+  "coordinator": "/root",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+  "english_editorial_review": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+  "source_validation": "passed_separately",
+  "review_sources": [
+    "translation/reviews/S12/coordinator_coverage.json",
+    "translation/reviews/S12/coordinator_findings.json",
+    "translation/reviews/S12/second_agent_recheck.json",
+    "translation/reviews/document-binding-correction/final_receipt.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/S12/scene.json": "8ae07937673d76517febd18ab279cb0e6a1aead82be2c7fe67cd49281367d340",
+    "translation/segments/S12/unmarked.json": "b528cda79d4908b3e520e2027abefa12b4316ad94e1a008430fd50fd26ad3936",
+    "translation/segments/S12/items.json": "8fe41cbe8bce1d8c69f04366c56460602b03dfe9dcdb5a852f8715c7b2d040ee"
+  },
+  "layout_status": "pending_actual_profiles_wrapping_dynamic_width_buffers",
+  "timing_status": "unknown_intervals_block_layout_acceptance",
+  "timing_source": "translation/segments/S12/timing_status.json",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Manual stage ledger, not runtime or release approval. S12 baseline independent reviewer is coordinator, original author B; C independently rechecked10edits and entire letter.",
+  "open_checks_source": [
+    "translation/segments/S12/scene-card.md",
+    "translation/reviews/S12/"
+  ],
+  "supplemental_binding_correction_status": "independently_verified_new_fields_literal_IDs_and_refs",
+  "current_manifest_sha256": "803a9a306b7842cd14888a38c306f4f0e3a11dbb6b0246c1d15070c3c19660a0",
+  "historical_document_key_aliases_source": "translation/plan/document_binding_correction_journal.json"
+}

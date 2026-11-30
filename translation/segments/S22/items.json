@@ -1,0 +1,685 @@
+{
+  "segment": "S22",
+  "status": "draft",
+  "items": [
+    {
+      "key": "ITEM_0175",
+      "item_id": 175,
+      "global_table_index": 13,
+      "category": 0,
+      "model": "item_0175_COCOA.imd",
+      "record_offset": 2947716,
+      "jp": {
+        "name": "ココア",
+        "description": "しばらくの間ＴＰの減少を防ぐ\n調理が必要なあま～～いココア"
+      },
+      "source_en": {
+        "name": "Hot Chocolate",
+        "description": "A sweet chocolate drink. \nStops BT from lowering. Requires cooking."
+      },
+      "target_en": {
+        "name": "Hot Chocolate",
+        "description": "Very sweet hot chocolate that requires cooking. Prevents BT loss for a while."
+      },
+      "fields": {
+        "name": {
+          "offset": 3548376,
+          "pointer_offset": 2947732,
+          "jp_raw_hex": "835283528341",
+          "source_en_offset": 3553064,
+          "source_en_pointer_offset": 2949652,
+          "source_en_raw_hex": "486f742043686f636f6c617465"
+        },
+        "description": {
+          "offset": 3548384,
+          "pointer_offset": 2947736,
+          "jp_raw_hex": "82b582ce82e782ad82cc8ad48273826f82cc8cb88fad82f0966882ae0a92b2979d82aa954b977682c882a082dc8160816082a2835283528341",
+          "source_en_offset": 3553088,
+          "source_en_pointer_offset": 2949656,
+          "source_en_raw_hex": "412073776565742063686f636f6c617465206472696e6b2e200a53746f70732042542066726f6d206c6f776572696e672e20526571756972657320636f6f6b696e672e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0175",
+        "item_id": 175,
+        "jp": {
+          "index": 13,
+          "item_id": 175,
+          "category": 0,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2947716,
+          "name": {
+            "offset": 3548376,
+            "text": "ココア",
+            "raw_hex": "835283528341",
+            "pointer_offset": 2947732
+          },
+          "description": {
+            "offset": 3548384,
+            "text": "しばらくの間ＴＰの減少を防ぐ\n調理が必要なあま～～いココア",
+            "raw_hex": "82b582ce82e782ad82cc8ad48273826f82cc8cb88fad82f0966882ae0a92b2979d82aa954b977682c882a082dc8160816082a2835283528341",
+            "pointer_offset": 2947736
+          },
+          "model": {
+            "offset": 3548448,
+            "text": "item_0175_COCOA.imd",
+            "raw_hex": "6974656d5f303137355f434f434f412e696d64",
+            "pointer_offset": 2947760
+          }
+        },
+        "source_en": {
+          "index": 13,
+          "item_id": 175,
+          "category": 0,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2949636,
+          "name": {
+            "offset": 3553064,
+            "text": "Hot Chocolate",
+            "raw_hex": "486f742043686f636f6c617465",
+            "pointer_offset": 2949652
+          },
+          "description": {
+            "offset": 3553088,
+            "text": "A sweet chocolate drink. \nStops BT from lowering. Requires cooking.",
+            "raw_hex": "412073776565742063686f636f6c617465206472696e6b2e200a53746f70732042542066726f6d206c6f776572696e672e20526571756972657320636f6f6b696e672e",
+            "pointer_offset": 2949656
+          },
+          "model": {
+            "offset": 3553168,
+            "text": "item_0175_COCOA.imd",
+            "raw_hex": "6974656d5f303137355f434f434f412e696d64",
+            "pointer_offset": 2949680
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_07_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0502",
+      "item_id": 502,
+      "global_table_index": 28,
+      "category": 1,
+      "model": "item_0502_cap_c_pl01_map.imd",
+      "record_offset": 2948856,
+      "jp": {
+        "name": "ニット帽",
+        "description": "頭にぴったりフィットする\nあたたかそうな帽子"
+      },
+      "source_en": {
+        "name": "Wool Cap",
+        "description": "A warm cap that fits perfectly."
+      },
+      "target_en": {
+        "name": "Knitted Cap",
+        "description": "A snug-fitting cap that looks warm."
+      },
+      "fields": {
+        "name": {
+          "offset": 3550048,
+          "pointer_offset": 2948872,
+          "jp_raw_hex": "836a836283679658",
+          "source_en_offset": 3554800,
+          "source_en_pointer_offset": 2950792,
+          "source_en_raw_hex": "576f6f6c20436170"
+        },
+        "description": {
+          "offset": 3550064,
+          "pointer_offset": 2948876,
+          "jp_raw_hex": "93aa82c982d282c182bd82e8837483428362836782b782e90a82a082bd82bd82a982bb82a482c896588e71",
+          "source_en_offset": 3554816,
+          "source_en_pointer_offset": 2950796,
+          "source_en_raw_hex": "41207761726d206361702074686174206669747320706572666563746c792e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0502",
+        "item_id": 502,
+        "jp": {
+          "index": 28,
+          "item_id": 502,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2948856,
+          "name": {
+            "offset": 3550048,
+            "text": "ニット帽",
+            "raw_hex": "836a836283679658",
+            "pointer_offset": 2948872
+          },
+          "description": {
+            "offset": 3550064,
+            "text": "頭にぴったりフィットする\nあたたかそうな帽子",
+            "raw_hex": "93aa82c982d282c182bd82e8837483428362836782b782e90a82a082bd82bd82a982bb82a482c896588e71",
+            "pointer_offset": 2948876
+          },
+          "model": {
+            "offset": 3550112,
+            "text": "item_0502_cap_c_pl01_map.imd",
+            "raw_hex": "6974656d5f303530325f6361705f635f706c30315f6d61702e696d64",
+            "pointer_offset": 2948900
+          }
+        },
+        "source_en": {
+          "index": 28,
+          "item_id": 502,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2950776,
+          "name": {
+            "offset": 3554800,
+            "text": "Wool Cap",
+            "raw_hex": "576f6f6c20436170",
+            "pointer_offset": 2950792
+          },
+          "description": {
+            "offset": 3554816,
+            "text": "A warm cap that fits perfectly.",
+            "raw_hex": "41207761726d206361702074686174206669747320706572666563746c792e",
+            "pointer_offset": 2950796
+          },
+          "model": {
+            "offset": 3554848,
+            "text": "item_0502_cap_c_pl01_map.imd",
+            "raw_hex": "6974656d5f303530325f6361705f635f706c30315f6d61702e696d64",
+            "pointer_offset": 2950820
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_06_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0458",
+      "item_id": 458,
+      "global_table_index": 343,
+      "category": 14,
+      "model": "ITEM_0458_COMPASS.imd",
+      "record_offset": 2972796,
+      "jp": {
+        "name": "ヘリコプターコンパス",
+        "description": "ヘリコプターの形をしたコンパス\nできれば、このまま救助して欲しい…"
+      },
+      "source_en": {
+        "name": "Helicopter Compass",
+        "description": "A compass designed to resemble \na helicopter."
+      },
+      "target_en": {
+        "name": "Helicopter Cmp.",
+        "description": "A compass shaped like a helicopter. If only it could rescue me like this..."
+      },
+      "fields": {
+        "name": {
+          "offset": 3581264,
+          "pointer_offset": 2972812,
+          "jp_raw_hex": "8377838a83528376835e815b8352839383708358",
+          "source_en_offset": 3588192,
+          "source_en_pointer_offset": 2974732,
+          "source_en_raw_hex": "48656c69636f7074657220436f6d70617373"
+        },
+        "description": {
+          "offset": 3581296,
+          "pointer_offset": 2972816,
+          "jp_raw_hex": "8377838a83528376835e815b82cc8c6082f082b582bd83528393837083580a82c582ab82ea82ce814182b182cc82dc82dc8b7e8f9582b582c4977e82b582a28163",
+          "source_en_offset": 3588224,
+          "source_en_pointer_offset": 2974736,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65200a612068656c69636f707465722e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0458",
+        "item_id": 458,
+        "jp": {
+          "index": 343,
+          "item_id": 458,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972796,
+          "name": {
+            "offset": 3581264,
+            "text": "ヘリコプターコンパス",
+            "raw_hex": "8377838a83528376835e815b8352839383708358",
+            "pointer_offset": 2972812
+          },
+          "description": {
+            "offset": 3581296,
+            "text": "ヘリコプターの形をしたコンパス\nできれば、このまま救助して欲しい…",
+            "raw_hex": "8377838a83528376835e815b82cc8c6082f082b582bd83528393837083580a82c582ab82ea82ce814182b182cc82dc82dc8b7e8f9582b582c4977e82b582a28163",
+            "pointer_offset": 2972816
+          },
+          "model": {
+            "offset": 3581376,
+            "text": "ITEM_0458_COMPASS.imd",
+            "raw_hex": "4954454d5f303435385f434f4d504153532e696d64",
+            "pointer_offset": 2972840
+          }
+        },
+        "source_en": {
+          "index": 343,
+          "item_id": 458,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974716,
+          "name": {
+            "offset": 3588192,
+            "text": "Helicopter Compass",
+            "raw_hex": "48656c69636f7074657220436f6d70617373",
+            "pointer_offset": 2974732
+          },
+          "description": {
+            "offset": 3588224,
+            "text": "A compass designed to resemble \na helicopter.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65200a612068656c69636f707465722e",
+            "pointer_offset": 2974736
+          },
+          "model": {
+            "offset": 3588272,
+            "text": "ITEM_0458_COMPASS.imd",
+            "raw_hex": "4954454d5f303435385f434f4d504153532e696d64",
+            "pointer_offset": 2974760
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_06_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0459",
+      "item_id": 459,
+      "global_table_index": 344,
+      "category": 14,
+      "model": "ITEM_0459_COMPASS.imd",
+      "record_offset": 2972872,
+      "jp": {
+        "name": "ウミネココンパス",
+        "description": "ウミネコ海岸そばの産卵所から飛んできた\nはぐれ鳥　故郷の方向を向いているようだ"
+      },
+      "source_en": {
+        "name": "Sea Gull Compass",
+        "description": "A compass designed to resemble \na sea gull."
+      },
+      "target_en": {
+        "name": "Black-Tailed Gull Cmp.",
+        "description": "A stray bird that flew from a nesting site near Umineko Beach. It seems to be facing home."
+      },
+      "fields": {
+        "name": {
+          "offset": 3581408,
+          "pointer_offset": 2972888,
+          "jp_raw_hex": "8345837e836c83528352839383708358",
+          "source_en_offset": 3588304,
+          "source_en_pointer_offset": 2974808,
+          "source_en_raw_hex": "5365612047756c6c20436f6d70617373"
+        },
+        "description": {
+          "offset": 3581440,
+          "pointer_offset": 2972892,
+          "jp_raw_hex": "8345837e836c83528a438add82bb82ce82cc8e5997918f8a82a982e794f282f182c582ab82bd0a82cd82ae82ea92b981408ccc8bbd82cc95fb8cfc82f08cfc82a282c482a282e982e682a482be",
+          "source_en_offset": 3588336,
+          "source_en_pointer_offset": 2974812,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65200a61207365612067756c6c2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0459",
+        "item_id": 459,
+        "jp": {
+          "index": 344,
+          "item_id": 459,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972872,
+          "name": {
+            "offset": 3581408,
+            "text": "ウミネココンパス",
+            "raw_hex": "8345837e836c83528352839383708358",
+            "pointer_offset": 2972888
+          },
+          "description": {
+            "offset": 3581440,
+            "text": "ウミネコ海岸そばの産卵所から飛んできた\nはぐれ鳥　故郷の方向を向いているようだ",
+            "raw_hex": "8345837e836c83528a438add82bb82ce82cc8e5997918f8a82a982e794f282f182c582ab82bd0a82cd82ae82ea92b981408ccc8bbd82cc95fb8cfc82f08cfc82a282c482a282e982e682a482be",
+            "pointer_offset": 2972892
+          },
+          "model": {
+            "offset": 3581520,
+            "text": "ITEM_0459_COMPASS.imd",
+            "raw_hex": "4954454d5f303435395f434f4d504153532e696d64",
+            "pointer_offset": 2972916
+          }
+        },
+        "source_en": {
+          "index": 344,
+          "item_id": 459,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974792,
+          "name": {
+            "offset": 3588304,
+            "text": "Sea Gull Compass",
+            "raw_hex": "5365612047756c6c20436f6d70617373",
+            "pointer_offset": 2974808
+          },
+          "description": {
+            "offset": 3588336,
+            "text": "A compass designed to resemble \na sea gull.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65200a61207365612067756c6c2e",
+            "pointer_offset": 2974812
+          },
+          "model": {
+            "offset": 3588384,
+            "text": "ITEM_0459_COMPASS.imd",
+            "raw_hex": "4954454d5f303435395f434f4d504153532e696d64",
+            "pointer_offset": 2974836
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_06_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0460",
+      "item_id": 460,
+      "global_table_index": 345,
+      "category": 14,
+      "model": "ITEM_0460_COMPASS.imd",
+      "record_offset": 2972948,
+      "jp": {
+        "name": "北斗七星コンパス",
+        "description": "北斗七星をかたどったコンパス\n柄の部分の延長線上に北がある"
+      },
+      "source_en": {
+        "name": "Big Dipper Compass",
+        "description": "A compass designed after the seven stars\nin the constellation of Ursa Major."
+      },
+      "target_en": {
+        "name": "Big Dipper Cmp.",
+        "description": "A compass shaped like the Big Dipper. North lies along the extension of the handle."
+      },
+      "fields": {
+        "name": {
+          "offset": 3581552,
+          "pointer_offset": 2972964,
+          "jp_raw_hex": "966b936c8eb590af8352839383708358",
+          "source_en_offset": 3588416,
+          "source_en_pointer_offset": 2974884,
+          "source_en_raw_hex": "4269672044697070657220436f6d70617373"
+        },
+        "description": {
+          "offset": 3581584,
+          "pointer_offset": 2972968,
+          "jp_raw_hex": "966b936c8eb590af82f082a982bd82c782c182bd83528393837083580a95bf82cc959495aa82cc898492b790fc8fe382c9966b82aa82a082e9",
+          "source_en_offset": 3588448,
+          "source_en_pointer_offset": 2974888,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e65642061667465722074686520736576656e2073746172730a696e2074686520636f6e7374656c6c6174696f6e206f662055727361204d616a6f722e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0460",
+        "item_id": 460,
+        "jp": {
+          "index": 345,
+          "item_id": 460,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972948,
+          "name": {
+            "offset": 3581552,
+            "text": "北斗七星コンパス",
+            "raw_hex": "966b936c8eb590af8352839383708358",
+            "pointer_offset": 2972964
+          },
+          "description": {
+            "offset": 3581584,
+            "text": "北斗七星をかたどったコンパス\n柄の部分の延長線上に北がある",
+            "raw_hex": "966b936c8eb590af82f082a982bd82c782c182bd83528393837083580a95bf82cc959495aa82cc898492b790fc8fe382c9966b82aa82a082e9",
+            "pointer_offset": 2972968
+          },
+          "model": {
+            "offset": 3581648,
+            "text": "ITEM_0460_COMPASS.imd",
+            "raw_hex": "4954454d5f303436305f434f4d504153532e696d64",
+            "pointer_offset": 2972992
+          }
+        },
+        "source_en": {
+          "index": 345,
+          "item_id": 460,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974868,
+          "name": {
+            "offset": 3588416,
+            "text": "Big Dipper Compass",
+            "raw_hex": "4269672044697070657220436f6d70617373",
+            "pointer_offset": 2974884
+          },
+          "description": {
+            "offset": 3588448,
+            "text": "A compass designed after the seven stars\nin the constellation of Ursa Major.",
+            "raw_hex": "4120636f6d706173732064657369676e65642061667465722074686520736576656e2073746172730a696e2074686520636f6e7374656c6c6174696f6e206f662055727361204d616a6f722e",
+            "pointer_offset": 2974888
+          },
+          "model": {
+            "offset": 3588528,
+            "text": "ITEM_0460_COMPASS.imd",
+            "raw_hex": "4954454d5f303436305f434f4d504153532e696d64",
+            "pointer_offset": 2974912
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_07_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0164",
+      "item_id": 164,
+      "global_table_index": 188,
+      "category": 3,
+      "model": "item_0164_SIKI.imd",
+      "record_offset": 2961016,
+      "jp": {
+        "name": "市旗",
+        "description": "富坂市の市花がデザインされた\nコンテナを縛り留められそうな大きな旗"
+      },
+      "source_en": {
+        "name": "City Flag ",
+        "description": "A large flag bearing the city\nflower of Del Ray City."
+      },
+      "target_en": {
+        "name": "City Flag",
+        "description": "A large flag featuring Tomisaka's city flower. It looks like it could secure the container."
+      },
+      "fields": {
+        "name": {
+          "offset": 3565864,
+          "pointer_offset": 2961032,
+          "jp_raw_hex": "8e738af8",
+          "source_en_offset": 3571768,
+          "source_en_pointer_offset": 2962952,
+          "source_en_raw_hex": "4369747920466c616720"
+        },
+        "description": {
+          "offset": 3565872,
+          "pointer_offset": 2961036,
+          "jp_raw_hex": "95788de28e7382cc8e7389d482aa836683558343839382b382ea82bd0a835283938365836982f0949b82e897af82df82e782ea82bb82a482c891e582ab82c88af8",
+          "source_en_offset": 3571792,
+          "source_en_pointer_offset": 2962956,
+          "source_en_raw_hex": "41206c6172676520666c61672062656172696e672074686520636974790a666c6f776572206f662044656c2052617920436974792e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0164",
+        "item_id": 164,
+        "jp": {
+          "index": 188,
+          "item_id": 164,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2961016,
+          "name": {
+            "offset": 3565864,
+            "text": "市旗",
+            "raw_hex": "8e738af8",
+            "pointer_offset": 2961032
+          },
+          "description": {
+            "offset": 3565872,
+            "text": "富坂市の市花がデザインされた\nコンテナを縛り留められそうな大きな旗",
+            "raw_hex": "95788de28e7382cc8e7389d482aa836683558343839382b382ea82bd0a835283938365836982f0949b82e897af82df82e782ea82bb82a482c891e582ab82c88af8",
+            "pointer_offset": 2961036
+          },
+          "model": {
+            "offset": 3565952,
+            "text": "item_0164_SIKI.imd",
+            "raw_hex": "6974656d5f303136345f53494b492e696d64",
+            "pointer_offset": 2961060
+          }
+        },
+        "source_en": {
+          "index": 188,
+          "item_id": 164,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2962936,
+          "name": {
+            "offset": 3571768,
+            "text": "City Flag ",
+            "raw_hex": "4369747920466c616720",
+            "pointer_offset": 2962952
+          },
+          "description": {
+            "offset": 3571792,
+            "text": "A large flag bearing the city\nflower of Del Ray City.",
+            "raw_hex": "41206c6172676520666c61672062656172696e672074686520636974790a666c6f776572206f662044656c2052617920436974792e",
+            "pointer_offset": 2962956
+          },
+          "model": {
+            "offset": 3571856,
+            "text": "item_0164_SIKI.imd",
+            "raw_hex": "6974656d5f303136345f53494b492e696d64",
+            "pointer_offset": 2962980
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated",
+      "model_status": "absent_textual_candidate",
+      "source_mes_keys": [
+        "MES_05_06_00_000_EVE"
+      ],
+      "source_unmarked_keys": [
+        "M5_06_00.BIN:record@0x00028CE0"
+      ],
+      "item_binding_questions": [
+        "City flag named explicitly in28CE0container tie action; catalog164is matching candidate, exact use/grant code not traced."
+      ]
+    }
+  ],
+  "documents": [],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0004",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0058",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0179",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0547",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0559",
+      "source": "translation/segments/S06/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0551",
+      "source": "translation/segments/S12/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0138",
+      "source": "translation/chapter1/items_catalog.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0189",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    }
+  ],
+  "runtime_verified": false
+}

@@ -1,0 +1,50 @@
+{
+  "all_keys": [
+    "ITEM_0004",
+    "ITEM_0051",
+    "ITEM_0058",
+    "ITEM_0175",
+    "ITEM_0179",
+    "ITEM_0502",
+    "ITEM_0547",
+    "ITEM_0559",
+    "ITEM_0551",
+    "ITEM_0138",
+    "ITEM_0189",
+    "ITEM_0458",
+    "ITEM_0459",
+    "ITEM_0460",
+    "ITEM_0164"
+  ],
+  "new_keys": [
+    "ITEM_0175",
+    "ITEM_0502",
+    "ITEM_0458",
+    "ITEM_0459",
+    "ITEM_0460",
+    "ITEM_0164"
+  ],
+  "external_sources": {
+    "ITEM_0004": "translation/chapter1/resource_item_candidates.json",
+    "ITEM_0051": "translation/chapter1/resource_item_candidates.json",
+    "ITEM_0058": "translation/chapter1/resource_item_candidates.json",
+    "ITEM_0179": "translation/segments/S02/items.json",
+    "ITEM_0547": "translation/segments/S02/items.json",
+    "ITEM_0559": "translation/segments/S06/items.json",
+    "ITEM_0551": "translation/segments/S12/items.json",
+    "ITEM_0138": "translation/chapter1/items_catalog.json",
+    "ITEM_0189": "translation/chapter1/resource_item_candidates.json"
+  },
+  "expected_queue_item_keys": [
+    "ITEM_0175",
+    "ITEM_0179",
+    "ITEM_0458",
+    "ITEM_0459",
+    "ITEM_0460",
+    "ITEM_0502",
+    "ITEM_0547",
+    "ITEM_0551",
+    "ITEM_0559"
+  ],
+  "resource_model_is_not_grant": true
+}

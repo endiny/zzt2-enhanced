@@ -1,0 +1,104 @@
+{
+  "reviewer": "/root/reviewer",
+  "segment": "S03",
+  "review_date": "2026-11-28",
+  "status": "full_manual_review_completed_findings_resolved_shared_editorial_pending",
+  "findings": [
+    {
+      "id": "S03-R01",
+      "keys": [
+        "MES_01_05_00_291_EVE",
+        "M1_05_00.BIN:record@0x0002D2D0"
+      ],
+      "jp": "君と関わると\n命がいくつあっても足りないよ…",
+      "current_en": "No number of lives would be enough if I kept getting mixed up with you...",
+      "suggested_en": "With you around, I'd run out of lives no matter how many I had...",
+      "category": "editorial",
+      "priority": "medium",
+      "reason_ru": "Смысл восстановлен верно относительно US, но No number of lives would be enough — заметная калька. Передать разговорную гиперболу упрёка, не добавляя условных девяти/сотни жизней, не превращая её в прямое обвинение во всём и не смягчая резкость. MES и вариант редактировать вместе.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S03/recheck.json"
+    },
+    {
+      "id": "S03-R02",
+      "keys": [
+        "MES_01_05_00_297_EVE"
+      ],
+      "jp": "おねえちゃーん！",
+      "current_en": "Heeey, miss!",
+      "suggested_en": "Miss!",
+      "category": "editorial_and_address",
+      "priority": "medium",
+      "reason_ru": "Ребёнок зовёт знакомую молодую женщину ласковым обращением, без утверждения родства. Heeey, miss звучит скорее как оклик прохожей и добавляет отдельное hey. Английское детское Miss! уместнее; растянутость можно оставить на озвучке. Не менять на Sister и не подставлять фамилию, которой в этом оклике нет.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S03/recheck.json"
+    },
+    {
+      "id": "S03-R03",
+      "keys": [
+        "MES_01_05_00_341_EVE"
+      ],
+      "jp": "お母さんって言っても、\n赤の他人じゃないか",
+      "current_en": "You call her your mother,\nbut she's a complete stranger.",
+      "suggested_en": "You call her your mother,\nbut she's not even your flesh and blood.",
+      "category": "idiomatic_meaning",
+      "priority": "medium",
+      "reason_ru": "В контексте мачехи 赤の他人 подчёркивает отсутствие кровного родства. Английское complete stranger прежде всего означает незнакомого человека, хотя героиня знает мачеху (348: она выбросила памятное платье). Жестокость и намеренное отвержение семейной связи должны сохраниться; не сводить это к мягкому she's not your real mother из US.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S03/recheck.json"
+    },
+    {
+      "id": "S03-R04",
+      "keys": [
+        "ITEM_0121:description"
+      ],
+      "jp": "ベーシックなデザインの雨を防ぐ道具",
+      "current_en": "A basic-design umbrella\nthat keeps the rain off.",
+      "suggested_en": "A simply designed umbrella\nthat keeps the rain off.",
+      "category": "editorial",
+      "priority": "low",
+      "reason_ru": "Basic-design — неестественный составной эпитет. Simply designed передаёт базовый дизайн, не добавляя качества/цены; функция защиты от дождя сохраняется.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S03/recheck.json"
+    },
+    {
+      "id": "S03-R05",
+      "keys": [
+        "M1_05_00.BIN:record@0x0002DE70"
+      ],
+      "jp": "ここからロープを伝って進めそうだ",
+      "current_en": "It looks like I can follow the rope from here.",
+      "suggested_en": "It looks like I can make my way along the rope from here.",
+      "category": "editorial_and_action",
+      "priority": "low",
+      "reason_ru": "Follow the rope может звучать как следование её направлению по земле. 伝って進む и следующий вариант ロープをつかむ указывают на продвижение вдоль верёвки с её использованием. Не добавлять climb или способ передвижения, который ещё не доказан анимацией.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S03/recheck.json"
+    }
+  ],
+  "context_questions": [
+    {
+      "keys": [
+        "ITEM_0410:description"
+      ],
+      "jp": "昔から「雨男」と呼ばれる者が引き連れて\nいる不思議なコンパス",
+      "current_en": "A mysterious compass that accompanies\nsomeone long known for bringing rain.",
+      "question_ru": "Смысл 雨男 (человек, с которым приходит дождь) восстановлен существенно лучше US. Однако 昔から может относиться к давнему традиционному названию типа людей, а не к конкретному человеку, давно известному этим. Возможна редактура A mysterious compass that follows people traditionally known as rain bringers. Не объявлять rain bringer общим принятым термином без координатора. Текущую версию не считаю доказанной ошибкой; рассмотреть точность и естественность вместе.",
+      "status": "resolved_verified",
+      "resolution": "accompanies people traditionally known as rain bringers; no unproved carrying method"
+    },
+    {
+      "keys": [
+        "ITEM_0529:description"
+      ],
+      "jp": "男性用のゴム製長靴\n漏電している場所の行動を可能にする",
+      "question_ru": "Electrical leakage передаёт технический смысл без выдуманной воды/проводов. Оставить общую редакторскую задачу 漏電 синхронной с начальными репликами; из source check не следует ни безопасность предмета, ни проверенная игровая возможность пройти конкретную зону.",
+      "status": "shared_editorial_pending"
+    }
+  ]
+}

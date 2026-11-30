@@ -1,0 +1,27 @@
+{
+  "segment": "S03",
+  "mes": 76,
+  "unmarked": 63,
+  "items": 6,
+  "item_fields": 12,
+  "documents": 0,
+  "exact_original_hashes_pointers_bytes_metadata_and_id_checked": true,
+  "coverage_and_commands_checked": true,
+  "source_validated": true,
+  "independent_meaning_review": false,
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "iso_written": false,
+  "snapshot_sha256": {
+    "scene.json": "9032d6921fbaa134c4df86de4b1e69c6eb015ce60155f8ccbaf707b195ef2e43",
+    "unmarked.json": "006e22004fa07a124e96c6a416a870c702d4d76928ed4d0e96ee98d6d89e0036",
+    "items.json": "ee3626fcc26b9ead63679b0cdd55d9a9d4986ad9bbfecbe2817fe86dedafef7f",
+    "manifest.json": "4597fc330c270e9ab1f43a8bf86baed9678fa456becb0524640b517f046bebf6"
+  },
+  "limitations": [
+    "This is an author file audit, not independent semantic review.",
+    "8 resolved and 1 unresolved direct choice calls; stack arguments need analysis.",
+    "Item grants/use, window metrics, dynamic PL width, shared state/save risk remain open."
+  ]
+}

@@ -1,0 +1,3097 @@
+{
+  "scene_id": "banquet_remaining_eve",
+  "source_file": "M1_01_00.BIN",
+  "status": "independently_meaning_checked_with_context_questions",
+  "context": "Оставшиеся EVE первой локации: полный набор за вычетом ранее подготовленных карточек/пробы и отдельного нерешённого бренда304. Тематические группы из opening_context.md не доказывают порядок исполнения.",
+  "layout_status": "unwrapped_full_meaning_not_in_build",
+  "groups": [
+    {
+      "key": "remaining_398",
+      "context": "Краткий вызов ответственного: привязка требует проверки",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_398_EVE",
+          "jp": "あ！　担当者？　とにかくすぐに来てくれ！",
+          "source_en": "Hey! Are you in charge here? \nCome with me right away!",
+          "target_en": "Oh! Are you in charge? Come right away, please!",
+          "reason": "担当者 — ответственный; JP просит немедленно прийти, не пойти вместе с говорящим как USComewithme.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 975040,
+            "jp_text_pointer_offset": 655204,
+            "jp_raw_hex": "82a081498140925393968ed28148814082c682c982a982ad82b782ae82c9978882c482ad82ea8149",
+            "us_text_offset": 975712,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_557",
+      "context": "Варианты обращения при эвакуации и у закрытой двери",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_557_EVE",
+          "jp": "[PIL,1]君、君は吹き抜けのお客様を\n会場に戻るよう　誘導してくれ",
+          "source_en": "[PIF,1], bring the guests from \nthe lobby back to the hall.",
+          "target_en": "[PIL,1], guide the guests in the atrium back to the hall.",
+          "reason": "吹き抜け — atrium; JPкомандаPILсохранена вместоUS PIF.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 976048,
+            "jp_text_pointer_offset": 655620,
+            "jp_raw_hex": "5b50494c2c315d8c4e81418c4e82cd908182ab94b282af82cc82a88b71976c82f00a89ef8fea82c996df82e982e682a48140975593b182b582c482ad82ea",
+            "us_text_offset": 976720,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_558_EVE",
+          "jp": "おい！　無事か！？　[PIL,1]君！",
+          "source_en": "Oh! Are you okay, [PIF,1]?",
+          "target_en": "Hey! Are you all right, [PIL,1]!?",
+          "reason": "Сохранены тревожный оклик и вопрос о безопасности, JPкомандаPIL.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 976144,
+            "jp_text_pointer_offset": 655652,
+            "jp_raw_hex": "82a882a28149814096b38e9682a98149814881405b50494c2c315d8c4e8149",
+            "us_text_offset": 976816,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_561_EVE",
+          "jp": "どうした！？　[PIL,1]君！",
+          "source_en": "What's wrong, [PIF,1]?",
+          "target_en": "What's wrong, [PIL,1]!?",
+          "reason": "Сохранены вопрос и JPкомандаPIL.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 976208,
+            "jp_text_pointer_offset": 655684,
+            "jp_raw_hex": "82c782a482b582bd8149814881405b50494c2c315d8c4e8149",
+            "us_text_offset": 976880,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_559_EVE",
+          "jp": "[PIL,1]君！　無事だったか！",
+          "source_en": "[PIF,1]! I'm glad you're safe!",
+          "target_en": "[PIL,1]! You're all right!",
+          "reason": "Сохранён соответствующий смысл US, восстановлена JPкомандаPIL. Независимаяредакция: единый вариант с152 длятого жеJP,безновогоявногоутвержденияэмоции.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 976272,
+            "jp_text_pointer_offset": 655716,
+            "jp_raw_hex": "5b50494c2c315d8c4e8149814096b38e9682be82c182bd82a98149",
+            "us_text_offset": 976944,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_562_EVE",
+          "jp": "あっ…！\nお願いです！　ドアが開かないんです！",
+          "source_en": "Oh, please help me. \nI can't open the door.",
+          "target_en": "Oh...! Please help! The door won't open!",
+          "reason": "Просьба о помощи и невозможность открыть дверь; не добавлен иной объект.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 976336,
+            "jp_text_pointer_offset": 655748,
+            "jp_raw_hex": "82a082c1816381490a82a88ae882a282c582b7814981408368834182aa8a4a82a982c882a282f182c582b78149",
+            "us_text_offset": 977008,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_560_EVE",
+          "jp": "[PIL,1]さん？　なんの音ですか？",
+          "source_en": "[PIF,1], what was that?",
+          "target_en": "[PIL,1]? What was that noise?",
+          "reason": "なんの音 — вопрос именно о звуке, JPкомандаPIL.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 971760,
+            "jp_text_pointer_offset": 655812,
+            "jp_raw_hex": "5b50494c2c315d82b382f18148814082c882f182cc89b982c582b782a98148",
+            "us_text_offset": 977088,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_134",
+      "context": "Запрет входить: отдельная реакция на вторжение",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_134_EVE",
+          "jp": "きゃあ！\nチ、チカン！　入ってこないで！",
+          "source_en": "Acccckkkk! \nYou, pervert! Get out!",
+          "target_en": "Aah! P-pervert! Don't come in!",
+          "reason": "入ってこないで — не входить, а не уже выйти как USGetout; сохранена запинка.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 976480,
+            "jp_text_pointer_offset": 655876,
+            "jp_raw_hex": "82ab82e182a081490a836081418360834a83938149814093fc82c182c482b182c882a282c58149",
+            "us_text_offset": 977200,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_868",
+      "context": "Потерявшийся ребёнок: просьба, ответы, поиск матери и воссоединение",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_868_EVE",
+          "jp": "あっ　[PIL,1]さん",
+          "source_en": "Oh, [PIF,1]. ",
+          "target_en": "Oh, [PIL,1].",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980064,
+            "jp_text_pointer_offset": 658180,
+            "jp_raw_hex": "82a082c181405b50494c2c315d82b382f1",
+            "us_text_offset": 980632,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_891_EVE",
+          "jp": "あっ　どうも",
+          "source_en": "Oh, hello there.",
+          "target_en": "Oh, hello there.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980128,
+            "jp_text_pointer_offset": 658212,
+            "jp_raw_hex": "82a082c1814082c782a482e0",
+            "us_text_offset": 980688,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_610_EVE",
+          "jp": "この子　迷子みたいなんです",
+          "source_en": "It looks like this child is lost.",
+          "target_en": "It looks like this child is lost.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980176,
+            "jp_text_pointer_offset": 658244,
+            "jp_raw_hex": "82b182cc8e71814096c08e7182dd82bd82a282c882f182c582b7",
+            "us_text_offset": 980752,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_689_EVE",
+          "jp": "あの…",
+          "source_en": "Umm...",
+          "target_en": "Um...",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 965448,
+            "jp_text_pointer_offset": 658276,
+            "jp_raw_hex": "82a082cc8163",
+            "us_text_offset": 973784,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_611_EVE",
+          "jp": "この子のお母さん\n探してきてもらえませんか？",
+          "source_en": "Will you go find her mother?",
+          "target_en": "Could you go and find her mother?",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980272,
+            "jp_text_pointer_offset": 658308,
+            "jp_raw_hex": "82b182cc8e7182cc82a895ea82b382f10a925482b582c482ab82c482e082e782a682dc82b982f182a98148",
+            "us_text_offset": 980864,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_681_EVE",
+          "jp": "わかった　探してくるよ",
+          "source_en": "Sure. I'll find her.",
+          "target_en": "All right. I'll go and look for her.",
+          "reason": "探してくる — пойти искать; не обещание гарантированно найти, как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980400,
+            "jp_text_pointer_offset": 658436,
+            "jp_raw_hex": "82ed82a982c182bd8140925482b582c482ad82e982e6",
+            "us_text_offset": 980976,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_690_EVE",
+          "jp": "ありがとうございます",
+          "source_en": "Thank you. ",
+          "target_en": "Thank you.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 977888,
+            "jp_text_pointer_offset": 658468,
+            "jp_raw_hex": "82a082e882aa82c682a482b282b482a282dc82b7",
+            "us_text_offset": 978552,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_615_EVE",
+          "jp": "ねえ　落ち着いて考えて\nお母さんとはどこではぐれちゃったのかな？",
+          "source_en": "Think carefully.\nWhere did you lose your mother? ",
+          "target_en": "Try to calm down and think. Where did you get separated from your mom?",
+          "reason": "落ち着いて考えて и место, где разлучились с матерью; не добавляется вина ребёнка.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980496,
+            "jp_text_pointer_offset": 658500,
+            "jp_raw_hex": "82cb82a68140978e82bf928582a282c48d6c82a682c40a82a895ea82b382f182c682cd82c782b182c582cd82ae82ea82bf82e182c182bd82cc82a982c88148",
+            "us_text_offset": 981072,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_616_EVE",
+          "jp": "うっ　うっ　えっと　トイレに行った後\nいなくなったの　うっ　うっ",
+          "source_en": "I went potty and then she wasn't there.",
+          "target_en": "Sob... sob... Um... After the bathroom... she was gone... Sob... sob...",
+          "reason": "Сохранены плач, нерешительность, поход в туалет и последовавшее исчезновение матери; звуки sob передают уっ. Независимаяредакция: детскаяоборваннаяречь сохраняетопущенныйJPсубъектпоходавтуалет; USIwentнеподтверждение.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980592,
+            "jp_text_pointer_offset": 658532,
+            "jp_raw_hex": "82a482c1814082a482c1814082a682c182c6814083678343838c82c98d7382c182bd8ce30a82a282c882ad82c882c182bd82cc814082a482c1814082a482c1",
+            "us_text_offset": 981168,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "context_note": "JP leaves who went to the bathroom unspecified; target deliberately keeps that unspecified.",
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_691_EVE",
+          "jp": "いやだよ　面倒くさい",
+          "source_en": "She's not lost.\nI'm sure her mother is nearby.",
+          "target_en": "No, it's too much trouble.",
+          "reason": "JP прямо отказывается помогать из-за хлопот; US вместо этого отрицает, что ребёнок потерялся.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980688,
+            "jp_text_pointer_offset": 658564,
+            "jp_raw_hex": "82a282e282be82e6814096ca937c82ad82b382a2",
+            "us_text_offset": 981248,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_692_EVE",
+          "jp": "…わかりました　もう頼みません",
+          "source_en": "Okay, if you think so.",
+          "target_en": "...All right. I won't ask you again.",
+          "reason": "もう頼みません — больше не буду просить; US убирает отказ от будущих просьб.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980752,
+            "jp_text_pointer_offset": 658596,
+            "jp_raw_hex": "816382ed82a982e882dc82b582bd814082e082a4978a82dd82dc82b982f1",
+            "us_text_offset": 981328,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_619_EVE",
+          "jp": "今は仕事中だよ",
+          "source_en": "I'm working now.",
+          "target_en": "I'm working right now.",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980376,
+            "jp_text_pointer_offset": 658628,
+            "jp_raw_hex": "8da182cd8e648e96928682be82e6",
+            "us_text_offset": 981392,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_621_EVE",
+          "jp": "わかってます",
+          "source_en": "I know that.",
+          "target_en": "I know that.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980840,
+            "jp_text_pointer_offset": 658660,
+            "jp_raw_hex": "82ed82a982c182c482dc82b7",
+            "us_text_offset": 981448,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_622_EVE",
+          "jp": "でも　こんな小さい子\n放っておけないじゃないですか",
+          "source_en": "But, we can't leave a small child alone. ",
+          "target_en": "But we can't just leave a child this small on her own.",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980896,
+            "jp_text_pointer_offset": 658692,
+            "jp_raw_hex": "82c582e0814082b182f182c88fac82b382a28e710a95fa82c182c482a882af82c882a282b682e182c882a282c582b782a9",
+            "us_text_offset": 981504,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_693_EVE",
+          "jp": "受付で相談したらいいんじゃないかな",
+          "source_en": "Why don't you talk to someone at \nthe reception desk?",
+          "target_en": "Why don't you talk to someone at the reception desk?",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981040,
+            "jp_text_pointer_offset": 658788,
+            "jp_raw_hex": "8ef3957482c5918a926b82b582bd82e782a282a282f182b682e182c882a282a982c8",
+            "us_text_offset": 981648,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_694_EVE",
+          "jp": "そんな……",
+          "source_en": "But...",
+          "target_en": "But...",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981112,
+            "jp_text_pointer_offset": 658820,
+            "jp_raw_hex": "82bb82f182c881638163",
+            "us_text_offset": 981736,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_695_EVE",
+          "jp": "…わかりました\n[PL]さんにはもう頼みません",
+          "source_en": "... Fine! \nSorry to have bothered you, [PL].",
+          "target_en": "...All right. I won't ask you again, [PL].",
+          "reason": "もう頼みません и JPPL сохранены; US меняет смысл на извинение за беспокойство.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981168,
+            "jp_text_pointer_offset": 658852,
+            "jp_raw_hex": "816382ed82a982e882dc82b582bd0a5b504c5d82b382f182c982cd82e082a4978a82dd82dc82b982f1",
+            "us_text_offset": 981776,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_870_EVE",
+          "jp": "…わかりました\nもう頼みません",
+          "source_en": "... Fine! \nSorry to have bothered you.",
+          "target_en": "...All right. I won't ask you again.",
+          "reason": "もう頼みません — больше не буду просить; извинение за беспокойство добавлено US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981248,
+            "jp_text_pointer_offset": 658884,
+            "jp_raw_hex": "816382ed82a982e882dc82b582bd0a82e082a4978a82dd82dc82b982f1",
+            "us_text_offset": 981856,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_699_EVE",
+          "jp": "うえええ…　お母さーん\nぐずっ　ぐずっ",
+          "source_en": "Waah... \nI want my mom.",
+          "target_en": "Waaah... Mommy... Sniff... sniff...",
+          "reason": "Сохранены плач, обращение к матери и всхлипы; US заменяет обращение явным желанием.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981312,
+            "jp_text_pointer_offset": 658916,
+            "jp_raw_hex": "82a482a682a682a68163814082a895ea82b3815b82f10a82ae82b882c1814082ae82b882c1",
+            "us_text_offset": 981936,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_700_EVE",
+          "jp": "大丈夫　すぐ見つかるよ",
+          "source_en": "Don't worry.\nWe'll find your mom.",
+          "target_en": "Don't worry. We'll find your mom soon.",
+          "reason": "В корректную US основу возвращеноすぐ — скоро.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981392,
+            "jp_text_pointer_offset": 658948,
+            "jp_raw_hex": "91e58fe49576814082b782ae8ca982c282a982e982e6",
+            "us_text_offset": 982000,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_631_EVE",
+          "jp": "あの…　５歳くらいの女の子を\n見かけませんでしたか？",
+          "source_en": "Excuse me. Have you seen a little girl\naround? She's almost 5 years old.",
+          "target_en": "Excuse me... Have you seen a little girl about five years old?",
+          "reason": "５歳くらい — около пяти, не почти пять как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981456,
+            "jp_text_pointer_offset": 658980,
+            "jp_raw_hex": "82a082cc8163814082548dce82ad82e782a282cc8f9782cc8e7182f00a8ca982a982af82dc82b982f182c582b582bd82a98148",
+            "us_text_offset": 982080,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_701_EVE",
+          "jp": "えっ？　ご存知なんですか？",
+          "source_en": "Really!? \nYou know where she is?",
+          "target_en": "Really? You know where she is?",
+          "reason": "ご存知 — уважительный вопрос; опущенный объект читается по631 как местонахождение девочки. Сохранена корректная US основа.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981600,
+            "jp_text_pointer_offset": 659076,
+            "jp_raw_hex": "82a682c18148814082b291b6926d82c882f182c582b782a98148",
+            "us_text_offset": 982240,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_702_EVE",
+          "jp": "そうですか…",
+          "source_en": "Thanks, anyways.",
+          "target_en": "I see...",
+          "reason": "そうですか — нейтральная реакция; добавленная US благодарность не переносится.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981656,
+            "jp_text_pointer_offset": 659108,
+            "jp_raw_hex": "82bb82a482c582b782a98163",
+            "us_text_offset": 982320,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_703_EVE",
+          "jp": "あっ　お母さん",
+          "source_en": "Mommy!",
+          "target_en": "Mommy!",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981704,
+            "jp_text_pointer_offset": 659140,
+            "jp_raw_hex": "82a082c1814082a895ea82b382f1",
+            "us_text_offset": 982376,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_704_EVE",
+          "jp": "ありがとうございました",
+          "source_en": "Thank you so much. ",
+          "target_en": "Thank you so much.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 978160,
+            "jp_text_pointer_offset": 659172,
+            "jp_raw_hex": "82a082e882aa82c682a482b282b482a282dc82b582bd",
+            "us_text_offset": 982416,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_635_EVE",
+          "jp": "よかったですね　[PL]さん",
+          "source_en": "Oh, look at that, [PL]. ",
+          "target_en": "I'm glad things worked out, [PL].",
+          "reason": "よかったですね — радость по поводу благополучного исхода, не указание посмотреть как US. JPPL сохранена.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981792,
+            "jp_text_pointer_offset": 659204,
+            "jp_raw_hex": "82e682a982c182bd82c582b782cb81405b504c5d82b382f1",
+            "us_text_offset": 982480,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_871_EVE",
+          "jp": "よかったですね",
+          "source_en": "Oh, look at that. ",
+          "target_en": "I'm glad things worked out.",
+          "reason": "よかったですね — радость по поводу благополучного исхода, а не USLookatthat.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981848,
+            "jp_text_pointer_offset": 659236,
+            "jp_raw_hex": "82e682a982c182bd82c582b782cb",
+            "us_text_offset": 982544,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_698",
+      "context": "Короткое нерешительное обращение: контекст неизвестен",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_698_EVE",
+          "jp": "あの…",
+          "source_en": "Um.",
+          "target_en": "Um...",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 965448,
+            "jp_text_pointer_offset": 659268,
+            "jp_raw_hex": "82a082cc8163",
+            "us_text_offset": 982600,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_887_EVE",
+          "jp": "いえ　何でもありません…",
+          "source_en": "No, nothing.",
+          "target_en": "No, it's nothing...",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 981936,
+            "jp_text_pointer_offset": 659300,
+            "jp_raw_hex": "82a282a6814089bd82c582e082a082e882dc82b982f18163",
+            "us_text_offset": 982632,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_674",
+      "context": "Потерянная контактная линза: поиск, находка, повреждение, последствия",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_674_EVE",
+          "jp": "すいません\nコンタクトレンズ落としちゃって",
+          "source_en": "Excuse me.\nI lost a contact lens.",
+          "target_en": "Excuse me. I dropped my contact lens.",
+          "reason": "落としちゃって — уронила/уронил линзу, не только потеряла; пол говорящего не приписан.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982000,
+            "jp_text_pointer_offset": 659332,
+            "jp_raw_hex": "82b782a282dc82b982f10a83528393835e834e8367838c83938359978e82c682b582bf82e182c182c4",
+            "us_text_offset": 982688,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_636_EVE",
+          "jp": "一緒に探してもらえません？",
+          "source_en": "Will you please help me find it?",
+          "target_en": "Will you please help me find it?",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982080,
+            "jp_text_pointer_offset": 659364,
+            "jp_raw_hex": "88ea8f8f82c9925482b582c482e082e782a682dc82b982f18148",
+            "us_text_offset": 982768,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_639_EVE",
+          "jp": "……そう",
+          "source_en": "Um, okay.",
+          "target_en": "I see...",
+          "reason": "Тихая реакцияそう; без добавленного US колебанияUm.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982200,
+            "jp_text_pointer_offset": 659460,
+            "jp_raw_hex": "8163816382bb82a4",
+            "us_text_offset": 982864,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_640_EVE",
+          "jp": "ああ…　どうしよう…",
+          "source_en": "What should I do?",
+          "target_en": "Oh... What am I going to do...?",
+          "reason": "Сохранены вздох/нерешительность и вопрос, что делать.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982256,
+            "jp_text_pointer_offset": 659492,
+            "jp_raw_hex": "82a082a08163814082c782a482b582e682a48163",
+            "us_text_offset": 982912,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_675_EVE",
+          "jp": "ホント？　ありがとう",
+          "source_en": "Really!? Thank you.",
+          "target_en": "Really!? Thank you.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982320,
+            "jp_text_pointer_offset": 659524,
+            "jp_raw_hex": "837a839383678148814082a082e882aa82c682a4",
+            "us_text_offset": 982976,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_642_EVE",
+          "jp": "見当たりませんね",
+          "source_en": "I can't find it.",
+          "target_en": "I can't find it.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982384,
+            "jp_text_pointer_offset": 659556,
+            "jp_raw_hex": "8ca9939682bd82e882dc82b982f182cb",
+            "us_text_offset": 983040,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_679_EVE",
+          "jp": "あっ　これです！",
+          "source_en": "Hey, is this it?",
+          "target_en": "Oh, this is it!",
+          "reason": "これです — утверждение, что это нужная вещь; не US вопросIs this it.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982448,
+            "jp_text_pointer_offset": 659588,
+            "jp_raw_hex": "82a082c1814082b182ea82c582b78149",
+            "us_text_offset": 983104,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_643_EVE",
+          "jp": "助かりました\nありがとう",
+          "source_en": "That's it! Thank you!",
+          "target_en": "You've been a big help. Thank you.",
+          "reason": "助かりました — благодарность за оказанную помощь, не только опознание вещи как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982512,
+            "jp_text_pointer_offset": 659620,
+            "jp_raw_hex": "8f9582a982e882dc82b582bd0a82a082e882aa82c682a4",
+            "us_text_offset": 983168,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_851_EVE",
+          "jp": "！",
+          "source_en": "Uh!",
+          "target_en": "!",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 965608,
+            "jp_text_pointer_offset": 659652,
+            "jp_raw_hex": "8149",
+            "us_text_offset": 983224,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_644_EVE",
+          "jp": "そんな…　どうして…",
+          "source_en": "Oh no...",
+          "target_en": "No... Why...?",
+          "reason": "Сохранены отрицательная реакция и вопросどうして, опущенный US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982608,
+            "jp_text_pointer_offset": 659684,
+            "jp_raw_hex": "82bb82f182c88163814082c782a482b582c48163",
+            "us_text_offset": 983256,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_683_EVE",
+          "jp": "そう　なんですか…",
+          "source_en": "Oh, I see.",
+          "target_en": "Oh, I see...",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982736,
+            "jp_text_pointer_offset": 659780,
+            "jp_raw_hex": "82bb82a4814082c882f182c582b782a98163",
+            "us_text_offset": 965536,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_647_EVE",
+          "jp": "…でも事故だから仕方がないです\n気にしないでください",
+          "source_en": "Well, It was an accident. \nIt's not your fault.",
+          "target_en": "Still, it was an accident, so it can't be helped. Don't worry about it.",
+          "reason": "JP признаёт случайность и неизбежность последствий, просит не беспокоиться; не утверждает отсутствие вины как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982800,
+            "jp_text_pointer_offset": 659812,
+            "jp_raw_hex": "816382c582e08e968ccc82be82a982e78e6495fb82aa82c882a282c582b70a8b4382c982b582c882a282c582ad82be82b382a2",
+            "us_text_offset": 983408,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_648_EVE",
+          "jp": "探してもらって\nありがとうございました",
+          "source_en": "Thanks for your help.",
+          "target_en": "Thank you for helping me look.",
+          "reason": "Спасибо именно за участие в поиске探してもらって.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982896,
+            "jp_text_pointer_offset": 659844,
+            "jp_raw_hex": "925482b582c482e082e782c182c40a82a082e882aa82c682a482b282b482a282dc82b582bd",
+            "us_text_offset": 983488,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_649_EVE",
+          "jp": "あっ　先程はありがとうございました",
+          "source_en": "Hey, it's you.\nThank you for your help.",
+          "target_en": "Oh, thank you for your help earlier.",
+          "reason": "Сохранена благодарность за помощь ранее, без добавленного US узнаванияHeyitsyou.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982976,
+            "jp_text_pointer_offset": 659876,
+            "jp_raw_hex": "82a082c1814090e692f682cd82a082e882aa82c682a482b282b482a282dc82b582bd",
+            "us_text_offset": 983552,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_650_EVE",
+          "jp": "これ　高かったんですよ！",
+          "source_en": "It can't be replaced.",
+          "target_en": "That was expensive!",
+          "reason": "JP прямо говорит о высокой цене; US заменяет это незаменимостью.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 983056,
+            "jp_text_pointer_offset": 659908,
+            "jp_raw_hex": "82b182ea81408d8282a982c182bd82f182c582b782e68149",
+            "us_text_offset": 983632,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_682_EVE",
+          "jp": "…ってあなたに言っても\nどうにもならないですけど…",
+          "source_en": "I'm sorry...\nI shouldn't be complaining to you...",
+          "target_en": "Not that telling you will do any good...",
+          "reason": "Слова собеседнику ничего не изменят; JP не содержит извинения за жалобы как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 983120,
+            "jp_text_pointer_offset": 659940,
+            "jp_raw_hex": "816382c182c482a082c882bd82c98cbe82c182c482e00a82c782a482c982e082c882e782c882a282c582b782af82c78163",
+            "us_text_offset": 983696,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_651_EVE",
+          "jp": "はぁ…　高かったのになあ…",
+          "source_en": "It was really expensive.",
+          "target_en": "Sigh... It was so expensive...",
+          "reason": "Сохранены вздох и сожаление о дорогой вещи; вJP естьнесбывшеесяожиданиеのに.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 983216,
+            "jp_text_pointer_offset": 659972,
+            "jp_raw_hex": "82cd829f816381408d8282a982c182bd82cc82c982c882a08163",
+            "us_text_offset": 983792,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_787_EVE",
+          "jp": "ああ　もう　コンタクトも見つからないし\n最悪のパーティーだわ",
+          "source_en": "I can't find my contact lens.\nI shouldn't have come to this party.",
+          "target_en": "Ugh, I still can't find my contact lens. This is the worst party.",
+          "reason": "Сохранены ненайденная линза и оценка приёма как худшего, а не US сожаление о приходе.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 983280,
+            "jp_text_pointer_offset": 660004,
+            "jp_raw_hex": "82a082a0814082e082a4814083528393835e834e836782e08ca982c282a982e782c882a282b50a8dc588ab82cc8370815b83658342815b82be82ed",
+            "us_text_offset": 983856,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_849",
+      "context": "Просьба принести вино, отказы, обслуживание и замечания",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_849_EVE",
+          "jp": "おっ　ウエイターさん　ちょうどいい所に",
+          "source_en": "Hey! \nGood timing, mate!",
+          "target_en": "Oh, waiter! Just the person I needed.",
+          "reason": "ウエイターさん и удобный момент встречи; mate не переносится.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 983408,
+            "jp_text_pointer_offset": 660068,
+            "jp_raw_hex": "82a882c18140834583478343835e815b82b382f1814082bf82e582a482c782a282a28f8a82c9",
+            "us_text_offset": 984000,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_652_EVE",
+          "jp": "ワインが空になっちゃったんだ\n新しいボトル　持って来てくれないかな？",
+          "source_en": "This bottle is empty...\nCould you fetch me a new one?",
+          "target_en": "The wine's all gone. Could you bring me a new bottle?",
+          "reason": "Вино закончилось, просьба о новой бутылке; предметwine явныйJP.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 983488,
+            "jp_text_pointer_offset": 660100,
+            "jp_raw_hex": "838f8343839382aa8bf382c982c882c182bf82e182c182bd82f182be0a905682b582a2837b8367838b81408e9d82c182c4978882c482ad82ea82c882a282a982c88148",
+            "us_text_offset": 984064,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_657_EVE",
+          "jp": "そうか　じゃあいいよ\n他の人に頼むから",
+          "source_en": "Forget it...\nI'll ask someone else.",
+          "target_en": "I see. Never mind, then. I'll ask someone else.",
+          "reason": "Сохранены констатация, прекращение просьбы и намерение попросить другого.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 983712,
+            "jp_text_pointer_offset": 660260,
+            "jp_raw_hex": "82bb82a482a9814082b682e182a082a282a282e60a91bc82cc906c82c9978a82de82a982e7",
+            "us_text_offset": 984304,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_658_EVE",
+          "jp": "まったく　使えないウエイターだな",
+          "source_en": "You're useless.",
+          "target_en": "Honestly, what a useless waiter.",
+          "reason": "Прямая жалоба на бесполезность официанта; без иных оскорблений.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 983792,
+            "jp_text_pointer_offset": 660292,
+            "jp_raw_hex": "82dc82c182bd82ad81408e6782a682c882a2834583478343835e815b82be82c8",
+            "us_text_offset": 984384,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_660_EVE",
+          "jp": "まったくどんな教育をしてるんだか",
+          "source_en": "I guess you're as dumb as you look.",
+          "target_en": "Honestly, what kind of training do they give you?",
+          "reason": "JP критикует обучение/подготовку персонала; US заменяет это оценкой ума и внешности.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 983872,
+            "jp_text_pointer_offset": 660324,
+            "jp_raw_hex": "82dc82c182bd82ad82c782f182c88bb388e782f082b582c482e982f182be82a9",
+            "us_text_offset": 984432,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_705_EVE",
+          "jp": "おい[PIL,1]君！\nお客様に失礼じゃないか！",
+          "source_en": "Excuse me, [PIF,1]! \nYou shouldn't treat a guest like that!",
+          "target_en": "Hey, [PIL,1]! That's no way to treat a guest!",
+          "reason": "Сохранена реплика о неуважении к гостю и JPкомандаPIL.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 983952,
+            "jp_text_pointer_offset": 660356,
+            "jp_raw_hex": "82a882a25b50494c2c315d8c4e81490a82a88b71976c82c98eb897e782b682e182c882a282a98149",
+            "us_text_offset": 984512,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_850_EVE",
+          "jp": "おい！\nお客様に失礼じゃないか！",
+          "source_en": "What's your problem!\nYou shouldn't treat a guest like that! ",
+          "target_en": "Hey! That's no way to treat a guest!",
+          "reason": "Реплика о неуважении к гостю, без добавленного USWhat is your problem.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984032,
+            "jp_text_pointer_offset": 660388,
+            "jp_raw_hex": "82a882a281490a82a88b71976c82c98eb897e782b682e182c882a282a98149",
+            "us_text_offset": 984608,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_661_EVE",
+          "jp": "じゃあ　頼んだよ",
+          "source_en": "Great! \nHurry up, mate!",
+          "target_en": "All right. I'm counting on you.",
+          "reason": "頼んだよ — поручение/расчёт на помощь; US добавляет требование спешить и mate.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984096,
+            "jp_text_pointer_offset": 660420,
+            "jp_raw_hex": "82b682e182a08140978a82f182be82e6",
+            "us_text_offset": 984704,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_662_EVE",
+          "jp": "おお　ありがとう　そこに並べてくれ",
+          "source_en": "Oh, thanks. \nJust put it over there.",
+          "target_en": "Oh, thanks. Just put it over there.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984160,
+            "jp_text_pointer_offset": 660452,
+            "jp_raw_hex": "82a882a8814082a082e882aa82c682a4814082bb82b182c995c082d782c482ad82ea",
+            "us_text_offset": 984768,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_663_EVE",
+          "jp": "またなくなったら頼むよ",
+          "source_en": "I'll let you know when I need more.",
+          "target_en": "I'll let you know when I need more.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984240,
+            "jp_text_pointer_offset": 660484,
+            "jp_raw_hex": "82dc82bd82c882ad82c882c182bd82e7978a82de82e6",
+            "us_text_offset": 984848,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_664_EVE",
+          "jp": "新しいワインはまだかい？\n早くしてくれよ　もう",
+          "source_en": "Where's the bottle? \nHurry up, will you?",
+          "target_en": "Where's the new bottle of wine? Hurry up, will you?",
+          "reason": "Сохранён вопрос о новом вине и нетерпеливое требование спешить.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984304,
+            "jp_text_pointer_offset": 660516,
+            "jp_raw_hex": "905682b582a2838f8343839382cd82dc82be82a982a281480a918182ad82b582c482ad82ea82e6814082e082a4",
+            "us_text_offset": 984928,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_786_EVE",
+          "jp": "このワインいけるね",
+          "source_en": "This is good stuff!",
+          "target_en": "This wine is good!",
+          "reason": "Сохранена положительная оценка именно вина.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984384,
+            "jp_text_pointer_offset": 660548,
+            "jp_raw_hex": "82b182cc838f8343839382a282af82e982cb",
+            "us_text_offset": 985008,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_665",
+      "context": "Дождь и предполагаемая протечка: отдельный разговор",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_665_EVE",
+          "jp": "すごい雨の量ね",
+          "source_en": "It's pouring out there now.",
+          "target_en": "It's really pouring.",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984440,
+            "jp_text_pointer_offset": 660580,
+            "jp_raw_hex": "82b782b282a2894a82cc97ca82cb",
+            "us_text_offset": 985072,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_666_EVE",
+          "jp": "そうだね　帰る時には\nやんでくれてると助かるんだけどな",
+          "source_en": "I hope it clears up soon.",
+          "target_en": "Yeah. I hope it stops by the time we leave.",
+          "reason": "Сохранены согласие и надежда на окончание дождя к моменту ухода; не просто USsoon.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984496,
+            "jp_text_pointer_offset": 660612,
+            "jp_raw_hex": "82bb82a482be82cb81408b4182e98e9e82c982cd0a82e282f182c582ad82ea82c482e982c68f9582a982e982f182be82af82c782c8",
+            "us_text_offset": 985136,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_667_EVE",
+          "jp": "ねぇ　あそこ水漏れしてない？",
+          "source_en": "Look! Isn't that water?",
+          "target_en": "Hey, isn't there a leak over there?",
+          "reason": "水漏れ — вопрос о протечке, не просто о наличии воды как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984592,
+            "jp_text_pointer_offset": 660644,
+            "jp_raw_hex": "82cb82a5814082a082bb82b19085985282ea82b582c482c882a28148",
+            "us_text_offset": 985200,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_668_EVE",
+          "jp": "ははっ　できたばかりの建物だよ\nそんな訳ないじゃないか",
+          "source_en": "You must be joking. \nThis is a brand new building.",
+          "target_en": "Haha, this is a brand-new building. That can't be right.",
+          "reason": "Сохранены смех, недавно построенное здание и отрицание возможности протечки, без US обвинения в шутке.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984656,
+            "jp_text_pointer_offset": 660676,
+            "jp_raw_hex": "82cd82cd82c1814082c582ab82bd82ce82a982e882cc8c9a95a882be82e60a82bb82f182c896f382c882a282b682e182c882a282a9",
+            "us_text_offset": 985264,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_669",
+      "context": "Неловкость на приёме: отец/ребёнок/комментарий, личности неизвестны",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_669_EVE",
+          "jp": "はぁ…\nこういうパーティーとかって苦手なんだよな",
+          "source_en": "\nI don't like this party.",
+          "target_en": "Sigh... Parties like this aren't really my thing.",
+          "reason": "苦手 относится к приёмам такого типа, а не только нелюбви к конкретному приёму как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984752,
+            "jp_text_pointer_offset": 660708,
+            "jp_raw_hex": "82cd829f81630a82b182a482a282a48370815b83658342815b82c682a982c182c48bea8ee882c882f182be82e682c8",
+            "us_text_offset": 985360,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_670_EVE",
+          "jp": "お父さん　早く会場に入ろうよ",
+          "source_en": "Dad, hurry!\nLet's go in.",
+          "target_en": "Dad, hurry! Let's go into the hall.",
+          "reason": "Сохранены обращение к отцу, спешка и вход именно в зал.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984832,
+            "jp_text_pointer_offset": 660740,
+            "jp_raw_hex": "82a8958382b382f18140918182ad89ef8fea82c993fc82eb82a482e6",
+            "us_text_offset": 985424,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_671_EVE",
+          "jp": "こういう公の場で\nしっかりと顔を売っていかなきゃ",
+          "source_en": "This is the best place to meet people.",
+          "target_en": "You have to make yourself known at public events like this.",
+          "reason": "顔を売る — становиться известным/знакомым людям на публичных мероприятиях, не просто встречаться с людьми как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984896,
+            "jp_text_pointer_offset": 660772,
+            "jp_raw_hex": "82b182a482a282a48cf682cc8fea82c50a82b582c182a982e882c68ae782f0948482c182c482a282a982c882ab82e1",
+            "us_text_offset": 985488,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_672_EVE",
+          "jp": "どっちが大人なのかわからないわね",
+          "source_en": "I don't know which one is the adult.",
+          "target_en": "It's hard to tell who's the grown-up here.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы. Редакция естественности 2026-11-28: どっちが大人: разговорное замечание о том, кто из двоих взрослый; не добавлено обращение you при неизвестном адресате.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 984976,
+            "jp_text_pointer_offset": 660804,
+            "jp_raw_hex": "82c782c182bf82aa91e5906c82c882cc82a982ed82a982e782c882a282ed82cb",
+            "us_text_offset": 985568,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27",
+          "wording_reviews": [
+            {
+              "date": "2026-11-28",
+              "previous_target_en": "I don't know which one is the adult.",
+              "reason": "どっちが大人: разговорное замечание о том, кто из двоих взрослый; не добавлено обращение you при неизвестном адресате."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "remaining_673",
+      "context": "Запрет подниматься на сцену",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_673_EVE",
+          "jp": "あっ　そこのアナタ\n勝手に壇上に上がらないでください",
+          "source_en": "Excuse me, sir.\nPlease don't go onto the stage.",
+          "target_en": "Oh, you there! Please don't go up on the stage without permission.",
+          "reason": "勝手に — без разрешения; пол и титулsir из US не добавляются.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985056,
+            "jp_text_pointer_offset": 660836,
+            "jp_raw_hex": "82a082c1814082bb82b182cc83418369835e0a8f9f8ee882c992648fe382c98fe382aa82e782c882a282c582ad82be82b382a2",
+            "us_text_offset": 985648,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_853",
+      "context": "Повторное поручение доставить блюда Фудзимии",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_853_EVE",
+          "jp": "君！　厨房から料理を持ってきてくれ",
+          "source_en": "Bring some food from the kitchen.",
+          "target_en": "You there! Bring some food from the kitchen.",
+          "reason": "Сохранено обращение к собеседнику и поручение принести еду из кухни.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985152,
+            "jp_text_pointer_offset": 660868,
+            "jp_raw_hex": "8c4e81498140907e965b82a982e797bf979d82f08e9d82c182c482ab82c482ad82ea",
+            "us_text_offset": 985728,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_707_EVE",
+          "jp": "[PIL,1]君\n厨房から料理を持ってきてくれ",
+          "source_en": "[PIF,1], grab some food from the\nkitchen and bring it here.",
+          "target_en": "[PIL,1], bring some food from the kitchen.",
+          "reason": "Сохранено поручение принести еду из кухни и JPкомандаPIL.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985232,
+            "jp_text_pointer_offset": 660900,
+            "jp_raw_hex": "5b50494c2c315d8c4e0a907e965b82a982e797bf979d82f08e9d82c182c482ab82c482ad82ea",
+            "us_text_offset": 985808,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_781_EVE",
+          "jp": "真ん中のテーブルにいる\n藤宮君まで運んでくれればいいから",
+          "source_en": "She should be serving the center table.",
+          "target_en": "Just bring it to Fujimiya at the center table.",
+          "reason": "Нужно доставить Фудзимии у центрального стола; US оставляет только её предполагаемое местоположение.",
+          "questions": [
+            "Fujimiya — существующее проектное чтение словаря; эта строка не подтверждает латиницу."
+          ],
+          "meaning_status": "meaning_checked_name_proposed",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985312,
+            "jp_text_pointer_offset": 660932,
+            "jp_raw_hex": "905e82f1928682cc8365815b8375838b82c982a282e90a93a18b7b8c4e82dc82c5895e82f182c582ad82ea82ea82ce82a282a282a982e7",
+            "us_text_offset": 985904,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_715",
+      "context": "Планы гостей на Рождество",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_715_EVE",
+          "jp": "明日のクリスマス　皆さん　何かご予定は？",
+          "source_en": "Tomorrow is Christmas. \nDo you guys have any plans?",
+          "target_en": "Tomorrow is Christmas. Does everyone have plans?",
+          "reason": "Сохранён вопрос ко всем о планах на завтрашнее Рождество, без присвоения участников.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985408,
+            "jp_text_pointer_offset": 660964,
+            "jp_raw_hex": "96be93fa82cc834e838a8358837d835881408a4682b382f1814089bd82a982b2975c92e882cd8148",
+            "us_text_offset": 985984,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_716_EVE",
+          "jp": "うちは家族で\n新しい別荘の方に行くんですよ",
+          "source_en": "We're going to our vacation home.",
+          "target_en": "My family's going to our new vacation home.",
+          "reason": "Восстановлены семья и новый загородный дом, опущенные US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985488,
+            "jp_text_pointer_offset": 660996,
+            "jp_raw_hex": "82a482bf82cd89c691b082c50a905682b582a295ca919182cc95fb82c98d7382ad82f182c582b782e6",
+            "us_text_offset": 986080,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_717_EVE",
+          "jp": "まあ　うらやましいわ",
+          "source_en": "How nice!",
+          "target_en": "Oh, I'm jealous.",
+          "reason": "うらやましい — зависть/желание оказаться на месте собеседника, не только USHow nice.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985568,
+            "jp_text_pointer_offset": 661028,
+            "jp_raw_hex": "82dc82a0814082a482e782e282dc82b582a282ed",
+            "us_text_offset": 986152,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_778",
+      "context": "Вопрос о поиске вещи; результаты и переход к новой просьбе",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_778_EVE",
+          "jp": "あちらのお客様から何か探し物を\n頼まれていたみたいですけど",
+          "source_en": "Didn't someone ask for your help?",
+          "target_en": "It looked like that guest over there asked you to find something.",
+          "reason": "Сохранены предположительностьみたい, гость в указанном месте и порученный поиск вещи.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985632,
+            "jp_text_pointer_offset": 661060,
+            "jp_raw_hex": "82a082bf82e782cc82a88b71976c82a982e789bd82a9925482b595a882f00a978a82dc82ea82c482a282bd82dd82bd82a282c582b782af82c7",
+            "us_text_offset": 986208,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_718_EVE",
+          "jp": "見つかったんですか？",
+          "source_en": "Did you find it?",
+          "target_en": "Did you find it?",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985728,
+            "jp_text_pointer_offset": 661092,
+            "jp_raw_hex": "8ca982c282a982c182bd82f182c582b782a98148",
+            "us_text_offset": 986288,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_779_EVE",
+          "jp": "ああ　見つかったよ",
+          "source_en": "Yeah, we found it.",
+          "target_en": "Yes, I found it.",
+          "reason": "Нейтральное подтверждение от говорящего; US we не приписывается группе без основания.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985904,
+            "jp_text_pointer_offset": 661284,
+            "jp_raw_hex": "82a082a081408ca982c282a982c182bd82e6",
+            "us_text_offset": 986480,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_724_EVE",
+          "jp": "そうですか　お客様も\nさぞ喜ばれたでしょうね",
+          "source_en": "That's great!\nShe must be very happy.",
+          "target_en": "I see. The guest must have been very pleased.",
+          "reason": "Сохранены предположение о радости гостя и вежливость; пол гостя не выводится из USshe.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985968,
+            "jp_text_pointer_offset": 661316,
+            "jp_raw_hex": "82bb82a482c582b782a9814082a88b71976c82e00a82b382bc8aec82ce82ea82bd82c582b582e582a482cb",
+            "us_text_offset": 986544,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_780_EVE",
+          "jp": "さすが[PIL,1]さんです\n私も見習わなきゃ",
+          "source_en": "You're a good person, [PIF,1].\nI'm glad to have a friend like you.",
+          "target_en": "That's impressive, [PIL,1]. I should follow your example.",
+          "reason": "さすが и желание брать пример私も見習わなきゃ; US добавляет дружбу и заменяет вторую часть. Редакция естественности 2026-11-28: 見習わなきゃ — следовать примеру; сохранены похвала и точная JP-команда, без US friend.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986048,
+            "jp_text_pointer_offset": 661348,
+            "jp_raw_hex": "82b382b782aa5b50494c2c315d82b382f182c582b70a8e8482e08ca98f4b82ed82c882ab82e1",
+            "us_text_offset": 986624,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27",
+          "wording_reviews": [
+            {
+              "date": "2026-11-28",
+              "previous_target_en": "That's impressive, [PIL,1]. I should learn from you.",
+              "reason": "見習わなきゃ — следовать примеру; сохранены похвала и точная JP-команда, без US friend."
+            }
+          ]
+        },
+        {
+          "id": "MES_01_01_00_827_EVE",
+          "jp": "さすがです\n私も見習わなきゃ",
+          "source_en": "You're a good person.\nI'm glad I met you.",
+          "target_en": "That's impressive. I should follow your example.",
+          "reason": "Восстановлено желание брать пример, без US утверждения о дружбе/знакомстве. Редакция естественности 2026-11-28: Вариант780 без имени: то же follow your example для 見習う.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986128,
+            "jp_text_pointer_offset": 661380,
+            "jp_raw_hex": "82b382b782aa82c582b70a8e8482e08ca98f4b82ed82c882ab82e1",
+            "us_text_offset": 986736,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27",
+          "wording_reviews": [
+            {
+              "date": "2026-11-28",
+              "previous_target_en": "That's impressive. I should learn from you.",
+              "reason": "Вариант780 без имени: то же follow your example для 見習う."
+            }
+          ]
+        },
+        {
+          "id": "MES_01_01_00_725_EVE",
+          "jp": "いや　まだなんだ",
+          "source_en": "No, not yet. ",
+          "target_en": "No, not yet.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986192,
+            "jp_text_pointer_offset": 661412,
+            "jp_raw_hex": "82a282e2814082dc82be82c882f182be",
+            "us_text_offset": 986360,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_789_EVE",
+          "jp": "そうですか　お客様の御用の\n途中で申し訳ないのですが",
+          "source_en": "I'm sorry...\nI didn't mean to bug you about it. ",
+          "target_en": "I see. I'm sorry to interrupt while you're helping a guest, but...",
+          "reason": "Извинение за новую просьбу во время исполнения гостевого поручения; не US извинение за вопрос о поиске.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986256,
+            "jp_text_pointer_offset": 661444,
+            "jp_raw_hex": "82bb82a482c582b782a9814082a88b71976c82cc8ce4977082cc0a9372928682c5905c82b596f382c882a282cc82c582b782aa",
+            "us_text_offset": 986848,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_726_EVE",
+          "jp": "実は割っちゃって…",
+          "source_en": "Actually, I accidentally broke it.",
+          "target_en": "Actually, I broke it...",
+          "reason": "割っちゃって — разбил/разбила; случайность явно подтверждается следующей791, но здесьнеусилена.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 985824,
+            "jp_text_pointer_offset": 661476,
+            "jp_raw_hex": "8ec082cd8a8482c182bf82e182c182c48163",
+            "us_text_offset": 986944,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_790_EVE",
+          "jp": "そうなんですか…",
+          "source_en": "That's too bad.",
+          "target_en": "I see...",
+          "reason": "そうなんですか — реакция на сообщение, не прямое сожаление как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986384,
+            "jp_text_pointer_offset": 661508,
+            "jp_raw_hex": "82bb82a482c882f182c582b782a98163",
+            "us_text_offset": 987024,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_791_EVE",
+          "jp": "でも　わざとした訳じゃないんですし\nあまり気にしない方がいいですよ",
+          "source_en": "You didn't do it on purpose.\nYou shouldn't worry about it too much.",
+          "target_en": "You didn't do it on purpose. You shouldn't worry about it too much.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986448,
+            "jp_text_pointer_offset": 661540,
+            "jp_raw_hex": "82c582e0814082ed82b482c682b582bd96f382b682e182c882a282f182c582b782b50a82a082dc82e88b4382c982b582c882a295fb82aa82a282a282c582b782e6",
+            "us_text_offset": 987072,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_727_EVE",
+          "jp": "忙しくてね\n手伝えなかったんだ",
+          "source_en": "I was too busy...\nI couldn't help her.",
+          "target_en": "I've been busy. I couldn't help.",
+          "reason": "Сохранены занятость и отсутствие помощи; пол гостя не выводится из USher.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986560,
+            "jp_text_pointer_offset": 661572,
+            "jp_raw_hex": "965a82b582ad82c482cb0a8ee8936082a682c882a982c182bd82f182be",
+            "us_text_offset": 987184,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_766_EVE",
+          "jp": "私もお願いしたい事があるんですけど\n今もお忙しいですか？",
+          "source_en": "I have a favor to ask you.\nAre you still busy?",
+          "target_en": "I have a favor to ask you, too. Are you still busy?",
+          "reason": "Восстановленоも — тоже есть просьба; вопрос о текущей занятости.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986624,
+            "jp_text_pointer_offset": 661604,
+            "jp_raw_hex": "8e8482e082a88ae882a282b582bd82a28e9682aa82a082e982f182c582b782af82c70a8da182e082a8965a82b582a282c582b782a98148",
+            "us_text_offset": 987264,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_770_EVE",
+          "jp": "今は大丈夫だよ",
+          "source_en": "Sure, what's up?",
+          "target_en": "I have time now.",
+          "reason": "今は大丈夫 — сейчас есть время, без дополнительного US вопросаWhat is up.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986776,
+            "jp_text_pointer_offset": 661732,
+            "jp_raw_hex": "8da182cd91e58fe4957682be82e6",
+            "us_text_offset": 987344,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_797_EVE",
+          "jp": "よかった",
+          "source_en": "You sure?",
+          "target_en": "Great.",
+          "reason": "よかった — радость/облегчение, не US вопросYou sure.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986824,
+            "jp_text_pointer_offset": 661764,
+            "jp_raw_hex": "82e682a982c182bd",
+            "us_text_offset": 987448,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_771_EVE",
+          "jp": "ああ　今も忙しい",
+          "source_en": "Sorry, I am.",
+          "target_en": "Yes, I'm still busy.",
+          "reason": "Сохранены подтверждение и продолжающаяся занятость; извинение изUS не добавлено.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986880,
+            "jp_text_pointer_offset": 661796,
+            "jp_raw_hex": "82a082a081408da182e0965a82b582a2",
+            "us_text_offset": 987496,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_796_EVE",
+          "jp": "そうですか　じゃあ時間ができましたら\nまた声をかけてください",
+          "source_en": "Okay, let me know when you\nhave a second. ",
+          "target_en": "I see. Then please come and talk to me when you have time.",
+          "reason": "Попросить обратиться снова, когда будет время; естественное английское уточнение из JP.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 986944,
+            "jp_text_pointer_offset": 661828,
+            "jp_raw_hex": "82bb82a482c582b782a9814082b682e182a08e9e8ad482aa82c582ab82dc82b582bd82e70a82dc82bd90ba82f082a982af82c482ad82be82b382a2",
+            "us_text_offset": 987552,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_772_EVE",
+          "jp": "君の為なら大丈夫だよ",
+          "source_en": "I always have time for you.",
+          "target_en": "I can make time for you.",
+          "reason": "Для собеседника можно найти время; always изUS не добавлено.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987040,
+            "jp_text_pointer_offset": 661860,
+            "jp_raw_hex": "8c4e82cc88d782c882e791e58fe4957682be82e6",
+            "us_text_offset": 987392,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_794_EVE",
+          "jp": "えっ？\nあ　ありがとうございます",
+          "source_en": "Thank you.",
+          "target_en": "Huh? Oh, thank you.",
+          "reason": "Восстановлены удивление и нерешительность, сохранена благодарность.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987104,
+            "jp_text_pointer_offset": 661892,
+            "jp_raw_hex": "82a682c181480a82a0814082a082e882aa82c682a482b282b482a282dc82b7",
+            "us_text_offset": 979384,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_728_EVE",
+          "jp": "君には関係ないと思うけど",
+          "source_en": "I think it's none of your business.",
+          "target_en": "I don't think it's any of your business.",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987168,
+            "jp_text_pointer_offset": 661924,
+            "jp_raw_hex": "8c4e82c982cd8ad68c5782c882a282c68e7682a482af82c7",
+            "us_text_offset": 987696,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_793_EVE",
+          "jp": "あ　そうですね　すいません",
+          "source_en": "Well, you're right. I'm sorry.",
+          "target_en": "Oh, you're right. I'm sorry.",
+          "reason": "Редакция для естественного английского при сохранении исходного JP смысла; US использован для сверки.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987232,
+            "jp_text_pointer_offset": 661956,
+            "jp_raw_hex": "82a0814082bb82a482c582b782cb814082b782a282dc82b982f1",
+            "us_text_offset": 987776,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_729",
+      "context": "Реакции на внезапное приседание",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_729_EVE",
+          "jp": "突然しゃがみこんだりして\nどこか具合でも悪いんですか？",
+          "source_en": "I saw you kneel down... \nAre you feeling okay?",
+          "target_en": "You suddenly crouched down like that... Are you feeling all right?",
+          "reason": "突然しゃがみこんだ — внезапно присел/присела; вопрос о самочувствии, не просто USkneltdown.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987296,
+            "jp_text_pointer_offset": 661988,
+            "jp_raw_hex": "93cb915282b582e182aa82dd82b182f182be82e882b582c40a82c782b182a98bef8d8782c582e088ab82a282f182c582b782a98148",
+            "us_text_offset": 987840,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_733_EVE",
+          "jp": "実はお腹の調子が悪くて",
+          "source_en": "Yeah, my stomach hurts.",
+          "target_en": "Actually, my stomach's upset.",
+          "reason": "お腹の調子が悪い — расстройство/недомогание живота, не обязательно боль как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987472,
+            "jp_text_pointer_offset": 662116,
+            "jp_raw_hex": "8ec082cd82a895a082cc92b28e7182aa88ab82ad82c4",
+            "us_text_offset": 987984,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_798_EVE",
+          "jp": "大丈夫ですか？\n少し休まれたらどうですか？",
+          "source_en": "Are you all right?\nDid you take something for it?",
+          "target_en": "Are you all right? Why don't you rest for a bit?",
+          "reason": "Совет отдохнуть, не вопрос о приёме лекарства как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987536,
+            "jp_text_pointer_offset": 662148,
+            "jp_raw_hex": "91e58fe4957682c582b782a981480a8fad82b58b7882dc82ea82bd82e782c782a482c582b782a98148",
+            "us_text_offset": 988048,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_734_EVE",
+          "jp": "いや別に",
+          "source_en": "I'll be fine.",
+          "target_en": "No, I'm fine.",
+          "reason": "Отрицает недомогание сейчас, не только US обещание будущего улучшения.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987416,
+            "jp_text_pointer_offset": 662180,
+            "jp_raw_hex": "82a282e295ca82c9",
+            "us_text_offset": 988136,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_799_EVE",
+          "jp": "そうですか　よかった",
+          "source_en": "Okay.",
+          "target_en": "I see. That's a relief.",
+          "reason": "よかった — облегчение, опущенное US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987648,
+            "jp_text_pointer_offset": 662212,
+            "jp_raw_hex": "82bb82a482c582b782a9814082e682a982c182bd",
+            "us_text_offset": 978728,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_735_EVE",
+          "jp": "君がまぶしすぎて　立ちくらみが…",
+          "source_en": "Your beauty is so overwhelming...\nit's making me dizzy.",
+          "target_en": "You're so dazzling, I'm getting dizzy...",
+          "reason": "Сохранены образ ослепительности собеседника и головокружение; не добавляется отдельная оценка тела/внешности.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987712,
+            "jp_text_pointer_offset": 662244,
+            "jp_raw_hex": "8c4e82aa82dc82d482b582b782ac82c4814097a782bf82ad82e782dd82aa8163",
+            "us_text_offset": 988224,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_800_EVE",
+          "jp": "えっ？　えっと　その…",
+          "source_en": "Uh... okay!?",
+          "target_en": "Huh? Um... Well...",
+          "reason": "Сохранены удивление и нерешительные заполнители речи.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987792,
+            "jp_text_pointer_offset": 662276,
+            "jp_raw_hex": "82a682c18148814082a682c182c6814082bb82cc8163",
+            "us_text_offset": 988312,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_824_EVE",
+          "jp": "ははっ　冗談だよ",
+          "source_en": "Hah, Hah!\nI'm just kidding.",
+          "target_en": "Haha, I'm just kidding.",
+          "reason": "Сохранены короткий смех и пояснение о шутке; без дословного Hah Hah.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987856,
+            "jp_text_pointer_offset": 662308,
+            "jp_raw_hex": "82cd82cd82c181408fe7926b82be82e6",
+            "us_text_offset": 988368,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_801_EVE",
+          "jp": "もう　からかわないでください",
+          "source_en": "Please don't mess around like that.",
+          "target_en": "Oh, don't tease me.",
+          "reason": "からかわないで — не дразнить, а не общий запрет играть/бездельничать.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987920,
+            "jp_text_pointer_offset": 662340,
+            "jp_raw_hex": "82e082a4814082a982e782a982ed82c882a282c582ad82be82b382a2",
+            "us_text_offset": 988432,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_825",
+      "context": "Реакции на громкий крик; ветви с шуткой о таракане",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_825_EVE",
+          "jp": "突然　大きな声が聞こえて\nとてもビックリしました",
+          "source_en": "Why are you shouting?\nIt scared me.",
+          "target_en": "That sudden shout really startled me.",
+          "reason": "Реакция на внезапный громкий голос/крик; вопрос о причине крика добавлен US, здесь не переносится.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 987984,
+            "jp_text_pointer_offset": 662372,
+            "jp_raw_hex": "93cb9152814091e582ab82c890ba82aa95b782b182a682c40a82c682c482e083728362834e838a82b582dc82b582bd",
+            "us_text_offset": 988512,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_736_EVE",
+          "jp": "どうかしたんですか？",
+          "source_en": "What happened? ",
+          "target_en": "What happened?",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988064,
+            "jp_text_pointer_offset": 662404,
+            "jp_raw_hex": "82c782a482a982b582bd82f182c582b782a98148",
+            "us_text_offset": 988592,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_740_EVE",
+          "jp": "あまりの忙しさについ",
+          "source_en": "Too much stress!",
+          "target_en": "I've been so busy, it just slipped out.",
+          "reason": "つい — невольный крик от крайней занятости; US просто называет стресс.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988128,
+            "jp_text_pointer_offset": 662532,
+            "jp_raw_hex": "82a082dc82e882cc965a82b582b382c982c282a2",
+            "us_text_offset": 988736,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_802_EVE",
+          "jp": "そう　なんですか…",
+          "source_en": "Uh, okay.",
+          "target_en": "Oh, I see...",
+          "reason": "そうなんですか — тихая реакция на объяснение.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 982736,
+            "jp_text_pointer_offset": 662564,
+            "jp_raw_hex": "82bb82a4814082c882f182c582b782a98163",
+            "us_text_offset": 988792,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_803_EVE",
+          "jp": "今日もまだまだ仕事がありますけど\nがんばってください",
+          "source_en": "We have a lot to do today.\nTry to stay focused, okay!?",
+          "target_en": "There's still plenty of work to do today, but hang in there.",
+          "reason": "まだまだ仕事 и поддержкаがんばって; USstay focused добавляет другой совет.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988288,
+            "jp_text_pointer_offset": 662596,
+            "jp_raw_hex": "8da193fa82e082dc82be82dc82be8e648e9682aa82a082e882dc82b782af82c70a82aa82f182ce82c182c482ad82be82b382a2",
+            "us_text_offset": 988848,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_742_EVE",
+          "jp": "いや　なんとなく",
+          "source_en": "I was just messing around.",
+          "target_en": "Oh, no reason.",
+          "reason": "なんとなく — без особой причины, не US сознательное баловство.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988192,
+            "jp_text_pointer_offset": 662628,
+            "jp_raw_hex": "82a282e2814082c882f182c682c882ad",
+            "us_text_offset": 988944,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_805_EVE",
+          "jp": "そうですか",
+          "source_en": "Well...",
+          "target_en": "I see.",
+          "reason": "そうですか — нейтральная реакция, не нерешительноеUSWell.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988408,
+            "jp_text_pointer_offset": 662660,
+            "jp_raw_hex": "82bb82a482c582b782a9",
+            "us_text_offset": 989000,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_806_EVE",
+          "jp": "でもビックリしちゃうから\nもうやめてくださいね",
+          "source_en": "Please don't do that again.\nIt really scared me.",
+          "target_en": "Please don't do that again. It really startled me.",
+          "reason": "Сохранены испуг и просьба больше так не делать; US основа соответствует.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988464,
+            "jp_text_pointer_offset": 662692,
+            "jp_raw_hex": "82c582e083728362834e838a82b582bf82e182a482a982e70a82e082a482e282df82c482ad82be82b382a282cb",
+            "us_text_offset": 989040,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_741_EVE",
+          "jp": "ゴキブリを見つけちゃって\nそれで…",
+          "source_en": "I saw a cockroach...",
+          "target_en": "I saw a cockroach, and...",
+          "reason": "Сохранены обнаруженный таракан и незавершённость объяснения.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988544,
+            "jp_text_pointer_offset": 662724,
+            "jp_raw_hex": "8353834c8375838a82f08ca982c282af82bf82e182c182c40a82bb82ea82c58163",
+            "us_text_offset": 989136,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_743_EVE",
+          "jp": "えっ　やだ！\nも　もういませんよね？",
+          "source_en": "... What? No! \nWhere is it?",
+          "target_en": "What? Oh, no! I-it's gone now, right?",
+          "reason": "JP спрашивает, больше ли нет таракана; US вместо этого спрашивает, где он.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988624,
+            "jp_text_pointer_offset": 662756,
+            "jp_raw_hex": "82a682c1814082e282be81490a82e0814082e082a482a282dc82b982f182e682cb8148",
+            "us_text_offset": 989200,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_747_EVE",
+          "jp": "ははっ　ウソだよ",
+          "source_en": "Hah, hah...\nI'm just joking around.",
+          "target_en": "Haha, I was just making it up.",
+          "reason": "ウソ — предшествующий рассказ выдуман; не утверждается реальное существование таракана.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988768,
+            "jp_text_pointer_offset": 662884,
+            "jp_raw_hex": "82cd82cd82c181408345835c82be82e6",
+            "us_text_offset": 989344,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_807_EVE",
+          "jp": "ゴキブリ苦手なんです\nからかわないでください",
+          "source_en": "That's not funny!\nI hate cockroaches.",
+          "target_en": "I can't stand cockroaches. Don't tease me.",
+          "reason": "苦手 — не переносит тараканов; восстановлена просьба не дразнить.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988832,
+            "jp_text_pointer_offset": 662916,
+            "jp_raw_hex": "8353834c8375838a8bea8ee882c882f182c582b70a82a982e782a982ed82c882a282c582ad82be82b382a2",
+            "us_text_offset": 989424,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_748_EVE",
+          "jp": "ああ　捕まえておいたから",
+          "source_en": "Oh, I smashed it. ",
+          "target_en": "Yeah, I caught it.",
+          "reason": "捕まえた — поймал/поймала, а не раздавил/раздавила как US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988912,
+            "jp_text_pointer_offset": 662948,
+            "jp_raw_hex": "82a082a0814095df82dc82a682c482a882a282bd82a982e7",
+            "us_text_offset": 989504,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_826_EVE",
+          "jp": "あー　よかった\n私　ゴキブリって苦手なんですよ",
+          "source_en": "Whew. I hate cockroaches. ",
+          "target_en": "Oh, thank goodness. I can't stand cockroaches.",
+          "reason": "Сохранены облегчение и неприятие тараканов.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 988976,
+            "jp_text_pointer_offset": 662980,
+            "jp_raw_hex": "82a0815b814082e682a982c182bd0a8e8481408353834c8375838a82c182c48bea8ee882c882f182c582b782e6",
+            "us_text_offset": 989568,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_749_EVE",
+          "jp": "君の肩についてるよ",
+          "source_en": "It's on your shoulder.",
+          "target_en": "It's on your shoulder.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989056,
+            "jp_text_pointer_offset": 663012,
+            "jp_raw_hex": "8c4e82cc8ca882c982c282a282c482e982e6",
+            "us_text_offset": 989312,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_750_EVE",
+          "jp": "キャーーーーーーーーーーーーーーーーー！",
+          "source_en": "Argh! Get it off!",
+          "target_en": "Aaaaaaaaah!",
+          "reason": "Только крик, без добавленного US требования убрать таракана.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989120,
+            "jp_text_pointer_offset": 663044,
+            "jp_raw_hex": "834c8383815b815b815b815b815b815b815b815b815b815b815b815b815b815b815b815b815b8149",
+            "us_text_offset": 989664,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_751_EVE",
+          "jp": "２人共　何をやってるんだ！",
+          "source_en": "What are you two doing?",
+          "target_en": "What are you two doing?",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989200,
+            "jp_text_pointer_offset": 663076,
+            "jp_raw_hex": "8251906c8ba4814089bd82f082e282c182c482e982f182be8149",
+            "us_text_offset": 989728,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_823",
+      "context": "Разговор о пьяном госте",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_823_EVE",
+          "jp": "あのお客様\n相当　酔っ払ってらっしゃるみたいですね",
+          "source_en": "That guy is so wasted.",
+          "target_en": "That guest seems quite drunk.",
+          "reason": "Сохранены предположительностьみたい и сильное опьянение; гостю не присваивается мужской пол по US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989264,
+            "jp_text_pointer_offset": 663108,
+            "jp_raw_hex": "82a082cc82a88b71976c0a918a93968140908c82c195a582c182c482e782c182b582e182e982dd82bd82a282c582b782cb",
+            "us_text_offset": 989792,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_752_EVE",
+          "jp": "大丈夫でしょうか？",
+          "source_en": "I hope he'll be all right.",
+          "target_en": "Do you think they'll be all right?",
+          "reason": "Сохранён вопрос о благополучии гостя; гендернонейтральное singular they.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989360,
+            "jp_text_pointer_offset": 663140,
+            "jp_raw_hex": "91e58fe4957682c582b582e582a482a98148",
+            "us_text_offset": 989856,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_756_EVE",
+          "jp": "まあ　大丈夫だろう\nいい大人なんだし",
+          "source_en": "Yeah,  he's an adult.\nHe can take care of himself.",
+          "target_en": "Well, they should be all right. They're a grown adult.",
+          "reason": "Предположение, что взрослый будет в порядке; US утверждение о самопомощи не добавлено, пол не уточняется.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989504,
+            "jp_text_pointer_offset": 663268,
+            "jp_raw_hex": "82dc82a0814091e58fe4957682be82eb82a40a82a282a291e5906c82c882f182be82b5",
+            "us_text_offset": 990000,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_809_EVE",
+          "jp": "そうですね",
+          "source_en": "That's true. ",
+          "target_en": "That's true.",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989576,
+            "jp_text_pointer_offset": 663300,
+            "jp_raw_hex": "82bb82a482c582b782cb",
+            "us_text_offset": 990088,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_757_EVE",
+          "jp": "僕も飲みたいよ",
+          "source_en": "I hope so.",
+          "target_en": "I'd like a drink, too.",
+          "reason": "JP выражает желание выпить, тогда как US отвечаетI hope so.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989448,
+            "jp_text_pointer_offset": 663332,
+            "jp_raw_hex": "966c82e088f982dd82bd82a282e6",
+            "us_text_offset": 989944,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_811_EVE",
+          "jp": "ふふ\n[PIL,1]さんってお酒好きなんですね",
+          "source_en": "Yeah, I hope so too, [PIF,1]?  \n",
+          "target_en": "Hehe. You like a drink, don't you, [PIL,1]?",
+          "reason": "JP отмечает любовь собеседника к выпивке с мягким смехом; US заменяет весь смысл на надежду. JPкомандаPIL сохранена.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989664,
+            "jp_text_pointer_offset": 663364,
+            "jp_raw_hex": "82d382d30a5b50494c2c315d82b382f182c182c482a88ef08d4482ab82c882f182c582b782cb",
+            "us_text_offset": 990176,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_854_EVE",
+          "jp": "ふふ　お酒好きなんですね",
+          "source_en": "Yeah, I hope so too.\n",
+          "target_en": "Hehe. You like a drink, don't you?",
+          "reason": "JP отмечает любовь собеседника к выпивке с мягким смехом; US заменяет смысл на надежду.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989744,
+            "jp_text_pointer_offset": 663396,
+            "jp_raw_hex": "82d382d3814082a88ef08d4482ab82c882f182c582b782cb",
+            "us_text_offset": 990256,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_758_EVE",
+          "jp": "ああ　あれはもうそろそろ危ないね\n他のお客様のご迷惑にならないといいけど",
+          "source_en": "I think he has reached his limit.\nI hope he doesn't cause any trouble.",
+          "target_en": "Yeah, they're getting close to their limit. I hope they don't bother the other guests.",
+          "reason": "Предел опьянения приближается, не утверждается уже достигнутым; сохранена тревога об остальных гостях.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989808,
+            "jp_text_pointer_offset": 663428,
+            "jp_raw_hex": "82a082a0814082a082ea82cd82e082a482bb82eb82bb82eb8aeb82c882a282cb0a91bc82cc82a88b71976c82cc82b296c0986682c982c882e782c882a282c682a282a282af82c7",
+            "us_text_offset": 990320,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_813_EVE",
+          "jp": "ええ　本当にそうですね",
+          "source_en": "Yeah, me, too.",
+          "target_en": "Yes, exactly.",
+          "reason": "Прямое согласие, без US повторения надежды.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989920,
+            "jp_text_pointer_offset": 663460,
+            "jp_raw_hex": "82a682a68140967b939682c982bb82a482c582b782cb",
+            "us_text_offset": 990424,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_759",
+      "context": "Разговор о ジオくん и костюме Санты",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_759_EVE",
+          "jp": "ジオくんって\nホントにかわいいですよね",
+          "source_en": "Geo is so cute. ",
+          "target_en": "Geo's really cute, don't you think?",
+          "reason": "Сохранены милыймаскотGeo и запрос согласияですよね.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 989984,
+            "jp_text_pointer_offset": 663492,
+            "jp_raw_hex": "8357834982ad82f182c182c40a837a8393836782c982a982ed82a282a282c582b782e682cb",
+            "us_text_offset": 990480,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_763_EVE",
+          "jp": "ああ　かわいいよね",
+          "source_en": "Yeah, he's okay.",
+          "target_en": "Yeah, he's cute.",
+          "reason": "かわいい — тоже считает милым, не равнодушное USokay.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990144,
+            "jp_text_pointer_offset": 663620,
+            "jp_raw_hex": "82a082a0814082a982ed82a282a282e682cb",
+            "us_text_offset": 990624,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_815_EVE",
+          "jp": "ふふ　サンタの格好も似合ってますしね",
+          "source_en": "He looks so sweet in that costume.",
+          "target_en": "Hehe. That Santa outfit suits him, too.",
+          "reason": "Восстановлен именно костюм Санты, а не неопределённый UScostume.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990208,
+            "jp_text_pointer_offset": 663652,
+            "jp_raw_hex": "82d382d3814083548393835e82cc8a698d4482e08e978d8782c182c482dc82b782b582cb",
+            "us_text_offset": 990688,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_764_EVE",
+          "jp": "うーん　そうは思わないな",
+          "source_en": "I don't like it.",
+          "target_en": "Hmm, I don't think so.",
+          "reason": "そうは思わない — несогласие с оценкой, не более сильное USне нравится.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990288,
+            "jp_text_pointer_offset": 663684,
+            "jp_raw_hex": "82a4815b82f1814082bb82a482cd8e7682ed82c882a282c8",
+            "us_text_offset": 990768,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_817_EVE",
+          "jp": "そうですか\n…私だけなのかな…",
+          "source_en": "Well, I think he's absolutely adorable.",
+          "target_en": "Really...? Maybe it's just me...",
+          "reason": "Сомневается, одна ли считает так; US превращает это в твёрдое мнение о красоте.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990352,
+            "jp_text_pointer_offset": 663716,
+            "jp_raw_hex": "82bb82a482c582b782a90a81638e8482be82af82c882cc82a982c88163",
+            "us_text_offset": 990832,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_765_EVE",
+          "jp": "中の人　かわいくなかったよ",
+          "source_en": "The guy inside the costume is a freak.",
+          "target_en": "The person inside wasn't cute.",
+          "reason": "中の人 — человек внутри костюма; не был милым. USfreak сильнее и задаёт пол, который JP не называет.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990416,
+            "jp_text_pointer_offset": 663748,
+            "jp_raw_hex": "928682cc906c814082a982ed82a282ad82c882a982c182bd82e6",
+            "us_text_offset": 990912,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_819_EVE",
+          "jp": "えっ？",
+          "source_en": "Huh? ",
+          "target_en": "Huh?",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990472,
+            "jp_text_pointer_offset": 663780,
+            "jp_raw_hex": "82a682c18148",
+            "us_text_offset": 963384,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_820_EVE",
+          "jp": "…へえ　そうなんですか…",
+          "source_en": "Oh, I didn't know that.",
+          "target_en": "Oh... I see...",
+          "reason": "Сохранены реакция на неожиданное сообщение и принятие к сведению без нового факта.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990512,
+            "jp_text_pointer_offset": 663812,
+            "jp_raw_hex": "816382d682a6814082bb82a482c882f182c582b782a98163",
+            "us_text_offset": 991024,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_829",
+      "context": "Уточнение, свободен ли собеседник: связь требует проверки",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_829_EVE",
+          "jp": "ところであの　今　大丈夫ですか？",
+          "source_en": "Hey, do you have time now?",
+          "target_en": "By the way, um... Do you have a moment?",
+          "reason": "ところであの и вопрос, есть ли сейчас время; естественная форма обращения.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990576,
+            "jp_text_pointer_offset": 663844,
+            "jp_raw_hex": "82c682b182eb82c582a082cc81408da1814091e58fe4957682c582b782a98148",
+            "us_text_offset": 991088,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_833",
+      "context": "Фотография Фудзимии: подарок и комментарий",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_833_EVE",
+          "jp": "おお　藤宮さんの写真じゃないか！？\nくれるのか？　ありがとう！！",
+          "source_en": "Oh, it's a photograph of Stephanie.\nAre you giving it to me? Thanks.",
+          "target_en": "Oh, a photo of Fujimiya! You're giving it to me? Thank you!",
+          "reason": "Сохранены узнавание фотоФудзимии, вопрос о передаче и благодарность; пол/имя говорящего не предполагается.",
+          "questions": [
+            "Fujimiya — существующее проектное чтение словаря; эта строка не подтверждает латиницу."
+          ],
+          "meaning_status": "meaning_checked_name_proposed",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990656,
+            "jp_text_pointer_offset": 663876,
+            "jp_raw_hex": "82a882a8814093a18b7b82b382f182cc8eca905e82b682e182c882a282a9814981480a82ad82ea82e982cc82a98148814082a082e882aa82c682a481498149",
+            "us_text_offset": 991152,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_834_EVE",
+          "jp": "でも　俺が持ってるモノと似てるような…\nまあ　気のせいか…",
+          "source_en": "How strange, it looks like the one I \nalready have...",
+          "target_en": "But it looks like something I already have... Maybe I'm just imagining it...",
+          "reason": "Похожая вещь уже есть у говорящего, но он допускает, что ему показалось; последнее US опускает.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990752,
+            "jp_text_pointer_offset": 663908,
+            "jp_raw_hex": "82c582e0814089b482aa8e9d82c182c482e98382836d82c68e9782c482e982e682a482c881630a82dc82a081408b4382cc82b982a282a98163",
+            "us_text_offset": 991264,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_877",
+      "context": "Вопрос, с кем только что разговаривали; завершение",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_877_EVE",
+          "jp": "あっ　お疲れ様です",
+          "source_en": "Oh, hey!\nHow are you?",
+          "target_en": "Oh, hey!",
+          "reason": "お疲れ様 — рабочее приветствие; короткоеOh hey сохраняет контакт без буквального вопроса о состоянии из US.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 990976,
+            "jp_text_pointer_offset": 664036,
+            "jp_raw_hex": "82a082c1814082a894e682ea976c82c582b7",
+            "us_text_offset": 991504,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_878_EVE",
+          "jp": "どうかしました？",
+          "source_en": "What's going on?",
+          "target_en": "What's wrong?",
+          "reason": "どうかしました — вопрос о случившемся; нейтральная форма.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 991040,
+            "jp_text_pointer_offset": 664068,
+            "jp_raw_hex": "82c782a482a982b582dc82b582bd8148",
+            "us_text_offset": 991568,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_881_EVE",
+          "jp": "今　誰と話をしていたの？",
+          "source_en": "Who were you just talking to?",
+          "target_en": "Who were you just talking to?",
+          "reason": "Сохранён соответствующий JP вариант US; пробелы и явные переносы нормализованы.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 991136,
+            "jp_text_pointer_offset": 664164,
+            "jp_raw_hex": "8da18140924e82c6986282f082b582c482a282bd82cc8148",
+            "us_text_offset": 991664,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_882_EVE",
+          "jp": "い　いえ　別に\n大したことじゃありませんから",
+          "source_en": "Um, no one.\nIt's nothing important.",
+          "target_en": "N-no, it's nothing important.",
+          "reason": "Сохранены запинка и отрицание важности; USno one добавляет утверждение об отсутствии собеседника.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 991200,
+            "jp_text_pointer_offset": 664196,
+            "jp_raw_hex": "82a2814082a282a6814095ca82c90a91e582b582bd82b182c682b682e182a082e882dc82b982f182a982e7",
+            "us_text_offset": 991728,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_883_EVE",
+          "jp": "お疲れ様",
+          "source_en": "Are you okay?",
+          "target_en": "Good work.",
+          "reason": "お疲れ様 — рабочая формула, не вопрос о благополучии как US; точное приветствие/прощание требует игрового контекста.",
+          "questions": [
+            "Уточнить точную ситуациюお疲れ様: рабочее приветствие/прощание либо оценка работы; Good work пока черновая общая формула."
+          ],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 991112,
+            "jp_text_pointer_offset": 664228,
+            "jp_raw_hex": "82a894e682ea976c",
+            "us_text_offset": 991640,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_884_EVE",
+          "jp": "それでは失礼します",
+          "source_en": "I have to go...",
+          "target_en": "Well, if you'll excuse me.",
+          "reason": "Вежливое завершение/уход失礼します без причины необходимости уйти.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 991312,
+            "jp_text_pointer_offset": 664260,
+            "jp_raw_hex": "82bb82ea82c582cd8eb897e782b582dc82b7",
+            "us_text_offset": 991840,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "remaining_708",
+      "context": "Сообщение о найденной матери потерявшейся девочки",
+      "speaker_status": "unknown_unless_explicit_in_text",
+      "order_status": "thematic_states_not_proven_execution_order",
+      "entries": [
+        {
+          "id": "MES_01_01_00_708_EVE",
+          "jp": "あっ　[PIL,1]さん！\nお疲れ様です",
+          "source_en": "Oh hey, [PIF,1].\nHow are you?",
+          "target_en": "Oh, hello, [PIL,1]!",
+          "reason": "Рабочее приветствие с окликом по JPкомандеPIL; вопросHow are you изUS не превращён в факт.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 991376,
+            "jp_text_pointer_offset": 664292,
+            "jp_raw_hex": "82a082c181405b50494c2c315d82b382f181490a82a894e682ea976c82c582b7",
+            "us_text_offset": 991888,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_886_EVE",
+          "jp": "あっ",
+          "source_en": "Oh yeah...",
+          "target_en": "Oh!",
+          "reason": "Короткий возглас без добавленного USyeah.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 980120,
+            "jp_text_pointer_offset": 664324,
+            "jp_raw_hex": "82a082c1",
+            "us_text_offset": 991944,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_835_EVE",
+          "jp": "さっき　迷子になっていた\n女の子なんですけど",
+          "source_en": "Remember that lost girl?",
+          "target_en": "About that little girl who was lost earlier...",
+          "reason": "Вводная часть о потерявшейся ранее девочке; не превращена в самостоятельный вопрос.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 991488,
+            "jp_text_pointer_offset": 664356,
+            "jp_raw_hex": "82b382c182ab814096c08e7182c982c882c182c482a282bd0a8f9782cc8e7182c882f182c582b782af82c7",
+            "us_text_offset": 992000,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_836_EVE",
+          "jp": "無事にお母さんが見つかりました\n捜していただいてありがとうございました",
+          "source_en": "We found her mother.\nThank you for your help.",
+          "target_en": "We found her mother. Thank you for looking for her.",
+          "reason": "Сохранены благополучная находка матери и благодарность за поиски; кто именно нашёл, не уточняется. Независимаяредакция: 無事 передаётсяуспешнымисходомпоиска, безотдельногофактаобезопасностиматериилипредыдущейопасности.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 991568,
+            "jp_text_pointer_offset": 664388,
+            "jp_raw_hex": "96b38e9682c982a895ea82b382f182aa8ca982c282a982e882dc82b582bd0a917b82b582c482a282bd82be82a282c482a082e882aa82c682a482b282b482a282dc82b582bd",
+            "us_text_offset": 992064,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        },
+        {
+          "id": "MES_01_01_00_837_EVE",
+          "jp": "無事にお母さんが見つかりました\n一応　お伝えしておきますね",
+          "source_en": "I wanted to let you know that we\nfound her mother.",
+          "target_en": "We found her mother. I just wanted to let you know.",
+          "reason": "Сохранены благополучная находка матери и сообщение на всякий случай; без благодарности, которой в этом варианте нет. Независимаяредакция: успешныйисходпоиска, безпредположенияобопасностиматери.",
+          "questions": [],
+          "meaning_status": "meaning_checked",
+          "provenance": {
+            "source_file": "M1_01_00.BIN",
+            "jp_text_offset": 991680,
+            "jp_text_pointer_offset": 664420,
+            "jp_raw_hex": "96b38e9682c982a895ea82b382f182aa8ca982c282a982e882dc82b582bd0a88ea899e814082a8936082a682b582c482a882ab82dc82b782cb",
+            "us_text_offset": 992144,
+            "pair_basis": "unique_file_and_mes_id"
+          },
+          "independent_review": "root_JP_meaning_connected_states_2026-11-27"
+        }
+      ]
+    }
+  ],
+  "source_validation": {
+    "date": "2026-11-27",
+    "records": 160,
+    "groups": 21,
+    "jp_us_source_bytes_and_nul": true,
+    "jp_us_text_pointers": true,
+    "jp_commands_unchanged": true,
+    "ascii_target": true,
+    "independent_meaning_review": true,
+    "build_status": "not_integrated",
+    "runtime_verified": false
+  }
+}

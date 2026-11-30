@@ -1,0 +1,127 @@
+{
+  "segment": "S20",
+  "reviewer": "/root/reviewer",
+  "status": "two_local_edits_and_four_external_clothing_fields_verified",
+  "local_checks": [
+    {
+      "key": "M5_01_00.BIN:MES_05_01_00_154_EVE",
+      "jp": "命の心配はなさそうですが、\n 看病はしてあげてください",
+      "before": "Her life doesn't seem to be in danger,\nbut please nurse her.",
+      "after": "Her life doesn't seem to be in danger,\nbut please take care of her.",
+      "reason_ru": "Please nurse her допустимо словарно, но звучит излишне профессионально/буквально в просьбе 看病はしてあげてください. Корректное US please take care of her естественно сохраняет уход за больной, без нового диагноза/лечения. Сохранена неуверенность life does not seem to be in danger, а не категорическое healthsafe."
+    },
+    {
+      "key": "M5_01_00.BIN:MES_05_01_00_293_EVE",
+      "jp": "私は感動しました！\n少しだけでもお手伝いさせてください！",
+      "before": "I'm moved!\nLet me help, even if only a little!",
+      "after": "I'm impressed!\nLet me help, even if only a little!",
+      "reason_ru": "I am moved — буквальная тяжёлая формула. Удачное US I am impressed соответствует 感動 после292modeldoctor, сохраняет восхищение альтруизмом. Остальная просьба少しだけでも остаётся; UScarrythis не добавляется без исходного действия."
+    }
+  ],
+  "external_checks": [
+    {
+      "key": "ITEM_0518:name",
+      "jp": "ジャージ服",
+      "source_en": "Men's Jersey",
+      "before": "Men's Jersey",
+      "after": "Men's Tracksuit Top",
+      "reason_ru": "S20-C03: одинаковые男性/女性ジャージ服 иジャージズボン. Согласованы с принятымиS10ITEM0616/0623; gender/ease/comfort retained; jersey здесь название спортивной одежды, не добавлять тип ткани."
+    },
+    {
+      "key": "ITEM_0518:description",
+      "jp": "動きやすさが心地よい\n男性用のジャージの服",
+      "source_en": "A man's workout jersey.",
+      "before": "A comfortable men's jersey that lets you move easily.",
+      "after": "A men's tracksuit top that is comfortable and easy to move in.",
+      "reason_ru": "S20-C03: одинаковые男性/女性ジャージ服 иジャージズボン. Согласованы с принятымиS10ITEM0616/0623; gender/ease/comfort retained; jersey здесь название спортивной одежды, не добавлять тип ткани."
+    },
+    {
+      "key": "ITEM_0525:name",
+      "jp": "ジャージズボン",
+      "source_en": "Sweat Pants",
+      "before": "Sweat Pants",
+      "after": "Workout Pants",
+      "reason_ru": "S20-C03: одинаковые男性/女性ジャージ服 иジャージズボン. Согласованы с принятымиS10ITEM0616/0623; gender/ease/comfort retained; jersey здесь название спортивной одежды, не добавлять тип ткани."
+    },
+    {
+      "key": "ITEM_0525:description",
+      "jp": "動きやすさが心地よい\n男性用のジャージのズボン",
+      "source_en": "A pair of men's workout pants.",
+      "before": "Comfortable men's jersey pants that let you move easily.",
+      "after": "Men's workout pants that are comfortable and easy to move in.",
+      "reason_ru": "S20-C03: одинаковые男性/女性ジャージ服 иジャージズボン. Согласованы с принятымиS10ITEM0616/0623; gender/ease/comfort retained; jersey здесь название спортивной одежды, не добавлять тип ткани."
+    }
+  ],
+  "all409JP_unchanged": true,
+  "changed_target_count": 6,
+  "local_MES_changed": 2,
+  "shared_external_fields_changed": 4,
+  "no_other_target_changes": true,
+  "connected_context": [
+    "01/148–156 observationseems/lifemaynotendangered/care/equipment",
+    "01/291–295 altruisticpretence/modeldoctor/admiration/noaddedcarry"
+  ],
+  "source_check": {
+    "segment": "S20",
+    "mes": 185,
+    "unmarked": 138,
+    "resolved_choice_calls": 14,
+    "unresolved_choice_calls": [],
+    "items": 7,
+    "documents": 2,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 35,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "final_source_sha256": {
+    "translation/segments/S20/author_source_check.json": "65cef2af5e9b58490133ff7d8ec9b5c1c15293f7dea01b45742adb5dff7757c8",
+    "translation/segments/S20/choice-extension-evidence.json": "949bb3355a47e6617a3b3e2681ff550b8ff56e4c6474881e8237ab57b02e6918",
+    "translation/segments/S20/context.md": "52ab374653da66b8abc1a32f97e7c52be9ef1c3e53db0d544593bb914e51b579",
+    "translation/segments/S20/coordinator_edits.json": "e605ce4aa8fb59b184eeb0e50a27d1fa892bff2969bd0c46266c2d93679e834c",
+    "translation/segments/S20/document-buffer-evidence.json": "2e1097574511937e3bfb375a215bc477a103a6be7946ebe1121b0b9db45ac86f",
+    "translation/segments/S20/documents.py": "493e8c3e91d6ebea47f6b2582fc216102714b5932b7a5492f2005adf60962e6d",
+    "translation/segments/S20/item-link-evidence.json": "6d714c317ad8a639857151ad8093dbf3df3a4e72bb8ab00d3b643976d81c1a4e",
+    "translation/segments/S20/item-scope-evidence.json": "bebb879e4e254fe7fc701b7c42f7dd64f776fd14aabad04626bcbd2eb0607e5b",
+    "translation/segments/S20/item-targets.tsv": "bc273583cb5f32aa474dd4a2a88845bc5a2c8942262e9d543b38f2b441bdbc11",
+    "translation/segments/S20/items.json": "30990b92bc890e58a52876cee6f06046b31c1e7951c2095462fb6a6222cac86b",
+    "translation/segments/S20/manifest.json": "e94f7ee67f8ad6c09bc791f86cc76f00148f25ec7be3d9ab16638d0a17f67ac2",
+    "translation/segments/S20/mes-targets.tsv": "4cbda1dc1452e09bec715199075b01e3141b543ad9479f5721ec54ac7d604272",
+    "translation/segments/S20/prepare_draft.py": "4862226e815e75fe2b1cda8ffeac0a670f4db31ebb72c91f3344b60421c7c3e0",
+    "translation/segments/S20/scene-card.md": "52ab374653da66b8abc1a32f97e7c52be9ef1c3e53db0d544593bb914e51b579",
+    "translation/segments/S20/scene.json": "61ec5d43669050e5edf36567e26fbbddb88be0fe338c386ede97c71e39030df8",
+    "translation/segments/S20/source-hashes.json": "8b0af169cfe6570c958c40674921b4688b949c811fef586f87d6ec29972149ac",
+    "translation/segments/S20/timing_status.json": "d1438f91eaf7eda4531d61a47a534a56999246908ea949aa316105414c8f0420",
+    "translation/segments/S20/unmarked-targets.tsv": "eaaf5354db4569d1c9f6a3fb4b1330e037013ad435721f4e4cac4661ef3a1163",
+    "translation/segments/S20/unmarked.json": "ed246d21192119f926efdb23b24eb2ab3f7eeec2da7c493b0ce6e71c3d850851",
+    "translation/segments/S02/items.json": "98f9150848fa3be90acae228c10949ccd153856a7d725acd19d599901470e22c",
+    "translation/segments/S13/items.json": "ff1a016a7aa71385142abafd8fad1585329c012b6cc3e5af30cf1370da08217c",
+    "translation/segments/S03/items.json": "ce3d93baec6261ccbcaca34c1098250ae34fb61f5996aba1c9f18a2b1989c8ea",
+    "translation/segments/S06/items.json": "42f2563cf646e457020fbd5196c6973798eb360826039eb627cda8eac5cb4a03",
+    "translation/segments/S10/items.json": "249c73d11e3fbb2d9d8b026a63b0d3608a0228060eda5d06f4b1967f8dcff892",
+    "translation/segments/S04/items.json": "2f5576a41d63ec0ce86a6ce4c175934ad2938e7c9121a6a52845bc30b61eb3eb",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M5_01_00.BIN": "9d4607a6cd662aa121ad07086ef18892f00afaa7a2074493ccbc1c001c27d2d2",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M5_02_00.BIN": "69926dc580cae259878008895f04edb91d8988d3c5778cefc1bafc72f5849e1d",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M5_01_00.BIN": "09cc3906388d45fd3f048a559c716b428a209baa60e93a64a6abb88125dd00bd",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M5_02_00.BIN": "cf814436fd47d2edf8b38245f939a74988f77c1e63b14b485733c4172651ea3b",
+    "translation/segments/S02/clothing_consistency_edits.json": "5b323d632d8d8135db8110fa93c9ce9ea181776e9ebc56b30b1185030322350d"
+  },
+  "canonical_JP_target_sha256": "9c1850b2654ab7ac4cfc5b8f4283c12e4e1e3a137c0f7b45923a928b784d856b",
+  "clothing_supplement": "translation/reviews/S02/clothing_consistency_recheck.json",
+  "context_questions_retained_except_C03": true,
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

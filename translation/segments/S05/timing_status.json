@@ -1,0 +1,94 @@
+{
+  "segment": "S05",
+  "scope": "Thematic source groups, not proven execution scene boundaries.",
+  "groups": [
+    {
+      "card": "translation/segments/S05/scene.json",
+      "group": "care_center_sighting_and_route",
+      "mes_ids": [
+        "MES_01_05_02_044_EVE",
+        "MES_01_05_02_045_EVE",
+        "MES_01_05_02_046_EVE",
+        "MES_01_05_02_050_EVE",
+        "MES_01_05_02_051_EVE",
+        "MES_01_05_02_052_EVE",
+        "MES_01_05_02_091_EVE",
+        "MES_01_05_02_053_EVE",
+        "MES_01_05_02_086_EVE",
+        "MES_01_05_02_087_EVE",
+        "MES_01_05_02_054_EVE",
+        "MES_01_05_02_092_EVE",
+        "MES_01_05_02_055_EVE",
+        "MES_01_05_02_088_EVE",
+        "MES_01_05_02_089_EVE",
+        "MES_01_05_02_093_EVE",
+        "MES_01_05_02_056_EVE",
+        "MES_01_05_02_082_EVE",
+        "MES_01_05_02_083_EVE",
+        "MES_01_05_02_057_EVE"
+      ],
+      "timing_class": "unknown",
+      "original_display_interval": null,
+      "voice_interval": null,
+      "extra_displays_authorized": false
+    },
+    {
+      "card": "translation/segments/S05/scene.json",
+      "group": "search_for_crossing",
+      "mes_ids": [
+        "MES_01_05_02_060_EVE",
+        "MES_01_05_02_061_EVE",
+        "MES_01_05_02_062_EVE",
+        "MES_01_05_02_063_EVE"
+      ],
+      "timing_class": "unknown",
+      "original_display_interval": null,
+      "voice_interval": null,
+      "extra_displays_authorized": false
+    },
+    {
+      "card": "translation/segments/S05/scene.json",
+      "group": "evacuation_notice",
+      "mes_ids": [
+        "MES_01_05_02_018_EVE",
+        "MES_01_05_02_064_EVE",
+        "MES_01_05_02_094_EVE",
+        "MES_01_05_02_065_EVE",
+        "MES_01_05_02_084_EVE",
+        "MES_01_05_02_085_EVE",
+        "MES_01_05_02_066_EVE",
+        "MES_01_05_02_067_EVE",
+        "MES_01_05_02_068_EVE"
+      ],
+      "timing_class": "unknown",
+      "original_display_interval": null,
+      "voice_interval": null,
+      "extra_displays_authorized": false
+    },
+    {
+      "card": "translation/segments/S05/scene.json",
+      "group": "reunion_choices",
+      "mes_ids": [
+        "MES_01_05_02_072_EVE",
+        "MES_01_05_02_073_EVE",
+        "MES_01_05_02_074_EVE",
+        "MES_01_05_02_075_EVE",
+        "MES_01_05_02_076_EVE",
+        "MES_01_05_02_077_EVE",
+        "MES_01_05_02_078_EVE",
+        "MES_01_05_02_079_EVE",
+        "MES_01_05_02_080_EVE",
+        "MES_01_05_02_081_EVE"
+      ],
+      "timing_class": "unknown",
+      "original_display_interval": null,
+      "voice_interval": null,
+      "extra_displays_authorized": false
+    }
+  ],
+  "unmarked_default_timing": "unknown",
+  "document_read_dispatch": "pending_per_item_binding",
+  "rule": "No new MES or extra displays/pages for automatic or unknown story timing without renderer/script/audio investigation. LF within one visible window is not an extra display.",
+  "layout_timing_checked": false,
+  "runtime_verified": false
+}

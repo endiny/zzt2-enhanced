@@ -1,0 +1,139 @@
+{
+  "status": "initial_readonly_recommendations_saved",
+  "reviewer": "independent C",
+  "new_user_authorization": "Broad preparedPO testISO may contain unknownlayouts/visualwidthfails for playtest, and should make best-effort geometric formatting. This overrides former layout readiness hold as inclusion policy, not originalsource/memoryguards.",
+  "mode": {
+    "recommendation": "Explicit entry mode playtest_unverified plus recipe allow_unverified_layout is True, retaining all strict/frozen behavior.",
+    "checks_before_layout": [
+      "catalog metadata/msgid identity/complete unit set",
+      "fuzzy/ASCII/control/NUL/commands unchanged",
+      "sourceSHA/full selector==unit selector",
+      "no pointer alias conflicts/duplicate references with differing target",
+      "known document419/parser and other established buffer checks"
+    ],
+    "layout_policy": [
+      "Keep existing frozen2073 and proven strictprofiles exactly as modes already assigned; do not globally disable postchecks.",
+      "For optin entries only, pick consumer-specific estimator and record known/estimated parameters. Unknownprofile must stay unknown instead of writing fakeproven profile.",
+      "Pixelwrap uses full glyph quads plusadvance; dynamic tokens stay atomic and preserve order. New names remain single-row. Unknown source consumer gets conservative estimated budget with explicit flags.",
+      "Record source/laid SHA, input/output line/page counts, chosen estimator, dynamic reserve and overflow diagnostics. User permitted unknownlayout playtest; do not silently drop target or shorten meaning when estimator fails.",
+      "Separate hard structural failure from visual/timing pending. Never report source validation/preflight as game fit."
+    ],
+    "boolean_guard": "Check optin with is True, not truthiness; explicitmode withoutoptin fails.",
+    "source_authority": "PO only; laid output can contain reversible whitespace layout in generated spec, not parallel legacy target edits."
+  },
+  "known_structural_constraints_excluding_documents419": [
+    {
+      "id": "choice_option_array",
+      "category": "structural_count",
+      "capacity": 15,
+      "unit": "options",
+      "basis": "1D31E4 loads option count;1D31E8 slti15; nonfit skips add. Peroption0x24stride at1D31F4..1D3204.",
+      "recommendation": "Reject or explicitly preserve unresolved group if original/compiled option membership exceeds15. Wrapping is rows inside each option, not new options. No universal15row limit."
+    },
+    {
+      "id": "grid_text_and_palette",
+      "category": "fixed_memory_planes",
+      "capacity_each_plane_bytes": 2100,
+      "planes": 2,
+      "palette_offset": "0x834",
+      "basis": "grid_config1923D4 doubles full-cell columns; R5900 MULT00831018 writes product into v0, next slti0x835 enforces capacity2100 before fallback84x25. inventory_scroll_patch independently guards visitedpalettecells<=0x834.",
+      "recommendation": "For actually selected grid, require byte_stride*rows<=2100 and clip/index bounds.84x25 is fallback, not universal max dimensions;50x30 valid. Do not invent global25row limit. Dynamic choices need group row sum+rowgap checked separately."
+    },
+    {
+      "id": "MCMENU_line_fragment",
+      "category": "native_bounded_copy",
+      "payload_limit_bytes": 255,
+      "destination_capacity_with_NUL": 256,
+      "basis": "MCMENU738090 uses stack+0x60, call738098 with a2=0xff; function738100 copies untilLF/NUL/cap then appendsNUL at7381BC. Frame ends stack+0x160, giving0x100bytes.",
+      "recommendation": "Budget each emitted/expanded LF fragment, not fullmulti-line source string, and account native<tag> substitution. Conservative precheck each expanded fragment+NUL<=256. The limit is not game-wide255. Native cap can chunk long source; do not equate successfulcopy with same display count."
+    },
+    {
+      "id": "name_state_slots",
+      "category": "existing_mode_guard",
+      "capacity_bytes": 9,
+      "basis": "Original six state slots9bytes; current defaults_only_v1 canonical_copy limits8bytes+NUL and keeps full EN runtime table pointers. See names.md336..364/default_names_patch.py.",
+      "recommendation": "Keep defaults_only_v1 and its exact original guards; do not globallycopy fullEN names into9bytes or reopen editor. Existing currentmode is not blocked merely because Shinohara has9letters. Custom editor/save expansion is separate."
+    },
+    {
+      "id": "formatter_context_F8",
+      "category": "known_copy_site_capacity_unknown",
+      "capacity": null,
+      "basis": "Original PIL/PIF formatting uses strcpy into context+0xF8, also arbitrary BITEM/dynamic text paths. No proven general destination capacity in reviewed EN evidence.",
+      "recommendation": "Record as unknown structural consumer, do not assert arbitrary256/20char capacity. Estimate expanded dynamic lengths from current default getters/item names for wrapping; keep commands. No new hardlimit invented."
+    },
+    {
+      "id": "resident_bank",
+      "category": "existing_binary_mapping_guard",
+      "basis": "global_text_bank.extend_elf checks exactPT_LOAD/BSS/heapguards, heap<0x1000000, bank nonempty; build_bank rejects interiorNUL/controlbytes; pointer_patch exactoldtext/ref/conflict guard.",
+      "recommendation": "Never bypass in playtest_unverified. Keep allprepare/ISO readback guards unchanged."
+    }
+  ],
+  "native_choice_formatting": {
+    "problem": "Native width is based on CP932 byte-grid measurement, not proportional raster sum: positive plain-line n gives n//2+2*(n%2); groupmax*stepX. Full lastquad remainsQ, nothalfstep.",
+    "safe_estimator": "Enumerate intended/estimated Q,stepX variants. Compute actualperchar max(floor(stepX/2),ceil(metric*Q/24)), each line lastquad. Measure dynamic actual/maximumexpanded strings before nativebyte measurement when applicable.",
+    "padding": "ASCII trailing spaces may enlarge native autowidth without changing normalized meaning/commands, but padding longestline blindly canfail because blankquads also advance. Select existing shortanchor line with smallest proportionalexcess, search integerpadcount/parity, then recompute every option line and anchorquads. Preferodd totalbytecount wherebeneficial.",
+    "row_policy": "If no safeanchor, wrapby pixels only when known/estimatedrowcapacity is explicitlytracked; native option_rows_v1 must match addedrows. Check peroptionrows +gaps +groupgridproduct. No arbitrary newoption/page command inserted.",
+    "must_preserve": [
+      "PO meaning",
+      "allcommands/placeholderorder",
+      "existingdialogue/option IDs",
+      "sourceengine strategies incl option_rows_v1/scaled_v2"
+    ],
+    "audit": [
+      "numberofspaces perline",
+      "normalizedoutput==normalizedPO",
+      "exactlaid SHA",
+      "nativeautowidth and eachfullquad",
+      "groupdimensions and assumptions"
+    ],
+    "limits": "For unknown consumer/loadedstyle use estimatedlayout flag as userauthorized, not falseproof of allstyles. No worstcaseinfinitepadding; boundedsearch with overflowreport. Do not automatically pad strict exacttargetmap profiles."
+  },
+  "original_source_SHA256": {
+    "SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "MCMENU.BIN": "204a23d89de79064fb7bed133023c565831b288742a7bf20e7732daa51ceb214"
+  },
+  "source_guards": [
+    {
+      "name": "choice_option_capacity",
+      "VA_start": 1913308,
+      "VA_end_exclusive": 1913352,
+      "file_offset": 868956,
+      "original_hex": "30000012000000005c02038e0f0061282c00201000000000c0100300ffff0524211043008010020021180202",
+      "sha256": "41ca5db5d07b39f5bbc241461baef8b6952bc32c9f4641cd8d4c8c682e73df83"
+    },
+    {
+      "name": "grid_plane_capacity_configuration",
+      "VA_start": 1647572,
+      "VA_end_exclusive": 1647632,
+      "file_offset": 603220,
+      "original_hex": "0000028e40200200620080040400038e020061040000000019000324181083003508412803002014000000005400042419000324741024ae781023ae",
+      "sha256": "ca10ce7080019fa5587f38fcd8f9848a5a7b3dcbec22735946272abfcbcb2be3"
+    },
+    {
+      "name": "MCMENU_255_limit_caller",
+      "VA_start": 7569552,
+      "VA_end_exclusive": 7569568,
+      "file_offset": 8464,
+      "original_hex": "2d2840026000a42740e01c0cff000624",
+      "sha256": "fb32f337c31bdd3c721498cc4205cef50cfb7e70bee8f4a0e42cf75af3408bbc"
+    },
+    {
+      "name": "MCMENU_copy_and_NUL",
+      "VA_start": 7569664,
+      "VA_end_exclusive": 7569876,
+      "file_offset": 8576,
+      "original_hex": "d0ffbd272d3800001000bfff0000b07f2d80c0002c00a4af2a081000260020102800a5af2800a38f3c000224000063800d006210000000001f006010000000000a00022404006210000000000c00001000000000000000002800a28f01004224150000102800a2af2c00a4272800a52778e01c0c2d3000020b0000102d3840002c00a28f0100e724000043a02c00a38f2800a28f01006324010042242c00a3af2800a2af000000002a10f000ddff401400000000000000002c00a28f000040a02800a28f1000bfdf0000b07b0800e0033000bd27",
+      "sha256": "6e94e807698849d312cffda93fe0b6b4817e4b0a4167fff9f5e2630e990bb3ff"
+    }
+  ],
+  "known_documents419": "Already separately handled; check actual final laid/expanded page through native parser. No further document research here.",
+  "open_questions": [
+    "Exact capacity of general formatter context+0xF8 not proven; do not assume a global bound.",
+    "Nativegridfragment staging and other printf buffers not fully inventoried; no unsupported fixedlimit asserted."
+  ],
+  "code_changed": false,
+  "PO_changed": false,
+  "ISO_written": false,
+  "runtime_verified": false,
+  "next": "Root implements explicit optin formatter and scope report; independent code/negative/source regression review follows."
+}

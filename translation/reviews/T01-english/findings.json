@@ -1,0 +1,110 @@
+{
+  "segment": "T01",
+  "reviewer": "/root/author_u nativeEnglishstage",
+  "status": "resolved_verified",
+  "findings": [
+    {
+      "id": "T01-E01",
+      "severity": "minor",
+      "stage": "native_English_editorial_JP_checked_for_this_suggestion",
+      "key": "M1_99_00.BIN:MES_01_99_00_006_EVE",
+      "source": "translation/segments/T01/scene.json",
+      "jp": "あなたの成績は…",
+      "source_en": "Your score is...",
+      "target_en": "Your score is...",
+      "proposed_en": "Your rating is...",
+      "reason_ru": "После этой фразы идут качественные ранги Disaster Master/Elite/etc., не число. Rating естественнее в этой связной последовательности и соответствует成績; корректноеUSscoreнеобъявляетсягрубойошибкой.",
+      "status": "resolved_verified"
+    },
+    {
+      "id": "T01-E02",
+      "severity": "minor",
+      "stage": "native_English_editorial_JP_checked_for_this_suggestion",
+      "key": "AREA01.BIN:MES_NPC126_A01_034_VTALK",
+      "source": "translation/segments/T01/scene.json",
+      "jp": "お掃除おわりました\nどうぞお入りください",
+      "source_en": "I'm done cleaning.\nPlease come in then.",
+      "target_en": "I'm done cleaning.\nPlease come in then.",
+      "proposed_en": "I've finished cleaning.\nPlease come in.",
+      "reason_ru": "JP говорит уборкаокончена/пожалуйставходите. КонечноеthenвUS/currentзвучиткаклишнееусловие; естественное приглашениебезнего ничего нетеряет.",
+      "status": "resolved_verified"
+    },
+    {
+      "id": "T01-E03",
+      "severity": "minor",
+      "stage": "native_English_editorial_JP_checked_for_this_suggestion",
+      "key": "AREA01.BIN:MES_NPC155_A01_009_VTALK",
+      "source": "translation/segments/T01/scene.json",
+      "jp": "やっぱり　濡れたら乾かすが基本だね",
+      "source_en": "You need to dry up when you get wet.",
+      "target_en": "As always, drying off when you get wet\nis the basic rule.",
+      "proposed_en": "After all, the basic rule is\nto dry off when you get wet.",
+      "reason_ru": "やっぱり здесь afterall/подтверждениеурока; Asalwaysможетнамекатьнапостоянныйповтор. ПерестройкапредложенияестественнееEN и сохраняет基本/намокание/сушку.",
+      "status": "resolved_verified"
+    },
+    {
+      "id": "T01-E04",
+      "severity": "minor",
+      "stage": "native_English_editorial_JP_checked_for_this_suggestion",
+      "key": "AREA01.BIN:MES_NPC157_A01_042_VTALK",
+      "source": "translation/segments/T01/scene.json",
+      "jp": "ぶら下がった状態で[C,14]左スティック[C,15]を傾けると\n「よじ登る」ことができます",
+      "source_en": "While hanging, use the \n[C,14]left analog stick[C,15] to \"Climb.\" ",
+      "target_en": "While hanging, use the \n[C,14]left analog stick[C,15] to \"Climb.\"",
+      "proposed_en": "While hanging, tilt the [C,14]left analog stick[C,15]\nto \"Climb Up.\"",
+      "reason_ru": "JP дословно совпадает с M1_99_00_065_EVE, где ужеClimbUp/tilt. Согласовать однои то же цитируемое действие и инструкцию, непереносить C-команды междуразнымиJP.",
+      "status": "resolved_verified"
+    },
+    {
+      "id": "T01-E05",
+      "severity": "minor",
+      "stage": "native_English_editorial_JP_checked_for_this_suggestion",
+      "key": "M1_99_00.BIN:record@0x0006A740",
+      "source": "translation/segments/T01/unmarked.json",
+      "jp": "裏側からは　何が書いてあるか読めない…",
+      "source_en": "I can't read anything from the backside.",
+      "target_en": "I can't read anything from the backside.",
+      "proposed_en": "I can't read it from the back...",
+      "reason_ru": "Объектом служит картаизпредыдущейстроки; backвэтомконтекстеестественнееbackside. JP сохраняетневозможностьпрочитатьсоборотнойстороны/ellipsis.",
+      "status": "resolved_verified"
+    },
+    {
+      "id": "T01-E06",
+      "severity": "minor",
+      "stage": "native_English_editorial_JP_checked_for_this_suggestion",
+      "key": "M1_99_00.BIN:record@0x0006AA40",
+      "source": "translation/segments/T01/unmarked.json",
+      "jp": "「ｇｅｏ　２１」創刊号が置いてある",
+      "source_en": "There's the first edition of \"Geo 21.\"",
+      "target_en": "There's the first edition of \"Geo 21.\"",
+      "proposed_en": "There's the first issue of \"Geo 21.\"",
+      "reason_ru": "創刊号 — первыйвыпускпериодическогоиздания. Firstissueестественнее/точнеечемfirstedition, непереводимкаксамоеновоеиздание.",
+      "status": "resolved_verified"
+    },
+    {
+      "id": "T01-E07",
+      "severity": "minor",
+      "stage": "native_English_editorial_JP_checked_for_this_suggestion",
+      "key": "AREA01.BIN:record@0x000153C0",
+      "source": "translation/segments/T01/unmarked.json",
+      "jp": "体が濡れているよ",
+      "source_en": "Your body is wet.",
+      "target_en": "Your body is wet.",
+      "proposed_en": "You're wet.",
+      "reason_ru": "Вобычномобращениикперсонажу YouarewetестественнееYourbodyiswet;体が濡れているよнесодержитдополнительныхэффектов/степенинамокания, ничего такого не добавлено.",
+      "status": "resolved_verified"
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "T01-E-C01",
+      "status": "actual_layout_timing_pending",
+      "reason_ru": "Нативнаявычиткаисточниковнеизмеряетpixelwidth/buffers/числореальныхпоказов.32исходныхglyphblockersисследуютсяотдельно, ○/colors/commandsнеподменяются."
+    },
+    {
+      "id": "T01-E-C02",
+      "status": "JP_full_review_separate",
+      "reason_ru": "ПолнаяJP/USрецензияCна356new+325refs и9егоисправленийотдельно;этастадияневыдаётсязаревьювсех681JPkeys."
+    }
+  ]
+}

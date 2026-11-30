@@ -1,0 +1,121 @@
+{
+  "segment": "S19",
+  "extended_resolved": [
+    {
+      "file": "M4_03_00.BIN",
+      "call_offset": 70840,
+      "options": [
+        {
+          "record_offset": 281456,
+          "pointer_offset": 281460,
+          "text_offset": 311760,
+          "jp": "ふふふっ　いい気味だわ！",
+          "raw_hex": "82d382d382d382c1814082a282a28b4396a182be82ed8149",
+          "mes_id": null,
+          "file": "M4_03_00.BIN",
+          "key": "M4_03_00.BIN:record@0x00044B70"
+        },
+        {
+          "record_offset": 281488,
+          "pointer_offset": 281492,
+          "text_offset": 311792,
+          "jp": "その手を離してよ！　あなたを置いていくんだから！",
+          "raw_hex": "82bb82cc8ee882f097a382b582c482e68149814082a082c882bd82f0927582a282c482a282ad82f182be82a982e78149",
+          "mes_id": null,
+          "file": "M4_03_00.BIN",
+          "key": "M4_03_00.BIN:record@0x00044B90"
+        },
+        {
+          "record_offset": 281520,
+          "pointer_offset": 281524,
+          "text_offset": 311856,
+          "jp": "生きる価値がないのはあなたの方よ！",
+          "raw_hex": "90b682ab82e989bf926c82aa82c882a282cc82cd82a082c882bd82cc95fb82e68149",
+          "mes_id": null,
+          "file": "M4_03_00.BIN",
+          "key": "M4_03_00.BIN:record@0x00044BB0"
+        },
+        {
+          "record_offset": 281552,
+          "pointer_offset": 281556,
+          "text_offset": 311904,
+          "jp": "あなた、私がどんな気持ちでいたか分かってるの！？",
+          "raw_hex": "82a082c882bd81418e8482aa82c782f182c88b438e9d82bf82c582a282bd82a995aa82a982c182c482e982cc81498148",
+          "mes_id": null,
+          "file": "M4_03_00.BIN",
+          "key": "M4_03_00.BIN:record@0x00044BD0"
+        },
+        {
+          "record_offset": 281584,
+          "pointer_offset": 281588,
+          "text_offset": 311968,
+          "jp": "いい？　最後に笑うのは私なのよ！",
+          "raw_hex": "82a282a2814881408dc58ce382c98fce82a482cc82cd8e8482c882cc82e68149",
+          "mes_id": null,
+          "file": "M4_03_00.BIN",
+          "key": "M4_03_00.BIN:record@0x00044BF0"
+        },
+        {
+          "record_offset": 281616,
+          "pointer_offset": 281620,
+          "text_offset": 312016,
+          "jp": "いつもの取り巻きの人たちはどうしたの？",
+          "raw_hex": "82a282c282e082cc8ee682e88aaa82ab82cc906c82bd82bf82cd82c782a482b582bd82cc8148",
+          "mes_id": null,
+          "file": "M4_03_00.BIN",
+          "key": "M4_03_00.BIN:record@0x00044C10"
+        },
+        {
+          "record_offset": 281648,
+          "pointer_offset": 281652,
+          "text_offset": 312064,
+          "jp": "いつまでもそこで寝ころんでるがいいわ！",
+          "raw_hex": "82a282c282dc82c582e082bb82b182c5905182b182eb82f182c582e982aa82a282a282ed8149",
+          "mes_id": null,
+          "file": "M4_03_00.BIN",
+          "key": "M4_03_00.BIN:record@0x00044C30"
+        },
+        {
+          "record_offset": 281680,
+          "pointer_offset": 281684,
+          "text_offset": 312104,
+          "jp": "まとめて罵る",
+          "raw_hex": "82dc82c682df82c4946c82e9",
+          "mes_id": null,
+          "file": "M4_03_00.BIN",
+          "key": "M4_03_00.BIN:record@0x00044C50"
+        },
+        {
+          "record_offset": 281712,
+          "pointer_offset": 281716,
+          "text_offset": 312120,
+          "jp": "罵るのをやめる",
+          "raw_hex": "946c82e982cc82f082e282df82e9",
+          "mes_id": null,
+          "file": "M4_03_00.BIN",
+          "key": "M4_03_00.BIN:record@0x00044C70"
+        }
+      ],
+      "option_count": 9,
+      "stack_slots_including_terminator": 4,
+      "argument_values": [
+        7898864,
+        7898896,
+        7898928,
+        7898960,
+        7898992,
+        7899024,
+        7899056,
+        7899088,
+        7899120,
+        0
+      ],
+      "proof": "Original constant slice, bounded stack SD slots and checked varargs callee; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "code_hex": "2d3040007900073cb087e7240000a7ff7900083cd08708250800a8ff7900023cf08742241000a2ff1800a0ff2d2020022d28c0007900063cf086c6247900073c1087e7247900023c308742242d4040007900023c508742242d48400079000a3c70874a2579000b3c90876b25c04b070c00000000",
+      "runtime_verified": false
+    }
+  ],
+  "unresolved": [],
+  "runtime_verified": false,
+  "iso_written": false
+}

@@ -1,0 +1,259 @@
+{
+  "segment": "S10",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "status": "full_manual_review_completed_findings_resolved_layout_and_runtime_pending",
+  "findings": [
+    {
+      "id": "S10-R01",
+      "keys": [
+        "MES_02_05_00_019_EVE",
+        "MES_02_05_00_021_EVE"
+      ],
+      "jp": [
+        "そちらの方は大丈夫ですか！",
+        "わかりました！　この人は私に任せて\nとにかく逃げてください！"
+      ],
+      "current_en": [
+        "Is that person all right!?",
+        "All right! Leave this person to me\nand get out of here!"
+      ],
+      "suggested_en": [
+        "Is he all right!?",
+        "All right! Leave him to me\nand get out of here!"
+      ],
+      "reason_ru": "That person/this person звучит формально в срочном разговоре о передаваемом пострадавшем. Мужчина прямо установлен JP白衣の男性 в4F610 и he уже используется в соседней020; сохранение удачногоUS Is he all right не раскрывает имя или профессию. Совет逃げて второй реплики обязательно остаётся.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R02",
+      "keys": [
+        "MES_02_05_00_067_EVE",
+        "MES_02_05_00_103_EVE",
+        "MES_02_06_00_144_EVE"
+      ],
+      "jp": [
+        "兄殺しめ…！　年貢の納め時だ！",
+        "兄殺しめ…！　年貢の納め時だ！",
+        "兄殺しの凶悪犯め！　消えろ！"
+      ],
+      "current_en": [
+        "You brother-killer...!\nTime to pay for what you've done!",
+        "You brother-killer...!\nTime to pay for what you've done!",
+        "You brother-murdering monster! Drop dead!"
+      ],
+      "suggested_en": [
+        "You murdered your own brother...!\nTime to pay for what you've done!",
+        "You murdered your own brother...!\nTime to pay for what you've done!",
+        "You murdered your own brother, you monster! Drop dead!"
+      ],
+      "reason_ru": "Brother-killer/brother-murdering — буквальные неестественные составные оскорбления. Нужен нормальный резкий английский, сохраняющий обвинение в убийстве брата и презрение. Это утверждения преследователя, не объективный вывод рецензента; не смягчать доUSпростого ареста. Drop dead оставлено в контексте вооружённой угрозы и следующего106, а не принято универсальным переводом消えろ.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R03",
+      "keys": [
+        "MES_02_06_00_169_EVE",
+        "MES_02_06_00_170_EVE"
+      ],
+      "jp": [
+        "い、いやあ　何言ってるんだよ\n照れるじゃないかあ",
+        "き、君のためなら、これくらいのこと\nなんでもないさ"
+      ],
+      "current_en": [
+        "N-no, what are you saying?\nYou're making me blush.",
+        "F-for you,\nsomething like this is nothing."
+      ],
+      "suggested_en": [
+        "N-no, come on...\nYou're making me blush.",
+        "F-for you, this is no trouble at all."
+      ],
+      "reason_ru": "В169 What are you saying — буквальный вопрос вместо смущённого отмахивания от благодарности. В170 Something like this is nothing — калька скромной оценки именно данной помощи. Сохранить запинки/смущение и限定これくらい, не расширяя обещание доUS Anything for you.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R04",
+      "keys": [
+        "MES_02_06_00_147_EVE"
+      ],
+      "jp": "僕は様子を見て後で行くよ",
+      "current_en": "I'll see how things look and come up later.",
+      "suggested_en": "I'll see how things look and join you later.",
+      "reason_ru": "後で行く не задаёт вертикального движения. Join you later естественно передаёт последующее присоединение и не требует недоказанной позиции персонажа для come up; это не утверждение, что направлениеupв игре ошибочно.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R05",
+      "keys": [
+        "MES_02_06_00_197_EVE"
+      ],
+      "jp": "何…？　これ…？",
+      "current_en": "What...? Is this...?",
+      "suggested_en": "What... is this...?",
+      "reason_ru": "何…これ… — прерванное What is this, а не два вопроса What? Is this...? Последний может звучать как начало узнавания конкретного предмета. Сохранить паузы и отсутствиеUSнового ругательства.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R06",
+      "keys": [
+        "MES_02_06_00_258_EVE"
+      ],
+      "jp": "そうか！　風の「吹く」と\n福の神の「福」をかけているんだね！",
+      "current_en": "I see! It's a pun on fuku:\nwind \"blowing\" and \"good fortune\"!",
+      "suggested_en": "I see! 'Blow' and 'good fortune' are both pronounced fuku in Japanese!",
+      "reason_ru": "Смысл черновика уже соответствуетJP. Явноеin Japanese делает объяснение доступнее английскому игроку и не предполагает английского созвучияblow/fortune. Wind связывает吹くсветром в предыдущей реплике; не придумывать новый английский каламбур и не превращать неверный вариант воспоминания в правильную подсказку.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R07",
+      "keys": [
+        "ITEM_0174:description"
+      ],
+      "jp": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なクルトンがうまいスープ",
+      "current_en": "A soup with tasty croutons that requires cooking.\nContinuously restores a little BT for a while.",
+      "suggested_en": "A soup with tasty croutons that requires cooking.\nContinuously restores small amounts of BT for a while.",
+      "reason_ru": "Тот же точный JPэффект少し回復し続ける,что уITEM0176. Уточнениеsmall amounts вместоa little синхронизирует уже принятую механику малых непрерывных порций; вкусные крутоны и готовка сохраняются.",
+      "category": "mechanic_consistency",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R08",
+      "keys": [
+        "ITEM_0541:description"
+      ],
+      "jp": "手間と気持ちが存分に込められた\nハンドメイドの帽子",
+      "current_en": "A handmade hat\nwith plenty of care and feeling put into it.",
+      "suggested_en": "A handmade hat with plenty of work and care behind it.",
+      "reason_ru": "Care and feeling put into it — тяжёлая калька. Work and care сохраняют手間と気持ち без выдуманной личности изготовителя или нового материала.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R09",
+      "keys": [
+        "ITEM_0521:description"
+      ],
+      "jp": "男性のために手間と真心が込められた\nハンドメイドの毛糸の服",
+      "current_en": "Handmade wool clothing for men,\nwith plenty of effort and heartfelt care put into it.",
+      "suggested_en": "A wool sweater for men, handmade with plenty of effort and heartfelt care.",
+      "reason_ru": "Handmade wool clothing for men звучит как неопределённая категория товаров, хотя предмет — sweater. Сохранить мужской тип/ручную работу/усилие/真心 в естественном описании конкретного свитера.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R10",
+      "keys": [
+        "ITEM_0433:description"
+      ],
+      "jp": "美味しそうに湯気を立てている鍋系コンパス\nポン酢が置いてあるの方が北",
+      "current_en": "A hot-pot compass giving off delicious-looking steam.\nThe side with the ponzu sauce points north.",
+      "suggested_en": "A steaming hot-pot compass that looks delicious.\nThe side with the ponzu sauce points north.",
+      "reason_ru": "Delicious-looking steam неестественно относит аппетитность только к пару. JP美味しそうに湯気を立てる описывает аппетитно дымящийся鍋; сохранить пар,компас и именноponzu/сторонуна север,неUSsoy sauce.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R11",
+      "keys": [
+        "M2_06_00.BIN:record@0x00042390"
+      ],
+      "jp": "玉突き事故のようね\n乗っていた人たちが無事ならいいんだけど",
+      "current_en": "It looks like a pileup.\nI hope the people inside are all right.",
+      "suggested_en": "It looks like a pileup.\nI hope everyone who was in the cars is all right.",
+      "reason_ru": "乗っていた人たち — люди,которые находились в машинах. The people inside может утверждать,что они всё ещё внутри. Past relative clause сохраняет заботу о прежних пассажирах без недоказанной текущей позиции.",
+      "category": "meaning_and_editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    },
+    {
+      "id": "S10-R12",
+      "keys": [
+        "M2_06_00.BIN:record@0x00041E30"
+      ],
+      "jp": "管理人さんってきれい好きなのかしら\nよく整理されているわ…",
+      "current_en": "The manager must like things tidy.\nIt's well organized...",
+      "suggested_en": "The manager seems to like things tidy.\nEverything's well organized...",
+      "reason_ru": "かな/かしら — размышление по наблюдению,аmustможет звучать более уверенным выводом. Seems сохраняет наблюдаемое основание/неуверенность и делает связку с整理естественной. Это не установленное знание о характере менеджера.",
+      "category": "modality",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S10/recheck.json"
+    }
+  ],
+  "context_questions": [
+    {
+      "keys": [
+        "M2_06_00.BIN:record@0x00048E60"
+      ],
+      "jp": "【奥富の水の守り神\n　　　　　空の上から底を目指せ】",
+      "note_ru": "From above the sky, aim for the bottom сохраняет необычность空の上から底を目指せ. Без исследования решения не подставлять helicopter/roof/dive/dam controls. Сам текст прочитан, окно/читабельность/игровая пригодность и фактический путь решения требуют проверки.",
+      "status": "text_editorial_resolved_execution_pending",
+      "resolution": "From the sky above accepted after manual JP recheck; no gameplay solution added"
+    },
+    {
+      "keys": [
+        "ITEM_0424:description"
+      ],
+      "jp": "Ｒ－ＴＹＰＥ　ＦＩＮＡＬに登場した、\nＴＰ－２M　フロッグマンの形をした\n水陸両用コンパス",
+      "note_ru": "TP-2M Frogman — собственное обозначение модели из указанного вJP R-TYPE FINAL,неBody Temperature;егоTPне заменяется наBT. Исходная модельная/лицензионная надпись сохранена,это не дополнительное внешнее утверждение о свойствах игры.",
+      "status": "source_named_model_exception_preserved"
+    },
+    {
+      "keys": [
+        "M2_06_00.BIN:record@0x00049740"
+      ],
+      "jp": "\n",
+      "note_ru": "LF-only source и target совпадают,source_blank_intentionally_preserved=true; не дописывать текст ради непустого валидатора.",
+      "status": "intentional_blank_reviewed"
+    },
+    {
+      "keys": [
+        "Prelude to Nameless Memories",
+        "Yosenabe",
+        "Nozomu LOVE Miyako"
+      ],
+      "jp": "名もなき記憶のプレリュード / よせ鍋 / ノゾムLOVEミヤコ",
+      "note_ru": "Передачи показанного названия/блюда/гравировки сверены поJP,но не выдаются за официальныеанглийские названия. Shintomi Pharmaceuticals согласован с обновлённым glossary и S09.",
+      "status": "project_spellings_not_official"
+    }
+  ]
+}

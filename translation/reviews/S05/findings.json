@@ -1,0 +1,76 @@
+{
+  "segment": "S05",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "status": "full_manual_review_completed_findings_resolved_runtime_boundaries_pending",
+  "findings": [
+    {
+      "id": "S05-R01",
+      "keys": [
+        "MES_01_05_02_091_EVE",
+        "MES_01_05_02_053_EVE",
+        "MES_01_05_02_086_EVE",
+        "MES_01_05_02_087_EVE"
+      ],
+      "jp": [
+        "はい！　[PIF,1]さん！",
+        "はい！　[PL]さん！",
+        "はい！　[PL]さん！",
+        "はい！　[PIF,1]さん！"
+      ],
+      "current_en": [
+        "Yes! [PIF,1]!",
+        "Yes! [PL]!",
+        "Yes! [PL]!",
+        "Yes! [PIF,1]!"
+      ],
+      "suggested_en": [
+        "Yes, [PIF,1]!",
+        "Yes, [PL]!",
+        "Yes, [PL]!",
+        "Yes, [PIF,1]!"
+      ],
+      "category": "editorial_punctuation",
+      "priority": "low",
+      "reason_ru": "JP はい！…さん！ — восторженное согласие с обращением. В английском Yes! Kazuya! выглядит как два самостоятельных оклика. Комма оформляет естественное единое обращение, сохраняя энтузиазм, PL/PIF и отсутствие добавленного US let us go.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S05/recheck.json"
+    },
+    {
+      "id": "S05-R02",
+      "keys": [
+        "M1_05_02.BIN:record@0x00037660"
+      ],
+      "jp": "あんなところにあるなんて…",
+      "current_en": "To think it's in a place like that...",
+      "suggested_en": "I can't believe it's in a place like that...",
+      "category": "editorial",
+      "priority": "low",
+      "reason_ru": "To think it is in a place like that — заметная калька удивления あんなところにあるなんて. Предлагается естественное удивление без выдуманного способа достать лодку или оценки точного положения.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S05/recheck.json"
+    }
+  ],
+  "context_questions": [
+    {
+      "keys": [
+        "MES_01_05_02_076_EVE"
+      ],
+      "jp": "君のお母さんの思い出を壊したんだよ？\n事故だって君のせいじゃないよ",
+      "result": "S04_context_meaning_checked",
+      "note_ru": "JP и EN076 дословно согласованы с MES_01_05_01_420_EVE. Прочитан предшествующий рассказ S04: конфликт, травма, последующая невозможность ходить. Новая причина аварии или вина не добавлены; это мнение игрока, а не независимое установление вины. Реальное условие повторного вызова/ветви не доказано.",
+      "status": "script_branch_pending"
+    },
+    {
+      "keys": [
+        "MES_01_05_02_066_EVE",
+        "MES_01_05_02_067_EVE"
+      ],
+      "jp": "富坂市民公園",
+      "note_ru": "Tomisaka Civic Park принят координатором как проектная передача. Это не официальное латинское написание. Объявление говорит об эвакуации пациентов и сотрудников; из текста не следует точный runtime-переход вS06 или текущая доступность конкретного человека.",
+      "status": "project_term_checked_runtime_boundary_pending"
+    }
+  ]
+}

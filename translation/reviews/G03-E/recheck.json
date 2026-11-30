@@ -1,0 +1,46 @@
+{
+  "segment": "G03-E",
+  "reviewer": "/root/author_t01 independent of root author",
+  "status": "two_edits_JP_US_connected_English_rechecked_accepted",
+  "changes": [
+    {
+      "key": "SLPS_256.06:record@0x00335D00",
+      "jp": "羽代川の決壊は広がる一方です。",
+      "source_en": "Torrential rainfall causing mass",
+      "before": "The breach in the Haneshiro River's banks continues to widen.",
+      "after": "and the breach in the Haneshiro River's banks continues to widen."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003361C0",
+      "jp": "車での移動は困難である様子。",
+      "source_en": "under water, making driving",
+      "before": "making travel by car difficult.",
+      "after": "and travel by car appears difficult."
+    }
+  ],
+  "manual_verdict_ru": "Повторно прочитаны JP6/7иJP43–48: and the breach грамматически связывает клаузу после запятой; and travel...appears сохраняет様子 и связность с почти затопленным ward. Никаких новых причин/степениуверенности/фактов не добавлено.",
+  "other_68_targets_unchanged": true,
+  "all_70_JP_US_and_non_target_metadata_unchanged": true,
+  "manifest_unchanged": true,
+  "canonical_sha256": {
+    "translation/segments/G03-E/messages.json": "2bb74ab562b2963a960523aeaecc0061885c05031b53c4b719a6262a1d87912e",
+    "translation/segments/G03-E/manifest.json": "d46367edeb25aa2bf4b08a41da9b23ff1dc90b32478ee384060dbb5ff17cbeea"
+  },
+  "source_check": {
+    "segment": "G03-E",
+    "local_entries": 70,
+    "external_authorities": 0,
+    "pointer_fields": 70,
+    "source_bindings_checked": true,
+    "encoding_blockers": [],
+    "original_records_preserved_without_new_target": [],
+    "meaning_review": "manual_separate",
+    "actual_window_layout": "pending",
+    "dynamic_expansion_buffers": "pending",
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "layout_checked": false,
+  "runtime_verified": false
+}

@@ -1,0 +1,21 @@
+{
+  "changes": [
+    {
+      "finding": "G05-D-R02",
+      "key": "CHAR_064.surname",
+      "jp": "身勝手な男性客",
+      "before": "Selfish Male Guest",
+      "after": "Selfish Male Customer"
+    },
+    {
+      "finding": "G05-D-R02",
+      "key": "CHAR_064.given",
+      "jp": "男性客２",
+      "before": "Male Guest 2",
+      "after": "Male Customer 2"
+    }
+  ],
+  "before_file_sha256": "02e021625491dd8de6cecf2f04b6f699a5401c1e30344717b25f2af86f9278dd",
+  "after_file_sha256": "6ec2e058ae4df7ec4f2507e55c0a275e789cf0d5e16cf606ec193ca556740282",
+  "independent_recheck": "pending"
+}

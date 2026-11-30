@@ -1,0 +1,144 @@
+{
+  "segment": "G01",
+  "target_source": "translation/segments/G01/items.json",
+  "target_sha256": "35e355580e7fc013001457cacc74d6f435b44c58231f052c72c11ea5ba3b142e",
+  "method": "Original JP MIPS paging code with candidate text injected into isolated runner memory.",
+  "input_stage": "full_unwrapped_author_or_editorial_text",
+  "buffer_capacity": 419,
+  "documents": [
+    {
+      "key": "ITEM_0096:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 94,
+          "exceeds_419": false,
+          "logical_lines": 11
+        },
+        {
+          "page": 1,
+          "bytes_with_nul": 294,
+          "exceeds_419": false,
+          "logical_lines": 11
+        },
+        {
+          "page": 2,
+          "bytes_with_nul": 75,
+          "exceeds_419": false,
+          "logical_lines": 5
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    },
+    {
+      "key": "ITEM_0093:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 51,
+          "exceeds_419": false,
+          "logical_lines": 3
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    },
+    {
+      "key": "ITEM_0110:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 51,
+          "exceeds_419": false,
+          "logical_lines": 3
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    },
+    {
+      "key": "ITEM_0129:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 174,
+          "exceeds_419": false,
+          "logical_lines": 8
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    },
+    {
+      "key": "ITEM_0079:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 12,
+          "exceeds_419": false,
+          "logical_lines": 1
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    },
+    {
+      "key": "ITEM_0133:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 20,
+          "exceeds_419": false,
+          "logical_lines": 1
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    },
+    {
+      "key": "ITEM_0233:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 367,
+          "exceeds_419": false,
+          "logical_lines": 11
+        },
+        {
+          "page": 1,
+          "bytes_with_nul": 297,
+          "exceeds_419": false,
+          "logical_lines": 9
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    },
+    {
+      "key": "ITEM_0172:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 50,
+          "exceeds_419": false,
+          "logical_lines": 1
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    }
+  ],
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "iso_written": false
+}

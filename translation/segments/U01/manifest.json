@@ -1,0 +1,352 @@
+{
+  "segment": "U01",
+  "scene_sources": [
+    "translation/segments/U01/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/U01/unmarked.json"
+  ],
+  "item_source": "translation/segments/U01/items.json",
+  "required_item_keys": [],
+  "required_document_keys": [],
+  "required_inventory_ui_keys": [],
+  "external_item_dependencies": [],
+  "external_document_dependencies": [],
+  "expected_queue_item_keys": [],
+  "status": "draft_author_complete_independent_review_pending",
+  "source_hashes": "translation/segments/U01/source-hashes.json",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "external_prepared_unmarked_dependencies": [
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003D10",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15636
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003D30",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15668
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003D50",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15700
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003D70",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15732
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003D90",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15764
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003DB0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15796
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003DD0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15828
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003DF0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15860
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003E10",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15892
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003E30",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15924
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003E50",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15956
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003E70",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        15988
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003E90",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16020
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003EB0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16052
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003ED0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16084
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003EF0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16116
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003F10",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16148
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003F30",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16180
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003F50",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16212
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003F70",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16244
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003F90",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16276
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003FB0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16308
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003FD0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16340
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00003FF0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16372
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004010",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16404
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004030",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16436
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004050",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16468
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004070",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16500
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x000040D0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16596
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x000040F0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16628
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004110",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16660
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004130",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16692
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004150",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16724
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004170",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16756
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004190",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16788
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x000041B0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16820
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x000041D0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16852
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x000041F0",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16884
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004210",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16916
+      ]
+    },
+    {
+      "file": "MCMENU.BIN",
+      "key": "MCMENU.BIN:record@0x00004230",
+      "source": "translation/scenes/memory_card_messages.json",
+      "pointer_offsets": [
+        16948
+      ]
+    },
+    {
+      "file": "TITLE.BIN",
+      "key": "TITLE.BIN:record@0x0000CE40",
+      "source": "translation/chapter1/name_probe.json",
+      "source_entry_key": "TITLE_PLAYER_SHINOHARA_PROFILE",
+      "pointer_offsets": [
+        52804
+      ]
+    }
+  ]
+}

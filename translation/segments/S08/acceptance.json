@@ -1,0 +1,35 @@
+{
+  "segment": "S08",
+  "coordinator": "/root",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+  "english_editorial_review": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+  "consistency_status": "checked_known_shared_records_and_terms_questions_preserved",
+  "source_validation": "passed_separately",
+  "review_sources": [
+    "translation/reviews/S08/coverage.json",
+    "translation/reviews/S08/recheck.json",
+    "translation/reviews/document-binding-correction/final_receipt.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/S08/scene_apartment.json": "6a90bdb4ede9719d03446197128c96c5adac5d9997c859073fa7e1ee476d34ad",
+    "translation/segments/S08/scene_detention.json": "b1993f07a9728b2948d224380f3a282dc20aa616cf30d97e435a945989d9f117",
+    "translation/segments/S08/unmarked.json": "2653c88f8a21836a16a19400220d03486b836e42472ed834122ec9696d230c92",
+    "translation/segments/S08/items.json": "d839cd3aa7946512ff028d2a2510d1d4e9d8e7a5c8b86bd4dbf9849778a33b62"
+  },
+  "layout_status": "pending_actual_profiles_wrapping_dynamic_width_buffers",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "This ledger records manual reviews already performed; hashes/source-check do not assign semantic approval. Author draft flags remain historical; context questions in review files are not closed by this ledger.",
+  "document_buffer_status": "unwrapped338/339exceed419; actual wrapping/dynamic budgets pending",
+  "timing_status": "unknown_intervals_block_layout_acceptance",
+  "timing_source": "translation/segments/S08/timing_status.json",
+  "open_checks_source": [
+    "translation/segments/S08/scene-card.md",
+    "translation/reviews/S08/"
+  ],
+  "supplemental_binding_correction_status": "independently_verified_new_fields_literal_IDs_and_refs",
+  "current_manifest_sha256": "824880e5c3d07b8cfe5842559247b406c7720e3e0c157e7f3f075d6619960c1a",
+  "historical_document_key_aliases_source": "translation/plan/document_binding_correction_journal.json"
+}

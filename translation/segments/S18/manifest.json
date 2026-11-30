@@ -1,0 +1,91 @@
+{
+  "segment": "S18",
+  "scene_sources": [
+    "translation/segments/S18/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S18/unmarked.json"
+  ],
+  "item_source": "translation/segments/S18/items.json",
+  "required_item_keys": [
+    "ITEM_0606",
+    "ITEM_0513",
+    "ITEM_0232",
+    "ITEM_0151",
+    "ITEM_0254",
+    "ITEM_0255",
+    "ITEM_0256",
+    "ITEM_0257",
+    "ITEM_0258",
+    "ITEM_0259",
+    "ITEM_0442",
+    "ITEM_0443",
+    "ITEM_0445",
+    "ITEM_0446",
+    "ITEM_0449"
+  ],
+  "required_document_keys": [
+    "ITEM_0259:read",
+    "ITEM_0257:read",
+    "ITEM_0256:read",
+    "ITEM_0258:read"
+  ],
+  "required_inventory_ui_keys": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0511",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0025",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0188",
+      "source": "translation/segments/S10/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0189",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    }
+  ],
+  "external_document_dependencies": [],
+  "expected_queue_item_keys": [
+    "ITEM_0025",
+    "ITEM_0151",
+    "ITEM_0188",
+    "ITEM_0232",
+    "ITEM_0254",
+    "ITEM_0255",
+    "ITEM_0256",
+    "ITEM_0257",
+    "ITEM_0258",
+    "ITEM_0259",
+    "ITEM_0442",
+    "ITEM_0443",
+    "ITEM_0445",
+    "ITEM_0446",
+    "ITEM_0449",
+    "ITEM_0513",
+    "ITEM_0606"
+  ],
+  "status": "draft_author_complete_independent_review_pending",
+  "source_hashes": "translation/segments/S18/source-hashes.json",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false
+}

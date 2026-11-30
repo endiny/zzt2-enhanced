@@ -1,0 +1,58 @@
+{
+  "segment": "G05-E",
+  "target_findings": [],
+  "pending_target_findings": 0,
+  "context_questions": [
+    {
+      "id": "C01",
+      "status": "pending",
+      "category": "consumer_layout_runtime",
+      "detail": "Actual consumer and display/surname/given selection, simultaneous availability, width/buffers and runtime unproven."
+    },
+    {
+      "id": "C02",
+      "status": "classification_not_identity",
+      "category": "literal_fields",
+      "keys": [
+        "CHAR_096.given",
+        "CHAR_097.given",
+        "CHAR_098.given",
+        "CHAR_099.given",
+        "CHAR_100.given",
+        "CHAR_101.given",
+        "CHAR_102.given",
+        "CHAR_103.given",
+        "CHAR_104.given",
+        "CHAR_105.given",
+        "CHAR_106.given",
+        "CHAR_107.given",
+        "CHAR_108.given",
+        "CHAR_109.given",
+        "CHAR_110.given"
+      ],
+      "detail": "Literal NPC numbers preserved. They do not prove visible character names or scene availability."
+    }
+  ],
+  "semantic_decisions": {
+    "90": "物知りそう retains apparent knowledge, not proved expertise.",
+    "91": "疲れた様子 apparent fatigue retained.",
+    "92": "おねえさん is conventional familiar reference to a young woman; no sibling relation. ガイドさん does not disclose gender in given field; generic Woman display remains distinct.",
+    "93": "教官 restored in every identical JP field; Geo is project spelling, not official romanization proof.",
+    "95": "Bravery restored only in detailed fields; good US generic Rescue Crew display retained.",
+    "96": "うなされている rendered as Moaning; no diagnosis, fever, nightmare cause or identity invented. Patient display and literal NPC161 given remain distinct.",
+    "97": "苦しそう apparent distress, no diagnosis asserted.",
+    "98": "寒そう preserves apparent cold.",
+    "99": "せっかち impatient, not invented hostile motive.",
+    "100": "気の強い strong-willed preserves force of disposition.",
+    "101": "疲れた様子 apparent fatigue.",
+    "102": "看護士 Nurse restores profession; no personal name or gender added.",
+    "103": "疲れた様子 apparent fatigue.",
+    "104": "サーカス団員 troupe member, not invented occupation within troupe.",
+    "105": "救急病人 emergency patient; detailed treatment need preserved.",
+    "106": "気丈 steadfast conveys maintaining strength under adversity, distinct from 気の強い strong-willed. No physical strength or fearlessness added.",
+    "107": "投げやり resigned conveys giving up/careless discouragement in this role description; not made cheerful or cooperative. Specific motivation is unknown.",
+    "108": "厳しそう stern-looking, appearance not proven conduct.",
+    "109": "人の良さそう kind-looking, appearance not asserted certainty.",
+    "110": "目つきの悪い nasty gaze preserves negative wording, not softened into mere tiredness."
+  }
+}

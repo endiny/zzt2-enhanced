@@ -1,0 +1,1176 @@
+{
+  "segment": "G05-A",
+  "parent": "G05",
+  "entries": [
+    {
+      "key": "CHAR_127.display",
+      "character_id": 127,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176276,
+        "flags": 65551,
+        "pointer_offset": 3176284,
+        "pointer_va": 4653888,
+        "offset": 3609536,
+        "text": "男性",
+        "raw_hex": "926a90ab",
+        "table_record_hex": "0f0001007f00000040034700800d4700800d4700"
+      },
+      "source_en": {
+        "table_offset": 3178196,
+        "flags": 65551,
+        "pointer_offset": 3178204,
+        "pointer_va": 4659912,
+        "offset": 3615560,
+        "text": "Man",
+        "raw_hex": "4d616e",
+        "table_record_hex": "0f0001007f000000c81a4700c81a4700c81a4700"
+      },
+      "target_en": "Man",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_127.surname",
+      "character_id": 127,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176276,
+        "flags": 65551,
+        "pointer_offset": 3176288,
+        "pointer_va": 4656512,
+        "offset": 3612160,
+        "text": "酔っ払った男性客",
+        "raw_hex": "908c82c195a582c182bd926a90ab8b71",
+        "table_record_hex": "0f0001007f00000040034700800d4700800d4700"
+      },
+      "source_en": {
+        "table_offset": 3178196,
+        "flags": 65551,
+        "pointer_offset": 3178208,
+        "pointer_va": 4659912,
+        "offset": 3615560,
+        "text": "Man",
+        "raw_hex": "4d616e",
+        "table_record_hex": "0f0001007f000000c81a4700c81a4700c81a4700"
+      },
+      "target_en": "Drunk Male Guest",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_127.given",
+      "character_id": 127,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176276,
+        "flags": 65551,
+        "pointer_offset": 3176292,
+        "pointer_va": 4656512,
+        "offset": 3612160,
+        "text": "酔っ払った男性客",
+        "raw_hex": "908c82c195a582c182bd926a90ab8b71",
+        "table_record_hex": "0f0001007f00000040034700800d4700800d4700"
+      },
+      "source_en": {
+        "table_offset": 3178196,
+        "flags": 65551,
+        "pointer_offset": 3178212,
+        "pointer_va": 4659912,
+        "offset": 3615560,
+        "text": "Man",
+        "raw_hex": "4d616e",
+        "table_record_hex": "0f0001007f000000c81a4700c81a4700c81a4700"
+      },
+      "target_en": "Drunk Male Guest",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_128.display",
+      "character_id": 128,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176296,
+        "flags": 65551,
+        "pointer_offset": 3176304,
+        "pointer_va": 4653992,
+        "offset": 3609640,
+        "text": "女性",
+        "raw_hex": "8f9790ab",
+        "table_record_hex": "0f00010080000000a8034700a00d4700a00d4700"
+      },
+      "source_en": {
+        "table_offset": 3178216,
+        "flags": 65551,
+        "pointer_offset": 3178224,
+        "pointer_va": 4660056,
+        "offset": 3615704,
+        "text": "Woman",
+        "raw_hex": "576f6d616e",
+        "table_record_hex": "0f00010080000000581b4700d01c4700d01c4700"
+      },
+      "target_en": "Woman",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_128.surname",
+      "character_id": 128,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176296,
+        "flags": 65551,
+        "pointer_offset": 3176308,
+        "pointer_va": 4656544,
+        "offset": 3612192,
+        "text": "落し物をした女性客",
+        "raw_hex": "978e82b595a882f082b582bd8f9790ab8b71",
+        "table_record_hex": "0f00010080000000a8034700a00d4700a00d4700"
+      },
+      "source_en": {
+        "table_offset": 3178216,
+        "flags": 65551,
+        "pointer_offset": 3178228,
+        "pointer_va": 4660432,
+        "offset": 3616080,
+        "text": "Female Customer",
+        "raw_hex": "46656d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010080000000581b4700d01c4700d01c4700"
+      },
+      "target_en": "Female Guest Who Lost Something",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_128.given",
+      "character_id": 128,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176296,
+        "flags": 65551,
+        "pointer_offset": 3176312,
+        "pointer_va": 4656544,
+        "offset": 3612192,
+        "text": "落し物をした女性客",
+        "raw_hex": "978e82b595a882f082b582bd8f9790ab8b71",
+        "table_record_hex": "0f00010080000000a8034700a00d4700a00d4700"
+      },
+      "source_en": {
+        "table_offset": 3178216,
+        "flags": 65551,
+        "pointer_offset": 3178232,
+        "pointer_va": 4660432,
+        "offset": 3616080,
+        "text": "Female Customer",
+        "raw_hex": "46656d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010080000000581b4700d01c4700d01c4700"
+      },
+      "target_en": "Female Guest Who Lost Something",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_129.display",
+      "character_id": 129,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176316,
+        "flags": 65551,
+        "pointer_offset": 3176324,
+        "pointer_va": 4653888,
+        "offset": 3609536,
+        "text": "男性",
+        "raw_hex": "926a90ab",
+        "table_record_hex": "0f0001008100000040034700c00d4700c00d4700"
+      },
+      "source_en": {
+        "table_offset": 3178236,
+        "flags": 65551,
+        "pointer_offset": 3178244,
+        "pointer_va": 4659912,
+        "offset": 3615560,
+        "text": "Man",
+        "raw_hex": "4d616e",
+        "table_record_hex": "0f00010081000000c81a4700c81a4700c81a4700"
+      },
+      "target_en": "Man",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_129.surname",
+      "character_id": 129,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176316,
+        "flags": 65551,
+        "pointer_offset": 3176328,
+        "pointer_va": 4656576,
+        "offset": 3612224,
+        "text": "会場を眺める男性客",
+        "raw_hex": "89ef8fea82f092ad82df82e9926a90ab8b71",
+        "table_record_hex": "0f0001008100000040034700c00d4700c00d4700"
+      },
+      "source_en": {
+        "table_offset": 3178236,
+        "flags": 65551,
+        "pointer_offset": 3178248,
+        "pointer_va": 4659912,
+        "offset": 3615560,
+        "text": "Man",
+        "raw_hex": "4d616e",
+        "table_record_hex": "0f00010081000000c81a4700c81a4700c81a4700"
+      },
+      "target_en": "Male Guest Looking Around the Venue",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_129.given",
+      "character_id": 129,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176316,
+        "flags": 65551,
+        "pointer_offset": 3176332,
+        "pointer_va": 4656576,
+        "offset": 3612224,
+        "text": "会場を眺める男性客",
+        "raw_hex": "89ef8fea82f092ad82df82e9926a90ab8b71",
+        "table_record_hex": "0f0001008100000040034700c00d4700c00d4700"
+      },
+      "source_en": {
+        "table_offset": 3178236,
+        "flags": 65551,
+        "pointer_offset": 3178252,
+        "pointer_va": 4659912,
+        "offset": 3615560,
+        "text": "Man",
+        "raw_hex": "4d616e",
+        "table_record_hex": "0f00010081000000c81a4700c81a4700c81a4700"
+      },
+      "target_en": "Male Guest Looking Around the Venue",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_130.display",
+      "character_id": 130,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176336,
+        "flags": 65551,
+        "pointer_offset": 3176344,
+        "pointer_va": 4653992,
+        "offset": 3609640,
+        "text": "女性",
+        "raw_hex": "8f9790ab",
+        "table_record_hex": "0f00010082000000a8034700e00d4700e00d4700"
+      },
+      "source_en": {
+        "table_offset": 3178256,
+        "flags": 65551,
+        "pointer_offset": 3178264,
+        "pointer_va": 4660432,
+        "offset": 3616080,
+        "text": "Female Customer",
+        "raw_hex": "46656d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010082000000d01c4700d01c4700d01c4700"
+      },
+      "target_en": "Woman",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_130.surname",
+      "character_id": 130,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176336,
+        "flags": 65551,
+        "pointer_offset": 3176348,
+        "pointer_va": 4656608,
+        "offset": 3612256,
+        "text": "会場を眺める女性客",
+        "raw_hex": "89ef8fea82f092ad82df82e98f9790ab8b71",
+        "table_record_hex": "0f00010082000000a8034700e00d4700e00d4700"
+      },
+      "source_en": {
+        "table_offset": 3178256,
+        "flags": 65551,
+        "pointer_offset": 3178268,
+        "pointer_va": 4660432,
+        "offset": 3616080,
+        "text": "Female Customer",
+        "raw_hex": "46656d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010082000000d01c4700d01c4700d01c4700"
+      },
+      "target_en": "Female Guest Looking Around the Venue",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_130.given",
+      "character_id": 130,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176336,
+        "flags": 65551,
+        "pointer_offset": 3176352,
+        "pointer_va": 4656608,
+        "offset": 3612256,
+        "text": "会場を眺める女性客",
+        "raw_hex": "89ef8fea82f092ad82df82e98f9790ab8b71",
+        "table_record_hex": "0f00010082000000a8034700e00d4700e00d4700"
+      },
+      "source_en": {
+        "table_offset": 3178256,
+        "flags": 65551,
+        "pointer_offset": 3178272,
+        "pointer_va": 4660432,
+        "offset": 3616080,
+        "text": "Female Customer",
+        "raw_hex": "46656d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010082000000d01c4700d01c4700d01c4700"
+      },
+      "target_en": "Female Guest Looking Around the Venue",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_131.display",
+      "character_id": 131,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176356,
+        "flags": 65551,
+        "pointer_offset": 3176364,
+        "pointer_va": 4653888,
+        "offset": 3609536,
+        "text": "男性",
+        "raw_hex": "926a90ab",
+        "table_record_hex": "0f0001008300000040034700f80d4700f80d4700"
+      },
+      "source_en": {
+        "table_offset": 3178276,
+        "flags": 65551,
+        "pointer_offset": 3178284,
+        "pointer_va": 4659912,
+        "offset": 3615560,
+        "text": "Man",
+        "raw_hex": "4d616e",
+        "table_record_hex": "0f00010083000000c81a4700b81c4700b81c4700"
+      },
+      "target_en": "Man",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_131.surname",
+      "character_id": 131,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176356,
+        "flags": 65551,
+        "pointer_offset": 3176368,
+        "pointer_va": 4656632,
+        "offset": 3612280,
+        "text": "家族連れ男性客",
+        "raw_hex": "89c691b0984182ea926a90ab8b71",
+        "table_record_hex": "0f0001008300000040034700f80d4700f80d4700"
+      },
+      "source_en": {
+        "table_offset": 3178276,
+        "flags": 65551,
+        "pointer_offset": 3178288,
+        "pointer_va": 4660408,
+        "offset": 3616056,
+        "text": "Male Customer",
+        "raw_hex": "4d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010083000000c81a4700b81c4700b81c4700"
+      },
+      "target_en": "Male Guest with His Family",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_131.given",
+      "character_id": 131,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176356,
+        "flags": 65551,
+        "pointer_offset": 3176372,
+        "pointer_va": 4656632,
+        "offset": 3612280,
+        "text": "家族連れ男性客",
+        "raw_hex": "89c691b0984182ea926a90ab8b71",
+        "table_record_hex": "0f0001008300000040034700f80d4700f80d4700"
+      },
+      "source_en": {
+        "table_offset": 3178276,
+        "flags": 65551,
+        "pointer_offset": 3178292,
+        "pointer_va": 4660408,
+        "offset": 3616056,
+        "text": "Male Customer",
+        "raw_hex": "4d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010083000000c81a4700b81c4700b81c4700"
+      },
+      "target_en": "Male Guest with His Family",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_132.display",
+      "character_id": 132,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176376,
+        "flags": 65551,
+        "pointer_offset": 3176384,
+        "pointer_va": 4653992,
+        "offset": 3609640,
+        "text": "女性",
+        "raw_hex": "8f9790ab",
+        "table_record_hex": "0f00010084000000a8034700080e4700080e4700"
+      },
+      "source_en": {
+        "table_offset": 3178296,
+        "flags": 65551,
+        "pointer_offset": 3178304,
+        "pointer_va": 4660056,
+        "offset": 3615704,
+        "text": "Woman",
+        "raw_hex": "576f6d616e",
+        "table_record_hex": "0f00010084000000581b4700d01c4700d01c4700"
+      },
+      "target_en": "Woman",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_132.surname",
+      "character_id": 132,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176376,
+        "flags": 65551,
+        "pointer_offset": 3176388,
+        "pointer_va": 4656648,
+        "offset": 3612296,
+        "text": "家族連れ女性客",
+        "raw_hex": "89c691b0984182ea8f9790ab8b71",
+        "table_record_hex": "0f00010084000000a8034700080e4700080e4700"
+      },
+      "source_en": {
+        "table_offset": 3178296,
+        "flags": 65551,
+        "pointer_offset": 3178308,
+        "pointer_va": 4660432,
+        "offset": 3616080,
+        "text": "Female Customer",
+        "raw_hex": "46656d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010084000000581b4700d01c4700d01c4700"
+      },
+      "target_en": "Female Guest with Her Family",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_132.given",
+      "character_id": 132,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176376,
+        "flags": 65551,
+        "pointer_offset": 3176392,
+        "pointer_va": 4656648,
+        "offset": 3612296,
+        "text": "家族連れ女性客",
+        "raw_hex": "89c691b0984182ea8f9790ab8b71",
+        "table_record_hex": "0f00010084000000a8034700080e4700080e4700"
+      },
+      "source_en": {
+        "table_offset": 3178296,
+        "flags": 65551,
+        "pointer_offset": 3178312,
+        "pointer_va": 4660432,
+        "offset": 3616080,
+        "text": "Female Customer",
+        "raw_hex": "46656d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010084000000581b4700d01c4700d01c4700"
+      },
+      "target_en": "Female Guest with Her Family",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_133.display",
+      "character_id": 133,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176396,
+        "flags": 65551,
+        "pointer_offset": 3176404,
+        "pointer_va": 4654760,
+        "offset": 3610408,
+        "text": "子供",
+        "raw_hex": "8e718b9f",
+        "table_record_hex": "0f00010085000000a8064700180e4700180e4700"
+      },
+      "source_en": {
+        "table_offset": 3178316,
+        "flags": 65551,
+        "pointer_offset": 3178324,
+        "pointer_va": 4660952,
+        "offset": 3616600,
+        "text": "Kid",
+        "raw_hex": "4b6964",
+        "table_record_hex": "0f00010085000000d81e4700d81e4700d81e4700"
+      },
+      "target_en": "Kid",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_133.surname",
+      "character_id": 133,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176396,
+        "flags": 65551,
+        "pointer_offset": 3176408,
+        "pointer_va": 4656664,
+        "offset": 3612312,
+        "text": "家族連れ子供",
+        "raw_hex": "89c691b0984182ea8e718b9f",
+        "table_record_hex": "0f00010085000000a8064700180e4700180e4700"
+      },
+      "source_en": {
+        "table_offset": 3178316,
+        "flags": 65551,
+        "pointer_offset": 3178328,
+        "pointer_va": 4660952,
+        "offset": 3616600,
+        "text": "Kid",
+        "raw_hex": "4b6964",
+        "table_record_hex": "0f00010085000000d81e4700d81e4700d81e4700"
+      },
+      "target_en": "Child with Their Family",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_133.given",
+      "character_id": 133,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176396,
+        "flags": 65551,
+        "pointer_offset": 3176412,
+        "pointer_va": 4656664,
+        "offset": 3612312,
+        "text": "家族連れ子供",
+        "raw_hex": "89c691b0984182ea8e718b9f",
+        "table_record_hex": "0f00010085000000a8064700180e4700180e4700"
+      },
+      "source_en": {
+        "table_offset": 3178316,
+        "flags": 65551,
+        "pointer_offset": 3178332,
+        "pointer_va": 4660952,
+        "offset": 3616600,
+        "text": "Kid",
+        "raw_hex": "4b6964",
+        "table_record_hex": "0f00010085000000d81e4700d81e4700d81e4700"
+      },
+      "target_en": "Child with Their Family",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_134.display",
+      "character_id": 134,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176416,
+        "flags": 65551,
+        "pointer_offset": 3176424,
+        "pointer_va": 4653992,
+        "offset": 3609640,
+        "text": "女性",
+        "raw_hex": "8f9790ab",
+        "table_record_hex": "0f00010086000000a8034700300e4700300e4700"
+      },
+      "source_en": {
+        "table_offset": 3178336,
+        "flags": 65551,
+        "pointer_offset": 3178344,
+        "pointer_va": 4660056,
+        "offset": 3615704,
+        "text": "Woman",
+        "raw_hex": "576f6d616e",
+        "table_record_hex": "0f00010086000000581b4700d01c4700d01c4700"
+      },
+      "target_en": "Woman",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_134.surname",
+      "character_id": 134,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176416,
+        "flags": 65551,
+        "pointer_offset": 3176428,
+        "pointer_va": 4656688,
+        "offset": 3612336,
+        "text": "あわてた様子の女性客",
+        "raw_hex": "82a082ed82c482bd976c8e7182cc8f9790ab8b71",
+        "table_record_hex": "0f00010086000000a8034700300e4700300e4700"
+      },
+      "source_en": {
+        "table_offset": 3178336,
+        "flags": 65551,
+        "pointer_offset": 3178348,
+        "pointer_va": 4660432,
+        "offset": 3616080,
+        "text": "Female Customer",
+        "raw_hex": "46656d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010086000000581b4700d01c4700d01c4700"
+      },
+      "target_en": "Flustered Female Guest",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_134.given",
+      "character_id": 134,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176416,
+        "flags": 65551,
+        "pointer_offset": 3176432,
+        "pointer_va": 4656688,
+        "offset": 3612336,
+        "text": "あわてた様子の女性客",
+        "raw_hex": "82a082ed82c482bd976c8e7182cc8f9790ab8b71",
+        "table_record_hex": "0f00010086000000a8034700300e4700300e4700"
+      },
+      "source_en": {
+        "table_offset": 3178336,
+        "flags": 65551,
+        "pointer_offset": 3178352,
+        "pointer_va": 4660432,
+        "offset": 3616080,
+        "text": "Female Customer",
+        "raw_hex": "46656d616c6520437573746f6d6572",
+        "table_record_hex": "0f00010086000000581b4700d01c4700d01c4700"
+      },
+      "target_en": "Flustered Female Guest",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_135.display",
+      "character_id": 135,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176436,
+        "flags": 65551,
+        "pointer_offset": 3176444,
+        "pointer_va": 4656712,
+        "offset": 3612360,
+        "text": "コック",
+        "raw_hex": "83528362834e",
+        "table_record_hex": "0f00010087000000480e4700480e4700480e4700"
+      },
+      "source_en": {
+        "table_offset": 3178356,
+        "flags": 65551,
+        "pointer_offset": 3178364,
+        "pointer_va": 4660448,
+        "offset": 3616096,
+        "text": "Cook",
+        "raw_hex": "436f6f6b",
+        "table_record_hex": "0f00010087000000e01c4700e01c4700e01c4700"
+      },
+      "target_en": "Cook",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_135.surname",
+      "character_id": 135,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176436,
+        "flags": 65551,
+        "pointer_offset": 3176448,
+        "pointer_va": 4656712,
+        "offset": 3612360,
+        "text": "コック",
+        "raw_hex": "83528362834e",
+        "table_record_hex": "0f00010087000000480e4700480e4700480e4700"
+      },
+      "source_en": {
+        "table_offset": 3178356,
+        "flags": 65551,
+        "pointer_offset": 3178368,
+        "pointer_va": 4660448,
+        "offset": 3616096,
+        "text": "Cook",
+        "raw_hex": "436f6f6b",
+        "table_record_hex": "0f00010087000000e01c4700e01c4700e01c4700"
+      },
+      "target_en": "Cook",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_135.given",
+      "character_id": 135,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176436,
+        "flags": 65551,
+        "pointer_offset": 3176452,
+        "pointer_va": 4656712,
+        "offset": 3612360,
+        "text": "コック",
+        "raw_hex": "83528362834e",
+        "table_record_hex": "0f00010087000000480e4700480e4700480e4700"
+      },
+      "source_en": {
+        "table_offset": 3178356,
+        "flags": 65551,
+        "pointer_offset": 3178372,
+        "pointer_va": 4660448,
+        "offset": 3616096,
+        "text": "Cook",
+        "raw_hex": "436f6f6b",
+        "table_record_hex": "0f00010087000000e01c4700e01c4700e01c4700"
+      },
+      "target_en": "Cook",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_136.display",
+      "character_id": 136,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176456,
+        "flags": 65551,
+        "pointer_offset": 3176464,
+        "pointer_va": 4656712,
+        "offset": 3612360,
+        "text": "コック",
+        "raw_hex": "83528362834e",
+        "table_record_hex": "0f00010088000000480e4700500e4700500e4700"
+      },
+      "source_en": {
+        "table_offset": 3178376,
+        "flags": 65551,
+        "pointer_offset": 3178384,
+        "pointer_va": 4660448,
+        "offset": 3616096,
+        "text": "Cook",
+        "raw_hex": "436f6f6b",
+        "table_record_hex": "0f00010088000000e01c4700e01c4700e01c4700"
+      },
+      "target_en": "Cook",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_136.surname",
+      "character_id": 136,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176456,
+        "flags": 65551,
+        "pointer_offset": 3176468,
+        "pointer_va": 4656720,
+        "offset": 3612368,
+        "text": "コック見習い",
+        "raw_hex": "83528362834e8ca98f4b82a2",
+        "table_record_hex": "0f00010088000000480e4700500e4700500e4700"
+      },
+      "source_en": {
+        "table_offset": 3178376,
+        "flags": 65551,
+        "pointer_offset": 3178388,
+        "pointer_va": 4660448,
+        "offset": 3616096,
+        "text": "Cook",
+        "raw_hex": "436f6f6b",
+        "table_record_hex": "0f00010088000000e01c4700e01c4700e01c4700"
+      },
+      "target_en": "Apprentice Cook",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_136.given",
+      "character_id": 136,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176456,
+        "flags": 65551,
+        "pointer_offset": 3176472,
+        "pointer_va": 4656720,
+        "offset": 3612368,
+        "text": "コック見習い",
+        "raw_hex": "83528362834e8ca98f4b82a2",
+        "table_record_hex": "0f00010088000000480e4700500e4700500e4700"
+      },
+      "source_en": {
+        "table_offset": 3178376,
+        "flags": 65551,
+        "pointer_offset": 3178392,
+        "pointer_va": 4660448,
+        "offset": 3616096,
+        "text": "Cook",
+        "raw_hex": "436f6f6b",
+        "table_record_hex": "0f00010088000000e01c4700e01c4700e01c4700"
+      },
+      "target_en": "Apprentice Cook",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_137.display",
+      "character_id": 137,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176476,
+        "flags": 65551,
+        "pointer_offset": 3176484,
+        "pointer_va": 4656736,
+        "offset": 3612384,
+        "text": "警官",
+        "raw_hex": "8c788aaf",
+        "table_record_hex": "0f00010089000000600e4700700e4700600e4700"
+      },
+      "source_en": {
+        "table_offset": 3178396,
+        "flags": 65551,
+        "pointer_offset": 3178404,
+        "pointer_va": 4660400,
+        "offset": 3616048,
+        "text": "Officer",
+        "raw_hex": "4f666669636572",
+        "table_record_hex": "0f00010089000000b01c4700b01c4700b01c4700"
+      },
+      "target_en": "Officer",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_137.surname",
+      "character_id": 137,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176476,
+        "flags": 65551,
+        "pointer_offset": 3176488,
+        "pointer_va": 4656752,
+        "offset": 3612400,
+        "text": "不安そうな警察官",
+        "raw_hex": "957388c082bb82a482c88c788e408aaf",
+        "table_record_hex": "0f00010089000000600e4700700e4700600e4700"
+      },
+      "source_en": {
+        "table_offset": 3178396,
+        "flags": 65551,
+        "pointer_offset": 3178408,
+        "pointer_va": 4660400,
+        "offset": 3616048,
+        "text": "Officer",
+        "raw_hex": "4f666669636572",
+        "table_record_hex": "0f00010089000000b01c4700b01c4700b01c4700"
+      },
+      "target_en": "Anxious Police Officer",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_137.given",
+      "character_id": 137,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176476,
+        "flags": 65551,
+        "pointer_offset": 3176492,
+        "pointer_va": 4656736,
+        "offset": 3612384,
+        "text": "警官",
+        "raw_hex": "8c788aaf",
+        "table_record_hex": "0f00010089000000600e4700700e4700600e4700"
+      },
+      "source_en": {
+        "table_offset": 3178396,
+        "flags": 65551,
+        "pointer_offset": 3178412,
+        "pointer_va": 4660400,
+        "offset": 3616048,
+        "text": "Officer",
+        "raw_hex": "4f666669636572",
+        "table_record_hex": "0f00010089000000b01c4700b01c4700b01c4700"
+      },
+      "target_en": "Officer",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_138.display",
+      "character_id": 138,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176496,
+        "flags": 65551,
+        "pointer_offset": 3176504,
+        "pointer_va": 4656736,
+        "offset": 3612384,
+        "text": "警官",
+        "raw_hex": "8c788aaf",
+        "table_record_hex": "0f0001008a000000600e4700880e4700600e4700"
+      },
+      "source_en": {
+        "table_offset": 3178416,
+        "flags": 65551,
+        "pointer_offset": 3178424,
+        "pointer_va": 4660400,
+        "offset": 3616048,
+        "text": "Officer",
+        "raw_hex": "4f666669636572",
+        "table_record_hex": "0f0001008a000000b01c4700b01c4700b01c4700"
+      },
+      "target_en": "Officer",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_138.surname",
+      "character_id": 138,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176496,
+        "flags": 65551,
+        "pointer_offset": 3176508,
+        "pointer_va": 4656776,
+        "offset": 3612424,
+        "text": "新米警察官",
+        "raw_hex": "905695c48c788e408aaf",
+        "table_record_hex": "0f0001008a000000600e4700880e4700600e4700"
+      },
+      "source_en": {
+        "table_offset": 3178416,
+        "flags": 65551,
+        "pointer_offset": 3178428,
+        "pointer_va": 4660400,
+        "offset": 3616048,
+        "text": "Officer",
+        "raw_hex": "4f666669636572",
+        "table_record_hex": "0f0001008a000000b01c4700b01c4700b01c4700"
+      },
+      "target_en": "Rookie Police Officer",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_138.given",
+      "character_id": 138,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176496,
+        "flags": 65551,
+        "pointer_offset": 3176512,
+        "pointer_va": 4656736,
+        "offset": 3612384,
+        "text": "警官",
+        "raw_hex": "8c788aaf",
+        "table_record_hex": "0f0001008a000000600e4700880e4700600e4700"
+      },
+      "source_en": {
+        "table_offset": 3178416,
+        "flags": 65551,
+        "pointer_offset": 3178432,
+        "pointer_va": 4660400,
+        "offset": 3616048,
+        "text": "Officer",
+        "raw_hex": "4f666669636572",
+        "table_record_hex": "0f0001008a000000b01c4700b01c4700b01c4700"
+      },
+      "target_en": "Officer",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_139.display",
+      "character_id": 139,
+      "field": "display",
+      "jp": {
+        "table_offset": 3176516,
+        "flags": 65551,
+        "pointer_offset": 3176524,
+        "pointer_va": 4656736,
+        "offset": 3612384,
+        "text": "警官",
+        "raw_hex": "8c788aaf",
+        "table_record_hex": "0f0001008b000000600e4700980e4700600e4700"
+      },
+      "source_en": {
+        "table_offset": 3178436,
+        "flags": 65551,
+        "pointer_offset": 3178444,
+        "pointer_va": 4660400,
+        "offset": 3616048,
+        "text": "Officer",
+        "raw_hex": "4f666669636572",
+        "table_record_hex": "0f0001008b000000b01c4700b01c4700b01c4700"
+      },
+      "target_en": "Officer",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_139.surname",
+      "character_id": 139,
+      "field": "surname",
+      "jp": {
+        "table_offset": 3176516,
+        "flags": 65551,
+        "pointer_offset": 3176528,
+        "pointer_va": 4656792,
+        "offset": 3612440,
+        "text": "穏やかな警察官",
+        "raw_hex": "89b882e282a982c88c788e408aaf",
+        "table_record_hex": "0f0001008b000000600e4700980e4700600e4700"
+      },
+      "source_en": {
+        "table_offset": 3178436,
+        "flags": 65551,
+        "pointer_offset": 3178448,
+        "pointer_va": 4660400,
+        "offset": 3616048,
+        "text": "Officer",
+        "raw_hex": "4f666669636572",
+        "table_record_hex": "0f0001008b000000b01c4700b01c4700b01c4700"
+      },
+      "target_en": "Calm Police Officer",
+      "us_decision": "JP_role_detail_restored",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    },
+    {
+      "key": "CHAR_139.given",
+      "character_id": 139,
+      "field": "given",
+      "jp": {
+        "table_offset": 3176516,
+        "flags": 65551,
+        "pointer_offset": 3176532,
+        "pointer_va": 4656736,
+        "offset": 3612384,
+        "text": "警官",
+        "raw_hex": "8c788aaf",
+        "table_record_hex": "0f0001008b000000600e4700980e4700600e4700"
+      },
+      "source_en": {
+        "table_offset": 3178436,
+        "flags": 65551,
+        "pointer_offset": 3178452,
+        "pointer_va": 4660400,
+        "offset": 3616048,
+        "text": "Officer",
+        "raw_hex": "4f666669636572",
+        "table_record_hex": "0f0001008b000000b01c4700b01c4700b01c4700"
+      },
+      "target_en": "Officer",
+      "us_decision": "retained",
+      "reason": "Preserve JP display-role granularity; restore omitted descriptive role only in its original field. Guest follows banquet context rather than US Customer. No new proper names.",
+      "status": "draft",
+      "timing": "manual_candidate_runtime_unverified"
+    }
+  ]
+}

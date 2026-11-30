@@ -1,0 +1,70 @@
+{
+  "segment": "S11",
+  "reviewer": "independent C",
+  "date": "2026-11-28",
+  "status": "full_review_and_changed_targets_recheck_completed",
+  "findings": [
+    {
+      "id": "S11-R01",
+      "category": "editorial_consistency",
+      "severity": "minor",
+      "keys": [
+        "MES_02_07_00_126_EVE"
+      ],
+      "jp": "お兄ちゃん…",
+      "current_en": "My brother...",
+      "proposed_en": "Big bro...",
+      "reason": "Реакция Юко на известие о смерти брата: отдельно стоящий ласковый оклик お兄ちゃん, как принятые S08 оклики. Big bro сохраняет старшинство/ласковость; раннее имя не добавляется. Это редакторская интерпретация эмоционального фрагмента, не ошибка факта.",
+      "status": "resolved_verified",
+      "accepted_en": "Big bro..."
+    },
+    {
+      "id": "S11-R02",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "MES_02_07_00_172_EVE"
+      ],
+      "jp": "ごめん　君に、田辺知事の秘書だってこと\n隠してたわけじゃないんだ…",
+      "current_en": "I'm sorry. I wasn't trying to hide from you\nthat I'm Governor Tanabe's secretary...",
+      "proposed_en": "I'm sorry. I wasn't trying to hide the fact\nthat I'm Governor Tanabe's secretary...",
+      "reason": "Hide the fact that — естественная конструкция. Получатель уже очевиден в диалоге; секретарь/губернатор и отсутствие намеренного сокрытия сохраняются.",
+      "status": "resolved_verified",
+      "accepted_en": "I'm sorry. I wasn't trying to hide the fact\nthat I'm Governor Tanabe's secretary..."
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "S11-C01",
+      "keys": [
+        "MES_02_07_00_051_EVE"
+      ],
+      "jp": "兄さんの車、壊しちゃったね…",
+      "status": "context_pending",
+      "reason": "壊しちゃった передаёт совершившееся повреждение с сожалением; субъект опущен. Не назначать виновника или we без доказательства. Текущий passive broken не выдумывает агента, но оттенок caused damage ослаблен."
+    },
+    {
+      "id": "S11-C02",
+      "keys": [
+        "MES_02_07_00_076_EVE"
+      ],
+      "jp": "この人知りませんか？私の知り合いなんですけど…",
+      "status": "context_pending",
+      "reason": "Фотография/модель и пол не подтверждены; singular they допустимо и не подменяет разные ветви фактами."
+    },
+    {
+      "id": "S11-C03",
+      "keys": [
+        "M2_07_00.BIN:record@0x00029A90"
+      ],
+      "jp": "厨房へ食材を搬入するエレベーターか",
+      "status": "context_pending",
+      "reason": "Up не выражено этой строкой; другая персонажная строка 2A010 прямо называет подъём на второй этаж. Общий объект вероятен, точная привязка объекта/персонажа требует сценарного доказательства."
+    },
+    {
+      "id": "S11-C04",
+      "status": "source_runtime_pending",
+      "reason": "31 model candidates не доказывают выдачу. Vehicle key/shutter full ID, read-dispatch, реальные окна/буферы/динамические имена и manual/automatic/unknown timing не проверены. Новые displays не добавлены."
+    }
+  ]
+}

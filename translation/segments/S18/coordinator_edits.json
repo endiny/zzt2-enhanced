@@ -1,0 +1,27 @@
+{
+  "segment": "S18",
+  "scope": "Author full connected JP/EN read; removed owner narrowing and smoothed two matching causal questions; three keys require recheck.",
+  "changes": [
+    {
+      "key": "ITEM_0259:read",
+      "jp": "富坂商新聞 「きらめき」 １２月号\n\n＜富商十大ニュース募集のお知らせ＞\n毎年恒例の富商十大ニュースを\n今年も皆さんからの投票で決定します。\n\n２０１０年、一番印象に残った\n富商にまつわるニュースは何か？\n\n投票結果は来月号で発表しますので、\n皆さんお楽しみに。\n\n＜今月の富商有名人＞\n今月紹介するのは１－Ａ の綾乃さん。\n\nその容姿と性格で有名な彼女ですが、\n実は、大手建設会社の御令嬢。\n正真正銘のお嬢様です。\n\n趣味は乗馬だそうで、\n５才の頃から続けているとのこと。\n今では自ら調教も行うそうです。\n\n＜不審者に注意！＞\n最近、学校の周囲で不審者が\n目撃されています。\n下校の際には友達同士声をかけあい、\nひとりでは帰らないようにして下さい。",
+      "before": "Tomisaka Commercial School Newspaper\n\"Kirameki\" - December Issue\n\n<Vote for Tomisho's Top Ten News Stories>\nOnce again, your votes will decide our annual\ntop ten Tomisho news stories.\n\nWhich story about Tomisho left the greatest\nimpression on you in 2010?\n\nWe'll announce the results in next month's issue.\nLook forward to it!\n\n<This Month's Tomisho Celebrity>\nThis month, we're featuring Ayano from Class 1-A.\n\nShe's famous for her looks and personality,\nbut she's actually the daughter of the owner\nof a major construction company.\nA true young lady from a wealthy family.\n\nHer hobby is horse riding, which she says\nshe's been doing since she was five.\nShe now even trains horses herself.\n\n<Beware of Suspicious People!>\nRecently, a suspicious person has been seen\naround the school.\nWhen going home, arrange to leave with friends.\nPlease don't go home alone.",
+      "after": "Tomisaka Commercial School Newspaper\n\"Kirameki\" - December Issue\n\n<Vote for Tomisho's Top Ten News Stories>\nOnce again, your votes will decide our annual\ntop ten Tomisho news stories.\n\nWhich story about Tomisho left the greatest\nimpression on you in 2010?\n\nWe'll announce the results in next month's issue.\nLook forward to it!\n\n<This Month's Tomisho Celebrity>\nThis month, we're featuring Ayano from Class 1-A.\n\nShe's famous for her looks and personality,\nbut her family is actually connected\nto a major construction company.\nShe's a true daughter of privilege.\n\nHer hobby is horse riding, which she says\nshe's been doing since she was five.\nShe now even trains horses herself.\n\n<Beware of Suspicious People!>\nRecently, a suspicious person has been seen\naround the school.\nWhen going home, arrange to leave with friends.\nPlease don't go home alone.",
+      "reason_ru": "大手建設会社の御令嬢 указывает на дочь/молодую женщину из связанной с компанией привилегированной семьи; конкретный статус owner не выражен. Даже если читать эллипсис как дочь главы компании, глава не обязательно владелец. Предложенные два предложения совместно сохраняют family/company/daughter/privilege из御令嬢+正真正銘のお嬢様 без придуманного владения, имени родителя, наследства или должности. Остальная газета неизменна."
+    },
+    {
+      "key": "M4_02_00.BIN:MES_04_02_00_175_EVE",
+      "jp": "ひょっとして、先生のせいでこの街は…",
+      "before": "Could it be that this city's like this\nbecause of you...?",
+      "after": "Could you be to blame for what's happened to this city...?",
+      "reason_ru": "This city is like this — тяжёлый повторthis в живом вопросе. To blame передаёт негативное先生のせい, could сохраняетひょっとして/вопрос/оборванность; событие кризиса уже общий контекст, конкретная причина/curse/method не добавляется. Исправляются совместно реплика и вариант, реакция176не меняется."
+    },
+    {
+      "key": "M4_02_00.BIN:record@0x00056230",
+      "jp": "ひょっとして、先生のせいでこの街は…",
+      "before": "Could it be that this city's like this because of you...?",
+      "after": "Could you be to blame for what's happened to this city...?",
+      "reason_ru": "This city is like this — тяжёлый повторthis в живом вопросе. To blame передаёт негативное先生のせい, could сохраняетひょっとして/вопрос/оборванность; событие кризиса уже общий контекст, конкретная причина/curse/method не добавляется. Исправляются совместно реплика и вариант, реакция176не меняется."
+    }
+  ]
+}

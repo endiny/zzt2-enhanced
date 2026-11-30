@@ -1,0 +1,47 @@
+{
+  "segment": "S16",
+  "extended_resolved": [
+    {
+      "file": "M3_09_00.BIN",
+      "call_offset": 15824,
+      "options": [
+        {
+          "record_offset": 2998496,
+          "pointer_offset": 2998500,
+          "text_offset": 3598104,
+          "jp": "乗る",
+          "raw_hex": "8fe682e9",
+          "mes_id": null,
+          "file": "SLPS_256.06",
+          "key": "SLPS_256.06:record@0x002DC0E0"
+        },
+        {
+          "record_offset": 2998528,
+          "pointer_offset": 2998532,
+          "text_offset": 3598112,
+          "jp": "乗らない",
+          "raw_hex": "8fe682e782c882a2",
+          "mes_id": null,
+          "file": "SLPS_256.06",
+          "key": "SLPS_256.06:record@0x002DC100"
+        }
+      ],
+      "option_count": 2,
+      "stack_slots_including_terminator": 0,
+      "argument_values": [
+        4042848,
+        4042880,
+        0,
+        null,
+        null,
+        null
+      ],
+      "proof": "Original constant register slice and terminator; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "code_hex": "2d2000022d2840003e00063c60b0c6243e00073c80b0e7242d400000c04b070c00000000",
+      "runtime_verified": false
+    }
+  ],
+  "unresolved": [],
+  "runtime_verified": false,
+  "iso_written": false
+}

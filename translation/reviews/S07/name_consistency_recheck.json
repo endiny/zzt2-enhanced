@@ -1,0 +1,80 @@
+{
+  "segment": "S07",
+  "origin": "S23-R01",
+  "reviewer": "independent C",
+  "status": "single_field_verified",
+  "checked_change": {
+    "key": "ITEM_0145:description",
+    "jp": "[PIL,2]聡の残したデータが\n記録されているディスク",
+    "before": "A disc containing the data left behind by Satoshi [PIL,2].",
+    "after": "A disc containing the data left behind by [PIL,2] Satoshi.",
+    "reason_ru": "Согласовать смешанную динамическую фамилию/фиксированное имя с JP порядком и currentS20/S22 targets. Fixed full proposed Latin names retain usual English given-first convention; no blanket name replacement."
+  },
+  "comparison": [
+    {
+      "key": "M5_07_00.BIN:MES_05_07_00_104_EVE",
+      "jp": "お前は…　[PIL,2]聡！",
+      "target_en": "You're... [PIL,2] Satoshi!"
+    },
+    {
+      "key": "M5_07_00.BIN:MES_05_07_00_179_EVE",
+      "jp": "お前は…　[PIL,2]聡！",
+      "target_en": "You're... [PIL,2] Satoshi!"
+    },
+    {
+      "key": "MEMORIES.BIN:record@0x00003D40",
+      "jp": "[PIL,2]聡の同僚",
+      "target_en": "[PIL,2] Satoshi's colleague"
+    },
+    {
+      "key": "MEMORIES.BIN:record@0x000049C0",
+      "jp": "[PIL,2]聡と",
+      "target_en": "With [PIL,2] Satoshi"
+    },
+    {
+      "key": "MEMORIES.BIN:record@0x00004A60",
+      "jp": "僕はアポロンという人物の元で\n[PIL,2]聡と共に…\n　\n“エキドナ”という殺人\nウイルスを開発していた\nらしい…",
+      "target_en": "It seems that, under a man called Apollon,\nI was working with [PIL,2] Satoshi...\n\nto develop a killer virus\ncalled \"Echidna\"..."
+    },
+    {
+      "key": "MEMORIES.BIN:record@0x00004A80",
+      "jp": "＜自分とエキドナ＞\n僕はアポロンという人物の元で\n[PIL,2]聡と共に“エキドナ”\nという殺人ウイルスを開発して\nいたようだ",
+      "target_en": "<Echidna and Me>\nIt seems that, under a man called Apollon,\nI was working with [PIL,2] Satoshi\nto develop a killer virus called \"Echidna\"."
+    }
+  ],
+  "name_policy": "Mixed dynamic surname[PIL,2]+fixedSatoshi follows JP order, command unchanged; fixed proposed full Latin names remain given-first. No blanket dynamic/PIF/name substitution.",
+  "scope": "Only this changed item description independently rechecked with JP and current related targets. Not a new full S07 review.",
+  "source_check": {
+    "segment": "S07",
+    "mes": 60,
+    "unmarked": 20,
+    "resolved_choice_calls": 0,
+    "unresolved_choice_calls": [],
+    "items": 7,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 5,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "source_sha256": {
+    "translation/chapter1/resource_item_candidates.json": "7f2e0a2383cb6c0a3fe467a0417737b38db1f35bf50adc2bce1ee361e0a86569",
+    "translation/segments/S07/items.json": "a85e7d4d380c8d1c8798b66f0a707cfd208cce8e35f74fb94ef1db7f3e19c47e",
+    "translation/segments/S07/name_consistency_edits.json": "c3a9aca048f1682a735d509437e79799dadfdb14ebf883714008a53a96b1fecd",
+    "translation/segments/S22/scene.json": "f107fdd6f4aa839286ae652e0b4284b589160fb9c2520297a5d79e768874c0c8",
+    "translation/segments/S23/items.json": "9854fa95f8f969d7e734f9277c3bdafe6fc457811f931dacda039e7adf687110",
+    "translation/segments/S23/scene.json": "fe03b266996368763d7ef6199049a65708905d61dd531401effd71e07109466a",
+    "translation/segments/S23/unmarked.json": "2e5dab58bb03e94a4ab0345c64a7379a7d077298b7e4aa0c352953b78e7c448d",
+    "translation/segments/U04/unmarked.json": "82bfc97aff9366d98d7e435382b2eb8b8ab460d5bacb5a4f2ea29039a97e78c0"
+  },
+  "runtime_verified": false
+}

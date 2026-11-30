@@ -1,0 +1,43 @@
+{
+  "segment": "S06",
+  "scene_sources": [
+    "translation/segments/S06/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S06/unmarked.json"
+  ],
+  "item_source": "translation/segments/S06/items.json",
+  "status": "draft_author_complete_independent_review_pending",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "source_sha256": {
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_06_00.BIN": "0f44748a2c5e9fcbf1c51864e940ff54dcd27b49ef78911c6e1c9baa4987d527",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_06_00.BIN": "951fb4689247fe90ef517343cf8b6b2a9e5f411f9dab2aaead7e00365ffeeea3",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "required_item_keys": [
+    "ITEM_0559",
+    "ITEM_0554",
+    "ITEM_0413",
+    "ITEM_0414",
+    "ITEM_0538"
+  ],
+  "required_document_keys": [],
+  "external_item_dependencies": [],
+  "counts": {
+    "mes": 213,
+    "unmarked": 71,
+    "item_candidates": 5,
+    "item_fields": 10,
+    "documents": 0
+  },
+  "open_checks": [
+    "Independent complete JP review and English editorial pass.",
+    "Actual item grant/use IDs, circus reward hat, soup interaction and common inventory notifications.",
+    "Window profiles, dynamic PIL/PIF width and actual branches.",
+    "New proposed terms Mineoka Circus/Willie/Tomisaka Citizens Park/Okutomi Dam are not official verified readings.",
+    "External ISO2067 defaults_only_v1 is separate engine work; no S06 integration/runtime claim."
+  ]
+}

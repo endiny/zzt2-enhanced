@@ -1,0 +1,2220 @@
+{
+  "author": "/root/author_t01",
+  "scope_source": "translation/plan/G04_remaining_scope.json",
+  "stage": "author_complete_independent_review_pending",
+  "item_definitions": 152,
+  "fields": 304,
+  "field_coverage": [
+    {
+      "key": "ITEM_0002.name",
+      "jp": "バンソウコウ",
+      "source_en": "Adhesive Strip",
+      "target_en": "Adhesive Strip",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0002.description",
+      "jp": "かすり傷の手当てができる\n扱いやすいバンソウコウ",
+      "source_en": "A small, easy-to-use bandage strip.\nRestores minimal BT.",
+      "target_en": "An easy-to-use adhesive bandage for treating scrapes.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0003.name",
+      "jp": "包帯",
+      "source_en": "Bandage",
+      "target_en": "Bandage",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0003.description",
+      "jp": "ＴＰを半分回復させる\n清潔で伸縮自在な包帯",
+      "source_en": "A clean cloth wrap that fits anywhere.\nRestores BT by 50%.",
+      "target_en": "A clean, stretchy bandage that restores half your BT.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0177.name",
+      "jp": "ラーメン",
+      "source_en": "Noodle Soup",
+      "target_en": "Ramen",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0177.description",
+      "jp": "しばらくの間ＴＰの減少を防ぐ\n調理が必要な背油こってりラーメン",
+      "source_en": "A rather greasy noodle soup. \nStops BT from lowering. Requires cooking.",
+      "target_en": "Rich, greasy ramen made with back fat. Requires cooking and prevents BT from dropping for a while.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0191.name",
+      "jp": "カップ麺",
+      "source_en": "Instant Noodles",
+      "target_en": "Cup Noodles",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0191.description",
+      "jp": "しばらくの間ＴＰが回復し続ける\n調理が必要な味噌ラーメン",
+      "source_en": "A small cup of instant noodles.\nRecovers BT over time. Requires cooking.",
+      "target_en": "Miso ramen that requires cooking and continuously restores BT for a while.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0185.name",
+      "jp": "練りわさび",
+      "source_en": "Wasabi",
+      "target_en": "Wasabi Paste",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0185.description",
+      "jp": "調理した食べ物のトッピングとして使う\n突き刺す刺激が本格派なわさび",
+      "source_en": "Traditional Japanese condiment that can\nbe used as a topping for cooked food.",
+      "target_en": "Wasabi paste with a sharp, authentic kick, used as a topping for cooked food.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0251.name",
+      "jp": "保温ＢＯＸ（満）",
+      "source_en": "Thermal Box",
+      "target_en": "Thermal Box (Full)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0251.description",
+      "jp": "「[V0][V1]」が\n入った保温ＢＯＸ",
+      "source_en": "A thermal box that contains\n\"[V0] [V1].\"",
+      "target_en": "A thermal box containing \"[V0][V1]\".",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0020.name",
+      "jp": "ゴミ袋の足カバー（A）",
+      "source_en": "Foot Protectors",
+      "target_en": "Trash Bag Foot Covers (A)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0020.description",
+      "jp": "",
+      "source_en": "",
+      "target_en": "",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0500.name",
+      "jp": "タクシー運転手帽",
+      "source_en": "Taxi Driver Cap",
+      "target_en": "Taxi Driver Cap",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0500.description",
+      "jp": "タクシーの運転手が身につける\n清潔なイメージの帽子",
+      "source_en": "A taxi driver's hat.",
+      "target_en": "A hat worn by taxi drivers that gives a clean, neat impression.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0567.name",
+      "jp": "パーカー",
+      "source_en": "Parka",
+      "target_en": "Hooded Jacket",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0567.description",
+      "jp": "風通しを遮断する薄い生地の上着",
+      "source_en": "A fabric-lined jacket that provides\na decent barrier to the wind.",
+      "target_en": "A jacket made of thin fabric that blocks the wind.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0509.name",
+      "jp": "運転手ジャケット",
+      "source_en": "Taxi Driver Coat",
+      "target_en": "Taxi Driver Coat",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0509.description",
+      "jp": "タクシーの運転手が身につける\n清潔なイメージの上着",
+      "source_en": "A taxi driver's coat.",
+      "target_en": "A jacket worn by taxi drivers that gives a clean, neat impression.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0544.name",
+      "jp": "白衣",
+      "source_en": "White Gown ",
+      "target_en": "Lab Coat",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0544.description",
+      "jp": "医者が身につける\n清潔感あふれる薄い生地の上着",
+      "source_en": "A clean, white gown with thin fabric\nthat you would see a doctor wearing.",
+      "target_en": "A thin-fabric jacket worn by doctors that gives a very clean impression.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0548.name",
+      "jp": "皮製ジャンパー",
+      "source_en": "Leather Coat",
+      "target_en": "Leather Jacket",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0548.description",
+      "jp": "多少の雨なら染み込まない\n特殊コーティングされた皮製の上着",
+      "source_en": "A leather jacket with special\nwaterproof coating.",
+      "target_en": "A leather jacket with a special coating that keeps light rain from soaking in.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0562.name",
+      "jp": "ブランドスーツ",
+      "source_en": "Designer Jacket",
+      "target_en": "Designer Suit Jacket",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0562.description",
+      "jp": "職人のこだわりが存分に発揮された\nあたたかく動きやすい特注の上着",
+      "source_en": "A warm, custom-made jacket that \nshows excellent craftsmanship.",
+      "target_en": "A warm, custom-made jacket that is easy to move in and showcases meticulous craftsmanship.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0601.name",
+      "jp": "白いジャケット",
+      "source_en": "White Overcoat ",
+      "target_en": "White Jacket",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0601.description",
+      "jp": "清楚なイメージを演出する\n軽い着こなしの女性用の上着",
+      "source_en": "Casual women's jacket used for\nprojecting a nice, clean image. ",
+      "target_en": "A light, casually worn women's jacket that gives a neat, clean impression.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0602.name",
+      "jp": "ピーコート",
+      "source_en": "Dress Coat ",
+      "target_en": "Peacoat",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0602.description",
+      "jp": "厳選された薄く上品な素材で作られた\n気品を漂わせる女性用の上着",
+      "source_en": "A thin outer coat worn by women\nwanting to appear elegant.",
+      "target_en": "An elegant women's coat made from carefully selected thin, refined fabric.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0603.name",
+      "jp": "ロゴ入ジャンパー",
+      "source_en": "Windbreaker",
+      "target_en": "Logo Jacket",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0603.description",
+      "jp": "風を遮断し雨に強い\nナイロン製の女性スタッフ用の上着",
+      "source_en": "A windproof and waterproof jacket that\nis worn by female event staff. ",
+      "target_en": "A nylon jacket for female staff that blocks wind and resists rain.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0519.name",
+      "jp": "ニット",
+      "source_en": "Knit Sweater",
+      "target_en": "Knit Sweater",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0519.description",
+      "jp": "男性のボディラインにフィットする\n毛糸で編まれた暖かい服",
+      "source_en": "A warm, knitted shirt that hugs\nperfectly to the body.",
+      "target_en": "A warm, knitted sweater that fits the contours of a man's body.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0557.name",
+      "jp": "タンクトップ",
+      "source_en": "Tank Top",
+      "target_en": "Tank Top",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0557.description",
+      "jp": "肉体美を誇る男性が愛用する\n薄い生地で袖のないシャツ",
+      "source_en": "A sleeveless, thin shirt.",
+      "target_en": "A thin, sleeveless shirt favored by men who take pride in their physique.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0564.name",
+      "jp": "ドレスシャツ",
+      "source_en": "Dress Shirt",
+      "target_en": "Dress Shirt",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0564.description",
+      "jp": "ベーシックなデザインに\n柔らかな肌触りが特徴の男性用シャツ",
+      "source_en": "A formal, men's shirt with a simple\ndesign and soft fabric.",
+      "target_en": "A men's shirt with a basic design and a soft feel.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0610.name",
+      "jp": "Ｔシャツ",
+      "source_en": "Pink T-shirt",
+      "target_en": "Pink T-shirt",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0610.description",
+      "jp": "サイズが小さいピンク色の女性用シャツ",
+      "source_en": "A woman's small, pink T-shirt.",
+      "target_en": "A woman's small, pink T-shirt.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0611.name",
+      "jp": "タートルニット",
+      "source_en": "Knit Turtleneck",
+      "target_en": "Knit Turtleneck",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0611.description",
+      "jp": "首元まであたたかい\n毛糸で編まれた女性用の服",
+      "source_en": "A warm, knitted turtleneck for women.",
+      "target_en": "A knitted women's top that keeps you warm right up to the neck.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0612.name",
+      "jp": "学生ブレザー",
+      "source_en": "Blazer",
+      "target_en": "School Blazer",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0612.description",
+      "jp": "女子高校生が身につける制服",
+      "source_en": "Part of a female student's uniform.",
+      "target_en": "A uniform worn by female high school students.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0615.name",
+      "jp": "体操服",
+      "source_en": "School Shirt",
+      "target_en": "Gym Shirt",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0615.description",
+      "jp": "女子高校生が身につける\n動きやすさを重視した服",
+      "source_en": "A female high school student's jersey.",
+      "target_en": "Clothing worn by female high school students, designed for ease of movement.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0617.name",
+      "jp": "ワンピース",
+      "source_en": "One-piece Dress",
+      "target_en": "One-piece Dress",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0617.description",
+      "jp": "素材は薄く軽いがしっかりと暖かい\nオーダーメイドの女性用ワンピース",
+      "source_en": "A tight, formfitting dress consisting\nof thin, lightly-insulating fabric.",
+      "target_en": "A custom-made women's dress with thin, light fabric that still provides plenty of warmth.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0618.name",
+      "jp": "ベロアワンピース",
+      "source_en": "Velvet Dress",
+      "target_en": "Velour Dress",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0618.description",
+      "jp": "上品で高級感のあるベロア素材を使った\n女性用の襟付きワンピース",
+      "source_en": "A woman's elegant velvet dress.",
+      "target_en": "A collared women's dress made with elegant, luxurious-looking velour.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0523.name",
+      "jp": "運転手のズボン",
+      "source_en": "Driving Pants",
+      "target_en": "Driving Pants",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0523.description",
+      "jp": "タクシーの男性運転手が身につける\n清潔なイメージのスラックス",
+      "source_en": "A taxi driver's pants.",
+      "target_en": "Slacks worn by male taxi drivers that give a clean, neat impression.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0526.name",
+      "jp": "黒ズボン",
+      "source_en": "Black Pants ",
+      "target_en": "Black Pants",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0526.description",
+      "jp": "暖かく動きやすい\n男性用のフォーマルなズボン",
+      "source_en": "A black pair of warm, men's pants.",
+      "target_en": "Warm men's formal pants that are easy to move in.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0565.name",
+      "jp": "メンズスラックス",
+      "source_en": "Men's Slacks",
+      "target_en": "Men's Slacks",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0565.description",
+      "jp": "職人のこだわりが存分に発揮された\nシワがつきにくい男性用スラックス",
+      "source_en": "A pair of tailor-made, men's pants.",
+      "target_en": "Wrinkle-resistant men's slacks that showcase a craftsman's meticulous attention to detail.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0620.name",
+      "jp": "スエードスカート",
+      "source_en": "Suede Skirt ",
+      "target_en": "Suede Skirt",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0620.description",
+      "jp": "デザインがかわいい皮製のスカート",
+      "source_en": "A leather skirt with a cute design.",
+      "target_en": "A leather skirt with a cute design.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0621.name",
+      "jp": "黒パンツ",
+      "source_en": "Black Slacks ",
+      "target_en": "Black Slacks",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0621.description",
+      "jp": "暖かく動きやすい\n女性用のフォーマルなズボン",
+      "source_en": "A pair of women's formal pants,\nwhich happen to be very warm.",
+      "target_en": "Warm women's formal pants that are easy to move in.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0622.name",
+      "jp": "学生スカート",
+      "source_en": "School Skirt",
+      "target_en": "School Skirt",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0622.description",
+      "jp": "女子高校生が身につけるスカート",
+      "source_en": "A female high school student's skirt.",
+      "target_en": "A female high school student's skirt.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0624.name",
+      "jp": "体操パンツ",
+      "source_en": "Bloomers",
+      "target_en": "Gym Pants",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0624.description",
+      "jp": "女子高校生が身につける\n動きやすさを重視したパンツ",
+      "source_en": "A female high school student's pants.",
+      "target_en": "Pants worn by female high school students, designed for ease of movement.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0530.name",
+      "jp": "わらじ",
+      "source_en": "Woven Sandals",
+      "target_en": "Woven Sandals",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0530.description",
+      "jp": "ワラで編まれた\nいまどき珍しい男性用の草履",
+      "source_en": "A pair of men's straw sandals that\nare rarely seen these days. ",
+      "target_en": "A pair of men's straw sandals that\nare rarely seen these days.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0531.name",
+      "jp": "運転手のクツ",
+      "source_en": "Driving Shoes",
+      "target_en": "Driving Shoes",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0531.description",
+      "jp": "タクシーの男性運転手が身につける\n清潔なイメージの靴",
+      "source_en": "A taxi driver's shoes.",
+      "target_en": "Shoes worn by male taxi drivers that give a clean, neat impression.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0627.name",
+      "jp": "ウエイトレス靴",
+      "source_en": "Work Shoes",
+      "target_en": "Waitress Shoes",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0627.description",
+      "jp": "ウエイトレスが身につける\n質素なデザインの靴",
+      "source_en": "A comfortable pair of shoes that\na waitress might wear.",
+      "target_en": "Simply designed shoes worn by waitresses.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0628.name",
+      "jp": "黒ヒール",
+      "source_en": "Black High Heels",
+      "target_en": "Black High Heels",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0628.description",
+      "jp": "セレブを演出する\nカカトの高い女性用の靴",
+      "source_en": "A pair of women's shoes designed\nto make a women look sexy.",
+      "target_en": "High-heeled women's shoes that project a celebrity image.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0631.name",
+      "jp": "レザーブーツ",
+      "source_en": "Leather Boots",
+      "target_en": "Leather Boots",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0631.description",
+      "jp": "皮を丁寧に使いはっ水加工を施した\n女性用のブーツ",
+      "source_en": "A pair of women's boots made of\ntreated, water-repellent leather.",
+      "target_en": "Women's boots crafted with care from leather given a water-repellent finish.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0632.name",
+      "jp": "学生靴",
+      "source_en": "School Shoes",
+      "target_en": "School Shoes",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0632.description",
+      "jp": "学生が愛用する女子用の靴",
+      "source_en": "A pair of shoes worn by girl students.",
+      "target_en": "A pair of shoes worn by girl students.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0633.name",
+      "jp": "上履き",
+      "source_en": "Slippers",
+      "target_en": "Indoor Shoes",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0633.description",
+      "jp": "建物内で履く女子用の靴",
+      "source_en": "A girl's pair of indoor shoes.",
+      "target_en": "A girl's pair of shoes worn indoors.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0636.name",
+      "jp": "佐伯のはだし",
+      "source_en": "Amber's Bare Foot",
+      "target_en": "Saeki's Bare Feet",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0636.description",
+      "jp": "靴をはかないと足元から冷える",
+      "source_en": "Feet get cold if shoes are not worn.",
+      "target_en": "You get cold from the feet up without shoes.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0550.name",
+      "jp": "めがね",
+      "source_en": "Glasses ",
+      "target_en": "Glasses",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0550.description",
+      "jp": "レンズの度が強い近視用めがね",
+      "source_en": "A pair of glasses for people with \nstrong myopia.",
+      "target_en": "A pair of glasses for people with\nstrong myopia.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0553.name",
+      "jp": "運転手の手袋",
+      "source_en": "Driving Gloves",
+      "target_en": "Driving Gloves",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0553.description",
+      "jp": "タクシーの運転手が身につける\n清潔なイメージの手袋",
+      "source_en": "A taxi driver's gloves.",
+      "target_en": "Gloves worn by taxi drivers that give a clean, neat impression.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0563.name",
+      "jp": "インテリめがね",
+      "source_en": "Reading Glasses ",
+      "target_en": "Intellectual Glasses",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0563.description",
+      "jp": "銀のフレームが知性を強調するめがね\n",
+      "source_en": "A pair of silver framed glasses that\ntend to emphasize one's intelligence.",
+      "target_en": "A pair of silver-framed glasses that\ntend to emphasize one's intelligence.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0532.name",
+      "jp": "簡易雨ガッパ",
+      "source_en": "Makeshift Coat ",
+      "target_en": "Makeshift Raincoat",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0532.description",
+      "jp": "ゴミ袋とガムテープで組み立てた\n簡易的に雨風をしのぐカッパ",
+      "source_en": "A simple raincoat put together with a\ngarbage bag and adhesive tape.",
+      "target_en": "A simple raincoat assembled from a garbage bag and adhesive tape to provide makeshift shelter from rain and wind.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0561.name",
+      "jp": "宝石スーツ",
+      "source_en": "Jeweled Suit ",
+      "target_en": "Jeweled Suit",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0561.description",
+      "jp": "機能性にとんだ特殊なスーツ\n",
+      "source_en": "A jewel-covered suit.",
+      "target_en": "A special suit packed with useful features.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0637.name",
+      "jp": "皮ジャン",
+      "source_en": "Leather Jacket",
+      "target_en": "Leather Jacket",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0637.description",
+      "jp": "皮ジャン",
+      "source_en": "A leather jacket. ",
+      "target_en": "A leather jacket.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0638.name",
+      "jp": "ジーンズ",
+      "source_en": "Blue Jeans ",
+      "target_en": "Jeans",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0638.description",
+      "jp": "ジーンズ",
+      "source_en": "A pair of jeans.",
+      "target_en": "A pair of jeans.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0210.name",
+      "jp": "ランドセルと縦笛",
+      "source_en": "School children's bag and recorder",
+      "target_en": "School Backpack and Recorder",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0210.description",
+      "jp": "丈夫で長持ちが売り文句の\n皮製のランドセルと縦笛",
+      "source_en": "A leather bag that is strong \nand will last long according to \nthe manufacturer, paired with \na recorder. ",
+      "target_en": "A leather school backpack advertised as sturdy and long-lasting, paired with a recorder.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0166.name",
+      "jp": "医務室のカギ",
+      "source_en": "Infirmary key",
+      "target_en": "Infirmary Key",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0166.description",
+      "jp": "仮：医務室のカギ",
+      "source_en": "Tentative: A key to the infirmary.",
+      "target_en": "Tentative: A key to the infirmary.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0038.name",
+      "jp": "昇降機のカギ",
+      "source_en": "Elevator Key ",
+      "target_en": "Elevator Key",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0038.description",
+      "jp": "昇降機のカギ",
+      "source_en": "A key to the elevator.",
+      "target_en": "A key to the elevator.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0073.name",
+      "jp": "浴室のカギ",
+      "source_en": "Shower Room Key ",
+      "target_en": "Bathing Room Key",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0073.description",
+      "jp": "留置所の浴場のカギ",
+      "source_en": "A key to the jail's shower room.",
+      "target_en": "A key to the detention center's bathing room.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0207.name",
+      "jp": "車のカギ",
+      "source_en": "Car Key ",
+      "target_en": "Car Key",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0207.description",
+      "jp": "[PIL,2]聡の愛用した車のカギ\n車はマンション地下に駐車してある",
+      "source_en": "A key to David [PIL,2]'s car.\nThe car is in his condo basement.",
+      "target_en": "The key to the car [PIL,2] Satoshi used regularly.\nThe car is parked in the apartment building's basement.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0046.name",
+      "jp": "記念５００円硬貨",
+      "source_en": "Commemorative 500 yen coin ",
+      "target_en": "Commemorative 500-Yen Coin",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0046.description",
+      "jp": "５００円の価値がある硬貨だが\n記念の物なので自販機などでは使えない",
+      "source_en": "A coin worth 500 yen. It cannot be used in vending machines, etc., though, because it is of a special commemorative edition. ",
+      "target_en": "A coin worth 500 yen. It cannot be used in vending machines, etc., though, because it is of a special commemorative edition.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0021.name",
+      "jp": "輪ゴム",
+      "source_en": "Rubber Band ",
+      "target_en": "Rubber Band",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0021.description",
+      "jp": "物を押さえつけ留めることができる\n扱いに便利な輪ゴム",
+      "source_en": "A rubber band that is handy for\naffixing objects in place. ",
+      "target_en": "A rubber band that is handy for\naffixing objects in place.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0070.name",
+      "jp": "デッキブラシ",
+      "source_en": "Brush ",
+      "target_en": "Deck Brush",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0070.description",
+      "jp": "トイレの床をキレイにみがく\n清掃用のブラシ",
+      "source_en": "A brush for cleaning floors.",
+      "target_en": "A cleaning brush for scrubbing toilet floors clean.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0080.name",
+      "jp": "空き缶",
+      "source_en": "Empty Can ",
+      "target_en": "Empty Can",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0080.description",
+      "jp": "中身の入っていない缶",
+      "source_en": "An empty aluminum can.",
+      "target_en": "A can with nothing inside.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0081.name",
+      "jp": "スコップ",
+      "source_en": "Shovel ",
+      "target_en": "Shovel",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0081.description",
+      "jp": "地面を掘ったり土砂をよけたりする\n業務用の扱いやすいスコップ",
+      "source_en": "A lightweight, easy-to-use shovel.",
+      "target_en": "An easy-to-use professional shovel for digging the ground and clearing away soil and sand.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0097.name",
+      "jp": "コードリール",
+      "source_en": "Cord Stand",
+      "target_en": "Cable Reel",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0097.description",
+      "jp": "遠い場所まで電気を引き込むことのできる\nドラムにまとめられたの長いコード",
+      "source_en": "A stand with reel that works great\nfor storing extension cords.",
+      "target_en": "A long cable wound on a drum that can supply electricity to distant locations.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0098.name",
+      "jp": "長いロープ",
+      "source_en": "Long Rope ",
+      "target_en": "Long Rope",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0098.description",
+      "jp": "物を繋いだり縛ったりできる長いロープ\n",
+      "source_en": "A long rope that can be used for\nconnecting and tying things together. ",
+      "target_en": "A long rope that can be used for\nconnecting and tying things together.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0099.name",
+      "jp": "拡声器（電）",
+      "source_en": "Bullhorn",
+      "target_en": "Electric Megaphone",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0099.description",
+      "jp": "声を遠くまで伝えることができる器械",
+      "source_en": "A handheld device that contains a\nmicrophone and loudspeaker.",
+      "target_en": "A device that lets your voice carry over long distances.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0101.name",
+      "jp": "ノコギリ",
+      "source_en": "Hand Saw ",
+      "target_en": "Hand Saw",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0101.description",
+      "jp": "木材を切るために使えるノコギリ",
+      "source_en": "A saw for cutting wood. ",
+      "target_en": "A saw for cutting wood.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0102.name",
+      "jp": "ティーカップ",
+      "source_en": "Teacup ",
+      "target_en": "Teacup",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0102.description",
+      "jp": "ファミリーレストランに置いてあった\nおしゃれなティーカップ",
+      "source_en": "A classy teacup that was used in\na family owned restaurant. ",
+      "target_en": "A stylish teacup that was at a casual family restaurant.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0103.name",
+      "jp": "ゴムホース",
+      "source_en": "Rubber Hose ",
+      "target_en": "Rubber Hose",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0103.description",
+      "jp": "ゴムでできた長いホース",
+      "source_en": "A long, rubber hose. ",
+      "target_en": "A long, rubber hose.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0104.name",
+      "jp": "ポリバケツ",
+      "source_en": "Plastic Bucket ",
+      "target_en": "Plastic Bucket",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0104.description",
+      "jp": "ポリエチレン樹脂でできたバケツ",
+      "source_en": "A bucket made of polyethylene resin.",
+      "target_en": "A bucket made of polyethylene resin.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0105.name",
+      "jp": "縦笛",
+      "source_en": "Horn",
+      "target_en": "Recorder",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0105.description",
+      "jp": "懐かしい音色を奏でる\nソプラノリコーダー",
+      "source_en": "A tubular wind instrument.",
+      "target_en": "A soprano recorder that plays nostalgic tones.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0140.name",
+      "jp": "藤宮からの手紙",
+      "source_en": "McMurrough Note",
+      "target_en": "Letter from Fujimiya",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0140.description",
+      "jp": "藤宮からの手紙",
+      "source_en": "A letter from McMurrough. ",
+      "target_en": "A letter from Fujimiya.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0142.name",
+      "jp": "ペンチ",
+      "source_en": "Pliers",
+      "target_en": "Pliers",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0142.description",
+      "jp": "細い針金なら難なく切れるペンチ",
+      "source_en": "A device that can easily cut thin wires. ",
+      "target_en": "A pair of pliers that can easily cut thin wire.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0143.name",
+      "jp": "車のカギ",
+      "source_en": "Car Key ",
+      "target_en": "Car Key",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0143.description",
+      "jp": "[PIL,2]聡の愛用した車のカギ",
+      "source_en": "David [PIL, 2]'s car key.",
+      "target_en": "The key to the car [PIL,2] Satoshi used regularly.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0144.name",
+      "jp": "六角レンチ",
+      "source_en": "Hex Key Wrench ",
+      "target_en": "Hex Key Wrench",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0144.description",
+      "jp": "車など大型機械に付いた\nボルトの取り外しに使う道具",
+      "source_en": "A tool for removing bolts from\ncars and large machinery. ",
+      "target_en": "A tool for removing bolts from\ncars and large machinery.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0146.name",
+      "jp": "タバコ",
+      "source_en": "Cigarette ",
+      "target_en": "Cigarette",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0146.description",
+      "jp": "タバコの喫煙は\nあなたにとって肺癌の原因の１つとなります",
+      "source_en": "Smoking cigarettes is the leading\ncause of lung cancer.",
+      "target_en": "Smoking cigarettes is one of the causes of lung cancer.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0147.name",
+      "jp": "壊れた携帯電話",
+      "source_en": "Broken Phone",
+      "target_en": "Broken Phone",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0147.description",
+      "jp": "特に使い道が無くなった携帯電話",
+      "source_en": "A cell phone that can no longer be used.",
+      "target_en": "A cell phone with no particular use left.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0148.name",
+      "jp": "携帯電話",
+      "source_en": "Cell Phone ",
+      "target_en": "Cell Phone",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0148.description",
+      "jp": "多機能を備えた最新式の携帯電話",
+      "source_en": "The latest model mobile phone that\noffers numerous functions. ",
+      "target_en": "The latest model mobile phone that\noffers numerous functions.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0149.name",
+      "jp": "チョコチョコスティック",
+      "source_en": "Pocky",
+      "target_en": "Choco-Choco Stick",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0149.description",
+      "jp": "細長いクラッカーを\nチョコレートでコーティングしたお菓子",
+      "source_en": "A snack made of a thin strip of cracker coated with chocolate. ",
+      "target_en": "A snack made of long, thin crackers coated with chocolate.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0150.name",
+      "jp": "アヒルの折畳み傘",
+      "source_en": "Duck-type foldable umbrella ",
+      "target_en": "Duck Folding Umbrella",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0150.description",
+      "jp": "取っ手のフックのデザインがかわいい\n携帯に便利な傘",
+      "source_en": "A convenient umbrella to carry. The handle has a pretty hook. ",
+      "target_en": "An easy-to-carry umbrella with a cute hook-shaped handle.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0163.name",
+      "jp": "校旗",
+      "source_en": "School Flag ",
+      "target_en": "School Flag",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0163.description",
+      "jp": "富坂商業高校の学章が\n大きくプリントされた旗",
+      "source_en": "A flag with the school emblem of\nDel Ray High School. ",
+      "target_en": "A flag with the emblem of Tomisaka Commercial High School printed large on it.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0190.name",
+      "jp": "寄集めのオール",
+      "source_en": "Assembled Oar",
+      "target_en": "Assembled Oar",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0190.description",
+      "jp": "いくつかの道具を組み立てて作り上げた\nボートの推進力を生み出すオール",
+      "source_en": "An oar made by assembling several items.",
+      "target_en": "An oar assembled from several tools to propel a boat.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0193.name",
+      "jp": "ダンボールの壁",
+      "source_en": "Cardboard Wall",
+      "target_en": "Cardboard Wall",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0193.description",
+      "jp": "ダンボールを再利用して組み立てた\n風除けに使える大きな壁",
+      "source_en": "A large wall designed to block wind. \nIt was assembled from used cardboard.",
+      "target_en": "A large wall designed to block wind.\nIt was assembled from used cardboard.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0194.name",
+      "jp": "欠けたサファイア",
+      "source_en": "Flawed Sapphire",
+      "target_en": "Chipped Sapphire",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0194.description",
+      "jp": "欠けてさえいなければそれなりに…",
+      "source_en": "A pretty gem that would be very\nvaluable if not chipped...",
+      "target_en": "If only it weren't chipped, it would be worth something...",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0197.name",
+      "jp": "真紅のルビー",
+      "source_en": "Crimson Ruby",
+      "target_en": "Crimson Ruby",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0197.description",
+      "jp": "別名　辛苦のルビー\nどす黒い赤色",
+      "source_en": "A gem known as the \"Ruby of Pain\"\nbecause of its dark red coloring. ",
+      "target_en": "Also known as the \"Ruby of Pain.\"\nIts color is a dark, blackish red.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0198.name",
+      "jp": "大きなダイヤ",
+      "source_en": "Large Diamond",
+      "target_en": "Large Diamond",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0198.description",
+      "jp": "永遠に結ばれんとする強い意志が宿る",
+      "source_en": "A large diamond that customarily\nrepresents a couple's everlasting love.",
+      "target_en": "It is imbued with a strong will to be joined together forever.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0211.name",
+      "jp": "柘植の携帯",
+      "source_en": "Schiller's Phone",
+      "target_en": "Tsuge's Phone",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0211.description",
+      "jp": "柘植の携帯",
+      "source_en": "Schiller's cell phone. ",
+      "target_en": "Tsuge's cell phone.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0212.name",
+      "jp": "壊れたオルゴール",
+      "source_en": "Broken Music Box",
+      "target_en": "Broken Music Box",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0212.description",
+      "jp": "壊れたオルゴール",
+      "source_en": "A broken music box.",
+      "target_en": "A broken music box.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0125.name",
+      "jp": "本多のIDカード",
+      "source_en": "Briggs' ID Card",
+      "target_en": "Honda's ID Card",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0125.description",
+      "jp": "本多のIDカード",
+      "source_en": "An ID card belonging to Briggs.",
+      "target_en": "An ID card belonging to Honda.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0230.name",
+      "jp": "D V D",
+      "source_en": "DVD",
+      "target_en": "DVD",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0230.description",
+      "jp": "D V D",
+      "source_en": "A DVD.",
+      "target_en": "A DVD.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0234.name",
+      "jp": "[PIL,2]の社員証",
+      "source_en": "[PIL,2]'s Card",
+      "target_en": "[PIL,2]'s Employee ID",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0234.description",
+      "jp": "[PIL,2]聡の社員証",
+      "source_en": "David [PIL,2]'s ID card.",
+      "target_en": "[PIL,2] Satoshi's employee ID.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0016.name",
+      "jp": "置かれたゴミ袋（白）HALF",
+      "source_en": "Half Full Bag",
+      "target_en": "Placed White Trash Bag (Half Full)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0016.description",
+      "jp": "",
+      "source_en": "",
+      "target_en": "",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0017.name",
+      "jp": "置かれたゴミ袋（白）FULL",
+      "source_en": "Full Garbage Bag",
+      "target_en": "Placed White Trash Bag (Full)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0017.description",
+      "jp": "",
+      "source_en": "",
+      "target_en": "",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0045.name",
+      "jp": "ミネラルウォーター",
+      "source_en": "Mineral water ",
+      "target_en": "Mineral Water",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0045.description",
+      "jp": "ミネラルウォーター",
+      "source_en": "Water that contains minerals.",
+      "target_en": "Mineral water.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0135.name",
+      "jp": "黒い傘",
+      "source_en": "Black Umbrella ",
+      "target_en": "Black Umbrella",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0135.description",
+      "jp": "一般によく使われる雨を防ぐ道具",
+      "source_en": "A standard black umbrella.",
+      "target_en": "A commonly used tool for keeping the rain off.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0246.name",
+      "jp": "宝石女の雨傘",
+      "source_en": "Phillis' Umbrella",
+      "target_en": "Bejeweled Woman's Umbrella",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0246.description",
+      "jp": "宝石女専用",
+      "source_en": "An umbrella belonging to Phllis.",
+      "target_en": "For the bejeweled woman's exclusive use.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0800.name",
+      "jp": "ライターオイルＡ",
+      "source_en": "Lighter Fluid A",
+      "target_en": "Lighter Fluid A",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0800.description",
+      "jp": "ライター用の補充オイルＡ",
+      "source_en": "Type A lighter fluid.",
+      "target_en": "Type A refill fluid for a lighter.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0801.name",
+      "jp": "ライターオイルＢ",
+      "source_en": "Lighter Fluid B",
+      "target_en": "Lighter Fluid B",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0801.description",
+      "jp": "ライター用の補充オイルＢ",
+      "source_en": "Type B lighter fluid.",
+      "target_en": "Type B refill fluid for a lighter.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0019.name",
+      "jp": "燃料",
+      "source_en": "Fuel ",
+      "target_en": "Fuel",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0019.description",
+      "jp": "燃料",
+      "source_en": "A source of fuel. ",
+      "target_en": "A source of fuel.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0113.name",
+      "jp": "不燃物",
+      "source_en": "Nonflammables",
+      "target_en": "Nonflammables",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0113.description",
+      "jp": "不燃物",
+      "source_en": "Nonflammable material.",
+      "target_en": "Nonflammable material.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0114.name",
+      "jp": "可燃ゴミ",
+      "source_en": "Flammables",
+      "target_en": "Flammable Garbage",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0114.description",
+      "jp": "ライターを所持していれば着火して\n服を乾かしＴＰを半分回復させるゴミ",
+      "source_en": "Burnable garbage for warming body and\ndrying clothes. Restores BT by 50%.",
+      "target_en": "Garbage that you can light if you have a lighter, drying your clothes and restoring half your BT.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0115.name",
+      "jp": "可燃ゴミ（大）",
+      "source_en": "Large Flammables",
+      "target_en": "Large Flammable Garbage",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0115.description",
+      "jp": "ライターを所持していれば着火して\nあたたまることができる大型ゴミ",
+      "source_en": "Large waste that can be burned with\na lighter to keep yourself warm.",
+      "target_en": "Large garbage that you can light if you have a lighter, allowing you to warm up.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0079.name",
+      "jp": "チラシ",
+      "source_en": "Brochure ",
+      "target_en": "Flyer",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0079.description",
+      "jp": "ＰＡＰＣＯのチラシ",
+      "source_en": "A brochure for ICON Shopping Mall.",
+      "target_en": "A PAPCO flyer.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0093.name",
+      "jp": "ジオくんの心得２",
+      "source_en": "Geo Policy 2",
+      "target_en": "Geo's Guidelines 2",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0093.description",
+      "jp": "ジオくんの心得２",
+      "source_en": "Second Geo guidelines. ",
+      "target_en": "Geo's guidelines 2.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0094.name",
+      "jp": "ジオくんの心得３",
+      "source_en": "Geo Policy 3",
+      "target_en": "Geo's Guidelines 3",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0094.description",
+      "jp": "ジオくんの心得３",
+      "source_en": "Third Geo guidelines.",
+      "target_en": "Geo's guidelines 3.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0096.name",
+      "jp": "災害の達人認定書",
+      "source_en": "Diploma",
+      "target_en": "Disaster Master Certificate",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0096.description",
+      "jp": "災害の達人の称号獲得の認定書",
+      "source_en": "Certificate for completing all training\ncourses at the Del Ray Relief Center.",
+      "target_en": "A certificate recognizing the title of \"Disaster Master.\"",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0110.name",
+      "jp": "週刊マガジーン",
+      "source_en": "Grove Magazine ",
+      "target_en": "Weekly Magazeen",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0110.description",
+      "jp": "週刊誌です",
+      "source_en": "A weekly magazine. ",
+      "target_en": "A weekly magazine.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0116.name",
+      "jp": "藤宮のスナップ",
+      "source_en": "Stephanie Photo",
+      "target_en": "Fujimiya's Snapshot",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0116.description",
+      "jp": "藤宮春香のスナップ写真",
+      "source_en": "A photograph of Stephanie McMurrough.",
+      "target_en": "A snapshot of Haruka Fujimiya.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0129.name",
+      "jp": "２１ドラッグ広告",
+      "source_en": "Drug Store Ad",
+      "target_en": "21 Drug Advertisement",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0129.description",
+      "jp": "目指せ業界１位！\nあなたの薬箱　２１ドラッグ！",
+      "source_en": "“The best service in town!\nYour neighborhood drug store.\"",
+      "target_en": "Aiming for number one in the industry!\nYour medicine cabinet: 21 Drug!",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0133.name",
+      "jp": "根岸の書類",
+      "source_en": "Jaden's File",
+      "target_en": "Negishi's Documents",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0133.description",
+      "jp": "根岸の書類",
+      "source_en": "A document by Jaden Bradford. ",
+      "target_en": "Documents belonging to Negishi.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0169.name",
+      "jp": "紙メモ",
+      "source_en": "Note",
+      "target_en": "Note",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0169.description",
+      "jp": "紙メモ",
+      "source_en": "A note. ",
+      "target_en": "A note.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0170.name",
+      "jp": "資料",
+      "source_en": "Document",
+      "target_en": "Document",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0170.description",
+      "jp": "資料",
+      "source_en": "A reference document.",
+      "target_en": "A reference document.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0171.name",
+      "jp": "コードチャート",
+      "source_en": "Code Chart ",
+      "target_en": "Code Chart",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0171.description",
+      "jp": "コードチャート",
+      "source_en": "A code chart.",
+      "target_en": "A code chart.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0172.name",
+      "jp": "機密資料",
+      "source_en": "Secret Document",
+      "target_en": "Confidential Documents",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0172.description",
+      "jp": "機密資料",
+      "source_en": "A very confidential document. ",
+      "target_en": "Confidential documents.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0173.name",
+      "jp": "藤宮からの手紙",
+      "source_en": "Stephanie Letter",
+      "target_en": "Letter from Fujimiya",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0173.description",
+      "jp": "藤宮からの手紙",
+      "source_en": "A letter from Stephanie McMurrough.",
+      "target_en": "A letter from Fujimiya.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0204.name",
+      "jp": "GEO-ガイド",
+      "source_en": "Geo Guide",
+      "target_en": "GEO Guide",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0204.description",
+      "jp": "ジオセクションガイド",
+      "source_en": "A guide for Downtown Geo.",
+      "target_en": "A guide to the Geo Section.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0233.name",
+      "jp": "新富製薬の施設図",
+      "source_en": "NorCal Map",
+      "target_en": "Shintomi Pharmaceuticals Facility Plan",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0233.description",
+      "jp": "施設の構造について案内が記されている",
+      "source_en": "A map of NorCal Pharmaceutical.",
+      "target_en": "A guide showing the layout of the facility.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0238.name",
+      "jp": "聡のメール控え",
+      "source_en": "David's E-mail",
+      "target_en": "Satoshi's Email Copy",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0238.description",
+      "jp": "[PIL,2]聡のパソコンに残っていた\nメール文章の控え",
+      "source_en": "A copy of an e-mail left on\nDavid [PIL,2]'s PC.",
+      "target_en": "A copy of the email text left on\n[PIL,2] Satoshi's computer.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0239.name",
+      "jp": "[PIL,5]のメール控え",
+      "source_en": "[PIL,5]'s E-mail",
+      "target_en": "[PIL,5]'s Email Copy",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0239.description",
+      "jp": "[PIL,5][PIF,5]のパソコンに残っていた\nメール文章の控え",
+      "source_en": "A copy of an e-mail left on\n[PIF,5] [PIL,5]'s PC.",
+      "target_en": "A copy of the email text left on\n[PIL,5] [PIF,5]'s computer.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0153.name",
+      "jp": "ドラム缶の焚き火",
+      "source_en": "Bonfire ",
+      "target_en": "Drum Bonfire",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0153.description",
+      "jp": "ドラム缶の焚き火",
+      "source_en": "A bonfire in an empty oil drum.",
+      "target_en": "A bonfire in a drum.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0998.name",
+      "jp": "あたたまりポイント",
+      "source_en": "Survival Point",
+      "target_en": "Warming Point",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0998.description",
+      "jp": "あたたまりポイントのNULL版",
+      "source_en": "A non-useable survival point.",
+      "target_en": "The NULL version of a Warming Point.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0120.name",
+      "jp": "ソフトトップ",
+      "source_en": "Soft-top",
+      "target_en": "Soft-top",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0120.description",
+      "jp": "窓の代わりに装着し\n車内を雨から守るパーツ",
+      "source_en": "A part used on top of the\nvehicle's window section.",
+      "target_en": "A part fitted in place of a window\nto protect the vehicle's interior from rain.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0400.name",
+      "jp": "最初のコンパス",
+      "source_en": "Standard Compass",
+      "target_en": "Starting Compass",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0400.description",
+      "jp": "最初から持っているコンパス",
+      "source_en": "An ordinary compass already owned by \nthe character.",
+      "target_en": "A compass you have from the start.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0401.name",
+      "jp": "市民災害センターコンパス",
+      "source_en": "Relief Center Compass",
+      "target_en": "Civic Disaster Center Compass",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0401.description",
+      "jp": "富坂市民災害センターの\n訓練を修了するともらえるコンパス",
+      "source_en": "A compass rewarded from completing the\ntraining at the Del Ray Relief Center.",
+      "target_en": "A compass received for completing training at the Tomisaka Civic Disaster Center.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0437.name",
+      "jp": "およよコンパス",
+      "source_en": "Kiddo Compass",
+      "target_en": "Oyoyo Compass",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0437.description",
+      "jp": "「ぐっすん」の相棒「およよ」のコンパス\nまれに「ぐっすん」と間違えられるらしい",
+      "source_en": "A compass designed to resemble the\nfamous cartoon character, Kiddo.",
+      "target_en": "A compass of \"Oyoyo,\" the partner of \"Gussun.\" On rare occasions, Oyoyo is apparently mistaken for Gussun.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0999.name",
+      "jp": "？？？",
+      "source_en": "???",
+      "target_en": "???",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0999.description",
+      "jp": "",
+      "source_en": "",
+      "target_en": "",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0167.name",
+      "jp": "バール",
+      "source_en": "Crowbar",
+      "target_en": "Crowbar",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0167.description",
+      "jp": "テコの原理を利用して\n物を押し上げたりこじ開けたりする道具",
+      "source_en": "A tool used for pulling nails, but can\nalso be used to open broken doors, etc.",
+      "target_en": "A tool that uses leverage to lift objects or pry them open.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0065.name",
+      "jp": "厨房の電話機",
+      "source_en": "Kitchen Phone",
+      "target_en": "Kitchen Phone",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0065.description",
+      "jp": "なし",
+      "source_en": "A phone. ",
+      "target_en": "None",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0997.name",
+      "jp": "点火アイテム",
+      "source_en": "Igniter",
+      "target_en": "Ignition Item",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0997.description",
+      "jp": "点火アイテム",
+      "source_en": "An ignition item. ",
+      "target_en": "An ignition item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0112.name",
+      "jp": "炊き出しの食事",
+      "source_en": "Food",
+      "target_en": "Relief Kitchen Meal",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0112.description",
+      "jp": "炊き出しの食事",
+      "source_en": "A plate of food.",
+      "target_en": "A meal from a relief kitchen.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0136.name",
+      "jp": "コスメセット",
+      "source_en": "Cosmetics",
+      "target_en": "Cosmetics Set",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0136.description",
+      "jp": "身だしなみを整える化粧道具",
+      "source_en": "A cosmetics set. ",
+      "target_en": "Makeup tools for keeping your appearance neat.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0215.name",
+      "jp": "オヤジのグラス",
+      "source_en": "Glass",
+      "target_en": "Old Guy's Glass",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0215.description",
+      "jp": "酔っぱらいが持っているグラス",
+      "source_en": "A drinking glass.",
+      "target_en": "A glass held by a drunk man.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0216.name",
+      "jp": "マグカップ　アタッチ用",
+      "source_en": "Mug cap (attachment)",
+      "target_en": "Mug (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0216.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0217.name",
+      "jp": "毛布　アタッチ用",
+      "source_en": "Blanket (attachment)",
+      "target_en": "Blanket (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0217.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0218.name",
+      "jp": "オール",
+      "source_en": "Oar",
+      "target_en": "Oar",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0218.description",
+      "jp": "手漕ぎボートに使うオール",
+      "source_en": "A long pole with a broad blade at one\nend used for rowing or steering a boat.",
+      "target_en": "An oar used for a rowboat.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0219.name",
+      "jp": "青山のナイフ　アタッチ用",
+      "source_en": "Aidan's Knife",
+      "target_en": "Aoyama's Knife (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0219.description",
+      "jp": "キャラタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0220.name",
+      "jp": "ハツカ　アタッチ用",
+      "source_en": "HikaChu (attachment)",
+      "target_en": "Hatsuka (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0220.description",
+      "jp": "NPC198アタッチ用",
+      "source_en": "For NPC198 attachment. ",
+      "target_en": "For attachment to NPC198.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0124.name",
+      "jp": "秋元の無線機",
+      "source_en": "Trapp's radio",
+      "target_en": "Akimoto's Radio",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0124.description",
+      "jp": "仮　秋元の無線機",
+      "source_en": "Tentative. A radio of Trapp.",
+      "target_en": "Tentative: Akimoto's radio.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0227.name",
+      "jp": "仮　藤宮の母の写真",
+      "source_en": "Tentative: Photo of McMurrough's mother ",
+      "target_en": "Tentative: Photo of Fujimiya's Mother",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0227.description",
+      "jp": "仮　藤宮の母の写真",
+      "source_en": "Tentative. A photograph of McMurrough's \nmother. ",
+      "target_en": "Tentative: A photo of Fujimiya's mother.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0231.name",
+      "jp": "田辺の拳銃",
+      "source_en": "Goldstein's Gun",
+      "target_en": "Tanabe's Handgun",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0231.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0248.name",
+      "jp": "オール",
+      "source_en": "Oar",
+      "target_en": "Oar",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0248.description",
+      "jp": "手漕ぎボートに使うオール",
+      "source_en": "A long pole with a broad blade at one\nend used for rowing or steering a boat.",
+      "target_en": "An oar used for a rowboat.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0213.name",
+      "jp": "銃",
+      "source_en": "Gun ",
+      "target_en": "Gun",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0213.description",
+      "jp": "仮　銃",
+      "source_en": "A gun.",
+      "target_en": "Tentative: Gun.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0252.name",
+      "jp": "グラビア雑誌　アタッチ用",
+      "source_en": "Gossip Magazine (attachment) ",
+      "target_en": "Pinup Magazine (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0252.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0261.name",
+      "jp": "紙メモ　アタッチ用",
+      "source_en": "Note (attachment)",
+      "target_en": "Note (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0261.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0260.name",
+      "jp": "青山のメガネ　アタッチ用",
+      "source_en": "Aidan's Glasses",
+      "target_en": "Aoyama's Glasses (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0260.description",
+      "jp": "キャラアタッチ用　ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0263.name",
+      "jp": "佐伯兄の手紙　アタッチ用",
+      "source_en": "Letter of Brazil's brother (attachment)",
+      "target_en": "Saeki's Older Brother's Letter (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0263.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0265.name",
+      "jp": "息子の写真　アタッチ用",
+      "source_en": "Son's photo (attachment) ",
+      "target_en": "Son's Photo (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0265.description",
+      "jp": "キャラアタッチ用",
+      "source_en": "For character attachment. ",
+      "target_en": "For character attachment.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0235.name",
+      "jp": "タバコ　アタッチ用",
+      "source_en": "Cigarette (attachment)",
+      "target_en": "Cigarette (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0235.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0266.name",
+      "jp": "機密書類　アタッチ用",
+      "source_en": "Confidential document (attachment) ",
+      "target_en": "Confidential Document (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0266.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0236.name",
+      "jp": "コーヒー牛乳 アタッチ用",
+      "source_en": "Coffee milk (attachment) ",
+      "target_en": "Coffee Milk (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0236.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0268.name",
+      "jp": "佐伯兄の手紙　速水アタッチ用",
+      "source_en": "Letter of Brazil's brother (Ivan's attachment)",
+      "target_en": "Saeki's Older Brother's Letter (Hayami Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0268.description",
+      "jp": "PL05用キャラアタッチ用ITEM",
+      "source_en": "A character attachment item for PL05.",
+      "target_en": "A character attachment item for PL05.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0269.name",
+      "jp": "佐伯兄の手紙　成瀬アタッチ用",
+      "source_en": "Letter of Brazil's brother (Young's attachment)",
+      "target_en": "Saeki's Older Brother's Letter (Naruse Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0269.description",
+      "jp": "NPC06用キャラアタッチ用ITEM",
+      "source_en": "A character attachment item for NPC06.",
+      "target_en": "A character attachment item for NPC06.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0237.name",
+      "jp": "速水の社員証",
+      "source_en": "Ivan Employee ID ",
+      "target_en": "Hayami's Employee ID",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0237.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0273.name",
+      "jp": "データディスク　アタッチ用",
+      "source_en": "Data disk (attachment) ",
+      "target_en": "Data Disc (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0273.description",
+      "jp": "PL01用キャラアタッチ用ITEM",
+      "source_en": "A character attachment item for PL01.",
+      "target_en": "A character attachment item for PL01.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0250.name",
+      "jp": "スプーンアタッチ用",
+      "source_en": "Spoon (attachment)",
+      "target_en": "Spoon (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0250.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0270.name",
+      "jp": "毛布キャラアタッチ用",
+      "source_en": "Blanket (character attachment) ",
+      "target_en": "Blanket (Character Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0270.description",
+      "jp": "キャラアタッチ用ITEM",
+      "source_en": "A character attachment item.",
+      "target_en": "A character attachment item.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0279.name",
+      "jp": "データディスク　アタッチ用",
+      "source_en": "Data disk (attachment) ",
+      "target_en": "Data Disc (Attachment)",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0279.description",
+      "jp": "PL06用キャラアタッチ用ITEM",
+      "source_en": "A character attachment item for PL06.",
+      "target_en": "A character attachment item for PL06.",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0141.name",
+      "jp": "食事",
+      "source_en": "Ration",
+      "target_en": "Meal",
+      "stage": "author_JP_US_read_not_independent"
+    },
+    {
+      "key": "ITEM_0141.description",
+      "jp": "食事",
+      "source_en": "A meal.",
+      "target_en": "A meal.",
+      "stage": "author_JP_US_read_not_independent"
+    }
+  ],
+  "current_sha256": {
+    "translation/segments/G04-A/items.json": "cdcac98ea42f0af6257cfae6ee015d5b4be81c93d69517e7d36ac07dd20fe93d",
+    "translation/segments/G04-A/manifest.json": "0f7c1aa16c200ba0d1f12d9d821483e00f92e8a4e8ac3a294ea96681b87651ef",
+    "translation/segments/G04-A/scene-card.md": "2f340e88a19174facc395540bcd0535f4281afc1417685af0a29eff6774cce96",
+    "translation/segments/G04-B/items.json": "b83246996d488adf410897b9a100e0ce0df3ab1875079f6d5f3744c3a3dcd3c4",
+    "translation/segments/G04-B/manifest.json": "d7005f4c41fc9670dbb01ff2b9e8a1e3950fa2f5048be396a0888678c0530d4b",
+    "translation/segments/G04-B/scene-card.md": "f1b58ce05b0b12647c36db3e7c47a4a1ad10c58e792ec9073d61a5231f84b37c",
+    "translation/segments/G04-C/items.json": "0fc1cc7ea311ce05851edf03c0b274fde1c95244174f0743c99f3e7c7c777a14",
+    "translation/segments/G04-C/manifest.json": "9fc42a343c3a507bfc8ae78cb554102c35ef76a63744c442574ac730f40d5783",
+    "translation/segments/G04-C/scene-card.md": "a9f56a0b6950285d36ff3076bb50c3224f311a0696feeb60fa5efa664964f2b2",
+    "translation/segments/G04-D/items.json": "7f787ab8fd2eaa7d7a7e0698074963e29dc12ddb10ff5fa32e25a42c96af0303",
+    "translation/segments/G04-D/manifest.json": "e4c5f7f807b7f03a86803cd2f5f79fe60ff2b2bc3fc801e68123db32f8a5405d",
+    "translation/segments/G04-D/scene-card.md": "b86115528cd590c2abc20794405888ac1a6c5a3326efccd00cbeddf10c5aa72d"
+  },
+  "source_checks": [
+    {
+      "segment": "G04-A",
+      "item_definitions": 40,
+      "fields": 80,
+      "original_JP_US_catalog_records_bytes_pointers_checked": true,
+      "intentionally_empty_source_descriptions": [
+        "ITEM_0020.description"
+      ],
+      "encoding_blockers": [],
+      "meaning_review": "manual_separate",
+      "actual_scene_acquisition_and_use": "pending",
+      "actual_widths_dynamic_buffers": "pending",
+      "build_checked": false,
+      "runtime_verified": false,
+      "iso_written": false
+    },
+    {
+      "segment": "G04-B",
+      "item_definitions": 40,
+      "fields": 80,
+      "original_JP_US_catalog_records_bytes_pointers_checked": true,
+      "intentionally_empty_source_descriptions": [],
+      "encoding_blockers": [],
+      "meaning_review": "manual_separate",
+      "actual_scene_acquisition_and_use": "pending",
+      "actual_widths_dynamic_buffers": "pending",
+      "build_checked": false,
+      "runtime_verified": false,
+      "iso_written": false
+    },
+    {
+      "segment": "G04-C",
+      "item_definitions": 40,
+      "fields": 80,
+      "original_JP_US_catalog_records_bytes_pointers_checked": true,
+      "intentionally_empty_source_descriptions": [
+        "ITEM_0016.description",
+        "ITEM_0017.description",
+        "ITEM_0999.description"
+      ],
+      "encoding_blockers": [],
+      "meaning_review": "manual_separate",
+      "actual_scene_acquisition_and_use": "pending",
+      "actual_widths_dynamic_buffers": "pending",
+      "build_checked": false,
+      "runtime_verified": false,
+      "iso_written": false
+    },
+    {
+      "segment": "G04-D",
+      "item_definitions": 32,
+      "fields": 64,
+      "original_JP_US_catalog_records_bytes_pointers_checked": true,
+      "intentionally_empty_source_descriptions": [],
+      "encoding_blockers": [],
+      "meaning_review": "manual_separate",
+      "actual_scene_acquisition_and_use": "pending",
+      "actual_widths_dynamic_buffers": "pending",
+      "build_checked": false,
+      "runtime_verified": false,
+      "iso_written": false
+    }
+  ],
+  "meaning_review": "author_only",
+  "layout": "pending_actual_profiles_dynamic_buffers",
+  "acquisition_use_read": "global_definitions_unbound",
+  "runtime_verified": false,
+  "ISO_changed": false
+}

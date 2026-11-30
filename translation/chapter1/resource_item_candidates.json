@@ -1,0 +1,2804 @@
+{
+  "schema_version": 1,
+  "scope": "Additional item definitions referenced by exact ASCII model basenames in M1_00_00/M1_01_00/M1_01_01/M1_01_05. Resource literals are NOT spawn, grant or availability proof; shared-model variants remain ambiguous.",
+  "source_catalog": "analysis/items/global_catalog.json",
+  "excluded_existing_catalog": "translation/chapter1/items_catalog.json",
+  "source_overlay_sha256": {
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_00_00.BIN": "7dde8002854c4932329d2da64d595727d3cab8698757f362fd2b9eca090ef20a",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN": "d02e23d6eedd99421bf8b5204ed1e9c7ce11b744130ebcaddc85b2a9db4084de",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN": "b0cd178bbd2d9e0c1223ed3f03c4e8b36013f1ec2e36e39cb5047d4a25225a9e",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN": "34ab17ff801f43f7ea987c9f0b98829853b49edf9c7d8965336680af6ed01e30"
+  },
+  "source_jp_elf_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "source_en_elf_sha256": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+  "items": [
+    {
+      "key": "ITEM_0000",
+      "item_id": 0,
+      "global_table_index": 132,
+      "category": 2,
+      "model": "ITEM_0000_RUCK_SMALL.IMD",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2956760,
+      "jp": {
+        "name": "非常持出袋",
+        "description": "災害時に役に立つ背負うタイプの袋"
+      },
+      "source_en": {
+        "name": "Emergency Pack ",
+        "description": "An emergency-use container that\ncan be used to store items."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2958680,
+      "fields": {
+        "name": {
+          "offset": 3560376,
+          "pointer_offset": 2956776,
+          "source_en_offset": 3565632,
+          "source_en_pointer_offset": 2958696
+        },
+        "description": {
+          "offset": 3560400,
+          "pointer_offset": 2956780,
+          "source_en_offset": 3565648,
+          "source_en_pointer_offset": 2958700
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Emergency Pack",
+        "description": "A pack worn on your back that is useful in a disaster."
+      },
+      "reason": "非常持出袋/背負うタイプ: сохранён способ ношения на спине и назначение для бедствия.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 767296,
+          "model_text": "item_0000_RUCK_SMALL.IMD",
+          "global_item_ids_sharing_model": [
+            0
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0001",
+      "item_id": 1,
+      "global_table_index": 222,
+      "category": 6,
+      "model": "item_0001_KEITAI_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2963600,
+      "jp": {
+        "name": "携帯電話",
+        "description": "通信機能はロックされているが\n簡易的なライトとして使用できる"
+      },
+      "source_en": {
+        "name": "Mobile Phone",
+        "description": "A phone that can't be used to make\ncalls, but can be used as a flashlight."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2965520,
+      "fields": {
+        "name": {
+          "offset": 3564696,
+          "pointer_offset": 2963616,
+          "source_en_offset": 3575152,
+          "source_en_pointer_offset": 2965536
+        },
+        "description": {
+          "offset": 3568928,
+          "pointer_offset": 2963620,
+          "source_en_offset": 3575168,
+          "source_en_pointer_offset": 2965540
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Mobile Phone",
+        "description": "The communication functions are locked, but it can be used as a basic flashlight."
+      },
+      "reason": "JP通信機能 шире только вызовов; сохранены блокировка и простой свет.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 760560,
+          "model_text": "item_0001_KEITAI_A.IMD",
+          "global_item_ids_sharing_model": [
+            1
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0004",
+      "item_id": 4,
+      "global_table_index": 2,
+      "category": 0,
+      "model": "ITEM_0004_KYUKYUSET.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2946880,
+      "jp": {
+        "name": "救急セット",
+        "description": "ＴＰを完全回復する\nさまざまな応急処置ができる医療セット"
+      },
+      "source_en": {
+        "name": "First Aid Kit",
+        "description": "A handy kit that fully restores BT.\nIt's a real lifesaver."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2948800,
+      "fields": {
+        "name": {
+          "offset": 3547256,
+          "pointer_offset": 2946896,
+          "source_en_offset": 3551848,
+          "source_en_pointer_offset": 2948816
+        },
+        "description": {
+          "offset": 3547280,
+          "pointer_offset": 2946900,
+          "source_en_offset": 3551872,
+          "source_en_pointer_offset": 2948820
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "First Aid Kit",
+        "description": "A medical kit for various first-aid treatments. Fully restores BT."
+      },
+      "reason": "Сохранены разнообразие первойпомощи и полноеTP; USдобавленноеreal lifesaver не переносится, BTнепринимается. Редакция 2026-11-27: прежнее решение сохранять TP отменено пользователем; текущий термин BT (Body Temperature).",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 760848,
+          "model_text": "item_0004_KYUKYUSET.IMD",
+          "global_item_ids_sharing_model": [
+            4
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked",
+      "terminology_revision": {
+        "from": "TP",
+        "to": "BT",
+        "expanded_en": "Body Temperature",
+        "basis": "Explicit user preference 2026-11-27; supersedes earlier decision to retain JP TP.",
+        "previous_target_en": null,
+        "interface_label_status": "TP graphic remains pending interface asset research"
+      }
+    },
+    {
+      "key": "ITEM_0015",
+      "item_id": 15,
+      "global_table_index": 214,
+      "category": 9,
+      "model": "ITEM_0015_GOMIBUKURO_WHITE.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2962992,
+      "jp": {
+        "name": "富坂市指定ゴミ袋",
+        "description": "ビニールでできた白色のゴミ袋"
+      },
+      "source_en": {
+        "name": "Garbage Bag",
+        "description": "A white, plastic garbage bag."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2964912,
+      "fields": {
+        "name": {
+          "offset": 3568256,
+          "pointer_offset": 2963008,
+          "source_en_offset": 3574432,
+          "source_en_pointer_offset": 2964928
+        },
+        "description": {
+          "offset": 3568288,
+          "pointer_offset": 2963012,
+          "source_en_offset": 3574448,
+          "source_en_pointer_offset": 2964932
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Trash Bag",
+        "description": "A white plastic garbage bag."
+      },
+      "reason": "Независимая сверка: 指定 означает, что пакет установлен/одобрен городом, а не просто городской. Сохранены проектное Tomisaka и корректное US описание белого пластикового пакета. Естественное имя: Tomisaka-Approved Trash Bag сохраняет муниципальное одобрение/назначение; Trash и Garbage равнозначны, Tomisaka — принятое короткое название города.",
+      "questions": [
+        "Имена/терминыHoto/Hatsuka/Tomisaka/Nirasawa/GeoFrontier,гдевстречаются,проектные; сверитьофициальноечтение/общийсловарь."
+      ],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 762688,
+          "model_text": "item_0015_GOMIBUKURO_WHITE.IMD",
+          "global_item_ids_sharing_model": [
+            15
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 324512,
+          "model_text": "item_0015_GOMIBUKURO_WHITE.IMD",
+          "global_item_ids_sharing_model": [
+            15
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked_proposed_reading",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0037",
+      "item_id": 37,
+      "global_table_index": 223,
+      "category": 6,
+      "model": "ITEM_0037_LIGHTER_A.IMD",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2963676,
+      "jp": {
+        "name": "１００円ライター",
+        "description": "周りを明るくしたり\n火を点けたりできるライター"
+      },
+      "source_en": {
+        "name": "Lighter",
+        "description": "A lighter that can be used as\na flashlight or to start fires. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2965596,
+      "fields": {
+        "name": {
+          "offset": 3569024,
+          "pointer_offset": 2963692,
+          "source_en_offset": 3575272,
+          "source_en_pointer_offset": 2965612
+        },
+        "description": {
+          "offset": 3569056,
+          "pointer_offset": 2963696,
+          "source_en_offset": 3575280,
+          "source_en_pointer_offset": 2965616
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "100-Yen Lighter",
+        "description": "A lighter that can light your surroundings or start fires."
+      },
+      "reason": "Сохранена цена100円 вJPназвании; lightвописании не обязательнофункция настоящегофонарика.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 325584,
+          "model_text": "ITEM_0037_LIGHTER_A.IMD",
+          "global_item_ids_sharing_model": [
+            37
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0048",
+      "item_id": 48,
+      "global_table_index": 232,
+      "category": 8,
+      "model": "ITEM_0048_KANDENCHI_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2964360,
+      "jp": {
+        "name": "単１乾電池",
+        "description": "特定のものに電力を供給する道具"
+      },
+      "source_en": {
+        "name": "D Battery ",
+        "description": "One D size battery."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2966280,
+      "fields": {
+        "name": {
+          "offset": 3569864,
+          "pointer_offset": 2964376,
+          "source_en_offset": 3576136,
+          "source_en_pointer_offset": 2966296
+        },
+        "description": {
+          "offset": 3569888,
+          "pointer_offset": 2964380,
+          "source_en_offset": 3576160,
+          "source_en_pointer_offset": 2966300
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "D Battery",
+        "description": "Supplies power to certain devices."
+      },
+      "reason": "JPназначение питания восстановлено; 単1 — размерD, анечислоодин.",
+      "questions": [],
+      "availability_status": "shared_model_definition_candidate",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 771184,
+          "model_text": "item_0048_KANDENCHI_A.IMD",
+          "global_item_ids_sharing_model": [
+            48,
+            802,
+            810
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "This literal model belongs to multiple global item IDs: 48, 802, 810. Resource reference does not select the actual variant or prove a grant."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0051",
+      "item_id": 51,
+      "global_table_index": 4,
+      "category": 0,
+      "model": "ITEM_0051_KAIRO_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947032,
+      "jp": {
+        "name": "使い捨てカイロ",
+        "description": "しばらくの間ＴＰの減少を防ぐ\n使い捨てで便利なカイロ"
+      },
+      "source_en": {
+        "name": "Heating Pad",
+        "description": "A disposable pocket warmer that stops\nBT from decreasing for a short duration."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2948952,
+      "fields": {
+        "name": {
+          "offset": 3547480,
+          "pointer_offset": 2947048,
+          "source_en_offset": 3552088,
+          "source_en_pointer_offset": 2948968
+        },
+        "description": {
+          "offset": 3547504,
+          "pointer_offset": 2947052,
+          "source_en_offset": 3552112,
+          "source_en_pointer_offset": 2948972
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Disposable Warmer",
+        "description": "A convenient disposable warmer that prevents BT from decreasing for a while."
+      },
+      "reason": "Сохранены одноразовость/удобство/временное предотвращениеTPпадения. Редакция 2026-11-27: прежнее решение сохранять TP отменено пользователем; текущий термин BT (Body Temperature).",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 761472,
+          "model_text": "ITEM_0051_KAIRO_A.IMD",
+          "global_item_ids_sharing_model": [
+            51
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 324688,
+          "model_text": "ITEM_0051_KAIRO_A.IMD",
+          "global_item_ids_sharing_model": [
+            51
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked",
+      "terminology_revision": {
+        "from": "TP",
+        "to": "BT",
+        "expanded_en": "Body Temperature",
+        "basis": "Explicit user preference 2026-11-27; supersedes earlier decision to retain JP TP.",
+        "previous_target_en": null,
+        "interface_label_status": "TP graphic remains pending interface asset research"
+      }
+    },
+    {
+      "key": "ITEM_0058",
+      "item_id": 58,
+      "global_table_index": 10,
+      "category": 0,
+      "model": "ITEM_0058_MISOSIRU.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947488,
+      "jp": {
+        "name": "カップみそ汁",
+        "description": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なおふくろの味のみそ汁"
+      },
+      "source_en": {
+        "name": "Chicken Broth",
+        "description": "A thin liquid that resembles soup. \nRecovers BT over time. Requires cooking."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949408,
+      "fields": {
+        "name": {
+          "offset": 3548016,
+          "pointer_offset": 2947504,
+          "source_en_offset": 3552680,
+          "source_en_pointer_offset": 2949424
+        },
+        "description": {
+          "offset": 3548032,
+          "pointer_offset": 2947508,
+          "source_en_offset": 3552704,
+          "source_en_pointer_offset": 2949428
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Cup Miso Soup",
+        "description": "Homestyle miso soup. Restores small amounts of BT continuously for a while. Requires cooking."
+      },
+      "reason": "USChickenBroth заменяетмисосуп; восстановлены типпродукта,домашнийвкус и小amountТП. Редакция 2026-11-27: прежнее решение сохранять TP отменено пользователем; текущий термин BT (Body Temperature).",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 767712,
+          "model_text": "ITEM_0058_MISOSIRU.IMD",
+          "global_item_ids_sharing_model": [
+            58
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked",
+      "terminology_revision": {
+        "from": "TP",
+        "to": "BT",
+        "expanded_en": "Body Temperature",
+        "basis": "Explicit user preference 2026-11-27; supersedes earlier decision to retain JP TP.",
+        "previous_target_en": null,
+        "interface_label_status": "TP graphic remains pending interface asset research"
+      }
+    },
+    {
+      "key": "ITEM_0059",
+      "item_id": 59,
+      "global_table_index": 354,
+      "category": 15,
+      "model": "ITEM_0059_KATATENABE_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2973632,
+      "jp": {
+        "name": "高級片手鍋",
+        "description": "調理には欠かせない片手鍋"
+      },
+      "source_en": {
+        "name": "Pot",
+        "description": "A handled pot that makes\na great cooking utensil."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2975552,
+      "fields": {
+        "name": {
+          "offset": 3582408,
+          "pointer_offset": 2973648,
+          "source_en_offset": 3589192,
+          "source_en_pointer_offset": 2975568
+        },
+        "description": {
+          "offset": 3582432,
+          "pointer_offset": 2973652,
+          "source_en_offset": 3589200,
+          "source_en_pointer_offset": 2975572
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Saucepan",
+        "description": "A saucepan, an essential cooking utensil."
+      },
+      "reason": "По прямому решению пользователя 2026-11-28 название сокращено до Saucepan после показанного переполнения списка ITEM. Признак 高級 (high-quality) сознательно опущен только в названии; вид посуды 片手鍋 сохранён. Исходный JP и описание не менялись. Новая ширина в игре ещё не проверена.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 924528,
+          "model_text": "ITEM_0059_KATATENABE_A.IMD",
+          "global_item_ids_sharing_model": [
+            59
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 761968,
+          "model_text": "ITEM_0059_KATATENABE_A.IMD",
+          "global_item_ids_sharing_model": [
+            59
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0061",
+      "item_id": 61,
+      "global_table_index": 242,
+      "category": 11,
+      "model": "ITEM_0061_MAIL_A00_TEST.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2965120,
+      "jp": {
+        "name": "アルバイト名簿",
+        "description": "男子更衣室で拾った\nアルバイト社員のリスト"
+      },
+      "source_en": {
+        "name": "Employee List",
+        "description": "A list of employees that was found\nin the men's locker room."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2967040,
+      "fields": {
+        "name": {
+          "offset": 3570512,
+          "pointer_offset": 2965136,
+          "source_en_offset": 3576848,
+          "source_en_pointer_offset": 2967056
+        },
+        "description": {
+          "offset": 3570528,
+          "pointer_offset": 2965140,
+          "source_en_offset": 3576864,
+          "source_en_pointer_offset": 2967060
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Part-time Roster",
+        "description": "A list of part-time employees found in the men's changing room."
+      },
+      "reason": "Сохраненыアルバイト/список ипроисхождениевмужскойраздевалке,необщаяведомостьвсегоперсонала.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 923920,
+          "model_text": "ITEM_0061_MAIL_A00_TEST.IMD",
+          "global_item_ids_sharing_model": [
+            61
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 760880,
+          "model_text": "ITEM_0061_MAIL_A00_TEST.IMD",
+          "global_item_ids_sharing_model": [
+            61
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0062",
+      "item_id": 62,
+      "global_table_index": 224,
+      "category": 6,
+      "model": "ITEM_0062_KEITAI_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2963752,
+      "jp": {
+        "name": "携帯電話",
+        "description": "通信機能はロックされているが\n簡易的なライトとして使用できる"
+      },
+      "source_en": {
+        "name": "Mobile Phone",
+        "description": "A phone that can't be used to make\ncalls, but can be used as a flashlight."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2965672,
+      "fields": {
+        "name": {
+          "offset": 3564696,
+          "pointer_offset": 2963768,
+          "source_en_offset": 3575152,
+          "source_en_pointer_offset": 2965688
+        },
+        "description": {
+          "offset": 3568928,
+          "pointer_offset": 2963772,
+          "source_en_offset": 3575168,
+          "source_en_pointer_offset": 2965692
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Mobile Phone",
+        "description": "The communication functions are locked, but it can be used as a basic flashlight."
+      },
+      "reason": "Согласовано сдругимJPопределениемтелефонаid1; модельиная, неотождествлятьдоступность.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 785984,
+          "model_text": "ITEM_0062_KEITAI_A.imd",
+          "global_item_ids_sharing_model": [
+            62
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0063",
+      "item_id": 63,
+      "global_table_index": 152,
+      "category": 3,
+      "model": "ITEM_0063_GUMTAPE.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2958280,
+      "jp": {
+        "name": "ガムテープ",
+        "description": "強力な粘着力で\n物と物を繋ぎ合わせるテープ"
+      },
+      "source_en": {
+        "name": "Adhesive Tape ",
+        "description": "A strong, adhesive tape that works\ngreat for attaching things together. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2960200,
+      "fields": {
+        "name": {
+          "offset": 3562456,
+          "pointer_offset": 2958296,
+          "source_en_offset": 3568024,
+          "source_en_pointer_offset": 2960216
+        },
+        "description": {
+          "offset": 3562480,
+          "pointer_offset": 2958300,
+          "source_en_offset": 3568048,
+          "source_en_pointer_offset": 2960220
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Adhesive Tape",
+        "description": "Strong adhesive tape for joining things together."
+      },
+      "reason": "Сохранены адгезия иназначениебездобавленнойоценкиUSworks great.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 929872,
+          "model_text": "ITEM_0063_GUMTAPE.IMD",
+          "global_item_ids_sharing_model": [
+            63
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 765392,
+          "model_text": "ITEM_0063_GUMTAPE.IMD",
+          "global_item_ids_sharing_model": [
+            63
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0068",
+      "item_id": 68,
+      "global_table_index": 243,
+      "category": 11,
+      "model": "ITEM_0068_NEWPAPER.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2965196,
+      "jp": {
+        "name": "報都新聞",
+        "description": "２０１０年１２月２４日の報都新聞"
+      },
+      "source_en": {
+        "name": "Capitol Post",
+        "description": "A copy of the Capitol Post newspaper,\npublished on December 24, 2010."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2967116,
+      "fields": {
+        "name": {
+          "offset": 3570608,
+          "pointer_offset": 2965212,
+          "source_en_offset": 3576960,
+          "source_en_pointer_offset": 2967132
+        },
+        "description": {
+          "offset": 3570624,
+          "pointer_offset": 2965216,
+          "source_en_offset": 3576976,
+          "source_en_pointer_offset": 2967136
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Hoto Newspaper",
+        "description": "The December 24, 2010 edition of the Hoto Newspaper."
+      },
+      "reason": "Восстановлено報都新聞 вместоUSCapitolPost; Hotoрабочеечтениеbrandname, требуетподтверждения.",
+      "questions": [
+        "Имена/терминыHoto/Hatsuka/Tomisaka/Nirasawa/GeoFrontier,гдевстречаются,проектные; сверитьофициальноечтение/общийсловарь."
+      ],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 924032,
+          "model_text": "ITEM_0068_NEWPAPER.IMD",
+          "global_item_ids_sharing_model": [
+            68
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 760384,
+          "model_text": "ITEM_0068_NEWPAPER.IMD",
+          "global_item_ids_sharing_model": [
+            68
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked_proposed_reading",
+        "description": "meaning_checked_proposed_reading"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0092",
+      "item_id": 92,
+      "global_table_index": 157,
+      "category": 3,
+      "model": "ITEM_0092_ROPE_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2958660,
+      "jp": {
+        "name": "ロープ",
+        "description": "安定したものに繋ぎ\n安全に昇降するための道具"
+      },
+      "source_en": {
+        "name": "Rope  ",
+        "description": "When connected to a sturdy structure,\nallows for safely going up and down."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2960580,
+      "fields": {
+        "name": {
+          "offset": 3562920,
+          "pointer_offset": 2958676,
+          "source_en_offset": 3568488,
+          "source_en_pointer_offset": 2960596
+        },
+        "description": {
+          "offset": 3562928,
+          "pointer_offset": 2958680,
+          "source_en_offset": 3568496,
+          "source_en_pointer_offset": 2960600
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Rope",
+        "description": "When fastened to a sturdy object, it allows you to climb up and down safely."
+      },
+      "reason": "СохранёнкорректныйUSсмысл:надежноеоснование иоба направления.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 323328,
+          "model_text": "ITEM_0092_ROPE_A.IMD",
+          "global_item_ids_sharing_model": [
+            92
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0119",
+      "item_id": 119,
+      "global_table_index": 217,
+      "category": 9,
+      "model": "ITEM_0119_GOMIBAKO.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2963220,
+      "jp": {
+        "name": "ゴミ箱",
+        "description": "アイテムを入れることができます"
+      },
+      "source_en": {
+        "name": "Garbage Can",
+        "description": "A large garbage can that can\nbe used to store items in."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2965140,
+      "fields": {
+        "name": {
+          "offset": 3568504,
+          "pointer_offset": 2963236,
+          "source_en_offset": 3574648,
+          "source_en_pointer_offset": 2965156
+        },
+        "description": {
+          "offset": 3568512,
+          "pointer_offset": 2963240,
+          "source_en_offset": 3574672,
+          "source_en_pointer_offset": 2965160
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Garbage Can",
+        "description": "Items can be stored inside."
+      },
+      "reason": "JPнеутверждаетбольшойразмерUSlarge.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 324816,
+          "model_text": "ITEM_0119_GOMIBAKO.IMD",
+          "global_item_ids_sharing_model": [
+            119
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0122",
+      "item_id": 122,
+      "global_table_index": 229,
+      "category": 13,
+      "model": "ITEM_0122_KASA_LADYS_YLW.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2964132,
+      "jp": {
+        "name": "黄色い傘",
+        "description": "派手な色合いの雨を防ぐ道具"
+      },
+      "source_en": {
+        "name": "Yellow Umbrella ",
+        "description": "A bright yellow umbrella."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2966052,
+      "fields": {
+        "name": {
+          "offset": 3569632,
+          "pointer_offset": 2964148,
+          "source_en_offset": 3575840,
+          "source_en_pointer_offset": 2966068
+        },
+        "description": {
+          "offset": 3569648,
+          "pointer_offset": 2964152,
+          "source_en_offset": 3575872,
+          "source_en_pointer_offset": 2966072
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Yellow Umbrella",
+        "description": "A brightly colored umbrella that keeps the rain off."
+      },
+      "reason": "Сохранены яркостьцвета иназначениедождя; названиежелтаяпоJP.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 323600,
+          "model_text": "ITEM_0122_KASA_LADYS_YLW.IMD",
+          "global_item_ids_sharing_model": [
+            122
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0131",
+      "item_id": 131,
+      "global_table_index": 11,
+      "category": 0,
+      "model": "ITEM_0131_CUP_SOUP.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947564,
+      "jp": {
+        "name": "カップスープ",
+        "description": "しばらくの間ＴＰが回復し続ける\n調理が必要なトマト風味のスープ"
+      },
+      "source_en": {
+        "name": "Tomato Soup",
+        "description": "A creamy, tomato-flavored soup.\nRecovers BT over time. Requires cooking."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949484,
+      "fields": {
+        "name": {
+          "offset": 3548136,
+          "pointer_offset": 2947580,
+          "source_en_offset": 3552808,
+          "source_en_pointer_offset": 2949500
+        },
+        "description": {
+          "offset": 3548160,
+          "pointer_offset": 2947584,
+          "source_en_offset": 3552832,
+          "source_en_pointer_offset": 2949504
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Cup Soup",
+        "description": "Tomato-flavored soup. Restores BT continuously for a while. Requires cooking."
+      },
+      "reason": "Сохранены типcup soup итоматныйвкус; UScreamy неуказаноJP. Редакция 2026-11-27: прежнее решение сохранять TP отменено пользователем; текущий термин BT (Body Temperature).",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 924560,
+          "model_text": "ITEM_0131_CUP_SOUP.IMD",
+          "global_item_ids_sharing_model": [
+            131
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 324656,
+          "model_text": "ITEM_0131_CUP_SOUP.IMD",
+          "global_item_ids_sharing_model": [
+            131
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked",
+      "terminology_revision": {
+        "from": "TP",
+        "to": "BT",
+        "expanded_en": "Body Temperature",
+        "basis": "Explicit user preference 2026-11-27; supersedes earlier decision to retain JP TP.",
+        "previous_target_en": null,
+        "interface_label_status": "TP graphic remains pending interface asset research"
+      }
+    },
+    {
+      "key": "ITEM_0152",
+      "item_id": 152,
+      "global_table_index": 148,
+      "category": 3,
+      "model": "item_0152_NAWABASHIGO.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2957976,
+      "jp": {
+        "name": "縄バシゴ",
+        "description": "持ち運びが便利で\n高い場所への昇降を可能にするハシゴ"
+      },
+      "source_en": {
+        "name": "Rope Ladder ",
+        "description": "An easy-to-carry ladder used for\nclimbing to high places."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2959896,
+      "fields": {
+        "name": {
+          "offset": 3562024,
+          "pointer_offset": 2957992,
+          "source_en_offset": 3567496,
+          "source_en_pointer_offset": 2959912
+        },
+        "description": {
+          "offset": 3562048,
+          "pointer_offset": 2957996,
+          "source_en_offset": 3567520,
+          "source_en_pointer_offset": 2959916
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Rope Ladder",
+        "description": "An easy-to-carry ladder for climbing up to or down from high places."
+      },
+      "reason": "JP昇降 —обанаправления; USопускаетспуск.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 769680,
+          "model_text": "item_0152_NAWABASHIGO.IMD",
+          "global_item_ids_sharing_model": [
+            152
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0178",
+      "item_id": 178,
+      "global_table_index": 16,
+      "category": 0,
+      "model": "item_0178_UDON.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947944,
+      "jp": {
+        "name": "うどん",
+        "description": "しばらくの間ＴＰが大きく回復し続ける\n調理が必要なダシが決め手のうどん"
+      },
+      "source_en": {
+        "name": "Chicken Noodle",
+        "description": "A savory soup that is very good.\nRecovers BT over time. Requires cooking."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949864,
+      "fields": {
+        "name": {
+          "offset": 3548712,
+          "pointer_offset": 2947960,
+          "source_en_offset": 3553464,
+          "source_en_pointer_offset": 2949880
+        },
+        "description": {
+          "offset": 3548720,
+          "pointer_offset": 2947964,
+          "source_en_offset": 3553488,
+          "source_en_pointer_offset": 2949884
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Udon",
+        "description": "Udon with a broth that makes all the difference. Restores large amounts of BT continuously for a while. Requires cooking."
+      },
+      "reason": "Независимая сверка: естественное описание бульона как решающего для вкуса (ダシが決め手). Сохранены японский удон, большой объём постепенного восстановления TP, ограниченное время и необходимость приготовления; US Chicken Noodle не переносится. Редакция 2026-11-27: прежнее решение сохранять TP отменено пользователем; текущий термин BT (Body Temperature).",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 762000,
+          "model_text": "item_0178_UDON.IMD",
+          "global_item_ids_sharing_model": [
+            178
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked",
+      "terminology_revision": {
+        "from": "TP",
+        "to": "BT",
+        "expanded_en": "Body Temperature",
+        "basis": "Explicit user preference 2026-11-27; supersedes earlier decision to retain JP TP.",
+        "previous_target_en": null,
+        "interface_label_status": "TP graphic remains pending interface asset research"
+      }
+    },
+    {
+      "key": "ITEM_0186",
+      "item_id": 186,
+      "global_table_index": 191,
+      "category": 3,
+      "model": "item_0186_JERIKAN_TOUYU.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2961244,
+      "jp": {
+        "name": "ジェリ缶（灯）",
+        "description": "灯油が入ったジェリ缶"
+      },
+      "source_en": {
+        "name": "Kerosene Tank",
+        "description": "A fuel tank containing kerosene."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2963164,
+      "fields": {
+        "name": {
+          "offset": 3566160,
+          "pointer_offset": 2961260,
+          "source_en_offset": 3572080,
+          "source_en_pointer_offset": 2963180
+        },
+        "description": {
+          "offset": 3566176,
+          "pointer_offset": 2961264,
+          "source_en_offset": 3572096,
+          "source_en_pointer_offset": 2963184
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Kerosene Jerrycan",
+        "description": "A jerrycan containing kerosene."
+      },
+      "reason": "СохранёнточныйтиптарыJP,а не абстрактныйtank.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 771152,
+          "model_text": "item_0186_JERIKAN_TOUYU.IMD",
+          "global_item_ids_sharing_model": [
+            186
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0189",
+      "item_id": 189,
+      "global_table_index": 237,
+      "category": 8,
+      "model": "item_0189_KASETTO_BOMBE.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2964740,
+      "jp": {
+        "name": "ガスボンベ",
+        "description": "携帯コンロにセットして\n点火するための燃料を供給する"
+      },
+      "source_en": {
+        "name": "Propane Tank",
+        "description": "Can be used with the portable\nstove to supply fuel."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2966660,
+      "fields": {
+        "name": {
+          "offset": 3570144,
+          "pointer_offset": 2964756,
+          "source_en_offset": 3576360,
+          "source_en_pointer_offset": 2966676
+        },
+        "description": {
+          "offset": 3570160,
+          "pointer_offset": 2964760,
+          "source_en_offset": 3576384,
+          "source_en_pointer_offset": 2966680
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Gas Canister",
+        "description": "Supplies fuel for lighting a portable stove when fitted to it."
+      },
+      "reason": "JPненазываетпропан:непереносимUSPropaneкакхимсостав.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 325552,
+          "model_text": "item_0189_KASETTO_BOMBE.IMD",
+          "global_item_ids_sharing_model": [
+            189
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0195",
+      "item_id": 195,
+      "global_table_index": 196,
+      "category": 3,
+      "model": "item_0195_JEWEL_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2961624,
+      "jp": {
+        "name": "くず真珠",
+        "description": "韮沢ジオセクションで投げつけられた\nほとんど価値は無い"
+      },
+      "source_en": {
+        "name": "Cheap Pearl",
+        "description": "A low-quality pearl that was discarded\ndowntown. It has little value. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2963544,
+      "fields": {
+        "name": {
+          "offset": 3566696,
+          "pointer_offset": 2961640,
+          "source_en_offset": 3572632,
+          "source_en_pointer_offset": 2963560
+        },
+        "description": {
+          "offset": 3566720,
+          "pointer_offset": 2961644,
+          "source_en_offset": 3572656,
+          "source_en_pointer_offset": 2963564
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Cheap Pearl",
+        "description": "Hurled in the Nirasawa Geo Section. Almost worthless."
+      },
+      "reason": "Независимая сверка: сохранено корректное US имя Cheap Pearl для くず真珠. 投げつけられた передано hurled, без US discarded и без назначения бросавшего/цели. Almost worthless сохраняет почти полное отсутствие ценности. Nirasawa — проектное чтение.",
+      "questions": [
+        "Имена/терминыHoto/Hatsuka/Tomisaka/Nirasawa/GeoFrontier,гдевстречаются,проектные; сверитьофициальноечтение/общийсловарь."
+      ],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 324784,
+          "model_text": "item_0195_JEWEL_A.IMD",
+          "global_item_ids_sharing_model": [
+            195
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked_proposed_reading"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0202",
+      "item_id": 202,
+      "global_table_index": 226,
+      "category": 6,
+      "model": "ITEM_0202_HIKACYU.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2963904,
+      "jp": {
+        "name": "ハツカ",
+        "description": "子供たちに人気のキャラクター\n手に持つと自慢の鼻から光線を発する"
+      },
+      "source_en": {
+        "name": "Toy Flashlight",
+        "description": "A popular cartoon character that emits a\nlight beam from its nose when carried. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2965824,
+      "fields": {
+        "name": {
+          "offset": 3569296,
+          "pointer_offset": 2963920,
+          "source_en_offset": 3575504,
+          "source_en_pointer_offset": 2965840
+        },
+        "description": {
+          "offset": 3569312,
+          "pointer_offset": 2963924,
+          "source_en_offset": 3575520,
+          "source_en_pointer_offset": 2965844
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Hatsuka",
+        "description": "A character popular with children. When held, it shines a beam of light from its distinctive nose."
+      },
+      "reason": "JPназываетХацуку,а неUSgenericToyFlashlight. 自慢の鼻 переданокакхарактерныйнос,механиканеуточняется.",
+      "questions": [
+        "Имена/терминыHoto/Hatsuka/Tomisaka/Nirasawa/GeoFrontier,гдевстречаются,проектные; сверитьофициальноечтение/общийсловарь."
+      ],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 771472,
+          "model_text": "ITEM_0202_HIKACYU.IMD",
+          "global_item_ids_sharing_model": [
+            202
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 325744,
+          "model_text": "ITEM_0202_HIKACYU.IMD",
+          "global_item_ids_sharing_model": [
+            202
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked_proposed_reading",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0205",
+      "item_id": 205,
+      "global_table_index": 203,
+      "category": 3,
+      "model": "ITEM_0099_KAKUSEIKI_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2962156,
+      "jp": {
+        "name": "拡声器（無）",
+        "description": "声を遠くまで伝えることができる器械\n電池がなくて使い物にならない"
+      },
+      "source_en": {
+        "name": "Silent Bullhorn",
+        "description": "A loudspeaker with no batteries."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2964076,
+      "fields": {
+        "name": {
+          "offset": 3567456,
+          "pointer_offset": 2962172,
+          "source_en_offset": 3573440,
+          "source_en_pointer_offset": 2964092
+        },
+        "description": {
+          "offset": 3567472,
+          "pointer_offset": 2962176,
+          "source_en_offset": 3573456,
+          "source_en_pointer_offset": 2964096
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Bullhorn (No Cells)",
+        "description": "A device that carries your voice over long distances. It has no batteries and cannot be used."
+      },
+      "reason": "Сохранена причинанеработоспособности:батареекнет,анеразряжены.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 771120,
+          "model_text": "ITEM_0099_KAKUSEIKI_map.IMD",
+          "global_item_ids_sharing_model": [
+            205
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0402",
+      "item_id": 402,
+      "global_table_index": 287,
+      "category": 14,
+      "model": "ITEM_0402_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2968540,
+      "jp": {
+        "name": "サンタジオコンパス",
+        "description": "ジオフロンティア計画の象徴ジオくんが\nクリスマス版コンパスとなって登場"
+      },
+      "source_en": {
+        "name": "Mascot Compass",
+        "description": "The Geo City's mascot is featured in\nthis festive design."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2970460,
+      "fields": {
+        "name": {
+          "offset": 3573984,
+          "pointer_offset": 2968556,
+          "source_en_offset": 3581160,
+          "source_en_pointer_offset": 2970476
+        },
+        "description": {
+          "offset": 3574016,
+          "pointer_offset": 2968560,
+          "source_en_offset": 3581184,
+          "source_en_pointer_offset": 2970480
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Santa Geo Compass",
+        "description": "A Christmas compass featuring Geo, the symbol of the Geo Frontier Project."
+      },
+      "reason": "Сохраненымаскот/названиепроекта иChristmasвариант вместоUSобщегородскогомаскота. Терминыпроектные.",
+      "questions": [
+        "Имена/терминыHoto/Hatsuka/Tomisaka/Nirasawa/GeoFrontier,гдевстречаются,проектные; сверитьофициальноечтение/общийсловарь."
+      ],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 924592,
+          "model_text": "ITEM_0402_COMPASS.IMD",
+          "global_item_ids_sharing_model": [
+            402
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0403",
+      "item_id": 403,
+      "global_table_index": 288,
+      "category": 14,
+      "model": "ITEM_0403_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2968616,
+      "jp": {
+        "name": "万歩計コンパス",
+        "description": "「健康でありたい」と言う願いから制作され\nたコンパス　実用性は高い"
+      },
+      "source_en": {
+        "name": "Pedometer Compass",
+        "description": "A compass designed after a pedometer to \npromote a healthy and active lifestyle."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2970536,
+      "fields": {
+        "name": {
+          "offset": 3574120,
+          "pointer_offset": 2968632,
+          "source_en_offset": 3581280,
+          "source_en_pointer_offset": 2970552
+        },
+        "description": {
+          "offset": 3574144,
+          "pointer_offset": 2968636,
+          "source_en_offset": 3581312,
+          "source_en_pointer_offset": 2970556
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Pedometer Compass",
+        "description": "A highly practical compass created with good health in mind."
+      },
+      "reason": "Сохраненыжеланиездоровья ивысокаяпрактичность; недобавленоactualstepcountfunction.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 759680,
+          "model_text": "ITEM_0403_COMPASS.IMD",
+          "global_item_ids_sharing_model": [
+            403
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0404",
+      "item_id": 404,
+      "global_table_index": 289,
+      "category": 14,
+      "model": "ITEM_0404_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2968692,
+      "jp": {
+        "name": "バックパック型コンパス",
+        "description": "本物だけが醸し出す味わい深いコロンビア社\n製のバックパックを模したコンパス"
+      },
+      "source_en": {
+        "name": "Backpack Compass",
+        "description": "A compass designed after a backpack \nto represent the great outdoors."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2970612,
+      "fields": {
+        "name": {
+          "offset": 3574256,
+          "pointer_offset": 2968708,
+          "source_en_offset": 3581440,
+          "source_en_pointer_offset": 2970628
+        },
+        "description": {
+          "offset": 3574288,
+          "pointer_offset": 2968712,
+          "source_en_offset": 3581472,
+          "source_en_pointer_offset": 2970632
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Backpack Compass",
+        "description": "A compass modeled after a Columbia backpack with the rich character only the real thing can have."
+      },
+      "reason": "Независимая сверка: сохранены Columbia и оттенок подлинного качественного изделия; без запятой with the rich character относится к backpack, а не объявляет сам компас подлинным рюкзаком. Термин бренда подтверждается JP, доступность не повышается.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 325424,
+          "model_text": "ITEM_0404_COMPASS.IMD",
+          "global_item_ids_sharing_model": [
+            404
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0405",
+      "item_id": 405,
+      "global_table_index": 290,
+      "category": 14,
+      "model": "ITEM_0405_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2968768,
+      "jp": {
+        "name": "クリスマスツリーコンパス",
+        "description": "クリスマスの夜　そっと枕もとに置かれていた\nツリー状のコンパス"
+      },
+      "source_en": {
+        "name": "Holiday Tree Compass",
+        "description": "A compass designed after the symbolic\nicon displayed during the holiday season."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2970688,
+      "fields": {
+        "name": {
+          "offset": 3574400,
+          "pointer_offset": 2968784,
+          "source_en_offset": 3581584,
+          "source_en_pointer_offset": 2970704
+        },
+        "description": {
+          "offset": 3574432,
+          "pointer_offset": 2968788,
+          "source_en_offset": 3581616,
+          "source_en_pointer_offset": 2970708
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Xmas Tree Compass",
+        "description": "A tree-shaped compass quietly left by the bedside on Christmas night."
+      },
+      "reason": "Сохраненаисториярождественскогоподарка,опущеннаяUS; JP枕もとпереданоbedsideбезугадыванияхозяина.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 325392,
+          "model_text": "ITEM_0405_COMPASS.IMD",
+          "global_item_ids_sharing_model": [
+            405
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0419",
+      "item_id": 419,
+      "global_table_index": 304,
+      "category": 14,
+      "model": "ITEM_0419_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969832,
+      "jp": {
+        "name": "ブロックスのコンパス",
+        "description": "フランス生まれのボードゲーム\n「ブロックス」のピース型コンパス"
+      },
+      "source_en": {
+        "name": "Blokus Compass",
+        "description": "A compass designed after a popular game \npiece that is used in a board game."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971752,
+      "fields": {
+        "name": {
+          "offset": 3576224,
+          "pointer_offset": 2969848,
+          "source_en_offset": 3583384,
+          "source_en_pointer_offset": 2971768
+        },
+        "description": {
+          "offset": 3576256,
+          "pointer_offset": 2969852,
+          "source_en_offset": 3583408,
+          "source_en_pointer_offset": 2971772
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Blokus Compass",
+        "description": "A compass shaped like a piece from Blokus, a board game from France."
+      },
+      "reason": "Восстановленыназваниеигры ифранцузскоепроисхождениеизJP; USgenericboardgame.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 325680,
+          "model_text": "ITEM_0419_COMPASS.IMD",
+          "global_item_ids_sharing_model": [
+            419
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0420",
+      "item_id": 420,
+      "global_table_index": 305,
+      "category": 14,
+      "model": "ITEM_0420_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969908,
+      "jp": {
+        "name": "イチジクコンパス",
+        "description": "富坂市名産、イチジクの形をしたコンパス\n富坂のイチジクは小振りだが甘みが強い"
+      },
+      "source_en": {
+        "name": "Fig Compass",
+        "description": "A compass designed after one of \nnature's finest fruits."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971828,
+      "fields": {
+        "name": {
+          "offset": 3576352,
+          "pointer_offset": 2969924,
+          "source_en_offset": 3583512,
+          "source_en_pointer_offset": 2971844
+        },
+        "description": {
+          "offset": 3576384,
+          "pointer_offset": 2969928,
+          "source_en_offset": 3583536,
+          "source_en_pointer_offset": 2971848
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Fig Compass",
+        "description": "A compass shaped like a fig, a local specialty of Tomisaka City. Tomisaka figs are small but very sweet."
+      },
+      "reason": "Восстановленыгородскаяспециализация иразмер/сладостьфиг; USзаменяетобщейпохвалойприроде.",
+      "questions": [
+        "Имена/терминыHoto/Hatsuka/Tomisaka/Nirasawa/GeoFrontier,гдевстречаются,проектные; сверитьофициальноечтение/общийсловарь."
+      ],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 325648,
+          "model_text": "ITEM_0420_COMPASS.IMD",
+          "global_item_ids_sharing_model": [
+            420
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked_proposed_reading"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0506",
+      "item_id": 506,
+      "global_table_index": 40,
+      "category": 1,
+      "model": "item_0506_coat_b_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2949768,
+      "jp": {
+        "name": "作業用コート",
+        "description": "動きやすさと暖かさを追求した\n工事作業員用の上着"
+      },
+      "source_en": {
+        "name": "Work Coat ",
+        "description": "A heavy-duty jacket designed for\nworker's ease of movement and warmth. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2951688,
+      "fields": {
+        "name": {
+          "offset": 3551200,
+          "pointer_offset": 2949784,
+          "source_en_offset": 3556016,
+          "source_en_pointer_offset": 2951704
+        },
+        "description": {
+          "offset": 3551216,
+          "pointer_offset": 2949788,
+          "source_en_offset": 3556032,
+          "source_en_pointer_offset": 2951708
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Work Coat",
+        "description": "A construction worker's coat designed for ease of movement and warmth."
+      },
+      "reason": "Сохраненыстроитель/свободадвижений/тепло; JPнеутверждаетUSheavy-duty.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 761536,
+          "model_text": "item_0506_coat_b_pl01_map.IMD",
+          "global_item_ids_sharing_model": [
+            506
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0511",
+      "item_id": 511,
+      "global_table_index": 112,
+      "category": 1,
+      "model": "item_0511_other_b_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2955240,
+      "jp": {
+        "name": "ボンボンつき手袋",
+        "description": "かわいいワンポイントがついた手袋"
+      },
+      "source_en": {
+        "name": "Knit Gloves",
+        "description": "A pair of pretty gloves. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2957160,
+      "fields": {
+        "name": {
+          "offset": 3558560,
+          "pointer_offset": 2955256,
+          "source_en_offset": 3563520,
+          "source_en_pointer_offset": 2957176
+        },
+        "description": {
+          "offset": 3558592,
+          "pointer_offset": 2955260,
+          "source_en_offset": 3563536,
+          "source_en_pointer_offset": 2957180
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Pom-Pom Gloves",
+        "description": "Gloves with a cute decorative accent."
+      },
+      "reason": "JPназваниеуказываетпомпон,а неUSKnit; описаниебезнеподтвержденнойтехнологиивязки.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 325360,
+          "model_text": "item_0511_other_b_pl01_map.IMD",
+          "global_item_ids_sharing_model": [
+            511
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0512",
+      "item_id": 512,
+      "global_table_index": 113,
+      "category": 1,
+      "model": "item_0512_other_c_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2955316,
+      "jp": {
+        "name": "黒のサングラス",
+        "description": "紫外線をカットするＵＶ加工が施された\n高価そうなサングラス"
+      },
+      "source_en": {
+        "name": "Sunglasses ",
+        "description": "A pair of expensive-looking sunglasses\nwith UV-protective lenses."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2957236,
+      "fields": {
+        "name": {
+          "offset": 3558672,
+          "pointer_offset": 2955332,
+          "source_en_offset": 3563600,
+          "source_en_pointer_offset": 2957252
+        },
+        "description": {
+          "offset": 3558688,
+          "pointer_offset": 2955336,
+          "source_en_offset": 3563616,
+          "source_en_pointer_offset": 2957256
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Black Sunglasses",
+        "description": "A pair of expensive-looking sunglasses with UV-protective lenses."
+      },
+      "reason": "Названиевосстанавливаетblack; корректноеUSописаниесохранено.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 325616,
+          "model_text": "item_0512_other_c_pl01_map.IMD",
+          "global_item_ids_sharing_model": [
+            512
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0528",
+      "item_id": 528,
+      "global_table_index": 94,
+      "category": 1,
+      "model": "item_0528_shoes_b_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2953872,
+      "jp": {
+        "name": "スニーカー",
+        "description": "洗練されたデザインの\nカジュアルな男性用の靴"
+      },
+      "source_en": {
+        "name": "Tennis Shoes",
+        "description": "A stylish pair of men's sports shoes. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2955792,
+      "fields": {
+        "name": {
+          "offset": 3556816,
+          "pointer_offset": 2953888,
+          "source_en_offset": 3561568,
+          "source_en_pointer_offset": 2955808
+        },
+        "description": {
+          "offset": 3556832,
+          "pointer_offset": 2953892,
+          "source_en_offset": 3561584,
+          "source_en_pointer_offset": 2955812
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Sneakers",
+        "description": "Stylish casual men's shoes."
+      },
+      "reason": "JPcasual,а не USsports; сохраненыдизайн/пол.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 325328,
+          "model_text": "item_0528_shoes_b_pl01_map.IMD",
+          "global_item_ids_sharing_model": [
+            528
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0533",
+      "item_id": 533,
+      "global_table_index": 127,
+      "category": 1,
+      "model": "item_0533_special_b_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2956380,
+      "jp": {
+        "name": "雨ガッパ",
+        "description": "雨風をしのぎ濡れを防止するカッパ"
+      },
+      "source_en": {
+        "name": "Raincoat ",
+        "description": "A plastic coat for keeping you\ndry during rainstorms."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2958300,
+      "fields": {
+        "name": {
+          "offset": 3560040,
+          "pointer_offset": 2956396,
+          "source_en_offset": 3565192,
+          "source_en_pointer_offset": 2958316
+        },
+        "description": {
+          "offset": 3560064,
+          "pointer_offset": 2956400,
+          "source_en_offset": 3565216,
+          "source_en_pointer_offset": 2958320
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Raincoat",
+        "description": "A raincoat that protects against wind and rain to keep you dry."
+      },
+      "reason": "Независимая сверка: естественно соединены защита от ветра/дождя и предотвращение намокания; материал plastic отсутствует в JP и не добавлен.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 324576,
+          "model_text": "item_0533_special_b_pl01_map.IMD",
+          "global_item_ids_sharing_model": [
+            533
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0536",
+      "item_id": 536,
+      "global_table_index": 31,
+      "category": 1,
+      "model": "item_0536_cap_f_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2949084,
+      "jp": {
+        "name": "シルクハット",
+        "description": "高貴な人が身につける珍しい帽子"
+      },
+      "source_en": {
+        "name": "Silk Hat",
+        "description": "A rarely seen hat, traditionally\nworn by a noble person."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2951004,
+      "fields": {
+        "name": {
+          "offset": 3550336,
+          "pointer_offset": 2949100,
+          "source_en_offset": 3555072,
+          "source_en_pointer_offset": 2951020
+        },
+        "description": {
+          "offset": 3550352,
+          "pointer_offset": 2949104,
+          "source_en_offset": 3555088,
+          "source_en_pointer_offset": 2951024
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Top Hat",
+        "description": "An unusual hat worn by people of high status."
+      },
+      "reason": "Независимая сверка: 高貴な人 не ограничено юридически определённым сословием the nobility; сохранены высокий статус и необычный тип шляпы. Top Hat — английский термин для シルクハット, без утверждения шёлкового материала.",
+      "questions": [],
+      "availability_status": "resource_reference_only",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+          "offset": 324624,
+          "model_text": "item_0536_cap_f_pl01_map.IMD",
+          "global_item_ids_sharing_model": [
+            536
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "Exact model literal is present; no spawn/grant trigger or player availability is proved."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0802",
+      "item_id": 802,
+      "global_table_index": 235,
+      "category": 8,
+      "model": "ITEM_0048_KANDENCHI_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2964588,
+      "jp": {
+        "name": "ライターオイルＣ",
+        "description": "ライター用の補充オイルＣ"
+      },
+      "source_en": {
+        "name": "Lighter Fluid C",
+        "description": "Type C lighter fluid."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2966508,
+      "fields": {
+        "name": {
+          "offset": 3570080,
+          "pointer_offset": 2964604,
+          "source_en_offset": 3576320,
+          "source_en_pointer_offset": 2966524
+        },
+        "description": {
+          "offset": 3570112,
+          "pointer_offset": 2964608,
+          "source_en_offset": 3576336,
+          "source_en_pointer_offset": 2966528
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "Lighter Fluid C",
+        "description": "Type C lighter fluid."
+      },
+      "reason": "СохранёнкорректныйUS;этоопределениеимеетобщуюмодельсбатареями,недоказанодоступным.",
+      "questions": [],
+      "availability_status": "shared_model_definition_candidate",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 771184,
+          "model_text": "item_0048_KANDENCHI_A.IMD",
+          "global_item_ids_sharing_model": [
+            48,
+            802,
+            810
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "This literal model belongs to multiple global item IDs: 48, 802, 810. Resource reference does not select the actual variant or prove a grant."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    },
+    {
+      "key": "ITEM_0810",
+      "item_id": 810,
+      "global_table_index": 236,
+      "category": 8,
+      "model": "ITEM_0048_KANDENCHI_A.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2964664,
+      "jp": {
+        "name": "単１乾電池",
+        "description": "特定のものに電力を供給する道具"
+      },
+      "source_en": {
+        "name": "D Battery ",
+        "description": "One D size battery."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2966584,
+      "fields": {
+        "name": {
+          "offset": 3569864,
+          "pointer_offset": 2964680,
+          "source_en_offset": 3576136,
+          "source_en_pointer_offset": 2966600
+        },
+        "description": {
+          "offset": 3569888,
+          "pointer_offset": 2964684,
+          "source_en_offset": 3576160,
+          "source_en_pointer_offset": 2966604
+        }
+      },
+      "pairing_basis": "Global table: same unique item_id, category and model at same index; JP/US name/description checked semantically.",
+      "target_en": {
+        "name": "D Battery",
+        "description": "Supplies power to certain devices."
+      },
+      "reason": "Согласовано сID48; этоотдельныйуникальныйID,общаямодельнеустанавливаетвыдачуобоих.",
+      "questions": [],
+      "availability_status": "shared_model_definition_candidate",
+      "evidence": [],
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_01.BIN",
+          "offset": 771184,
+          "model_text": "item_0048_KANDENCHI_A.IMD",
+          "global_item_ids_sharing_model": [
+            48,
+            802,
+            810
+          ],
+          "runtime_verified": false,
+          "proof_kind": "resource_reference_not_spawn",
+          "comparison_note": "Exact ASCII basename.casefold match; suffixes such as _msh are not stripped, and numeric filename segments are not interpreted as IDs."
+        }
+      ],
+      "notes": [
+        "This literal model belongs to multiple global item IDs: 48, 802, 810. Resource reference does not select the actual variant or prove a grant."
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "review_status": "independently_checked"
+    }
+  ],
+  "documents": [
+    {
+      "key": "ITEM_0061:read",
+      "item_id": 61,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2936912,
+      "offset": 3534736,
+      "pointer_offsets": [
+        2936916
+      ],
+      "jp": "アルバイト名簿\n\n鈴木　直樹\n佐藤　勇吾\n[PIL,1]　[PIF,1]\n田中　昭夫\n\n山田　直子\n藤宮　春香\n斎藤　ひろ子\n",
+      "jp_raw_hex": "8341838b836f8343836796bc95eb0a0a97e996d8814092bc8ef70a8db293a1814097458ce10a5b50494c2c315d81405b5049462c315d0a9363928681408fba95760a0a8e529363814092bc8e710a93a18b7b81408f748d810a8dd693a1814082d082eb8e710a",
+      "record_metadata_hex": "ffff0001000000000000000000000000000000000000000000000000",
+      "target_en": "Part-time Roster\n\nSuzuki Naoki\nSato Yugo\n[PIL,1] [PIF,1]\nTanaka Akio\n\nYamada Naoko\nFujimiya Haruka\nSaito Hiroko",
+      "meaning_status": "meaning_checked_with_proposed_readings",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "questions": [
+        "Чтения鈴木直樹=SuzukiNaoki,佐藤勇吾=SatoYugo,田中昭夫=TanakaAkio,山田直子=YamadaNaoko,斎藤ひろ子=SaitoHiroko предложены,непровереныпокане/озвучке. 藤宮春香изосновногословарятакжепроектное."
+      ],
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2938832,
+      "source_en_offset": 3536832,
+      "source_en_pointer_offsets": [
+        2938836
+      ],
+      "source_en": "Employee list:\n\nPaul Sardoch\nBrenda Stone\n[PIF,1] [PIL,1]\nAnthony Norris\n\nMark Johnson\nStephanie McMurrough \nJoshua Harwell",
+      "pairing_status": "semantic_US_pair",
+      "pairing_basis": "Same roster record and seven metadata words, matching player placeholder slot and staff-list structure; all names restored from JP.",
+      "reason": "СохранёнJPпорядокфамилия/имядлявсегосписка иточнаяпоследовательность[PIL,1]/[PIF,1]. ВсеUSфоновыелокализованныеимена замененыJPсоответствиями,непутатьпоследнегочленаспискасигровымперсонажемUSJoshuaHarwell.",
+      "name_readings": [
+        {
+          "jp": "鈴木 直樹",
+          "target_family_first": "Suzuki Naoki",
+          "status": "proposed"
+        },
+        {
+          "jp": "佐藤 勇吾",
+          "target_family_first": "Sato Yugo",
+          "status": "proposed"
+        },
+        {
+          "jp": "田中 昭夫",
+          "target_family_first": "Tanaka Akio",
+          "status": "proposed"
+        },
+        {
+          "jp": "山田 直子",
+          "target_family_first": "Yamada Naoko",
+          "status": "proposed"
+        },
+        {
+          "jp": "藤宮 春香",
+          "target_family_first": "Fujimiya Haruka",
+          "status": "proposed_existing_glossary"
+        },
+        {
+          "jp": "斎藤 ひろ子",
+          "target_family_first": "Saito Hiroko",
+          "status": "family_reading_proposed_given_kana"
+        }
+      ],
+      "review_status": "independently_checked",
+      "name_status": "proposed_readings_preserved"
+    },
+    {
+      "key": "ITEM_0068:read",
+      "item_id": 68,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2936944,
+      "offset": 3534848,
+      "pointer_offsets": [
+        2936948
+      ],
+      "jp": "報都新聞\n２０１０年１２月２４日（金）\n\n「富坂市連日の大雨\n　観測史上　まれに見る豪雨」\n\n先週末から降り続いている雨は\n昨日２３日、１日の降水量とし\nては観測史上最高となる８００\nミリを記録。\n\n「インフルエンザ流行の兆し\n　最寄りの病院で予防接種を」\n\n新型のインフルエンザによる\n患者数が先週末より急増。\n市内の小中学校では学級閉鎖\nをするクラスが増えている。",
+      "jp_raw_hex": "95f19373905695b70a8251824f8250824f944e825082518c8e8251825393fa81698be0816a0a0a817595788de28e73984193fa82cc91e5894a0a81408acf91aa8e6a8fe3814082dc82ea82c98ca982e98d8b894a81760a0a90e68f54969682a982e78d7e82e891b182a282c482a282e9894a82cd0a8df093fa8251825293fa8141825093fa82cc8d7e908597ca82c682b50a82c482cd8acf91aa8e6a8fe38dc58d8282c682c882e98257824f824f0a837e838a82f08b4c985e81420a0a8175834383938374838b83478393835597ac8d7382cc929b82b50a81408dc58af182e882cc9561894082c5975c966890da8eed82f081760a0a90568c5e82cc834383938374838b83478393835582c982e682e90a8ab38ed2909482aa90e68f54969682e682e88b7d919d81420a8e7393e082cc8fac92868a778d5a82c582cd8a778b8995c28dbd0a82f082b782e9834e8389835882aa919d82a682c482a282e98142",
+      "record_metadata_hex": "ffff0001000000000000000000000000000000000000000000000000",
+      "target_en": "Hoto Newspaper\nFriday, December 24, 2010\n\n\"Heavy rain continues in Tomisaka City\nA downpour rarely seen in recorded history\"\n\nRain has been falling since last weekend. Yesterday, the 23rd, daily rainfall reached 800 mm, the highest ever recorded.\n\n\"Signs of an influenza outbreak\nGet vaccinated at your nearest hospital\"\n\nThe number of patients with a new strain of influenza has risen sharply since last weekend. An increasing number of classes at the city's elementary and junior high schools are being suspended.",
+      "meaning_status": "meaning_checked_with_proposed_readings",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "questions": [
+        "Hotoдля報都新聞 иTomisakaдля富坂市 остаютсяпроектнымичтениями; полныйсмыслстатьине зависитотнахожденияUSаналога."
+      ],
+      "source_en": null,
+      "source_en_path": null,
+      "source_en_record_offset": null,
+      "source_en_offset": null,
+      "source_en_pointer_offsets": [],
+      "pairing_status": "no_semantic_US_match",
+      "rejected_US_candidate": {
+        "source_en_path": "extracted/undub/disc/SLUS_215.01",
+        "source_en_record_offset": 2938864,
+        "source_en_offset": 3536960,
+        "source_en_pointer_offsets": [
+          2938868
+        ],
+        "source_en": "[[Guidelines of Geo]\nGeo is the mascot for Del Ray. \nGeo represents the cities image\nand is used to help maintain \nDel Ray's positive reputation. \n\nTherefore, the following actions \nare strictly prohibited: \n\n1) Inappropriate comments:\nGeo must be admired and cherished \nby all. Geo is prohibited to say \nanything other than what is stated\nin the manual. Any emotional \ncomments or expressions are \nstrictly forbidden. Such actions \nmay cause a significant impact \non the city's reputation.\n \n2)Unacceptable behaviors: \nGeo must be nice to everyone. \nAny offensive behavior or \ninappropriate actions are \nnot allowed.",
+        "reason": "Same-index metadata match is insufficient: this US record reuses Guidelines of Geo, not the JP weather/influenza newspaper. No semantic newspaper match found."
+      },
+      "reason": "Независимая сверка: перевод только по JP без US семантической пары. Daily rainfall явным образом относится к 800 мм за23декабря, а не сумме с прошлых выходных; сохранены дата2010/12/24пятница, две статьи, новый штамм гриппа, рост пациентов с прошлых выходных, закрытие классов, не целых школ. Названия остаются проектными.",
+      "review_status": "independently_checked",
+      "name_status": "proposed_readings_preserved"
+    }
+  ],
+  "inventory_ui": [],
+  "counts": {
+    "new_items": 38,
+    "new_item_text_fields": 76,
+    "documents": 2,
+    "shared_model_definitions": 3
+  },
+  "open_questions": [
+    "No exact resource literal is treated as proof that the item is spawned or obtainable. Some definitions can be unused states or share a model.",
+    "Names Hoto/Hatsuka/Tomisaka/Nirasawa/GeoFrontier and roster names remain proposed until evidence fixes the reading.",
+    "Descriptions retain TP from JP; no UI texture or font changes and no layout shortening are part of this draft.",
+    "The newspaper has no semantic US pair; preserve the rejected Guidelines candidate only as audit evidence.",
+    "Independent meaning review is pending; no item/document is integrated in ISO or runtime checked."
+  ],
+  "runtime_verified": false,
+  "review": {
+    "date": "2026-11-27",
+    "status": "meaning_checked_with_proposed_readings",
+    "item_text_fields": 76,
+    "documents": 2,
+    "runtime_verified": false,
+    "build_verified": false,
+    "availability_policy": "Resource references unchanged; no spawn/grant/availability inferred. Battery model candidates 48/802/810 remain ambiguous.",
+    "newspaper_pairing_policy": "source_en remains null; rejected Geo Guidelines candidate is not a semantic newspaper pair.",
+    "roster_reading_policy": "Family/given-name order and all proposed name-reading statuses preserved."
+  },
+  "terminology_policy": "BT (Body Temperature) replaces JP TP in EN targets by user request 2026-11-27. Historical source text and previous wording remain unchanged."
+}

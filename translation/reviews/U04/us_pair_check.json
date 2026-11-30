@@ -1,0 +1,79 @@
+{
+  "segment": "U04",
+  "reviewer": "independent C",
+  "date": "2026-11-29",
+  "total_pairs_checked": 235,
+  "source_records_and_complete_table_scope": [
+    {
+      "file": "MEMORIES.BIN",
+      "edition": "jp",
+      "structural_count": 152,
+      "full_coverage": true,
+      "sha256": "4ba650e807f5f40c17e59ed007942d20b99320b54e6201dd6e114da62c842d17"
+    },
+    {
+      "file": "MEMORIES.BIN",
+      "edition": "undub",
+      "structural_count": 152,
+      "full_coverage": true,
+      "sha256": "ed903b3dc787550ce50b852e02071fce56c1939143feb5ece4e06a3017dd299f"
+    },
+    {
+      "file": "GAMERESULT.BIN",
+      "edition": "jp",
+      "structural_count": 83,
+      "full_coverage": true,
+      "sha256": "d39996ee13db8a67cc0f6cbc7c569ead9d4521cca529c5cda30b10be3d63c651"
+    },
+    {
+      "file": "GAMERESULT.BIN",
+      "edition": "undub",
+      "structural_count": 83,
+      "full_coverage": true,
+      "sha256": "58cb9c33951e250f5e7be9eab0dcaa8660c6c1611a29dbf57e4d95a3b025664a"
+    },
+    {
+      "file": "OMOIDE.BIN",
+      "edition": "jp",
+      "structural_count": 0,
+      "full_coverage": true,
+      "sha256": "25cbe0e205243afe400cc1ab57ab776d7956c1b953ece1e129efe78832bd51be"
+    },
+    {
+      "file": "OMOIDE.BIN",
+      "edition": "undub",
+      "structural_count": 0,
+      "full_coverage": true,
+      "sha256": "7d6bb60b77f823323e99de7eed1c79b5f949f717451a8e2f8dce28536ec48a17"
+    }
+  ],
+  "semantic_pair_review": "All235JP and all235US strings read independently with full table neighborhoods, including both complete36cell matrices, conclusions, modes/save/counts. Equal source offsets were not semantic evidence alone. Names/localizedplaces/USwrongtenses/missingqualifiers/differentunits/actions are divergences, not silently accepted translations.",
+  "non_equivalent_fragment_slots": [
+    "MEMORIES.BIN:record@0x00004040",
+    "MEMORIES.BIN:record@0x00004060"
+  ],
+  "fragment_explanation": "JP name/relation fragments and US relation/name are reordered in their localized slots. Their structural/table neighborhood correspondence is verified; individual slot texts are not semantic equivalents. Actual renderer ordering remains unproven.",
+  "source_check": {
+    "segment": "U04",
+    "mes": 0,
+    "unmarked": 235,
+    "resolved_choice_calls": 4,
+    "unresolved_choice_calls": [],
+    "items": 0,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 0,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "runtime_verified": false
+}

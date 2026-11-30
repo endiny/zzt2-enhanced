@@ -1,0 +1,56 @@
+{
+  "segment": "S07",
+  "scene_sources": [
+    "translation/segments/S07/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S07/unmarked.json"
+  ],
+  "item_source": "translation/segments/S07/items.json",
+  "required_item_keys": [
+    "ITEM_0510",
+    "ITEM_0145",
+    "ITEM_0415",
+    "ITEM_0416",
+    "ITEM_0461",
+    "ITEM_0463",
+    "ITEM_0464"
+  ],
+  "required_document_keys": [
+    "ITEM_0145:read"
+  ],
+  "required_inventory_ui_keys": [],
+  "expected_queue_item_keys": [
+    "ITEM_0053",
+    "ITEM_0181",
+    "ITEM_0415",
+    "ITEM_0416",
+    "ITEM_0461",
+    "ITEM_0463",
+    "ITEM_0464",
+    "ITEM_0510"
+  ],
+  "external_item_dependencies": [
+    "ITEM_0004",
+    "ITEM_0051",
+    "ITEM_0189",
+    "ITEM_0053",
+    "ITEM_0181"
+  ],
+  "source_files": [
+    "M1_07_00.BIN",
+    "M1_09_00.BIN"
+  ],
+  "status": "draft",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "source_hashes": "translation/segments/S07/source-hashes.json",
+  "open_checks": [
+    "Independent full JP review and coordinator English edit.",
+    "Resolve script/branch order and source speakers; direct menu audit finds no calls.",
+    "Bind pickup/use/read dispatch and exact disc item ID.",
+    "Actual windows, buffers and dynamic names; no universal39 limit.",
+    "Proposed Hasuno/Carton-kun/Satoshi and title spelling require coordinator consistency review."
+  ]
+}

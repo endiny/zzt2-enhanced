@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "segment": "S01",
+  "scope": "8 model candidates, not proof of pickup availability. All fields prepared in advance.",
+  "items": [
+    {
+      "key": "ITEM_0503",
+      "item_id": 503,
+      "global_table_index": 29,
+      "category": 1,
+      "model": "item_0503_cap_d_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2948932,
+      "jp": {
+        "name": "サンタ帽",
+        "description": "サンタクロースが身につけている\n幸せそうな帽子"
+      },
+      "source_en": {
+        "name": "Santa Hat",
+        "description": "The jolly red hat worn by Santa Claus."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2950852,
+      "fields": {
+        "name": {
+          "offset": 3550144,
+          "pointer_offset": 2948948,
+          "source_en_offset": 3554880,
+          "source_en_pointer_offset": 2950868
+        },
+        "description": {
+          "offset": 3550160,
+          "pointer_offset": 2948952,
+          "source_en_offset": 3554896,
+          "source_en_pointer_offset": 2950872
+        }
+      },
+      "target_en": {
+        "name": "Santa Hat",
+        "description": "A jolly-looking hat worn by Santa Claus."
+      },
+      "reason": "Сохранено 幸せそうな; не добавлено отсутствующее в JP red.",
+      "availability_status": "model_in_S01_not_pickup_proof",
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0545",
+      "item_id": 545,
+      "global_table_index": 46,
+      "category": 1,
+      "model": "item_0545_coat_g_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2950224,
+      "jp": {
+        "name": "サンタコート",
+        "description": "サンタクロースが身につける\n幸せそうな男性用上着"
+      },
+      "source_en": {
+        "name": "Santa Coat",
+        "description": "The red coat worn by Santa Claus."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2952144,
+      "fields": {
+        "name": {
+          "offset": 3551744,
+          "pointer_offset": 2950240,
+          "source_en_offset": 3556672,
+          "source_en_pointer_offset": 2952160
+        },
+        "description": {
+          "offset": 3551760,
+          "pointer_offset": 2950244,
+          "source_en_offset": 3556688,
+          "source_en_pointer_offset": 2952164
+        }
+      },
+      "target_en": {
+        "name": "Santa Coat",
+        "description": "A jolly-looking men's coat worn by Santa Claus."
+      },
+      "reason": "Восстановлены 男性用 и 幸せそうな; не добавлен цвет US.",
+      "availability_status": "model_in_S01_not_pickup_proof",
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0558",
+      "item_id": 558,
+      "global_table_index": 83,
+      "category": 1,
+      "model": "item_0558_pants_f_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2953036,
+      "jp": {
+        "name": "サンタズボン",
+        "description": "サンタクロースが身につける\n幸せそうな男性用ズボン"
+      },
+      "source_en": {
+        "name": "Santa Pants",
+        "description": "The red pants worn by Santa Claus."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2954956,
+      "fields": {
+        "name": {
+          "offset": 3555664,
+          "pointer_offset": 2953052,
+          "source_en_offset": 3560480,
+          "source_en_pointer_offset": 2954972
+        },
+        "description": {
+          "offset": 3555680,
+          "pointer_offset": 2953056,
+          "source_en_offset": 3560496,
+          "source_en_pointer_offset": 2954976
+        }
+      },
+      "target_en": {
+        "name": "Santa Pants",
+        "description": "A jolly-looking pair of men's pants worn by Santa Claus."
+      },
+      "reason": "Восстановлены 男性用 и 幸せそうな; не добавлен цвет US.",
+      "availability_status": "model_in_S01_not_pickup_proof",
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0560",
+      "item_id": 560,
+      "global_table_index": 99,
+      "category": 1,
+      "model": "item_0560_shoes_g_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2954252,
+      "jp": {
+        "name": "サンタブーツ",
+        "description": "サンタクロースが身につける\n幸せそうな男性用ブーツ"
+      },
+      "source_en": {
+        "name": "Santa Boots ",
+        "description": "The boots worn by Santa Claus."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2956172,
+      "fields": {
+        "name": {
+          "offset": 3557328,
+          "pointer_offset": 2954268,
+          "source_en_offset": 3562112,
+          "source_en_pointer_offset": 2956188
+        },
+        "description": {
+          "offset": 3557344,
+          "pointer_offset": 2954272,
+          "source_en_offset": 3562128,
+          "source_en_pointer_offset": 2956192
+        }
+      },
+      "target_en": {
+        "name": "Santa Boots",
+        "description": "A jolly-looking pair of men's boots worn by Santa Claus."
+      },
+      "reason": "Восстановлены 男性用 и 幸せそうな.",
+      "availability_status": "model_in_S01_not_pickup_proof",
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0111",
+      "item_id": 111,
+      "global_table_index": 167,
+      "category": 3,
+      "model": "ITEM_0111_SHUTTER_OPEN.IMD",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2959420,
+      "jp": {
+        "name": "クランクハンドル",
+        "description": "取り付け口に挿入し\n動力を伝え器具を動作させる道具"
+      },
+      "source_en": {
+        "name": "Speed Handle",
+        "description": "A tool for actuating equipment\nthat fits into a socket."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2961340,
+      "fields": {
+        "name": {
+          "offset": 3563856,
+          "pointer_offset": 2959436,
+          "source_en_offset": 3569496,
+          "source_en_pointer_offset": 2961356
+        },
+        "description": {
+          "offset": 3563888,
+          "pointer_offset": 2959440,
+          "source_en_offset": 3569520,
+          "source_en_pointer_offset": 2961360
+        }
+      },
+      "target_en": {
+        "name": "Crank Handle",
+        "description": "A tool inserted into a socket to transmit force and operate a mechanism."
+      },
+      "reason": "クランクハンドル — crank handle; сохранён способ работы, US Speed Handle не принят.",
+      "availability_status": "model_in_S01_not_pickup_proof",
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0109",
+      "item_id": 109,
+      "global_table_index": 254,
+      "category": 11,
+      "model": "ITEM_0109_SPORTS_NEWS_PAPER.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2966032,
+      "jp": {
+        "name": "ＺＺスポーツ",
+        "description": "地域限定のスポーツ新聞"
+      },
+      "source_en": {
+        "name": "DR Sports",
+        "description": "A regional sports newspaper. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2967952,
+      "fields": {
+        "name": {
+          "offset": 3571280,
+          "pointer_offset": 2966048,
+          "source_en_offset": 3578000,
+          "source_en_pointer_offset": 2967968
+        },
+        "description": {
+          "offset": 3571296,
+          "pointer_offset": 2966052,
+          "source_en_offset": 3578016,
+          "source_en_pointer_offset": 2967972
+        }
+      },
+      "target_en": {
+        "name": "ZZ Sports",
+        "description": "A regional sports newspaper."
+      },
+      "reason": "Восстановлено название ZZ вместо US DR; описание US соответствует JP.",
+      "availability_status": "model_in_S01_not_pickup_proof",
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0128",
+      "item_id": 128,
+      "global_table_index": 257,
+      "category": 11,
+      "model": "ITEM_0128_NIRASAWA_DIARY.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2966260,
+      "jp": {
+        "name": "韮沢駅の日誌",
+        "description": "駅員室にあった日誌"
+      },
+      "source_en": {
+        "name": "Station Journal",
+        "description": "A journal that was found in a\nDowntown Station office."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2968180,
+      "fields": {
+        "name": {
+          "offset": 3571504,
+          "pointer_offset": 2966276,
+          "source_en_offset": 3578192,
+          "source_en_pointer_offset": 2968196
+        },
+        "description": {
+          "offset": 3571520,
+          "pointer_offset": 2966280,
+          "source_en_offset": 3578208,
+          "source_en_pointer_offset": 2968200
+        }
+      },
+      "target_en": {
+        "name": "Nirasawa Stn. Log",
+        "description": "A journal found in the station office."
+      },
+      "reason": "Восстановлено имя станции в названии; описание JP не повторяет название станции.",
+      "availability_status": "model_in_S01_not_pickup_proof",
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0406",
+      "item_id": 406,
+      "global_table_index": 291,
+      "category": 14,
+      "model": "ITEM_0406_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2968844,
+      "jp": {
+        "name": "モノレール車両コンパス",
+        "description": "富坂市を走る懸垂式モノレール、\n「ジオライナー」を模したコンパス"
+      },
+      "source_en": {
+        "name": "Monorail Compass",
+        "description": "A compass designed after the suspended\nmonorail that operates in Del Ray. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2970764,
+      "fields": {
+        "name": {
+          "offset": 3574528,
+          "pointer_offset": 2968860,
+          "source_en_offset": 3581728,
+          "source_en_pointer_offset": 2970780
+        },
+        "description": {
+          "offset": 3574560,
+          "pointer_offset": 2968864,
+          "source_en_offset": 3581760,
+          "source_en_pointer_offset": 2970784
+        }
+      },
+      "target_en": {
+        "name": "Monorail Compass",
+        "description": "A compass modeled after the Geo Liner, the suspended monorail that runs through Tomisaka."
+      },
+      "reason": "Восстановлены JP Tomisaka и Geo Liner, опущенный в US.",
+      "availability_status": "model_in_S01_not_pickup_proof",
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    }
+  ],
+  "documents": [
+    {
+      "key": "ITEM_0128:read",
+      "item_id": 128,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2937232,
+      "offset": 3537488,
+      "pointer_offsets": [
+        2937236
+      ],
+      "jp": "韮沢駅日誌\n\n１２月２３日\n天気　　 雨\n利用者数 １９８,２７３人\n\nクリスマスを前日に控え、駅も\nクリスマス一色になっている。\n沿線のマンションのベランダ\nにも豪華なイルミネーションが\nたくさん彩られている。 ",
+      "jp_raw_hex": "944291f2897793fa8e8f0a0a825082518c8e8251825293fa0a93568b438140814020894a0a979897708ed29094208250825882572c825182568252906c0a0a834e838a8358837d835882f0914f93fa82c98d5482a68141897782e00a834e838a8358837d835888ea904682c982c882c182c482a282e981420a898890fc82cc837d839383568387839382cc837883898393835f0a82c982e08d8b89d882c88343838b837e836c815b83568387839382aa0a82bd82ad82b382f18dca82e782ea82c482a282e9814220",
+      "target_en": "Nirasawa Stn. Log\n\nDecember 23\nWeather: Rain\nPassengers: 198,273\n\nWith Christmas just a day away, the station is full of Christmas decorations. The balconies of apartment buildings along the line are also adorned with plenty of elaborate lights.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped",
+      "reason": "Прямой перевод JP: сохранены дата, погода, число пассажиров и украшенные балконы вдоль линии.",
+      "item_binding_status": "matching_document_title_needs_read_dispatch_confirmation",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_text_needs_native_paging",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0109:read",
+      "item_id": 109,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2937296,
+      "offset": 3537840,
+      "pointer_offsets": [
+        2937300
+      ],
+      "jp": "ＺＺスポーツ\n\n絶対本命　タナベルマンゴー！\n\n田辺知事が保有する、\n競走馬「タナベルマンゴー」が\n韮沢競馬最終レースに出走する\n\n最新オッズはダントツ１番人気\n市の発展と同様に、田辺知事に\n期待を寄せる人は多いようだ",
+      "jp_raw_hex": "827982798358837c815b83630a0a90e291ce967b96bd8140835e83698378838b837d83938353815b81490a0a936395d3926d8e9682aa95db974c82b782e981410a8ba39196946e8175835e83698378838b837d83938353815b817682aa0a944291f28ba3946e8dc58f49838c815b835882c98f6f919682b782e90a0a8dc5905683498362835982cd835f839383678363825094d4906c8b430a8e7382cc94ad935782c693af976c82c98141936395d3926d8e9682c90a8afa91d282f08af182b982e9906c82cd91bd82a282e682a482be",
+      "target_en": "ZZ Sports\n\nTanabel Mango: The Clear Favorite!\n\nGovernor Tanabe's racehorse, Tanabel Mango, will run in the final race at Nirasawa Racecourse.\n\nThe latest odds make it the overwhelming favorite. As with the city's development, many people seem to be placing their hopes in Governor Tanabe.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped",
+      "reason": "Прямой перевод полного JP-документа о лошади губернатора и скачках. Tanabel Mango — рабочая романизация タナベルマンゴー, не подтверждённое официальное написание. S01-R06: удалено обоснование о дате и пассажирах соседнего журнала.",
+      "item_binding_status": "matching_document_title_needs_read_dispatch_confirmation",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_text_needs_native_paging",
+      "runtime_verified": false
+    }
+  ],
+  "inventory_ui": []
+}

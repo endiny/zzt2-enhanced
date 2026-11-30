@@ -1,0 +1,90 @@
+{
+  "segment": "S17",
+  "reviewer": "/root/reviewer",
+  "status": "full_review_and_changed_targets_recheck_completed",
+  "findings": [
+    {
+      "id": "S17-R01",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "M3_15_00.BIN:MES_03_15_00_050_EVE"
+      ],
+      "jp": [
+        "本多、君の悪い癖だぞ\n記者は物事を決め付けて見てはいけない"
+      ],
+      "current_en": [
+        "Honda, that's a bad habit of yours.\nA reporter mustn't approach things with a fixed conclusion."
+      ],
+      "source_en": [
+        "It's your bad habit. A reporter can't\nlook at things only from 1 perspective."
+      ],
+      "proposed_en": [
+        "Honda, that's a bad habit of yours.\nA reporter mustn't look at things with their mind already made up."
+      ],
+      "reason_ru": "Approach things with a fixed conclusion — тяжёлая калька. Новая конструкция сохраняет именно взгляд на факты с заранее принятым решением 決め付けて見て, а не только поспешность. Наставление старшего коллеги не превращается в отдельное раскрытие mentor/teacher; упрёк плохой привычке сохранён.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Honda, that's a bad habit of yours.\nA reporter mustn't look at things with their mind already made up."
+      ]
+    },
+    {
+      "id": "S17-R02",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "ITEM_0441:description"
+      ],
+      "jp": [
+        "悲劇のカメラマン・デビッドゴールドマンを\n裏方として支えた女性のコンパス"
+      ],
+      "current_en": [
+        "A compass of the woman who supported the ill-fated photographer David Goldman behind the scenes."
+      ],
+      "source_en": [
+        "A compass crafted after the assistant \nfor David Goldman."
+      ],
+      "proposed_en": [
+        "A compass featuring the woman who supported the ill-fated photographer David Goldman behind the scenes."
+      ],
+      "reason_ru": "A compass of the woman — буквальная, малоплавная конструкция. Featuring естественно связывает персонажа с сувенирным компасом, не добавляет отношения жены/любовницы/ученицы. Сохранены 悲劇/裏方/支えた, прямое JPимяDavidGoldman, неUSYukoDavid. Не добавляется неизвестное имя женщины или официальный латинский title.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "A compass featuring the woman who supported the ill-fated photographer David Goldman behind the scenes."
+      ]
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "S17-C01",
+      "keys": [
+        "ITEM_0441:name"
+      ],
+      "jp": "激写ガール　コンパス",
+      "status": "project_title_pending_official",
+      "reason_ru": "Photo Girl Compass допустимая проектная передача фото-названия激写ガール; не объявлять official title или доказанным названием женщины. 激写 — энергичная/удачная съёмка, не просто её профессия; USAssistantCompass не обязан определять имя. Никакой внешней канонической идентификации здесь не выполнялось."
+    },
+    {
+      "id": "S17-C02",
+      "keys": [
+        "M3_15_00.BIN:MES_03_15_00_037_EVE",
+        "M3_15_00.BIN:MES_03_15_00_038_EVE"
+      ],
+      "status": "contextual_address_equivalent_checked",
+      "reason_ru": "Sir до раскрытия фамилии037, Mr.Sudo после038 сохраняют рабочую старшинство/почтительность先輩 без inventedmentor/family и без раннегоMasayuki. Это культурный компромисс, не буквальное воинское звание."
+    },
+    {
+      "id": "S17-C03",
+      "keys": [
+        "M3_15_00.BIN:MES_03_15_00_014_EVE"
+      ],
+      "status": "context_checked_static_not_runtime",
+      "reason_ru": "ВJPсубъект опущен; I не переписан вyou по одной интуиции:014metadata0x01000009совпадает с012ответомNegishi, отличается от013вопроса0x01000002;USтожеI. Это статическая поддержка ответа, не runtimeголос. Не выводить биографию за пределами неработаетвShintomi."
+    },
+    {
+      "id": "S17-C04",
+      "status": "source_runtime_pending",
+      "reason_ru": "PhotoGirl441/Flashlight25 модели не доказывают pickup; четырёхотношенийкпрощанию и разных просьбобоплате исполнение/получение денег не подтверждены. Timingunknown, окна/буферы/динамика pending. Нет назначенных документов; отсутствие иныхdispatchне доказано."
+    }
+  ]
+}

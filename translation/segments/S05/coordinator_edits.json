@@ -1,0 +1,48 @@
+{
+  "scope": "All43MES+27unmarked+10item fields read with JP, full context and branches. R01/R02 accepted; south area edited to south side for naturalness.",
+  "changes": [
+    {
+      "key": "MES_01_05_02_091_EVE",
+      "jp": "はい！　[PIF,1]さん！",
+      "before": "Yes! [PIF,1]!",
+      "after": "Yes, [PIF,1]!",
+      "finding": "S05-R01"
+    },
+    {
+      "key": "MES_01_05_02_053_EVE",
+      "jp": "はい！　[PL]さん！",
+      "before": "Yes! [PL]!",
+      "after": "Yes, [PL]!",
+      "finding": "S05-R01"
+    },
+    {
+      "key": "MES_01_05_02_086_EVE",
+      "jp": "はい！　[PL]さん！",
+      "before": "Yes! [PL]!",
+      "after": "Yes, [PL]!",
+      "finding": "S05-R01"
+    },
+    {
+      "key": "MES_01_05_02_087_EVE",
+      "jp": "はい！　[PIF,1]さん！",
+      "before": "Yes! [PIF,1]!",
+      "after": "Yes, [PIF,1]!",
+      "finding": "S05-R01"
+    },
+    {
+      "key": "MES_01_05_02_063_EVE",
+      "jp": "はい\n私は南側の方を探してきますね",
+      "before": "Okay! I'll search the south area.",
+      "after": "Okay! I'll search the south side.",
+      "finding": "coordinator_editorial_063"
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037660",
+      "jp": "あんなところにあるなんて…",
+      "before": "To think it's in a place like that...",
+      "after": "I can't believe it's in a place like that...",
+      "finding": "S05-R02"
+    }
+  ],
+  "independent_recheck": "pending"
+}

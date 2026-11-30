@@ -1,0 +1,71 @@
+{
+  "segment": "S11",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "status": "both_edits_independently_verified",
+  "checks": [
+    {
+      "key": "MES_02_07_00_126_EVE",
+      "jp": "お兄ちゃん…",
+      "target_en": "Big bro...",
+      "status": "independently_verified",
+      "reason_ru": "Реакция Юко на известие о смерти брата: отдельно стоящий ласковый оклик お兄ちゃん, как принятые S08 оклики. Big bro сохраняет старшинство/ласковость; раннее имя не добавляется. Это редакторская интерпретация эмоционального фрагмента, не ошибка факта."
+    },
+    {
+      "key": "MES_02_07_00_172_EVE",
+      "jp": "ごめん　君に、田辺知事の秘書だってこと\n隠してたわけじゃないんだ…",
+      "target_en": "I'm sorry. I wasn't trying to hide the fact\nthat I'm Governor Tanabe's secretary...",
+      "status": "independently_verified",
+      "reason_ru": "Hide the fact that — естественная конструкция. Получатель уже очевиден в диалоге; секретарь/губернатор и отсутствие намеренного сокрытия сохраняются."
+    }
+  ],
+  "neighbor_context": [
+    "MES123–128",
+    "MES169–176"
+  ],
+  "all227_JP_unchanged": true,
+  "only2_journaled_targets_changed": true,
+  "final_source_sha256": {
+    "translation/segments/S11/author-source-check.json": "f08670856f7f1171a83a5ba666aac20d7979ca9b03d39b11278907c93c99d679",
+    "translation/segments/S11/binding_questions.json": "06c216bec7c5f9c6149743071426e3907b61f95e86db0496b3021b52e8ae555a",
+    "translation/segments/S11/choice-evidence.json": "5eade67f062d32fc766e269a92dabf51d279a94cd0cea2c9e37f3ea94e22e31a",
+    "translation/segments/S11/coordinator_edits.json": "3076cad32fc1c93e32d79b941ae2b46d70c7164f1082487c9fa1a7bc68127b42",
+    "translation/segments/S11/items.json": "15cf603e6efb2ccf410816cb14b26b8a2e8c62b8db883eca23afa6b04596df9a",
+    "translation/segments/S11/manifest.json": "af72d0228acc1237ca9309298617d6dd30f926fc88d35a01d98a32f643019840",
+    "translation/segments/S11/reuse-evidence.json": "d9f8f50012996336166714573719215312dec7653c4a553ee20cf5c766d137ca",
+    "translation/segments/S11/scene.json": "9c53504d9149314e23602f07089ae1ad5890f742d24b456d4cea6636a007a8a0",
+    "translation/segments/S11/source-hashes.json": "3c54b350b18b75462e161b93eb819bd62fb7938dcc7562633048cee3be67896d",
+    "translation/segments/S11/timing_status.json": "d6ba1bd89bbf1835a141ac498e3dbd700a20badb65f6491ed617f5d01028dd3c",
+    "translation/segments/S11/unmarked.json": "b49ab230732a6f9a9bfb12cb124e52654ef5540e06cc76f6c5d4f9b58a9913b7",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_07_00.BIN": "0b3ba3fbaa9b2cb9d7a038a45566e6205d48e795ed4fcbf584295943c2601551",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_07_00.BIN": "2182cb0cd85fba46c6a5cfea98facbd3d6520ebe4b9be06ca0c1f0083183a193"
+  },
+  "canonical_JP_target_sha256": "e34d072b1b0feae1d2cd2a92b0f41970e623d31346072873f5cf0c24f810e786",
+  "source_check": {
+    "segment": "S11",
+    "mes": 105,
+    "unmarked": 122,
+    "resolved_choice_calls": 9,
+    "unresolved_choice_calls": [],
+    "items": 0,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 31,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "context_questions_retained": true,
+  "timing_status": "unknown",
+  "layout_verified": false,
+  "build_verified": false,
+  "runtime_verified": false
+}

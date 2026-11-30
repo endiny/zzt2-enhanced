@@ -1,0 +1,349 @@
+{
+  "segment": "S19",
+  "status": "draft",
+  "items": [
+    {
+      "key": "ITEM_0447",
+      "item_id": 447,
+      "global_table_index": 332,
+      "category": 14,
+      "model": "ITEM_0447_COMPASS.imd",
+      "record_offset": 2971960,
+      "jp": {
+        "name": "生あったかいコンパス",
+        "description": "生あたたかく、トロトロのコンパス"
+      },
+      "source_en": {
+        "name": "Rubber Compass",
+        "description": "A compass designed with rubber for \na flexibility and ease of use."
+      },
+      "target_en": {
+        "name": "Lukewarm Compass",
+        "description": "A lukewarm, gooey compass."
+      },
+      "fields": {
+        "name": {
+          "offset": 3579936,
+          "pointer_offset": 2971976,
+          "jp_raw_hex": "90b682a082c182bd82a982a28352839383708358",
+          "source_en_offset": 3586856,
+          "source_en_pointer_offset": 2973896,
+          "source_en_raw_hex": "52756262657220436f6d70617373"
+        },
+        "description": {
+          "offset": 3579968,
+          "pointer_offset": 2971980,
+          "jp_raw_hex": "90b682a082bd82bd82a982ad81418367838d8367838d82cc8352839383708358",
+          "source_en_offset": 3586880,
+          "source_en_pointer_offset": 2973900,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420776974682072756262657220666f72200a6120666c65786962696c69747920616e642065617365206f66207573652e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0447",
+        "item_id": 447,
+        "jp": {
+          "index": 332,
+          "item_id": 447,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971960,
+          "name": {
+            "offset": 3579936,
+            "text": "生あったかいコンパス",
+            "raw_hex": "90b682a082c182bd82a982a28352839383708358",
+            "pointer_offset": 2971976
+          },
+          "description": {
+            "offset": 3579968,
+            "text": "生あたたかく、トロトロのコンパス",
+            "raw_hex": "90b682a082bd82bd82a982ad81418367838d8367838d82cc8352839383708358",
+            "pointer_offset": 2971980
+          },
+          "model": {
+            "offset": 3580016,
+            "text": "ITEM_0447_COMPASS.imd",
+            "raw_hex": "4954454d5f303434375f434f4d504153532e696d64",
+            "pointer_offset": 2972004
+          }
+        },
+        "source_en": {
+          "index": 332,
+          "item_id": 447,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973880,
+          "name": {
+            "offset": 3586856,
+            "text": "Rubber Compass",
+            "raw_hex": "52756262657220436f6d70617373",
+            "pointer_offset": 2973896
+          },
+          "description": {
+            "offset": 3586880,
+            "text": "A compass designed with rubber for \na flexibility and ease of use.",
+            "raw_hex": "4120636f6d706173732064657369676e656420776974682072756262657220666f72200a6120666c65786962696c69747920616e642065617365206f66207573652e",
+            "pointer_offset": 2973900
+          },
+          "model": {
+            "offset": 3586960,
+            "text": "ITEM_0447_COMPASS.imd",
+            "raw_hex": "4954454d5f303434375f434f4d504153532e696d64",
+            "pointer_offset": 2973924
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_03_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0448",
+      "item_id": 448,
+      "global_table_index": 333,
+      "category": 14,
+      "model": "ITEM_0448_COMPASS.imd",
+      "record_offset": 2972036,
+      "jp": {
+        "name": "みんこコンパス",
+        "description": "２本足で立つ、ネコ型のコンパス"
+      },
+      "source_en": {
+        "name": "Cat Compass",
+        "description": "A compass designed to resemble \na family's favorite feline."
+      },
+      "target_en": {
+        "name": "Minko Compass",
+        "description": "A cat-shaped compass standing on two legs."
+      },
+      "fields": {
+        "name": {
+          "offset": 3580040,
+          "pointer_offset": 2972052,
+          "jp_raw_hex": "82dd82f182b18352839383708358",
+          "source_en_offset": 3586984,
+          "source_en_pointer_offset": 2973972,
+          "source_en_raw_hex": "43617420436f6d70617373"
+        },
+        "description": {
+          "offset": 3580064,
+          "pointer_offset": 2972056,
+          "jp_raw_hex": "8251967b91ab82c597a782c28141836c83528c5e82cc8352839383708358",
+          "source_en_offset": 3587008,
+          "source_en_pointer_offset": 2973976,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65200a612066616d696c792773206661766f726974652066656c696e652e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0448",
+        "item_id": 448,
+        "jp": {
+          "index": 333,
+          "item_id": 448,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972036,
+          "name": {
+            "offset": 3580040,
+            "text": "みんこコンパス",
+            "raw_hex": "82dd82f182b18352839383708358",
+            "pointer_offset": 2972052
+          },
+          "description": {
+            "offset": 3580064,
+            "text": "２本足で立つ、ネコ型のコンパス",
+            "raw_hex": "8251967b91ab82c597a782c28141836c83528c5e82cc8352839383708358",
+            "pointer_offset": 2972056
+          },
+          "model": {
+            "offset": 3580096,
+            "text": "ITEM_0448_COMPASS.imd",
+            "raw_hex": "4954454d5f303434385f434f4d504153532e696d64",
+            "pointer_offset": 2972080
+          }
+        },
+        "source_en": {
+          "index": 333,
+          "item_id": 448,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973956,
+          "name": {
+            "offset": 3586984,
+            "text": "Cat Compass",
+            "raw_hex": "43617420436f6d70617373",
+            "pointer_offset": 2973972
+          },
+          "description": {
+            "offset": 3587008,
+            "text": "A compass designed to resemble \na family's favorite feline.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65200a612066616d696c792773206661766f726974652066656c696e652e",
+            "pointer_offset": 2973976
+          },
+          "model": {
+            "offset": 3587072,
+            "text": "ITEM_0448_COMPASS.imd",
+            "raw_hex": "4954454d5f303434385f434f4d504153532e696d64",
+            "pointer_offset": 2974000
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M4_03_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0043",
+      "item_id": 43,
+      "global_table_index": 141,
+      "category": 4,
+      "model": "item_0043_SOUKO_KEY.imd",
+      "record_offset": 2957444,
+      "jp": {
+        "name": "体育館のカギ",
+        "description": "体育館の外につながる扉のカギ"
+      },
+      "source_en": {
+        "name": "Gymnasium Key",
+        "description": "A key to the door that leads\noutside of the gymnasium."
+      },
+      "target_en": {
+        "name": "Gym Key",
+        "description": "A key to the door leading outside the gym."
+      },
+      "fields": {
+        "name": {
+          "offset": 3561472,
+          "pointer_offset": 2957460,
+          "jp_raw_hex": "91cc88e78ad982cc834a834d",
+          "source_en_offset": 3566800,
+          "source_en_pointer_offset": 2959380,
+          "source_en_raw_hex": "47796d6e617369756d204b6579"
+        },
+        "description": {
+          "offset": 3561488,
+          "pointer_offset": 2957464,
+          "jp_raw_hex": "91cc88e78ad982cc8a4f82c982c282c882aa82e994e082cc834a834d",
+          "source_en_offset": 3566816,
+          "source_en_pointer_offset": 2959384,
+          "source_en_raw_hex": "41206b657920746f2074686520646f6f722074686174206c656164730a6f757473696465206f66207468652067796d6e617369756d2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0043",
+        "item_id": 43,
+        "jp": {
+          "index": 141,
+          "item_id": 43,
+          "category": 4,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2957444,
+          "name": {
+            "offset": 3561472,
+            "text": "体育館のカギ",
+            "raw_hex": "91cc88e78ad982cc834a834d",
+            "pointer_offset": 2957460
+          },
+          "description": {
+            "offset": 3561488,
+            "text": "体育館の外につながる扉のカギ",
+            "raw_hex": "91cc88e78ad982cc8a4f82c982c282c882aa82e994e082cc834a834d",
+            "pointer_offset": 2957464
+          },
+          "model": {
+            "offset": 3561520,
+            "text": "item_0043_SOUKO_KEY.imd",
+            "raw_hex": "6974656d5f303034335f534f554b4f5f4b45592e696d64",
+            "pointer_offset": 2957488
+          }
+        },
+        "source_en": {
+          "index": 141,
+          "item_id": 43,
+          "category": 4,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2959364,
+          "name": {
+            "offset": 3566800,
+            "text": "Gymnasium Key",
+            "raw_hex": "47796d6e617369756d204b6579",
+            "pointer_offset": 2959380
+          },
+          "description": {
+            "offset": 3566816,
+            "text": "A key to the door that leads\noutside of the gymnasium.",
+            "raw_hex": "41206b657920746f2074686520646f6f722074686174206c656164730a6f757473696465206f66207468652067796d6e617369756d2e",
+            "pointer_offset": 2959384
+          },
+          "model": {
+            "offset": 3566880,
+            "text": "item_0043_SOUKO_KEY.imd",
+            "raw_hex": "6974656d5f303034335f534f554b4f5f4b45592e696d64",
+            "pointer_offset": 2959408
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated",
+      "model_status": "absent_textual_candidate",
+      "source_mes_keys": [
+        "MES_04_03_00_184_EVE"
+      ],
+      "source_unmarked_keys": [
+        "M4_03_00.BIN:record@0x00045ED0"
+      ],
+      "item_binding_questions": [
+        "184 gives gym door key verbally,45ED0 says Gym Key used; matching item43catalog prepared as textual candidate, not exact grant/use code proof."
+      ]
+    }
+  ],
+  "documents": [],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0004",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0119",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0449",
+      "source": "translation/segments/S18/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    }
+  ],
+  "runtime_verified": false
+}

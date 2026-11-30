@@ -1,0 +1,79 @@
+# S18 — Nishizaki, школа, Higa и Henmi
+
+Автор/root. JP-first197MES/135unmarked доUS, затемвсеимеющиесяUSпары,
+30новых/10внешнихitemfields и4полныхJPдокумента. USдокументынепопарены;
+соседниесмещениянеприравниваются. ДвафайлаAREA04/M4_02:19менюполностью
+разрешены; sourceSHA/livebytes/pointers/commands проверены, неreview.
+
+AREA04skill101–109: announcementevacuategym/повторIrepeat, Ayanoиothers
+закрываютвcleaningsupplycupboard; непростоlocker, неновыйUSwheregoing.
+102и105фрагментыодноговоспоминания, прочитанывместе.110–121NatsumiHiga
+представляетсякакstudentteacherсегодня, paleness/silence.113–119bullying
+обвинениевсамомсуществовании, неUSeverythingyoudo.122–127intruder/teach
+lesson/неприходи, неUSновоеuglybitch.136–145yakisobabun/powerdynamic,
+небезликийlunch/лишнийUSbitch.170/147–150письмоAyano:securitylock/dawdle/
+keyinstaffroom; отчётподготовленполностьювMES, неfakeinventoryreadID.
+
+128–135/155–164жестокоеунижениеинамёкинасамоубийство/исчезновение,
+ценностьжизни/досадностьживогочеловека. Не смягченыдоUSnofriends/forgive
+youforbeingyou; не добавлено конкретногометода/прямойкомандыкоторойнетJP.
+153vaultingboxforced,154stop. Играразрешаетзлые/странныеchoices; перевод
+ихневыдаётзаодобрение/фактическоеповедениеперсонажа.
+
+M4_02/006–036: память/четыререакциикAyano/учительницаспрашиваетимя
+иinjury, evacuation/collapsingwall.051–071/183–185Henmiугрожающий
+диалогснаблюдениемсмоментаenrollment/wish/никтонаидёт; у многихнетUS
+MESпары. ИменаHenmi/NatsumiHiga/Ayanoпроектныеизnames.csv. Не превращать
+этовgraphicновоесобытие илиофициальнуюроманизацию. PLнеподменятьименем.
+
+077–080/193–199реакциивины/обиды/мести/избеганиявоспоминаний, всеальтернативы.
+081–108Higaподpiano: gethelp/findtool/apologeticabandon/cursewithoutgrudge.
+Последнийchoiceсохраняетненавистьреплики093, хотяpromptбезреальнойобиды;
+неисправлятьхарактеригры.096twiceпокаecho, позже155–165историяCapitalIsland.
+109–127пятьрассказоввclassroom: bullying/search/checkothers/asleep/silence,
+122–123неприниматьсамостоятельныерисковыерешения/беспокойствовсех.
+118principal, неUSparents.124sleep/125bigfutureявнаяирония, неUSTired.
+
+134–179: evacuation/helicopteruncertainty/teachingplacement/бойфренд/
+CapitalIsland/пятьлет/гибельшколыгородаparkhome/steadiness/триbadluck
+реакциииsupportiveчетвёртая. JPformerlyboyfriendнеподтверждён,154Iwonder
+неUSpainfultotalk.174обязательноsurvive,175намёкнаcausingdisasterнепрямой
+curseUS.178nothingworsevsUSworkingtogether.209staffroomфрагмент, неновыйkey.
+
+JPblank280/273/210/211/216/222–225сохраненыASCIIspaceузкимфлагом,
+несмотрянаUSновыедействия/реакции. Nativeunknownbehavior неразрешает
+считатьUSконтентJPисточником. Остальныемногочисленныеoil/pianochoices
+изunmarkedполностьюсохранены, безнепрошенныхсокращенийилиэвфемизмов.
+
+AREA04unmarked1D80–1EA0дневниковыевоспоминания, потомразныесценыпоздних
+ветвей: заражённые/помощь/Ayanoизвинение/учителя/эвакуация/разныегерои.
+Не объявлятьресурснуюгруппуточнойграницейсценыиливсегодневника.
+Переводfluэтоговорящийсчитаетнеобычным, немедицинскийфактнашегорецензента.
+2E80/2F50/3420–3460субъектынеустановлены, genericpronouns/draft.
+
+## Предметы и read candidates
+
+20models15new30fields5external10fields. Horse/teacher/oil/hosereadне
+выводитьизодногомоделя.4readmatchingcontent/title:259schoolnewspaper
+2CD330/257reportcard2CD350/256journal2CD370/258lecture2CD390. Exact
+read-dispatch/itemgrantpending. Первые3заголовкаиlectureпонятны, но
+присутствие4recordнепоказываетихвэтомплейтесте.
+
+NewspaperKirameki/Tomisho — проектныеназвание/аббревиатура富商, неofficial.
+大手建設会社の御令嬢 переведеноdraftowner'sdaughter, рольownerнуждается
+внезависимойсверке, невыдаватьеёзаexplicitJP. Horsefive/trainsnow/
+topten2010votes/nextmonth/suspiciousperson/buddytravelfull. Reportcard
+счастливыедрузья/смех — оценкаучителя, неистинноеотсутствиеbullying.
+JournalfirstpersonнеприравниваетсяNishizaki; teacherHenmiприshowingnice
+sideнеубираетсяиззаугроздругойветки. LectureJan16,2011,17:00CivicHall/
+GovernorSoichiroTanabe/StrongLeader/GeoFrontierCompletionточноJP.
+
+Nativeparserсырогодрафта:259pages266/279/214,257184/262доComments:
+коррекции,256285,258196байт; всеunder419, ноfinalrerunпослеeditorial,
+dynamicPIL/PIFbudget/реальныеширины/разбиение/timingpending. Не windowapproval.
+44xcompassnamesсохраняютJP:geometrydoublecompass/yakisobunnotUShotdog/
+SpelunkerTeacherслабыйteacherсhelmetнеUSconstructionworker.
+
+Всеtimingunknown/intervalsunknown. НикакихновыхMES/displays/ISO/activebank/
+RU/extractedchanges. Точка: полнаяindependentreviewпослеS17, connectedEN
+edit/recheck/SHA. JSONcurrent, prepare_draft.py/TSVисторическиечерновики.

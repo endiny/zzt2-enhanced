@@ -1,0 +1,959 @@
+{
+  "segment": "G02-B",
+  "reviewer": "/root/author_u independent of root author",
+  "method": "Full assigned JP group read before targets, then complete US/EN comparison and connected menus/labels, then original source checker. No source checker treated as semantic approval.",
+  "coverage": [
+    {
+      "key": "SLPS_256.06:record@0x002DC420",
+      "jp": "韮沢区  第一地下施設Ｂ４",
+      "source_en": "Convention Center B4",
+      "target_en": "Nirasawa Ward, Underground Facility 1, B4",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC440",
+      "jp": "韮沢区  第一地下施設Ｂ４",
+      "source_en": "Convention Center B4",
+      "target_en": "Nirasawa Ward, Underground Facility 1, B4",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC460",
+      "jp": "韮沢区  第一地下施設Ｂ４",
+      "source_en": "Convention Center B4",
+      "target_en": "Nirasawa Ward, Underground Facility 1, B4",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC480",
+      "jp": "韮沢区  第一地下施設Ｂ３",
+      "source_en": "Convention Center B3",
+      "target_en": "Nirasawa Ward, Underground Facility 1, B3",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC4A0",
+      "jp": "韮沢区  第一地下施設Ｂ１",
+      "source_en": "Convention Center B1",
+      "target_en": "Nirasawa Ward, Underground Facility 1, B1",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC4C0",
+      "jp": "韮沢区　ジオセクション",
+      "source_en": "Downtown Geo",
+      "target_en": "Nirasawa Ward, Geo Section",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC4E0",
+      "jp": "P　A　P　C　O",
+      "source_en": "ICON Shopping Mall",
+      "target_en": "PAPCO",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC500",
+      "jp": "韮沢駅周辺",
+      "source_en": "Downtown Station Area",
+      "target_en": "Nirasawa Station Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC520",
+      "jp": "韮沢駅周辺(北側)",
+      "source_en": "Downtown Station North",
+      "target_en": "Nirasawa Station Area (North Side)",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC540",
+      "jp": "韮沢駅構内",
+      "source_en": "Downtown Station Inside",
+      "target_en": "Inside Nirasawa Station",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC560",
+      "jp": "韮沢駅構内２Ｆ",
+      "source_en": "Downtown Station 2F",
+      "target_en": "Nirasawa Station 2F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC580",
+      "jp": "韮沢駅　地下１階",
+      "source_en": "Downtown Station B1",
+      "target_en": "Nirasawa Station B1",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC5A0",
+      "jp": "韮沢駅　地下２階",
+      "source_en": "Downtown Station B2",
+      "target_en": "Nirasawa Station B2",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC5C0",
+      "jp": "富坂西I.C.",
+      "source_en": "Del Ray West Junction",
+      "target_en": "Tomisaka West Interchange",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC5E0",
+      "jp": "柿沼S.A.",
+      "source_en": "Historic Rest Area",
+      "target_en": "Kakinuma Service Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC600",
+      "jp": "富坂東I.C.",
+      "source_en": "Del Ray East Junction",
+      "target_en": "Tomisaka East Interchange",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC620",
+      "jp": "アンジェリーナ",
+      "source_en": "Angelina",
+      "target_en": "Angelina",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC640",
+      "jp": "アンジェリーナ　１Ｆ",
+      "source_en": "Angelina 1F",
+      "target_en": "Angelina 1F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC660",
+      "jp": "アンジェリーナ　２Ｆ",
+      "source_en": "Angelina 2F",
+      "target_en": "Angelina 2F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC680",
+      "jp": "アンジェリーナ　周辺",
+      "source_en": "Angelina Area",
+      "target_en": "Angelina Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC6A0",
+      "jp": "椿ケアセンター",
+      "source_en": "Mission Care Center",
+      "target_en": "Tsubaki Care Center",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC6C0",
+      "jp": "富坂市民公園",
+      "source_en": "Del Ray Inner Park",
+      "target_en": "Tomisaka Civic Park",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC6E0",
+      "jp": "中央ジオセクション２",
+      "source_en": "Central Geo District",
+      "target_en": "Central Geo Section 2",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC700",
+      "jp": "富坂駅 周辺",
+      "source_en": "Del Ray Station Area",
+      "target_en": "Tomisaka Station Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC720",
+      "jp": "富坂駅",
+      "source_en": "Del Ray Station",
+      "target_en": "Tomisaka Station",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC740",
+      "jp": "富坂駅　４番ホーム",
+      "source_en": "Del Ray Platform",
+      "target_en": "Tomisaka Station, Platform 4",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC760",
+      "jp": "富坂市民災害センター",
+      "source_en": "Del Ray Relief Center",
+      "target_en": "Tomisaka Civic Disaster Center",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC780",
+      "jp": "富坂市民災害センター１Ｆ",
+      "source_en": "Del Ray Relief Center 1F",
+      "target_en": "Tomisaka Civic Disaster Center 1F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC7A0",
+      "jp": "富坂市民災害センター２Ｆ",
+      "source_en": "Del Ray Relief Center 2F",
+      "target_en": "Tomisaka Civic Disaster Center 2F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC7C0",
+      "jp": "韮沢警察署",
+      "source_en": "Geo Police Station",
+      "target_en": "Nirasawa Police Station",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC7E0",
+      "jp": "韮沢警察署　留置所",
+      "source_en": "Police Station Jail",
+      "target_en": "Nirasawa Police Station Detention Facility",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC800",
+      "jp": "韮沢警察署周辺",
+      "source_en": "Police Station Area",
+      "target_en": "Nirasawa Police Station Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC820",
+      "jp": "ジオシティ　韮沢駅周辺",
+      "source_en": "Geo City Downtown Area",
+      "target_en": "Geo City, Nirasawa Station Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC840",
+      "jp": "韮沢駅周辺",
+      "source_en": "Downtown Station Area",
+      "target_en": "Nirasawa Station Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC860",
+      "jp": "韮沢駅　地下１階",
+      "source_en": "Downtown Station B1",
+      "target_en": "Nirasawa Station B1",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC880",
+      "jp": "韮沢駅　地下２階",
+      "source_en": "Downtown Station B2",
+      "target_en": "Nirasawa Station B2",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC8A0",
+      "jp": "羽代川トンネル 周辺",
+      "source_en": "Hudson Tunnel Area",
+      "target_en": "Haneshiro River Tunnel Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC8C0",
+      "jp": "羽代川トンネル前",
+      "source_en": "Hudson Tunnel Entrance",
+      "target_en": "In Front of Haneshiro River Tunnel",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC8E0",
+      "jp": "羽代川トンネル",
+      "source_en": "Hudson Tunnel",
+      "target_en": "Haneshiro River Tunnel",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC900",
+      "jp": "レジデンス市ノ谷",
+      "source_en": "Landmark Apartments",
+      "target_en": "Residence Ichinotani",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC920",
+      "jp": "レジデンス市ノ谷　４Ｆ",
+      "source_en": "Landmark Apartments 4F",
+      "target_en": "Residence Ichinotani 4F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC940",
+      "jp": "レジデンス市ノ谷　１Ｆ",
+      "source_en": "Landmark Apartments 1F",
+      "target_en": "Residence Ichinotani 1F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC960",
+      "jp": "レジデンス市ノ谷　周辺",
+      "source_en": "Landmark Apartments Area",
+      "target_en": "Residence Ichinotani Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC980",
+      "jp": "レジデンス市ノ谷　Ｂ１",
+      "source_en": "Landmark Apartments B1",
+      "target_en": "Residence Ichinotani B1",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC9A0",
+      "jp": "レジデンス市ノ谷　Ｂ２",
+      "source_en": "Landmark Apartments B2",
+      "target_en": "Residence Ichinotani B2",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC9C0",
+      "jp": "アンジェリーナ",
+      "source_en": "Angelina",
+      "target_en": "Angelina",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC9E0",
+      "jp": "アンジェリーナ　１Ｆ",
+      "source_en": "Angelina 1F",
+      "target_en": "Angelina 1F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCA00",
+      "jp": "アンジェリーナ　２Ｆ",
+      "source_en": "Angelina 2F",
+      "target_en": "Angelina 2F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCA20",
+      "jp": "アンジェリーナ　周辺",
+      "source_en": "Angelina Area",
+      "target_en": "Angelina Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCA40",
+      "jp": "奥富ダム",
+      "source_en": "Cascade Dam",
+      "target_en": "Okutomi Dam",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCA60",
+      "jp": "コンビニ　周辺",
+      "source_en": "Convenience Store Area",
+      "target_en": "Convenience Store Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCA80",
+      "jp": "韮沢ジオセクション",
+      "source_en": "Downtown",
+      "target_en": "Nirasawa Geo Section",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCAA0",
+      "jp": "韮沢署",
+      "source_en": "Geo Police Station",
+      "target_en": "Nirasawa Police Station",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCAC0",
+      "jp": "韮沢駅周辺",
+      "source_en": "Downtown Station Area",
+      "target_en": "Nirasawa Station Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCAE0",
+      "jp": "韮沢駅構内",
+      "source_en": "Downtown Station Inside",
+      "target_en": "Inside Nirasawa Station",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCB00",
+      "jp": "韮沢駅構内２Ｆ",
+      "source_en": "Downtown Station 2F",
+      "target_en": "Nirasawa Station 2F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCB20",
+      "jp": "韮沢駅地下パーキング",
+      "source_en": "Downtown Station Parking",
+      "target_en": "Nirasawa Station Underground Parking",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCB40",
+      "jp": "レジデンス市ノ谷　周辺",
+      "source_en": "Landmark Apartments Area",
+      "target_en": "Residence Ichinotani Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCB60",
+      "jp": "レジデンス市ノ谷　４Ｆ",
+      "source_en": "Landmark Apartments 4F",
+      "target_en": "Residence Ichinotani 4F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCB80",
+      "jp": "レジデンス市ノ谷　１Ｆ",
+      "source_en": "Landmark Apartments 1F",
+      "target_en": "Residence Ichinotani 1F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCBA0",
+      "jp": "レジデンス市ノ谷　Ｂ１",
+      "source_en": "Landmark Apartments B1",
+      "target_en": "Residence Ichinotani B1",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCBC0",
+      "jp": "レジデンス市ノ谷　Ｂ２",
+      "source_en": "Landmark Apartments B2",
+      "target_en": "Residence Ichinotani B2",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCBE0",
+      "jp": "新富製薬周辺",
+      "source_en": "NorCal Factory Area",
+      "target_en": "Shintomi Pharmaceuticals Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCC00",
+      "jp": "新富製薬　修理工場",
+      "source_en": "NorCal Factory",
+      "target_en": "Shintomi Pharmaceuticals Repair Shop",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCC20",
+      "jp": "新富製薬　新薬研究棟Ｂ１",
+      "source_en": "NorCal R&D Dept.",
+      "target_en": "Shintomi Pharmaceuticals New Drug Research Building B1",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCC40",
+      "jp": "新富製薬　本部　１Ｆ",
+      "source_en": "NorCal HQ 1F",
+      "target_en": "Shintomi Pharmaceuticals Headquarters 1F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCC60",
+      "jp": "新富製薬　本部　２Ｆ",
+      "source_en": "NorCal HQ 2F",
+      "target_en": "Shintomi Pharmaceuticals Headquarters 2F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCC80",
+      "jp": "泉ニュータウン",
+      "source_en": "Discovery Heights",
+      "target_en": "Izumi New Town",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCCA0",
+      "jp": "泉ニュータウン",
+      "source_en": "Discovery Heights",
+      "target_en": "Izumi New Town",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCCC0",
+      "jp": "富坂商業高等学校",
+      "source_en": "Del Ray High School",
+      "target_en": "Tomisaka Commercial High School",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCCE0",
+      "jp": "アンジェリーナ",
+      "source_en": "Angelina",
+      "target_en": "Angelina",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCD00",
+      "jp": "アンジェリーナ　１Ｆ",
+      "source_en": "Angelina 1F",
+      "target_en": "Angelina 1F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCD20",
+      "jp": "アンジェリーナ　２Ｆ",
+      "source_en": "Angelina 2F",
+      "target_en": "Angelina 2F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCD40",
+      "jp": "アンジェリーナ　周辺",
+      "source_en": "Angelina Area",
+      "target_en": "Angelina Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCD60",
+      "jp": "押根峠",
+      "source_en": "Cascade Pass",
+      "target_en": "Oshine Pass",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCD80",
+      "jp": "奥富ダム",
+      "source_en": "Cascade Dam",
+      "target_en": "Okutomi Dam",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCDA0",
+      "jp": "富坂駅",
+      "source_en": "Del Ray Station",
+      "target_en": "Tomisaka Station",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCDC0",
+      "jp": "富坂商業高等学校",
+      "source_en": "Del Ray High School",
+      "target_en": "Tomisaka Commercial High School",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCDE0",
+      "jp": "富坂商業高等学校　１Ｆ",
+      "source_en": "Del Ray School 1F",
+      "target_en": "Tomisaka Commercial High School 1F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCE00",
+      "jp": "富坂商業高等学校　２Ｆ",
+      "source_en": "Del Ray School 2F",
+      "target_en": "Tomisaka Commercial High School 2F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCE20",
+      "jp": "富坂商業高等学校　３Ｆ",
+      "source_en": "Del Ray School 3F",
+      "target_en": "Tomisaka Commercial High School 3F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCE40",
+      "jp": "コンビニ　周辺",
+      "source_en": "Convenience Store Area",
+      "target_en": "Convenience Store Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCE60",
+      "jp": "泉ニュータウン",
+      "source_en": "Discovery Heights Area",
+      "target_en": "Izumi New Town",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCE80",
+      "jp": "レジデンス市ノ谷　４Ｆ",
+      "source_en": "Landmark Apartments 4F",
+      "target_en": "Residence Ichinotani 4F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCEA0",
+      "jp": "泉ニュータウン",
+      "source_en": "Discovery Heights Area",
+      "target_en": "Izumi New Town",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCEC0",
+      "jp": "アンジェリーナ",
+      "source_en": "Angelina",
+      "target_en": "Angelina",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCEE0",
+      "jp": "アンジェリーナ　１Ｆ",
+      "source_en": "Angelina 1F",
+      "target_en": "Angelina 1F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCF00",
+      "jp": "アンジェリーナ　２Ｆ",
+      "source_en": "Angelina 2F",
+      "target_en": "Angelina 2F",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCF20",
+      "jp": "アンジェリーナ　周辺",
+      "source_en": "Angelina Area",
+      "target_en": "Angelina Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCF40",
+      "jp": "白衣の男の部屋",
+      "source_en": "Ivan's Room",
+      "target_en": "Room of the Man in White",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCF60",
+      "jp": "自分が住んでいた部屋",
+      "source_en": "Apartment",
+      "target_en": "The Room I Used to Live In",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCF80",
+      "jp": "中央ジオセクション２",
+      "source_en": "Central Geo District",
+      "target_en": "Central Geo Section 2",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCFA0",
+      "jp": "中央ジオセクション２",
+      "source_en": "Central Geo District",
+      "target_en": "Central Geo Section 2",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCFC0",
+      "jp": "変電所",
+      "source_en": "Substation",
+      "target_en": "Substation",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DCFE0",
+      "jp": "富坂駅 周辺",
+      "source_en": "Del Ray Station Area",
+      "target_en": "Tomisaka Station Area",
+      "verdict": "accepted_meaning_and_English_with_runtime_exceptions",
+      "finding": null,
+      "JP_US_pair_independently_read": true,
+      "original_command_sequence_checked": true
+    }
+  ],
+  "total": 95,
+  "runtime_verified": false
+}

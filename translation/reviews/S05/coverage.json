@@ -1,0 +1,1436 @@
+{
+  "segment": "S05",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "independent_of_author": true,
+  "coverage_counts": {
+    "mes": 43,
+    "unmarked": 27,
+    "item_fields": 10,
+    "total": 80
+  },
+  "source_hashes": {
+    "translation/segments/S05/author-source-check.json": "6b9bc3af1d29dba2d76cdd980270031fef9cea1d1d39b7e596dfb7381eb20c2f",
+    "translation/segments/S05/choice-evidence.json": "4aaee28174181b392100645fdbe2e641ab36d9ace727f77308b5cf578e496651",
+    "translation/segments/S05/items.json": "faecf23f924959e9250f1381528dddb96b3300a70b21372b0aec4c9f70cf4c28",
+    "translation/segments/S05/manifest.json": "10ca97a57638bbadc11c89c2d5474b13127988228985f6a54ee2f448646a0054",
+    "translation/segments/S05/scene.json": "6b4c27b2fc9a2c8185609ac5859ca5d6585265d28b11916aac849f185350252a",
+    "translation/segments/S05/source-hashes.json": "6b39ac255bd959d498b2589e2ee06f60e8b7c7808c621eb588d6ca2d0022f15b",
+    "translation/segments/S05/unmarked.json": "a4a5c9f05436d3fc127c3cf4a3daa16f620636a397f73f711f965756695a9419",
+    "translation/segments/S05/context.md": "823e1d82d7ad0ac1a6e9a53b2cb4558a90c088381ff438b3dfdc941510b88bae",
+    "translation/segments/S05/author-notes.md": "6135424147ec2a792be5a681bf43110ce34f1d828dd0e5e1d6f84cbf150ec4a6",
+    "translation/segments/S05/prepare_sources.py": "2e43dd399e30c506da2a21d01eb55bff11af6e4f6c20bce31f36ca9c5cea8550",
+    "translation/glossary/chapter1_terms.json": "d444c9114fdee33dbb67f164853104f794faec117a4cf47867b6fe7a6f034882",
+    "translation/glossary/names.csv": "555f487704e6fef68ad7b5c246b20be4c5fbd544310b363f0de529d730e9dcba",
+    "translation/glossary/places.csv": "660c5c05083853bbcfab53d3aa59c7def7a630828a97771dcd57bd6385ac3568",
+    "translation/segments/S02/items.json": "a753a522ab8ae2ed798ad2eb4271a312c16be42ad8d7384a7f2afc7fa9017a18",
+    "translation/chapter1/resource_item_candidates.json": "7f2e0a2383cb6c0a3fe467a0417737b38db1f35bf50adc2bce1ee361e0a86569",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_05_02.BIN": "45a8a7d51d94354e05b66075938fdb69d35f01b2f04a9170d80d271cdebb8bd0",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_05_02.BIN": "4848402c51a0bef66ff70a835ad5a944e362ab026690fef3e3ccb843db17920e",
+    "translation/segments/S04/scene.json": "9de5c35bf369461f01f585be4e5302a195617d6748ff70e7ed90b3b91e04ce30"
+  },
+  "entries": [
+    {
+      "key": "MES_01_05_02_044_EVE",
+      "category": "MES",
+      "jp": "あ…！　あれが…",
+      "reviewed_target_en": "Ah...! That's...",
+      "source_en": "Look! Over there!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_045_EVE",
+      "category": "MES",
+      "jp": "？　どうしたの？",
+      "reviewed_target_en": "Huh? What is it?",
+      "source_en": "Huh? What is it? ",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_046_EVE",
+      "category": "MES",
+      "jp": "あれが…\nケアセンターだと思うんですけど…",
+      "reviewed_target_en": "I think...\nthat's the Care Center...",
+      "source_en": "I think that's the Mission Care Center.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_050_EVE",
+      "category": "MES",
+      "jp": "これじゃあ、もう行ってもムダかも…",
+      "reviewed_target_en": "From the look of it, there may be no point going there now...",
+      "source_en": "We may be too late...",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_051_EVE",
+      "category": "MES",
+      "jp": "えっ　そんなこと\nとにかく行ってみましょう",
+      "reviewed_target_en": "What? Don't say that.\nLet's go there anyway.",
+      "source_en": "No, please don't say that.\nLet's go there and see what's happening.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_052_EVE",
+      "category": "MES",
+      "jp": "とにかく行ってみないとわからないよ\n行くだけ行ってみよう！",
+      "reviewed_target_en": "We won't know until we get there.\nLet's at least try!",
+      "source_en": "It doesn't look good, but we don't know\nanything for sure until we get there.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_091_EVE",
+      "category": "MES",
+      "jp": "はい！　[PIF,1]さん！",
+      "reviewed_target_en": "Yes! [PIF,1]!",
+      "source_en": "[PL], let's go!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [
+        "S05-R01"
+      ],
+      "result": "minor_editorial_correction_proposed",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_053_EVE",
+      "category": "MES",
+      "jp": "はい！　[PL]さん！",
+      "reviewed_target_en": "Yes! [PL]!",
+      "source_en": "[PL], let's go!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [
+        "S05-R01"
+      ],
+      "result": "minor_editorial_correction_proposed",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_086_EVE",
+      "category": "MES",
+      "jp": "はい！　[PL]さん！",
+      "reviewed_target_en": "Yes! [PL]!",
+      "source_en": "[PL], let's go!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [
+        "S05-R01"
+      ],
+      "result": "minor_editorial_correction_proposed",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_087_EVE",
+      "category": "MES",
+      "jp": "はい！　[PIF,1]さん！",
+      "reviewed_target_en": "Yes! [PIF,1]!",
+      "source_en": "[PIF,1], let's go!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [
+        "S05-R01"
+      ],
+      "result": "minor_editorial_correction_proposed",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_054_EVE",
+      "category": "MES",
+      "jp": "早く行った方がいい\n急ごう！",
+      "reviewed_target_en": "We'd better get there quickly.\nLet's hurry!",
+      "source_en": "We need to hurry!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_092_EVE",
+      "category": "MES",
+      "jp": "はい、[PIF,1]さん",
+      "reviewed_target_en": "Yes, [PIF,1].",
+      "source_en": "[PL], let's go!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_055_EVE",
+      "category": "MES",
+      "jp": "はい、[PL]さん",
+      "reviewed_target_en": "Yes, [PL].",
+      "source_en": "[PL], let's go!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_088_EVE",
+      "category": "MES",
+      "jp": "はい、[PL]さん",
+      "reviewed_target_en": "Yes, [PL].",
+      "source_en": "[PL], let's go!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_089_EVE",
+      "category": "MES",
+      "jp": "はい、[PIF,1]さん",
+      "reviewed_target_en": "Yes, [PIF,1].",
+      "source_en": "[PIF,1], let's go!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_093_EVE",
+      "category": "MES",
+      "jp": "でも、[PIF,1]さん　あそこまで\nどうやって行けばいいんでしょう…？",
+      "reviewed_target_en": "But, [PIF,1],\nhow are we going to get over there...?",
+      "source_en": "[PL], how do we get over there?",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_056_EVE",
+      "category": "MES",
+      "jp": "でも、[PL]さん　あそこまで\nどうやって行けばいいんでしょう…？",
+      "reviewed_target_en": "But, [PL],\nhow are we going to get over there...?",
+      "source_en": "[PL], how do we get over there?",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_082_EVE",
+      "category": "MES",
+      "jp": "でも、[PL]さん　あそこまで\nどうやって行けばいいんでしょう…？",
+      "reviewed_target_en": "But, [PL],\nhow are we going to get over there...?",
+      "source_en": "[PL], how do we get over there?",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_083_EVE",
+      "category": "MES",
+      "jp": "でも、[PIF,1]さん　あそこまで\nどうやって行けばいいんでしょう…？",
+      "reviewed_target_en": "But, [PIF,1],\nhow are we going to get over there...?",
+      "source_en": "[PIF,1], how do we get over there?",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_057_EVE",
+      "category": "MES",
+      "jp": "水の上を渡ることができれば\nいいんですけど…　何かないですかね…？",
+      "reviewed_target_en": "If only we could cross the water...\nIsn't there something we could use...?",
+      "source_en": "The fastest way is to cross the water.\nIs there any way we can do that? ",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_060_EVE",
+      "category": "MES",
+      "jp": "じゃあ　一緒に何か方法がないかを探そう",
+      "reviewed_target_en": "All right, let's look together\nfor a way to get there.",
+      "source_en": "All right, let's look together for \nsomething we can use. ",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_061_EVE",
+      "category": "MES",
+      "jp": "はい",
+      "reviewed_target_en": "Okay!",
+      "source_en": "Okay!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_062_EVE",
+      "category": "MES",
+      "jp": "じゃあ　手分けして\n何か方法がないかを探そう",
+      "reviewed_target_en": "All right, let's split up\nand look for a way to get there.",
+      "source_en": "All right, let's split up and look \nfor something we can use. ",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_063_EVE",
+      "category": "MES",
+      "jp": "はい\n私は南側の方を探してきますね",
+      "reviewed_target_en": "Okay! I'll search the south area.",
+      "source_en": "Okay! I'll search the south area.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_018_EVE",
+      "category": "MES",
+      "jp": "すみませーん\nどなたかいらっしゃいませんかー？",
+      "reviewed_target_en": "Hello!\nIs anyone here?",
+      "source_en": "Hello! Is anyone here? ",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_064_EVE",
+      "category": "MES",
+      "jp": "お願いです！　誰か！　誰かいませんかあ！",
+      "reviewed_target_en": "Please! Someone! Is anyone here?!",
+      "source_en": "We need help! \nAnybody here? Hello!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_094_EVE",
+      "category": "MES",
+      "jp": "[PIF,1]さん　こ、この貼り紙に…",
+      "reviewed_target_en": "[PIF,1], th-this notice says...",
+      "source_en": "[PL], look at this sign...",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_065_EVE",
+      "category": "MES",
+      "jp": "[PL]さん　こ、この貼り紙に…",
+      "reviewed_target_en": "[PL], th-this notice says...",
+      "source_en": "[PL], look at this sign...",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_084_EVE",
+      "category": "MES",
+      "jp": "[PL]さん　こ、この貼り紙に…",
+      "reviewed_target_en": "[PL], th-this notice says...",
+      "source_en": "[PL], look at this sign...",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_085_EVE",
+      "category": "MES",
+      "jp": "[PIF,1]さん　こ、この貼り紙に…",
+      "reviewed_target_en": "[PIF,1], th-this notice says...",
+      "source_en": "[PIF,1], look at this sign...",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_066_EVE",
+      "category": "MES",
+      "jp": "こちらの椿ケアセンターの患者と従業員は\n富坂市民公園に避難しました…　ですって！",
+      "reviewed_target_en": "It says the patients and staff of Tsubaki Care Center\nhave evacuated to Tomisaka Civic Park...!",
+      "source_en": "It says that the patients and staff \nevacuated to Del Ray Inner Park.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_067_EVE",
+      "category": "MES",
+      "jp": "とにかく、富坂市民公園に行こう！",
+      "reviewed_target_en": "Let's go to Tomisaka Civic Park!",
+      "source_en": "Let's go to Del Ray Inner Park!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_068_EVE",
+      "category": "MES",
+      "jp": "ええ　だけど、わたし、会ってどうすれば…",
+      "reviewed_target_en": "Yes, but I... What should I do when I see her...?",
+      "source_en": "Yeah, but... \nI'm still not sure I want to see her.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_072_EVE",
+      "category": "MES",
+      "jp": "会って謝るんだよ",
+      "reviewed_target_en": "Go and apologize to her.",
+      "source_en": "Apologize to her. ",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_073_EVE",
+      "category": "MES",
+      "jp": "でも、どうすれば…",
+      "reviewed_target_en": "But how...?",
+      "source_en": "What will she say?",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_074_EVE",
+      "category": "MES",
+      "jp": "大丈夫　君の気持ちは伝わるよ",
+      "reviewed_target_en": "Don't worry.\nShe'll understand how you feel.",
+      "source_en": "Don't worry. \nShe'll understand.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_075_EVE",
+      "category": "MES",
+      "jp": "そうだといいけど…",
+      "reviewed_target_en": "I hope so...",
+      "source_en": "I hope so...",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_076_EVE",
+      "category": "MES",
+      "jp": "君のお母さんの思い出を壊したんだよ？\n事故だって君のせいじゃないよ",
+      "reviewed_target_en": "She ruined your memories of your mother, didn't she?\nAnd the accident wasn't your fault either.",
+      "source_en": "She gave away your mother's dress \nand the accident wasn't your fault.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_077_EVE",
+      "category": "MES",
+      "jp": "会って心の中に溜め込んでることを\n全部ぶちまけてやれよ！",
+      "reviewed_target_en": "Go and let her have it!\nTell her everything you've been bottling up!",
+      "source_en": "When you see her, tell her everything\nyou've kept inside for all these years.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_078_EVE",
+      "category": "MES",
+      "jp": "そうかも…　しれないですけど…",
+      "reviewed_target_en": "That... may be true, but...",
+      "source_en": "Yeah, but...",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_079_EVE",
+      "category": "MES",
+      "jp": "とにかく、行けばわかるよ",
+      "reviewed_target_en": "Anyway, you'll know once you get there.",
+      "source_en": "You'll know once you see her.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_080_EVE",
+      "category": "MES",
+      "jp": "そうなのかしら…\nでも…　そうかもしれませんね",
+      "reviewed_target_en": "Do you think so...?\nBut... Maybe you're right.",
+      "source_en": "Do you think so? \nYeah... Maybe you're right. ",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "MES_01_05_02_081_EVE",
+      "category": "MES",
+      "jp": "よし！　行こう！",
+      "reviewed_target_en": "Okay! Let's go!",
+      "source_en": "Okay! Let's go!",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037020",
+      "category": "unmarked",
+      "jp": "これじゃあ、もう行ってもムダかも…",
+      "reviewed_target_en": "From the look of it, there may be no point going there now...",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037040",
+      "category": "unmarked",
+      "jp": "とにかく行ってみないとわからないよ",
+      "reviewed_target_en": "We won't know until we get there.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037060",
+      "category": "unmarked",
+      "jp": "早く行った方がいい",
+      "reviewed_target_en": "We'd better get there quickly.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x000372A0",
+      "category": "unmarked",
+      "jp": "藤宮と一緒に辺りを探してみる",
+      "reviewed_target_en": "Search the area with Fujimiya.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x000372C0",
+      "category": "unmarked",
+      "jp": "手分けして探してみよう",
+      "reviewed_target_en": "Let's split up and search.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037480",
+      "category": "unmarked",
+      "jp": "会って、謝るんだよ",
+      "reviewed_target_en": "Go and apologize to her.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x000374A0",
+      "category": "unmarked",
+      "jp": "はっきり文句を言うべきだよ",
+      "reviewed_target_en": "You should tell her exactly what you think.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x000374C0",
+      "category": "unmarked",
+      "jp": "とにかく、行けばわかるよ",
+      "reviewed_target_en": "Anyway, you'll know once you get there.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037620",
+      "category": "unmarked",
+      "jp": "ボート！ボートがありましたよ！",
+      "reviewed_target_en": "A boat! I found a boat!",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037640",
+      "category": "unmarked",
+      "jp": "ボートは見つかったんですけど…",
+      "reviewed_target_en": "I found a boat, but...",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037660",
+      "category": "unmarked",
+      "jp": "あんなところにあるなんて…",
+      "reviewed_target_en": "To think it's in a place like that...",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [
+        "S05-R02"
+      ],
+      "result": "minor_editorial_correction_proposed",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037680",
+      "category": "unmarked",
+      "jp": "あのボート…　使えそうですね…",
+      "reviewed_target_en": "That boat... It looks like we could use it...",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x000376A0",
+      "category": "unmarked",
+      "jp": "よし　これで上がれそうだ",
+      "reviewed_target_en": "All right, I should be able to get up now.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x000376C0",
+      "category": "unmarked",
+      "jp": "上がりますか？",
+      "reviewed_target_en": "Climb up?",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x000376E0",
+      "category": "unmarked",
+      "jp": "はい",
+      "reviewed_target_en": "Yes.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037700",
+      "category": "unmarked",
+      "jp": "いいえ",
+      "reviewed_target_en": "No.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037720",
+      "category": "unmarked",
+      "jp": "後戻りしている場合ではない",
+      "reviewed_target_en": "This is no time to turn back.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037740",
+      "category": "unmarked",
+      "jp": "こちらからはケアセンターに行けませんよ",
+      "reviewed_target_en": "We can't get to the Care Center this way.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037760",
+      "category": "unmarked",
+      "jp": "これ以上は持てそうにない",
+      "reviewed_target_en": "I don't think I can carry any more.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037780",
+      "category": "unmarked",
+      "jp": "公衆トイレだ\n今は特に用はないな",
+      "reviewed_target_en": "It's a public restroom.\nI don't need to use it right now.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x000377A0",
+      "category": "unmarked",
+      "jp": "この街の地図が貼られている",
+      "reviewed_target_en": "There's a map of the city posted here.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x000377C0",
+      "category": "unmarked",
+      "jp": "「町内ゲートボール大会　イブスペシャル」\n「２４日午後４時から公民館前公園で開催」",
+      "reviewed_target_en": "\"Neighborhood Gateball Tournament: Christmas Eve Special\"\n\"On the 24th at 4 p.m. in the park in front of the community center.\"",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x000377E0",
+      "category": "unmarked",
+      "jp": "「みんなで残そう繋がりのある町」\n「町内会には積極的に参加しましょう！」",
+      "reviewed_target_en": "\"Let's all keep our town a close-knit community\"\n\"Take an active part in the neighborhood association!\"",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037800",
+      "category": "unmarked",
+      "jp": "「公民館前公園」",
+      "reviewed_target_en": "\"Park in Front of the Community Center\"",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037820",
+      "category": "unmarked",
+      "jp": "カギがかかっている\n開きそうにない",
+      "reviewed_target_en": "It's locked.\nIt doesn't look like it'll open.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037840",
+      "category": "unmarked",
+      "jp": "カーテンが閉まっていて\n部屋の中はよく見えない",
+      "reviewed_target_en": "The curtains are closed.\nI can't see much inside the room.",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "M1_05_02.BIN:record@0x00037860",
+      "category": "unmarked",
+      "jp": "…１人で行くわけにもいかないな…",
+      "reviewed_target_en": "...I can't just go on alone...",
+      "source_en": null,
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0542:name",
+      "category": "item_field",
+      "jp": "ナース帽",
+      "reviewed_target_en": "Nurse's Cap",
+      "source_en": "Nurse's Cap",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0542:description",
+      "category": "item_field",
+      "jp": "女性看護士が身につける薄い生地の帽子",
+      "reviewed_target_en": "A thin fabric cap worn by female nurses.",
+      "source_en": "A thin, nurse's cap. ",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0613:name",
+      "category": "item_field",
+      "jp": "ナーススーツ",
+      "reviewed_target_en": "Nurse's Uniform",
+      "source_en": "Nurse's Uniform",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0613:description",
+      "category": "item_field",
+      "jp": "女性看護士が身につける\n清潔なイメージのワンピース",
+      "reviewed_target_en": "A clean-looking dress worn by female nurses.",
+      "source_en": "A nurse's one-piece uniform.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0524:name",
+      "category": "item_field",
+      "jp": "ジーンズ",
+      "reviewed_target_en": "Jeans",
+      "source_en": "Jeans",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0524:description",
+      "category": "item_field",
+      "jp": "はき古して色合いが絶妙になった\n男性用のジーンズ",
+      "reviewed_target_en": "Well-worn men's jeans faded to just the right shade.",
+      "source_en": "A pair of vintage men's jeans\nwith a perfect faded color.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0630:name",
+      "category": "item_field",
+      "jp": "レースアップ",
+      "reviewed_target_en": "Lace-up Boots",
+      "source_en": "Lace-up Boots",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0630:description",
+      "category": "item_field",
+      "jp": "野性的な編み上げデザインを施した\n女性用の長靴",
+      "reviewed_target_en": "Women's tall boots with a wild lace-up design.",
+      "source_en": "A tall pair of women's boots. ",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0412:name",
+      "category": "item_field",
+      "jp": "雪ウサギコンパス",
+      "reviewed_target_en": "Snow Rabbit Compass",
+      "source_en": "Rabbit Compass",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0412:description",
+      "category": "item_field",
+      "jp": "雪で作ったウサギをコンパスにしたもの\n温めすぎると溶けてしまうかも",
+      "reviewed_target_en": "A compass made from a rabbit sculpted out of snow. It might melt if you warm it too much.",
+      "source_en": "A compass crafted after a furry friend.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "finding_ids": [],
+      "result": "reviewed_no_additional_finding",
+      "layout_checked": false,
+      "runtime_checked": false
+    }
+  ],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0041",
+      "source": "translation/segments/S02/items.json",
+      "jp": {
+        "name": "栄養ドリンク",
+        "description": "短い間ＴＰの減少を防ぐ\n栄養を摂取し英気を養うドリンク剤"
+      },
+      "source_en": {
+        "name": "Energy Drink",
+        "description": "An invigorating drink that prevents BT\nfrom lowering for a short duration."
+      },
+      "reviewed_target_en": {
+        "name": "Energy Drink",
+        "description": "An invigorating nutritional drink that prevents BT from dropping for a short time."
+      },
+      "result": "dependency_snapshot_matches_no_additional_meaning_finding",
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0054",
+      "source": "translation/segments/S02/items.json",
+      "jp": {
+        "name": "チーズ",
+        "description": "調理した食べ物のトッピングとして使う\nとろけるチーズ"
+      },
+      "source_en": {
+        "name": "Cheese",
+        "description": "Rich, melting cheese that can be used\nas a tasty topping on cooked food."
+      },
+      "reviewed_target_en": {
+        "name": "Cheese",
+        "description": "Melting cheese used as a topping on cooked food."
+      },
+      "result": "dependency_snapshot_matches_no_additional_meaning_finding",
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0055",
+      "source": "translation/segments/S02/items.json",
+      "jp": {
+        "name": "バター",
+        "description": "調理した食べ物のトッピングとして使う\n濃厚な味わいのバター"
+      },
+      "source_en": {
+        "name": "Butter",
+        "description": "Creamy butter that can be used as a\nrich topping on cooked food."
+      },
+      "reviewed_target_en": {
+        "name": "Butter",
+        "description": "Rich butter used as a topping on cooked food."
+      },
+      "result": "dependency_snapshot_matches_no_additional_meaning_finding",
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0056",
+      "source": "translation/segments/S02/items.json",
+      "jp": {
+        "name": "卵",
+        "description": "調理した食べ物のトッピングとして使う\n栄養価の高い卵"
+      },
+      "source_en": {
+        "name": "Egg",
+        "description": "Highly nutritious egg that can be used\nas a topping on cooked food."
+      },
+      "reviewed_target_en": {
+        "name": "Egg",
+        "description": "A highly nutritious egg used as a topping on cooked food."
+      },
+      "result": "dependency_snapshot_matches_no_additional_meaning_finding",
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0057",
+      "source": "translation/segments/S02/items.json",
+      "jp": {
+        "name": "ガーリック",
+        "description": "調理した食べ物のトッピングとして使う\n刺激の強いガーリック"
+      },
+      "source_en": {
+        "name": "Garlic",
+        "description": "Strong smelling garlic that works well\nas a topping on cooked food. "
+      },
+      "reviewed_target_en": {
+        "name": "Garlic",
+        "description": "Pungent garlic used as a topping on cooked food."
+      },
+      "result": "dependency_snapshot_matches_no_additional_meaning_finding",
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0015",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "jp": {
+        "name": "富坂市指定ゴミ袋",
+        "description": "ビニールでできた白色のゴミ袋"
+      },
+      "source_en": {
+        "name": "Garbage Bag",
+        "description": "A white, plastic garbage bag."
+      },
+      "reviewed_target_en": {
+        "name": "Tomisaka-Approved Trash Bag",
+        "description": "A white plastic garbage bag."
+      },
+      "result": "dependency_snapshot_matches_no_additional_meaning_finding",
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "jp": {
+        "name": "使い捨てカイロ",
+        "description": "しばらくの間ＴＰの減少を防ぐ\n使い捨てで便利なカイロ"
+      },
+      "source_en": {
+        "name": "Heating Pad",
+        "description": "A disposable pocket warmer that stops\nBT from decreasing for a short duration."
+      },
+      "reviewed_target_en": {
+        "name": "Disposable Pocket Warmer",
+        "description": "A convenient disposable warmer that prevents BT from decreasing for a while."
+      },
+      "result": "dependency_snapshot_matches_no_additional_meaning_finding",
+      "runtime_checked": false
+    },
+    {
+      "key": "ITEM_0063",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "jp": {
+        "name": "ガムテープ",
+        "description": "強力な粘着力で\n物と物を繋ぎ合わせるテープ"
+      },
+      "source_en": {
+        "name": "Adhesive Tape ",
+        "description": "A strong, adhesive tape that works\ngreat for attaching things together. "
+      },
+      "reviewed_target_en": {
+        "name": "Adhesive Tape",
+        "description": "Strong adhesive tape for joining things together."
+      },
+      "result": "dependency_snapshot_matches_no_additional_meaning_finding",
+      "runtime_checked": false
+    }
+  ],
+  "external_field_count": 16,
+  "boundary_s04_checked": {
+    "previous_key": "MES_01_05_01_420_EVE",
+    "current_key": "MES_01_05_02_076_EVE",
+    "same_jp": true,
+    "same_target": true,
+    "full_previous_confession_read": true,
+    "script_transition_checked": false
+  },
+  "choices": {
+    "file": "M1_05_02.BIN",
+    "source_sha256": "45a8a7d51d94354e05b66075938fdb69d35f01b2f04a9170d80d271cdebb8bd0",
+    "load_base": 7617408,
+    "direct_calls": 4,
+    "resolved": [
+      {
+        "file": "M1_05_02.BIN",
+        "call_offset": 10872,
+        "target_va": 1912576,
+        "block_start": 10836,
+        "code_hex": "2d2000022d2840007800063c00b0c6247800073c20b0e7247800083c40b008252d480000c04b070c00000000",
+        "argument_values": [
+          7843840,
+          7843872,
+          7843904,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "options": [
+          {
+            "record_offset": 226432,
+            "pointer_offset": 226436,
+            "text_offset": 246800,
+            "jp": "会って、謝るんだよ",
+            "raw_hex": "89ef82c182c481418ed382e982f182be82e6",
+            "mes_id": null
+          },
+          {
+            "record_offset": 226464,
+            "pointer_offset": 226468,
+            "text_offset": 246832,
+            "jp": "はっきり文句を言うべきだよ",
+            "raw_hex": "82cd82c182ab82e895b68be582f08cbe82a482d782ab82be82e6",
+            "mes_id": null
+          },
+          {
+            "record_offset": 226496,
+            "pointer_offset": 226500,
+            "text_offset": 246864,
+            "jp": "とにかく、行けばわかるよ",
+            "raw_hex": "82c682c982a982ad81418d7382af82ce82ed82a982e982e6",
+            "mes_id": null
+          }
+        ],
+        "option_count": 3,
+        "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+      },
+      {
+        "file": "M1_05_02.BIN",
+        "call_offset": 19460,
+        "target_va": 1912576,
+        "block_start": 19432,
+        "code_hex": "2d2000022d2840007800063c60b2c6247800073c80b2e7242d400000c04b070c00000000",
+        "argument_values": [
+          7844448,
+          7844480,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "options": [
+          {
+            "record_offset": 227040,
+            "pointer_offset": 227044,
+            "text_offset": 245976,
+            "jp": "はい",
+            "raw_hex": "82cd82a2",
+            "mes_id": null
+          },
+          {
+            "record_offset": 227072,
+            "pointer_offset": 227076,
+            "text_offset": 247776,
+            "jp": "いいえ",
+            "raw_hex": "82a282a282a6",
+            "mes_id": null
+          }
+        ],
+        "option_count": 2,
+        "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+      },
+      {
+        "file": "M1_05_02.BIN",
+        "call_offset": 25924,
+        "target_va": 1912576,
+        "block_start": 25880,
+        "code_hex": "2d2000022d2840007800063ca0abc6247800023cc0ab42242d3840007800023ce0ab42242d4040002d480000c04b070c00000000",
+        "argument_values": [
+          7842720,
+          7842752,
+          7842784,
+          0,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "options": [
+          {
+            "record_offset": 225312,
+            "pointer_offset": 225316,
+            "text_offset": 244688,
+            "jp": "これじゃあ、もう行ってもムダかも…",
+            "raw_hex": "82b182ea82b682e182a0814182e082a48d7382c182c482e08380835f82a982e08163",
+            "mes_id": null
+          },
+          {
+            "record_offset": 225344,
+            "pointer_offset": 225348,
+            "text_offset": 244736,
+            "jp": "とにかく行ってみないとわからないよ",
+            "raw_hex": "82c682c982a982ad8d7382c182c482dd82c882a282c682ed82a982e782c882a282e6",
+            "mes_id": null
+          },
+          {
+            "record_offset": 225376,
+            "pointer_offset": 225380,
+            "text_offset": 244784,
+            "jp": "早く行った方がいい",
+            "raw_hex": "918182ad8d7382c182bd95fb82aa82a282a2",
+            "mes_id": null
+          }
+        ],
+        "option_count": 3,
+        "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+      },
+      {
+        "file": "M1_05_02.BIN",
+        "call_offset": 27136,
+        "target_va": 1912576,
+        "block_start": 27104,
+        "code_hex": "2d2000022d2840007800063c20aec6247800023c40ae42242d3840002d400000c04b070c00000000",
+        "argument_values": [
+          7843360,
+          7843392,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "options": [
+          {
+            "record_offset": 225952,
+            "pointer_offset": 225956,
+            "text_offset": 245840,
+            "jp": "藤宮と一緒に辺りを探してみる",
+            "raw_hex": "93a18b7b82c688ea8f8f82c995d382e882f0925482b582c482dd82e9",
+            "mes_id": null
+          },
+          {
+            "record_offset": 225984,
+            "pointer_offset": 225988,
+            "text_offset": 245872,
+            "jp": "手分けして探してみよう",
+            "raw_hex": "8ee895aa82af82b582c4925482b582c482dd82e682a4",
+            "mes_id": null
+          }
+        ],
+        "option_count": 2,
+        "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+      }
+    ],
+    "unresolved": []
+  },
+  "source_validation": {
+    "segment": "S05",
+    "mes": 43,
+    "unmarked": 27,
+    "resolved_choice_calls": 4,
+    "unresolved_choice_calls": [],
+    "items": 5,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 8,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "meaning_review_status": "completed_no_new_substantive_meaning_finding",
+  "english_editorial_status": "two_minor_findings_coordinator_pass_still_required",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_checked": false
+}

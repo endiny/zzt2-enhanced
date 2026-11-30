@@ -1,0 +1,70 @@
+{
+  "segment": "T01",
+  "reviewer": "independent C",
+  "author": "author_t01",
+  "status": "356new_and325context_text_keys_accepted_semantic_editorial_scope_only",
+  "counts": {
+    "new_MES": 236,
+    "new_unmarked": 120,
+    "existing_MES_context": 185,
+    "existing_unmarked_context": 140,
+    "total_text_keys": 681,
+    "additional_external_item_fields_read": 2,
+    "resolved_target_findings": 8,
+    "changed_targets_rechecked": 9,
+    "pending_target_findings": 0,
+    "encoding_blocker_records": 32,
+    "unresolved_choice_calls": 14
+  },
+  "canonical_sha256": {
+    "translation/segments/T01/scene.json": "13ba6f85652a625920bf82baae6fd7b04c89756d562908b935e1955f9b3a5b7c",
+    "translation/segments/T01/unmarked.json": "39b29df92aa94f7c95d59f515ce8becfd3f80f0dbf2838b3af089193c5d7752e",
+    "translation/segments/T01/manifest.json": "07b80eadd4bf2fc891894c679f70314226c6e19bd799b6970853670e9c2c21a4",
+    "translation/segments/T01/choice-evidence.json": "a6388e37724f25d2155bf11049cc30010397bd59cd85a1b33b0b6a5cac00022d",
+    "translation/scenes/area01_banquet.json": "18a392ac5d55f575b3dff6fd4d5b78ea93d8e2f61c7c8148a00c3f21e122d015",
+    "translation/chapter1/area01_unmarked.json": "210807e6c53a7b1b036074d574b73cbf858f7da7dd5a25497cec0ac81e1bb194",
+    "translation/chapter1/area01_unmarked_shared.json": "9ea0b4d64a9b3cdd26484650830e378ffa9b7afa14407e8a7eb1f9a875c9f07b",
+    "translation/chapter1/resource_item_candidates.json": "aae9198ca19dbeff8a92db4e3cc1a0e71531ab7b443a0129b853a9e118218767"
+  },
+  "coverage": "coverage.json",
+  "findings": "findings.json",
+  "recheck": "recheck.json",
+  "source_check": "source_check_after_edits.json",
+  "source_union": "source_union_check.json",
+  "limitations": [
+    {
+      "id": "C01",
+      "category": "encoding",
+      "status": "blocker",
+      "detail": "32 локальные записи сохраняют исходные ○×△□→. Банковая/шрифтовая поддержка не доказана."
+    },
+    {
+      "id": "C02",
+      "category": "source_execution",
+      "status": "pending",
+      "detail": "23 статически разрешённых вызова и 14 неразрешённых; реальные загруженные overlay и поведение не подтверждены."
+    },
+    {
+      "id": "C03",
+      "category": "layout_runtime",
+      "status": "pending",
+      "detail": "Реальные окна, динамические имена, выделение строк, буферы и автоматический тайминг не проверены. Новые displays/pages не одобрены."
+    },
+    {
+      "id": "C04",
+      "category": "source_context",
+      "status": "pending",
+      "detail": "Различия управления между JP и US и между JP-инструкциями сохранены; фактическое управление в игре не проверено."
+    },
+    {
+      "id": "C05",
+      "category": "terminology",
+      "status": "proposed_not_official",
+      "detail": "Английские локальные названия учреждений и изданий являются проектными решениями, не объявлены официальными."
+    }
+  ],
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "continuation": "Root acceptance ledger at exact final SHA; layout/encoding/callee/runtime remain separate open tasks. No ISO changes made."
+}

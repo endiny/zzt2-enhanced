@@ -1,0 +1,54 @@
+{
+  "segment": "S01",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "baseline_review": "translation/reviews/S01/coverage.json",
+  "previous_recheck": "translation/reviews/S01/recheck.json",
+  "manual_jp_recheck": "completed_one_new_capitalization_change",
+  "entries": [
+    {
+      "key": "MES_01_02_00_454_EVE",
+      "jp": "よし！　出してくれ！\n西インターチェンジに向かうぞ！",
+      "target_en": "All right! Let's go! We're heading to the West Interchange!",
+      "result": "accepted_matches_project_glossary_West_Interchange_not_official_brand_claim"
+    }
+  ],
+  "source_jp_unchanged": true,
+  "no_unreviewed_target_changes": true,
+  "total_actual_changes_from_original_review": 11,
+  "final_source_hashes": {
+    "translation/segments/S01/coordinator_edits.json": "fe7aa84e87b2c9bf259483711117d12e0a08df0ebde4692c8d61c00c8ee942d4",
+    "translation/segments/S01/item-link-evidence.json": "72a49c14d7b0b40639d75d06611fe115d094d308217184077d60d18823218b2e",
+    "translation/segments/S01/items.json": "9720ed1bc77923e5aedf9926049daa3b58c69faf959f2efcc3e471e4911b9253",
+    "translation/segments/S01/manifest.json": "9eabef12b3fb77f5833025b8cc0450f2f187cb431de790d655996488d69f037c",
+    "translation/segments/S01/scene.json": "4ce4423e1df57c6d32af4e8e998de9c3666e0ebdbaa4061e468e46bacc8dbf6c",
+    "translation/segments/S01/unmarked.json": "5825cc8b430fa3cbed20b793d850d21a8a0037d4c8cbdd6c9da696cdb63fe54d"
+  },
+  "glossary_sha256": "d444c9114fdee33dbb67f164853104f794faec117a4cf47867b6fe7a6f034882",
+  "reviewed_jp_target_sha256": "8f59fca6e212bf931da4930d32f8ace32a777888c7d02a7120a4bf02e749970b",
+  "source_validation": {
+    "segment": "S01",
+    "mes": 103,
+    "unmarked": 104,
+    "resolved_choice_calls": 11,
+    "unresolved_choice_calls": [],
+    "items": 8,
+    "documents": 2,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "remaining_question": "MES374 omitted object/gender context_pending",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_checked": false
+}

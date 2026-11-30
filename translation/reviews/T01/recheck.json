@@ -1,0 +1,121 @@
+{
+  "segment": "T01",
+  "reviewer": "independent C",
+  "status": "all9changes_accepted",
+  "entries": [
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_000_EVE",
+      "jp": "いらっしゃいませ\n富坂市民災害センターへようこそ",
+      "source_en": "Welcome to the Del Ray Relief Center. ",
+      "before": "Welcome.\nWelcome to the Tomisaka Civic Disaster Center.",
+      "after": "Welcome to the Tomisaka Civic Disaster Center.",
+      "verdict": "accepted_after_second_JP_and_connected_English_check",
+      "commands_and_dynamic_order": "unchanged",
+      "context": "Adjacent JP/EN tutorial/action lines or inspection/authority lines reread. No new display added."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_211_EVE",
+      "jp": "あなたは当センターを完全に攻略されました\nおめでとうございます！",
+      "source_en": "Congratulations! You have mastered all \nsimulations and performed flawlessly.",
+      "before": "You've completely mastered our center.\nCongratulations!",
+      "after": "You've mastered everything at our center.\nCongratulations!",
+      "verdict": "accepted_after_second_JP_and_connected_English_check",
+      "commands_and_dynamic_order": "unchanged",
+      "context": "Adjacent JP/EN tutorial/action lines or inspection/authority lines reread. No new display added."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_093_EVE",
+      "jp": "ジオくんがあんなところに…",
+      "source_en": "Geo is so far away...",
+      "before": "Geo is up there...",
+      "after": "Geo is over there...",
+      "verdict": "accepted_after_second_JP_and_connected_English_check",
+      "commands_and_dynamic_order": "unchanged",
+      "context": "Adjacent JP/EN tutorial/action lines or inspection/authority lines reread. No new display added."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_226_EVE",
+      "jp": "ぶら下がって　降りてみてください",
+      "source_en": "Try to hang and get down.",
+      "before": "Try hanging down and dropping off.",
+      "after": "Try hanging on, then dropping down.",
+      "verdict": "accepted_after_second_JP_and_connected_English_check",
+      "commands_and_dynamic_order": "unchanged",
+      "context": "Adjacent JP/EN tutorial/action lines or inspection/authority lines reread. No new display added."
+    },
+    {
+      "key": "AREA01.BIN:MES_NPC157_A01_038_VTALK",
+      "jp": "足場のない場所に走って移動すると\n「ジャンプ」することができます",
+      "source_en": "Run toward an edge to \"Jump\" over it.",
+      "before": "Run toward a gap in the footing\nto \"Jump.\"",
+      "after": "Run toward a gap\nto \"Jump.\"",
+      "verdict": "accepted_after_second_JP_and_connected_English_check",
+      "commands_and_dynamic_order": "unchanged",
+      "context": "Adjacent JP/EN tutorial/action lines or inspection/authority lines reread. No new display added."
+    },
+    {
+      "key": "AREA01.BIN:MES_NPC157_A01_054_VTALK",
+      "jp": "ぶら下がって、降りてみてください",
+      "source_en": "Try to hang and get down.",
+      "before": "Try hanging down and dropping off.",
+      "after": "Try hanging on, then dropping down.",
+      "verdict": "accepted_after_second_JP_and_connected_English_check",
+      "commands_and_dynamic_order": "unchanged",
+      "context": "Adjacent JP/EN tutorial/action lines or inspection/authority lines reread. No new display added."
+    },
+    {
+      "key": "M1_99_00.BIN:record@0x0006A780",
+      "jp": "ジオシティの設備を全面に押し出した、\n企業向けのＶＴＲのようだ",
+      "source_en": "It looks like a bad infomercial...",
+      "before": "It seems to be a corporate promotional video\nshowcasing Geo City's facilities.",
+      "after": "It seems to be a promotional video for businesses,\nshowcasing Geo City's facilities.",
+      "verdict": "accepted_after_second_JP_and_connected_English_check",
+      "commands_and_dynamic_order": "unchanged",
+      "context": "Adjacent JP/EN tutorial/action lines or inspection/authority lines reread. No new display added."
+    },
+    {
+      "key": "M1_99_00.BIN:record@0x0006AB80",
+      "jp": "掃除に使ったのか\n黒くにごった水が入っている",
+      "source_en": "There's dirty water in it.",
+      "before": "It's full of dark, cloudy water,\nperhaps used for cleaning.",
+      "after": "There's dark, cloudy water inside,\nperhaps used for cleaning.",
+      "verdict": "accepted_after_second_JP_and_connected_English_check",
+      "commands_and_dynamic_order": "unchanged",
+      "context": "Adjacent JP/EN tutorial/action lines or inspection/authority lines reread. No new display added."
+    },
+    {
+      "key": "AREA01.BIN:record@0x00018140",
+      "jp": "妻と子供は無事だろうか…",
+      "source_en": "I wonder if my family is safe...",
+      "before": "I wonder if my family is safe...",
+      "after": "I wonder if my wife and child are safe...",
+      "verdict": "accepted_after_second_JP_and_connected_English_check",
+      "commands_and_dynamic_order": "unchanged",
+      "context": "Adjacent JP/EN tutorial/action lines or inspection/authority lines reread. No new display added."
+    }
+  ],
+  "counts": {
+    "changed_local_MES": 6,
+    "changed_local_unmarked": 2,
+    "changed_external_unmarked": 1,
+    "unchanged_local_targets": 348,
+    "unchanged_external_targets": 324,
+    "all_JP_US_source_fields_unchanged": 681
+  },
+  "noncollateral": "Recursive local baseline diff: exactly 6 scene target_en + 2 unmarked target_en. All 325 authority objects compared with coverage source_entry: exactly one target_en delta. No other field changed.",
+  "family_grammar_note": "子供 does not prove singular/plural family composition. Child is a minimal grammatical rendering; no exact child count asserted.",
+  "source_check": "source_check_after_edits.json",
+  "canonical_sha256": {
+    "translation/segments/T01/scene.json": "13ba6f85652a625920bf82baae6fd7b04c89756d562908b935e1955f9b3a5b7c",
+    "translation/segments/T01/unmarked.json": "39b29df92aa94f7c95d59f515ce8becfd3f80f0dbf2838b3af089193c5d7752e",
+    "translation/segments/T01/manifest.json": "07b80eadd4bf2fc891894c679f70314226c6e19bd799b6970853670e9c2c21a4",
+    "translation/segments/T01/choice-evidence.json": "a6388e37724f25d2155bf11049cc30010397bd59cd85a1b33b0b6a5cac00022d",
+    "translation/scenes/area01_banquet.json": "18a392ac5d55f575b3dff6fd4d5b78ea93d8e2f61c7c8148a00c3f21e122d015",
+    "translation/chapter1/area01_unmarked.json": "210807e6c53a7b1b036074d574b73cbf858f7da7dd5a25497cec0ac81e1bb194",
+    "translation/chapter1/area01_unmarked_shared.json": "9ea0b4d64a9b3cdd26484650830e378ffa9b7afa14407e8a7eb1f9a875c9f07b",
+    "translation/chapter1/resource_item_candidates.json": "aae9198ca19dbeff8a92db4e3cc1a0e71531ab7b443a0129b853a9e118218767"
+  },
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

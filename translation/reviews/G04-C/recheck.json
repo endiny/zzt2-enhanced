@@ -1,0 +1,44 @@
+{
+  "segment": "G04-C",
+  "reviewer": "/root/author_u independent",
+  "status": "two_NPC_label_edits_JP_US_EN_accepted",
+  "changes": [
+    {
+      "key": "ITEM_0246.name",
+      "jp": "宝石女の雨傘",
+      "source_en": "Phillis' Umbrella",
+      "before": "Bejeweled Woman's Umbrella",
+      "after": "Jewelry Woman's Umbrella"
+    },
+    {
+      "key": "ITEM_0246.description",
+      "jp": "宝石女専用",
+      "source_en": "An umbrella belonging to Phllis.",
+      "before": "For the bejeweled woman's exclusive use.",
+      "after": "For the jewelry woman's exclusive use."
+    }
+  ],
+  "manual_verdict_ru": "Обе JPстроки宝石女/宝石女専用 повторно сверены. Нейтральная jewelry woman label сохраняет условное обозначение и exclusive use, не утверждает конкретную украшенность тела и не импортирует USличное имя. Имя/description читаются вместе; это не actorbinding/видимость.",
+  "other78_targets_unchanged": true,
+  "all40_JP_US_source_bindings_unchanged": true,
+  "manifest_unchanged": true,
+  "source_check": {
+    "segment": "G04-C",
+    "item_definitions": 40,
+    "fields": 80,
+    "original_JP_US_catalog_records_bytes_pointers_checked": true,
+    "intentionally_empty_source_descriptions": [
+      "ITEM_0016.description",
+      "ITEM_0017.description",
+      "ITEM_0999.description"
+    ],
+    "encoding_blockers": [],
+    "meaning_review": "manual_separate",
+    "actual_scene_acquisition_and_use": "pending",
+    "actual_widths_dynamic_buffers": "pending",
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "runtime_verified": false
+}

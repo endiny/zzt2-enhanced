@@ -1,0 +1,2378 @@
+{
+  "ELF_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "requested_source_glyphs": "○△□×←→↑↓◎●▲■ＡＣＥＩＮＯＰＳＴＵＸ",
+  "present_allowlist": "○△□×←→↑↓●▲■ＡＣＥＩＮＯＰＳＴＵＸ",
+  "unsupported_original_glyphs": "◎",
+  "pause_labels": [
+    "ＰＡＵＳＥ",
+    "ＣＯＮＴＩＮＵＥ",
+    "ＥＸＩＴ"
+  ],
+  "pause_unique_fullwidth_letters": "ＡＣＥＩＮＯＰＳＴＵＸ",
+  "pause_unique_letter_count": 11,
+  "fonts": {
+    "FONTALL": {
+      "DAT_sha256": "133363ddda33aca917f74c9d4f0fa081459e8ca9b5a0874c718f143070d52d0a",
+      "TBL_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+      "entries": [
+        {
+          "glyph": "○",
+          "cp932": "819b",
+          "euc_jp": "a1fb",
+          "table_slot": 346,
+          "table_offset": 692,
+          "glyph_index": 238,
+          "native_331C00_lookup": 238,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            3,
+            22,
+            23
+          ],
+          "raster_sha256": "f38d045edf632b3e948426a4359e03befc9758170738a8ab73e6854af34b1536",
+          "roundtrip": true
+        },
+        {
+          "glyph": "△",
+          "cp932": "81a2",
+          "euc_jp": "a2a4",
+          "table_slot": 353,
+          "table_offset": 706,
+          "glyph_index": 242,
+          "native_331C00_lookup": 242,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            6,
+            22,
+            23
+          ],
+          "raster_sha256": "476488aab6449aa26c53e8070bd6e163fe60ec29a4c06a7dd8a65b90845aabea",
+          "roundtrip": true
+        },
+        {
+          "glyph": "□",
+          "cp932": "81a0",
+          "euc_jp": "a2a2",
+          "table_slot": 351,
+          "table_offset": 702,
+          "glyph_index": 240,
+          "native_331C00_lookup": 240,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            3,
+            5,
+            20,
+            23
+          ],
+          "raster_sha256": "cba72ecdfdf222fa05d08d7ccbcef10108e4836865b8635f0fab6b2e2c6ed8a7",
+          "roundtrip": true
+        },
+        {
+          "glyph": "×",
+          "cp932": "817e",
+          "euc_jp": "a1df",
+          "table_slot": 318,
+          "table_offset": 636,
+          "glyph_index": 220,
+          "native_331C00_lookup": 220,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            5,
+            8,
+            18,
+            23
+          ],
+          "raster_sha256": "24169526d5e537ec3930906988bc444ae2137679d3e1c738c1dcd31d8c916a14",
+          "roundtrip": true
+        },
+        {
+          "glyph": "←",
+          "cp932": "81a9",
+          "euc_jp": "a2ab",
+          "table_slot": 360,
+          "table_offset": 720,
+          "glyph_index": 249,
+          "native_331C00_lookup": 249,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            9,
+            23,
+            20
+          ],
+          "raster_sha256": "6a2f2c5e9cf0482a350a7a5ab992aee5131d49b91f56754286074503503ae231",
+          "roundtrip": true
+        },
+        {
+          "glyph": "→",
+          "cp932": "81a8",
+          "euc_jp": "a2aa",
+          "table_slot": 359,
+          "table_offset": 718,
+          "glyph_index": 248,
+          "native_331C00_lookup": 248,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            0,
+            9,
+            22,
+            20
+          ],
+          "raster_sha256": "bb721a49c405c2c2c32211d47228897ad4fb475760eadb404cba97d0d1839460",
+          "roundtrip": true
+        },
+        {
+          "glyph": "↑",
+          "cp932": "81aa",
+          "euc_jp": "a2ac",
+          "table_slot": 361,
+          "table_offset": 722,
+          "glyph_index": 250,
+          "native_331C00_lookup": 250,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            6,
+            1,
+            17,
+            23
+          ],
+          "raster_sha256": "e3ab0beeba582b6707405233f74f3cc79d73fb5559f0b872512e85a549a0ba6b",
+          "roundtrip": true
+        },
+        {
+          "glyph": "↓",
+          "cp932": "81ab",
+          "euc_jp": "a2ad",
+          "table_slot": 362,
+          "table_offset": 724,
+          "glyph_index": 251,
+          "native_331C00_lookup": 251,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            6,
+            1,
+            17,
+            23
+          ],
+          "raster_sha256": "d921e4f2555dd2891abb6d106f938f1ad6d8fd57a3dccfbebb07934556b9df91",
+          "roundtrip": true
+        },
+        {
+          "glyph": "◎",
+          "cp932": "819d",
+          "euc_jp": "a1fd",
+          "table_slot": 348,
+          "table_offset": 696,
+          "glyph_index": 65535,
+          "native_331C00_lookup": 243,
+          "present": false,
+          "fallback": "▲",
+          "ink_bounds": [
+            1,
+            6,
+            22,
+            23
+          ],
+          "raster_sha256": "569483fb27b9c55ab040b8acb41faf99cf38d6694205bb2e4b479092a2adf9fe",
+          "roundtrip": true
+        },
+        {
+          "glyph": "●",
+          "cp932": "819c",
+          "euc_jp": "a1fc",
+          "table_slot": 347,
+          "table_offset": 694,
+          "glyph_index": 239,
+          "native_331C00_lookup": 239,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            3,
+            22,
+            23
+          ],
+          "raster_sha256": "5dbd4757d7c60976b8c8efb93078d15d2191acbaa08c8fe355ed10ca1209fcf0",
+          "roundtrip": true
+        },
+        {
+          "glyph": "▲",
+          "cp932": "81a3",
+          "euc_jp": "a2a5",
+          "table_slot": 354,
+          "table_offset": 708,
+          "glyph_index": 243,
+          "native_331C00_lookup": 243,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            6,
+            22,
+            23
+          ],
+          "raster_sha256": "569483fb27b9c55ab040b8acb41faf99cf38d6694205bb2e4b479092a2adf9fe",
+          "roundtrip": true
+        },
+        {
+          "glyph": "■",
+          "cp932": "81a1",
+          "euc_jp": "a2a3",
+          "table_slot": 352,
+          "table_offset": 704,
+          "glyph_index": 241,
+          "native_331C00_lookup": 241,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            3,
+            5,
+            20,
+            23
+          ],
+          "raster_sha256": "b999c3d7507c4aba402357e01af5fc0778ea415797b6cf09b30953107552c657",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ａ",
+          "cp932": "8260",
+          "euc_jp": "a3c1",
+          "table_slot": 476,
+          "table_offset": 952,
+          "glyph_index": 264,
+          "native_331C00_lookup": 264,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            4,
+            7,
+            19,
+            23
+          ],
+          "raster_sha256": "b59e4e5ae7b3bfe9824f8992b948cd4cb342943b30249d7d542e4514cbd00b48",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｃ",
+          "cp932": "8262",
+          "euc_jp": "a3c3",
+          "table_slot": 478,
+          "table_offset": 956,
+          "glyph_index": 266,
+          "native_331C00_lookup": 266,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            5,
+            7,
+            17,
+            23
+          ],
+          "raster_sha256": "aec7152901020309401e32d51743759e37bfc9fc646577ab07004f72e41a7c25",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｅ",
+          "cp932": "8264",
+          "euc_jp": "a3c5",
+          "table_slot": 480,
+          "table_offset": 960,
+          "glyph_index": 268,
+          "native_331C00_lookup": 268,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            5,
+            7,
+            18,
+            23
+          ],
+          "raster_sha256": "de400dc1f63cb260faac3a4103f2d34c182f34b222f60d8bf75de16892fe576c",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｉ",
+          "cp932": "8268",
+          "euc_jp": "a3c9",
+          "table_slot": 484,
+          "table_offset": 968,
+          "glyph_index": 272,
+          "native_331C00_lookup": 272,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            8,
+            7,
+            15,
+            23
+          ],
+          "raster_sha256": "4986b7b13c350d6d9da513733a18634de0b955e26ea8e81e6bbf153e1b8b13b0",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｎ",
+          "cp932": "826d",
+          "euc_jp": "a3ce",
+          "table_slot": 489,
+          "table_offset": 978,
+          "glyph_index": 277,
+          "native_331C00_lookup": 277,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            4,
+            7,
+            19,
+            23
+          ],
+          "raster_sha256": "1f4f9ae2fff3031c1f42ce534612bd480df9a53c46027c2131581375cc179da7",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｏ",
+          "cp932": "826e",
+          "euc_jp": "a3cf",
+          "table_slot": 490,
+          "table_offset": 980,
+          "glyph_index": 278,
+          "native_331C00_lookup": 278,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            4,
+            7,
+            19,
+            23
+          ],
+          "raster_sha256": "cbf751ce43738723717635b1aa6319981b8a45a670d0e61a3b40a65b3d7e21e0",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｐ",
+          "cp932": "826f",
+          "euc_jp": "a3d0",
+          "table_slot": 491,
+          "table_offset": 982,
+          "glyph_index": 279,
+          "native_331C00_lookup": 279,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            5,
+            7,
+            18,
+            23
+          ],
+          "raster_sha256": "2bbf25400845d23d9717626a9b3e3a2cbcd67942858d8176c0179393eb0b8c46",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｓ",
+          "cp932": "8272",
+          "euc_jp": "a3d3",
+          "table_slot": 494,
+          "table_offset": 988,
+          "glyph_index": 282,
+          "native_331C00_lookup": 282,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            6,
+            7,
+            17,
+            23
+          ],
+          "raster_sha256": "d2ce90821d1836431be0bcc2ab6ce26e866a51a2b44bcdb8a8faedb88891c48b",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｔ",
+          "cp932": "8273",
+          "euc_jp": "a3d4",
+          "table_slot": 495,
+          "table_offset": 990,
+          "glyph_index": 283,
+          "native_331C00_lookup": 283,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            4,
+            7,
+            19,
+            23
+          ],
+          "raster_sha256": "b59e5bce70bdbb12045b3d0c0a4fd8fb2b50d1830b42ce1efb86966b0fa7f234",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｕ",
+          "cp932": "8274",
+          "euc_jp": "a3d5",
+          "table_slot": 496,
+          "table_offset": 992,
+          "glyph_index": 284,
+          "native_331C00_lookup": 284,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            4,
+            7,
+            19,
+            23
+          ],
+          "raster_sha256": "615e5b8767ed847d7005e098c802c2d7fbc79287a01ac097a56af4a323941500",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｘ",
+          "cp932": "8277",
+          "euc_jp": "a3d8",
+          "table_slot": 499,
+          "table_offset": 998,
+          "glyph_index": 287,
+          "native_331C00_lookup": 287,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            4,
+            7,
+            19,
+            23
+          ],
+          "raster_sha256": "f9e8370eff341b71f2c8a16837a262ebd909ae97f28447dd9d813310a1651227",
+          "roundtrip": true
+        }
+      ]
+    },
+    "FONT_IMENU": {
+      "DAT_sha256": "f3ece37359cdd780ab4dd9d5f17ce10e24454314e71aefc53bce25501a371a2a",
+      "TBL_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+      "entries": [
+        {
+          "glyph": "○",
+          "cp932": "819b",
+          "euc_jp": "a1fb",
+          "table_slot": 346,
+          "table_offset": 692,
+          "glyph_index": 238,
+          "native_331C00_lookup": 238,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            2,
+            22,
+            23
+          ],
+          "raster_sha256": "84900f282d4c07d4d16c10e3135e0b223cc472648834192ec4de6cd0fc270dd1",
+          "roundtrip": true
+        },
+        {
+          "glyph": "△",
+          "cp932": "81a2",
+          "euc_jp": "a2a4",
+          "table_slot": 353,
+          "table_offset": 706,
+          "glyph_index": 242,
+          "native_331C00_lookup": 242,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            6,
+            22,
+            23
+          ],
+          "raster_sha256": "29e0a9ba7dc100365a36c029665117e0709275317df97bd949a0bee1b163ec36",
+          "roundtrip": true
+        },
+        {
+          "glyph": "□",
+          "cp932": "81a0",
+          "euc_jp": "a2a2",
+          "table_slot": 351,
+          "table_offset": 702,
+          "glyph_index": 240,
+          "native_331C00_lookup": 240,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            2,
+            5,
+            20,
+            23
+          ],
+          "raster_sha256": "5d40b529eac1fd1dedb585d8179062dab08e5228767ec1b778cadffd3fb960e7",
+          "roundtrip": true
+        },
+        {
+          "glyph": "×",
+          "cp932": "817e",
+          "euc_jp": "a1df",
+          "table_slot": 318,
+          "table_offset": 636,
+          "glyph_index": 220,
+          "native_331C00_lookup": 220,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            4,
+            7,
+            19,
+            23
+          ],
+          "raster_sha256": "5a003285e4f09ebdf87a3e58cede8970ad23463f1d9bfc445cc89b9be1d55a2f",
+          "roundtrip": true
+        },
+        {
+          "glyph": "←",
+          "cp932": "81a9",
+          "euc_jp": "a2ab",
+          "table_slot": 360,
+          "table_offset": 720,
+          "glyph_index": 249,
+          "native_331C00_lookup": 249,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            10,
+            22,
+            20
+          ],
+          "raster_sha256": "f2c7f3a8cdf94c8297e7848a4656a3b5695518bbb853ae96b06dc2c2cce33029",
+          "roundtrip": true
+        },
+        {
+          "glyph": "→",
+          "cp932": "81a8",
+          "euc_jp": "a2aa",
+          "table_slot": 359,
+          "table_offset": 718,
+          "glyph_index": 248,
+          "native_331C00_lookup": 248,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            10,
+            22,
+            20
+          ],
+          "raster_sha256": "ceb950d1a984dcf6d4100e18776f0c3fa546e83460bd1c40919549117db72786",
+          "roundtrip": true
+        },
+        {
+          "glyph": "↑",
+          "cp932": "81aa",
+          "euc_jp": "a2ac",
+          "table_slot": 361,
+          "table_offset": 722,
+          "glyph_index": 250,
+          "native_331C00_lookup": 250,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            7,
+            2,
+            16,
+            23
+          ],
+          "raster_sha256": "fe8e04ccf0bbce78650671b3d822d0937fd5215c52e282ec8e019dd57e39300b",
+          "roundtrip": true
+        },
+        {
+          "glyph": "↓",
+          "cp932": "81ab",
+          "euc_jp": "a2ad",
+          "table_slot": 362,
+          "table_offset": 724,
+          "glyph_index": 251,
+          "native_331C00_lookup": 251,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            7,
+            2,
+            16,
+            23
+          ],
+          "raster_sha256": "a2b053ef83ee5aa75ce8ab62e1df86c6714754ca3169f264b492096cdcf8e348",
+          "roundtrip": true
+        },
+        {
+          "glyph": "◎",
+          "cp932": "819d",
+          "euc_jp": "a1fd",
+          "table_slot": 348,
+          "table_offset": 696,
+          "glyph_index": 65535,
+          "native_331C00_lookup": 243,
+          "present": false,
+          "fallback": "▲",
+          "ink_bounds": [
+            1,
+            6,
+            22,
+            23
+          ],
+          "raster_sha256": "1388324ccf53f87c80b887c1017495257d154769c7c468381c4db4537c13e88a",
+          "roundtrip": true
+        },
+        {
+          "glyph": "●",
+          "cp932": "819c",
+          "euc_jp": "a1fc",
+          "table_slot": 347,
+          "table_offset": 694,
+          "glyph_index": 239,
+          "native_331C00_lookup": 239,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            2,
+            22,
+            23
+          ],
+          "raster_sha256": "d86272025a5290928ab23037531c341838dce8734fc7e42e11f3b2464cd9670a",
+          "roundtrip": true
+        },
+        {
+          "glyph": "▲",
+          "cp932": "81a3",
+          "euc_jp": "a2a5",
+          "table_slot": 354,
+          "table_offset": 708,
+          "glyph_index": 243,
+          "native_331C00_lookup": 243,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            1,
+            6,
+            22,
+            23
+          ],
+          "raster_sha256": "1388324ccf53f87c80b887c1017495257d154769c7c468381c4db4537c13e88a",
+          "roundtrip": true
+        },
+        {
+          "glyph": "■",
+          "cp932": "81a1",
+          "euc_jp": "a2a3",
+          "table_slot": 352,
+          "table_offset": 704,
+          "glyph_index": 241,
+          "native_331C00_lookup": 241,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            2,
+            5,
+            20,
+            23
+          ],
+          "raster_sha256": "c47567e9da2f9e796014792d5e81a3a340f0acac229a4f6d78faf8828def933f",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ａ",
+          "cp932": "8260",
+          "euc_jp": "a3c1",
+          "table_slot": 476,
+          "table_offset": 952,
+          "glyph_index": 264,
+          "native_331C00_lookup": 264,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            3,
+            5,
+            19,
+            23
+          ],
+          "raster_sha256": "b350067c389e21e5cd1708bb916c5a232ba706bd27cf7ca74a42d1f23e45d63d",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｃ",
+          "cp932": "8262",
+          "euc_jp": "a3c3",
+          "table_slot": 478,
+          "table_offset": 956,
+          "glyph_index": 266,
+          "native_331C00_lookup": 266,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            5,
+            5,
+            18,
+            23
+          ],
+          "raster_sha256": "f841eafc6659316b2c5e80c10317043b6a55d5d126cb50867d14f11fcdeae705",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｅ",
+          "cp932": "8264",
+          "euc_jp": "a3c5",
+          "table_slot": 480,
+          "table_offset": 960,
+          "glyph_index": 268,
+          "native_331C00_lookup": 268,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            6,
+            5,
+            17,
+            23
+          ],
+          "raster_sha256": "7ba4d75f98434540f0d4a747f8ed9050de5ff57e34f72ca340f2fea0256ce3f7",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｉ",
+          "cp932": "8268",
+          "euc_jp": "a3c9",
+          "table_slot": 484,
+          "table_offset": 968,
+          "glyph_index": 272,
+          "native_331C00_lookup": 272,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            10,
+            5,
+            13,
+            23
+          ],
+          "raster_sha256": "dabd1fb883976381d2a1fb7194156e3d1572cc8c9a6bf7793ff8ae49c480777a",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｎ",
+          "cp932": "826d",
+          "euc_jp": "a3ce",
+          "table_slot": 489,
+          "table_offset": 978,
+          "glyph_index": 277,
+          "native_331C00_lookup": 277,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            5,
+            5,
+            18,
+            23
+          ],
+          "raster_sha256": "d3de47ed06e666915006b3cddb1122279ec4ed1859ec2f35c79797d56a2ab97a",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｏ",
+          "cp932": "826e",
+          "euc_jp": "a3cf",
+          "table_slot": 490,
+          "table_offset": 980,
+          "glyph_index": 278,
+          "native_331C00_lookup": 278,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            3,
+            5,
+            19,
+            23
+          ],
+          "raster_sha256": "000300e4caa6d7bf1c690a2c7507dfa89f51434405342bb4fc4e3bc11ff6ac55",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｐ",
+          "cp932": "826f",
+          "euc_jp": "a3d0",
+          "table_slot": 491,
+          "table_offset": 982,
+          "glyph_index": 279,
+          "native_331C00_lookup": 279,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            6,
+            5,
+            17,
+            23
+          ],
+          "raster_sha256": "7514dc71bf08dcee72753d973c28474ebcce9152f8552f82ae11af71ffa1d061",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｓ",
+          "cp932": "8272",
+          "euc_jp": "a3d3",
+          "table_slot": 494,
+          "table_offset": 988,
+          "glyph_index": 282,
+          "native_331C00_lookup": 282,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            5,
+            5,
+            18,
+            23
+          ],
+          "raster_sha256": "875693935b12f73abba71b34be00644396173f6d9d18dc20e980a087cd25a5e9",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｔ",
+          "cp932": "8273",
+          "euc_jp": "a3d4",
+          "table_slot": 495,
+          "table_offset": 990,
+          "glyph_index": 283,
+          "native_331C00_lookup": 283,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            5,
+            5,
+            18,
+            23
+          ],
+          "raster_sha256": "1b363bef3444a8f5320cae75da39c24c99fa2b34f73a4f83b0081895200bb7db",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｕ",
+          "cp932": "8274",
+          "euc_jp": "a3d5",
+          "table_slot": 496,
+          "table_offset": 992,
+          "glyph_index": 284,
+          "native_331C00_lookup": 284,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            5,
+            5,
+            18,
+            23
+          ],
+          "raster_sha256": "ed332e41c3e08982a6239584ea351a34a9171ead5b05ea475ffc504019cd802d",
+          "roundtrip": true
+        },
+        {
+          "glyph": "Ｘ",
+          "cp932": "8277",
+          "euc_jp": "a3d8",
+          "table_slot": 499,
+          "table_offset": 998,
+          "glyph_index": 287,
+          "native_331C00_lookup": 287,
+          "present": true,
+          "fallback": null,
+          "ink_bounds": [
+            4,
+            5,
+            19,
+            23
+          ],
+          "raster_sha256": "f91f83ed4965ace81e6c4743e43aa2f20a6843cec46ec6dab198e8a0908d7e2d",
+          "roundtrip": true
+        }
+      ]
+    }
+  },
+  "instruction_roundtrips": [
+    {
+      "font": "FONTALL",
+      "quad": 20,
+      "step": 20,
+      "raw_cp932_hex": "41819b81a281a0817e81a981a881aa81ab819c81a381a18260826282648268826d826e826f827282738274827742",
+      "native_print_codes": [
+        "0x41",
+        "0x819b",
+        "0x81a2",
+        "0x81a0",
+        "0x817e",
+        "0x81a9",
+        "0x81a8",
+        "0x81aa",
+        "0x81ab",
+        "0x819c",
+        "0x81a3",
+        "0x81a1",
+        "0x8260",
+        "0x8262",
+        "0x8264",
+        "0x8268",
+        "0x826d",
+        "0x826e",
+        "0x826f",
+        "0x8272",
+        "0x8273",
+        "0x8274",
+        "0x8277",
+        "0x42"
+      ],
+      "positions": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          33179,
+          10,
+          0
+        ],
+        [
+          33186,
+          30,
+          0
+        ],
+        [
+          33184,
+          50,
+          0
+        ],
+        [
+          33150,
+          70,
+          0
+        ],
+        [
+          33193,
+          90,
+          0
+        ],
+        [
+          33192,
+          110,
+          0
+        ],
+        [
+          33194,
+          130,
+          0
+        ],
+        [
+          33195,
+          150,
+          0
+        ],
+        [
+          33180,
+          170,
+          0
+        ],
+        [
+          33187,
+          190,
+          0
+        ],
+        [
+          33185,
+          210,
+          0
+        ],
+        [
+          33376,
+          230,
+          0
+        ],
+        [
+          33378,
+          250,
+          0
+        ],
+        [
+          33380,
+          270,
+          0
+        ],
+        [
+          33384,
+          290,
+          0
+        ],
+        [
+          33389,
+          310,
+          0
+        ],
+        [
+          33390,
+          330,
+          0
+        ],
+        [
+          33391,
+          350,
+          0
+        ],
+        [
+          33394,
+          370,
+          0
+        ],
+        [
+          33395,
+          390,
+          0
+        ],
+        [
+          33396,
+          410,
+          0
+        ],
+        [
+          33399,
+          430,
+          0
+        ],
+        [
+          66,
+          450,
+          0
+        ]
+      ],
+      "real_native_queue_glyphs": [
+        34,
+        238,
+        242,
+        240,
+        220,
+        249,
+        248,
+        250,
+        251,
+        239,
+        243,
+        241,
+        264,
+        266,
+        268,
+        272,
+        277,
+        278,
+        279,
+        282,
+        283,
+        284,
+        287,
+        35
+      ],
+      "paired_glyphs_not_split": true,
+      "full_step_for_each_CP932_glyph": true,
+      "method": "Actual patched instructions and native glyph queue in isolated Machine, not emulator/game."
+    },
+    {
+      "font": "FONTALL",
+      "quad": 22,
+      "step": 22,
+      "raw_cp932_hex": "41819b81a281a0817e81a981a881aa81ab819c81a381a18260826282648268826d826e826f827282738274827742",
+      "native_print_codes": [
+        "0x41",
+        "0x819b",
+        "0x81a2",
+        "0x81a0",
+        "0x817e",
+        "0x81a9",
+        "0x81a8",
+        "0x81aa",
+        "0x81ab",
+        "0x819c",
+        "0x81a3",
+        "0x81a1",
+        "0x8260",
+        "0x8262",
+        "0x8264",
+        "0x8268",
+        "0x826d",
+        "0x826e",
+        "0x826f",
+        "0x8272",
+        "0x8273",
+        "0x8274",
+        "0x8277",
+        "0x42"
+      ],
+      "positions": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          33179,
+          11,
+          0
+        ],
+        [
+          33186,
+          33,
+          0
+        ],
+        [
+          33184,
+          55,
+          0
+        ],
+        [
+          33150,
+          77,
+          0
+        ],
+        [
+          33193,
+          99,
+          0
+        ],
+        [
+          33192,
+          121,
+          0
+        ],
+        [
+          33194,
+          143,
+          0
+        ],
+        [
+          33195,
+          165,
+          0
+        ],
+        [
+          33180,
+          187,
+          0
+        ],
+        [
+          33187,
+          209,
+          0
+        ],
+        [
+          33185,
+          231,
+          0
+        ],
+        [
+          33376,
+          253,
+          0
+        ],
+        [
+          33378,
+          275,
+          0
+        ],
+        [
+          33380,
+          297,
+          0
+        ],
+        [
+          33384,
+          319,
+          0
+        ],
+        [
+          33389,
+          341,
+          0
+        ],
+        [
+          33390,
+          363,
+          0
+        ],
+        [
+          33391,
+          385,
+          0
+        ],
+        [
+          33394,
+          407,
+          0
+        ],
+        [
+          33395,
+          429,
+          0
+        ],
+        [
+          33396,
+          451,
+          0
+        ],
+        [
+          33399,
+          473,
+          0
+        ],
+        [
+          66,
+          495,
+          0
+        ]
+      ],
+      "real_native_queue_glyphs": [
+        34,
+        238,
+        242,
+        240,
+        220,
+        249,
+        248,
+        250,
+        251,
+        239,
+        243,
+        241,
+        264,
+        266,
+        268,
+        272,
+        277,
+        278,
+        279,
+        282,
+        283,
+        284,
+        287,
+        35
+      ],
+      "paired_glyphs_not_split": true,
+      "full_step_for_each_CP932_glyph": true,
+      "method": "Actual patched instructions and native glyph queue in isolated Machine, not emulator/game."
+    },
+    {
+      "font": "FONTALL",
+      "quad": 24,
+      "step": 24,
+      "raw_cp932_hex": "41819b81a281a0817e81a981a881aa81ab819c81a381a18260826282648268826d826e826f827282738274827742",
+      "native_print_codes": [
+        "0x41",
+        "0x819b",
+        "0x81a2",
+        "0x81a0",
+        "0x817e",
+        "0x81a9",
+        "0x81a8",
+        "0x81aa",
+        "0x81ab",
+        "0x819c",
+        "0x81a3",
+        "0x81a1",
+        "0x8260",
+        "0x8262",
+        "0x8264",
+        "0x8268",
+        "0x826d",
+        "0x826e",
+        "0x826f",
+        "0x8272",
+        "0x8273",
+        "0x8274",
+        "0x8277",
+        "0x42"
+      ],
+      "positions": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          33179,
+          12,
+          0
+        ],
+        [
+          33186,
+          36,
+          0
+        ],
+        [
+          33184,
+          60,
+          0
+        ],
+        [
+          33150,
+          84,
+          0
+        ],
+        [
+          33193,
+          108,
+          0
+        ],
+        [
+          33192,
+          132,
+          0
+        ],
+        [
+          33194,
+          156,
+          0
+        ],
+        [
+          33195,
+          180,
+          0
+        ],
+        [
+          33180,
+          204,
+          0
+        ],
+        [
+          33187,
+          228,
+          0
+        ],
+        [
+          33185,
+          252,
+          0
+        ],
+        [
+          33376,
+          276,
+          0
+        ],
+        [
+          33378,
+          300,
+          0
+        ],
+        [
+          33380,
+          324,
+          0
+        ],
+        [
+          33384,
+          348,
+          0
+        ],
+        [
+          33389,
+          372,
+          0
+        ],
+        [
+          33390,
+          396,
+          0
+        ],
+        [
+          33391,
+          420,
+          0
+        ],
+        [
+          33394,
+          444,
+          0
+        ],
+        [
+          33395,
+          468,
+          0
+        ],
+        [
+          33396,
+          492,
+          0
+        ],
+        [
+          33399,
+          516,
+          0
+        ],
+        [
+          66,
+          540,
+          0
+        ]
+      ],
+      "real_native_queue_glyphs": [
+        34,
+        238,
+        242,
+        240,
+        220,
+        249,
+        248,
+        250,
+        251,
+        239,
+        243,
+        241,
+        264,
+        266,
+        268,
+        272,
+        277,
+        278,
+        279,
+        282,
+        283,
+        284,
+        287,
+        35
+      ],
+      "paired_glyphs_not_split": true,
+      "full_step_for_each_CP932_glyph": true,
+      "method": "Actual patched instructions and native glyph queue in isolated Machine, not emulator/game."
+    },
+    {
+      "font": "FONT_IMENU",
+      "quad": 20,
+      "step": 20,
+      "raw_cp932_hex": "41819b81a281a0817e81a981a881aa81ab819c81a381a18260826282648268826d826e826f827282738274827742",
+      "native_print_codes": [
+        "0x41",
+        "0x819b",
+        "0x81a2",
+        "0x81a0",
+        "0x817e",
+        "0x81a9",
+        "0x81a8",
+        "0x81aa",
+        "0x81ab",
+        "0x819c",
+        "0x81a3",
+        "0x81a1",
+        "0x8260",
+        "0x8262",
+        "0x8264",
+        "0x8268",
+        "0x826d",
+        "0x826e",
+        "0x826f",
+        "0x8272",
+        "0x8273",
+        "0x8274",
+        "0x8277",
+        "0x42"
+      ],
+      "positions": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          33179,
+          15,
+          0
+        ],
+        [
+          33186,
+          35,
+          0
+        ],
+        [
+          33184,
+          55,
+          0
+        ],
+        [
+          33150,
+          75,
+          0
+        ],
+        [
+          33193,
+          95,
+          0
+        ],
+        [
+          33192,
+          115,
+          0
+        ],
+        [
+          33194,
+          135,
+          0
+        ],
+        [
+          33195,
+          155,
+          0
+        ],
+        [
+          33180,
+          175,
+          0
+        ],
+        [
+          33187,
+          195,
+          0
+        ],
+        [
+          33185,
+          215,
+          0
+        ],
+        [
+          33376,
+          235,
+          0
+        ],
+        [
+          33378,
+          255,
+          0
+        ],
+        [
+          33380,
+          275,
+          0
+        ],
+        [
+          33384,
+          295,
+          0
+        ],
+        [
+          33389,
+          315,
+          0
+        ],
+        [
+          33390,
+          335,
+          0
+        ],
+        [
+          33391,
+          355,
+          0
+        ],
+        [
+          33394,
+          375,
+          0
+        ],
+        [
+          33395,
+          395,
+          0
+        ],
+        [
+          33396,
+          415,
+          0
+        ],
+        [
+          33399,
+          435,
+          0
+        ],
+        [
+          66,
+          455,
+          0
+        ]
+      ],
+      "real_native_queue_glyphs": [
+        34,
+        238,
+        242,
+        240,
+        220,
+        249,
+        248,
+        250,
+        251,
+        239,
+        243,
+        241,
+        264,
+        266,
+        268,
+        272,
+        277,
+        278,
+        279,
+        282,
+        283,
+        284,
+        287,
+        35
+      ],
+      "paired_glyphs_not_split": true,
+      "full_step_for_each_CP932_glyph": true,
+      "method": "Actual patched instructions and native glyph queue in isolated Machine, not emulator/game."
+    },
+    {
+      "font": "FONT_IMENU",
+      "quad": 22,
+      "step": 22,
+      "raw_cp932_hex": "41819b81a281a0817e81a981a881aa81ab819c81a381a18260826282648268826d826e826f827282738274827742",
+      "native_print_codes": [
+        "0x41",
+        "0x819b",
+        "0x81a2",
+        "0x81a0",
+        "0x817e",
+        "0x81a9",
+        "0x81a8",
+        "0x81aa",
+        "0x81ab",
+        "0x819c",
+        "0x81a3",
+        "0x81a1",
+        "0x8260",
+        "0x8262",
+        "0x8264",
+        "0x8268",
+        "0x826d",
+        "0x826e",
+        "0x826f",
+        "0x8272",
+        "0x8273",
+        "0x8274",
+        "0x8277",
+        "0x42"
+      ],
+      "positions": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          33179,
+          17,
+          0
+        ],
+        [
+          33186,
+          39,
+          0
+        ],
+        [
+          33184,
+          61,
+          0
+        ],
+        [
+          33150,
+          83,
+          0
+        ],
+        [
+          33193,
+          105,
+          0
+        ],
+        [
+          33192,
+          127,
+          0
+        ],
+        [
+          33194,
+          149,
+          0
+        ],
+        [
+          33195,
+          171,
+          0
+        ],
+        [
+          33180,
+          193,
+          0
+        ],
+        [
+          33187,
+          215,
+          0
+        ],
+        [
+          33185,
+          237,
+          0
+        ],
+        [
+          33376,
+          259,
+          0
+        ],
+        [
+          33378,
+          281,
+          0
+        ],
+        [
+          33380,
+          303,
+          0
+        ],
+        [
+          33384,
+          325,
+          0
+        ],
+        [
+          33389,
+          347,
+          0
+        ],
+        [
+          33390,
+          369,
+          0
+        ],
+        [
+          33391,
+          391,
+          0
+        ],
+        [
+          33394,
+          413,
+          0
+        ],
+        [
+          33395,
+          435,
+          0
+        ],
+        [
+          33396,
+          457,
+          0
+        ],
+        [
+          33399,
+          479,
+          0
+        ],
+        [
+          66,
+          501,
+          0
+        ]
+      ],
+      "real_native_queue_glyphs": [
+        34,
+        238,
+        242,
+        240,
+        220,
+        249,
+        248,
+        250,
+        251,
+        239,
+        243,
+        241,
+        264,
+        266,
+        268,
+        272,
+        277,
+        278,
+        279,
+        282,
+        283,
+        284,
+        287,
+        35
+      ],
+      "paired_glyphs_not_split": true,
+      "full_step_for_each_CP932_glyph": true,
+      "method": "Actual patched instructions and native glyph queue in isolated Machine, not emulator/game."
+    },
+    {
+      "font": "FONT_IMENU",
+      "quad": 24,
+      "step": 24,
+      "raw_cp932_hex": "41819b81a281a0817e81a981a881aa81ab819c81a381a18260826282648268826d826e826f827282738274827742",
+      "native_print_codes": [
+        "0x41",
+        "0x819b",
+        "0x81a2",
+        "0x81a0",
+        "0x817e",
+        "0x81a9",
+        "0x81a8",
+        "0x81aa",
+        "0x81ab",
+        "0x819c",
+        "0x81a3",
+        "0x81a1",
+        "0x8260",
+        "0x8262",
+        "0x8264",
+        "0x8268",
+        "0x826d",
+        "0x826e",
+        "0x826f",
+        "0x8272",
+        "0x8273",
+        "0x8274",
+        "0x8277",
+        "0x42"
+      ],
+      "positions": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          33179,
+          18,
+          0
+        ],
+        [
+          33186,
+          42,
+          0
+        ],
+        [
+          33184,
+          66,
+          0
+        ],
+        [
+          33150,
+          90,
+          0
+        ],
+        [
+          33193,
+          114,
+          0
+        ],
+        [
+          33192,
+          138,
+          0
+        ],
+        [
+          33194,
+          162,
+          0
+        ],
+        [
+          33195,
+          186,
+          0
+        ],
+        [
+          33180,
+          210,
+          0
+        ],
+        [
+          33187,
+          234,
+          0
+        ],
+        [
+          33185,
+          258,
+          0
+        ],
+        [
+          33376,
+          282,
+          0
+        ],
+        [
+          33378,
+          306,
+          0
+        ],
+        [
+          33380,
+          330,
+          0
+        ],
+        [
+          33384,
+          354,
+          0
+        ],
+        [
+          33389,
+          378,
+          0
+        ],
+        [
+          33390,
+          402,
+          0
+        ],
+        [
+          33391,
+          426,
+          0
+        ],
+        [
+          33394,
+          450,
+          0
+        ],
+        [
+          33395,
+          474,
+          0
+        ],
+        [
+          33396,
+          498,
+          0
+        ],
+        [
+          33399,
+          522,
+          0
+        ],
+        [
+          66,
+          546,
+          0
+        ]
+      ],
+      "real_native_queue_glyphs": [
+        34,
+        238,
+        242,
+        240,
+        220,
+        249,
+        248,
+        250,
+        251,
+        239,
+        243,
+        241,
+        264,
+        266,
+        268,
+        272,
+        277,
+        278,
+        279,
+        282,
+        283,
+        284,
+        287,
+        35
+      ],
+      "paired_glyphs_not_split": true,
+      "full_step_for_each_CP932_glyph": true,
+      "method": "Actual patched instructions and native glyph queue in isolated Machine, not emulator/game."
+    }
+  ],
+  "native_grid_pair_copy_checks": [
+    {
+      "glyph": "○",
+      "cp932": "819b",
+      "actual_copied_hex": "819b",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "△",
+      "cp932": "81a2",
+      "actual_copied_hex": "81a2",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "□",
+      "cp932": "81a0",
+      "actual_copied_hex": "81a0",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "×",
+      "cp932": "817e",
+      "actual_copied_hex": "817e",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "←",
+      "cp932": "81a9",
+      "actual_copied_hex": "81a9",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "→",
+      "cp932": "81a8",
+      "actual_copied_hex": "81a8",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "↑",
+      "cp932": "81aa",
+      "actual_copied_hex": "81aa",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "↓",
+      "cp932": "81ab",
+      "actual_copied_hex": "81ab",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "◎",
+      "cp932": "819d",
+      "actual_copied_hex": "819d",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "●",
+      "cp932": "819c",
+      "actual_copied_hex": "819c",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "▲",
+      "cp932": "81a3",
+      "actual_copied_hex": "81a3",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "■",
+      "cp932": "81a1",
+      "actual_copied_hex": "81a1",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ａ",
+      "cp932": "8260",
+      "actual_copied_hex": "8260",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ｃ",
+      "cp932": "8262",
+      "actual_copied_hex": "8262",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ｅ",
+      "cp932": "8264",
+      "actual_copied_hex": "8264",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ｉ",
+      "cp932": "8268",
+      "actual_copied_hex": "8268",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ｎ",
+      "cp932": "826d",
+      "actual_copied_hex": "826d",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ｏ",
+      "cp932": "826e",
+      "actual_copied_hex": "826e",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ｐ",
+      "cp932": "826f",
+      "actual_copied_hex": "826f",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ｓ",
+      "cp932": "8272",
+      "actual_copied_hex": "8272",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ｔ",
+      "cp932": "8273",
+      "actual_copied_hex": "8273",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ｕ",
+      "cp932": "8274",
+      "actual_copied_hex": "8274",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    },
+    {
+      "glyph": "Ｘ",
+      "cp932": "8277",
+      "actual_copied_hex": "8277",
+      "colors": [
+        15,
+        15
+      ],
+      "consumed_bytes": 2,
+      "method": "Original classifier+staging copy instructions193918→193710 in isolated Machine."
+    }
+  ],
+  "pause_original_records": [
+    {
+      "record_file_offset": 2992256,
+      "record_VA": 4036608,
+      "original_record_hex": "ffff000168bb46000000000000000000ffffffff000000000000000000000000",
+      "text_file_offset": 3591144,
+      "JP": "ＰＡＵＳＥ",
+      "cp932": "826f8260827482728264"
+    },
+    {
+      "record_file_offset": 2992288,
+      "record_VA": 4036640,
+      "original_record_hex": "ffff000180bb46000000000000000000ffffffff000000000000000000000000",
+      "text_file_offset": 3591168,
+      "JP": "ＣＯＮＴＩＮＵＥ",
+      "cp932": "8262826e826d82738268826d82748264"
+    },
+    {
+      "record_file_offset": 2992320,
+      "record_VA": 4036672,
+      "original_record_hex": "ffff000198bb46000000000000000000ffffffff000000000000000000000000",
+      "text_file_offset": 3591192,
+      "JP": "ＥＸＩＴ",
+      "cp932": "8264827782688273"
+    }
+  ],
+  "native_guards": [
+    {
+      "name": "native_grid_encoding_select",
+      "VA_start": 1648680,
+      "VA_end_exclusive": 1648808,
+      "file_offset": 604328,
+      "original_hex": "7cb7858f020003240000a48c120083100000a4ac010003240a008310000000000300801000000000100000107cb7838f7cb7838f1900043c603184240e000010080064ac7cb7838f1900043c5031842409000010080064ac7cb7838f1900043c2031842404000010080064ac1900043c50318424080064ac0e0000102000bfdf",
+      "sha256": "012e4bd9cd8257b513e321ce723e60247e2c915a1dd14cdf329caffbb6c3d4b1"
+    },
+    {
+      "name": "native_CP932_lead_classifier",
+      "VA_start": 1651040,
+      "VA_end_exclusive": 1651112,
+      "file_offset": 606688,
+      "original_hex": "ff008330810062280400401400000000a00061280700201400000000e00062280600401400000000f0006128030020100000000002000010010002242d1000000800e00300000000",
+      "sha256": "4dd36e4a4a663ffbb9118c8a5f5635ecc76000710af8e24a3bbae3c8f2e8f57e"
+    },
+    {
+      "name": "native_grid_pair_classification",
+      "VA_start": 1653016,
+      "VA_end_exclusive": 1653064,
+      "file_offset": 608664,
+      "original_hex": "ff008430f049060c010010240200401000000000020010242a08100076ff20102d2000000900012a99002014f8ff0326",
+      "sha256": "f067181f76b84714ef6d51a6dd68640a11ddba00a6f1849a90af79b11e9fbd47"
+    },
+    {
+      "name": "native_grid_pair_copy",
+      "VA_start": 1653672,
+      "VA_end_exclusive": 1653792,
+      "file_offset": 609320,
+      "original_hex": "2a089000d8fe20100000000000000000b400668e00004782010084242a189000802806002128a6000100522600290500212865022128b1001000a7a0b400668e0c00678e802806002128a60000290500212865022128b1006000a7a0ecff601401003126c0fe001000000000000000001a0000104000bfdf",
+      "sha256": "6a0c21eafc0d5fab6079d31cbf98c4fc448ed7925d5d59487b7fa29bf3ba75f7"
+    },
+    {
+      "name": "native_glyph_lookup",
+      "VA_start": 3349504,
+      "VA_end_exclusive": 3350016,
+      "file_offset": 2305152,
+      "original_hex": "e0ffbd277100023c1000bfff0000b07f90cb428c180040102d80800040c70c0c00000000800041281500201000000000401802007100023c90cb428c2110430000004294ffff0334270043140000000020000324240003120000000040810334210003120000000000c70c0ca38104341e0000101000bfdf1b0000102d1000027100033ce0cd638c0700601400000000a10043280400601400000000e0004128e3ff201400000000031a0200dfff6524ff004230dfff4324402005007100023c2120850090cb428c002104002320850040200400211883004018030021106200d8ff0010000242941000bfdf0000b07b0800e0032000bd270000000000000000800082280b004014000000007100023ce0cd428c1000401400000000a10082280d00401400000000e00081280a0020100000000088c5828f4800428c1c004010000000004400023c40180400c02e4224211043000000449403120400ff008330ff004430e00082280200401400000000c0ff8424800062280f004014000000000d000010ffff632483ff6324050000104010020090ff8224e1ff632440100200ffff4224001202000800001021104300060000102d1080009e006228f5ff401400000000f0ff001090ff82240800e003000000000000000000000000000000000010033c0011053c0600633480000824000083fc080007240051033c080085ac",
+      "sha256": "f4a3c305214e78808badcc0df996ca7ef06e8da0fd81dea60aa0a6f5e12a4011"
+    },
+    {
+      "name": "native_advance",
+      "VA_start": 3339232,
+      "VA_end_exclusive": 3339656,
+      "file_offset": 2294880,
+      "original_hex": "88c5838f7100053ce0cda78c020006242000688c2800e6102d280001010006241c00e610000000000300e010000000003b0000103800648c800086280900c014000000003500e01400000000a10086283200c01400000000e00081282f002010000000004800648c2c008014000000004c00648c29008010000000002700010543280800010004254328040023000010000000004c00648c20008010000000001e0001054328080001000425432804001a00001000000000a1a306342a3086002e00c01400000000ffa301342a0881002a00201000000000008084242700001080dc84244c00668c0500c0100000000003000105432808000100052543280500949e868f0500861400000000030001054328080001000425432804003800648c1b008010380066240000c0ac88c5878f2800e48c1000e38c212085002a0864000b0020102800e6240000c0ac0100042488c5868f2c00c58c2400c38c2118a3002c00c3ac88c5838f02000010340064ac3400e0ac0a0000100000000080008128dfff201000000000d7ff00104c00668c2800648c21208500e4ff0010280064ac0800e00300000000",
+      "sha256": "3c9a7d3a9823b8a48a037a037c2daa1a01c40fad8d37dada63a5e27c0f1e093f"
+    },
+    {
+      "name": "pause_options_arrays",
+      "VA_start": 3833648,
+      "VA_end_exclusive": 3833712,
+      "file_offset": 2789296,
+      "original_hex": "20983d00c0983d0040983d00e0983d0060983d000000000080983d000000000020983d00c0983d0040983d0000993d0060983d000000000080983d0000000000",
+      "sha256": "f609079c593d9a2b8f000fc02eec3a4feada2dfb0968945d35a92d25b52824f8"
+    },
+    {
+      "name": "pause_array_caller_A",
+      "VA_start": 1581788,
+      "VA_end_exclusive": 1581832,
+      "file_offset": 537436,
+      "original_hex": "000080443a00063c8400048e180003468c81858f1c0802462400004600000744600f060c507fc62479000010",
+      "sha256": "57ff7b45259edac122304f98478c010ec757d1736f6c56b218ae1b1d9de35874"
+    },
+    {
+      "name": "pause_array_caller_B",
+      "VA_start": 1582828,
+      "VA_end_exclusive": 1582876,
+      "file_offset": 538476,
+      "original_hex": "000080443a00063c8400048e180003468481858f1c0802462400004600000744600f060c307fc6247900001000000000",
+      "sha256": "a0cbd19a83db484c07532cea8b3b0b1b39250ff1a650ee694385362cc883a9a1"
+    },
+    {
+      "name": "pause_options_printer",
+      "VA_start": 1588608,
+      "VA_end_exclusive": 1588960,
+      "file_offset": 544256,
+      "original_hex": "f0febd277000bfff6000b67f5000b57f4000b47f3000b37f2da080002000b27f2d98a0001000b17f2d90c0000000b07f0500042430bf0c0c2d80e0009cbd0c0c0100042474008106000000002a0813002da840020d001124290020102d80000026b09002130004242d2820027cbd0c0c0100d62e3b00023c0019160040814224211843000c0062c4004f023c9cb681c700008244a0108046420802463600014605000145000000002408004600000744080000100000648c010800460080023c2400004600000744000000002538e2000000648c0800668cdcbc0c0c0400658c0000a28e40bc0c0c0400448c01001026010031262a101302d9ff40140800b5264cbf0c0c0000000030bf0c0c060004249cbd0c0c010004242a0813003a0020102d80000034009016000000000400428e3100401000000000d2930b0c0400448c8018020021106200801002000300410443180200010042244318020080020224",
+      "sha256": "e42cf4b48793fdac9af99092e81828eb9ab631d263d681bb93b8970deac5653c"
+    }
+  ],
+  "active_patch_source": {
+    "path": "scripts/imenu_spacing_patch.py",
+    "sha256": "b679b306e95c482541d86eacfc8d36d67b8d24622986de3c785df760f9555982"
+  },
+  "runtime_verified": false,
+  "ISO_written": false,
+  "risks": [
+    "Use CP932 byte lengths, not Unicode codepoint counts, for grid/pointer/buffer/native measurement.",
+    "Mixed wrap/truncation/color boundaries must preserve an entire two-byte character.",
+    "Mode0 full-width advance for these pairs is stepX, whereas ASCII is half/metric advance.",
+    "Existing ASCII-only bank/compiler/validator/readback boundaries all need explicit shared encoding support.",
+    "Do not enable arbitrary JP/Unicode; preserve narrow original button/arrow symbols and their original spelling.",
+    "This confirms native path under explicit mode0 windows; real game consumers/layout/timing not tested."
+  ]
+}

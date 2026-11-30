@@ -1,0 +1,55 @@
+{
+  "segment": "S15",
+  "scope": "Author read connected JP/EN and independent findings; seven editorial changes, independent recheck required.",
+  "changes": [
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_000_EVE",
+      "jp": "着いたわね…　新富製薬…\n相変わらず立派な建物ねえ",
+      "before": "Here we are... Shintomi Pharmaceuticals...\nAn impressive building as ever.",
+      "after": "Here we are... Shintomi Pharmaceuticals...\nThe building's as impressive as ever.",
+      "reason_ru": "An impressive building as ever — тяжёлая английская конструкция, нормальная степень сравнения as impressive as ever сохраняет 相変わらず立派. Here, a map звучит переводным обрывком; корректное US Here is a map полностью соответствует はい 地図 и сохраняется. Новое знание/впечатление впервые не добавляются."
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_008_EVE",
+      "jp": "この建物に行ってくれる？\nはい　地図",
+      "before": "Can you take me to this building?\nHere, a map.",
+      "after": "Can you take me to this building?\nHere's a map.",
+      "reason_ru": "An impressive building as ever — тяжёлая английская конструкция, нормальная степень сравнения as impressive as ever сохраняет 相変わらず立派. Here, a map звучит переводным обрывком; корректное US Here is a map полностью соответствует はい 地図 и сохраняется. Новое знание/впечатление впервые не добавляются."
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_032_EVE",
+      "jp": "やれやれ　分かったよ\n根岸って男を連れてくればいいんだな？",
+      "before": "Good grief, all right.\nI just need to bring this Negishi here, right?",
+      "after": "Good grief, all right.\nI just need to bring that guy Negishi here, right?",
+      "reason_ru": "Bring this Negishi без guy/man звучит неестественно для современного разговорного водителя. 根岸って男 буквально называет парня/мужчину по имени, guy сохраняет разговорность и отсутствие личного знакомства. Условия double fare/year gas/date и заносчивое might не сглаживаются; не заменять требования на просьбу или благотворительность."
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_040_EVE",
+      "jp": "運賃を２倍払うなら\n根岸って男を連れてきてやってもいいぜ？",
+      "before": "If you pay double the fare,\nI might bring this Negishi here for you.",
+      "after": "If you pay double the fare,\nI might bring that Negishi guy here for you.",
+      "reason_ru": "Bring this Negishi без guy/man звучит неестественно для современного разговорного водителя. 根岸って男 буквально называет парня/мужчину по имени, guy сохраняет разговорность и отсутствие личного знакомства. Условия double fare/year gas/date и заносчивое might не сглаживаются; не заменять требования на просьбу или благотворительность."
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_041_EVE",
+      "jp": "ガソリン１年分くれるなら\n根岸って男を連れてきてやってもいいぜ？",
+      "before": "If you give me a year's worth of gas,\nI might bring this Negishi here for you.",
+      "after": "If you give me a year's worth of gas,\nI might bring that Negishi guy here for you.",
+      "reason_ru": "Bring this Negishi без guy/man звучит неестественно для современного разговорного водителя. 根岸って男 буквально называет парня/мужчину по имени, guy сохраняет разговорность и отсутствие личного знакомства. Условия double fare/year gas/date и заносчивое might не сглаживаются; не заменять требования на просьбу или благотворительность."
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_070_EVE",
+      "jp": "デートしてくれるなら\n根岸って男を連れてきてやってもいいぜ？",
+      "before": "If you go on a date with me,\nI might bring this Negishi here for you.",
+      "after": "If you go on a date with me,\nI might bring that Negishi guy here for you.",
+      "reason_ru": "Bring this Negishi без guy/man звучит неестественно для современного разговорного водителя. 根岸って男 буквально называет парня/мужчину по имени, guy сохраняет разговорность и отсутствие личного знакомства. Условия double fare/year gas/date и заносчивое might не сглаживаются; не заменять требования на просьбу или благотворительность."
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_001_EVE",
+      "jp": "た　助かったわ…\nなんで　もっと早く来てくれないのよ！",
+      "before": "I-I'm saved...\nWhy didn't you come sooner?!",
+      "after": "Y-you saved me...\nWhy didn't you come sooner?!",
+      "reason_ru": "I am saved — буквальная, неестественная в этом живом разговоре формула. You saved me — нормальный английский отклик на завершённое спасение 助かった; you может относиться к присутствующим спасателям без назначения одного виновника спасения. Запинка/резкий упрёк за опоздание сохранены, благодарность002 остаётся отдельной."
+    }
+  ]
+}

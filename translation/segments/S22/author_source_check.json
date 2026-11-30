@@ -1,0 +1,40 @@
+{
+  "segment": "S22",
+  "mes": 120,
+  "unmarked": 65,
+  "resolved_choice_calls": 6,
+  "unresolved_choice_calls": [
+    {
+      "file": "M5_07_00.BIN",
+      "call_offset": 40888,
+      "target_va": 1912576,
+      "block_start": 40780,
+      "code_hex": "7700043c80e384240000a4ff7700033ca0e363240800a3ff7700043cc0e384241000a4ff7700053ce0e3a5241800a5ff2000a0ff2d2020022d2840007700063cc0e2c6247700073ce0e2e7247700083c00e308257700093c20e3292577000a3c40e34a2577000b3c60e36b25c04b070c00000000",
+      "argument_values": [
+        7791296,
+        7791328,
+        7791360,
+        7791392,
+        7791424,
+        7791456
+      ],
+      "runtime_verified": false,
+      "reason": "No zero terminator within six register arguments; stack args not analysed"
+    }
+  ],
+  "items": 6,
+  "documents": 0,
+  "inventory_ui": 0,
+  "global_dependencies": 0,
+  "source_hashes_and_bindings_checked": true,
+  "commands_checked": true,
+  "encoding_blockers": [],
+  "encoding_ready": true,
+  "external_items": 9,
+  "external_documents": 0,
+  "dependency_snapshot_conflicts": [],
+  "meaning_review_is_manual": true,
+  "build_checked": false,
+  "runtime_verified": false,
+  "iso_written": false
+}

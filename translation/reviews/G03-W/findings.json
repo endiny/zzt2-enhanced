@@ -1,0 +1,56 @@
+{
+  "segment": "G03-W",
+  "reviewer": "independent C",
+  "status": "full51key_review_and_one_target_recheck_completed",
+  "findings": [
+    {
+      "id": "G03-W-R01",
+      "category": "editorial_JP_precision",
+      "severity": "minor",
+      "status": "resolved_verified",
+      "keys": [
+        "SLPS_256.06:record@0x003065D0"
+      ],
+      "jp": "あ、これ大好きなんです\nごちそうそうさまでした",
+      "source_en": "This is my favorite.\nThank you so much!",
+      "target_en": "Oh, this is my favorite.\nThank you for the meal.",
+      "proposed_en": "Oh, I love this.\nThank you for the meal.",
+      "reason_ru": "大好きなんです естественно передаётся I love this. This is my favorite — близкий разговорный вариантUS, но вводит ненужное ранжирование любимого блюда; JP лишь выражает сильную симпатию. Предлагаемая естественная фраза точнееJP без нового сравнения. Это небольшая редакторская точность, не грубая смысловая ошибка. Сохранены あ и благодарность; исходный typoごちそうそう не воспроизводится механически вEN."
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "G03-W-C01",
+      "status": "visible_option_scope_blocker",
+      "reason_ru": "42messages+9cooking refs не доказывают перевод самостоятельных видимых кнопок Warm/Eat/Save. Отсутствие standaloneJPвstructuralкаталоге не доказывает raster. WARM.DAT/графика/инойформат/renderer отдельно."
+    },
+    {
+      "id": "G03-W-C02",
+      "status": "dynamic_composition_pending",
+      "keys": [
+        "SLPS_256.06:record@0x003067B0",
+        "SLPS_256.06:record@0x003069D0"
+      ],
+      "reason_ru": "V0V1 сохранены без выдуманного and или постоянногоимени. Реальные значения/разделители составного названия, WPI/COOK/%sиV2, width/buffers неизвестны. Sourcecommandsequence сверена, неравнаruntimecomposition."
+    },
+    {
+      "id": "G03-W-C03",
+      "status": "timing_layout_pending",
+      "reason_ru": "Семантически цельный блок не доказывает порядоквыполнения, speaker variants или одинаковый профиль всехокон. LF/отсутствиеpagecommands не доказывают число реальныхпоказов. Unknowntiming, дополнительныхстраниц/показовнеодобрено."
+    },
+    {
+      "id": "G03-W-C04",
+      "status": "historical_copy_explicitly_excluded",
+      "key": "SLPS_256.06:record@0x00344590",
+      "reason_ru": "СтараяS02common-dependenciescopyCancel сохраненакакhistorical; новаякарточканакопии неоснована, а9refs смотрятв currentS04. CurrentS02items/S04Leaveit не менялись. Это не новый конфликт канонических целей пакета."
+    }
+  ],
+  "positive_checks": [
+    "Original missing warmth/cause/noingredients/nocookware/taxi damage/taste clauses restored.",
+    "No added lighter or specific heater failure.",
+    "Dynamic printf/substitution commands ordered exactly; no source symbol loss.",
+    "Good US questions/options retained where matching JP.",
+    "Container operation/result/tutorial exclusion included together; tutorial object corrected.",
+    "All9existing cooking targets read in connected context, not reauthored."
+  ]
+}

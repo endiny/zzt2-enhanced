@@ -1,0 +1,14 @@
+{
+  "segment": "S07",
+  "origin": "S23-R01",
+  "changes": [
+    {
+      "key": "ITEM_0145:description",
+      "jp": "[PIL,2]聡の残したデータが\n記録されているディスク",
+      "before": "A disc containing the data left behind by Satoshi [PIL,2].",
+      "after": "A disc containing the data left behind by [PIL,2] Satoshi.",
+      "reason_ru": "Согласовать смешанную динамическую фамилию/фиксированное имя с JP порядком и currentS20/S22 targets. Fixed full proposed Latin names retain usual English given-first convention; no blanket name replacement."
+    }
+  ],
+  "status": "independent_recheck_pending"
+}

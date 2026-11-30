@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-29",
+  "source": "PO catalogs -> build/po_pilot/candidate_spec.json -> EN ISO",
+  "po_units": 1442,
+  "changed_po_units": 0,
+  "entries": 2073,
+  "pointer_reads": 2073,
+  "all_target_strings_read_back": true,
+  "iso_bytes": 2315468800,
+  "output_sha256": "83c0eaa75a855d53363ef1250b945c4daee1997e594042396a9ff4d1e1f3a5f9",
+  "identical_to_previous_iso": true,
+  "build_report_sha256": "158db81e9f3842c52b28acd184b9824551bf08bf4eac013e4f7da8191cb43d9c",
+  "build_spec_sha256": "fa591d392aebec2b53d88b05e6b076202280549807db120d98e19151e11337d9",
+  "ru_unchanged": {
+    "build/ZZT2_JP_Russian_Probe.iso": true,
+    "build/ru_build_report.json": true,
+    "build/ru_build_spec.json": true
+  },
+  "tests": {
+    "passed": 21,
+    "command": "python -m unittest discover -s tests -p test_po_pilot.py"
+  },
+  "verification": "Every original ISO byte checked against approved pointer/directory/engine/texture-payload patches; appended ELF checked byte-for-byte; ISO directory reparsed.",
+  "runtime_verified": false
+}

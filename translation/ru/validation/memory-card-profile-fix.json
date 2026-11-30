@@ -1,0 +1,18 @@
+{
+  "date_local": "2026-11-28",
+  "language": "ru",
+  "reported_failure": "First memory-card check remained JP in 1910-field build",
+  "cause": "Generic unmarked alias selected a two-row layout instead of the MCMENU seven-row profile",
+  "fix": "MCMENU ownership overrides generic alias category; blank paragraphs retained",
+  "iso": "build/ZZT2_JP_Russian_Probe.iso",
+  "iso_sha256": "90dc39f0e9f25ba618fd9c7a2b310284ca76ee63cdd77c8ec8830dd221ac0fc7",
+  "iso_bytes": 2316529664,
+  "elf_sha256": "59c4887894ac56014f47de4ca89ac1178285cd03c42d0f370b5c299a332dcc38",
+  "entries": 1924,
+  "held_with_original_jp": 65,
+  "mcmenu_translated": 40,
+  "mcmenu_pending_context_review": [28, 29],
+  "tests": "Full 63-test RU suite passed; after blank-paragraph change both profile tests passed again, including after ISO rebuild",
+  "file_verification": "Full byte comparison against original plus exact patch list; ISO9660 and every RU resource read back",
+  "runtime_verified": false
+}

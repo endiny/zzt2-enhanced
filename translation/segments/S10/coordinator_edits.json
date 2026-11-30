@@ -1,0 +1,132 @@
+{
+  "scope": "All166MES+126unmarked+36item fields read with full JP, connected conversations/branches, eight choices and riddle. Twelve findings accepted16targets plus one riddle editorial change.",
+  "changes": [
+    {
+      "key": "MES_02_05_00_019_EVE",
+      "jp": "そちらの方は大丈夫ですか！",
+      "before": "Is that person all right!?",
+      "after": "Is he all right!?",
+      "reason_ru": "S10-R01: That person/this person звучит формально в срочном разговоре о передаваемом пострадавшем. Мужчина прямо установлен JP白衣の男性 в4F610 и he уже используется в соседней020; сохранение удачногоUS Is he all right не раскрывает имя или профессию. Совет逃げて второй реплики обязательно остаётся."
+    },
+    {
+      "key": "MES_02_05_00_021_EVE",
+      "jp": "わかりました！　この人は私に任せて\nとにかく逃げてください！",
+      "before": "All right! Leave this person to me\nand get out of here!",
+      "after": "All right! Leave him to me\nand get out of here!",
+      "reason_ru": "S10-R01: That person/this person звучит формально в срочном разговоре о передаваемом пострадавшем. Мужчина прямо установлен JP白衣の男性 в4F610 и he уже используется в соседней020; сохранение удачногоUS Is he all right не раскрывает имя или профессию. Совет逃げて второй реплики обязательно остаётся."
+    },
+    {
+      "key": "MES_02_05_00_067_EVE",
+      "jp": "兄殺しめ…！　年貢の納め時だ！",
+      "before": "You brother-killer...!\nTime to pay for what you've done!",
+      "after": "You murdered your own brother...!\nTime to pay for what you've done!",
+      "reason_ru": "S10-R02: Brother-killer/brother-murdering — буквальные неестественные составные оскорбления. Нужен нормальный резкий английский, сохраняющий обвинение в убийстве брата и презрение. Это утверждения преследователя, не объективный вывод рецензента; не смягчать доUSпростого ареста. Drop dead оставлено в контексте вооружённой угрозы и следующего106, а не принято универсальным переводом消えろ."
+    },
+    {
+      "key": "MES_02_05_00_103_EVE",
+      "jp": "兄殺しめ…！　年貢の納め時だ！",
+      "before": "You brother-killer...!\nTime to pay for what you've done!",
+      "after": "You murdered your own brother...!\nTime to pay for what you've done!",
+      "reason_ru": "S10-R02: Brother-killer/brother-murdering — буквальные неестественные составные оскорбления. Нужен нормальный резкий английский, сохраняющий обвинение в убийстве брата и презрение. Это утверждения преследователя, не объективный вывод рецензента; не смягчать доUSпростого ареста. Drop dead оставлено в контексте вооружённой угрозы и следующего106, а не принято универсальным переводом消えろ."
+    },
+    {
+      "key": "MES_02_06_00_144_EVE",
+      "jp": "兄殺しの凶悪犯め！　消えろ！",
+      "before": "You brother-murdering monster! Drop dead!",
+      "after": "You murdered your own brother, you monster! Drop dead!",
+      "reason_ru": "S10-R02: Brother-killer/brother-murdering — буквальные неестественные составные оскорбления. Нужен нормальный резкий английский, сохраняющий обвинение в убийстве брата и презрение. Это утверждения преследователя, не объективный вывод рецензента; не смягчать доUSпростого ареста. Drop dead оставлено в контексте вооружённой угрозы и следующего106, а не принято универсальным переводом消えろ."
+    },
+    {
+      "key": "MES_02_06_00_147_EVE",
+      "jp": "僕は様子を見て後で行くよ",
+      "before": "I'll see how things look and come up later.",
+      "after": "I'll see how things look and join you later.",
+      "reason_ru": "S10-R04: 後で行く не задаёт вертикального движения. Join you later естественно передаёт последующее присоединение и не требует недоказанной позиции персонажа для come up; это не утверждение, что направлениеupв игре ошибочно."
+    },
+    {
+      "key": "MES_02_06_00_169_EVE",
+      "jp": "い、いやあ　何言ってるんだよ\n照れるじゃないかあ",
+      "before": "N-no, what are you saying?\nYou're making me blush.",
+      "after": "N-no, come on...\nYou're making me blush.",
+      "reason_ru": "S10-R03: В169 What are you saying — буквальный вопрос вместо смущённого отмахивания от благодарности. В170 Something like this is nothing — калька скромной оценки именно данной помощи. Сохранить запинки/смущение и限定これくらい, не расширяя обещание доUS Anything for you."
+    },
+    {
+      "key": "MES_02_06_00_170_EVE",
+      "jp": "き、君のためなら、これくらいのこと\nなんでもないさ",
+      "before": "F-for you,\nsomething like this is nothing.",
+      "after": "F-for you, this is no trouble at all.",
+      "reason_ru": "S10-R03: В169 What are you saying — буквальный вопрос вместо смущённого отмахивания от благодарности. В170 Something like this is nothing — калька скромной оценки именно данной помощи. Сохранить запинки/смущение и限定これくらい, не расширяя обещание доUS Anything for you."
+    },
+    {
+      "key": "MES_02_06_00_197_EVE",
+      "jp": "何…？　これ…？",
+      "before": "What...? Is this...?",
+      "after": "What... is this...?",
+      "reason_ru": "S10-R05: 何…これ… — прерванное What is this, а не два вопроса What? Is this...? Последний может звучать как начало узнавания конкретного предмета. Сохранить паузы и отсутствиеUSнового ругательства."
+    },
+    {
+      "key": "MES_02_06_00_258_EVE",
+      "jp": "そうか！　風の「吹く」と\n福の神の「福」をかけているんだね！",
+      "before": "I see! It's a pun on fuku:\nwind \"blowing\" and \"good fortune\"!",
+      "after": "I see! 'Blow' and 'good fortune' are both pronounced fuku in Japanese!",
+      "reason_ru": "S10-R06: Смысл черновика уже соответствуетJP. Явноеin Japanese делает объяснение доступнее английскому игроку и не предполагает английского созвучияblow/fortune. Wind связывает吹くсветром в предыдущей реплике; не придумывать новый английский каламбур и не превращать неверный вариант воспоминания в правильную подсказку."
+    },
+    {
+      "key": "M2_06_00.BIN:record@0x00041E30",
+      "jp": "管理人さんってきれい好きなのかしら\nよく整理されているわ…",
+      "before": "The manager must like things tidy.\nIt's well organized...",
+      "after": "The manager seems to like things tidy.\nEverything's well organized...",
+      "reason_ru": "S10-R12: かな/かしら — размышление по наблюдению,аmustможет звучать более уверенным выводом. Seems сохраняет наблюдаемое основание/неуверенность и делает связку с整理естественной. Это не установленное знание о характере менеджера."
+    },
+    {
+      "key": "M2_06_00.BIN:record@0x00042390",
+      "jp": "玉突き事故のようね\n乗っていた人たちが無事ならいいんだけど",
+      "before": "It looks like a pileup.\nI hope the people inside are all right.",
+      "after": "It looks like a pileup.\nI hope everyone who was in the cars is all right.",
+      "reason_ru": "S10-R11: 乗っていた人たち — люди,которые находились в машинах. The people inside может утверждать,что они всё ещё внутри. Past relative clause сохраняет заботу о прежних пассажирах без недоказанной текущей позиции."
+    },
+    {
+      "key": "M2_06_00.BIN:record@0x00048E60",
+      "jp": "【奥富の水の守り神\n　　　　　空の上から底を目指せ】",
+      "before": "\"Okutomi's guardian god of water.\nFrom above the sky, aim for the bottom.\"",
+      "after": "\"Okutomi's guardian god of water.\nFrom the sky above, aim for the bottom.\"",
+      "reason_ru": "Координатор: естественное пространственное выражение空の上から без подстановки решения загадки. JP-проверка независимым рецензентом назначена; смысл и команды не сокращены."
+    },
+    {
+      "key": "ITEM_0174:description",
+      "jp": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なクルトンがうまいスープ",
+      "before": "A soup with tasty croutons that requires cooking.\nContinuously restores a little BT for a while.",
+      "after": "A soup with tasty croutons that requires cooking.\nContinuously restores small amounts of BT for a while.",
+      "reason_ru": "Тот же точный JPэффект少し回復し続ける,что уITEM0176. Уточнениеsmall amounts вместоa little синхронизирует уже принятую механику малых непрерывных порций; вкусные крутоны и готовка сохраняются."
+    },
+    {
+      "key": "ITEM_0541:description",
+      "jp": "手間と気持ちが存分に込められた\nハンドメイドの帽子",
+      "before": "A handmade hat\nwith plenty of care and feeling put into it.",
+      "after": "A handmade hat with plenty of work and care behind it.",
+      "reason_ru": "Care and feeling put into it — тяжёлая калька. Work and care сохраняют手間と気持ち без выдуманной личности изготовителя или нового материала."
+    },
+    {
+      "key": "ITEM_0521:description",
+      "jp": "男性のために手間と真心が込められた\nハンドメイドの毛糸の服",
+      "before": "Handmade wool clothing for men,\nwith plenty of effort and heartfelt care put into it.",
+      "after": "A wool sweater for men, handmade with plenty of effort and heartfelt care.",
+      "reason_ru": "Handmade wool clothing for men звучит как неопределённая категория товаров, хотя предмет — sweater. Сохранить мужской тип/ручную работу/усилие/真心 в естественном описании конкретного свитера."
+    },
+    {
+      "key": "ITEM_0433:description",
+      "jp": "美味しそうに湯気を立てている鍋系コンパス\nポン酢が置いてあるの方が北",
+      "before": "A hot-pot compass giving off delicious-looking steam.\nThe side with the ponzu sauce points north.",
+      "after": "A steaming hot-pot compass that looks delicious.\nThe side with the ponzu sauce points north.",
+      "reason_ru": "Delicious-looking steam неестественно относит аппетитность только к пару. JP美味しそうに湯気を立てる описывает аппетитно дымящийся鍋; сохранить пар,компас и именноponzu/сторонуна север,неUSsoy sauce."
+    }
+  ],
+  "independent_recheck": "pending",
+  "timing_status": "unknown_blocker_no_extra_displays_authorized",
+  "open_checks": [
+    "Real windows/timing and exact item actions",
+    "Riddle solution not substituted",
+    "TP-2M name retained",
+    "LF-only source retained"
+  ]
+}

@@ -1,0 +1,762 @@
+{
+  "segment": "G02-A",
+  "parent": "G02",
+  "entries": [
+    {
+      "key": "SLPS_256.06:record@0x002DC080",
+      "record_offset": 2998400,
+      "offset": 3597920,
+      "pointer_offsets": [
+        2998404
+      ],
+      "jp": "羽代川が決壊　市の西部では大規模な\n浸水により、行方不明者が多数出た模様",
+      "jp_raw_hex": "894891e390ec82aa8c8889f381408e7382cc90bc959482c582cd91e58b4b96cd82c80a905a908582c982e682e881418d7395fb957396be8ed282aa91bd90948f6f82bd96cd976c",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff0001e0d54600000000000000000000000000000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "The Haneshiro River has burst its banks. Many people are reportedly missing\ndue to widespread flooding in the western part of the city.",
+      "source_en": "The Hudson River has flooded and a large portion of the city's\nwest side is submerged. The death toll is quickly rising.",
+      "source_en_offset": 3603904,
+      "source_en_pointer_offsets": [
+        3000324
+      ],
+      "source_en_raw_hex": "54686520487564736f6e2052697665722068617320666c6f6f64656420616e642061206c6172676520706f7274696f6e206f6620746865206369747927730a776573742073696465206973207375626d65726765642e2054686520646561746820746f6c6c20697320717569636b6c7920726973696e672e",
+      "source_en_record_offset": 3000320,
+      "source_en_record_hex": "ffff000140ed46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC0A0",
+      "record_offset": 2998432,
+      "offset": 3598000,
+      "pointer_offsets": [
+        2998436
+      ],
+      "jp": "市の西部に緊急避難命令が発令されました\nレスキュー隊による救助活動も始まっています",
+      "jp_raw_hex": "8e7382cc90bc959482c98bd98b7d94f093ef96bd97df82aa94ad97df82b382ea82dc82b582bd0a838c8358834c8385815b91e082c982e682e98b7e8f958a8893ae82e08e6e82dc82c182c482a282dc82b7",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff000130d64600000000000000000000000000000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "An emergency evacuation order has been issued for the western part of the city.\nRescue teams have also begun rescue operations.",
+      "source_en": "A mandatory evacuation order has been issued for the city's west side.\nSearch and rescue crews have been dispatched, with efforts ongoing.",
+      "source_en_offset": 3604032,
+      "source_en_pointer_offsets": [
+        3000356
+      ],
+      "source_en_raw_hex": "41206d616e6461746f72792065766163756174696f6e206f7264657220686173206265656e2069737375656420666f722074686520636974792773207765737420736964652e0a53656172636820616e64207265736375652063726577732068617665206265656e20646973706174636865642c2077697468206566666f727473206f6e676f696e672e",
+      "source_en_record_offset": 3000352,
+      "source_en_record_hex": "ffff0001c0ed46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC0C0",
+      "record_offset": 2998464,
+      "offset": 3598088,
+      "pointer_offsets": [
+        2998468
+      ],
+      "jp": "乗りますか？",
+      "jp_raw_hex": "8fe682e882dc82b782a98148",
+      "record_flags": 16908287,
+      "original_record_hex": "ffff010188d646000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "Do you wish to ride it?",
+      "source_en": "Do you wish to ride it?",
+      "source_en_offset": 3604176,
+      "source_en_pointer_offsets": [
+        3000388
+      ],
+      "source_en_raw_hex": "446f20796f75207769736820746f20726964652069743f",
+      "source_en_record_offset": 3000384,
+      "source_en_record_hex": "ffff010150ee46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC120",
+      "record_offset": 2998560,
+      "offset": 3598128,
+      "pointer_offsets": [
+        2998564
+      ],
+      "jp": "ここでは降りれません",
+      "jp_raw_hex": "82b182b182c582cd8d7e82e882ea82dc82b982f1",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff0001b0d646000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "You cannot get off here.",
+      "source_en": "You cannot get off here.",
+      "source_en_offset": 3604208,
+      "source_en_pointer_offsets": [
+        3000484
+      ],
+      "source_en_raw_hex": "596f752063616e6e6f7420676574206f666620686572652e",
+      "source_en_record_offset": 3000480,
+      "source_en_record_hex": "ffff000170ee46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC140",
+      "record_offset": 2998592,
+      "offset": 3598152,
+      "pointer_offsets": [
+        2998596
+      ],
+      "jp": "降りますか？",
+      "jp_raw_hex": "8d7e82e882dc82b782a98148",
+      "record_flags": 16908287,
+      "original_record_hex": "ffff0101c8d646000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "Do you wish to get off?",
+      "source_en": "Do you wish to get off?",
+      "source_en_offset": 3604240,
+      "source_en_pointer_offsets": [
+        3000516
+      ],
+      "source_en_raw_hex": "446f20796f75207769736820746f20676574206f66663f",
+      "source_en_record_offset": 3000512,
+      "source_en_record_hex": "ffff010190ee46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC160",
+      "record_offset": 2998624,
+      "offset": 3598168,
+      "pointer_offsets": [
+        2998628
+      ],
+      "jp": "降りる",
+      "jp_raw_hex": "8d7e82e882e9",
+      "record_flags": 16973823,
+      "original_record_hex": "ffff0201d8d646000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "Yes",
+      "source_en": "Yes",
+      "source_en_offset": 3598088,
+      "source_en_pointer_offsets": [
+        3000548
+      ],
+      "source_en_raw_hex": "596573",
+      "source_en_record_offset": 3000544,
+      "source_en_record_hex": "ffff020188d646000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC180",
+      "record_offset": 2998656,
+      "offset": 3598176,
+      "pointer_offsets": [
+        2998660
+      ],
+      "jp": "降りない",
+      "jp_raw_hex": "8d7e82e882c882a2",
+      "record_flags": 16973823,
+      "original_record_hex": "ffff0201e0d646000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "No",
+      "source_en": "No",
+      "source_en_offset": 3598096,
+      "source_en_pointer_offsets": [
+        3000580
+      ],
+      "source_en_raw_hex": "4e6f",
+      "source_en_record_offset": 3000576,
+      "source_en_record_hex": "ffff020190d646000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC1A0",
+      "record_offset": 2998688,
+      "offset": 3598192,
+      "pointer_offsets": [
+        2998692
+      ],
+      "jp": "[C,5]アクションボタンで、ジェットスキーを\n乗り降りすることができます[C,15]",
+      "jp_raw_hex": "5b432c355d8341834e835683878393837b835e839382c5814183578346836283678358834c815b82f00a8fe682e88d7e82e882b782e982b182c682aa82c582ab82dc82b75b432c31355d",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff0001f0d646000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "[C,5]Press the Action button to get on\nor off the jet ski.[C,15]",
+      "source_en": "[C,5]Press the action button to\nget ON or OFF the Jet Ski.",
+      "source_en_offset": 3604272,
+      "source_en_pointer_offsets": [
+        3000612
+      ],
+      "source_en_raw_hex": "5b432c355d50726573732074686520616374696f6e20627574746f6e20746f0a676574204f4e206f72204f464620746865204a657420536b692e",
+      "source_en_record_offset": 3000608,
+      "source_en_record_hex": "ffff0001b0ee46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC1C0",
+      "record_offset": 2998720,
+      "offset": 3598272,
+      "pointer_offsets": [
+        2998724
+      ],
+      "jp": "[C,5]また、しがみつきボタンを押すと\n急停止することができます[C,15]",
+      "jp_raw_hex": "5b432c355d82dc82bd814182b582aa82dd82c282ab837b835e839382f0899f82b782c60a8b7d92e28e7e82b782e982b182c682aa82c582ab82dc82b75b432c31355d",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff000140d746000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "[C,5]You can also make a sudden stop\nby pressing the Cling button.[C,15]",
+      "source_en": "[C,5]Press the R1 button to stop.",
+      "source_en_offset": 3604336,
+      "source_en_pointer_offsets": [
+        3000644
+      ],
+      "source_en_raw_hex": "5b432c355d50726573732074686520523120627574746f6e20746f2073746f702e",
+      "source_en_record_offset": 3000640,
+      "source_en_record_hex": "ffff0001f0ee46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC1E0",
+      "record_offset": 2998752,
+      "offset": 3598352,
+      "pointer_offsets": [
+        2998756
+      ],
+      "jp": "タイヤを交換しますか？",
+      "jp_raw_hex": "835e8343838482f08cf08ab782b582dc82b782a98148",
+      "record_flags": 16908287,
+      "original_record_hex": "ffff010190d746000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "Do you want to change the tire?",
+      "source_en": "Do you want to change the tire?",
+      "source_en_offset": 3604384,
+      "source_en_pointer_offsets": [
+        3000676
+      ],
+      "source_en_raw_hex": "446f20796f752077616e7420746f206368616e67652074686520746972653f",
+      "source_en_record_offset": 3000672,
+      "source_en_record_hex": "ffff010120ef46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC200",
+      "record_offset": 2998784,
+      "offset": 3598376,
+      "pointer_offsets": [
+        2998788
+      ],
+      "jp": "交換する",
+      "jp_raw_hex": "8cf08ab782b782e9",
+      "record_flags": 16973823,
+      "original_record_hex": "ffff0201a8d746000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "Yes",
+      "source_en": "Yes",
+      "source_en_offset": 3598088,
+      "source_en_pointer_offsets": [
+        3000708
+      ],
+      "source_en_raw_hex": "596573",
+      "source_en_record_offset": 3000704,
+      "source_en_record_hex": "ffff020188d646000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC220",
+      "record_offset": 2998816,
+      "offset": 3598392,
+      "pointer_offsets": [
+        2998820
+      ],
+      "jp": "交換しない",
+      "jp_raw_hex": "8cf08ab782b582c882a2",
+      "record_flags": 16973823,
+      "original_record_hex": "ffff0201b8d746000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "No",
+      "source_en": "No",
+      "source_en_offset": 3598096,
+      "source_en_pointer_offsets": [
+        3000740
+      ],
+      "source_en_raw_hex": "4e6f",
+      "source_en_record_offset": 3000736,
+      "source_en_record_hex": "ffff020190d646000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC240",
+      "record_offset": 2998848,
+      "offset": 3598416,
+      "pointer_offsets": [
+        2998852
+      ],
+      "jp": "車を運転できません",
+      "jp_raw_hex": "8ed482f0895e935d82c582ab82dc82b982f1",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff0001d0d746000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "You cannot drive the vehicle.",
+      "source_en": "You cannot drive the vehicle.",
+      "source_en_offset": 3604416,
+      "source_en_pointer_offsets": [
+        3000772
+      ],
+      "source_en_raw_hex": "596f752063616e6e6f74206472697665207468652076656869636c652e",
+      "source_en_record_offset": 3000768,
+      "source_en_record_hex": "ffff000140ef46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC260",
+      "record_offset": 2998880,
+      "offset": 3598448,
+      "pointer_offsets": [
+        2998884
+      ],
+      "jp": "タイヤがありません",
+      "jp_raw_hex": "835e8343838482aa82a082e882dc82b982f1",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff0001f0d746000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "No tires are available.",
+      "source_en": "Vehicle doesn't have any tires.",
+      "source_en_offset": 3604448,
+      "source_en_pointer_offsets": [
+        3000804
+      ],
+      "source_en_raw_hex": "56656869636c6520646f65736e2774206861766520616e792074697265732e",
+      "source_en_record_offset": 3000800,
+      "source_en_record_hex": "ffff000160ef46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC280",
+      "record_offset": 2998912,
+      "offset": 3598480,
+      "pointer_offsets": [
+        2998916
+      ],
+      "jp": "タイヤ交換には離れすぎています",
+      "jp_raw_hex": "835e834383848cf08ab782c982cd97a382ea82b782ac82c482a282dc82b7",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff000110d846000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "You're too far away to change the tire.",
+      "source_en": "You're too far from vehicle to \nchange the tires.",
+      "source_en_offset": 3604480,
+      "source_en_pointer_offsets": [
+        3000836
+      ],
+      "source_en_raw_hex": "596f7527726520746f6f206661722066726f6d2076656869636c6520746f200a6368616e6765207468652074697265732e",
+      "source_en_record_offset": 3000832,
+      "source_en_record_hex": "ffff000180ef46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC2A0",
+      "record_offset": 2998944,
+      "offset": 3598512,
+      "pointer_offsets": [
+        2998948
+      ],
+      "jp": "速度がついているため降りられません",
+      "jp_raw_hex": "91ac937882aa82c282a282c482a282e982bd82df8d7e82e882e782ea82dc82b982f1",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff000130d846000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "You can't get out while moving at speed.",
+      "source_en": "The vehicle has to come to a\ncomplete stop before exiting.",
+      "source_en_offset": 3604544,
+      "source_en_pointer_offsets": [
+        3000868
+      ],
+      "source_en_raw_hex": "5468652076656869636c652068617320746f20636f6d6520746f20610a636f6d706c6574652073746f70206265666f72652065786974696e672e",
+      "source_en_record_offset": 3000864,
+      "source_en_record_hex": "ffff0001c0ef46000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC2C0",
+      "record_offset": 2998976,
+      "offset": 3598560,
+      "pointer_offsets": [
+        2998980
+      ],
+      "jp": "[C,5]ガラス破片がある場所では\nタイヤがパンクしてしまいます[C,15]",
+      "jp_raw_hex": "5b432c355d834b83898358946a95d082aa82a082e98fea8f8a82c582cd0a835e8343838482aa83708393834e82b582c482b582dc82a282dc82b75b432c31355d",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff000160d846000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "[C,5]Your tires will go flat\nwhere there are glass shards.[C,15]",
+      "source_en": "[C,5]Tires may become flat when\ndriven over glass.[C,15]",
+      "source_en_offset": 3604608,
+      "source_en_pointer_offsets": [
+        3000900
+      ],
+      "source_en_raw_hex": "5b432c355d5469726573206d6179206265636f6d6520666c6174207768656e0a64726976656e206f76657220676c6173732e5b432c31355d",
+      "source_en_record_offset": 3000896,
+      "source_en_record_hex": "ffff000100f046000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC2E0",
+      "record_offset": 2999008,
+      "offset": 3598640,
+      "pointer_offsets": [
+        2999012
+      ],
+      "jp": "[C,5]タイヤがパンクすると\n移動速度が遅くなってしまいます[C,15]",
+      "jp_raw_hex": "5b432c355d835e8343838482aa83708393834e82b782e982c60a88da93ae91ac937882aa927882ad82c882c182c482b582dc82a282dc82b75b432c31355d",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff0001b0d846000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "[C,5]A flat tire will slow you down.[C,15]",
+      "source_en": "[C,5]Flat tires will drastically \nreducing driving speed.[C,15]",
+      "source_en_offset": 3604672,
+      "source_en_pointer_offsets": [
+        3000932
+      ],
+      "source_en_raw_hex": "5b432c355d466c61742074697265732077696c6c2064726173746963616c6c79200a7265647563696e672064726976696e672073706565642e5b432c31355d",
+      "source_en_record_offset": 3000928,
+      "source_en_record_hex": "ffff000140f046000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC300",
+      "record_offset": 2999040,
+      "offset": 3598704,
+      "pointer_offsets": [
+        2999044
+      ],
+      "jp": "[C,5]パンクしたタイヤを交換する場合は\n他の車のそばで○ボタンを押します[C,15]",
+      "jp_raw_hex": "5b432c355d83708393834e82b582bd835e8343838482f08cf08ab782b782e98fea8d8782cd0a91bc82cc8ed482cc82bb82ce82c5819b837b835e839382f0899f82b582dc82b75b432c31355d",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff0001f0d846000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "[C,5]To replace a flat tire, press the ○ button\nnext to another vehicle.[C,15]",
+      "source_en": "[C,5]Press the O button next to \nanother car to swap tires.[C,15]",
+      "source_en_offset": 3604736,
+      "source_en_pointer_offsets": [
+        3000964
+      ],
+      "source_en_raw_hex": "5b432c355d507265737320746865204f20627574746f6e206e65787420746f200a616e6f746865722063617220746f20737761702074697265732e5b432c31355d",
+      "source_en_record_offset": 3000960,
+      "source_en_record_hex": "ffff000180f046000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC320",
+      "record_offset": 2999072,
+      "offset": 3598784,
+      "pointer_offsets": [
+        2999076
+      ],
+      "jp": "[C,5]タクシーで衝突してしまうと\nどんどん壊れていきます[C,15]",
+      "jp_raw_hex": "5b432c355d835e834e8356815b82c58fd593cb82b582c482b582dc82a482c60a82c782f182c782f189f382ea82c482a282ab82dc82b75b432c31355d",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff000140d946000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "[C,5]Collisions will cause increasing\ndamage to the taxi.[C,15]",
+      "source_en": "[C,5]The TAXI will sustain a lot of \ndamage during collisions.[C,15]",
+      "source_en_offset": 3604816,
+      "source_en_pointer_offsets": [
+        3000996
+      ],
+      "source_en_raw_hex": "5b432c355d54686520544158492077696c6c207375737461696e2061206c6f74206f66200a64616d61676520647572696e6720636f6c6c6973696f6e732e5b432c31355d",
+      "source_en_record_offset": 3000992,
+      "source_en_record_hex": "ffff0001d0f046000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC340",
+      "record_offset": 2999104,
+      "offset": 3598848,
+      "pointer_offsets": [
+        2999108
+      ],
+      "jp": "[C,5]壊れた場合は　修理工場に行くことで\n修理することができます[C,15]",
+      "jp_raw_hex": "5b432c355d89f382ea82bd8fea8d8782cd81408f43979d8d488fea82c98d7382ad82b182c682c50a8f43979d82b782e982b182c682aa82c582ab82dc82b75b432c31355d",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff000180d946000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "[C,5]If it gets damaged, you can have it repaired\nby going to a repair shop.[C,15]",
+      "source_en": "[C,5]Your TAXI can be fixed at a repair\nshop if the damage is minimal.[C,15]",
+      "source_en_offset": 3604896,
+      "source_en_pointer_offsets": [
+        3001028
+      ],
+      "source_en_raw_hex": "5b432c355d596f757220544158492063616e2062652066697865642061742061207265706169720a73686f70206966207468652064616d616765206973206d696e696d616c2e5b432c31355d",
+      "source_en_record_offset": 3001024,
+      "source_en_record_hex": "ffff000120f146000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC360",
+      "record_offset": 2999136,
+      "offset": 3598928,
+      "pointer_offsets": [
+        2999140
+      ],
+      "jp": "[C,5]タクシーの窓が壊れると\n雨に濡れてしまいます[C,15]",
+      "jp_raw_hex": "5b432c355d835e834e8356815b82cc918b82aa89f382ea82e982c60a894a82c9944782ea82c482b582dc82a282dc82b75b432c31355d",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff0001d0d946000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "[C,5]If the taxi's windows break,\nyou will get wet in the rain.[C,15]",
+      "source_en": "[C,5] Avoid breaking the windows\nin order to stay dry.[C,15]",
+      "source_en_offset": 3604976,
+      "source_en_pointer_offsets": [
+        3001060
+      ],
+      "source_en_raw_hex": "5b432c355d2041766f696420627265616b696e67207468652077696e646f77730a696e206f7264657220746f2073746179206472792e5b432c31355d",
+      "source_en_record_offset": 3001056,
+      "source_en_record_hex": "ffff000170f146000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC380",
+      "record_offset": 2999168,
+      "offset": 3598992,
+      "pointer_offsets": [
+        2999172
+      ],
+      "jp": "[C,5]タクシーに乗車したままでも\nゴミ箱を開くことができます[C,15]",
+      "jp_raw_hex": "5b432c355d835e834e8356815b82c98fe68ed482b582bd82dc82dc82c582e00a8353837e94a082f08a4a82ad82b182c682aa82c582ab82dc82b75b432c31355d",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff000110da46000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "[C,5]You can open garbage cans\nwhile still inside the taxi.[C,15]",
+      "source_en": "[C,5]You can open garbage cans\nwhile still inside the TAXI.[C,15]",
+      "source_en_offset": 3605040,
+      "source_en_pointer_offsets": [
+        3001092
+      ],
+      "source_en_raw_hex": "5b432c355d596f752063616e206f70656e20676172626167652063616e730a7768696c65207374696c6c20696e736964652074686520544158492e5b432c31355d",
+      "source_en_record_offset": 3001088,
+      "source_en_record_hex": "ffff0001b0f146000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC3A0",
+      "record_offset": 2999200,
+      "offset": 3599072,
+      "pointer_offsets": [
+        2999204
+      ],
+      "jp": "[C,5]エアベッドから降りると\n畳まれた状態で持ち運びできます。[C,15]",
+      "jp_raw_hex": "5b432c355d8347834183788362836882a982e78d7e82e882e982c60a8ff482dc82ea82bd8ff391d482c58e9d82bf895e82d182c582ab82dc82b781425b432c31355d",
+      "record_flags": 16842751,
+      "original_record_hex": "ffff000160da46000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "[C,5]After getting off the air mattress,\nyou can carry it folded up.[C,15]",
+      "source_en": "[C,5]Air Mattress can be deflated to carry.[C,15]",
+      "source_en_offset": 3605120,
+      "source_en_pointer_offsets": [
+        3001124
+      ],
+      "source_en_raw_hex": "5b432c355d416972204d617474726573732063616e206265206465666c6174656420746f2063617272792e5b432c31355d",
+      "source_en_record_offset": 3001120,
+      "source_en_record_hex": "ffff000100f246000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "JP_correction_or_contextual_English_edit",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC3C0",
+      "record_offset": 2999232,
+      "offset": 3599152,
+      "pointer_offsets": [
+        2999236
+      ],
+      "jp": "ボートを使用しますか？",
+      "jp_raw_hex": "837b815b836782f08e67977082b582dc82b782a98148",
+      "record_flags": 16908287,
+      "original_record_hex": "ffff0101b0da46000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "Do you wish to use the boat?",
+      "source_en": "Do you wish to use the boat?",
+      "source_en_offset": 3605184,
+      "source_en_pointer_offsets": [
+        3001156
+      ],
+      "source_en_raw_hex": "446f20796f75207769736820746f207573652074686520626f61743f",
+      "source_en_record_offset": 3001152,
+      "source_en_record_hex": "ffff010140f246000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC3E0",
+      "record_offset": 2999264,
+      "offset": 3599176,
+      "pointer_offsets": [
+        2999268
+      ],
+      "jp": "使う",
+      "jp_raw_hex": "8e6782a4",
+      "record_flags": 16973823,
+      "original_record_hex": "ffff0201c8da46000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "Yes",
+      "source_en": "Yes",
+      "source_en_offset": 3598088,
+      "source_en_pointer_offsets": [
+        3001188
+      ],
+      "source_en_raw_hex": "596573",
+      "source_en_record_offset": 3001184,
+      "source_en_record_hex": "ffff020188d646000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    },
+    {
+      "key": "SLPS_256.06:record@0x002DC400",
+      "record_offset": 2999296,
+      "offset": 3599184,
+      "pointer_offsets": [
+        2999300
+      ],
+      "jp": "やめておく",
+      "jp_raw_hex": "82e282df82c482a882ad",
+      "record_flags": 16973823,
+      "original_record_hex": "ffff0201d0da46000000000000000000ffffffff000000000000000000000000",
+      "file": "SLPS_256.06",
+      "target_en": "No",
+      "source_en": "No",
+      "source_en_offset": 3598096,
+      "source_en_pointer_offsets": [
+        3001220
+      ],
+      "source_en_raw_hex": "4e6f",
+      "source_en_record_offset": 3001216,
+      "source_en_record_hex": "ffff020190d646000000000000000000ffffffff000000000000000000000000",
+      "pairing_basis": "Complete JP/US groups read by content; exact source bindings checked after comparison, not offset-only matching.",
+      "reason": "Preserve complete JP cause/effect/conditions, actual place/number/floor and disclosure; retain good US when equivalent. No implicit truncation for layout.",
+      "us_decision": "retained",
+      "classification": "visible_text_candidate_consumers_pending",
+      "status": "draft",
+      "timing": "unknown"
+    }
+  ]
+}

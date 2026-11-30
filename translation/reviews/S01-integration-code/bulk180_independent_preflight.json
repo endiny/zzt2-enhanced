@@ -1,0 +1,4714 @@
+{
+  "status": "180_bulk_names_fresh_checks_and_2275_memory_preflight_passed",
+  "reviewer": "independent C",
+  "counts": {
+    "new_bulk_names": 180,
+    "prior_names_unchanged": 22,
+    "old_frozen_entries_unchanged": 2073,
+    "prior_total_unchanged": 2095,
+    "current_total": 2275,
+    "new_unique_pointers": 180,
+    "current_itemnames": 202,
+    "remaining_hold_names": 128
+  },
+  "coverage": [
+    {
+      "unit": "segments/G04-A/items::ITEM_0002.name",
+      "segment": "G04-A",
+      "JP": "バンソウコウ",
+      "source_US": "Adhesive Strip",
+      "current_EN": "Adhesive Strip",
+      "target_SHA256": "b6bff45e2243c6a2acfaf355b238ac84c1dd18756785766c1adfb9d57b172497",
+      "original_offset": 3547080,
+      "pointer_offsets": [
+        2946744
+      ],
+      "original_definition_offset": 2946736,
+      "source_NUL_SHA256": "faa94d455ec76a0b1a4f336a46f16e71e1287072dde2b4730240e7802b27d945",
+      "original_name_pointer_VA": 4591432,
+      "quad_right_px": 128,
+      "margin_px": 5,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0002.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0003.name",
+      "segment": "G04-A",
+      "JP": "包帯",
+      "source_US": "Bandage",
+      "current_EN": "Bandage",
+      "target_SHA256": "37fa3a1e818dc430e6996442478e5d2356445b2fd2dacb8d71a6a631eb92c1c9",
+      "original_offset": 3547176,
+      "pointer_offsets": [
+        2946820
+      ],
+      "original_definition_offset": 2946812,
+      "source_NUL_SHA256": "f275d7b4193a9f2588563294165fc2de0ed95de5cb3bcf80cc44bee27cd25353",
+      "original_name_pointer_VA": 4591528,
+      "quad_right_px": 67,
+      "margin_px": 66,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0003.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0177.name",
+      "segment": "G04-A",
+      "JP": "ラーメン",
+      "source_US": "Noodle Soup",
+      "current_EN": "Ramen",
+      "target_SHA256": "8930b1916b28f31f1e9c067cecce8301a2653982e8696f5b78d30229c3e0e988",
+      "original_offset": 3548608,
+      "pointer_offsets": [
+        2947884
+      ],
+      "original_definition_offset": 2947876,
+      "source_NUL_SHA256": "f77d0238a8350659a1e7bec6b52d43113edd3f5f9eaedbb0def765feac92ede7",
+      "original_name_pointer_VA": 4592960,
+      "quad_right_px": 54,
+      "margin_px": 79,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0177.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0185.name",
+      "segment": "G04-A",
+      "JP": "練りわさび",
+      "source_US": "Wasabi",
+      "current_EN": "Wasabi Paste",
+      "target_SHA256": "fdf1c844d33649346c8b477cab43f62267e7f0143ef9075f735ad7eb18f25744",
+      "original_offset": 3549384,
+      "pointer_offsets": [
+        2948416
+      ],
+      "original_definition_offset": 2948408,
+      "source_NUL_SHA256": "c549d86ae53bdcada691b531a39d4a843a9005601f2cdb27d114081778431f6c",
+      "original_name_pointer_VA": 4593736,
+      "quad_right_px": 113,
+      "margin_px": 20,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0185.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0191.name",
+      "segment": "G04-A",
+      "JP": "カップ麺",
+      "source_US": "Instant Noodles",
+      "current_EN": "Cup Noodles",
+      "target_SHA256": "7961a398b4792d8e273d3f48236d33f707dd00e58c52e1f35c31cf9a47320902",
+      "original_offset": 3549272,
+      "pointer_offsets": [
+        2948340
+      ],
+      "original_definition_offset": 2948332,
+      "source_NUL_SHA256": "f1513765ef344d956c9aae0e2305f3150f445427b7e2f1ca53800c55e082564c",
+      "original_name_pointer_VA": 4593624,
+      "quad_right_px": 104,
+      "margin_px": 29,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0191.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0519.name",
+      "segment": "G04-A",
+      "JP": "ニット",
+      "source_US": "Knit Sweater",
+      "current_EN": "Knit Sweater",
+      "target_SHA256": "c219e178857d4896853c2cc59da13fd9a72a58db9363c7d132a6436e2f28fc57",
+      "original_offset": 3553568,
+      "pointer_offsets": [
+        2951532
+      ],
+      "original_definition_offset": 2951524,
+      "source_NUL_SHA256": "865a0e26bfde4c801b9a0ce025257e9cfcb97f101b31241cdcb9956604f8d86b",
+      "original_name_pointer_VA": 4597920,
+      "quad_right_px": 114,
+      "margin_px": 19,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0519.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0523.name",
+      "segment": "G04-A",
+      "JP": "運転手のズボン",
+      "source_US": "Driving Pants",
+      "current_EN": "Driving Pants",
+      "target_SHA256": "a27e2a2cebcd0186ebda639c503c4d2b5f182fa0a4a5219d72926dc1a12c0e1d",
+      "original_offset": 3555264,
+      "pointer_offsets": [
+        2952748
+      ],
+      "original_definition_offset": 2952740,
+      "source_NUL_SHA256": "d99a0f4c2acd88d79765e9f2641896acf7aaee15a019834b38bb36c64bbcd727",
+      "original_name_pointer_VA": 4599616,
+      "quad_right_px": 118,
+      "margin_px": 15,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0523.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0526.name",
+      "segment": "G04-A",
+      "JP": "黒ズボン",
+      "source_US": "Black Pants ",
+      "current_EN": "Black Pants",
+      "target_SHA256": "6fd7538aa1155ad3e811f86a6f5ffdf9118802717f78051a39e623cb33f58d99",
+      "original_offset": 3555568,
+      "pointer_offsets": [
+        2952976
+      ],
+      "original_definition_offset": 2952968,
+      "source_NUL_SHA256": "290ee5ccfbbb915b2e7fe3c8b015ff0edc4377c5283e4e6e3191af31670a9051",
+      "original_name_pointer_VA": 4599920,
+      "quad_right_px": 99,
+      "margin_px": 34,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0526.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0530.name",
+      "segment": "G04-A",
+      "JP": "わらじ",
+      "source_US": "Woven Sandals",
+      "current_EN": "Woven Sandals",
+      "target_SHA256": "5f96c0ca49b1dcea993b0c9e1e7b41eee461df525ad484ceaf6504494031a6cc",
+      "original_offset": 3557024,
+      "pointer_offsets": [
+        2954040
+      ],
+      "original_definition_offset": 2954032,
+      "source_NUL_SHA256": "cc9c32c65aa08d80a88aca4c31fee006e6aad83c35d31c2f19113b1c5a7e6209",
+      "original_name_pointer_VA": 4601376,
+      "quad_right_px": 126,
+      "margin_px": 7,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0530.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0531.name",
+      "segment": "G04-A",
+      "JP": "運転手のクツ",
+      "source_US": "Driving Shoes",
+      "current_EN": "Driving Shoes",
+      "target_SHA256": "802665b9f98cc92109bd07f36e73a8f5ef97923a25f87c8c330ea40b2f02d33c",
+      "original_offset": 3557120,
+      "pointer_offsets": [
+        2954116
+      ],
+      "original_definition_offset": 2954108,
+      "source_NUL_SHA256": "29ca705c3635ed41e29773cea31e7cc437f67c8093b6ddd579d39977c7a1079c",
+      "original_name_pointer_VA": 4601472,
+      "quad_right_px": 119,
+      "margin_px": 14,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0531.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0544.name",
+      "segment": "G04-A",
+      "JP": "白衣",
+      "source_US": "White Gown ",
+      "current_EN": "Lab Coat",
+      "target_SHA256": "1227e235e5238bb5c2dafe296849235a9a739a8859c4d2e30d799ed6b81e3426",
+      "original_offset": 3551648,
+      "pointer_offsets": [
+        2950164
+      ],
+      "original_definition_offset": 2950156,
+      "source_NUL_SHA256": "ef6477335dc67b5221fe19b62770d5b9a0688609d6070b6c9391c71013e541fe",
+      "original_name_pointer_VA": 4596000,
+      "quad_right_px": 76,
+      "margin_px": 57,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0544.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0548.name",
+      "segment": "G04-A",
+      "JP": "皮製ジャンパー",
+      "source_US": "Leather Coat",
+      "current_EN": "Leather Jacket",
+      "target_SHA256": "24c7fde3db9d1dd723a3e72de80b0e01d99623dd9dc82bb5d72d210fa844461d",
+      "original_offset": 3552032,
+      "pointer_offsets": [
+        2950468
+      ],
+      "original_definition_offset": 2950460,
+      "source_NUL_SHA256": "52a9a91c58e7e8264ad85336352ac9f77768d98712259a8cabb9ec69cb029047",
+      "original_name_pointer_VA": 4596384,
+      "quad_right_px": 124,
+      "margin_px": 9,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0548.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0557.name",
+      "segment": "G04-A",
+      "JP": "タンクトップ",
+      "source_US": "Tank Top",
+      "current_EN": "Tank Top",
+      "target_SHA256": "3cffcce07e98cb7926e70059b4ec89457f8c4d9533bdccfcc9e71644639bf3f8",
+      "original_offset": 3553904,
+      "pointer_offsets": [
+        2951760
+      ],
+      "original_definition_offset": 2951752,
+      "source_NUL_SHA256": "8b71844f5eb01b3ff35d0879966d6e31c5b95e4b6b0dc8cec8da0bda819cc741",
+      "original_name_pointer_VA": 4598256,
+      "quad_right_px": 77,
+      "margin_px": 56,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0557.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0564.name",
+      "segment": "G04-A",
+      "JP": "ドレスシャツ",
+      "source_US": "Dress Shirt",
+      "current_EN": "Dress Shirt",
+      "target_SHA256": "b420b135aa88b2eaaf8e5807544a560de48c919a27c69f3e0a67a60125791045",
+      "original_offset": 3554016,
+      "pointer_offsets": [
+        2951836
+      ],
+      "original_definition_offset": 2951828,
+      "source_NUL_SHA256": "3a83767b1f12ba2e9ee9d3429230f8ec15e5e2f9ed10e01acdcb3047259705e6",
+      "original_name_pointer_VA": 4598368,
+      "quad_right_px": 99,
+      "margin_px": 34,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0564.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0565.name",
+      "segment": "G04-A",
+      "JP": "メンズスラックス",
+      "source_US": "Men's Slacks",
+      "current_EN": "Men's Slacks",
+      "target_SHA256": "cf4d823db394776b12802bf368c79a02d0296fa5eba6797868ce604f6ddf5539",
+      "original_offset": 3555776,
+      "pointer_offsets": [
+        2953128
+      ],
+      "original_definition_offset": 2953120,
+      "source_NUL_SHA256": "a11477b6a8b237cfc0bd12d87a41754f1fc65ca2f1f79abe87cedaee43a83a5c",
+      "original_name_pointer_VA": 4600128,
+      "quad_right_px": 112,
+      "margin_px": 21,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0565.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0567.name",
+      "segment": "G04-A",
+      "JP": "パーカー",
+      "source_US": "Parka",
+      "current_EN": "Hooded Jacket",
+      "target_SHA256": "f5615af77a57e399cb37d566011456203166f6f6877da3098fe224c391282126",
+      "original_offset": 3551296,
+      "pointer_offsets": [
+        2949936
+      ],
+      "original_definition_offset": 2949928,
+      "source_NUL_SHA256": "666ef8318efc91fc5cbff7e1d706ff1126f38ae48398453b9cc595dfef6370cd",
+      "original_name_pointer_VA": 4595648,
+      "quad_right_px": 120,
+      "margin_px": 13,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0567.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0601.name",
+      "segment": "G04-A",
+      "JP": "白いジャケット",
+      "source_US": "White Overcoat ",
+      "current_EN": "White Jacket",
+      "target_SHA256": "c485152420c7875501514d86ece21f4567c1da9e414b67a3a32d42a81a83a238",
+      "original_offset": 3552464,
+      "pointer_offsets": [
+        2950772
+      ],
+      "original_definition_offset": 2950764,
+      "source_NUL_SHA256": "93d1bdd15ac9c79fa8108cefbaa2a0e0613336fb95c050179713ad2ecc12e6c3",
+      "original_name_pointer_VA": 4596816,
+      "quad_right_px": 114,
+      "margin_px": 19,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0601.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0602.name",
+      "segment": "G04-A",
+      "JP": "ピーコート",
+      "source_US": "Dress Coat ",
+      "current_EN": "Peacoat",
+      "target_SHA256": "905274a6e5df0190612ddb6b80f1a4ff68a89a02ad71d7af4943cdf162627112",
+      "original_offset": 3552576,
+      "pointer_offsets": [
+        2950848
+      ],
+      "original_definition_offset": 2950840,
+      "source_NUL_SHA256": "abb8e545ebaed9544ddbefbdc699a56719e027bab03aa04856f42273a084c039",
+      "original_name_pointer_VA": 4596928,
+      "quad_right_px": 67,
+      "margin_px": 66,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0602.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0603.name",
+      "segment": "G04-A",
+      "JP": "ロゴ入ジャンパー",
+      "source_US": "Windbreaker",
+      "current_EN": "Logo Jacket",
+      "target_SHA256": "10a11562084f377186245379bece7d95af4e2583ab25580692001978699201ba",
+      "original_offset": 3552688,
+      "pointer_offsets": [
+        2950924
+      ],
+      "original_definition_offset": 2950916,
+      "source_NUL_SHA256": "c58eb3f9fffe2d4931f0724ad76b0d6a72ae3d956bfe6968cfdae8550fa4d7c9",
+      "original_name_pointer_VA": 4597040,
+      "quad_right_px": 101,
+      "margin_px": 32,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0603.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0610.name",
+      "segment": "G04-A",
+      "JP": "Ｔシャツ",
+      "source_US": "Pink T-shirt",
+      "current_EN": "Pink T-shirt",
+      "target_SHA256": "e3b41fc475acb3a1548b6ed1bc9cb181a8e75752ab7a8706077cdebf1ae648c0",
+      "original_offset": 3554240,
+      "pointer_offsets": [
+        2951988
+      ],
+      "original_definition_offset": 2951980,
+      "source_NUL_SHA256": "8491905996517c2b05001708a33ad259f16bd4bd689170fff79d589d7dd5037f",
+      "original_name_pointer_VA": 4598592,
+      "quad_right_px": 107,
+      "margin_px": 26,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0610.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0612.name",
+      "segment": "G04-A",
+      "JP": "学生ブレザー",
+      "source_US": "Blazer",
+      "current_EN": "School Blazer",
+      "target_SHA256": "bd349e7ef0115268613ca8c02d986a4a243a1602ef4f91995e1f756c5f6a9872",
+      "original_offset": 3554432,
+      "pointer_offsets": [
+        2952140
+      ],
+      "original_definition_offset": 2952132,
+      "source_NUL_SHA256": "815b980475f2ea903994db2a3c62f71c59a2696926def6fbef363705b93d828c",
+      "original_name_pointer_VA": 4598784,
+      "quad_right_px": 117,
+      "margin_px": 16,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0612.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0615.name",
+      "segment": "G04-A",
+      "JP": "体操服",
+      "source_US": "School Shirt",
+      "current_EN": "Gym Shirt",
+      "target_SHA256": "e2449b835d81ad61bc48faf347908804c1916efca3f5c756d8fcc000b7153cbc",
+      "original_offset": 3554704,
+      "pointer_offsets": [
+        2952368
+      ],
+      "original_definition_offset": 2952360,
+      "source_NUL_SHA256": "8b22ef7ac02d68b3af411e2ccd3c202a09402f4499329c4a9a58af6cb410c88b",
+      "original_name_pointer_VA": 4599056,
+      "quad_right_px": 88,
+      "margin_px": 45,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0615.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0618.name",
+      "segment": "G04-A",
+      "JP": "ベロアワンピース",
+      "source_US": "Velvet Dress",
+      "current_EN": "Velour Dress",
+      "target_SHA256": "0242993bc7d2ca7a05ba4b1116fb248ae90024736cff2e674311b5b62044f1d9",
+      "original_offset": 3555008,
+      "pointer_offsets": [
+        2952596
+      ],
+      "original_definition_offset": 2952588,
+      "source_NUL_SHA256": "4692c2ea7d32bbabe59c8169b8c21109b43d7bb0b0c752f6bffb3b7a7e6a750f",
+      "original_name_pointer_VA": 4599360,
+      "quad_right_px": 111,
+      "margin_px": 22,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0618.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0620.name",
+      "segment": "G04-A",
+      "JP": "スエードスカート",
+      "source_US": "Suede Skirt ",
+      "current_EN": "Suede Skirt",
+      "target_SHA256": "d5a4ecdb889d5d3f6ba1d01d8c7dd3ed518aad60b4622b8f635f82bcd146a1d5",
+      "original_offset": 3556016,
+      "pointer_offsets": [
+        2953280
+      ],
+      "original_definition_offset": 2953272,
+      "source_NUL_SHA256": "35369f1059d47b413a2e5b5495fa9499b3885b9af3b11fb3668d88266d8cf65b",
+      "original_name_pointer_VA": 4600368,
+      "quad_right_px": 100,
+      "margin_px": 33,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0620.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0621.name",
+      "segment": "G04-A",
+      "JP": "黒パンツ",
+      "source_US": "Black Slacks ",
+      "current_EN": "Black Slacks",
+      "target_SHA256": "99de6b2a6b797d75d61c43144c4adab6c7fcac22a3cfc19ab18a8d0ea93e4626",
+      "original_offset": 3556128,
+      "pointer_offsets": [
+        2953356
+      ],
+      "original_definition_offset": 2953348,
+      "source_NUL_SHA256": "3c9173ded95354c6bbe57fa0b47098999162aee9a043400f5974771ce9d79f7b",
+      "original_name_pointer_VA": 4600480,
+      "quad_right_px": 107,
+      "margin_px": 26,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0621.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0622.name",
+      "segment": "G04-A",
+      "JP": "学生スカート",
+      "source_US": "School Skirt",
+      "current_EN": "School Skirt",
+      "target_SHA256": "b1e3dbc9d2b464dcc1810f4e95f43d7a12433ed6a0127797fe8447052cce0753",
+      "original_offset": 3556224,
+      "pointer_offsets": [
+        2953432
+      ],
+      "original_definition_offset": 2953424,
+      "source_NUL_SHA256": "2e20533b3f666cd7fb34f8c58dd1b021af623fee2aa2bf3f3a5a0df8c0e3b17a",
+      "original_name_pointer_VA": 4600576,
+      "quad_right_px": 108,
+      "margin_px": 25,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0622.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0624.name",
+      "segment": "G04-A",
+      "JP": "体操パンツ",
+      "source_US": "Bloomers",
+      "current_EN": "Gym Pants",
+      "target_SHA256": "095689f6d75bf3e9c8c923c22a40d3c20b7c834a640a3dadd8af2ebd96d06c99",
+      "original_offset": 3556384,
+      "pointer_offsets": [
+        2953584
+      ],
+      "original_definition_offset": 2953576,
+      "source_NUL_SHA256": "cfe4117e0b0bb65e46c447e8be6ac4437d84380d3ac42234c689cfadbb093d0d",
+      "original_name_pointer_VA": 4600736,
+      "quad_right_px": 89,
+      "margin_px": 44,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0624.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0627.name",
+      "segment": "G04-A",
+      "JP": "ウエイトレス靴",
+      "source_US": "Work Shoes",
+      "current_EN": "Waitress Shoes",
+      "target_SHA256": "a5501b8caed2f4732fc93df90ee95b707e25ac761bf53d8c62320556d14f2b91",
+      "original_offset": 3557552,
+      "pointer_offsets": [
+        2954420
+      ],
+      "original_definition_offset": 2954412,
+      "source_NUL_SHA256": "e8082199dadeeb2666b0f77e91e51cf474b3d449d569bd8ccad5a173f72d5463",
+      "original_name_pointer_VA": 4601904,
+      "quad_right_px": 131,
+      "margin_px": 2,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0627.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0631.name",
+      "segment": "G04-A",
+      "JP": "レザーブーツ",
+      "source_US": "Leather Boots",
+      "current_EN": "Leather Boots",
+      "target_SHA256": "f8e3c289cecfe95e8769e1f20204828021a8b518485f81889486275ca2b45119",
+      "original_offset": 3557952,
+      "pointer_offsets": [
+        2954724
+      ],
+      "original_definition_offset": 2954716,
+      "source_NUL_SHA256": "89ac5fbdb256cb563d59e0ded6033bbe5a7a30eb63c9bd0a955322b5bee25e08",
+      "original_name_pointer_VA": 4602304,
+      "quad_right_px": 117,
+      "margin_px": 16,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0631.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0632.name",
+      "segment": "G04-A",
+      "JP": "学生靴",
+      "source_US": "School Shoes",
+      "current_EN": "School Shoes",
+      "target_SHA256": "c516a442fcdcc1bb38b02703c59f9a8e22f2f1ef80dc7c8d73baca35e5aebc3d",
+      "original_offset": 3558048,
+      "pointer_offsets": [
+        2954800
+      ],
+      "original_definition_offset": 2954792,
+      "source_NUL_SHA256": "90a3db0cb5165e6abaa3888caf520ff814b00ebd8eb2bafdaaebd3e8171f74fa",
+      "original_name_pointer_VA": 4602400,
+      "quad_right_px": 110,
+      "margin_px": 23,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0632.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-A/items::ITEM_0633.name",
+      "segment": "G04-A",
+      "JP": "上履き",
+      "source_US": "Slippers",
+      "current_EN": "Indoor Shoes",
+      "target_SHA256": "4bd5a3ac827dde381799e04ae4d2f6ed3ec3e6333f2b921b87c74c3e7b6f1fbc",
+      "original_offset": 3558128,
+      "pointer_offsets": [
+        2954876
+      ],
+      "original_definition_offset": 2954868,
+      "source_NUL_SHA256": "c18bd00c16e04736eaf573dda3898cec3757faf7a035893b932c6969f0d37137",
+      "original_name_pointer_VA": 4602480,
+      "quad_right_px": 110,
+      "margin_px": 23,
+      "aliases": [
+        "segments/G04-A/items::ITEM_0633.name"
+      ],
+      "source_acceptance_reference": "G04-A",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0021.name",
+      "segment": "G04-B",
+      "JP": "輪ゴム",
+      "source_US": "Rubber Band ",
+      "current_EN": "Rubber Band",
+      "target_SHA256": "05f8edaebeef27527a22483374e539715e251151b900eb7623ab628416fe552f",
+      "original_offset": 3562280,
+      "pointer_offsets": [
+        2958144
+      ],
+      "original_definition_offset": 2958136,
+      "source_NUL_SHA256": "c66ed459c220ffdb70a3df768f0bf6c9f1755b0822186e518c504e6ef059e37c",
+      "original_name_pointer_VA": 4606632,
+      "quad_right_px": 101,
+      "margin_px": 32,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0021.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0038.name",
+      "segment": "G04-B",
+      "JP": "昇降機のカギ",
+      "source_US": "Elevator Key ",
+      "current_EN": "Elevator Key",
+      "target_SHA256": "0643699a77a88f2a6dc30e8d2587e8691aad35da15fb74ea99f800b2fbedca03",
+      "original_offset": 3561632,
+      "pointer_offsets": [
+        2957612
+      ],
+      "original_definition_offset": 2957604,
+      "source_NUL_SHA256": "513586594a4d1b9657491b74d39091f0fa1789e70c5ed621aa3ef1a6da90249a",
+      "original_name_pointer_VA": 4605984,
+      "quad_right_px": 109,
+      "margin_px": 24,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0038.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0070.name",
+      "segment": "G04-B",
+      "JP": "デッキブラシ",
+      "source_US": "Brush ",
+      "current_EN": "Deck Brush",
+      "target_SHA256": "a7bdf1711db4ef5594bd95c9d6be43808b634de363054d1adfb995841756aceb",
+      "original_offset": 3562640,
+      "pointer_offsets": [
+        2958448
+      ],
+      "original_definition_offset": 2958440,
+      "source_NUL_SHA256": "a76b66342ef03ac5295f04a737423d2f6a7476e4c16d736bef5594bb7a3fac60",
+      "original_name_pointer_VA": 4606992,
+      "quad_right_px": 92,
+      "margin_px": 41,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0070.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0080.name",
+      "segment": "G04-B",
+      "JP": "空き缶",
+      "source_US": "Empty Can ",
+      "current_EN": "Empty Can",
+      "target_SHA256": "084ea0606e43e047a9bece5c94cf280da77f5a15078b732121aa0acea34e6bf1",
+      "original_offset": 3562736,
+      "pointer_offsets": [
+        2958524
+      ],
+      "original_definition_offset": 2958516,
+      "source_NUL_SHA256": "30d994528c2ca044839ea4c78a986d4223b9aaf6dd9c0051794aa863db166e6a",
+      "original_name_pointer_VA": 4607088,
+      "quad_right_px": 89,
+      "margin_px": 44,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0080.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0081.name",
+      "segment": "G04-B",
+      "JP": "スコップ",
+      "source_US": "Shovel ",
+      "current_EN": "Shovel",
+      "target_SHA256": "1e4706405c5e89889c006088ee715b13132daf6ca5d10e662444f41174d5bb6b",
+      "original_offset": 3562808,
+      "pointer_offsets": [
+        2958600
+      ],
+      "original_definition_offset": 2958592,
+      "source_NUL_SHA256": "b5cd5e9bed8640173cc2be612c2052009314993ea763ba7b1fc84d2bd8d06d6b",
+      "original_name_pointer_VA": 4607160,
+      "quad_right_px": 59,
+      "margin_px": 74,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0081.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0097.name",
+      "segment": "G04-B",
+      "JP": "コードリール",
+      "source_US": "Cord Stand",
+      "current_EN": "Cable Reel",
+      "target_SHA256": "5cdf9f9dfc9825fb9db943c56482820e4aace0c7400b44b8d69571898de6138e",
+      "original_offset": 3563000,
+      "pointer_offsets": [
+        2958752
+      ],
+      "original_definition_offset": 2958744,
+      "source_NUL_SHA256": "b596992375cb3e30c2bca2632ffd77294a92de221160a9691e56d76ab88bf131",
+      "original_name_pointer_VA": 4607352,
+      "quad_right_px": 94,
+      "margin_px": 39,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0097.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0098.name",
+      "segment": "G04-B",
+      "JP": "長いロープ",
+      "source_US": "Long Rope ",
+      "current_EN": "Long Rope",
+      "target_SHA256": "2fc4fb4a701d6708509c0ee40c3502f589f5ea757d00b7ef18297bb2e5c8f805",
+      "original_offset": 3563136,
+      "pointer_offsets": [
+        2958828
+      ],
+      "original_definition_offset": 2958820,
+      "source_NUL_SHA256": "fce4ff6450bbe6b86e637aef0e91c1fcf3b0ba3665f6de9dda48fddc9ec1ff2e",
+      "original_name_pointer_VA": 4607488,
+      "quad_right_px": 86,
+      "margin_px": 47,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0098.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0101.name",
+      "segment": "G04-B",
+      "JP": "ノコギリ",
+      "source_US": "Hand Saw ",
+      "current_EN": "Hand Saw",
+      "target_SHA256": "d8101fbc738c04821b3a142e61806c6dc6be42bd8a4b685d1c2c376f1892e7b8",
+      "original_offset": 3563416,
+      "pointer_offsets": [
+        2959056
+      ],
+      "original_definition_offset": 2959048,
+      "source_NUL_SHA256": "0769c138b83476e2861cff000411f4ee99d1c028f3a9d4e7b14b6b6d8ee1e20c",
+      "original_name_pointer_VA": 4607768,
+      "quad_right_px": 76,
+      "margin_px": 57,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0101.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0102.name",
+      "segment": "G04-B",
+      "JP": "ティーカップ",
+      "source_US": "Teacup ",
+      "current_EN": "Teacup",
+      "target_SHA256": "fd1958d9f99b8a9e020d9c049cc73c23b3ae62468adf64993d094234267c678a",
+      "original_offset": 3563496,
+      "pointer_offsets": [
+        2959132
+      ],
+      "original_definition_offset": 2959124,
+      "source_NUL_SHA256": "27a47ea569e4dc6c7387b1d9468dfdf5d62db679e83c5c817a2a611e72b18989",
+      "original_name_pointer_VA": 4607848,
+      "quad_right_px": 59,
+      "margin_px": 74,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0102.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0103.name",
+      "segment": "G04-B",
+      "JP": "ゴムホース",
+      "source_US": "Rubber Hose ",
+      "current_EN": "Rubber Hose",
+      "target_SHA256": "253420e0475b416406397faa3c5535254696963d41eee5c30da4eeb97cd4753f",
+      "original_offset": 3563608,
+      "pointer_offsets": [
+        2959208
+      ],
+      "original_definition_offset": 2959200,
+      "source_NUL_SHA256": "8322f7e3c08cfd9bd17ac65a3f29ac57f874c9c05cf3888afbb0fd821921d3ab",
+      "original_name_pointer_VA": 4607960,
+      "quad_right_px": 102,
+      "margin_px": 31,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0103.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0104.name",
+      "segment": "G04-B",
+      "JP": "ポリバケツ",
+      "source_US": "Plastic Bucket ",
+      "current_EN": "Plastic Bucket",
+      "target_SHA256": "1d09051b03bfb4f80d0f012d0b11b3cbd64ec257e84a5573fdeee2372405d52d",
+      "original_offset": 3563688,
+      "pointer_offsets": [
+        2959284
+      ],
+      "original_definition_offset": 2959276,
+      "source_NUL_SHA256": "307c649efd7484d9013e81faf8d5ed6eb4b3be488e4a587ffc6998c28c13d3b0",
+      "original_name_pointer_VA": 4608040,
+      "quad_right_px": 124,
+      "margin_px": 9,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0104.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0105.name",
+      "segment": "G04-B",
+      "JP": "縦笛",
+      "source_US": "Horn",
+      "current_EN": "Recorder",
+      "target_SHA256": "b984d066f603c16fd0eabe6003eb5d5f4fd77ede7eecf8bea506e55ffa8f9021",
+      "original_offset": 3563768,
+      "pointer_offsets": [
+        2959360
+      ],
+      "original_definition_offset": 2959352,
+      "source_NUL_SHA256": "1f3dcd148d1c8d115856c425b5b12a7741d9a279ccc2754a6fbee1bf153ab6fb",
+      "original_name_pointer_VA": 4608120,
+      "quad_right_px": 77,
+      "margin_px": 56,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0105.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0142.name",
+      "segment": "G04-B",
+      "JP": "ペンチ",
+      "source_US": "Pliers",
+      "current_EN": "Pliers",
+      "target_SHA256": "fdcbe1eecdc9a4ebe838f99308984f450326bf8b245ac24570fc3838234c02cd",
+      "original_offset": 3564240,
+      "pointer_offsets": [
+        2959740
+      ],
+      "original_definition_offset": 2959732,
+      "source_NUL_SHA256": "3dbc6f74344aa86136a0feeff3b2681aa78f3fd1bbb0fe32da2f8786ef69126f",
+      "original_name_pointer_VA": 4608592,
+      "quad_right_px": 57,
+      "margin_px": 76,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0142.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0143.name",
+      "segment": "G04-B",
+      "JP": "車のカギ",
+      "source_US": "Car Key ",
+      "current_EN": "Car Key",
+      "target_SHA256": "9d8eef0e8dc647f68e46869bc4a93a88288aa04b6e2fcd92be342fd360740668",
+      "original_offset": 3561760,
+      "pointer_offsets": [
+        2959816
+      ],
+      "original_definition_offset": 2959808,
+      "source_NUL_SHA256": "15087381efc81465fb05917b07e1421bb48889b03ee023d8b9eca8ad19731a54",
+      "original_name_pointer_VA": 4606112,
+      "quad_right_px": 67,
+      "margin_px": 66,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0143.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0146.name",
+      "segment": "G04-B",
+      "JP": "タバコ",
+      "source_US": "Cigarette ",
+      "current_EN": "Cigarette",
+      "target_SHA256": "c982c49475faa2f81cf19b500d8843865cddbd841259adbc919c3d203c352698",
+      "original_offset": 3564496,
+      "pointer_offsets": [
+        2959968
+      ],
+      "original_definition_offset": 2959960,
+      "source_NUL_SHA256": "0d13e493e8974c3c95da64723aea97e209b4c9d2baede36e46beb601cf6ed318",
+      "original_name_pointer_VA": 4608848,
+      "quad_right_px": 83,
+      "margin_px": 50,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0146.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0147.name",
+      "segment": "G04-B",
+      "JP": "壊れた携帯電話",
+      "source_US": "Broken Phone",
+      "current_EN": "Broken Phone",
+      "target_SHA256": "fefaf2a9bbf79db000cc219b923f8cb74692fc9df574cd51e283a12255f6ac84",
+      "original_offset": 3564600,
+      "pointer_offsets": [
+        2960044
+      ],
+      "original_definition_offset": 2960036,
+      "source_NUL_SHA256": "017512376db87dd0c1f78c9339c1e01fce66e44f993f723026bc622b0e31cc6b",
+      "original_name_pointer_VA": 4608952,
+      "quad_right_px": 110,
+      "margin_px": 23,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0147.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0148.name",
+      "segment": "G04-B",
+      "JP": "携帯電話",
+      "source_US": "Cell Phone ",
+      "current_EN": "Cell Phone",
+      "target_SHA256": "e30e2831f73e1e57046387485f1acb349f9331fa71462b747f2ce3587caac0b2",
+      "original_offset": 3564696,
+      "pointer_offsets": [
+        2960120
+      ],
+      "original_definition_offset": 2960112,
+      "source_NUL_SHA256": "8fdfb62a309331a4595131c8a5b7692b205a5caa7e15cac50d0b145bdee447e8",
+      "original_name_pointer_VA": 4609048,
+      "quad_right_px": 93,
+      "margin_px": 40,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0148.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0163.name",
+      "segment": "G04-B",
+      "JP": "校旗",
+      "source_US": "School Flag ",
+      "current_EN": "School Flag",
+      "target_SHA256": "a96d295712e993be5643258f3104587fda420d8dd97376966f83523c9cb20c99",
+      "original_offset": 3565776,
+      "pointer_offsets": [
+        2960956
+      ],
+      "original_definition_offset": 2960948,
+      "source_NUL_SHA256": "e1719545f086da11b7cbcde87fb5e71bbb72cdeb543b7bb1d46bad9ea3c31d14",
+      "original_name_pointer_VA": 4610128,
+      "quad_right_px": 100,
+      "margin_px": 33,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0163.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0166.name",
+      "segment": "G04-B",
+      "JP": "医務室のカギ",
+      "source_US": "Infirmary key",
+      "current_EN": "Infirmary Key",
+      "target_SHA256": "b1799d69d5623e9eb3fc648291ecf8ff50f7e165e44d473ed9d6d49012bddf89",
+      "original_offset": 3561544,
+      "pointer_offsets": [
+        2957536
+      ],
+      "original_definition_offset": 2957528,
+      "source_NUL_SHA256": "bb2322b02f1a063ff8f328b378bce2a1b49c4fca3907ea1570192a69c67fe33f",
+      "original_name_pointer_VA": 4605896,
+      "quad_right_px": 120,
+      "margin_px": 13,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0166.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0190.name",
+      "segment": "G04-B",
+      "JP": "寄集めのオール",
+      "source_US": "Assembled Oar",
+      "current_EN": "Assembled Oar",
+      "target_SHA256": "5c327ad1a809e6b453e4bad8c34df7e329aeab65cd7823ad5d9ed7a11010dc6c",
+      "original_offset": 3566240,
+      "pointer_offsets": [
+        2961336
+      ],
+      "original_definition_offset": 2961328,
+      "source_NUL_SHA256": "ad78a46b43daee16315371cc3be8d4e4bca0aae57420ca82bc54de68c387637b",
+      "original_name_pointer_VA": 4610592,
+      "quad_right_px": 128,
+      "margin_px": 5,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0190.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0193.name",
+      "segment": "G04-B",
+      "JP": "ダンボールの壁",
+      "source_US": "Cardboard Wall",
+      "current_EN": "Cardboard Wall",
+      "target_SHA256": "ea4772435f099283b37b2b8ad4451a410438c40a306bf0ce3ecbc272fa446367",
+      "original_offset": 3566472,
+      "pointer_offsets": [
+        2961488
+      ],
+      "original_definition_offset": 2961480,
+      "source_NUL_SHA256": "3696db4db521ccd132515294c6b3b65efa1f90f0f25e35740d35a176737ad8f8",
+      "original_name_pointer_VA": 4610824,
+      "quad_right_px": 133,
+      "margin_px": 0,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0193.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0197.name",
+      "segment": "G04-B",
+      "JP": "真紅のルビー",
+      "source_US": "Crimson Ruby",
+      "current_EN": "Crimson Ruby",
+      "target_SHA256": "e158b516d7611e36c8a68537653446f5f5d524a0e10236cc619ccc7c31010189",
+      "original_offset": 3566904,
+      "pointer_offsets": [
+        2961792
+      ],
+      "original_definition_offset": 2961784,
+      "source_NUL_SHA256": "65186785a69ca62518cae6501b40d8726d4423c107371f6366c029f6f5f47bba",
+      "original_name_pointer_VA": 4611256,
+      "quad_right_px": 114,
+      "margin_px": 19,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0197.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0198.name",
+      "segment": "G04-B",
+      "JP": "大きなダイヤ",
+      "source_US": "Large Diamond",
+      "current_EN": "Large Diamond",
+      "target_SHA256": "fa8a5cd27c3d00e3fa7c2979d536c3fb9ccc98fbfec31ba54a4964738cc7ce05",
+      "original_offset": 3566984,
+      "pointer_offsets": [
+        2961868
+      ],
+      "original_definition_offset": 2961860,
+      "source_NUL_SHA256": "6b5833f46e1384f2aa30b01b8ca9e29d920b815f966265831e9adf58b5401c12",
+      "original_name_pointer_VA": 4611336,
+      "quad_right_px": 123,
+      "margin_px": 10,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0198.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0207.name",
+      "segment": "G04-B",
+      "JP": "車のカギ",
+      "source_US": "Car Key ",
+      "current_EN": "Car Key",
+      "target_SHA256": "9d8eef0e8dc647f68e46869bc4a93a88288aa04b6e2fcd92be342fd360740668",
+      "original_offset": 3561760,
+      "pointer_offsets": [
+        2957764
+      ],
+      "original_definition_offset": 2957756,
+      "source_NUL_SHA256": "15087381efc81465fb05917b07e1421bb48889b03ee023d8b9eca8ad19731a54",
+      "original_name_pointer_VA": 4606112,
+      "quad_right_px": 67,
+      "margin_px": 66,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0207.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0550.name",
+      "segment": "G04-B",
+      "JP": "めがね",
+      "source_US": "Glasses ",
+      "current_EN": "Glasses",
+      "target_SHA256": "eb25ede23e75985188ce10af333aea4b0682561ae6ab4980555f6650e6da2f8d",
+      "original_offset": 3559280,
+      "pointer_offsets": [
+        2955788
+      ],
+      "original_definition_offset": 2955780,
+      "source_NUL_SHA256": "c503c1be51731910412f35c373b61f5a29885902d5b56f1d2ff3dd6e2d06a1ae",
+      "original_name_pointer_VA": 4603632,
+      "quad_right_px": 66,
+      "margin_px": 67,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0550.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0553.name",
+      "segment": "G04-B",
+      "JP": "運転手の手袋",
+      "source_US": "Driving Gloves",
+      "current_EN": "Driving Gloves",
+      "target_SHA256": "3ffd0689bb32d6f1745fa98481dd601b8e4a376dd634ae066f719f760aaca1be",
+      "original_offset": 3559504,
+      "pointer_offsets": [
+        2956016
+      ],
+      "original_definition_offset": 2956008,
+      "source_NUL_SHA256": "a4ee87f4e5583ad70040e04acab2e2d84585a38b8f754c20193c5160ddedcd07",
+      "original_name_pointer_VA": 4603856,
+      "quad_right_px": 129,
+      "margin_px": 4,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0553.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0561.name",
+      "segment": "G04-B",
+      "JP": "宝石スーツ",
+      "source_US": "Jeweled Suit ",
+      "current_EN": "Jeweled Suit",
+      "target_SHA256": "b1a3045a3e005fcd01f0a6b4e29120d91fcfd79cbcb55adbb809160f2cdc1f0e",
+      "original_offset": 3560264,
+      "pointer_offsets": [
+        2956548
+      ],
+      "original_definition_offset": 2956540,
+      "source_NUL_SHA256": "6d2077f24032a584e234a0cdffd1f20c20ae8878ffde5b0ed03c1f22545b7194",
+      "original_name_pointer_VA": 4604616,
+      "quad_right_px": 114,
+      "margin_px": 19,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0561.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0637.name",
+      "segment": "G04-B",
+      "JP": "皮ジャン",
+      "source_US": "Leather Jacket",
+      "current_EN": "Leather Jacket",
+      "target_SHA256": "24c7fde3db9d1dd723a3e72de80b0e01d99623dd9dc82bb5d72d210fa844461d",
+      "original_offset": 3560360,
+      "pointer_offsets": [
+        2956624
+      ],
+      "original_definition_offset": 2956616,
+      "source_NUL_SHA256": "e02c1a171062a1c298bb5f069e579fe1175ba292bc4fc760a38bdc043fad1eb2",
+      "original_name_pointer_VA": 4604712,
+      "quad_right_px": 124,
+      "margin_px": 9,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0637.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-B/items::ITEM_0638.name",
+      "segment": "G04-B",
+      "JP": "ジーンズ",
+      "source_US": "Blue Jeans ",
+      "current_EN": "Jeans",
+      "target_SHA256": "e074763cb375d9abd33d16d13586d68714c4a9c215cbd3391f7706c038403b4b",
+      "original_offset": 3555376,
+      "pointer_offsets": [
+        2956700
+      ],
+      "original_definition_offset": 2956692,
+      "source_NUL_SHA256": "b00d7b50d73acca8de17b112a93a253a0312cac5e1bb90bd923296c339c2804d",
+      "original_name_pointer_VA": 4599728,
+      "quad_right_px": 49,
+      "margin_px": 84,
+      "aliases": [
+        "segments/G04-B/items::ITEM_0638.name"
+      ],
+      "source_acceptance_reference": "G04-B",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0019.name",
+      "segment": "G04-C",
+      "JP": "燃料",
+      "source_US": "Fuel ",
+      "current_EN": "Fuel",
+      "target_SHA256": "a80f942f4112036dfc2da86daf6d2ef6ede3164dd56d1000eb82fa87c992450f",
+      "original_offset": 3570256,
+      "pointer_offsets": [
+        2964832
+      ],
+      "original_definition_offset": 2964824,
+      "source_NUL_SHA256": "e8adaf0fef3a73af7709030d6081071f56c07a1a34a7d45386051685c9b75c47",
+      "original_name_pointer_VA": 4614608,
+      "quad_right_px": 41,
+      "margin_px": 92,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0019.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0045.name",
+      "segment": "G04-C",
+      "JP": "ミネラルウォーター",
+      "source_US": "Mineral water ",
+      "current_EN": "Mineral Water",
+      "target_SHA256": "14948b180c7470f6f23361f8663b01777a48461cfa8f52c07183d87982e1acf6",
+      "original_offset": 3568576,
+      "pointer_offsets": [
+        2963312
+      ],
+      "original_definition_offset": 2963304,
+      "source_NUL_SHA256": "cd98672041ad14441e5f620f7792bbceedcfc8d4b45c30e2f2d77c1bbe00db92",
+      "original_name_pointer_VA": 4612928,
+      "quad_right_px": 127,
+      "margin_px": 6,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0045.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0079.name",
+      "segment": "G04-C",
+      "JP": "チラシ",
+      "source_US": "Brochure ",
+      "current_EN": "Flyer",
+      "target_SHA256": "9dce86898f2901a94322d54688d84259c161cded710617b2618736635e4c97f5",
+      "original_offset": 3570744,
+      "pointer_offsets": [
+        2965364
+      ],
+      "original_definition_offset": 2965356,
+      "source_NUL_SHA256": "2f9df23805ed9c3579ea5cf47a44940ea03ae10657e95dc03d3466ba8a3a7a95",
+      "original_name_pointer_VA": 4615096,
+      "quad_right_px": 50,
+      "margin_px": 83,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0079.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0113.name",
+      "segment": "G04-C",
+      "JP": "不燃物",
+      "source_US": "Nonflammables",
+      "current_EN": "Nonflammables",
+      "target_SHA256": "e786753b5b7b2ccd1c8fdfc3c30f1f161a03032f65a69e4966b8366aa1bf8943",
+      "original_offset": 3570264,
+      "pointer_offsets": [
+        2964908
+      ],
+      "original_definition_offset": 2964900,
+      "source_NUL_SHA256": "ca4e132e63517b89abdaf09ae495a20bf4127ae46e8faf878615e2ce4a6bd261",
+      "original_name_pointer_VA": 4614616,
+      "quad_right_px": 127,
+      "margin_px": 6,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0113.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0120.name",
+      "segment": "G04-C",
+      "JP": "ソフトトップ",
+      "source_US": "Soft-top",
+      "current_EN": "Soft-top",
+      "target_SHA256": "7b5baf13584d76ab145adc59700b34a2b5adddfcedc74f80193c8bb63ecd1651",
+      "original_offset": 3573664,
+      "pointer_offsets": [
+        2968328
+      ],
+      "original_definition_offset": 2968320,
+      "source_NUL_SHA256": "ebaa4dab0b89b2e8d1891be4f0a1ac8045c390249115939ff54fd957c2eb9803",
+      "original_name_pointer_VA": 4618016,
+      "quad_right_px": 74,
+      "margin_px": 59,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0120.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0135.name",
+      "segment": "G04-C",
+      "JP": "黒い傘",
+      "source_US": "Black Umbrella ",
+      "current_EN": "Black Umbrella",
+      "target_SHA256": "e851e0cf530bd093ea26f73e47a1d8c5e3f9e115a3c3e70c6463b59a1b99a316",
+      "original_offset": 3569712,
+      "pointer_offsets": [
+        2964224
+      ],
+      "original_definition_offset": 2964216,
+      "source_NUL_SHA256": "2ff452f64486202cabdf5557122efb881c0a246b23b6d0d702b7082e654eecae",
+      "original_name_pointer_VA": 4614064,
+      "quad_right_px": 130,
+      "margin_px": 3,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0135.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0153.name",
+      "segment": "G04-C",
+      "JP": "ドラム缶の焚き火",
+      "source_US": "Bonfire ",
+      "current_EN": "Drum Bonfire",
+      "target_SHA256": "df95bb16148e5aaee0841e5532ae4bbfd1525c42cc424709575062a5c7c5557b",
+      "original_offset": 3573536,
+      "pointer_offsets": [
+        2968176
+      ],
+      "original_definition_offset": 2968168,
+      "source_NUL_SHA256": "92833e52c9fe24b6675913e64078ada931240aa8667c86c88bfe70035acfe8c1",
+      "original_name_pointer_VA": 4617888,
+      "quad_right_px": 113,
+      "margin_px": 20,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0153.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0169.name",
+      "segment": "G04-C",
+      "JP": "紙メモ",
+      "source_US": "Note",
+      "current_EN": "Note",
+      "target_SHA256": "d8da2c49df39d91df7ecd199b92da7bf264f026242ccc69b08daeadfe587c45b",
+      "original_offset": 3571792,
+      "pointer_offsets": [
+        2966580
+      ],
+      "original_definition_offset": 2966572,
+      "source_NUL_SHA256": "5c5efd4dad8fd4ff27cd43391a952bea225b5c31c340bc4c35d2b86e6c133db5",
+      "original_name_pointer_VA": 4616144,
+      "quad_right_px": 42,
+      "margin_px": 91,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0169.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0170.name",
+      "segment": "G04-C",
+      "JP": "資料",
+      "source_US": "Document",
+      "current_EN": "Document",
+      "target_SHA256": "d6bd8c0aeee80fedb2dbf05c973100c3db04be90c072a88572533f2684131a36",
+      "original_offset": 3571832,
+      "pointer_offsets": [
+        2966656
+      ],
+      "original_definition_offset": 2966648,
+      "source_NUL_SHA256": "5a349d6d4b92215aa5d5ad602939b72e749907bae95ba9d6f3be36ee7e18806a",
+      "original_name_pointer_VA": 4616184,
+      "quad_right_px": 82,
+      "margin_px": 51,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0170.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0171.name",
+      "segment": "G04-C",
+      "JP": "コードチャート",
+      "source_US": "Code Chart ",
+      "current_EN": "Code Chart",
+      "target_SHA256": "feee6bde64718ad5930bdc9b634cbc73d75280af26498cbc535a64368873d7fc",
+      "original_offset": 3571864,
+      "pointer_offsets": [
+        2966732
+      ],
+      "original_definition_offset": 2966724,
+      "source_NUL_SHA256": "b58d0b3b3ad15a32efa22f58c6a2c992d6e952f4a5330d2cc552599227df0f91",
+      "original_name_pointer_VA": 4616216,
+      "quad_right_px": 94,
+      "margin_px": 39,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0171.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0204.name",
+      "segment": "G04-C",
+      "JP": "GEO-ガイド",
+      "source_US": "Geo Guide",
+      "current_EN": "GEO Guide",
+      "target_SHA256": "2e86623785f55179ffb555488183eef1982929c98363963e32f0065cf7d06a2c",
+      "original_offset": 3572000,
+      "pointer_offsets": [
+        2966960
+      ],
+      "original_definition_offset": 2966952,
+      "source_NUL_SHA256": "1964f2cbcbf58b4d691871c56610000273ced8edefd01aaf7712ccd8fba40b27",
+      "original_name_pointer_VA": 4616352,
+      "quad_right_px": 89,
+      "margin_px": 44,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0204.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0211.name",
+      "segment": "G04-C",
+      "JP": "柘植の携帯",
+      "source_US": "Schiller's Phone",
+      "current_EN": "Tsuge's Phone",
+      "target_SHA256": "bdc005075bf2e583a055e4f669d3d5bb1bc57b9ffaeae4f95c2fd26dc6572db2",
+      "original_offset": 3567608,
+      "pointer_offsets": [
+        2962324
+      ],
+      "original_definition_offset": 2962316,
+      "source_NUL_SHA256": "43d9a039e86f21970669c56434bcb407bcce86830e3a4e3c18c0c9144b0839a5",
+      "original_name_pointer_VA": 4611960,
+      "quad_right_px": 118,
+      "margin_px": 15,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0211.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0230.name",
+      "segment": "G04-C",
+      "JP": "D V D",
+      "source_US": "DVD",
+      "current_EN": "DVD",
+      "target_SHA256": "8e4b1ec158ffb418c55cb6f73543335fb2b83fe67f99c4852187c69ebfd2c1b4",
+      "original_offset": 3567768,
+      "pointer_offsets": [
+        2962552
+      ],
+      "original_definition_offset": 2962544,
+      "source_NUL_SHA256": "33905a111597f945a8dbf67db0a62fea4fceeea6d5647e5b5f20fc77a9d691db",
+      "original_name_pointer_VA": 4612120,
+      "quad_right_px": 36,
+      "margin_px": 97,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0230.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0437.name",
+      "segment": "G04-C",
+      "JP": "およよコンパス",
+      "source_US": "Kiddo Compass",
+      "current_EN": "Oyoyo Compass",
+      "target_SHA256": "e2dae621fad06ad8ea781902962e6e83e5842fe22ce5ec33ab11d0e93e826333",
+      "original_offset": 3578616,
+      "pointer_offsets": [
+        2971216
+      ],
+      "original_definition_offset": 2971208,
+      "source_NUL_SHA256": "e3c98d8170b693fa4949437c2d553a5bce154d5f9afbcf8f307d6302e0084b0c",
+      "original_name_pointer_VA": 4622968,
+      "quad_right_px": 128,
+      "margin_px": 5,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0437.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0800.name",
+      "segment": "G04-C",
+      "JP": "ライターオイルＡ",
+      "source_US": "Lighter Fluid A",
+      "current_EN": "Lighter Fluid A",
+      "target_SHA256": "5358815b68e551719ac81d7ecced6cffe11233ccabf57f33943c8a6d65100b7e",
+      "original_offset": 3569952,
+      "pointer_offsets": [
+        2964452
+      ],
+      "original_definition_offset": 2964444,
+      "source_NUL_SHA256": "4b4918051df2fc438710c1b14336cb0cfe90a0d1c2f3a832809832bd50ae1f33",
+      "original_name_pointer_VA": 4614304,
+      "quad_right_px": 132,
+      "margin_px": 1,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0800.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0801.name",
+      "segment": "G04-C",
+      "JP": "ライターオイルＢ",
+      "source_US": "Lighter Fluid B",
+      "current_EN": "Lighter Fluid B",
+      "target_SHA256": "f13726e3f33b585312c00b127070e9f7b8493c174e94314cff8f591c7cbeafbd",
+      "original_offset": 3570016,
+      "pointer_offsets": [
+        2964528
+      ],
+      "original_definition_offset": 2964520,
+      "source_NUL_SHA256": "153b431cc48cc8a9c7a70e480161d8483e31b1c202de84db4d48e9b11443e210",
+      "original_name_pointer_VA": 4614368,
+      "quad_right_px": 132,
+      "margin_px": 1,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0801.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0998.name",
+      "segment": "G04-C",
+      "JP": "あたたまりポイント",
+      "source_US": "Survival Point",
+      "current_EN": "Warming Point",
+      "target_SHA256": "b1e6c4f25685a888743b3784ca0b654d50eddb2aae718884de66c0b3be675468",
+      "original_offset": 3573600,
+      "pointer_offsets": [
+        2968252
+      ],
+      "original_definition_offset": 2968244,
+      "source_NUL_SHA256": "cecb874c671a54aef2881b02eebd267ef2d232fba41bc2a5728b3bdefe12ee2c",
+      "original_name_pointer_VA": 4617952,
+      "quad_right_px": 129,
+      "margin_px": 4,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0998.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-C/items::ITEM_0999.name",
+      "segment": "G04-C",
+      "JP": "？？？",
+      "source_US": "???",
+      "current_EN": "???",
+      "target_SHA256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+      "original_offset": 3582184,
+      "pointer_offsets": [
+        2973344
+      ],
+      "original_definition_offset": 2973336,
+      "source_NUL_SHA256": "193cd70b453f85c442150dc69014b5ca168da90ef9df31e33b3ead8881fdaeb5",
+      "original_name_pointer_VA": 4626536,
+      "quad_right_px": 31,
+      "margin_px": 102,
+      "aliases": [
+        "segments/G04-C/items::ITEM_0999.name"
+      ],
+      "source_acceptance_reference": "G04-C",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-D/items::ITEM_0065.name",
+      "segment": "G04-D",
+      "JP": "厨房の電話機",
+      "source_US": "Kitchen Phone",
+      "current_EN": "Kitchen Phone",
+      "target_SHA256": "7f91eb08777455b541d0bc8007122bb1ebed835080969d258cde17c766b258a5",
+      "original_offset": 3582496,
+      "pointer_offsets": [
+        2973724
+      ],
+      "original_definition_offset": 2973716,
+      "source_NUL_SHA256": "be73f43c04790095cb0d2cc4edf72cf0b362a3ce59e37b769b54797e48ee94a0",
+      "original_name_pointer_VA": 4626848,
+      "quad_right_px": 118,
+      "margin_px": 15,
+      "aliases": [
+        "segments/G04-D/items::ITEM_0065.name"
+      ],
+      "source_acceptance_reference": "G04-D",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-D/items::ITEM_0136.name",
+      "segment": "G04-D",
+      "JP": "コスメセット",
+      "source_US": "Cosmetics",
+      "current_EN": "Cosmetics Set",
+      "target_SHA256": "9f9fc13dc42b1adbe0242fd84694032b78c6348246e6d183c900b5cb784dd737",
+      "original_offset": 3582720,
+      "pointer_offsets": [
+        2974028
+      ],
+      "original_definition_offset": 2974020,
+      "source_NUL_SHA256": "b66467e3f64ea910688d348ee224b7538d3b7fffb3d2805ed081c4c5865fd609",
+      "original_name_pointer_VA": 4627072,
+      "quad_right_px": 123,
+      "margin_px": 10,
+      "aliases": [
+        "segments/G04-D/items::ITEM_0136.name"
+      ],
+      "source_acceptance_reference": "G04-D",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-D/items::ITEM_0141.name",
+      "segment": "G04-D",
+      "JP": "食事",
+      "source_US": "Ration",
+      "current_EN": "Meal",
+      "target_SHA256": "c3940d7d61c8703bd7d1bade3fad8ecbf157e701d5eda29a7f2e43aef9fe7ee8",
+      "original_offset": 3584912,
+      "pointer_offsets": [
+        2976460
+      ],
+      "original_definition_offset": 2976452,
+      "source_NUL_SHA256": "a5a914e3f49ee675cacb7c32cdbc3764527213ddbd7cf55d18ef7ec84fb550a9",
+      "original_name_pointer_VA": 4629264,
+      "quad_right_px": 45,
+      "margin_px": 88,
+      "aliases": [
+        "segments/G04-D/items::ITEM_0141.name"
+      ],
+      "source_acceptance_reference": "G04-D",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-D/items::ITEM_0167.name",
+      "segment": "G04-D",
+      "JP": "バール",
+      "source_US": "Crowbar",
+      "current_EN": "Crowbar",
+      "target_SHA256": "bae103eef86e0965c0f07992e82ebf884049b8fdbfee522e6bfde88defb678e2",
+      "original_offset": 3562376,
+      "pointer_offsets": [
+        2973420
+      ],
+      "original_definition_offset": 2973412,
+      "source_NUL_SHA256": "f1a557bd3591bfe622737da25c405146b2424bcaab7fcf7b05475f9dfa5e99a1",
+      "original_name_pointer_VA": 4606728,
+      "quad_right_px": 73,
+      "margin_px": 60,
+      "aliases": [
+        "segments/G04-D/items::ITEM_0167.name"
+      ],
+      "source_acceptance_reference": "G04-D",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-D/items::ITEM_0213.name",
+      "segment": "G04-D",
+      "JP": "銃",
+      "source_US": "Gun ",
+      "current_EN": "Gun",
+      "target_SHA256": "bb8b4c33ff1d1e18f808d0bc48171d3978be013196f9dfb8af1a6baf080b0859",
+      "original_offset": 3583728,
+      "pointer_offsets": [
+        2975168
+      ],
+      "original_definition_offset": 2975160,
+      "source_NUL_SHA256": "373837e3940fc09cd3da140c12c5759c09616990d8ce92c787c0fef2df7084eb",
+      "original_name_pointer_VA": 4628080,
+      "quad_right_px": 33,
+      "margin_px": 100,
+      "aliases": [
+        "segments/G04-D/items::ITEM_0213.name"
+      ],
+      "source_acceptance_reference": "G04-D",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-D/items::ITEM_0218.name",
+      "segment": "G04-D",
+      "JP": "オール",
+      "source_US": "Oar",
+      "current_EN": "Oar",
+      "target_SHA256": "ff3e8158eede1512fe60af3e886b96f7b6cf9c46c6a721a2c4e6deb978aca91e",
+      "original_offset": 3565504,
+      "pointer_offsets": [
+        2974636
+      ],
+      "original_definition_offset": 2974628,
+      "source_NUL_SHA256": "e8b1cad9e6903bc458617990b311a0a21152a458c9f1b92c47300e1d58f0bd52",
+      "original_name_pointer_VA": 4609856,
+      "quad_right_px": 35,
+      "margin_px": 98,
+      "aliases": [
+        "segments/G04-D/items::ITEM_0218.name"
+      ],
+      "source_acceptance_reference": "G04-D",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-D/items::ITEM_0248.name",
+      "segment": "G04-D",
+      "JP": "オール",
+      "source_US": "Oar",
+      "current_EN": "Oar",
+      "target_SHA256": "ff3e8158eede1512fe60af3e886b96f7b6cf9c46c6a721a2c4e6deb978aca91e",
+      "original_offset": 3565504,
+      "pointer_offsets": [
+        2975092
+      ],
+      "original_definition_offset": 2975084,
+      "source_NUL_SHA256": "e8b1cad9e6903bc458617990b311a0a21152a458c9f1b92c47300e1d58f0bd52",
+      "original_name_pointer_VA": 4609856,
+      "quad_right_px": 35,
+      "margin_px": 98,
+      "aliases": [
+        "segments/G04-D/items::ITEM_0248.name"
+      ],
+      "source_acceptance_reference": "G04-D",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/G04-D/items::ITEM_0997.name",
+      "segment": "G04-D",
+      "JP": "点火アイテム",
+      "source_US": "Igniter",
+      "current_EN": "Ignition Item",
+      "target_SHA256": "9864aeeb567f19773713fb4c388602703dc4fe038c3fbbdc55a6b341f14b638d",
+      "original_offset": 3582560,
+      "pointer_offsets": [
+        2973800
+      ],
+      "original_definition_offset": 2973792,
+      "source_NUL_SHA256": "e1f3f7ca18bd8451d3f4d004ed047cf8abc3693c1fab1ebea7f24ec4381b7035",
+      "original_name_pointer_VA": 4626912,
+      "quad_right_px": 116,
+      "margin_px": 17,
+      "aliases": [
+        "segments/G04-D/items::ITEM_0997.name"
+      ],
+      "source_acceptance_reference": "G04-D",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S03/items::ITEM_0121.name",
+      "segment": "S03",
+      "JP": "雨傘",
+      "source_US": "Umbrella ",
+      "current_EN": "Umbrella",
+      "target_SHA256": "e4d775da5e6b87af8a0d5e19d5f25a31681e3c38243577ed4e6580ff5c0316d7",
+      "original_offset": 3569544,
+      "pointer_offsets": [
+        2964072
+      ],
+      "original_definition_offset": 2964064,
+      "source_NUL_SHA256": "5a798faf5167ab739a383dc70ff814d4ed5b96338d9d704ef37525fd98c2b521",
+      "original_name_pointer_VA": 4613896,
+      "quad_right_px": 80,
+      "margin_px": 53,
+      "aliases": [
+        "segments/S03/items::ITEM_0121.name"
+      ],
+      "source_acceptance_reference": "S03",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S03/items::ITEM_0209.name",
+      "segment": "S03",
+      "JP": "ランドセル",
+      "source_US": "Satchel",
+      "current_EN": "Satchel",
+      "target_SHA256": "f9344246bd9b9bfc6d1174bfb6d7cf910941d0e3781228d8a58208fb8e870c29",
+      "original_offset": 3560728,
+      "pointer_offsets": [
+        2957004
+      ],
+      "original_definition_offset": 2956996,
+      "source_NUL_SHA256": "05751014315fe8ae06719b72887a94017b5524a7468ccd625f54380d80edfef1",
+      "original_name_pointer_VA": 4605080,
+      "quad_right_px": 66,
+      "margin_px": 67,
+      "aliases": [
+        "segments/S03/items::ITEM_0209.name"
+      ],
+      "source_acceptance_reference": "S03",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S03/items::ITEM_0520.name",
+      "segment": "S03",
+      "JP": "運転手のシャツ",
+      "source_US": "Driving Shirt",
+      "current_EN": "Driver's Shirt",
+      "target_SHA256": "ba22e9c7bcd9acf293b7bc4cae7fe1ba53cbdbf77d6cd931eaa673b85aae2f2f",
+      "original_offset": 3553680,
+      "pointer_offsets": [
+        2951608
+      ],
+      "original_definition_offset": 2951600,
+      "source_NUL_SHA256": "4f42c8494865d5a9bda4089f8ccb3e64de3648342d242766bc18c3377b8ac988",
+      "original_name_pointer_VA": 4598032,
+      "quad_right_px": 124,
+      "margin_px": 9,
+      "aliases": [
+        "segments/S03/items::ITEM_0520.name"
+      ],
+      "source_acceptance_reference": "S03",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S03/items::ITEM_0529.name",
+      "segment": "S03",
+      "JP": "長靴",
+      "source_US": "Rubber Boots",
+      "current_EN": "Rubber Boots",
+      "target_SHA256": "f48ee2ba75594f28c0457e10ac751f26f9753ab2b5e23b0dd218ac476491df58",
+      "original_offset": 3556912,
+      "pointer_offsets": [
+        2953964
+      ],
+      "original_definition_offset": 2953956,
+      "source_NUL_SHA256": "f6a673f8f5a17c0b71644822d565d593b592be18681c41877f83ba300a8bf9a8",
+      "original_name_pointer_VA": 4601264,
+      "quad_right_px": 110,
+      "margin_px": 23,
+      "aliases": [
+        "segments/S03/items::ITEM_0529.name"
+      ],
+      "source_acceptance_reference": "S03",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S03/items::ITEM_0537.name",
+      "segment": "S03",
+      "JP": "園児帽",
+      "source_US": "Child's Cap",
+      "current_EN": "Preschool Hat",
+      "target_SHA256": "7909f8ab508eb160335c516fc3a8e7f9092ed64db7fdb33c7c1a199083dfe34e",
+      "original_offset": 3550416,
+      "pointer_offsets": [
+        2949176
+      ],
+      "original_definition_offset": 2949168,
+      "source_NUL_SHA256": "94a1880778314cee35bda2bc69e4391688129a09eb12ee739b7ad299ef9b27e5",
+      "original_name_pointer_VA": 4594768,
+      "quad_right_px": 118,
+      "margin_px": 15,
+      "aliases": [
+        "segments/S03/items::ITEM_0537.name"
+      ],
+      "source_acceptance_reference": "S03",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0053.name",
+      "segment": "S04",
+      "JP": "ジオ・ヌードル",
+      "source_US": "Geo Treat",
+      "current_EN": "Geo Noodles",
+      "target_SHA256": "9905f9db24cb6d6125dba5bd920762ab451e362dcc1b636db55d5f6dde8f3157",
+      "original_offset": 3547592,
+      "pointer_offsets": [
+        2947124
+      ],
+      "original_definition_offset": 2947116,
+      "source_NUL_SHA256": "a8cbe94d2e996175ee6023d3322ded0a90c9aa2504a59514dcd63b89d73472df",
+      "original_name_pointer_VA": 4591944,
+      "quad_right_px": 105,
+      "margin_px": 28,
+      "aliases": [
+        "segments/S04/items::ITEM_0053.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0132.name",
+      "segment": "S04",
+      "JP": "ジャッキ",
+      "source_US": "Jack ",
+      "current_EN": "Jack",
+      "target_SHA256": "b5fd03dd91df1cfbd2f19c115d24d58bbda01a23fb01924bb78b2cc14f7ff1cb",
+      "original_offset": 3563984,
+      "pointer_offsets": [
+        2959512
+      ],
+      "original_definition_offset": 2959504,
+      "source_NUL_SHA256": "6fd2a0fc96aa0bdacb1821aeccb0c1911a98003f05525e3565dae2ce5f0387f0",
+      "original_name_pointer_VA": 4608336,
+      "quad_right_px": 40,
+      "margin_px": 93,
+      "aliases": [
+        "segments/S04/items::ITEM_0132.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0180.name",
+      "segment": "S04",
+      "JP": "カレー",
+      "source_US": "Curry Beef",
+      "current_EN": "Curry",
+      "target_SHA256": "a2082a6c839b56fb6801dbe124886baca36f69e1666f1196cb9c731619133975",
+      "original_offset": 3548920,
+      "pointer_offsets": [
+        2948112
+      ],
+      "original_definition_offset": 2948104,
+      "source_NUL_SHA256": "027ddfec969062851569c395ba7d756d3816f64b0ffbc3d4e984b224630080fb",
+      "original_name_pointer_VA": 4593272,
+      "quad_right_px": 49,
+      "margin_px": 84,
+      "aliases": [
+        "segments/S04/items::ITEM_0180.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0181.name",
+      "segment": "S04",
+      "JP": "ビーフシチュー",
+      "source_US": "Beef Stew",
+      "current_EN": "Beef Stew",
+      "target_SHA256": "638f94b40f607c775a483190da215605329d9d3e9c6c3b9abdcc155f49cc23ac",
+      "original_offset": 3549032,
+      "pointer_offsets": [
+        2948188
+      ],
+      "original_definition_offset": 2948180,
+      "source_NUL_SHA256": "fa3e78ce5e8da4cf84952c299e621869880f4b9e60806a3e8f4c344018af9350",
+      "original_name_pointer_VA": 4593384,
+      "quad_right_px": 84,
+      "margin_px": 49,
+      "aliases": [
+        "segments/S04/items::ITEM_0181.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0182.name",
+      "segment": "S04",
+      "JP": "ハンバーグ",
+      "source_US": "Hamburger",
+      "current_EN": "Hamburg Steak",
+      "target_SHA256": "87ca70012de30c5aaf16754b81810bfeb3a2695d2c353425c839a9d62037ac66",
+      "original_offset": 3549144,
+      "pointer_offsets": [
+        2948264
+      ],
+      "original_definition_offset": 2948256,
+      "source_NUL_SHA256": "a5e8c392ff03e2e180dfd0b8f1d27969d222e09d55e154ca8eb107afcf5d2b6f",
+      "original_name_pointer_VA": 4593496,
+      "quad_right_px": 122,
+      "margin_px": 11,
+      "aliases": [
+        "segments/S04/items::ITEM_0182.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0249.name",
+      "segment": "S04",
+      "JP": "携帯コンロ（空）",
+      "source_US": "Portable Stove",
+      "current_EN": "Stove (Empty)",
+      "target_SHA256": "efc3a2977306dc14d6b2c6f0ef2f097abd7c8048b1f346cfbf98d991b2a25f09",
+      "original_offset": 3569408,
+      "pointer_offsets": [
+        2963996
+      ],
+      "original_definition_offset": 2963988,
+      "source_NUL_SHA256": "9400d4f118edfde04c44b29354be0f1b28ed7f58d63bc2abb286f95337d89ce9",
+      "original_name_pointer_VA": 4613760,
+      "quad_right_px": 123,
+      "margin_px": 10,
+      "aliases": [
+        "segments/S04/items::ITEM_0249.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0456.name",
+      "segment": "S04",
+      "JP": "キャンドルコンパス",
+      "source_US": "Candle Compass",
+      "current_EN": "Candle Compass",
+      "target_SHA256": "627b79f9a0711cc126074cba712fabe8f43a1de503f820179c79efc3c2058c7c",
+      "original_offset": 3581008,
+      "pointer_offsets": [
+        2972660
+      ],
+      "original_definition_offset": 2972652,
+      "source_NUL_SHA256": "b3c014bbf7505ba7ee47b887d7ef021d302fa563c502fc7ee83d102b0100d9b4",
+      "original_name_pointer_VA": 4625360,
+      "quad_right_px": 133,
+      "margin_px": 0,
+      "aliases": [
+        "segments/S04/items::ITEM_0456.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0504.name",
+      "segment": "S04",
+      "JP": "ヘルメット",
+      "source_US": "Helmet",
+      "current_EN": "Helmet",
+      "target_SHA256": "a47fdf6415fc436ee65ac597251edfa2e58a5ea60b53e65d2886ea6cb17ba374",
+      "original_offset": 3550240,
+      "pointer_offsets": [
+        2949024
+      ],
+      "original_definition_offset": 2949016,
+      "source_NUL_SHA256": "51dd74e2c0890a89c9e0371a9aef68c1fa7b737880d29ec11fa615cf4ed1cbbf",
+      "original_name_pointer_VA": 4594592,
+      "quad_right_px": 64,
+      "margin_px": 69,
+      "aliases": [
+        "segments/S04/items::ITEM_0504.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0535.name",
+      "segment": "S04",
+      "JP": "ネコ耳",
+      "source_US": "Kitten Ears ",
+      "current_EN": "Cat Ears",
+      "target_SHA256": "d4fdf3c8677fb0ba7bfa0d6aafdedb84906a8b709d6cec6276ec4bf473dc3993",
+      "original_offset": 3559184,
+      "pointer_offsets": [
+        2955712
+      ],
+      "original_definition_offset": 2955704,
+      "source_NUL_SHA256": "c5ce13ea2d83650525a397679e5332678c22dc13f22d21d7b9b7e6b642e6efee",
+      "original_name_pointer_VA": 4603536,
+      "quad_right_px": 74,
+      "margin_px": 59,
+      "aliases": [
+        "segments/S04/items::ITEM_0535.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0549.name",
+      "segment": "S04",
+      "JP": "ダウンジャケット",
+      "source_US": "Down Jacket ",
+      "current_EN": "Down Jacket",
+      "target_SHA256": "a028e5ae64597c3ec9b19938aaa4a51d12e1613766d8748ddceadc69b760b2cf",
+      "original_offset": 3552144,
+      "pointer_offsets": [
+        2950544
+      ],
+      "original_definition_offset": 2950536,
+      "source_NUL_SHA256": "e1c8d198d965d4cbffeb4a011a198308d37dc51ca72eb551b24e8e3a84f83c46",
+      "original_name_pointer_VA": 4596496,
+      "quad_right_px": 107,
+      "margin_px": 26,
+      "aliases": [
+        "segments/S04/items::ITEM_0549.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0600.name",
+      "segment": "S04",
+      "JP": "赤いコート",
+      "source_US": "Wool Coat",
+      "current_EN": "Red Coat",
+      "target_SHA256": "e859a7e0b51ff851a2b1f07fa4e9cd0dd3aa9fe6acd4df27f164353c55d1d942",
+      "original_offset": 3552368,
+      "pointer_offsets": [
+        2950696
+      ],
+      "original_definition_offset": 2950688,
+      "source_NUL_SHA256": "0d4862b7ffc1570c27e9516be4045175310c5e377b8107dd05cfe07a55ae1c10",
+      "original_name_pointer_VA": 4596720,
+      "quad_right_px": 77,
+      "margin_px": 56,
+      "aliases": [
+        "segments/S04/items::ITEM_0600.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0608.name",
+      "segment": "S04",
+      "JP": "サンタ服",
+      "source_US": "Christmas Coat",
+      "current_EN": "Santa Outfit",
+      "target_SHA256": "eedc254a75db4bae2927039d991ff7ce97aa1e7c9de619b1d042d58c804f4d97",
+      "original_offset": 3553248,
+      "pointer_offsets": [
+        2951304
+      ],
+      "original_definition_offset": 2951296,
+      "source_NUL_SHA256": "182b8c0bc73fb8f0f2bc6058f35954305a6d1b8cfef1bacd18d3ae7aa10a33fd",
+      "original_name_pointer_VA": 4597600,
+      "quad_right_px": 109,
+      "margin_px": 24,
+      "aliases": [
+        "segments/S04/items::ITEM_0608.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0619.name",
+      "segment": "S04",
+      "JP": "タイトスカート",
+      "source_US": "Tight Skirt",
+      "current_EN": "Pencil Skirt",
+      "target_SHA256": "c240be75fefb3ecf5267f57cad75c0e68e3f909fa1dd76e971437e8945d9a44e",
+      "original_offset": 3555920,
+      "pointer_offsets": [
+        2953204
+      ],
+      "original_definition_offset": 2953196,
+      "source_NUL_SHA256": "fc90582e38e002e47e613ea219d08453f297d5bb1f348e165f89259cc2c6a18a",
+      "original_name_pointer_VA": 4600272,
+      "quad_right_px": 108,
+      "margin_px": 25,
+      "aliases": [
+        "segments/S04/items::ITEM_0619.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0625.name",
+      "segment": "S04",
+      "JP": "サンタスカート",
+      "source_US": "Christmas Skirt",
+      "current_EN": "Santa Skirt",
+      "target_SHA256": "408917d2df20e84f8edcf883265e912e7b817f796c7d9f50ffbde1fe58547b4a",
+      "original_offset": 3556496,
+      "pointer_offsets": [
+        2953660
+      ],
+      "original_definition_offset": 2953652,
+      "source_NUL_SHA256": "ba6e8f8d884fcd29bec3766b54166067b25bb09ecfda08261301c7f4f7d83668",
+      "original_name_pointer_VA": 4600848,
+      "quad_right_px": 98,
+      "margin_px": 35,
+      "aliases": [
+        "segments/S04/items::ITEM_0625.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0634.name",
+      "segment": "S04",
+      "JP": "スニーカー",
+      "source_US": "Sneakers",
+      "current_EN": "Sneakers",
+      "target_SHA256": "b986fef0b65b51c91f40e92fe0dcaaed71ac2602bae56aa86c5d8d51d7bcd55b",
+      "original_offset": 3556816,
+      "pointer_offsets": [
+        2954952
+      ],
+      "original_definition_offset": 2954944,
+      "source_NUL_SHA256": "15d972e95941566755e4e1bc4f46256ecb94302296e475bd3e23a009358f1d90",
+      "original_name_pointer_VA": 4601168,
+      "quad_right_px": 75,
+      "margin_px": 58,
+      "aliases": [
+        "segments/S04/items::ITEM_0634.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S04/items::ITEM_0635.name",
+      "segment": "S04",
+      "JP": "サンタブーツ",
+      "source_US": "Christmas Boots ",
+      "current_EN": "Santa Boots",
+      "target_SHA256": "5928b61a6420b16b291914b1c22543e8b9933ea6f5603e932696cb690ea10495",
+      "original_offset": 3557328,
+      "pointer_offsets": [
+        2955028
+      ],
+      "original_definition_offset": 2955020,
+      "source_NUL_SHA256": "5fc9e5444a318e51b93dd5086c6c4a95818ff32bca57708815d3bd9c1cb10f3f",
+      "original_name_pointer_VA": 4601680,
+      "quad_right_px": 100,
+      "margin_px": 33,
+      "aliases": [
+        "segments/S04/items::ITEM_0635.name"
+      ],
+      "source_acceptance_reference": "S04",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S05/items::ITEM_0524.name",
+      "segment": "S05",
+      "JP": "ジーンズ",
+      "source_US": "Jeans",
+      "current_EN": "Jeans",
+      "target_SHA256": "e074763cb375d9abd33d16d13586d68714c4a9c215cbd3391f7706c038403b4b",
+      "original_offset": 3555376,
+      "pointer_offsets": [
+        2952824
+      ],
+      "original_definition_offset": 2952816,
+      "source_NUL_SHA256": "b00d7b50d73acca8de17b112a93a253a0312cac5e1bb90bd923296c339c2804d",
+      "original_name_pointer_VA": 4599728,
+      "quad_right_px": 49,
+      "margin_px": 84,
+      "aliases": [
+        "segments/S05/items::ITEM_0524.name"
+      ],
+      "source_acceptance_reference": "S05",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S05/items::ITEM_0542.name",
+      "segment": "S05",
+      "JP": "ナース帽",
+      "source_US": "Nurse's Cap",
+      "current_EN": "Nurse's Cap",
+      "target_SHA256": "0bd2b8a18cb3d3f90f89b7197a24a4375b167f83fc253b69f32f09a907910ffb",
+      "original_offset": 3550944,
+      "pointer_offsets": [
+        2949556
+      ],
+      "original_definition_offset": 2949548,
+      "source_NUL_SHA256": "87d96d33127472b667368eccf9c94e9cc682504ba99df5dbfd8b0cfda8b2813e",
+      "original_name_pointer_VA": 4595296,
+      "quad_right_px": 100,
+      "margin_px": 33,
+      "aliases": [
+        "segments/S05/items::ITEM_0542.name"
+      ],
+      "source_acceptance_reference": "S05",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S05/items::ITEM_0630.name",
+      "segment": "S05",
+      "JP": "レースアップ",
+      "source_US": "Lace-up Boots",
+      "current_EN": "Lace-up Boots",
+      "target_SHA256": "c713d9488990f152146f397ae2145d58c0e1aef3cee2d6679b928e48989723aa",
+      "original_offset": 3557856,
+      "pointer_offsets": [
+        2954648
+      ],
+      "original_definition_offset": 2954640,
+      "source_NUL_SHA256": "8665541db9a10e21d7c3259080f55189ce8255a2b1c29a707fcb85bf6dd10149",
+      "original_name_pointer_VA": 4602208,
+      "quad_right_px": 118,
+      "margin_px": 15,
+      "aliases": [
+        "segments/S05/items::ITEM_0630.name"
+      ],
+      "source_acceptance_reference": "S05",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S06/items::ITEM_0413.name",
+      "segment": "S06",
+      "JP": "ピエロコンパス",
+      "source_US": "Clown Compass",
+      "current_EN": "Clown Compass",
+      "target_SHA256": "b0219f6da36199069fb3183ba03a2f1dace61e110016fc4290962266c11fe7b5",
+      "original_offset": 3575448,
+      "pointer_offsets": [
+        2969392
+      ],
+      "original_definition_offset": 2969384,
+      "source_NUL_SHA256": "146edd455b7495b0d7b1fd47fca9ec70fc2c0dc4697f76c16fb811106b80c9d7",
+      "original_name_pointer_VA": 4619800,
+      "quad_right_px": 130,
+      "margin_px": 3,
+      "aliases": [
+        "segments/S06/items::ITEM_0413.name"
+      ],
+      "source_acceptance_reference": "S06",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S06/items::ITEM_0414.name",
+      "segment": "S06",
+      "JP": "ＬＯＶＥコンパス",
+      "source_US": "Heart Compass",
+      "current_EN": "LOVE Compass",
+      "target_SHA256": "93f95dd2f3c8b9db8d7243bac54c28e52829ebc29a393240edd8ca4023bd96ac",
+      "original_offset": 3575584,
+      "pointer_offsets": [
+        2969468
+      ],
+      "original_definition_offset": 2969460,
+      "source_NUL_SHA256": "5a83b67e6dcb4d0c4c636cb5f6bdfe229d44a614fa84b76deff913d8be9e43e0",
+      "original_name_pointer_VA": 4619936,
+      "quad_right_px": 121,
+      "margin_px": 12,
+      "aliases": [
+        "segments/S06/items::ITEM_0414.name"
+      ],
+      "source_acceptance_reference": "S06",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S06/items::ITEM_0538.name",
+      "segment": "S06",
+      "JP": "海賊帽",
+      "source_US": "Pirate Hat",
+      "current_EN": "Pirate Hat",
+      "target_SHA256": "545e7634b504437fc487d6d05d122f6e4a5c1d46baccb156633352c9e8a7d5bd",
+      "original_offset": 3550528,
+      "pointer_offsets": [
+        2949252
+      ],
+      "original_definition_offset": 2949244,
+      "source_NUL_SHA256": "40c352d8176c232b933217897535a14252a6b3332aa604d5dd7eadf598f9d761",
+      "original_name_pointer_VA": 4594880,
+      "quad_right_px": 91,
+      "margin_px": 42,
+      "aliases": [
+        "segments/S06/items::ITEM_0538.name"
+      ],
+      "source_acceptance_reference": "S06",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S06/items::ITEM_0554.name",
+      "segment": "S06",
+      "JP": "スキー手袋",
+      "source_US": "Ski Gloves",
+      "current_EN": "Ski Gloves",
+      "target_SHA256": "f8891c749fa81641eb470ce6a586babb0e37ec16811dcc5a8f9d433c334b823e",
+      "original_offset": 3559616,
+      "pointer_offsets": [
+        2956092
+      ],
+      "original_definition_offset": 2956084,
+      "source_NUL_SHA256": "e64b78d367aa5cdeeeffea2cc3f7fef04a7682b11bb0229c4f3a9656b2bcf04f",
+      "original_name_pointer_VA": 4603968,
+      "quad_right_px": 93,
+      "margin_px": 40,
+      "aliases": [
+        "segments/S06/items::ITEM_0554.name"
+      ],
+      "source_acceptance_reference": "S06",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S06/items::ITEM_0559.name",
+      "segment": "S06",
+      "JP": "猟師のブーツ",
+      "source_US": "Hunting Boots",
+      "current_EN": "Hunting Boots",
+      "target_SHA256": "1080f593346be99175cb29421d94c22cb84bd57af92f3e91c5a559c63afd81fc",
+      "original_offset": 3557232,
+      "pointer_offsets": [
+        2954192
+      ],
+      "original_definition_offset": 2954184,
+      "source_NUL_SHA256": "077da4469f4f43d067354307521e6cb57e624257faf5464b1b9fdf5d965db67f",
+      "original_name_pointer_VA": 4601584,
+      "quad_right_px": 119,
+      "margin_px": 14,
+      "aliases": [
+        "segments/S06/items::ITEM_0559.name"
+      ],
+      "source_acceptance_reference": "S06",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S07/items::ITEM_0145.name",
+      "segment": "S07",
+      "JP": "データディスク",
+      "source_US": "Data Disk",
+      "current_EN": "Data Disk",
+      "target_SHA256": "29943c18cbc29fc6a9f0824f566b61b0275fd9936cf5994dd0dda6682e6899d6",
+      "original_offset": 3572920,
+      "pointer_offsets": [
+        2967720
+      ],
+      "original_definition_offset": 2967712,
+      "source_NUL_SHA256": "0f83104247259b0fae4869fe886e24cc8a9d05e0bbe190974959d9e6a13e5c7a",
+      "original_name_pointer_VA": 4617272,
+      "quad_right_px": 83,
+      "margin_px": 50,
+      "aliases": [
+        "segments/S07/items::ITEM_0145.name"
+      ],
+      "source_acceptance_reference": "S07",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S07/items::ITEM_0510.name",
+      "segment": "S07",
+      "JP": "ゴム手袋",
+      "source_US": "Rubber Gloves",
+      "current_EN": "Rubber Gloves",
+      "target_SHA256": "9b9e5d46ce28b60552aabd436faa984fa71324f3bd052801d6950bd31fb63854",
+      "original_offset": 3558480,
+      "pointer_offsets": [
+        2955180
+      ],
+      "original_definition_offset": 2955172,
+      "source_NUL_SHA256": "9ca911ef1872946cc22770b4d9491c61240a0b00bee69fe99ca8918fe9e8da1b",
+      "original_name_pointer_VA": 4602832,
+      "quad_right_px": 120,
+      "margin_px": 13,
+      "aliases": [
+        "segments/S07/items::ITEM_0510.name"
+      ],
+      "source_acceptance_reference": "S07",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0066.name",
+      "segment": "S08",
+      "JP": "オルゴール",
+      "source_US": "Music Box ",
+      "current_EN": "Music Box",
+      "target_SHA256": "8b1669ae132fb578fb0961a591288ca1901aa99f1c2290807c3e30460b41a5f5",
+      "original_offset": 3584104,
+      "pointer_offsets": [
+        2975624
+      ],
+      "original_definition_offset": 2975616,
+      "source_NUL_SHA256": "61548a04035b7c78da1d7b2c4add6e2fdca6134a5a1e4eae81fee9cb893cb6eb",
+      "original_name_pointer_VA": 4628456,
+      "quad_right_px": 87,
+      "margin_px": 46,
+      "aliases": [
+        "segments/S08/items::ITEM_0066.name"
+      ],
+      "source_acceptance_reference": "S08",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0069.name",
+      "segment": "S08",
+      "JP": "タオル掛け",
+      "source_US": "Towel Bar",
+      "current_EN": "Towel Bar",
+      "target_SHA256": "1867ec318cf1ea54d4ecba80ba4f5ff63927770cf2ce1f19616233db8c786582",
+      "original_offset": 3562552,
+      "pointer_offsets": [
+        2958372
+      ],
+      "original_definition_offset": 2958364,
+      "source_NUL_SHA256": "c565408043be6427b7c19a17c597a69ac21b401c026c49c6c4c6681d217370c8",
+      "original_name_pointer_VA": 4606904,
+      "quad_right_px": 90,
+      "margin_px": 43,
+      "aliases": [
+        "segments/S08/items::ITEM_0069.name"
+      ],
+      "source_acceptance_reference": "S08",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0076.name",
+      "segment": "S08",
+      "JP": "兄の写真",
+      "source_US": "David Photo",
+      "current_EN": "Brother's Photo",
+      "target_SHA256": "ac870a2bedf13c2fcc1402cebfb89fcf82b76028b5ff307aec93704e94a1cfd8",
+      "original_offset": 3570696,
+      "pointer_offsets": [
+        2965288
+      ],
+      "original_definition_offset": 2965280,
+      "source_NUL_SHA256": "90c7b96d2ab22d4f775e652a9e20bcd28a08b5cbf89e3e16f6c00c62dd3eb5a7",
+      "original_name_pointer_VA": 4615048,
+      "quad_right_px": 132,
+      "margin_px": 1,
+      "aliases": [
+        "segments/S08/items::ITEM_0076.name"
+      ],
+      "source_acceptance_reference": "S08",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0168.name",
+      "segment": "S08",
+      "JP": "メッセージカード",
+      "source_US": "Message Card ",
+      "current_EN": "Message Card",
+      "target_SHA256": "18a5a57b6011fdf98cd80d7ac504cd4833ba29fa51182e2bb285c04b90d7ad80",
+      "original_offset": 3571728,
+      "pointer_offsets": [
+        2966504
+      ],
+      "original_definition_offset": 2966496,
+      "source_NUL_SHA256": "a3a7d05ae8b7839d3f5c1d48aabf2bfa8339efc3bd2eb7b4f22ee4c18e8f40b0",
+      "original_name_pointer_VA": 4616080,
+      "quad_right_px": 113,
+      "margin_px": 20,
+      "aliases": [
+        "segments/S08/items::ITEM_0168.name"
+      ],
+      "source_acceptance_reference": "S08",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0208.name",
+      "segment": "S08",
+      "JP": "ショルダーバッグ",
+      "source_US": "Shoulder Bag",
+      "current_EN": "Shoulder Bag",
+      "target_SHA256": "a8c2f490059f39902c549094a9609b17f5859a6b5ff9913cb28d2dd5e3515cf3",
+      "original_offset": 3560592,
+      "pointer_offsets": [
+        2956928
+      ],
+      "original_definition_offset": 2956920,
+      "source_NUL_SHA256": "8aa72aa3531dee48ac0f0b1f5c5f73bbde4a5b08e6b01ba880070a114afdaca6",
+      "original_name_pointer_VA": 4604944,
+      "quad_right_px": 108,
+      "margin_px": 25,
+      "aliases": [
+        "segments/S08/items::ITEM_0208.name"
+      ],
+      "source_acceptance_reference": "S08",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0337.name",
+      "segment": "S08",
+      "JP": "カギ束",
+      "source_US": "Key Ring ",
+      "current_EN": "Key Ring",
+      "target_SHA256": "7fcf1f3aa7b9bc9ef9f7252372d2297527034dd1ad687f49764c859e3fd4bb54",
+      "original_offset": 3561864,
+      "pointer_offsets": [
+        2957840
+      ],
+      "original_definition_offset": 2957832,
+      "source_NUL_SHA256": "f731c8da3714a464e62aead35b55d0166c997b6bce369a493bb87e771e7dd096",
+      "original_name_pointer_VA": 4606216,
+      "quad_right_px": 76,
+      "margin_px": 57,
+      "aliases": [
+        "segments/S08/items::ITEM_0337.name"
+      ],
+      "source_acceptance_reference": "S08",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0339.name",
+      "segment": "S08",
+      "JP": "捜査報告書",
+      "source_US": "Police Report",
+      "current_EN": "Inquiry Report",
+      "target_SHA256": "5d5d530fcb3fc1abe69c2ef60a4a7b0e15292bcfe6f9379abdc85522e74aaabf",
+      "original_offset": 3572160,
+      "pointer_offsets": [
+        2967112
+      ],
+      "original_definition_offset": 2967104,
+      "source_NUL_SHA256": "d94ec6f9100598669ad3df92fd8f07db2d982e4efb4f8fba1d8c0f5372e66f1f",
+      "original_name_pointer_VA": 4616512,
+      "quad_right_px": 126,
+      "margin_px": 7,
+      "aliases": [
+        "segments/S08/items::ITEM_0339.name"
+      ],
+      "source_acceptance_reference": "S08",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0418.name",
+      "segment": "S08",
+      "JP": "凍てついたコンパス",
+      "source_US": "Frozen Compass",
+      "current_EN": "Frozen Compass",
+      "target_SHA256": "5c4dd9716e93f4f7063a6ee235722154ed258c1fccf14bcde8c3eb05c5b98ea4",
+      "original_offset": 3576096,
+      "pointer_offsets": [
+        2969772
+      ],
+      "original_definition_offset": 2969764,
+      "source_NUL_SHA256": "b81f9995f9b1757a1fcb5b470099bab131d4b23a20d5df30fbd4c823dd7e04e7",
+      "original_name_pointer_VA": 4620448,
+      "quad_right_px": 132,
+      "margin_px": 1,
+      "aliases": [
+        "segments/S08/items::ITEM_0418.name"
+      ],
+      "source_acceptance_reference": "S08",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0543.name",
+      "segment": "S08",
+      "JP": "婦警帽",
+      "source_US": "Officer's Cap",
+      "current_EN": "Police Cap (F)",
+      "target_SHA256": "1e7951133aa8cd52ae0122900ff4f1a7564dd3106b1a77547be2702290593b48",
+      "original_offset": 3551040,
+      "pointer_offsets": [
+        2949632
+      ],
+      "original_definition_offset": 2949624,
+      "source_NUL_SHA256": "64c4f91c1f99c3227a6c0b2a6a991227dcfe5dae8f02306b0e6a25b1ba22b326",
+      "original_name_pointer_VA": 4595392,
+      "quad_right_px": 127,
+      "margin_px": 6,
+      "aliases": [
+        "segments/S08/items::ITEM_0543.name"
+      ],
+      "source_acceptance_reference": "S08",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S08/items::ITEM_0604.name",
+      "segment": "S08",
+      "JP": "ジャケット",
+      "source_US": "Custom Jacket",
+      "current_EN": "Custom Jacket",
+      "target_SHA256": "d858236a01805b6bd1124d934e0725fa17ff0b9b3b8f12388ad47c05e7843c48",
+      "original_offset": 3552816,
+      "pointer_offsets": [
+        2951000
+      ],
+      "original_definition_offset": 2950992,
+      "source_NUL_SHA256": "c9cefd9a95cbcb5fd35a1b9759e41d31be723e56e389d092fa4453ae7fd35d3f",
+      "original_name_pointer_VA": 4597168,
+      "quad_right_px": 121,
+      "margin_px": 12,
+      "aliases": [
+        "segments/S08/items::ITEM_0604.name"
+      ],
+      "source_acceptance_reference": "S08",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S09/items::ITEM_0539.name",
+      "segment": "S09",
+      "JP": "野球帽",
+      "source_US": "Baseball Cap",
+      "current_EN": "Baseball Cap",
+      "target_SHA256": "871ae226c74ae5759585a03409abce01c17be4a739bdb5c62011f991486539c0",
+      "original_offset": 3550624,
+      "pointer_offsets": [
+        2949328
+      ],
+      "original_definition_offset": 2949320,
+      "source_NUL_SHA256": "e2bf75238f7b74937b25a24cec916d89edece7f75d84c2958805862761388611",
+      "original_name_pointer_VA": 4594976,
+      "quad_right_px": 108,
+      "margin_px": 25,
+      "aliases": [
+        "segments/S09/items::ITEM_0539.name"
+      ],
+      "source_acceptance_reference": "S09",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S09/items::ITEM_0629.name",
+      "segment": "S09",
+      "JP": "おくつ",
+      "source_US": "Flat Loafers",
+      "current_EN": "Shoes",
+      "target_SHA256": "b5efa9ec3f5f8d45fc05aa5c0a835177e24211b8fda91dd28f258f765f3edb27",
+      "original_offset": 3557744,
+      "pointer_offsets": [
+        2954572
+      ],
+      "original_definition_offset": 2954564,
+      "source_NUL_SHA256": "04b9b7fa42d0d593f6ea85e73161c654f32692d2983f31a4987e0c1197d176af",
+      "original_name_pointer_VA": 4602096,
+      "quad_right_px": 50,
+      "margin_px": 83,
+      "aliases": [
+        "segments/S09/items::ITEM_0629.name"
+      ],
+      "source_acceptance_reference": "S09",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0174.name",
+      "segment": "S10",
+      "JP": "ポタージュ",
+      "source_US": "Porridge",
+      "current_EN": "Potage Soup",
+      "target_SHA256": "e4eeb0e42ce34ac1092e4ed056abe512c37bbc7370ed5c923555cd56551a3b60",
+      "original_offset": 3548248,
+      "pointer_offsets": [
+        2947656
+      ],
+      "original_definition_offset": 2947648,
+      "source_NUL_SHA256": "3b3117ea99a5ee4ad9ebb7735688807cae7bf62c3cc627aa50d5f6370ad9adac",
+      "original_name_pointer_VA": 4592600,
+      "quad_right_px": 101,
+      "margin_px": 32,
+      "aliases": [
+        "segments/S10/items::ITEM_0174.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0183.name",
+      "segment": "S10",
+      "JP": "タイヤ",
+      "source_US": "Tire ",
+      "current_EN": "Tire",
+      "target_SHA256": "09bea92f8e1864be0f193d209243ba6d1a830f3d2f0d0d80a0519c78f100ca75",
+      "original_offset": 3565976,
+      "pointer_offsets": [
+        2961108
+      ],
+      "original_definition_offset": 2961100,
+      "source_NUL_SHA256": "6d78fd6f2cd53a776a70e28fc4f8ba3af60f1fc6f1713e605980406d99870a20",
+      "original_name_pointer_VA": 4610328,
+      "quad_right_px": 41,
+      "margin_px": 92,
+      "aliases": [
+        "segments/S10/items::ITEM_0183.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0188.name",
+      "segment": "S10",
+      "JP": "携帯コンロ（ガ）",
+      "source_US": "Portable Stove",
+      "current_EN": "Gas Stove",
+      "target_SHA256": "6231191cf6d8ca6c57bbdefabbecfbc8df2719d19ac75bf2f30d14a740768c9f",
+      "original_offset": 3569168,
+      "pointer_offsets": [
+        2963844
+      ],
+      "original_definition_offset": 2963836,
+      "source_NUL_SHA256": "953e7107bb100e7d2739cf1746999215d6aa38130c0272b08501b202f4a8849e",
+      "original_name_pointer_VA": 4613520,
+      "quad_right_px": 84,
+      "margin_px": 49,
+      "aliases": [
+        "segments/S10/items::ITEM_0188.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0196.name",
+      "segment": "S10",
+      "JP": "小さなオパール",
+      "source_US": "Small Opal",
+      "current_EN": "Small Opal",
+      "target_SHA256": "8dc21a14cee5e952f1d030451db9828471925b7f46668a94e40196eb86abbd19",
+      "original_offset": 3566808,
+      "pointer_offsets": [
+        2961716
+      ],
+      "original_definition_offset": 2961708,
+      "source_NUL_SHA256": "a8486a365ec6546d3dc67650c31da1de85fde30c7934cb8c148c0d602c733f4f",
+      "original_name_pointer_VA": 4611160,
+      "quad_right_px": 98,
+      "margin_px": 35,
+      "aliases": [
+        "segments/S10/items::ITEM_0196.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0425.name",
+      "segment": "S10",
+      "JP": "子ブタのコンパス",
+      "source_US": "Piglet Compass",
+      "current_EN": "Piglet Compass",
+      "target_SHA256": "97fc71b85af05c2ceb00c4cdcd0a2de57d30a3af0d2335f3665e4282e68720ad",
+      "original_offset": 3577040,
+      "pointer_offsets": [
+        2970304
+      ],
+      "original_definition_offset": 2970296,
+      "source_NUL_SHA256": "a3c2540f0faa99d272b7580ff1d9260a349acc8c21c17afdb35af0e3a61bec5e",
+      "original_name_pointer_VA": 4621392,
+      "quad_right_px": 131,
+      "margin_px": 2,
+      "aliases": [
+        "segments/S10/items::ITEM_0425.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0427.name",
+      "segment": "S10",
+      "JP": "赤ちゃんコンパス",
+      "source_US": "Baby Compass",
+      "current_EN": "Baby Compass",
+      "target_SHA256": "c098458f6f619af2dd0923296025c2765cec966a1fad50e2703f8a27f283ed2c",
+      "original_offset": 3577280,
+      "pointer_offsets": [
+        2970456
+      ],
+      "original_definition_offset": 2970448,
+      "source_NUL_SHA256": "2d1879c653d268db941d8157c1f19d12dea7fe999f4e9be1fef40a5ed22a9aa1",
+      "original_name_pointer_VA": 4621632,
+      "quad_right_px": 115,
+      "margin_px": 18,
+      "aliases": [
+        "segments/S10/items::ITEM_0427.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0501.name",
+      "segment": "S10",
+      "JP": "アフロかつら",
+      "source_US": "Afro Wig",
+      "current_EN": "Afro Wig",
+      "target_SHA256": "4389196e7c02f10828e72e289b07da59285d48e715a5c51756a177379b81ea50",
+      "original_offset": 3549952,
+      "pointer_offsets": [
+        2948796
+      ],
+      "original_definition_offset": 2948788,
+      "source_NUL_SHA256": "44fcaea55bbbf7e0c91ee524a3dbe53dd5392b9765ed325f0e25a564d4562b53",
+      "original_name_pointer_VA": 4594304,
+      "quad_right_px": 84,
+      "margin_px": 49,
+      "aliases": [
+        "segments/S10/items::ITEM_0501.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0505.name",
+      "segment": "S10",
+      "JP": "ダッフルコート",
+      "source_US": "Cloth Jacket",
+      "current_EN": "Duffle Coat",
+      "target_SHA256": "7bb06d34a04223ac3a7740151626abd3ec3aff7aa9387648cfc2307042f83394",
+      "original_offset": 3551120,
+      "pointer_offsets": [
+        2949708
+      ],
+      "original_definition_offset": 2949700,
+      "source_NUL_SHA256": "da1fd5fb738116b492ab89455e84b9b48edf220d4b46ddaa09d92347d2b874c5",
+      "original_name_pointer_VA": 4595472,
+      "quad_right_px": 101,
+      "margin_px": 32,
+      "aliases": [
+        "segments/S10/items::ITEM_0505.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0541.name",
+      "segment": "S10",
+      "JP": "毛糸の帽子",
+      "source_US": "Knitted Cap",
+      "current_EN": "Knitted Cap",
+      "target_SHA256": "4ad16cc354a368c636d65f3a2e35b897b9d12801b6ea519fd2b3b2de053236b3",
+      "original_offset": 3550832,
+      "pointer_offsets": [
+        2949480
+      ],
+      "original_definition_offset": 2949472,
+      "source_NUL_SHA256": "565ad2fdaacab3feba6d12f937f45069331fb0c0090bbb5423dc7da8e339f5de",
+      "original_name_pointer_VA": 4595184,
+      "quad_right_px": 101,
+      "margin_px": 32,
+      "aliases": [
+        "segments/S10/items::ITEM_0541.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0616.name",
+      "segment": "S10",
+      "JP": "ジャージ服",
+      "source_US": "Woman's Jersey",
+      "current_EN": "Track Top (F)",
+      "target_SHA256": "1db5ea12bc2e455c874d3314c41c27d22a2c887f3363ea900303a010fc6b97d3",
+      "original_offset": 3553472,
+      "pointer_offsets": [
+        2952444
+      ],
+      "original_definition_offset": 2952436,
+      "source_NUL_SHA256": "a353b5aca0594459c47b56531cdb0954314519d37cde042b5d4399385543784f",
+      "original_name_pointer_VA": 4597824,
+      "quad_right_px": 119,
+      "margin_px": 14,
+      "aliases": [
+        "segments/S10/items::ITEM_0616.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S10/items::ITEM_0623.name",
+      "segment": "S10",
+      "JP": "ジャージズボン",
+      "source_US": "Workout Pants",
+      "current_EN": "Workout Pants",
+      "target_SHA256": "cca492794e9b429c3882fcacdea57aeee634a2c0b86379cbd019f068044f2aa5",
+      "original_offset": 3555472,
+      "pointer_offsets": [
+        2953508
+      ],
+      "original_definition_offset": 2953500,
+      "source_NUL_SHA256": "b584918c888cbb169b98ec951f4a2fbab71e60295840adb1705cc56781c3af5e",
+      "original_name_pointer_VA": 4599824,
+      "quad_right_px": 123,
+      "margin_px": 10,
+      "aliases": [
+        "segments/S10/items::ITEM_0623.name"
+      ],
+      "source_acceptance_reference": "S10",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S12/items::ITEM_0229.name",
+      "segment": "S12",
+      "JP": "パンフレット",
+      "source_US": "Dam Brochure",
+      "current_EN": "Dam Brochure",
+      "target_SHA256": "72e3e932f605769548ac0a6e070097099f81fc0677dac0b3baf9d3f3ae952a2a",
+      "original_offset": 3572256,
+      "pointer_offsets": [
+        2967188
+      ],
+      "original_definition_offset": 2967180,
+      "source_NUL_SHA256": "1419006d9a80c2322641d422152b43452664e9ac212f2f7fb093ba22ab3cc719",
+      "original_name_pointer_VA": 4616608,
+      "quad_right_px": 113,
+      "margin_px": 20,
+      "aliases": [
+        "segments/S12/items::ITEM_0229.name"
+      ],
+      "source_acceptance_reference": "S12",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S12/items::ITEM_0428.name",
+      "segment": "S12",
+      "JP": "ダムコンパス",
+      "source_US": "Dam Compass",
+      "current_EN": "Dam Compass",
+      "target_SHA256": "66dc8a885eee0bd421de1632487ba407c29ced413f505590dc5a5d33842edb6b",
+      "original_offset": 3577400,
+      "pointer_offsets": [
+        2970532
+      ],
+      "original_definition_offset": 2970524,
+      "source_NUL_SHA256": "ad2198b5535741d4240f6e62933dac934441a76ed914d30d941f69cdd0ca78a7",
+      "original_name_pointer_VA": 4621752,
+      "quad_right_px": 111,
+      "margin_px": 22,
+      "aliases": [
+        "segments/S12/items::ITEM_0428.name"
+      ],
+      "source_acceptance_reference": "S12",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S12/items::ITEM_0551.name",
+      "segment": "S12",
+      "JP": "ゴーグル",
+      "source_US": "Goggles ",
+      "current_EN": "Goggles",
+      "target_SHA256": "31a4730ecf0c55582ff532e16a418b97c60ca7380e7d344e4d7794f68fdf6d7f",
+      "original_offset": 3559360,
+      "pointer_offsets": [
+        2955864
+      ],
+      "original_definition_offset": 2955856,
+      "source_NUL_SHA256": "f8e5675406e84dfc28411aee46fea18ce2ed79404b7bbc4fa3ba045375c22885",
+      "original_name_pointer_VA": 4603712,
+      "quad_right_px": 69,
+      "margin_px": 64,
+      "aliases": [
+        "segments/S12/items::ITEM_0551.name"
+      ],
+      "source_acceptance_reference": "S12",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S13/items::ITEM_0025.name",
+      "segment": "S13",
+      "JP": "懐中電灯",
+      "source_US": "Flashlight ",
+      "current_EN": "Flashlight",
+      "target_SHA256": "e2ed3c69bc28081150c2cb58c470f0e0f0cf1684bb0f947d4b9c7e1d71be2859",
+      "original_offset": 3568640,
+      "pointer_offsets": [
+        2963388
+      ],
+      "original_definition_offset": 2963380,
+      "source_NUL_SHA256": "09a3fd4e557cef68d30e79eb2331e3814767243394fc6f059c945d82c7b97b36",
+      "original_name_pointer_VA": 4612992,
+      "quad_right_px": 89,
+      "margin_px": 44,
+      "aliases": [
+        "segments/S13/items::ITEM_0025.name"
+      ],
+      "source_acceptance_reference": "S13",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S13/items::ITEM_0155.name",
+      "segment": "S13",
+      "JP": "冷めるシート",
+      "source_US": "Icy Patch",
+      "current_EN": "Cooling Sheet",
+      "target_SHA256": "9542ebdac04316b00209a190d9af8c8ad81e8b7fb88c9649c8972772cd059abe",
+      "original_offset": 3565040,
+      "pointer_offsets": [
+        2960348
+      ],
+      "original_definition_offset": 2960340,
+      "source_NUL_SHA256": "e7d6744f96b3c31423add25c428d57f7dc9361941ad8dde97bce9169c8f4d2c4",
+      "original_name_pointer_VA": 4609392,
+      "quad_right_px": 120,
+      "margin_px": 13,
+      "aliases": [
+        "segments/S13/items::ITEM_0155.name"
+      ],
+      "source_acceptance_reference": "S13",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S13/items::ITEM_0157.name",
+      "segment": "S13",
+      "JP": "フライパン",
+      "source_US": "Frying Pan ",
+      "current_EN": "Frying Pan",
+      "target_SHA256": "8bb32662cca637dc0fc9c206d81ea8ad3b1833e89b15523392825af2938c276d",
+      "original_offset": 3565240,
+      "pointer_offsets": [
+        2960500
+      ],
+      "original_definition_offset": 2960492,
+      "source_NUL_SHA256": "c4bcccb5175e90a4d7caab2336382ce4a95194414ef4748d75af11e964b9e410",
+      "original_name_pointer_VA": 4609592,
+      "quad_right_px": 92,
+      "margin_px": 41,
+      "aliases": [
+        "segments/S13/items::ITEM_0157.name"
+      ],
+      "source_acceptance_reference": "S13",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S13/items::ITEM_0158.name",
+      "segment": "S13",
+      "JP": "ホウキ",
+      "source_US": "Broom ",
+      "current_EN": "Broom",
+      "target_SHA256": "cfdced0c8ff8ef4a2f9e867a80969c035dc35b360a7eb45270a8943b4d7291c6",
+      "original_offset": 3565336,
+      "pointer_offsets": [
+        2960576
+      ],
+      "original_definition_offset": 2960568,
+      "source_NUL_SHA256": "334f4dc4c9a325c2f35eeb65d1c3303fd1c37ecd708d923b7f2094ddd1258029",
+      "original_name_pointer_VA": 4609688,
+      "quad_right_px": 50,
+      "margin_px": 83,
+      "aliases": [
+        "segments/S13/items::ITEM_0158.name"
+      ],
+      "source_acceptance_reference": "S13",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S13/items::ITEM_0159.name",
+      "segment": "S13",
+      "JP": "物干し竿",
+      "source_US": "Clothespole",
+      "current_EN": "Clothes Pole",
+      "target_SHA256": "66f085588fdc269ed58cce08b3e1abc77d3281493a700dbbc4c40b812c76feb0",
+      "original_offset": 3565400,
+      "pointer_offsets": [
+        2960652
+      ],
+      "original_definition_offset": 2960644,
+      "source_NUL_SHA256": "7d9296290980c1d28a3c4cb2f7523f9d256ad594e65751aa5799c6b2274cd0fd",
+      "original_name_pointer_VA": 4609752,
+      "quad_right_px": 109,
+      "margin_px": 24,
+      "aliases": [
+        "segments/S13/items::ITEM_0159.name"
+      ],
+      "source_acceptance_reference": "S13",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S13/items::ITEM_0160.name",
+      "segment": "S13",
+      "JP": "オール",
+      "source_US": "Oar",
+      "current_EN": "Oar",
+      "target_SHA256": "ff3e8158eede1512fe60af3e886b96f7b6cf9c46c6a721a2c4e6deb978aca91e",
+      "original_offset": 3565504,
+      "pointer_offsets": [
+        2960728
+      ],
+      "original_definition_offset": 2960720,
+      "source_NUL_SHA256": "e8b1cad9e6903bc458617990b311a0a21152a458c9f1b92c47300e1d58f0bd52",
+      "original_name_pointer_VA": 4609856,
+      "quad_right_px": 35,
+      "margin_px": 98,
+      "aliases": [
+        "segments/S13/items::ITEM_0160.name"
+      ],
+      "source_acceptance_reference": "S13",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S13/items::ITEM_0184.name",
+      "segment": "S13",
+      "JP": "さわやかスプレー",
+      "source_US": "Throat Spray",
+      "current_EN": "Throat Spray",
+      "target_SHA256": "70361ab9bb5771a1895c1672cd58e45d574cf6816c166468c029ddbad1395df2",
+      "original_offset": 3566048,
+      "pointer_offsets": [
+        2961184
+      ],
+      "original_definition_offset": 2961176,
+      "source_NUL_SHA256": "84ab69626243cf6f0de029bb8419f94bc5a71c81499e25cfca0f124869c7ce88",
+      "original_name_pointer_VA": 4610400,
+      "quad_right_px": 108,
+      "margin_px": 25,
+      "aliases": [
+        "segments/S13/items::ITEM_0184.name"
+      ],
+      "source_acceptance_reference": "S13",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S13/items::ITEM_0192.name",
+      "segment": "S13",
+      "JP": "ダンボール",
+      "source_US": "Cardboard Box",
+      "current_EN": "Cardboard Box",
+      "target_SHA256": "0ab6b32d403056a722707eeb661a766be667c05af19b31334a4665e6a2b65fde",
+      "original_offset": 3566368,
+      "pointer_offsets": [
+        2961412
+      ],
+      "original_definition_offset": 2961404,
+      "source_NUL_SHA256": "cbf74f5e0e44d2da8388c76844ebc6caebd52f8a7482e6545954b316cb25aed2",
+      "original_name_pointer_VA": 4610720,
+      "quad_right_px": 119,
+      "margin_px": 14,
+      "aliases": [
+        "segments/S13/items::ITEM_0192.name"
+      ],
+      "source_acceptance_reference": "S13",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S13/items::ITEM_0451.name",
+      "segment": "S13",
+      "JP": "Ｒ－９Ｄコンパス",
+      "source_US": "R-9D Compass",
+      "current_EN": "R-9D Compass",
+      "target_SHA256": "51e82e8f67375822f50003faf653a636f54b383c9b083f80d1e25b83376c1835",
+      "original_offset": 3580400,
+      "pointer_offsets": [
+        2972280
+      ],
+      "original_definition_offset": 2972272,
+      "source_NUL_SHA256": "5ea19b3cbf08dc3de3a478b007d738778010059704b9649278f14c4370042fb9",
+      "original_name_pointer_VA": 4624752,
+      "quad_right_px": 116,
+      "margin_px": 17,
+      "aliases": [
+        "segments/S13/items::ITEM_0451.name"
+      ],
+      "source_acceptance_reference": "S13",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S13/items::ITEM_0516.name",
+      "segment": "S13",
+      "JP": "ざますメガネ",
+      "source_US": "Red Glasses",
+      "current_EN": "Pointed Specs",
+      "target_SHA256": "2c82d82d91f24876d81ac61f9ec9473f6fb3fcb0f881bf3edcc3cedd0160ff5d",
+      "original_offset": 3559088,
+      "pointer_offsets": [
+        2955636
+      ],
+      "original_definition_offset": 2955628,
+      "source_NUL_SHA256": "7ecbee0a0c8870f1d9891041dab42637e19d08907662ef1a95eb70b8ff984209",
+      "original_name_pointer_VA": 4603440,
+      "quad_right_px": 120,
+      "margin_px": 13,
+      "aliases": [
+        "segments/S13/items::ITEM_0516.name"
+      ],
+      "source_acceptance_reference": "S13",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S15/items::ITEM_0435.name",
+      "segment": "S15",
+      "JP": "バナナコンパス",
+      "source_US": "Banana Compass",
+      "current_EN": "Banana Compass",
+      "target_SHA256": "25ee8f237087d40e39b587ee81155750fc7df0129c90fa086c00a99823fefb96",
+      "original_offset": 3578328,
+      "pointer_offsets": [
+        2971064
+      ],
+      "original_definition_offset": 2971056,
+      "source_NUL_SHA256": "9c6cf0c0812fbc7ce60b3f9c410ea64e31c2261e236f7c112628659cc1fe880f",
+      "original_name_pointer_VA": 4622680,
+      "quad_right_px": 131,
+      "margin_px": 2,
+      "aliases": [
+        "segments/S15/items::ITEM_0435.name"
+      ],
+      "source_acceptance_reference": "S15",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S16/items::ITEM_0161.name",
+      "segment": "S16",
+      "JP": "ジェリ缶（空）",
+      "source_US": "Empty Fuel Tank",
+      "current_EN": "Empty Jerrycan",
+      "target_SHA256": "88c862a479a4c1549d2c5f9978d4e24dab412bb7df63586b02b28759b6a45700",
+      "original_offset": 3565608,
+      "pointer_offsets": [
+        2960804
+      ],
+      "original_definition_offset": 2960796,
+      "source_NUL_SHA256": "b72800bcdf966517130702019c204654c6447778c7fdc8c43bd0f184b240996e",
+      "original_name_pointer_VA": 4609960,
+      "quad_right_px": 130,
+      "margin_px": 3,
+      "aliases": [
+        "segments/S16/items::ITEM_0161.name"
+      ],
+      "source_acceptance_reference": "S16",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S16/items::ITEM_0162.name",
+      "segment": "S16",
+      "JP": "ジェリ缶（ガ）",
+      "source_US": "Gasoline Tank",
+      "current_EN": "Gas Jerrycan",
+      "target_SHA256": "e976c58b99d435e32d6c93fd14db42260efa95de1052d125cb0eb10776a44055",
+      "original_offset": 3565696,
+      "pointer_offsets": [
+        2960880
+      ],
+      "original_definition_offset": 2960872,
+      "source_NUL_SHA256": "bce1d8c71c14151e88871f0fe797111a0b7b810201cb2e91723164d884d80662",
+      "original_name_pointer_VA": 4610048,
+      "quad_right_px": 108,
+      "margin_px": 25,
+      "aliases": [
+        "segments/S16/items::ITEM_0162.name"
+      ],
+      "source_acceptance_reference": "S16",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S16/items::ITEM_0508.name",
+      "segment": "S16",
+      "JP": "緑のコート",
+      "source_US": "Cotton Jacket",
+      "current_EN": "Green Coat",
+      "target_SHA256": "f8ce247b395abfac949834b6a1df95f4ff6b4c8b77c3b896941cb82321ca3a4a",
+      "original_offset": 3551416,
+      "pointer_offsets": [
+        2950012
+      ],
+      "original_definition_offset": 2950004,
+      "source_NUL_SHA256": "9b4ea404073d058e5d0a8ce52108d5503a466b00260e0a5fc3cbb8b83e3f763d",
+      "original_name_pointer_VA": 4595768,
+      "quad_right_px": 95,
+      "margin_px": 38,
+      "aliases": [
+        "segments/S16/items::ITEM_0508.name"
+      ],
+      "source_acceptance_reference": "S16",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S18/items::ITEM_0151.name",
+      "segment": "S18",
+      "JP": "モップ",
+      "source_US": "Mop",
+      "current_EN": "Mop",
+      "target_SHA256": "19e1e4b056c591fbb5189f2bb77f5d8b501b49021dc732af1c9684596b1a01a0",
+      "original_offset": 3561944,
+      "pointer_offsets": [
+        2957916
+      ],
+      "original_definition_offset": 2957908,
+      "source_NUL_SHA256": "5f7c74a4301fb97216de9d3d8530543fcf43e7ca0ee46e02b8facd81c3375ab8",
+      "original_name_pointer_VA": 4606296,
+      "quad_right_px": 37,
+      "margin_px": 96,
+      "aliases": [
+        "segments/S18/items::ITEM_0151.name"
+      ],
+      "source_acceptance_reference": "S18",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S18/items::ITEM_0232.name",
+      "segment": "S18",
+      "JP": "スポーツバッグ",
+      "source_US": "Sports Bag ",
+      "current_EN": "Sports Bag",
+      "target_SHA256": "3062839e4a0af7a48fb56e490712d61706ab7351672177bcf412a4c4a9d2cb12",
+      "original_offset": 3561336,
+      "pointer_offsets": [
+        2957384
+      ],
+      "original_definition_offset": 2957376,
+      "source_NUL_SHA256": "a84c44f9c6c1178c9422dfb5d8f6bdc06e116215daf80aeddce298b46acfe093",
+      "original_name_pointer_VA": 4605688,
+      "quad_right_px": 91,
+      "margin_px": 42,
+      "aliases": [
+        "segments/S18/items::ITEM_0232.name"
+      ],
+      "source_acceptance_reference": "S18",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S18/items::ITEM_0254.name",
+      "segment": "S18",
+      "JP": "消火ホース",
+      "source_US": "Fire Hose ",
+      "current_EN": "Fire Hose",
+      "target_SHA256": "09b00f5f0178ed9d7f3e8e2af49bf6cac431d2de19d9d9f20b4ff7c9946b6444",
+      "original_offset": 3567896,
+      "pointer_offsets": [
+        2962704
+      ],
+      "original_definition_offset": 2962696,
+      "source_NUL_SHA256": "9e82b291ca3ec8b5a9fff069152e0283c85493352571d14aacc72c308327c8b5",
+      "original_name_pointer_VA": 4612248,
+      "quad_right_px": 84,
+      "margin_px": 49,
+      "aliases": [
+        "segments/S18/items::ITEM_0254.name"
+      ],
+      "source_acceptance_reference": "S18",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S18/items::ITEM_0255.name",
+      "segment": "S18",
+      "JP": "サラダ油",
+      "source_US": "Vegetable Oil",
+      "current_EN": "Vegetable Oil",
+      "target_SHA256": "417fcf337d6af7535a829ab561554cf5105a3720bdfad99f52de5664a3944e7d",
+      "original_offset": 3568000,
+      "pointer_offsets": [
+        2962780
+      ],
+      "original_definition_offset": 2962772,
+      "source_NUL_SHA256": "1e63a4ad15a4499f811651a19f36b6f338f0f9be9c6257d043e4ebbe536e1b69",
+      "original_name_pointer_VA": 4612352,
+      "quad_right_px": 123,
+      "margin_px": 10,
+      "aliases": [
+        "segments/S18/items::ITEM_0255.name"
+      ],
+      "source_acceptance_reference": "S18",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S18/items::ITEM_0256.name",
+      "segment": "S18",
+      "JP": "学級日誌",
+      "source_US": "Class Journal",
+      "current_EN": "Class Journal",
+      "target_SHA256": "c967ea11b69c5c86222db5eb96ac4bb1a8416a31918ef309594415f8fb47dbcb",
+      "original_offset": 3572336,
+      "pointer_offsets": [
+        2967264
+      ],
+      "original_definition_offset": 2967256,
+      "source_NUL_SHA256": "8dffe09ad6fb45dca3d854d267f3ce4cccd5e6bca957c9a097a55acdfbc02084",
+      "original_name_pointer_VA": 4616688,
+      "quad_right_px": 115,
+      "margin_px": 18,
+      "aliases": [
+        "segments/S18/items::ITEM_0256.name"
+      ],
+      "source_acceptance_reference": "S18",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S18/items::ITEM_0257.name",
+      "segment": "S18",
+      "JP": "通知表",
+      "source_US": "Report Card",
+      "current_EN": "Report Card",
+      "target_SHA256": "68c57298154e1b2de385a9dee8b244da808a34f079d69c036d9687642cda018f",
+      "original_offset": 3572432,
+      "pointer_offsets": [
+        2967340
+      ],
+      "original_definition_offset": 2967332,
+      "source_NUL_SHA256": "a64d164deec3c703096906b9c1f1bbe2fc3d9b2056687efd2d7e14a384a081a2",
+      "original_name_pointer_VA": 4616784,
+      "quad_right_px": 101,
+      "margin_px": 32,
+      "aliases": [
+        "segments/S18/items::ITEM_0257.name"
+      ],
+      "source_acceptance_reference": "S18",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S18/items::ITEM_0258.name",
+      "segment": "S18",
+      "JP": "講演会のお知らせ",
+      "source_US": "Lecture Handout",
+      "current_EN": "Lecture Notice",
+      "target_SHA256": "efaa8d8e1d6b9ac5f6de1fb5764feda835bb511e52ebe4cd96ff0ac557d96660",
+      "original_offset": 3572512,
+      "pointer_offsets": [
+        2967416
+      ],
+      "original_definition_offset": 2967408,
+      "source_NUL_SHA256": "5b25be16157e6036114e70e2ab3137de14f4c6b3d16b6e523872873e8195e523",
+      "original_name_pointer_VA": 4616864,
+      "quad_right_px": 127,
+      "margin_px": 6,
+      "aliases": [
+        "segments/S18/items::ITEM_0258.name"
+      ],
+      "source_acceptance_reference": "S18",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S18/items::ITEM_0259.name",
+      "segment": "S18",
+      "JP": "校内新聞",
+      "source_US": "Campus Newspaper ",
+      "current_EN": "School Paper",
+      "target_SHA256": "3077c051ffc0d3dc4f080b645d3f5246aa8e2f94cf5a8cbfe3469f1b58bdd637",
+      "original_offset": 3572648,
+      "pointer_offsets": [
+        2967492
+      ],
+      "original_definition_offset": 2967484,
+      "source_NUL_SHA256": "024918c6d9a779e4212cf1f9dd9c7b5c028644bf8d22a246f4c93116dedf36cb",
+      "original_name_pointer_VA": 4617000,
+      "quad_right_px": 110,
+      "margin_px": 23,
+      "aliases": [
+        "segments/S18/items::ITEM_0259.name"
+      ],
+      "source_acceptance_reference": "S18",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S18/items::ITEM_0513.name",
+      "segment": "S18",
+      "JP": "ウサギ耳",
+      "source_US": "Bunny Ears",
+      "current_EN": "Bunny Ears",
+      "target_SHA256": "1fd2eb4ee34ba6176ee756b18b768b512ec1f0fbb1b516b75f009c08a13b760e",
+      "original_offset": 3558784,
+      "pointer_offsets": [
+        2955408
+      ],
+      "original_definition_offset": 2955400,
+      "source_NUL_SHA256": "bdb2441f3bacc67f03a84faf3651da370cec03ec318aac4613c99cd839100b1e",
+      "original_name_pointer_VA": 4603136,
+      "quad_right_px": 92,
+      "margin_px": 41,
+      "aliases": [
+        "segments/S18/items::ITEM_0513.name"
+      ],
+      "source_acceptance_reference": "S18",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S18/items::ITEM_0606.name",
+      "segment": "S18",
+      "JP": "毛皮のコート",
+      "source_US": "Fur Coat",
+      "current_EN": "Fur Coat",
+      "target_SHA256": "bb56aba1c0c5e14e3482c5afe1d491f7da69331dd6908240a77f0875a42f485c",
+      "original_offset": 3553040,
+      "pointer_offsets": [
+        2951152
+      ],
+      "original_definition_offset": 2951144,
+      "source_NUL_SHA256": "0f3654f480abed3e76934ce056e9594f010d1293bad89180f8068b294d35b172",
+      "original_name_pointer_VA": 4597392,
+      "quad_right_px": 75,
+      "margin_px": 58,
+      "aliases": [
+        "segments/S18/items::ITEM_0606.name"
+      ],
+      "source_acceptance_reference": "S18",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S19/items::ITEM_0043.name",
+      "segment": "S19",
+      "JP": "体育館のカギ",
+      "source_US": "Gymnasium Key",
+      "current_EN": "Gym Key",
+      "target_SHA256": "5be3c685dfb6033c3f35504661b8a01aac6f6f6ed68c1831344bf1575a8a0e64",
+      "original_offset": 3561472,
+      "pointer_offsets": [
+        2957460
+      ],
+      "original_definition_offset": 2957452,
+      "source_NUL_SHA256": "ff04bb39349c614be2a5811f001b31e687f243a4704e143daaf62822f078d061",
+      "original_name_pointer_VA": 4605824,
+      "quad_right_px": 73,
+      "margin_px": 60,
+      "aliases": [
+        "segments/S19/items::ITEM_0043.name"
+      ],
+      "source_acceptance_reference": "S19",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S19/items::ITEM_0448.name",
+      "segment": "S19",
+      "JP": "みんこコンパス",
+      "source_US": "Cat Compass",
+      "current_EN": "Minko Compass",
+      "target_SHA256": "8e8b65c3164086242c64f904b390be35fc5d317e54e44b73423e12ea92d30fa4",
+      "original_offset": 3580040,
+      "pointer_offsets": [
+        2972052
+      ],
+      "original_definition_offset": 2972044,
+      "source_NUL_SHA256": "87dc9c4d9240084b37d738ddc1ca18766e97644183d2787e1f6ed94486cc9889",
+      "original_name_pointer_VA": 4624392,
+      "quad_right_px": 127,
+      "margin_px": 6,
+      "aliases": [
+        "segments/S19/items::ITEM_0448.name"
+      ],
+      "source_acceptance_reference": "S19",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S20/items::ITEM_0156.name",
+      "segment": "S20",
+      "JP": "毛布",
+      "source_US": "Blanket ",
+      "current_EN": "Blanket",
+      "target_SHA256": "c18f9ed184c7e012808772ac2f388985c0b065f51374afc51457d6d286b512de",
+      "original_offset": 3565152,
+      "pointer_offsets": [
+        2960424
+      ],
+      "original_definition_offset": 2960416,
+      "source_NUL_SHA256": "effa9560c30f74fc4254ebea3c5d62f09a8a7e88a99de35dd8633e0a10848237",
+      "original_name_pointer_VA": 4609504,
+      "quad_right_px": 66,
+      "margin_px": 67,
+      "aliases": [
+        "segments/S20/items::ITEM_0156.name"
+      ],
+      "source_acceptance_reference": "S20",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S20/items::ITEM_0199.name",
+      "segment": "S20",
+      "JP": "エアベッド",
+      "source_US": "Air Mattress",
+      "current_EN": "Air Mattress",
+      "target_SHA256": "efab90b23b062016f180c800de64ef87a97c08cfa39e103c3d77beac68696ebb",
+      "original_offset": 3582800,
+      "pointer_offsets": [
+        2974104
+      ],
+      "original_definition_offset": 2974096,
+      "source_NUL_SHA256": "00800f0149a0afed3d86c72935511caa1b8473f1e5dbd1c9ceb74529a89eac54",
+      "original_name_pointer_VA": 4627152,
+      "quad_right_px": 113,
+      "margin_px": 20,
+      "aliases": [
+        "segments/S20/items::ITEM_0199.name"
+      ],
+      "source_acceptance_reference": "S20",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S20/items::ITEM_0507.name",
+      "segment": "S20",
+      "JP": "パーカー",
+      "source_US": "Parka",
+      "current_EN": "Parka",
+      "target_SHA256": "f8c9c27cd8d2b258a5f3f9526ad93b497a249e633322fa16e0ab428c22f8e82d",
+      "original_offset": 3551296,
+      "pointer_offsets": [
+        2949860
+      ],
+      "original_definition_offset": 2949852,
+      "source_NUL_SHA256": "666ef8318efc91fc5cbff7e1d706ff1126f38ae48398453b9cc595dfef6370cd",
+      "original_name_pointer_VA": 4595648,
+      "quad_right_px": 48,
+      "margin_px": 85,
+      "aliases": [
+        "segments/S20/items::ITEM_0507.name"
+      ],
+      "source_acceptance_reference": "S20",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S20/items::ITEM_0556.name",
+      "segment": "S20",
+      "JP": "聴診器",
+      "source_US": "Stethoscope",
+      "current_EN": "Stethoscope",
+      "target_SHA256": "723519860e1a41633f0a7a79b2d397efd04ba88ef7076a15e20426c8ba928cd7",
+      "original_offset": 3568160,
+      "pointer_offsets": [
+        2962932
+      ],
+      "original_definition_offset": 2962924,
+      "source_NUL_SHA256": "522d224db59f88a06d325e54ece173a175096dbb97f9eff1b96796e4f3afdea1",
+      "original_name_pointer_VA": 4612512,
+      "quad_right_px": 101,
+      "margin_px": 32,
+      "aliases": [
+        "segments/S20/items::ITEM_0556.name"
+      ],
+      "source_acceptance_reference": "S20",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S20/items::ITEM_0566.name",
+      "segment": "S20",
+      "JP": "紳士靴",
+      "source_US": "Dress Shoes",
+      "current_EN": "Dress Shoes",
+      "target_SHA256": "013ce699c34c53ca78ff8b4f6b2434ba7ee1384635c89e5cf90d99ee376a3f33",
+      "original_offset": 3557440,
+      "pointer_offsets": [
+        2954344
+      ],
+      "original_definition_offset": 2954336,
+      "source_NUL_SHA256": "47ea4341fa5b8cf80ce1254a878cfb30a851bb4f89bc6abc108fb5a4034015ec",
+      "original_name_pointer_VA": 4601792,
+      "quad_right_px": 101,
+      "margin_px": 32,
+      "aliases": [
+        "segments/S20/items::ITEM_0566.name"
+      ],
+      "source_acceptance_reference": "S20",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S21/items::ITEM_0555.name",
+      "segment": "S21",
+      "JP": "マスク",
+      "source_US": "Cloth Mask",
+      "current_EN": "Mask",
+      "target_SHA256": "e368929abd3614e92ad17e56175b67d1f6ba94aca92ab43b7f16f31764ff7447",
+      "original_offset": 3559728,
+      "pointer_offsets": [
+        2956168
+      ],
+      "original_definition_offset": 2956160,
+      "source_NUL_SHA256": "30d9806fe526e563082b6b4ebc1f0d2e9d7b53f091316ce2a5ea5ccd113f6e90",
+      "original_name_pointer_VA": 4604080,
+      "quad_right_px": 44,
+      "margin_px": 89,
+      "aliases": [
+        "segments/S21/items::ITEM_0555.name"
+      ],
+      "source_acceptance_reference": "S21",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S22/items::ITEM_0164.name",
+      "segment": "S22",
+      "JP": "市旗",
+      "source_US": "City Flag ",
+      "current_EN": "City Flag",
+      "target_SHA256": "e0863c0e42ca4452da8c5632138d2506e24dd9fa3932d0713ecc32fac1214e0d",
+      "original_offset": 3565864,
+      "pointer_offsets": [
+        2961032
+      ],
+      "original_definition_offset": 2961024,
+      "source_NUL_SHA256": "78a922f6a1899e0a847f12c476386c5ef78131a76642fd9ebb908b0951d50c4e",
+      "original_name_pointer_VA": 4610216,
+      "quad_right_px": 83,
+      "margin_px": 50,
+      "aliases": [
+        "segments/S22/items::ITEM_0164.name"
+      ],
+      "source_acceptance_reference": "S22",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S22/items::ITEM_0175.name",
+      "segment": "S22",
+      "JP": "ココア",
+      "source_US": "Hot Chocolate",
+      "current_EN": "Hot Chocolate",
+      "target_SHA256": "027861c47e55fd12fb86adaadc68c4b33b360147942a70b96f7df60666a10147",
+      "original_offset": 3548376,
+      "pointer_offsets": [
+        2947732
+      ],
+      "original_definition_offset": 2947724,
+      "source_NUL_SHA256": "9f1e4328b7d0ae18f7bd9393359666abe978ab16447dfc628129010caa5db715",
+      "original_name_pointer_VA": 4592728,
+      "quad_right_px": 119,
+      "margin_px": 14,
+      "aliases": [
+        "segments/S22/items::ITEM_0175.name"
+      ],
+      "source_acceptance_reference": "S22",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S22/items::ITEM_0502.name",
+      "segment": "S22",
+      "JP": "ニット帽",
+      "source_US": "Wool Cap",
+      "current_EN": "Knitted Cap",
+      "target_SHA256": "4ad16cc354a368c636d65f3a2e35b897b9d12801b6ea519fd2b3b2de053236b3",
+      "original_offset": 3550048,
+      "pointer_offsets": [
+        2948872
+      ],
+      "original_definition_offset": 2948864,
+      "source_NUL_SHA256": "9b74ab66f2b3d81ca78a0784862a9ee630ee02b16f2df9918f8f276f87e148f0",
+      "original_name_pointer_VA": 4594400,
+      "quad_right_px": 101,
+      "margin_px": 32,
+      "aliases": [
+        "segments/S22/items::ITEM_0502.name"
+      ],
+      "source_acceptance_reference": "S22",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S23/items::ITEM_0275.name",
+      "segment": "S23",
+      "JP": "週刊報都",
+      "source_US": "Capitol Weekly",
+      "current_EN": "Weekly Hoto",
+      "target_SHA256": "22770162a7314a577392eb26708997e074fa6461b4a726137133e5bf24a736f0",
+      "original_offset": 3573440,
+      "pointer_offsets": [
+        2968100
+      ],
+      "original_definition_offset": 2968092,
+      "source_NUL_SHA256": "4a2057887b9ba3424db80ac5543cf178cbd393957fae9350746b2e2539ec65d9",
+      "original_name_pointer_VA": 4617792,
+      "quad_right_px": 109,
+      "margin_px": 24,
+      "aliases": [
+        "segments/S23/items::ITEM_0275.name"
+      ],
+      "source_acceptance_reference": "S23",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    },
+    {
+      "unit": "segments/S23/items::ITEM_0457.name",
+      "segment": "S23",
+      "JP": "蛇口コンパス",
+      "source_US": "Faucet Compass",
+      "current_EN": "Faucet Compass",
+      "target_SHA256": "949386f52b823b04785d0c3075d09d6a528c7ce9845124143918afeb781e7a76",
+      "original_offset": 3581128,
+      "pointer_offsets": [
+        2972736
+      ],
+      "original_definition_offset": 2972728,
+      "source_NUL_SHA256": "441159839f15579457da9264d08cee061cdb62393229f0c3beedafc9ce86de45",
+      "original_name_pointer_VA": 4625480,
+      "quad_right_px": 131,
+      "margin_px": 2,
+      "aliases": [
+        "segments/S23/items::ITEM_0457.name"
+      ],
+      "source_acceptance_reference": "S23",
+      "migration_target_unchanged": true,
+      "verdict": "fresh_source_pointer_target_alias_pixel_checks_passed"
+    }
+  ],
+  "source_acceptance": {
+    "G04-A": {
+      "acceptance": "translation/segments/G04-A/acceptance.json",
+      "SHA256": "7f2c7b925d36b48a51a8f8a0a4b4749ac95a70eb3644256413d5528c50471454",
+      "jp_stage": "full_independent_complete_changed_targets_rechecked",
+      "english_stage": "connected_EN_read_separately_from_static_source_checks",
+      "source_stage": "passed_exact_original_bindings_and_complete_assigned_scope",
+      "review_refs": [
+        {
+          "path": "translation/reviews/G04-A/final_receipt.json",
+          "current_SHA256": "39ef76e021464a309af42475f6147184777fcd28be508e1169ae1100a907f38d"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "G04-B": {
+      "acceptance": "translation/segments/G04-B/acceptance.json",
+      "SHA256": "09a83e0e61e86022bdcf8c3372c9d0a105870109333d0c853c498c515de315ff",
+      "jp_stage": "full_independent_complete_changed_targets_rechecked",
+      "english_stage": "connected_EN_read_separately_from_static_source_checks",
+      "source_stage": "passed_exact_original_bindings_and_complete_assigned_scope",
+      "review_refs": [
+        {
+          "path": "translation/reviews/G04-B/final_receipt.json",
+          "current_SHA256": "2162ab2c512a3845590d6e981be6444a558c9456af923681bed5144f26c0df35"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "G04-C": {
+      "acceptance": "translation/segments/G04-C/acceptance.json",
+      "SHA256": "2ea6e971ec015fab936190545dfd3ae2d639618e3eb6676a60e6b64f45fd0096",
+      "jp_stage": "full_independent_complete_changed_targets_rechecked",
+      "english_stage": "connected_EN_read_separately_from_static_source_checks",
+      "source_stage": "passed_exact_original_bindings_and_complete_assigned_scope",
+      "review_refs": [
+        {
+          "path": "translation/reviews/G04-C/final_receipt.json",
+          "current_SHA256": "ecf9910557def0219010cf2d45b473f513214d2af5a00e2821e1bd7da9b00303"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "G04-D": {
+      "acceptance": "translation/segments/G04-D/acceptance.json",
+      "SHA256": "9163f5e6e16d94738571fa5acd9a4b34f2bcddf7ac73109d090aa5dcc08364f9",
+      "jp_stage": "full_independent_complete_changed_targets_rechecked",
+      "english_stage": "connected_EN_read_separately_from_static_source_checks",
+      "source_stage": "passed_exact_original_bindings_and_complete_assigned_scope",
+      "review_refs": [
+        {
+          "path": "translation/reviews/G04-D/final_receipt.json",
+          "current_SHA256": "4f66fa034a1f212ef44cbd6254162324c94e0629e391cad523699de4be142015"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S03": {
+      "acceptance": "translation/segments/S03/acceptance.json",
+      "SHA256": "c753f0b00df046d461a383ab85640fb47c05e127197f9fccc3296e832a6e8b80",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S03/coverage.json",
+          "current_SHA256": "fa914397d2dcb5c79d422af821a4a3c5524a9aa3a35d5cb8fd417008dd45d2c7"
+        },
+        {
+          "path": "translation/reviews/S03/recheck.json",
+          "current_SHA256": "c89b6d71b77c019694009407a2762101d2034d321b40059e2b5e971d57b04c4a"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S04": {
+      "acceptance": "translation/segments/S04/acceptance.json",
+      "SHA256": "5fbe10d02034775aa1ec343d48cde241b3eb04c7712d64230860ca9bf06fb2fc",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S04/coverage.json",
+          "current_SHA256": "9424626400dd64ba35d30f2e91274357d7fe756320bd53c572188971b97f40cc"
+        },
+        {
+          "path": "translation/reviews/S04/recheck.json",
+          "current_SHA256": "30ef7a09f75e43a0a9db8495a1f07f875727802cb685d3dd289dea4df4930f70"
+        },
+        {
+          "path": "translation/reviews/S04/grammar_recheck.json",
+          "current_SHA256": "ca46b4e250484a18b79ecd0e809e1e134024db78d5e9bd01e145fc54c88f0006"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S05": {
+      "acceptance": "translation/segments/S05/acceptance.json",
+      "SHA256": "80e824edd65921aa638b17db768639a55854af8be8ce6e4093a73c32016b58e8",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S05/coverage.json",
+          "current_SHA256": "34034fbfaf915102f5e6b331de410775bfa83a2a574452804e9360d14ae173a3"
+        },
+        {
+          "path": "translation/reviews/S05/recheck.json",
+          "current_SHA256": "c4f20f70e2c6189c7cd43e97be1366f4aed0ecc3dcf2c78705bed940070bd1ea"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S06": {
+      "acceptance": "translation/segments/S06/acceptance.json",
+      "SHA256": "8100e379493638327d4d231be7f1a914aee19b3f2ada8a5edc24dce3abe75e3b",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S06/coverage.json",
+          "current_SHA256": "28762181d18533a619b2b9df3e1317005fb5d96e3088c05522852563e8e9d563"
+        },
+        {
+          "path": "translation/reviews/S06/recheck.json",
+          "current_SHA256": "fc3efe7b242e9095d67f2437f36cd80af379ffb382f1fc05d5f16f82200bf797"
+        },
+        {
+          "path": "translation/reviews/S06/supplemental_review.json",
+          "current_SHA256": "f08263463aca1a2b11bdfcad3533cba52dfb88d7e705ef9a5245d583176f3035"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S07": {
+      "acceptance": "translation/segments/S07/acceptance.json",
+      "SHA256": "933f1991442e43b78605a2efee810f38b255ffd00af7e0a723ad01e1a90bbab4",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S07/coverage.json",
+          "current_SHA256": "985cb8c9e7f5d29f84d527038a02da74cf071814202613d4b88ecfd6507adb6b"
+        },
+        {
+          "path": "translation/reviews/S07/recheck.json",
+          "current_SHA256": "bdf6b2e11b7a7515a76d2afe1357df93226fb22f7463a1ae4cfbf4ea0dc0c024"
+        },
+        {
+          "path": "translation/reviews/S07/name_consistency_recheck.json",
+          "current_SHA256": "b61b51544650c9ffbfe148c270089838cd9c7ad4b8707a2f1966777de8d03516"
+        },
+        {
+          "path": "translation/reviews/document-binding-correction/final_receipt.json",
+          "current_SHA256": "c0d4fb49007c0d535146dcfaa881fba60e924167e9e9c1911523d31b4fb2ea6a"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S08": {
+      "acceptance": "translation/segments/S08/acceptance.json",
+      "SHA256": "19cebe47b972e05f1d0c83a9a1f6a91d52e2b91a58df01e9b403f6d9bd864375",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S08/coverage.json",
+          "current_SHA256": "9900728ae97e0742b688d43734d4491806c841f56b2b2e0412711e5f5d11dc7a"
+        },
+        {
+          "path": "translation/reviews/S08/recheck.json",
+          "current_SHA256": "c0ddbdd58e889c7cd60f9174dd1406f14e5425386ee3b0c7cb216b81ca1ef3f8"
+        },
+        {
+          "path": "translation/reviews/document-binding-correction/final_receipt.json",
+          "current_SHA256": "c0d4fb49007c0d535146dcfaa881fba60e924167e9e9c1911523d31b4fb2ea6a"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S09": {
+      "acceptance": "translation/segments/S09/acceptance.json",
+      "SHA256": "59771466d40731c0d8daa876b352729f2a519fd38807ce4e3e44cafb2e42a138",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S09/review.json",
+          "current_SHA256": "3e0944933d3d34240d8fa04973b3c6809975eacb1d6dbc5bd3149325063ee3d9"
+        },
+        {
+          "path": "translation/reviews/S09/recheck.json",
+          "current_SHA256": "14ac206dca28c286cca659e35a87087e4f0270c752495f87577165bffcadc3e9"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S10": {
+      "acceptance": "translation/segments/S10/acceptance.json",
+      "SHA256": "3172f50b3d070697d1a7f2f49ee693af2808b25aeedfddedee4c0c7eda3d404d",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S10/coverage.json",
+          "current_SHA256": "92d128618ecc994c314554106b50a4b3065cea872592e3f4bacb1e8c21208189"
+        },
+        {
+          "path": "translation/reviews/S10/recheck.json",
+          "current_SHA256": "803384abca508931f526db70d2808992ea8f214fd60a7a151f4b6ecf3f2a0a27"
+        },
+        {
+          "path": "translation/reviews/S10/metadata_recheck.json",
+          "current_SHA256": "1370d081332994f1279f65bf79c14c9a30a98551400c129caca5fec509fc8d31"
+        },
+        {
+          "path": "translation/reviews/document-binding-correction/final_receipt.json",
+          "current_SHA256": "c0d4fb49007c0d535146dcfaa881fba60e924167e9e9c1911523d31b4fb2ea6a"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S12": {
+      "acceptance": "translation/segments/S12/acceptance.json",
+      "SHA256": "60a0d76cce409ea5ebc2ef8e0d7eabbd72b6704a86b0f02ebf7f856af5760537",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S12/coordinator_coverage.json",
+          "current_SHA256": "e9042f1be2c97c41fa4dd32967d82f8e541cab5cc6d0c3dd8dfac773cc51bb6d"
+        },
+        {
+          "path": "translation/reviews/S12/coordinator_findings.json",
+          "current_SHA256": "f025fba37b01262a28f810e06d64584c7fedb2217bfd470937739b9cf6a9a8b4"
+        },
+        {
+          "path": "translation/reviews/S12/second_agent_recheck.json",
+          "current_SHA256": "cc71088d456179941453dfb1d064f64e5eee4c57ba97c584bc9d6eb5eaef190c"
+        },
+        {
+          "path": "translation/reviews/document-binding-correction/final_receipt.json",
+          "current_SHA256": "c0d4fb49007c0d535146dcfaa881fba60e924167e9e9c1911523d31b4fb2ea6a"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S13": {
+      "acceptance": "translation/segments/S13/acceptance.json",
+      "SHA256": "236f37677c6afb22c559a34ab792ba6246a36d5da22842479582609fd17d85da",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S13/coverage.json",
+          "current_SHA256": "9b75e9e247e91cc3fd92dab04f141e9e17c50032d4c934934bc5b153631bd26a"
+        },
+        {
+          "path": "translation/reviews/S13/findings.json",
+          "current_SHA256": "51cd6e4d9fb47db768c58429f85c8173d39534854a78d1eb74ddc90fcdab10ce"
+        },
+        {
+          "path": "translation/reviews/S13/recheck.json",
+          "current_SHA256": "303615dad605f35110c0c7f4f7c09309b429cc9d75c5b49e84b557cae756938c"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S15": {
+      "acceptance": "translation/segments/S15/acceptance.json",
+      "SHA256": "3e903a531ba89fb928e4f2c3619b43ed0a3cf32a57b67013d3537adddca7e983",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S15/coverage.json",
+          "current_SHA256": "a51c20f78af95565a6e136b1b521dbe16fd8856f9eaa3abea05517f889ff80f0"
+        },
+        {
+          "path": "translation/reviews/S15/findings.json",
+          "current_SHA256": "8cd37fc48593e81347fee2902be93e7aa5cbe11530999f7300a8da4fa0f7ae35"
+        },
+        {
+          "path": "translation/reviews/S15/recheck.json",
+          "current_SHA256": "eac39a47db63f83960290fbf713ae30ec7bd896f588bf660ac88838934a45b89"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S16": {
+      "acceptance": "translation/segments/S16/acceptance.json",
+      "SHA256": "29e4430a80e143020a9bb2204ff4f63a9a406947fe8d44376fb90c13a717fc06",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S16/coverage.json",
+          "current_SHA256": "a666ceaf458c6e5fb85da5d72f587d90e86243199cacf136576700a6684fe6fa"
+        },
+        {
+          "path": "translation/reviews/S16/findings.json",
+          "current_SHA256": "e04fca3926ce3944f962a6fd4ec4442b2b7e2a7dd2467d5eea9edbb250ad8501"
+        },
+        {
+          "path": "translation/reviews/S16/recheck.json",
+          "current_SHA256": "33d2a6394c6004697d5c68c87c3fdb17e7da2347759678e4ad87d07824b7f255"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S18": {
+      "acceptance": "translation/segments/S18/acceptance.json",
+      "SHA256": "1168530bf7e8c62a146d4de6f9d7d5b2b94f86caa15920eec744ba9fe91c2b5c",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S18/coverage.json",
+          "current_SHA256": "73f7a1d07e2e9f2568686cbad8239b5178bcf614370e689bfd3f3274d17b32cf"
+        },
+        {
+          "path": "translation/reviews/S18/findings.json",
+          "current_SHA256": "5255cbf6ba3efa35d97e91b5ad265a5072669d47c7d38c71d9d5ed51bdf95acb"
+        },
+        {
+          "path": "translation/reviews/S18/recheck.json",
+          "current_SHA256": "47ab5706b4a4e7e1bacecea3f6093102522eaa4a094595dd2e8635cb02e9e62c"
+        },
+        {
+          "path": "translation/reviews/S18/native_document_buffer_check.json",
+          "current_SHA256": "804b050a1e45c6afb1b205041fd7008644f98363fd8d1b4459c42d0e1a4eb4ce"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S19": {
+      "acceptance": "translation/segments/S19/acceptance.json",
+      "SHA256": "81d3e73be9868b6fc97f50cc1d0546a714eb45273c975a58baa8711cf1b5a00b",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S19/coverage.json",
+          "current_SHA256": "c4f6c6b778d9898acc7d769daea8f2daae9aeb9cb1eb22d835db80ecbeb2d757"
+        },
+        {
+          "path": "translation/reviews/S19/findings.json",
+          "current_SHA256": "dd97b3af4536a5f2ec23cdba0e641887dbe47e2ad56139c519cdc120314bac65"
+        },
+        {
+          "path": "translation/reviews/S19/recheck.json",
+          "current_SHA256": "fba935519cdf832b4a01e63a01e078694aaff8891c68c2591c1d0da4a16d5656"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S20": {
+      "acceptance": "translation/segments/S20/acceptance.json",
+      "SHA256": "92e14008bd5708893a116e66f493c5d26c08840df95d0c0b655f2c1952e18fe8",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S20/coverage.json",
+          "current_SHA256": "93a85b2b919e245ab9b07ff0701df076c6cb13af8e115df224a658a229e9e304"
+        },
+        {
+          "path": "translation/reviews/S20/findings.json",
+          "current_SHA256": "cbc7bc4c8ed4de17ed86be407473f697639996411dd26381877cb9b6fdc214d7"
+        },
+        {
+          "path": "translation/reviews/S20/recheck.json",
+          "current_SHA256": "7cf8a864d18ec7cf38d906f5b4fa5d1f29a56fc7dfb2cf249a8b0f3ad1e75bec"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S21": {
+      "acceptance": "translation/segments/S21/acceptance.json",
+      "SHA256": "2117248c2599f30574a1a769bd0409dab444c07630a4a1270559af0ebf29b831",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S21/coverage.json",
+          "current_SHA256": "d72ad11202e33d5b0d5199f03d1246701c6cca439cfe870857be2dc2d05cbda7"
+        },
+        {
+          "path": "translation/reviews/S21/findings.json",
+          "current_SHA256": "eeb1e1245e7b7894e46f64084e96e8ba1c90dec9212bf6158d76f1823299fdd2"
+        },
+        {
+          "path": "translation/reviews/S21/recheck.json",
+          "current_SHA256": "08e647566406d668c96e13fce10e3e931bcc01c3fa514c7221b48f4a98aa741d"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S22": {
+      "acceptance": "translation/segments/S22/acceptance.json",
+      "SHA256": "f521f5d8192d77070338235d74b65ca893a22127a50adcb802dc66e44ab312f0",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S22/coverage.json",
+          "current_SHA256": "4f3ce4106c025649a34f7ada2ec3665f3d3f85400ebbad200a4412ab3ab17dd7"
+        },
+        {
+          "path": "translation/reviews/S22/findings.json",
+          "current_SHA256": "678fb9ec3dec6743f8d9d3c42eccf3fdbc018123850def2a56c1b695f6148c43"
+        },
+        {
+          "path": "translation/reviews/S22/static_choice_check.json",
+          "current_SHA256": "9a0eb9e66419f754f1c33710d6c0839edb090e1726ab3eca2bd0b18c8ee3e562"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    },
+    "S23": {
+      "acceptance": "translation/segments/S23/acceptance.json",
+      "SHA256": "48c6b3e66bbccfa17b0bf4324e99dfdb16c159416226110d4961ca50893a155a",
+      "jp_stage": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+      "english_stage": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+      "source_stage": "passed_separately",
+      "review_refs": [
+        {
+          "path": "translation/reviews/S23/coverage.json",
+          "current_SHA256": "76ea860e73e65eb174b06a2810e574dd0d45363522d82a49f27e069d83122527"
+        },
+        {
+          "path": "translation/reviews/S23/findings.json",
+          "current_SHA256": "2c3fa84dc9309bc0a0f5219e960c9399e227612647598a148c3221eca6e8588d"
+        },
+        {
+          "path": "translation/reviews/S23/supplemental_receipt.json",
+          "current_SHA256": "25383793428042b53e027e9ff7b8c765d80f73b93a344619c9f4ba98170f0d42"
+        },
+        {
+          "path": "translation/reviews/document-binding-correction/final_receipt.json",
+          "current_SHA256": "c0d4fb49007c0d535146dcfaa881fba60e924167e9e9c1911523d31b4fb2ea6a"
+        }
+      ],
+      "historical_not_new_full_semantic_review": true
+    }
+  },
+  "preflight": {
+    "API": "build_chapter1.prepare(spec), memory only",
+    "bank_bytes": 82152,
+    "ELF_SHA256": "6818eed1bcc7d6e945bf1ccd2ee73fa3a3bbb3f17e2b2d9aa7a4174a716e25df"
+  },
+  "catalog_validate": {
+    "units": 9596,
+    "catalogs": 133,
+    "changed": [],
+    "fuzzy": [],
+    "encoding_blockers": [
+      "scenes/news_bulletins::SLPS_256.06@0x0036E660",
+      "segments/G02-A/messages::SLPS_256.06:record@0x002DC300",
+      "segments/S02/unmarked::M1_04_00.BIN:record@0x000311C0",
+      "segments/S02/unmarked::M1_04_00.BIN:record@0x000311E0",
+      "segments/T01/scene::MES_01_99_00_240_EVE",
+      "segments/T01/scene::MES_01_99_00_015_EVE",
+      "segments/T01/scene::MES_01_99_00_016_EVE",
+      "segments/T01/scene::MES_01_99_00_022_EVE",
+      "segments/T01/scene::MES_01_99_00_023_EVE",
+      "segments/T01/scene::MES_01_99_00_027_EVE",
+      "segments/T01/scene::MES_01_99_00_040_EVE",
+      "segments/T01/scene::MES_01_99_00_042_EVE",
+      "segments/T01/scene::MES_01_99_00_043_EVE",
+      "segments/T01/scene::MES_01_99_00_047_EVE",
+      "segments/T01/scene::MES_01_99_00_068_EVE",
+      "segments/T01/scene::MES_01_99_00_066_EVE",
+      "segments/T01/scene::MES_NPC157_A01_084_VTALK",
+      "segments/T01/scene::MES_NPC157_A01_005_VTALK",
+      "segments/T01/scene::MES_NPC157_A01_006_VTALK",
+      "segments/T01/scene::MES_NPC157_A01_015_VTALK",
+      "segments/T01/scene::MES_NPC157_A01_018_VTALK",
+      "segments/T01/scene::MES_NPC157_A01_019_VTALK",
+      "segments/T01/scene::MES_NPC157_A01_032_VTALK",
+      "segments/T01/scene::MES_NPC157_A01_048_VTALK",
+      "segments/T01/scene::MES_NPC157_A01_057_VTALK",
+      "segments/T01/scene::MES_NPC157_A01_068_VTALK",
+      "segments/T01/unmarked::AREA01.BIN:record@0x00014D50",
+      "segments/T01/unmarked::AREA01.BIN:record@0x00014D70",
+      "segments/T01/unmarked::AREA01.BIN:record@0x00014D90",
+      "segments/T01/unmarked::AREA01.BIN:record@0x00014DB0",
+      "segments/T01/unmarked::AREA01.BIN:record@0x00014E30",
+      "segments/T01/unmarked::AREA01.BIN:record@0x00014E50",
+      "segments/T01/unmarked::AREA01.BIN:record@0x00014F90",
+      "segments/T01/unmarked::AREA01.BIN:record@0x00015070",
+      "segments/T01/unmarked::AREA01.BIN:record@0x000150B0",
+      "segments/T01/unmarked::AREA01.BIN:record@0x000150F0"
+    ],
+    "historical_command_exceptions": [],
+    "unresolved_bindings": [],
+    "bindings_resolved": false,
+    "source_cards": 147,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "noncollateral": "Prior2095 recipe exactly reconstructed to stored originalSHA by removing180 and restoring only name/scope. All previous2095 instructions unchanged; old2073 frozen instruction/profile/normalizedtarget guards match; all22prior new target+JP+offset/pointers/layout18x1 identical to saved receipt. Top-level recipe settings unchanged except name/scope.",
+  "snapshot_SHA256": {
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S16/items.po": "558e100606302da91ed8bf108c89279f0da41e36aaa44a4dd1c0e518168a749a",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S13/items.po": "e539516a67a97e7c702b3d277792932a51efa5679d54aef23b2d0b25c59283e4",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S23/items.po": "b47c8df9801746c4895695ed5d5f4e6dd1f496fd4c89b0ea94f542a1baa0ed22",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S05/items.po": "e8fd16fd8a17b7cfe006a2d2e83f3197c08187cda4e3c45b345aeb026d64b13a",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/G04-B/items.po": "2fa3ee96dcf006bc066884773f237d6db15cdbc17135167915cde8167393a9c4",
+    "scripts/en_catalog.py": "4df5d9a62057783344bf3c5e532bd4f91b7e8baf93ef966a0e597c4914170f54",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S20/items.po": "f4d51922f36905551df80ad8494126a12bf54b8d0f0210dac50946982e8ac04f",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S06/items.po": "db202a06f3a91c35ac8d102098ca89b993a4d315d6e58e5747ab180759d988d4",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S01/items.po": "06d15516f3d7cdb13d11e48356fff38d9b374424263f1f8d6f935830ad4c4b95",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S18/items.po": "f50c151df0822d081221b6619ee85d475fc0d40d79d308c1b404cd2df12ffc93",
+    "scripts/build_chapter1.py": "16b30ee79198e798422cee31c53165f7ff913de9f5d1d90a75173aaf57f9368c",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/G04-C/items.po": "541736474b796aba99a994cfdc119f6ce2c3b900b5b99c4b1b82eeb7a544b580",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S07/items.po": "5faee0915e756d5bf27f1518a0e7852d5f2b2819365b5e0af8a01211ea9cea39",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S12/items.po": "44af1e9e3dc4798d4c5d3accc8a747c549252dfa52e91f5d739faab3712378d9",
+    "C:/Users/Endiny/workspace/zzt2/translation/layout/en_profiles.json": "0de0803879c26a2b6c2ff03909b9c7cb454f9ff0438a7e966ace5ebbf29bf6ad",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S04/items.po": "0a4a786596e38566b388e1838b800ff73b806cfbae6c998863ca79aa1429ec2f",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S15/items.po": "035c17ce17443a806670859fb0f15f06268907d32f678bb523dc1834b5b4099f",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/G04-A/items.po": "283f05c47751363a9c09d3f26d779f02ba052c06f384de01128a14026eab9acc",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S09/items.po": "e3031ddf543e15db0e2e6e2cf6e5e167cb9c88827303fafedeba29f820ea2d92",
+    "C:/Users/Endiny/workspace/zzt2/translation/recipes/en_current.json": "cdc4371f1619626584a9df1606beecdb93a7575f3b2f14cd3831a176e444e38a",
+    "translation/reviews/S01-integration-dependencies/bulk_item_names_candidates.json": "ad88739e65b9324110ef2037ab13bb5c0c767bf2c9bcd9de50e86fab2a92b3c1",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S08/items.po": "b12ac58e6245d98774a16eb4ce2f52c5cd6d31e6564597aa81feb125a57e5b76",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S03/items.po": "5c7c8781281afd6bcdf83132b875560bb527dead47e9bd72251dc3a044478da5",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S02/items.po": "a250c5dbb4a29f65ec6071e8ad616856caa4aa7696c4e3fcceabab68c98ae0c9",
+    "C:/Users/Endiny/workspace/zzt2/translation/bindings/en_frozen_layouts.json": "8b6df9e1e6b2dd96c9058a2a4e26a30ac312983ea9c5d25700c4323525127454",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S10/items.po": "42543735095bcd9873ec73f8aea9b47ac68ad6182f5b0788048330ee11eccf21",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S22/items.po": "2261860028665d325d9891105b05f79bd41019775daa3a7fc64e33716261b3ad",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S19/items.po": "5706c014eeea5487f86925b34ed7a3f233587ae0f4e88253e91e34fd482190f6",
+    "scripts/catalog_items.py": "ccc73d03b018f3aa95bf99bfb01b8cc12b97f073eb7744f545f2a660a589e501",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/G04-D/items.po": "189589ad525fb5c5df0f78069f299dc2a01125b2f54f009ae55b4e287d19b10f",
+    "C:/Users/Endiny/workspace/zzt2/translation/catalogs/en/segments/S21/items.po": "6a95c56735a5e3e45b96a93dddd7f7da7a6207e1b22c9d6353d6f487b0ebee1a",
+    "C:/Users/Endiny/workspace/zzt2/translation/bindings/en_catalog.json": "d5b5e674235cdaac6719976011b69eaa60551cfeae4b7c4d558c4f264ea36b84"
+  },
+  "source_bulk_report_SHA256": "ad88739e65b9324110ef2037ab13bb5c0c767bf2c9bcd9de50e86fab2a92b3c1",
+  "snapshot_stable": true,
+  "semantic_scope": "Historical independent receipts/acceptance ledgers plus user-authorized short-name delta and exact migration target equality. This is new source/pointer/layout evidence, not a repeated manual semantic review of180 targets.",
+  "layout_scope": "133px native item-list label15x18 only; other panels/consumers/runtime unverified. No item grant/use/read proof added.",
+  "ISO_written_by_reviewer": false,
+  "runtime_verified": false
+}

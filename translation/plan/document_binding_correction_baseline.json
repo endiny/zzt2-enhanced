@@ -1,0 +1,3653 @@
+{
+  "stage": "before_document_ID_correction",
+  "files": {
+    "translation/segments/S07/manifest.json": {
+      "sha256": "0a69d3e26fa1357bfd6750ddadf6f559eb33d175732a4f5b2abefddf403e0fab",
+      "content": {
+        "segment": "S07",
+        "scene_sources": [
+          "translation/segments/S07/scene.json"
+        ],
+        "unmarked_sources": [
+          "translation/segments/S07/unmarked.json"
+        ],
+        "item_source": "translation/segments/S07/items.json",
+        "required_item_keys": [
+          "ITEM_0510",
+          "ITEM_0145",
+          "ITEM_0415",
+          "ITEM_0416",
+          "ITEM_0461",
+          "ITEM_0463",
+          "ITEM_0464"
+        ],
+        "required_document_keys": [],
+        "required_inventory_ui_keys": [],
+        "expected_queue_item_keys": [
+          "ITEM_0053",
+          "ITEM_0181",
+          "ITEM_0415",
+          "ITEM_0416",
+          "ITEM_0461",
+          "ITEM_0463",
+          "ITEM_0464",
+          "ITEM_0510"
+        ],
+        "external_item_dependencies": [
+          "ITEM_0004",
+          "ITEM_0051",
+          "ITEM_0189",
+          "ITEM_0053",
+          "ITEM_0181"
+        ],
+        "source_files": [
+          "M1_07_00.BIN",
+          "M1_09_00.BIN"
+        ],
+        "status": "draft",
+        "build_status": "not_integrated",
+        "runtime_verified": false,
+        "active_build_manifest_changed": false,
+        "source_hashes": "translation/segments/S07/source-hashes.json",
+        "open_checks": [
+          "Independent full JP review and coordinator English edit.",
+          "Resolve script/branch order and source speakers; direct menu audit finds no calls.",
+          "Bind pickup/use/read dispatch and exact disc item ID.",
+          "Actual windows, buffers and dynamic names; no universal39 limit.",
+          "Proposed Hasuno/Carton-kun/Satoshi and title spelling require coordinator consistency review."
+        ]
+      }
+    },
+    "translation/segments/S07/items.json": {
+      "sha256": "a85e7d4d380c8d1c8798b66f0a707cfd208cce8e35f74fb94ef1db7f3e19c47e",
+      "content": {
+        "schema_version": 1,
+        "segment": "S07",
+        "items": [
+          {
+            "key": "ITEM_0510",
+            "item_id": 510,
+            "global_table_index": 111,
+            "category": 1,
+            "model": "item_0510_other_a_pl01_map.imd",
+            "model_source_files": [
+              "M1_07_00.BIN"
+            ],
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2955164,
+            "jp": {
+              "name": "ゴム手袋",
+              "description": "手先をぬらさないゴム製の手袋"
+            },
+            "source_en": {
+              "name": "Rubber Gloves",
+              "description": "A pair of rubber gloves for\nkeeping your fingers dry."
+            },
+            "jp_record": {
+              "index": 111,
+              "item_id": 510,
+              "category": 1,
+              "source_file": "SLPS_256.06",
+              "record_offset": 2955164,
+              "name": {
+                "offset": 3558480,
+                "text": "ゴム手袋",
+                "raw_hex": "835383808ee891dc",
+                "pointer_offset": 2955180
+              },
+              "description": {
+                "offset": 3558496,
+                "text": "手先をぬらさないゴム製の手袋",
+                "raw_hex": "8ee890e682f082ca82e782b382c882a28353838090bb82cc8ee891dc",
+                "pointer_offset": 2955184
+              },
+              "model": {
+                "offset": 3558528,
+                "text": "item_0510_other_a_pl01_map.imd",
+                "raw_hex": "6974656d5f303531305f6f746865725f615f706c30315f6d61702e696d64",
+                "pointer_offset": 2955208
+              }
+            },
+            "source_en_record": {
+              "index": 111,
+              "item_id": 510,
+              "category": 1,
+              "source_file": "SLUS_215.01",
+              "record_offset": 2957084,
+              "name": {
+                "offset": 3563408,
+                "text": "Rubber Gloves",
+                "raw_hex": "52756262657220476c6f766573",
+                "pointer_offset": 2957100
+              },
+              "description": {
+                "offset": 3563424,
+                "text": "A pair of rubber gloves for\nkeeping your fingers dry.",
+                "raw_hex": "412070616972206f662072756262657220676c6f76657320666f720a6b656570696e6720796f75722066696e67657273206472792e",
+                "pointer_offset": 2957104
+              },
+              "model": {
+                "offset": 3563488,
+                "text": "item_0510_other_a_pl01_map.imd",
+                "raw_hex": "6974656d5f303531305f6f746865725f615f706c30315f6d61702e696d64",
+                "pointer_offset": 2957128
+              }
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2957084,
+            "fields": {
+              "name": {
+                "offset": 3558480,
+                "pointer_offset": 2955180,
+                "source_en_offset": 3563408,
+                "source_en_pointer_offset": 2957100
+              },
+              "description": {
+                "offset": 3558496,
+                "pointer_offset": 2955184,
+                "source_en_offset": 3563424,
+                "source_en_pointer_offset": 2957104
+              }
+            },
+            "target_en": {
+              "name": "Rubber Gloves",
+              "description": "A pair of rubber gloves for\nkeeping your fingers dry."
+            },
+            "reason": "US соответствует JP, сохранён полностью.",
+            "availability_status": "model_candidate",
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_meaning_status": "checked_against_JP",
+            "build_status": "not_integrated",
+            "runtime_verified": false
+          },
+          {
+            "key": "ITEM_0145",
+            "item_id": 145,
+            "global_table_index": 276,
+            "category": 11,
+            "model": "item_0145_DATA_DISK.imd",
+            "model_source_files": [],
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2967704,
+            "jp": {
+              "name": "データディスク",
+              "description": "[PIL,2]聡の残したデータが\n記録されているディスク"
+            },
+            "source_en": {
+              "name": "Data Disk",
+              "description": "A disk that contains research data\ndone by David [PIL,2]. "
+            },
+            "jp_record": {
+              "index": 276,
+              "item_id": 145,
+              "category": 11,
+              "source_file": "SLPS_256.06",
+              "record_offset": 2967704,
+              "name": {
+                "offset": 3572920,
+                "text": "データディスク",
+                "raw_hex": "8366815b835e836683428358834e",
+                "pointer_offset": 2967720
+              },
+              "description": {
+                "offset": 3572944,
+                "text": "[PIL,2]聡の残したデータが\n記録されているディスク",
+                "raw_hex": "5b50494c2c325d918f82cc8e6382b582bd8366815b835e82aa0a8b4c985e82b382ea82c482a282e9836683428358834e",
+                "pointer_offset": 2967724
+              },
+              "model": {
+                "offset": 3573008,
+                "text": "item_0145_DATA_DISK.imd",
+                "raw_hex": "6974656d5f303134355f444154415f4449534b2e696d64",
+                "pointer_offset": 2967748
+              }
+            },
+            "source_en_record": {
+              "index": 276,
+              "item_id": 145,
+              "category": 11,
+              "source_file": "SLUS_215.01",
+              "record_offset": 2969624,
+              "name": {
+                "offset": 3579976,
+                "text": "Data Disk",
+                "raw_hex": "44617461204469736b",
+                "pointer_offset": 2969640
+              },
+              "description": {
+                "offset": 3580000,
+                "text": "A disk that contains research data\ndone by David [PIL,2]. ",
+                "raw_hex": "41206469736b207468617420636f6e7461696e7320726573656172636820646174610a646f6e65206279204461766964205b50494c2c325d2e20",
+                "pointer_offset": 2969644
+              },
+              "model": {
+                "offset": 3580064,
+                "text": "item_0145_DATA_DISK.imd",
+                "raw_hex": "6974656d5f303134355f444154415f4449534b2e696d64",
+                "pointer_offset": 2969668
+              }
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2969624,
+            "fields": {
+              "name": {
+                "offset": 3572920,
+                "pointer_offset": 2967720,
+                "source_en_offset": 3579976,
+                "source_en_pointer_offset": 2969640
+              },
+              "description": {
+                "offset": 3572944,
+                "pointer_offset": 2967724,
+                "source_en_offset": 3580000,
+                "source_en_pointer_offset": 2969644
+              }
+            },
+            "target_en": {
+              "name": "Data Disk",
+              "description": "A disc containing the data left behind by [PIL,2] Satoshi."
+            },
+            "reason": "JP聡 передано предлагаемым Satoshi, PIL сохранён; US David/research не подтверждаются JP. Точный ID выдаваемого диска ещё не доказан.",
+            "availability_status": "textual_candidate",
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_meaning_status": "checked_against_JP",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "model_status": "absent_textual_candidate",
+            "source_mes_keys": [
+              "MES_01_09_00_033_EVE",
+              "MES_01_09_00_035_EVE",
+              "MES_01_09_00_045_EVE",
+              "MES_01_09_00_046_EVE",
+              "MES_01_09_00_050_EVE",
+              "MES_01_09_00_051_EVE"
+            ],
+            "item_binding_questions": [
+              "Точный ID диска, выдаваемого в сцене, не подтверждён кодом;0145 — кандидат по имени/описанию.",
+              "Модель0145 отсутствует в обоих оверлеях; attachment IDs273/279 отдельны и не объявляются инвентарной выдачей.",
+              "Путь просмотра/использования/передачи диска и имя聡/PIL,2 требуют контекста/проверки."
+            ]
+          },
+          {
+            "key": "ITEM_0415",
+            "item_id": 415,
+            "global_table_index": 300,
+            "category": 14,
+            "model": "ITEM_0415_COMPASS.imd",
+            "model_source_files": [
+              "M1_07_00.BIN"
+            ],
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2969528,
+            "jp": {
+              "name": "機関車コンパス",
+              "description": "どっこい、どっこい、どっこい、どっこい！\nなつかしくも力強いコンパス"
+            },
+            "source_en": {
+              "name": "Train Compass",
+              "description": "A compass designed to capture a child's\nsense of wonder and amazement. \n"
+            },
+            "jp_record": {
+              "index": 300,
+              "item_id": 415,
+              "category": 14,
+              "source_file": "SLPS_256.06",
+              "record_offset": 2969528,
+              "name": {
+                "offset": 3575704,
+                "text": "機関車コンパス",
+                "raw_hex": "8b408ad68ed48352839383708358",
+                "pointer_offset": 2969544
+              },
+              "description": {
+                "offset": 3575728,
+                "text": "どっこい、どっこい、どっこい、どっこい！\nなつかしくも力強いコンパス",
+                "raw_hex": "82c782c182b182a2814182c782c182b182a2814182c782c182b182a2814182c782c182b182a281490a82c882c282a982b582ad82e097cd8bad82a28352839383708358",
+                "pointer_offset": 2969548
+              },
+              "model": {
+                "offset": 3575808,
+                "text": "ITEM_0415_COMPASS.imd",
+                "raw_hex": "4954454d5f303431355f434f4d504153532e696d64",
+                "pointer_offset": 2969572
+              }
+            },
+            "source_en_record": {
+              "index": 300,
+              "item_id": 415,
+              "category": 14,
+              "source_file": "SLUS_215.01",
+              "record_offset": 2971448,
+              "name": {
+                "offset": 3582872,
+                "text": "Train Compass",
+                "raw_hex": "547261696e20436f6d70617373",
+                "pointer_offset": 2971464
+              },
+              "description": {
+                "offset": 3582896,
+                "text": "A compass designed to capture a child's\nsense of wonder and amazement. \n",
+                "raw_hex": "4120636f6d706173732064657369676e656420746f20636170747572652061206368696c6427730a73656e7365206f6620776f6e64657220616e6420616d617a656d656e742e200a",
+                "pointer_offset": 2971468
+              },
+              "model": {
+                "offset": 3582976,
+                "text": "ITEM_0415_COMPASS.imd",
+                "raw_hex": "4954454d5f303431355f434f4d504153532e696d64",
+                "pointer_offset": 2971492
+              }
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2971448,
+            "fields": {
+              "name": {
+                "offset": 3575704,
+                "pointer_offset": 2969544,
+                "source_en_offset": 3582872,
+                "source_en_pointer_offset": 2971464
+              },
+              "description": {
+                "offset": 3575728,
+                "pointer_offset": 2969548,
+                "source_en_offset": 3582896,
+                "source_en_pointer_offset": 2971468
+              }
+            },
+            "target_en": {
+              "name": "Locomotive Compass",
+              "description": "Heave-ho, heave-ho, heave-ho, heave-ho!\nA nostalgic yet powerful compass."
+            },
+            "reason": "US полностью заменяет JP на детское удивление; восстановлены ритмический возглас и ностальгическая сила.",
+            "availability_status": "model_candidate",
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_meaning_status": "checked_against_JP",
+            "build_status": "not_integrated",
+            "runtime_verified": false
+          },
+          {
+            "key": "ITEM_0416",
+            "item_id": 416,
+            "global_table_index": 301,
+            "category": 14,
+            "model": "ITEM_0416_COMPASS.imd",
+            "model_source_files": [
+              "M1_09_00.BIN"
+            ],
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2969604,
+            "jp": {
+              "name": "メディアタワーコンパス",
+              "description": "富坂市のシンボルタワー\n「メディアタワー」のコンパス"
+            },
+            "source_en": {
+              "name": "Media Tower Compass",
+              "description": "A compass designed to honor the \n\"Media Tower,\" a symbol of Del Ray."
+            },
+            "jp_record": {
+              "index": 301,
+              "item_id": 416,
+              "category": 14,
+              "source_file": "SLPS_256.06",
+              "record_offset": 2969604,
+              "name": {
+                "offset": 3575840,
+                "text": "メディアタワーコンパス",
+                "raw_hex": "8381836683428341835e838f815b8352839383708358",
+                "pointer_offset": 2969620
+              },
+              "description": {
+                "offset": 3575872,
+                "text": "富坂市のシンボルタワー\n「メディアタワー」のコンパス",
+                "raw_hex": "95788de28e7382cc83568393837b838b835e838f815b0a81758381836683428341835e838f815b817682cc8352839383708358",
+                "pointer_offset": 2969624
+              },
+              "model": {
+                "offset": 3575936,
+                "text": "ITEM_0416_COMPASS.imd",
+                "raw_hex": "4954454d5f303431365f434f4d504153532e696d64",
+                "pointer_offset": 2969648
+              }
+            },
+            "source_en_record": {
+              "index": 301,
+              "item_id": 416,
+              "category": 14,
+              "source_file": "SLUS_215.01",
+              "record_offset": 2971524,
+              "name": {
+                "offset": 3583008,
+                "text": "Media Tower Compass",
+                "raw_hex": "4d6564696120546f77657220436f6d70617373",
+                "pointer_offset": 2971540
+              },
+              "description": {
+                "offset": 3583040,
+                "text": "A compass designed to honor the \n\"Media Tower,\" a symbol of Del Ray.",
+                "raw_hex": "4120636f6d706173732064657369676e656420746f20686f6e6f7220746865200a224d6564696120546f7765722c2220612073796d626f6c206f662044656c205261792e",
+                "pointer_offset": 2971544
+              },
+              "model": {
+                "offset": 3583120,
+                "text": "ITEM_0416_COMPASS.imd",
+                "raw_hex": "4954454d5f303431365f434f4d504153532e696d64",
+                "pointer_offset": 2971568
+              }
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2971524,
+            "fields": {
+              "name": {
+                "offset": 3575840,
+                "pointer_offset": 2969620,
+                "source_en_offset": 3583008,
+                "source_en_pointer_offset": 2971540
+              },
+              "description": {
+                "offset": 3575872,
+                "pointer_offset": 2969624,
+                "source_en_offset": 3583040,
+                "source_en_pointer_offset": 2971544
+              }
+            },
+            "target_en": {
+              "name": "Media Tower Compass",
+              "description": "A compass featuring Media Tower, the landmark tower of Tomisaka."
+            },
+            "reason": "Восстановлен Tomisaka; US to honor не подтверждено. S07-R03: A compass of Media Tower — неестественная связь предмета и изображённой достопримечательности. Featuring сохраняет содержание без неподтверждённого утверждения конкретного способа моделирования/изготовления.",
+            "availability_status": "model_candidate",
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_meaning_status": "checked_against_JP",
+            "build_status": "not_integrated",
+            "runtime_verified": false
+          },
+          {
+            "key": "ITEM_0461",
+            "item_id": 461,
+            "global_table_index": 346,
+            "category": 14,
+            "model": "ITEM_0461_COMPASS.imd",
+            "model_source_files": [
+              "M1_09_00.BIN"
+            ],
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2973024,
+            "jp": {
+              "name": "ニセカートンくんコンパス",
+              "description": "一見すると見慣れたカートンくんのようだが\nどこかいつもと違うぞ！？"
+            },
+            "source_en": {
+              "name": "Cartoon Compass",
+              "description": "A compass designed to resemble a \ncarton cartoon character."
+            },
+            "jp_record": {
+              "index": 346,
+              "item_id": 461,
+              "category": 14,
+              "source_file": "SLPS_256.06",
+              "record_offset": 2973024,
+              "name": {
+                "offset": 3581680,
+                "text": "ニセカートンくんコンパス",
+                "raw_hex": "836a835a834a815b8367839382ad82f18352839383708358",
+                "pointer_offset": 2973040
+              },
+              "description": {
+                "offset": 3581712,
+                "text": "一見すると見慣れたカートンくんのようだが\nどこかいつもと違うぞ！？",
+                "raw_hex": "88ea8ca982b782e982c68ca98ab582ea82bd834a815b8367839382ad82f182cc82e682a482be82aa0a82c782b182a982a282c282e082c688e182a482bc81498148",
+                "pointer_offset": 2973044
+              },
+              "model": {
+                "offset": 3581792,
+                "text": "ITEM_0461_COMPASS.imd",
+                "raw_hex": "4954454d5f303436315f434f4d504153532e696d64",
+                "pointer_offset": 2973068
+              }
+            },
+            "source_en_record": {
+              "index": 346,
+              "item_id": 461,
+              "category": 14,
+              "source_file": "SLUS_215.01",
+              "record_offset": 2974944,
+              "name": {
+                "offset": 3588560,
+                "text": "Cartoon Compass",
+                "raw_hex": "436172746f6f6e20436f6d70617373",
+                "pointer_offset": 2974960
+              },
+              "description": {
+                "offset": 3588576,
+                "text": "A compass designed to resemble a \ncarton cartoon character.",
+                "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c652061200a636172746f6e20636172746f6f6e206368617261637465722e",
+                "pointer_offset": 2974964
+              },
+              "model": {
+                "offset": 3588640,
+                "text": "ITEM_0461_COMPASS.imd",
+                "raw_hex": "4954454d5f303436315f434f4d504153532e696d64",
+                "pointer_offset": 2974988
+              }
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2974944,
+            "fields": {
+              "name": {
+                "offset": 3581680,
+                "pointer_offset": 2973040,
+                "source_en_offset": 3588560,
+                "source_en_pointer_offset": 2974960
+              },
+              "description": {
+                "offset": 3581712,
+                "pointer_offset": 2973044,
+                "source_en_offset": 3588576,
+                "source_en_pointer_offset": 2974964
+              }
+            },
+            "target_en": {
+              "name": "Fake Carton-kun Compass",
+              "description": "At first glance, it looks like the familiar Carton-kun, but something's different!?"
+            },
+            "reason": "Восстановлены Нисэ/fake и странность знакомого персонажа; Carton-kun — проектное написание, не официальное.",
+            "availability_status": "model_candidate",
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_meaning_status": "checked_against_JP",
+            "build_status": "not_integrated",
+            "runtime_verified": false
+          },
+          {
+            "key": "ITEM_0463",
+            "item_id": 463,
+            "global_table_index": 348,
+            "category": 14,
+            "model": "ITEM_0463_COMPASS.imd",
+            "model_source_files": [
+              "M1_09_00.BIN"
+            ],
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2973176,
+            "jp": {
+              "name": "タラバガニコンパス",
+              "description": "茹でても、刺身でも美味しい冬の味覚、\nタラバガニ型のコンパス"
+            },
+            "source_en": {
+              "name": "King Crab Compass ",
+              "description": "A compass designed to resemble one \nof the ocean's finest foods."
+            },
+            "jp_record": {
+              "index": 348,
+              "item_id": 463,
+              "category": 14,
+              "source_file": "SLPS_256.06",
+              "record_offset": 2973176,
+              "name": {
+                "offset": 3581936,
+                "text": "タラバガニコンパス",
+                "raw_hex": "835e8389836f834b836a8352839383708358",
+                "pointer_offset": 2973192
+              },
+              "description": {
+                "offset": 3581968,
+                "text": "茹でても、刺身でも美味しい冬の味覚、\nタラバガニ型のコンパス",
+                "raw_hex": "e4a582c582c482e081418e68906782c582e094fc96a182b582a2937e82cc96a18a6f81410a835e8389836f834b836a8c5e82cc8352839383708358",
+                "pointer_offset": 2973196
+              },
+              "model": {
+                "offset": 3582032,
+                "text": "ITEM_0463_COMPASS.imd",
+                "raw_hex": "4954454d5f303436335f434f4d504153532e696d64",
+                "pointer_offset": 2973220
+              }
+            },
+            "source_en_record": {
+              "index": 348,
+              "item_id": 463,
+              "category": 14,
+              "source_file": "SLUS_215.01",
+              "record_offset": 2975096,
+              "name": {
+                "offset": 3588768,
+                "text": "King Crab Compass ",
+                "raw_hex": "4b696e67204372616220436f6d7061737320",
+                "pointer_offset": 2975112
+              },
+              "description": {
+                "offset": 3588800,
+                "text": "A compass designed to resemble one \nof the ocean's finest foods.",
+                "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65206f6e65200a6f6620746865206f6365616e27732066696e65737420666f6f64732e",
+                "pointer_offset": 2975116
+              },
+              "model": {
+                "offset": 3588880,
+                "text": "ITEM_0463_COMPASS.imd",
+                "raw_hex": "4954454d5f303436335f434f4d504153532e696d64",
+                "pointer_offset": 2975140
+              }
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2975096,
+            "fields": {
+              "name": {
+                "offset": 3581936,
+                "pointer_offset": 2973192,
+                "source_en_offset": 3588768,
+                "source_en_pointer_offset": 2975112
+              },
+              "description": {
+                "offset": 3581968,
+                "pointer_offset": 2973196,
+                "source_en_offset": 3588800,
+                "source_en_pointer_offset": 2975116
+              }
+            },
+            "target_en": {
+              "name": "King Crab Compass",
+              "description": "A compass shaped like a king crab, a winter delicacy that's delicious both boiled and as sashimi."
+            },
+            "reason": "US опускает зиму и оба способа подачи, восстановлено. S07-R04: A winter delicacy delicious both... — тяжёлая конструкция. That is оформляет естественное придаточное, сохраняя обе формы подачи и сезонность. Не превращать описание компаса в новый съедобный предмет.",
+            "availability_status": "model_candidate",
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_meaning_status": "checked_against_JP",
+            "build_status": "not_integrated",
+            "runtime_verified": false
+          },
+          {
+            "key": "ITEM_0464",
+            "item_id": 464,
+            "global_table_index": 349,
+            "category": 14,
+            "model": "ITEM_0464_COMPASS.imd",
+            "model_source_files": [
+              "M1_09_00.BIN"
+            ],
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2973252,
+            "jp": {
+              "name": "絶体絶命都市３のコンパス",
+              "description": "表面に「絶体絶命都市３」とだけ書かれて\nいる謎のコンパス"
+            },
+            "source_en": {
+              "name": "Survivor Compass",
+              "description": "A mysterious compass."
+            },
+            "jp_record": {
+              "index": 349,
+              "item_id": 464,
+              "category": 14,
+              "source_file": "SLPS_256.06",
+              "record_offset": 2973252,
+              "name": {
+                "offset": 3582064,
+                "text": "絶体絶命都市３のコンパス",
+                "raw_hex": "90e291cc90e296bd93738e73825282cc8352839383708358",
+                "pointer_offset": 2973268
+              },
+              "description": {
+                "offset": 3582096,
+                "text": "表面に「絶体絶命都市３」とだけ書かれて\nいる謎のコンパス",
+                "raw_hex": "955c96ca82c9817590e291cc90e296bd93738e738252817682c682be82af8f9182a982ea82c40a82a282e993e482cc8352839383708358",
+                "pointer_offset": 2973272
+              },
+              "model": {
+                "offset": 3582160,
+                "text": "ITEM_0464_COMPASS.imd",
+                "raw_hex": "4954454d5f303436345f434f4d504153532e696d64",
+                "pointer_offset": 2973296
+              }
+            },
+            "source_en_record": {
+              "index": 349,
+              "item_id": 464,
+              "category": 14,
+              "source_file": "SLUS_215.01",
+              "record_offset": 2975172,
+              "name": {
+                "offset": 3588912,
+                "text": "Survivor Compass",
+                "raw_hex": "5375727669766f7220436f6d70617373",
+                "pointer_offset": 2975188
+              },
+              "description": {
+                "offset": 3588944,
+                "text": "A mysterious compass.",
+                "raw_hex": "41206d7973746572696f757320636f6d706173732e",
+                "pointer_offset": 2975192
+              },
+              "model": {
+                "offset": 3588976,
+                "text": "ITEM_0464_COMPASS.imd",
+                "raw_hex": "4954454d5f303436345f434f4d504153532e696d64",
+                "pointer_offset": 2975216
+              }
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2975172,
+            "fields": {
+              "name": {
+                "offset": 3582064,
+                "pointer_offset": 2973268,
+                "source_en_offset": 3588912,
+                "source_en_pointer_offset": 2975188
+              },
+              "description": {
+                "offset": 3582096,
+                "pointer_offset": 2973272,
+                "source_en_offset": 3588944,
+                "source_en_pointer_offset": 2975192
+              }
+            },
+            "target_en": {
+              "name": "Zettai Zetsumei Toshi 3 Compass",
+              "description": "A mysterious compass with nothing but \"Zettai Zetsumei Toshi 3\" written on its surface."
+            },
+            "reason": "US Survivor/mysterious опускает название и загадку маркировки; латинская передача исходного названия, не новое официальное издание.",
+            "availability_status": "model_candidate",
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_meaning_status": "checked_against_JP",
+            "build_status": "not_integrated",
+            "runtime_verified": false
+          }
+        ],
+        "documents": [],
+        "inventory_ui": [],
+        "external_item_dependencies": [
+          {
+            "key": "ITEM_0004",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "target_en": {
+              "name": "First Aid Kit",
+              "description": "A medical kit for various first-aid treatments. Fully restores BT."
+            },
+            "availability_status": "model_candidate_in_S07_no_pickup_proof"
+          },
+          {
+            "key": "ITEM_0051",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "target_en": {
+              "name": "Disposable Pocket Warmer",
+              "description": "A convenient disposable warmer that prevents BT from decreasing for a while."
+            },
+            "availability_status": "model_candidate_in_S07_no_pickup_proof"
+          },
+          {
+            "key": "ITEM_0189",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "target_en": {
+              "name": "Gas Canister",
+              "description": "Supplies fuel for lighting a portable stove when fitted to it."
+            },
+            "availability_status": "model_candidate_in_S07_no_pickup_proof"
+          },
+          {
+            "key": "ITEM_0053",
+            "source": "translation/segments/S04/items.json",
+            "target_en": {
+              "name": "Geo Noodles",
+              "description": "A souvenir celebrating Geo City's completion. Requires cooking.\nRestores BT continuously for a while."
+            },
+            "availability_status": "model_candidate_in_S07_no_pickup_proof",
+            "reason": "Единый авторитетный предметный источник S04 после независимой рецензии; прежний отдельный draft S07 сохранён в coordinator_edits."
+          },
+          {
+            "key": "ITEM_0181",
+            "source": "translation/segments/S04/items.json",
+            "target_en": {
+              "name": "Beef Stew",
+              "description": "A melt-in-your-mouth stew that requires cooking.\nPrevents BT loss for a long time."
+            },
+            "availability_status": "model_candidate_in_S07_no_pickup_proof",
+            "reason": "Единый авторитетный предметный источник S04 после независимой рецензии; прежний отдельный draft S07 сохранён в coordinator_edits."
+          }
+        ],
+        "scope": "Eight queue model candidates, an additional unbound disc textual candidate, three initial dependencies. Not grant proof.",
+        "open_questions": [
+          "Exact item grant/use IDs and actual inventory windows remain unverified.",
+          "No readable document among assigned models; management records seen on shelves are not proof of item read dispatch."
+        ]
+      }
+    },
+    "translation/segments/S08/manifest.json": {
+      "sha256": "a8bc2e8d3a97e36f6b1a232711b3de5e2d7a5e9eec6d78b07adbb3120429fc38",
+      "content": {
+        "segment": "S08",
+        "scene_sources": [
+          "translation/segments/S08/scene_apartment.json",
+          "translation/segments/S08/scene_detention.json"
+        ],
+        "unmarked_sources": [
+          "translation/segments/S08/unmarked.json"
+        ],
+        "item_source": "translation/segments/S08/items.json",
+        "status": "draft_author_complete_independent_review_pending",
+        "build_status": "not_integrated",
+        "runtime_verified": false,
+        "active_build_manifest_changed": false,
+        "source_sha256": {
+          "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_01_00.BIN": "070efc3803531aa98d6db66d64a4139773906ebc64ff00a53de4ce536beec400",
+          "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_02_00.BIN": "4bcb484c94f43e7b23bcea15c3833282a03d36608d0b6a73ff181de9d145448d",
+          "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_01_00.BIN": "8d0cfdd3a4172509633b0bc32b721eb92136dbedc1722908b4eb525af0297d58",
+          "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_02_00.BIN": "32b49d83805375b02738a99a54305f4334ce97a82cce6961cc742fc2e01f5491",
+          "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+          "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+        },
+        "required_item_keys": [
+          "ITEM_0543",
+          "ITEM_0604",
+          "ITEM_0614",
+          "ITEM_0626",
+          "ITEM_0208",
+          "ITEM_0337",
+          "ITEM_0069",
+          "ITEM_0076",
+          "ITEM_0338",
+          "ITEM_0339",
+          "ITEM_0417",
+          "ITEM_0418",
+          "ITEM_0423",
+          "ITEM_0432",
+          "ITEM_0066"
+        ],
+        "required_document_keys": [
+          "ITEM_0076:read",
+          "ITEM_0066:read",
+          "ITEM_0338:read",
+          "ITEM_0339:read"
+        ],
+        "external_item_dependencies": [
+          {
+            "key": "ITEM_0041",
+            "source": "translation/segments/S02/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0054",
+            "source": "translation/segments/S02/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0055",
+            "source": "translation/segments/S02/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0056",
+            "source": "translation/segments/S02/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0057",
+            "source": "translation/segments/S02/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0176",
+            "source": "translation/segments/S02/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0179",
+            "source": "translation/segments/S02/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0249",
+            "source": "translation/segments/S04/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0630",
+            "source": "translation/segments/S05/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          }
+        ],
+        "counts": {
+          "mes": 112,
+          "unmarked": 94,
+          "item_candidates": 15,
+          "item_fields": 30,
+          "documents": 4
+        },
+        "open_checks": [
+          "Independent complete JP review and separate English editorial pass.",
+          "Elder-brother direct address Brother is faithful but may require natural English contextual editing without adding a name.",
+          "Item grant/use/read dispatch and document page parsing/419byte buffer.",
+          "All actual window profiles, dynamic names, speaker/branch execution.",
+          "Proposed Satoshi/Umekawa/Chuo/Gen-san/Genzo Tamura/Michinori Yamamoto spellings and rank terminology need glossary review.",
+          "External ISO2067 defaults_only_v1 is separate work and does not integrate S08."
+        ]
+      }
+    },
+    "translation/segments/S08/items.json": {
+      "sha256": "7bb4fb9f3d514ce110294803f94a62fb21ccdc4af037ffc11e6e69d50d2685de",
+      "content": {
+        "schema_version": 1,
+        "segment": "S08",
+        "scope": "15 new model candidates,30fields,4related document candidates; availability and read dispatch unconfirmed.",
+        "items": [
+          {
+            "key": "ITEM_0543",
+            "item_id": 543,
+            "global_table_index": 38,
+            "category": 1,
+            "model": "item_0543_cap_m_pl01_map.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2949616,
+            "jp": {
+              "name": "婦警帽",
+              "description": "婦警が身につけている小さな帽子"
+            },
+            "source_en": {
+              "name": "Officer's Cap",
+              "description": "A female officer's hat."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2951536,
+            "fields": {
+              "name": {
+                "offset": 3551040,
+                "pointer_offset": 2949632,
+                "source_en_offset": 3555840,
+                "source_en_pointer_offset": 2951552,
+                "jp_raw_hex": "95778c789658",
+                "source_en_raw_hex": "4f666669636572277320436170"
+              },
+              "description": {
+                "offset": 3551056,
+                "pointer_offset": 2949636,
+                "source_en_offset": 3555856,
+                "source_en_pointer_offset": 2951556,
+                "jp_raw_hex": "95778c7882aa906782c982c282af82c482a282e98fac82b382c896588e71",
+                "source_en_raw_hex": "412066656d616c65206f6666696365722773206861742e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0543",
+              "item_id": 543,
+              "jp": {
+                "index": 38,
+                "item_id": 543,
+                "category": 1,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2949616,
+                "name": {
+                  "offset": 3551040,
+                  "text": "婦警帽",
+                  "raw_hex": "95778c789658",
+                  "pointer_offset": 2949632
+                },
+                "description": {
+                  "offset": 3551056,
+                  "text": "婦警が身につけている小さな帽子",
+                  "raw_hex": "95778c7882aa906782c982c282af82c482a282e98fac82b382c896588e71",
+                  "pointer_offset": 2949636
+                },
+                "model": {
+                  "offset": 3551088,
+                  "text": "item_0543_cap_m_pl01_map.imd",
+                  "raw_hex": "6974656d5f303534335f6361705f6d5f706c30315f6d61702e696d64",
+                  "pointer_offset": 2949660
+                }
+              },
+              "source_en": {
+                "index": 38,
+                "item_id": 543,
+                "category": 1,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2951536,
+                "name": {
+                  "offset": 3555840,
+                  "text": "Officer's Cap",
+                  "raw_hex": "4f666669636572277320436170",
+                  "pointer_offset": 2951552
+                },
+                "description": {
+                  "offset": 3555856,
+                  "text": "A female officer's hat.",
+                  "raw_hex": "412066656d616c65206f6666696365722773206861742e",
+                  "pointer_offset": 2951556
+                },
+                "model": {
+                  "offset": 3555888,
+                  "text": "item_0543_cap_m_pl01_map.imd",
+                  "raw_hex": "6974656d5f303534335f6361705f6d5f706c30315f6d61702e696d64",
+                  "pointer_offset": 2951580
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Policewoman's Cap",
+              "description": "A small cap worn by female police officers."
+            },
+            "reason": "Восстановлены размер и пол/роль; US обобщает Officer's Cap.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0604",
+            "item_id": 604,
+            "global_table_index": 56,
+            "category": 1,
+            "model": "item_0604_coat_p_pl02_map.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2950984,
+            "jp": {
+              "name": "ジャケット",
+              "description": "女性に人気の高いブランドが制作した\nオーダーメイドの上着"
+            },
+            "source_en": {
+              "name": "Custom Jacket",
+              "description": "A custom-made jacket designed by\na popular woman designer."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2952904,
+            "fields": {
+              "name": {
+                "offset": 3552816,
+                "pointer_offset": 2951000,
+                "source_en_offset": 3557824,
+                "source_en_pointer_offset": 2952920,
+                "jp_raw_hex": "83578383835083628367",
+                "source_en_raw_hex": "437573746f6d204a61636b6574"
+              },
+              "description": {
+                "offset": 3552832,
+                "pointer_offset": 2951004,
+                "source_en_offset": 3557840,
+                "source_en_pointer_offset": 2952924,
+                "jp_raw_hex": "8f9790ab82c9906c8b4382cc8d8282a2837583898393836882aa90a78dec82b582bd0a8349815b835f815b83818343836882cc8fe39285",
+                "source_en_raw_hex": "4120637573746f6d2d6d616465206a61636b65742064657369676e65642062790a6120706f70756c617220776f6d616e2064657369676e65722e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0604",
+              "item_id": 604,
+              "jp": {
+                "index": 56,
+                "item_id": 604,
+                "category": 1,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2950984,
+                "name": {
+                  "offset": 3552816,
+                  "text": "ジャケット",
+                  "raw_hex": "83578383835083628367",
+                  "pointer_offset": 2951000
+                },
+                "description": {
+                  "offset": 3552832,
+                  "text": "女性に人気の高いブランドが制作した\nオーダーメイドの上着",
+                  "raw_hex": "8f9790ab82c9906c8b4382cc8d8282a2837583898393836882aa90a78dec82b582bd0a8349815b835f815b83818343836882cc8fe39285",
+                  "pointer_offset": 2951004
+                },
+                "model": {
+                  "offset": 3552896,
+                  "text": "item_0604_coat_p_pl02_map.imd",
+                  "raw_hex": "6974656d5f303630345f636f61745f705f706c30325f6d61702e696d64",
+                  "pointer_offset": 2951028
+                }
+              },
+              "source_en": {
+                "index": 56,
+                "item_id": 604,
+                "category": 1,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2952904,
+                "name": {
+                  "offset": 3557824,
+                  "text": "Custom Jacket",
+                  "raw_hex": "437573746f6d204a61636b6574",
+                  "pointer_offset": 2952920
+                },
+                "description": {
+                  "offset": 3557840,
+                  "text": "A custom-made jacket designed by\na popular woman designer.",
+                  "raw_hex": "4120637573746f6d2d6d616465206a61636b65742064657369676e65642062790a6120706f70756c617220776f6d616e2064657369676e65722e",
+                  "pointer_offset": 2952924
+                },
+                "model": {
+                  "offset": 3557904,
+                  "text": "item_0604_coat_p_pl02_map.imd",
+                  "raw_hex": "6974656d5f303630345f636f61745f705f706c30325f6d61702e696d64",
+                  "pointer_offset": 2952948
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Custom Jacket",
+              "description": "A made-to-order jacket from a brand\nthat is very popular with women."
+            },
+            "reason": "JP бренд популярен среди женщин; US ошибочно превращает его в женщину-дизайнера.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0614",
+            "item_id": 614,
+            "global_table_index": 73,
+            "category": 1,
+            "model": "item_0614_outer_f_pl02_map.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2952276,
+            "jp": {
+              "name": "婦警服",
+              "description": "婦警が身につける機能的な服"
+            },
+            "source_en": {
+              "name": "Officer's Suit",
+              "description": "A female officer's suit."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2954196,
+            "fields": {
+              "name": {
+                "offset": 3554624,
+                "pointer_offset": 2952292,
+                "source_en_offset": 3559552,
+                "source_en_pointer_offset": 2954212,
+                "jp_raw_hex": "95778c78959e",
+                "source_en_raw_hex": "4f66666963657227732053756974"
+              },
+              "description": {
+                "offset": 3554640,
+                "pointer_offset": 2952296,
+                "source_en_offset": 3559568,
+                "source_en_pointer_offset": 2954216,
+                "jp_raw_hex": "95778c7882aa906782c982c282af82e98b40945c934982c8959e",
+                "source_en_raw_hex": "412066656d616c65206f666669636572277320737569742e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0614",
+              "item_id": 614,
+              "jp": {
+                "index": 73,
+                "item_id": 614,
+                "category": 1,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2952276,
+                "name": {
+                  "offset": 3554624,
+                  "text": "婦警服",
+                  "raw_hex": "95778c78959e",
+                  "pointer_offset": 2952292
+                },
+                "description": {
+                  "offset": 3554640,
+                  "text": "婦警が身につける機能的な服",
+                  "raw_hex": "95778c7882aa906782c982c282af82e98b40945c934982c8959e",
+                  "pointer_offset": 2952296
+                },
+                "model": {
+                  "offset": 3554672,
+                  "text": "item_0614_outer_f_pl02_map.imd",
+                  "raw_hex": "6974656d5f303631345f6f757465725f665f706c30325f6d61702e696d64",
+                  "pointer_offset": 2952320
+                }
+              },
+              "source_en": {
+                "index": 73,
+                "item_id": 614,
+                "category": 1,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2954196,
+                "name": {
+                  "offset": 3559552,
+                  "text": "Officer's Suit",
+                  "raw_hex": "4f66666963657227732053756974",
+                  "pointer_offset": 2954212
+                },
+                "description": {
+                  "offset": 3559568,
+                  "text": "A female officer's suit.",
+                  "raw_hex": "412066656d616c65206f666669636572277320737569742e",
+                  "pointer_offset": 2954216
+                },
+                "model": {
+                  "offset": 3559600,
+                  "text": "item_0614_outer_f_pl02_map.imd",
+                  "raw_hex": "6974656d5f303631345f6f757465725f665f706c30325f6d61702e696d64",
+                  "pointer_offset": 2954240
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Policewoman's Uniform",
+              "description": "A practical uniform worn by female police officers."
+            },
+            "reason": "Сохранено функциональное назначение服 и женская форма; US теряет機能的.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0626",
+            "item_id": 626,
+            "global_table_index": 92,
+            "category": 1,
+            "model": "item_0626_pants_h_pl02_map.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2953720,
+            "jp": {
+              "name": "婦警スカート",
+              "description": "婦警が身につける機能的なスカート"
+            },
+            "source_en": {
+              "name": "Officer's Skirt",
+              "description": "A female officer's skirt."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2955640,
+            "fields": {
+              "name": {
+                "offset": 3556624,
+                "pointer_offset": 2953736,
+                "source_en_offset": 3561376,
+                "source_en_pointer_offset": 2955656,
+                "jp_raw_hex": "95778c788358834a815b8367",
+                "source_en_raw_hex": "4f666669636572277320536b697274"
+              },
+              "description": {
+                "offset": 3556640,
+                "pointer_offset": 2953740,
+                "source_en_offset": 3561392,
+                "source_en_pointer_offset": 2955660,
+                "jp_raw_hex": "95778c7882aa906782c982c282af82e98b40945c934982c88358834a815b8367",
+                "source_en_raw_hex": "412066656d616c65206f666669636572277320736b6972742e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0626",
+              "item_id": 626,
+              "jp": {
+                "index": 92,
+                "item_id": 626,
+                "category": 1,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2953720,
+                "name": {
+                  "offset": 3556624,
+                  "text": "婦警スカート",
+                  "raw_hex": "95778c788358834a815b8367",
+                  "pointer_offset": 2953736
+                },
+                "description": {
+                  "offset": 3556640,
+                  "text": "婦警が身につける機能的なスカート",
+                  "raw_hex": "95778c7882aa906782c982c282af82e98b40945c934982c88358834a815b8367",
+                  "pointer_offset": 2953740
+                },
+                "model": {
+                  "offset": 3556688,
+                  "text": "item_0626_pants_h_pl02_map.imd",
+                  "raw_hex": "6974656d5f303632365f70616e74735f685f706c30325f6d61702e696d64",
+                  "pointer_offset": 2953764
+                }
+              },
+              "source_en": {
+                "index": 92,
+                "item_id": 626,
+                "category": 1,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2955640,
+                "name": {
+                  "offset": 3561376,
+                  "text": "Officer's Skirt",
+                  "raw_hex": "4f666669636572277320536b697274",
+                  "pointer_offset": 2955656
+                },
+                "description": {
+                  "offset": 3561392,
+                  "text": "A female officer's skirt.",
+                  "raw_hex": "412066656d616c65206f666669636572277320736b6972742e",
+                  "pointer_offset": 2955660
+                },
+                "model": {
+                  "offset": 3561424,
+                  "text": "item_0626_pants_h_pl02_map.imd",
+                  "raw_hex": "6974656d5f303632365f70616e74735f685f706c30325f6d61702e696d64",
+                  "pointer_offset": 2955684
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Policewoman's Skirt",
+              "description": "A practical skirt worn by female police officers."
+            },
+            "reason": "Сохранено機能的 и женская роль; US теряет функциональность.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0208",
+            "item_id": 208,
+            "global_table_index": 134,
+            "category": 2,
+            "model": "item_0208_ruck_small_pl02_map.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2956912,
+            "jp": {
+              "name": "ショルダーバッグ",
+              "description": "身近な物を気楽に運べる\n肩にかけるおしゃれなバッグ"
+            },
+            "source_en": {
+              "name": "Shoulder Bag",
+              "description": "A stylish, shoulder-hanging bag that\nallows for easy item carrying."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2958832,
+            "fields": {
+              "name": {
+                "offset": 3560592,
+                "pointer_offset": 2956928,
+                "source_en_offset": 3565848,
+                "source_en_pointer_offset": 2958848,
+                "jp_raw_hex": "83568387838b835f815b836f8362834f",
+                "source_en_raw_hex": "53686f756c64657220426167"
+              },
+              "description": {
+                "offset": 3560624,
+                "pointer_offset": 2956932,
+                "source_en_offset": 3565872,
+                "source_en_pointer_offset": 2958852,
+                "jp_raw_hex": "90678bdf82c895a882f08b438a7982c9895e82d782e90a8ca882c982a982af82e982a882b582e182ea82c8836f8362834f",
+                "source_en_raw_hex": "41207374796c6973682c2073686f756c6465722d68616e67696e672062616720746861740a616c6c6f777320666f722065617379206974656d206361727279696e672e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0208",
+              "item_id": 208,
+              "jp": {
+                "index": 134,
+                "item_id": 208,
+                "category": 2,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2956912,
+                "name": {
+                  "offset": 3560592,
+                  "text": "ショルダーバッグ",
+                  "raw_hex": "83568387838b835f815b836f8362834f",
+                  "pointer_offset": 2956928
+                },
+                "description": {
+                  "offset": 3560624,
+                  "text": "身近な物を気楽に運べる\n肩にかけるおしゃれなバッグ",
+                  "raw_hex": "90678bdf82c895a882f08b438a7982c9895e82d782e90a8ca882c982a982af82e982a882b582e182ea82c8836f8362834f",
+                  "pointer_offset": 2956932
+                },
+                "model": {
+                  "offset": 3560688,
+                  "text": "item_0208_ruck_small_pl02_map.imd",
+                  "raw_hex": "6974656d5f303230385f7275636b5f736d616c6c5f706c30325f6d61702e696d64",
+                  "pointer_offset": 2956956
+                }
+              },
+              "source_en": {
+                "index": 134,
+                "item_id": 208,
+                "category": 2,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2958832,
+                "name": {
+                  "offset": 3565848,
+                  "text": "Shoulder Bag",
+                  "raw_hex": "53686f756c64657220426167",
+                  "pointer_offset": 2958848
+                },
+                "description": {
+                  "offset": 3565872,
+                  "text": "A stylish, shoulder-hanging bag that\nallows for easy item carrying.",
+                  "raw_hex": "41207374796c6973682c2073686f756c6465722d68616e67696e672062616720746861740a616c6c6f777320666f722065617379206974656d206361727279696e672e",
+                  "pointer_offset": 2958852
+                },
+                "model": {
+                  "offset": 3565952,
+                  "text": "item_0208_ruck_small_pl02_map.imd",
+                  "raw_hex": "6974656d5f303230385f7275636b5f736d616c6c5f706c30325f6d61702e696d64",
+                  "pointer_offset": 2958876
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Shoulder Bag",
+              "description": "A stylish shoulder bag\nfor carrying everyday things with ease."
+            },
+            "reason": "Хороший US сохранён по смыслу; everyday отражает身近な.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0337",
+            "item_id": 337,
+            "global_table_index": 146,
+            "category": 4,
+            "model": "ITEM_0337_JAIL_KEYS.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2957824,
+            "jp": {
+              "name": "カギ束",
+              "description": "韮沢署の地下施設に必要な\nカギを全て束ねたもの"
+            },
+            "source_en": {
+              "name": "Key Ring ",
+              "description": "A bunch of keys to rooms in \nthe Geo Police Station. "
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2959744,
+            "fields": {
+              "name": {
+                "offset": 3561864,
+                "pointer_offset": 2957840,
+                "source_en_offset": 3567304,
+                "source_en_pointer_offset": 2959760,
+                "jp_raw_hex": "834a834d91a9",
+                "source_en_raw_hex": "4b65792052696e6720"
+              },
+              "description": {
+                "offset": 3561872,
+                "pointer_offset": 2957844,
+                "source_en_offset": 3567328,
+                "source_en_pointer_offset": 2959764,
+                "jp_raw_hex": "944291f28f9082cc926e89ba8e7b90dd82c9954b977682c80a834a834d82f0915382c491a982cb82bd82e082cc",
+                "source_en_raw_hex": "412062756e6368206f66206b65797320746f20726f6f6d7320696e200a7468652047656f20506f6c6963652053746174696f6e2e20"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0337",
+              "item_id": 337,
+              "jp": {
+                "index": 146,
+                "item_id": 337,
+                "category": 4,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2957824,
+                "name": {
+                  "offset": 3561864,
+                  "text": "カギ束",
+                  "raw_hex": "834a834d91a9",
+                  "pointer_offset": 2957840
+                },
+                "description": {
+                  "offset": 3561872,
+                  "text": "韮沢署の地下施設に必要な\nカギを全て束ねたもの",
+                  "raw_hex": "944291f28f9082cc926e89ba8e7b90dd82c9954b977682c80a834a834d82f0915382c491a982cb82bd82e082cc",
+                  "pointer_offset": 2957844
+                },
+                "model": {
+                  "offset": 3561920,
+                  "text": "ITEM_0337_JAIL_KEYS.imd",
+                  "raw_hex": "4954454d5f303333375f4a41494c5f4b4559532e696d64",
+                  "pointer_offset": 2957868
+                }
+              },
+              "source_en": {
+                "index": 146,
+                "item_id": 337,
+                "category": 4,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2959744,
+                "name": {
+                  "offset": 3567304,
+                  "text": "Key Ring ",
+                  "raw_hex": "4b65792052696e6720",
+                  "pointer_offset": 2959760
+                },
+                "description": {
+                  "offset": 3567328,
+                  "text": "A bunch of keys to rooms in \nthe Geo Police Station. ",
+                  "raw_hex": "412062756e6368206f66206b65797320746f20726f6f6d7320696e200a7468652047656f20506f6c6963652053746174696f6e2e20",
+                  "pointer_offset": 2959764
+                },
+                "model": {
+                  "offset": 3567392,
+                  "text": "ITEM_0337_JAIL_KEYS.imd",
+                  "raw_hex": "4954454d5f303333375f4a41494c5f4b4559532e696d64",
+                  "pointer_offset": 2959788
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Key Ring",
+              "description": "All the keys needed for the basement facilities\nof Nirasawa Police Station, kept together."
+            },
+            "reason": "Восстановлены地下施設 и все ключи; USGeo заменёнNirasawa.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0069",
+            "item_id": 69,
+            "global_table_index": 153,
+            "category": 3,
+            "model": "ITEM_0069_TETUPAIPU_A.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2958356,
+            "jp": {
+              "name": "タオル掛け",
+              "description": "先がフックの形状をした細長い棒"
+            },
+            "source_en": {
+              "name": "Towel Bar",
+              "description": "A thin bar with hooks at the ends. "
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2960276,
+            "fields": {
+              "name": {
+                "offset": 3562552,
+                "pointer_offset": 2958372,
+                "source_en_offset": 3568152,
+                "source_en_pointer_offset": 2960292,
+                "jp_raw_hex": "835e8349838b8a7c82af",
+                "source_en_raw_hex": "546f77656c20426172"
+              },
+              "description": {
+                "offset": 3562576,
+                "pointer_offset": 2958376,
+                "source_en_offset": 3568176,
+                "source_en_pointer_offset": 2960296,
+                "jp_raw_hex": "90e682aa83748362834e82cc8c608ff382f082b582bd8dd792b782a2965f",
+                "source_en_raw_hex": "41207468696e20626172207769746820686f6f6b732061742074686520656e64732e20"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0069",
+              "item_id": 69,
+              "jp": {
+                "index": 153,
+                "item_id": 69,
+                "category": 3,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2958356,
+                "name": {
+                  "offset": 3562552,
+                  "text": "タオル掛け",
+                  "raw_hex": "835e8349838b8a7c82af",
+                  "pointer_offset": 2958372
+                },
+                "description": {
+                  "offset": 3562576,
+                  "text": "先がフックの形状をした細長い棒",
+                  "raw_hex": "90e682aa83748362834e82cc8c608ff382f082b582bd8dd792b782a2965f",
+                  "pointer_offset": 2958376
+                },
+                "model": {
+                  "offset": 3562608,
+                  "text": "ITEM_0069_TETUPAIPU_A.imd",
+                  "raw_hex": "4954454d5f303036395f5445545550414950555f412e696d64",
+                  "pointer_offset": 2958400
+                }
+              },
+              "source_en": {
+                "index": 153,
+                "item_id": 69,
+                "category": 3,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2960276,
+                "name": {
+                  "offset": 3568152,
+                  "text": "Towel Bar",
+                  "raw_hex": "546f77656c20426172",
+                  "pointer_offset": 2960292
+                },
+                "description": {
+                  "offset": 3568176,
+                  "text": "A thin bar with hooks at the ends. ",
+                  "raw_hex": "41207468696e20626172207769746820686f6f6b732061742074686520656e64732e20",
+                  "pointer_offset": 2960296
+                },
+                "model": {
+                  "offset": 3568224,
+                  "text": "ITEM_0069_TETUPAIPU_A.imd",
+                  "raw_hex": "4954454d5f303036395f5445545550414950555f412e696d64",
+                  "pointer_offset": 2960320
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Towel Bar",
+              "description": "A long, thin rod\nwith a hook-shaped tip."
+            },
+            "reason": "先がフック singular tip; US plural ends/hook не копируются.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0076",
+            "item_id": 76,
+            "global_table_index": 244,
+            "category": 11,
+            "model": "ITEM_0076_phot_01.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2965272,
+            "jp": {
+              "name": "兄の写真",
+              "description": "兄の写真"
+            },
+            "source_en": {
+              "name": "David Photo",
+              "description": "A photograph of Amber's brother."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2967192,
+            "fields": {
+              "name": {
+                "offset": 3570696,
+                "pointer_offset": 2965288,
+                "source_en_offset": 3577080,
+                "source_en_pointer_offset": 2967208,
+                "jp_raw_hex": "8c5a82cc8eca905e",
+                "source_en_raw_hex": "44617669642050686f746f"
+              },
+              "description": {
+                "offset": 3570696,
+                "pointer_offset": 2965292,
+                "source_en_offset": 3577104,
+                "source_en_pointer_offset": 2967212,
+                "jp_raw_hex": "8c5a82cc8eca905e",
+                "source_en_raw_hex": "412070686f746f6772617068206f6620416d62657227732062726f746865722e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0076",
+              "item_id": 76,
+              "jp": {
+                "index": 244,
+                "item_id": 76,
+                "category": 11,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2965272,
+                "name": {
+                  "offset": 3570696,
+                  "text": "兄の写真",
+                  "raw_hex": "8c5a82cc8eca905e",
+                  "pointer_offset": 2965288
+                },
+                "description": {
+                  "offset": 3570696,
+                  "text": "兄の写真",
+                  "raw_hex": "8c5a82cc8eca905e",
+                  "pointer_offset": 2965292
+                },
+                "model": {
+                  "offset": 3570720,
+                  "text": "ITEM_0076_phot_01.imd",
+                  "raw_hex": "4954454d5f303037365f70686f745f30312e696d64",
+                  "pointer_offset": 2965316
+                }
+              },
+              "source_en": {
+                "index": 244,
+                "item_id": 76,
+                "category": 11,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2967192,
+                "name": {
+                  "offset": 3577080,
+                  "text": "David Photo",
+                  "raw_hex": "44617669642050686f746f",
+                  "pointer_offset": 2967208
+                },
+                "description": {
+                  "offset": 3577104,
+                  "text": "A photograph of Amber's brother.",
+                  "raw_hex": "412070686f746f6772617068206f6620416d62657227732062726f746865722e",
+                  "pointer_offset": 2967212
+                },
+                "model": {
+                  "offset": 3577152,
+                  "text": "ITEM_0076_phot_01.imd",
+                  "raw_hex": "4954454d5f303037365f70686f745f30312e696d64",
+                  "pointer_offset": 2967236
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Brother's Photo",
+              "description": "A photo of my brother."
+            },
+            "reason": "JP не называет David/Amber; восстановлена родственная привязка без US имён.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_01_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0338",
+            "item_id": 338,
+            "global_table_index": 267,
+            "category": 11,
+            "model": "ITEM_0338_TOMISAKAJIKENBO.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2967020,
+            "jp": {
+              "name": "富坂市事件簿",
+              "description": "富坂市２０１０年下半期　事件簿"
+            },
+            "source_en": {
+              "name": "Crime File",
+              "description": "Record of all incidents occurring in Del\nRay City during the second half of 2010."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2968940,
+            "fields": {
+              "name": {
+                "offset": 3572080,
+                "pointer_offset": 2967036,
+                "source_en_offset": 3579056,
+                "source_en_pointer_offset": 2968956,
+                "jp_raw_hex": "95788de28e738e968c8f95eb",
+                "source_en_raw_hex": "4372696d652046696c65"
+              },
+              "description": {
+                "offset": 3572096,
+                "pointer_offset": 2967040,
+                "source_en_offset": 3579072,
+                "source_en_pointer_offset": 2968960,
+                "jp_raw_hex": "95788de28e738251824f8250824f944e89ba94bc8afa81408e968c8f95eb",
+                "source_en_raw_hex": "5265636f7264206f6620616c6c20696e636964656e7473206f6363757272696e6720696e2044656c0a526179204369747920647572696e6720746865207365636f6e642068616c66206f6620323031302e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0338",
+              "item_id": 338,
+              "jp": {
+                "index": 267,
+                "item_id": 338,
+                "category": 11,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2967020,
+                "name": {
+                  "offset": 3572080,
+                  "text": "富坂市事件簿",
+                  "raw_hex": "95788de28e738e968c8f95eb",
+                  "pointer_offset": 2967036
+                },
+                "description": {
+                  "offset": 3572096,
+                  "text": "富坂市２０１０年下半期　事件簿",
+                  "raw_hex": "95788de28e738251824f8250824f944e89ba94bc8afa81408e968c8f95eb",
+                  "pointer_offset": 2967040
+                },
+                "model": {
+                  "offset": 3572128,
+                  "text": "ITEM_0338_TOMISAKAJIKENBO.imd",
+                  "raw_hex": "4954454d5f303333385f544f4d4953414b414a494b454e424f2e696d64",
+                  "pointer_offset": 2967064
+                }
+              },
+              "source_en": {
+                "index": 267,
+                "item_id": 338,
+                "category": 11,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2968940,
+                "name": {
+                  "offset": 3579056,
+                  "text": "Crime File",
+                  "raw_hex": "4372696d652046696c65",
+                  "pointer_offset": 2968956
+                },
+                "description": {
+                  "offset": 3579072,
+                  "text": "Record of all incidents occurring in Del\nRay City during the second half of 2010.",
+                  "raw_hex": "5265636f7264206f6620616c6c20696e636964656e7473206f6363757272696e6720696e2044656c0a526179204369747920647572696e6720746865207365636f6e642068616c66206f6620323031302e",
+                  "pointer_offset": 2968960
+                },
+                "model": {
+                  "offset": 3579168,
+                  "text": "ITEM_0338_TOMISAKAJIKENBO.imd",
+                  "raw_hex": "4954454d5f303333385f544f4d4953414b414a494b454e424f2e696d64",
+                  "pointer_offset": 2968984
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Tomisaka Crime File",
+              "description": "Tomisaka City crime file\nfor the second half of 2010."
+            },
+            "reason": "Tomisaka вместоUSDelRay; USall incidents не добавлено.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0339",
+            "item_id": 339,
+            "global_table_index": 268,
+            "category": 11,
+            "model": "ITEM_0339_SAEKI_NO_CYOUSYO.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2967096,
+            "jp": {
+              "name": "捜査報告書",
+              "description": "梅川区マンション内男性殺人事件の調書"
+            },
+            "source_en": {
+              "name": "Police Report",
+              "description": "A police report on the murder of a\nman in a Union District apartment."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2969016,
+            "fields": {
+              "name": {
+                "offset": 3572160,
+                "pointer_offset": 2967112,
+                "source_en_offset": 3579200,
+                "source_en_pointer_offset": 2969032,
+                "jp_raw_hex": "917b8db895f18d908f91",
+                "source_en_raw_hex": "506f6c696365205265706f7274"
+              },
+              "description": {
+                "offset": 3572176,
+                "pointer_offset": 2967116,
+                "source_en_offset": 3579216,
+                "source_en_pointer_offset": 2969036,
+                "jp_raw_hex": "947e90ec8be6837d839383568387839393e0926a90ab8e45906c8e968c8f82cc92b28f91",
+                "source_en_raw_hex": "4120706f6c696365207265706f7274206f6e20746865206d7572646572206f6620610a6d616e20696e206120556e696f6e2044697374726963742061706172746d656e742e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0339",
+              "item_id": 339,
+              "jp": {
+                "index": 268,
+                "item_id": 339,
+                "category": 11,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2967096,
+                "name": {
+                  "offset": 3572160,
+                  "text": "捜査報告書",
+                  "raw_hex": "917b8db895f18d908f91",
+                  "pointer_offset": 2967112
+                },
+                "description": {
+                  "offset": 3572176,
+                  "text": "梅川区マンション内男性殺人事件の調書",
+                  "raw_hex": "947e90ec8be6837d839383568387839393e0926a90ab8e45906c8e968c8f82cc92b28f91",
+                  "pointer_offset": 2967116
+                },
+                "model": {
+                  "offset": 3572224,
+                  "text": "ITEM_0339_SAEKI_NO_CYOUSYO.imd",
+                  "raw_hex": "4954454d5f303333395f5341454b495f4e4f5f43594f5553594f2e696d64",
+                  "pointer_offset": 2967140
+                }
+              },
+              "source_en": {
+                "index": 268,
+                "item_id": 339,
+                "category": 11,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2969016,
+                "name": {
+                  "offset": 3579200,
+                  "text": "Police Report",
+                  "raw_hex": "506f6c696365205265706f7274",
+                  "pointer_offset": 2969032
+                },
+                "description": {
+                  "offset": 3579216,
+                  "text": "A police report on the murder of a\nman in a Union District apartment.",
+                  "raw_hex": "4120706f6c696365207265706f7274206f6e20746865206d7572646572206f6620610a6d616e20696e206120556e696f6e2044697374726963742061706172746d656e742e",
+                  "pointer_offset": 2969036
+                },
+                "model": {
+                  "offset": 3579296,
+                  "text": "ITEM_0339_SAEKI_NO_CYOUSYO.imd",
+                  "raw_hex": "4954454d5f303333395f5341454b495f4e4f5f43594f5553594f2e696d64",
+                  "pointer_offset": 2969060
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Investigation Report",
+              "description": "A report on the murder of a man\nin an apartment in Umekawa Ward."
+            },
+            "reason": "Umekawa — рабочее чтение梅川, неUSUnion; объект сохранён.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0417",
+            "item_id": 417,
+            "global_table_index": 302,
+            "category": 14,
+            "model": "ITEM_0417_COMPASS.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2969680,
+            "jp": {
+              "name": "カツ丼コンパス",
+              "description": "取り調べが行き詰まった時に出してもらえる\nコンパス　食べるとついうっかり…"
+            },
+            "source_en": {
+              "name": "Ice Cream Compass",
+              "description": "A compass designed after the extremely\npopular frozen treat."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2971600,
+            "fields": {
+              "name": {
+                "offset": 3575960,
+                "pointer_offset": 2969696,
+                "source_en_offset": 3583152,
+                "source_en_pointer_offset": 2971616,
+                "jp_raw_hex": "834a836398a58352839383708358",
+                "source_en_raw_hex": "49636520437265616d20436f6d70617373"
+              },
+              "description": {
+                "offset": 3575984,
+                "pointer_offset": 2969700,
+                "source_en_offset": 3583184,
+                "source_en_pointer_offset": 2971620,
+                "jp_raw_hex": "8ee682e892b282d782aa8d7382ab8b6c82dc82c182bd8e9e82c98f6f82b582c482e082e782a682e90a83528393837083588140904882d782e982c682c282a282a482c182a982e88163",
+                "source_en_raw_hex": "4120636f6d706173732064657369676e6564206166746572207468652065787472656d656c790a706f70756c61722066726f7a656e2074726561742e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0417",
+              "item_id": 417,
+              "jp": {
+                "index": 302,
+                "item_id": 417,
+                "category": 14,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2969680,
+                "name": {
+                  "offset": 3575960,
+                  "text": "カツ丼コンパス",
+                  "raw_hex": "834a836398a58352839383708358",
+                  "pointer_offset": 2969696
+                },
+                "description": {
+                  "offset": 3575984,
+                  "text": "取り調べが行き詰まった時に出してもらえる\nコンパス　食べるとついうっかり…",
+                  "raw_hex": "8ee682e892b282d782aa8d7382ab8b6c82dc82c182bd8e9e82c98f6f82b582c482e082e782a682e90a83528393837083588140904882d782e982c682c282a282a482c182a982e88163",
+                  "pointer_offset": 2969700
+                },
+                "model": {
+                  "offset": 3576064,
+                  "text": "ITEM_0417_COMPASS.imd",
+                  "raw_hex": "4954454d5f303431375f434f4d504153532e696d64",
+                  "pointer_offset": 2969724
+                }
+              },
+              "source_en": {
+                "index": 302,
+                "item_id": 417,
+                "category": 14,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2971600,
+                "name": {
+                  "offset": 3583152,
+                  "text": "Ice Cream Compass",
+                  "raw_hex": "49636520437265616d20436f6d70617373",
+                  "pointer_offset": 2971616
+                },
+                "description": {
+                  "offset": 3583184,
+                  "text": "A compass designed after the extremely\npopular frozen treat.",
+                  "raw_hex": "4120636f6d706173732064657369676e6564206166746572207468652065787472656d656c790a706f70756c61722066726f7a656e2074726561742e",
+                  "pointer_offset": 2971620
+                },
+                "model": {
+                  "offset": 3583248,
+                  "text": "ITEM_0417_COMPASS.imd",
+                  "raw_hex": "4954454d5f303431375f434f4d504153532e696d64",
+                  "pointer_offset": 2971644
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Katsudon Compass",
+              "description": "A compass served when an interrogation stalls.\nEat it and you might let something slip..."
+            },
+            "reason": "US IceCream полностью другой объект. JP шутит о кацудоне на допросе; оборванность сохранена.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0418",
+            "item_id": 418,
+            "global_table_index": 303,
+            "category": 14,
+            "model": "ITEM_0418_COMPASS.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2969756,
+            "jp": {
+              "name": "凍てついたコンパス",
+              "description": "強烈な冷気を発し、\n常に氷に覆われている冷た～いコンパス"
+            },
+            "source_en": {
+              "name": "Frozen Compass",
+              "description": "A compass designed to capture the \nessence of winter."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2971676,
+            "fields": {
+              "name": {
+                "offset": 3576096,
+                "pointer_offset": 2969772,
+                "source_en_offset": 3583272,
+                "source_en_pointer_offset": 2971692,
+                "jp_raw_hex": "938082c482c282a282bd8352839383708358",
+                "source_en_raw_hex": "46726f7a656e20436f6d70617373"
+              },
+              "description": {
+                "offset": 3576128,
+                "pointer_offset": 2969776,
+                "source_en_offset": 3583296,
+                "source_en_pointer_offset": 2971696,
+                "jp_raw_hex": "8bad97f382c897e28b4382f094ad82b581410a8fed82c9955882c995a282ed82ea82c482a282e997e282bd816082a28352839383708358",
+                "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f206361707475726520746865200a657373656e6365206f662077696e7465722e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0418",
+              "item_id": 418,
+              "jp": {
+                "index": 303,
+                "item_id": 418,
+                "category": 14,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2969756,
+                "name": {
+                  "offset": 3576096,
+                  "text": "凍てついたコンパス",
+                  "raw_hex": "938082c482c282a282bd8352839383708358",
+                  "pointer_offset": 2969772
+                },
+                "description": {
+                  "offset": 3576128,
+                  "text": "強烈な冷気を発し、\n常に氷に覆われている冷た～いコンパス",
+                  "raw_hex": "8bad97f382c897e28b4382f094ad82b581410a8fed82c9955882c995a282ed82ea82c482a282e997e282bd816082a28352839383708358",
+                  "pointer_offset": 2969776
+                },
+                "model": {
+                  "offset": 3576192,
+                  "text": "ITEM_0418_COMPASS.imd",
+                  "raw_hex": "4954454d5f303431385f434f4d504153532e696d64",
+                  "pointer_offset": 2969800
+                }
+              },
+              "source_en": {
+                "index": 303,
+                "item_id": 418,
+                "category": 14,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2971676,
+                "name": {
+                  "offset": 3583272,
+                  "text": "Frozen Compass",
+                  "raw_hex": "46726f7a656e20436f6d70617373",
+                  "pointer_offset": 2971692
+                },
+                "description": {
+                  "offset": 3583296,
+                  "text": "A compass designed to capture the \nessence of winter.",
+                  "raw_hex": "4120636f6d706173732064657369676e656420746f206361707475726520746865200a657373656e6365206f662077696e7465722e",
+                  "pointer_offset": 2971696
+                },
+                "model": {
+                  "offset": 3583360,
+                  "text": "ITEM_0418_COMPASS.imd",
+                  "raw_hex": "4954454d5f303431385f434f4d504153532e696d64",
+                  "pointer_offset": 2971720
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Frozen Compass",
+              "description": "An icy-cold compass that gives off an intense chill\nand is always covered in ice."
+            },
+            "reason": "Восстановлены冷気/常に氷/холод; US essenceofwinter теряет конкретику.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0423",
+            "item_id": 423,
+            "global_table_index": 308,
+            "category": 14,
+            "model": "ITEM_0423_COMPASS.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2970136,
+            "jp": {
+              "name": "オルゴールコンパス",
+              "description": "アンティーク調のオルゴール型コンパス"
+            },
+            "source_en": {
+              "name": "Music Box Compass",
+              "description": "A compass designed after an \nantique music box."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2972056,
+            "fields": {
+              "name": {
+                "offset": 3576768,
+                "pointer_offset": 2970152,
+                "source_en_offset": 3583920,
+                "source_en_pointer_offset": 2972072,
+                "jp_raw_hex": "8349838b8353815b838b8352839383708358",
+                "source_en_raw_hex": "4d7573696320426f7820436f6d70617373"
+              },
+              "description": {
+                "offset": 3576800,
+                "pointer_offset": 2970156,
+                "source_en_offset": 3583952,
+                "source_en_pointer_offset": 2972076,
+                "jp_raw_hex": "8341839383658342815b834e92b282cc8349838b8353815b838b8c5e8352839383708358",
+                "source_en_raw_hex": "4120636f6d706173732064657369676e656420616674657220616e200a616e7469717565206d7573696320626f782e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0423",
+              "item_id": 423,
+              "jp": {
+                "index": 308,
+                "item_id": 423,
+                "category": 14,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2970136,
+                "name": {
+                  "offset": 3576768,
+                  "text": "オルゴールコンパス",
+                  "raw_hex": "8349838b8353815b838b8352839383708358",
+                  "pointer_offset": 2970152
+                },
+                "description": {
+                  "offset": 3576800,
+                  "text": "アンティーク調のオルゴール型コンパス",
+                  "raw_hex": "8341839383658342815b834e92b282cc8349838b8353815b838b8c5e8352839383708358",
+                  "pointer_offset": 2970156
+                },
+                "model": {
+                  "offset": 3576848,
+                  "text": "ITEM_0423_COMPASS.imd",
+                  "raw_hex": "4954454d5f303432335f434f4d504153532e696d64",
+                  "pointer_offset": 2970180
+                }
+              },
+              "source_en": {
+                "index": 308,
+                "item_id": 423,
+                "category": 14,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2972056,
+                "name": {
+                  "offset": 3583920,
+                  "text": "Music Box Compass",
+                  "raw_hex": "4d7573696320426f7820436f6d70617373",
+                  "pointer_offset": 2972072
+                },
+                "description": {
+                  "offset": 3583952,
+                  "text": "A compass designed after an \nantique music box.",
+                  "raw_hex": "4120636f6d706173732064657369676e656420616674657220616e200a616e7469717565206d7573696320626f782e",
+                  "pointer_offset": 2972076
+                },
+                "model": {
+                  "offset": 3584000,
+                  "text": "ITEM_0423_COMPASS.imd",
+                  "raw_hex": "4954454d5f303432335f434f4d504153532e696d64",
+                  "pointer_offset": 2972100
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Music Box Compass",
+              "description": "A compass shaped like an antique-style music box."
+            },
+            "reason": "Хороший US сохранён по смыслу; 調 — стилизация, не доказанный антиквариат.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_01_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0432",
+            "item_id": 432,
+            "global_table_index": 317,
+            "category": 14,
+            "model": "ITEM_0432_COMPASS.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2970820,
+            "jp": {
+              "name": "源さんコンパス",
+              "description": "大工だった頃の源さんを再現したコンパス\n本名、田村源三　後に職業を転々とする"
+            },
+            "source_en": {
+              "name": "Anime Compass",
+              "description": "A compass designed after a famous \nanime character."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2972740,
+            "fields": {
+              "name": {
+                "offset": 3577928,
+                "pointer_offset": 2970836,
+                "source_en_offset": 3584984,
+                "source_en_pointer_offset": 2972756,
+                "jp_raw_hex": "8cb982b382f18352839383708358",
+                "source_en_raw_hex": "416e696d6520436f6d70617373"
+              },
+              "description": {
+                "offset": 3577952,
+                "pointer_offset": 2970840,
+                "source_en_offset": 3585008,
+                "source_en_pointer_offset": 2972760,
+                "jp_raw_hex": "91e58d4882be82c182bd8da082cc8cb982b382f182f08dc48cbb82b582bd83528393837083580a967b96bc8141936391ba8cb98e4f81408ce382c990458bc682f0935d815882c682b782e9",
+                "source_en_raw_hex": "4120636f6d706173732064657369676e656420616674657220612066616d6f7573200a616e696d65206368617261637465722e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0432",
+              "item_id": 432,
+              "jp": {
+                "index": 317,
+                "item_id": 432,
+                "category": 14,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2970820,
+                "name": {
+                  "offset": 3577928,
+                  "text": "源さんコンパス",
+                  "raw_hex": "8cb982b382f18352839383708358",
+                  "pointer_offset": 2970836
+                },
+                "description": {
+                  "offset": 3577952,
+                  "text": "大工だった頃の源さんを再現したコンパス\n本名、田村源三　後に職業を転々とする",
+                  "raw_hex": "91e58d4882be82c182bd8da082cc8cb982b382f182f08dc48cbb82b582bd83528393837083580a967b96bc8141936391ba8cb98e4f81408ce382c990458bc682f0935d815882c682b782e9",
+                  "pointer_offset": 2970840
+                },
+                "model": {
+                  "offset": 3578032,
+                  "text": "ITEM_0432_COMPASS.imd",
+                  "raw_hex": "4954454d5f303433325f434f4d504153532e696d64",
+                  "pointer_offset": 2970864
+                }
+              },
+              "source_en": {
+                "index": 317,
+                "item_id": 432,
+                "category": 14,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2972740,
+                "name": {
+                  "offset": 3584984,
+                  "text": "Anime Compass",
+                  "raw_hex": "416e696d6520436f6d70617373",
+                  "pointer_offset": 2972756
+                },
+                "description": {
+                  "offset": 3585008,
+                  "text": "A compass designed after a famous \nanime character.",
+                  "raw_hex": "4120636f6d706173732064657369676e656420616674657220612066616d6f7573200a616e696d65206368617261637465722e",
+                  "pointer_offset": 2972760
+                },
+                "model": {
+                  "offset": 3585072,
+                  "text": "ITEM_0432_COMPASS.imd",
+                  "raw_hex": "4954454d5f303433325f434f4d504153532e696d64",
+                  "pointer_offset": 2972784
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Gen-san Compass",
+              "description": "A compass depicting Gen-san when he was a carpenter.\nHis real name is Genzo Tamura. He later changes jobs repeatedly."
+            },
+            "reason": "JP конкретный Gen-san/плотник/полноеимя/сменаработ; USanime всё опускает. Написания рабочие, не официальные.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_02_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          },
+          {
+            "key": "ITEM_0066",
+            "item_id": 66,
+            "global_table_index": 380,
+            "category": 15,
+            "model": "ITEM_0066_MUSIC_BOX.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2975608,
+            "jp": {
+              "name": "オルゴール",
+              "description": "開くとやさしい音色を響かせる\n装飾が美しいオルゴール"
+            },
+            "source_en": {
+              "name": "Music Box ",
+              "description": "A beautifully decorated music box that\nproduces gentle melodies when opened."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2977528,
+            "fields": {
+              "name": {
+                "offset": 3584104,
+                "pointer_offset": 2975624,
+                "source_en_offset": 3590872,
+                "source_en_pointer_offset": 2977544,
+                "jp_raw_hex": "8349838b8353815b838b",
+                "source_en_raw_hex": "4d7573696320426f7820"
+              },
+              "description": {
+                "offset": 3584128,
+                "pointer_offset": 2975628,
+                "source_en_offset": 3590896,
+                "source_en_pointer_offset": 2977548,
+                "jp_raw_hex": "8a4a82ad82c682e282b382b582a289b9904682f08bbf82a982b982e90a91958ffc82aa94fc82b582a28349838b8353815b838b",
+                "source_en_raw_hex": "412062656175746966756c6c79206465636f7261746564206d7573696320626f7820746861740a70726f64756365732067656e746c65206d656c6f64696573207768656e206f70656e65642e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0066",
+              "item_id": 66,
+              "jp": {
+                "index": 380,
+                "item_id": 66,
+                "category": 15,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2975608,
+                "name": {
+                  "offset": 3584104,
+                  "text": "オルゴール",
+                  "raw_hex": "8349838b8353815b838b",
+                  "pointer_offset": 2975624
+                },
+                "description": {
+                  "offset": 3584128,
+                  "text": "開くとやさしい音色を響かせる\n装飾が美しいオルゴール",
+                  "raw_hex": "8a4a82ad82c682e282b382b582a289b9904682f08bbf82a982b982e90a91958ffc82aa94fc82b582a28349838b8353815b838b",
+                  "pointer_offset": 2975628
+                },
+                "model": {
+                  "offset": 3584192,
+                  "text": "ITEM_0066_MUSIC_BOX.imd",
+                  "raw_hex": "4954454d5f303036365f4d555349435f424f582e696d64",
+                  "pointer_offset": 2975652
+                }
+              },
+              "source_en": {
+                "index": 380,
+                "item_id": 66,
+                "category": 15,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2977528,
+                "name": {
+                  "offset": 3590872,
+                  "text": "Music Box ",
+                  "raw_hex": "4d7573696320426f7820",
+                  "pointer_offset": 2977544
+                },
+                "description": {
+                  "offset": 3590896,
+                  "text": "A beautifully decorated music box that\nproduces gentle melodies when opened.",
+                  "raw_hex": "412062656175746966756c6c79206465636f7261746564206d7573696320626f7820746861740a70726f64756365732067656e746c65206d656c6f64696573207768656e206f70656e65642e",
+                  "pointer_offset": 2977548
+                },
+                "model": {
+                  "offset": 3590976,
+                  "text": "ITEM_0066_MUSIC_BOX.imd",
+                  "raw_hex": "4954454d5f303036365f4d555349435f424f582e696d64",
+                  "pointer_offset": 2977572
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Music Box",
+              "description": "A beautifully decorated music box that\nproduces gentle melodies when opened."
+            },
+            "reason": "Хороший US сохранён; хвостовой пробел имени удалён.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_01_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model is not grant/use proof.",
+              "Bind actual pickup/use/read dispatch and inventory window metrics."
+            ]
+          }
+        ],
+        "documents": [
+          {
+            "key": "ITEM_0076:read",
+            "item_id": 76,
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "source_record_key": "SLPS_256.06:record@0x002CD1F0",
+            "record_offset": 2937328,
+            "offset": 3538056,
+            "pointer_offsets": [
+              2937332
+            ],
+            "jp": "兄の記念写真",
+            "jp_raw_hex": "8c5a82cc8b4c944f8eca905e",
+            "record_flags": 16842751,
+            "target_en": "A Commemorative Photo of My Brother",
+            "source_en": null,
+            "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+            "reason": "Заголовок фото, прямой JP. Визуальный ресурс фото не меняется.",
+            "item_binding_status": "matching_content_and_title_needs_read_dispatch_confirmation",
+            "meaning_status": "draft",
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "layout_status": "unwrapped_full_text_needs_native_paging",
+            "runtime_verified": false
+          },
+          {
+            "key": "ITEM_0066:read",
+            "item_id": 66,
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "source_record_key": "SLPS_256.06:record@0x002CD230",
+            "record_offset": 2937392,
+            "offset": 3538112,
+            "pointer_offsets": [
+              2937396
+            ],
+            "jp": "[PIF,2]へ\n\nメリークリスマス　[PIF,2]\nお前の欲しがっていたオルゴールだ\n\n壊れやすいものだから、\n落としたりしないように\n\nお前は昔から\nそそっかしいやつだからな\n\n大切にしてくれよ\nそれじゃあ体に気をつけて\n\n                          聡より",
+            "jp_raw_hex": "5b5049462c325d82d60a0a8381838a815b834e838a8358837d835881405b5049462c325d0a82a8914f82cc977e82b582aa82c182c482a282bd8349838b8353815b838b82be0a0a89f382ea82e282b782a282e082cc82be82a982e781410a978e82c682b582bd82e882b582c882a282e682a482c90a0a82a8914f82cd90cc82a982e70a82bb82bb82c182a982b582a282e282c282be82a982e782c80a0a91e590d882c982b582c482ad82ea82e60a82bb82ea82b682e182a091cc82c98b4382f082c282af82c40a0a2020202020202020202020202020202020202020202020202020918f82e682e8",
+            "record_flags": 16842751,
+            "target_en": "To [PIF,2]\n\nMerry Christmas, [PIF,2].\nHere's the music box you wanted.\n\nIt's fragile,\nso be careful not to drop it.\n\nYou've always\nbeen such a scatterbrain.\n\nTake good care of it.\nAnd take care of yourself.\n\nFrom Satoshi",
+            "source_en": null,
+            "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+            "reason": "Сохранены все части подарочной карточки, совпадающие с MES140–143. Satoshi — рабочее чтение聡, не US David. Подстановки JP сохранены.",
+            "item_binding_status": "matching_content_and_title_needs_read_dispatch_confirmation",
+            "meaning_status": "draft",
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "layout_status": "unwrapped_full_text_needs_native_paging",
+            "runtime_verified": false
+          },
+          {
+            "key": "ITEM_0338:read",
+            "item_id": 338,
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "source_record_key": "SLPS_256.06:record@0x002CD250",
+            "record_offset": 2937424,
+            "offset": 3538352,
+            "pointer_offsets": [
+              2937428
+            ],
+            "jp": "＜２０１０年下半期　事件簿＞　\n\n【ひったくり犯人を逮捕】\n\n　９月２日午後８時２０分頃\n韮沢区の路上で近くに住む\n飲食店経営者の女性が\n背後から自転車に乗った男に\n持っていた手提げバッグを\nひったくられる事件が\n発生しました。\n  女性がバッグを放さないため\n男は女性を路上に押え込み\nバッグを奪って逃走し\n女性の頭に１週間のけがを\n負わせました。\n男は通りかかった会社員と\n通報で駆けつけた韮沢署の\n警察官に取り押さえられ\n強盗致傷罪で逮捕しました\n\n\n【不法就労者を強制送還】\n\n　１０月１７日\n県入国管理局と韮沢署は\n合同で摘発を行い\n中央区の飲食店で不法に\nホステスとして働いていた\n外国人１０名を検挙し\n強制送還しました。\n\n\n【拳銃発砲犯人を逮捕】\n\n　１１月４日午後９時４０分頃\n梅川区のマンション\nオレンジハイツ梅川入口に\n銃弾３発が撃ち込まれる事件が\n発生しました。\n　韮沢署では犯罪対策第四課の\n応援を得て直に署長指揮による\n捜査をしていたところ\n\n広域暴力団に所属する幹部組員\n（４１歳）が容疑者として\n浮上しました。\n　その暴力団に拳銃発砲犯人を\n出頭させるよう警告したところ\n翌５日幹部組員が\n自動式拳銃１丁と弾４発を\n所持し出頭したことから\n同人を逮捕しました。\n\n\n【架空請求で恐喝４人を逮捕】\n\n　１２月１５日韮沢署は\n債権回収機構を装ってサイトの\n利用料金を架空請求し\n市内在住の会社員から現金を\n脅し取ったとして４名を\n恐喝罪で逮捕しました。\n　容疑者らは主犯格の男により\n新聞の広告欄を通じて集められ\n実行犯役を担当し主犯格から\n渡された携帯電話・預金通帳・\nマニュアルそして個人名簿を\n元に本事件を実行しました。　\n　その際「サイトの利用料金を\n支払わないと家に押しかけ\n会社も辞めさせるぞ」\nと電話で被害者を脅迫し\n現金１６万２千円を\n振り込ませたものです。\n\n",
+            "jp_raw_hex": "81838251824f8250824f944e89ba94bc8afa81408e968c8f95eb818481400a0a817982d082c182bd82ad82e894c6906c82f091df95df817a0a0a814082588c8e825193fa8cdf8ce382578e9e8251824f95aa8da00a944291f28be682cc98488fe382c58bdf82ad82c98f5a82de0a88f9904893588c6f89638ed282cc8f9790ab82aa0a94778ce382a982e78ea9935d8ed482c98fe682c182bd926a82c90a8e9d82c182c482a282bd8ee892f182b0836f8362834f82f00a82d082c182bd82ad82e782ea82e98e968c8f82aa0a94ad90b682b582dc82b582bd81420a20208f9790ab82aa836f8362834f82f095fa82b382c882a282bd82df0a926a82cd8f9790ab82f098488fe382c9899f82a68d9e82dd0a836f8362834f82f0924482c182c493a6919682b50a8f9790ab82cc93aa82c982508f548ad482cc82af82aa82f00a958982ed82b982dc82b582bd81420a926a82cd92ca82e882a982a982c182bd89ef8ed088f582c60a92ca95f182c58bec82af82c282af82bd944291f28f9082cc0a8c788e408aaf82c98ee682e8899f82b382a682e782ea0a8bad939092768f9d8ddf82c591df95df82b582dc82b582bd0a0a0a8179957396408f41984a8ed282f08bad90a791978ad2817a0a0a81408250824f8c8e8250825693fa0a8ca793fc8d918ac7979d8bc782c6944291f28f9082cd0a8d8793af82c5934594ad82f08d7382a20a9286899b8be682cc88f99048935882c59573964082c90a837a83588365835882c682b582c493ad82a282c482a282bd0a8a4f8d91906c8250824f96bc82f08c9f8b9382b50a8bad90a791978ad282b582dc82b582bd81420a0a0a81798c9d8f6594ad964394c6906c82f091df95df817a0a0a8140825082508c8e825393fa8cdf8ce382588e9e8253824f95aa8da00a947e90ec8be682cc837d83938356838783930a8349838c83938357836e83438363947e90ec93fc8cfb82c90a8f659265825294ad82aa8c8282bf8d9e82dc82ea82e98e968c8f82aa0a94ad90b682b582dc82b582bd81420a8140944291f28f9082c582cd94c68ddf91ce8df491e68e6c89db82cc0a899e898782f093be82c492bc82c98f9092b78e778af682c982e682e90a917b8db882f082b582c482a282bd82c682b182eb0a0a8d4c88e6965c97cd926382c98f8a91ae82b782e98ab29594916788f50a8169825382508dce816a82aa97658b5e8ed282c682b582c40a95828fe382b582dc82b582bd81420a814082bb82cc965c97cd926382c98c9d8f6594ad964394c6906c82f00a8f6f93aa82b382b982e982e682a48c788d9082b582bd82c682b182eb0a9782825493fa8ab29594916788f582aa0a8ea993ae8eae8c9d8f658250929a82c69265825394ad82f00a8f8a8e9d82b58f6f93aa82b582bd82b182c682a982e70a93af906c82f091df95df82b582dc82b582bd81420a0a0a817989cb8bf390bf8b8182c58bb08a858253906c82f091df95df817a0a0a8140825082518c8e8250825493fa944291f28f9082cd0a8dc28ca089f18efb8b408d5c82f0919582c182c483548343836782cc0a9798977097bf8be082f089cb8bf390bf8b8182b50a8e7393e08ddd8f5a82cc89ef8ed088f582a982e78cbb8be082f00a8bba82b58ee682c182bd82c682b582c4825396bc82f00a8bb08a858ddf82c591df95df82b582dc82b582bd81420a814097658b5e8ed282e782cd8ee594c68a6982cc926a82c982e682e80a905695b782cc8d4c8d90979382f092ca82b682c48f5782df82e782ea0a8ec08d7394c696f082f09253939682b58ee594c68a6982a982e70a936e82b382ea82bd8c6791d193649862814597618be092ca92a081450a837d836a83858341838b82bb82b582c48cc2906c96bc95eb82f00a8cb382c9967b8e968c8f82f08ec08d7382b582dc82b582bd814281400a814082bb82cc8ddb817583548343836782cc9798977097bf8be082f00a8e7895a582ed82c882a282c689c682c9899f82b582a982af0a89ef8ed082e08eab82df82b382b982e982bc81760a82c69364986282c594ed8a518ed282f08bba949782b50a8cbb8be082508255969c825190e7897e82f00a905582e88d9e82dc82b982bd82e082cc82c582b781420a0a",
+            "record_flags": 16842751,
+            "target_en": "Crime File: Second Half of 2010\n\nPurse Snatcher Arrested\n\nAt around 8:20 p.m. on September 2, a woman who lived nearby and ran a restaurant was on a street in Nirasawa Ward when a man on a bicycle approached from behind and snatched her handbag.\n\nWhen the woman would not let go of the bag, the man held her down on the street, took it and fled, leaving her with head injuries requiring one week to heal. A passing office worker and officers from Nirasawa Police Station who responded to the call subdued the man and arrested him for robbery causing injury.\n\nIllegal Workers Deported\n\nOn October 17, the prefectural immigration bureau and Nirasawa Police Station conducted a joint raid. Ten foreign nationals working illegally as hostesses at a restaurant in Chuo Ward were detained and deported.\n\nGunman Arrested\n\nAt around 9:40 p.m. on November 4, three shots were fired into the entrance of Orange Heights Umekawa, an apartment building in Umekawa Ward.\n\nNirasawa Police Station investigated under the station chief's direct command, with assistance from the Fourth Crime Control Division. A senior member of a crime syndicate active across a wide area, aged 41, emerged as a suspect.\n\nThe syndicate was warned to have the gunman turn himself in. On November 5, the senior member surrendered with an automatic pistol and four rounds of ammunition, and was arrested.\n\nFour Arrested for Extortion Through False Billing\n\nOn December 15, Nirasawa Police Station arrested four people for extortion. Posing as a debt collection organization, they made false claims for website usage fees and extorted cash from an office worker living in the city.\n\nThe suspects were recruited by the ringleader through a newspaper advertisement to carry out the crime. They used mobile phones, bankbooks, a manual and a list of names supplied by the ringleader.\n\nThey threatened the victim by telephone, saying, \"If you don't pay the website fees, we'll come to your house and make you quit your job.\" They forced the victim to transfer 162,000 yen.",
+            "source_en": null,
+            "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+            "reason": "Полный прямой JP: все четыре дела, даты, время, возраст, число людей/выстрелов/патронов, срок травмы и сумма сохранены. Chuo/Umekawa/Orange Heights Umekawa — рабочие чтения. Полицейская терминология требует независимой сверки; не основание менять оригинал. S08-R10: независимая рецензия полного JP-документа; убраны добавленная ходьба/предположительность заголовка, уточнён список имён либо полная проектная передача ранга. Официальный EN2010 не утверждается.",
+            "item_binding_status": "matching_content_and_title_needs_read_dispatch_confirmation",
+            "meaning_status": "draft",
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "layout_status": "unwrapped_full_text_needs_native_paging",
+            "runtime_verified": false
+          },
+          {
+            "key": "ITEM_0339:read",
+            "item_id": 339,
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "source_record_key": "SLPS_256.06:record@0x002CD270",
+            "record_offset": 2937456,
+            "offset": 3539888,
+            "pointer_offsets": [
+              2937460
+            ],
+            "jp": "【[PIL,2]聡殺害事件】\n【捜査報告書】\n\n　　２０１０年１２月２４日\n\n　韮沢警察署捜査第二課　\n　　警部補　秋本　茂　作成\n\n　韮沢警察署長\n　　警視　　山本　道則　殿\n\n\n－[PIL,2][PIF,2]取調報告－\n\n　容疑者[PIL,2][PIF,2]は\n精神が安定していないためか\nこちらの質問に全く応じず\n黙秘を繰り返し兄である\n[PIL,2]聡の殺害を認める\n供述は取れておりません\n\n\n\n－[PIL,2]聡宅現場検証報告－\n\n　本日午後１時３分から\n[PIL,2]聡宅の現場検証を開始\n数点の証拠物を確認できました\n特に凶器であるナイフと\n[PIL,2]聡が着用していた衣服\nから指紋が検出されましたので\n鑑識に渡し容疑者の指紋との\n同一性の確認を急いでおります",
+            "jp_raw_hex": "81795b50494c2c325d918f8e458a518e968c8f817a0a8179917b8db895f18d908f91817a0a0a814081408251824f8250824f944e825082518c8e8251825393fa0a0a8140944291f28c788e408f90917b8db891e693f189db81400a814081408c78959495e281408f48967b814096ce81408dec90ac0a0a8140944291f28c788e408f9092b70a814081408c788e8b814081408e52967b814093b991a5814093610a0a0a817c5b50494c2c325d5b5049462c325d8ee692b295f18d90817c0a0a814097658b5e8ed25b50494c2c325d5b5049462c325d82cd0a90b8905f82aa88c092e882b582c482a282c882a282bd82df82a90a82b182bf82e782cc8ebf96e282c9915382ad899e82b682b80a96d994e982f08c4a82e895d482b58c5a82c582a082e90a5b50494c2c325d918f82cc8e458a5182f0944682df82e90a8b9f8f7182cd8ee682ea82c482a882e882dc82b982f10a0a0a0a817c5b50494c2c325d918f91ee8cbb8fea8c9f8fd895f18d90817c0a0a8140967b93fa8cdf8ce382508e9e825295aa82a982e70a5b50494c2c325d918f91ee82cc8cbb8fea8c9f8fd882f08a4a8e6e0a9094935f82cc8fd88b9295a882f08a6d944682c582ab82dc82b582bd0a93c182c98ba58aed82c582a082e983698343837482c60a5b50494c2c325d918f82aa9285977082b582c482a282bd88df959e0a82a982e78e7796e482aa8c9f8f6f82b382ea82dc82b582bd82cc82c50a8ad38eaf82c9936e82b597658b5e8ed282cc8e7796e482c682cc0a93af88ea90ab82cc8a6d944682f08b7d82a282c582a882e882dc82b7",
+            "record_flags": 16842751,
+            "target_en": "[PIL,2] Satoshi Murder Case\nInvestigation Report\n\nDecember 24, 2010\n\nPrepared by Assistant Police Inspector Shigeru Akimoto\nSecond Investigation Division, Nirasawa Police Station\n\nTo Superintendent Michinori Yamamoto\nChief of Nirasawa Police Station\n\nInterrogation Report: [PIL,2] [PIF,2]\n\nThe suspect, [PIL,2] [PIF,2], perhaps due to an unstable mental state, has not answered any of our questions and continues to remain silent. We have not obtained a statement admitting to the murder of her brother, [PIL,2] Satoshi.\n\nScene Examination Report: [PIL,2] Satoshi's Residence\n\nAn examination of [PIL,2] Satoshi's residence began today at 1:03 p.m. Several pieces of evidence were identified. In particular, fingerprints were found on the knife used as the murder weapon and on the clothing worn by [PIL,2] Satoshi. These have been handed over to forensics, and we are working urgently to establish whether they match the suspect's fingerprints.",
+            "source_en": null,
+            "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+            "reason": "Сохранены отдельные части отчёта, предположение о состоянии, отсутствие признания, время осмотра и проверка отпечатков. Shigeru Akimoto из словаря; Satoshi/Michinori Yamamoto — рабочие чтения. JP-порядок всех PIL/PIF сохранён; титулы рангов требуют общей терминологической сверки. S08-R11: независимая рецензия полного JP-документа; убраны добавленная ходьба/предположительность заголовка, уточнён список имён либо полная проектная передача ранга. Официальный EN2010 не утверждается.",
+            "item_binding_status": "matching_content_and_title_needs_read_dispatch_confirmation",
+            "meaning_status": "draft",
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "layout_status": "unwrapped_full_text_needs_native_paging",
+            "runtime_verified": false
+          }
+        ]
+      }
+    },
+    "translation/segments/S10/manifest.json": {
+      "sha256": "fdb151dc1f280dbd35c487b7f11c5304cc6b81d5d5b77cdaf6208cac00bb627a",
+      "content": {
+        "segment": "S10",
+        "scene_sources": [
+          "translation/segments/S10/scene_bridge.json",
+          "translation/segments/S10/scene_apartment.json"
+        ],
+        "unmarked_sources": [
+          "translation/segments/S10/unmarked.json"
+        ],
+        "item_source": "translation/segments/S10/items.json",
+        "status": "draft_author_complete_independent_review_pending",
+        "build_status": "not_integrated",
+        "runtime_verified": false,
+        "active_build_manifest_changed": false,
+        "source_sha256": {
+          "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_05_00.BIN": "084df93d5ffe822708e74c4de2ee1a58a4007dc8032bdecfde4cf2e5a5b2a6e9",
+          "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_06_00.BIN": "7f2868f75eb36af49eeb7af25be0950d622fddc3ac74fd3aaf3b6c8625e53a1e",
+          "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_05_00.BIN": "e76bae9bc088d8e450412854533b918f2162507538a875c237534b0905df1b15",
+          "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_06_00.BIN": "c40b09ca3a3df5093d91f61801a982b691b6496d9ce05b2a673627016ff1a875",
+          "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+          "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+        },
+        "required_item_keys": [
+          "ITEM_0174",
+          "ITEM_0187",
+          "ITEM_0501",
+          "ITEM_0541",
+          "ITEM_0505",
+          "ITEM_0521",
+          "ITEM_0616",
+          "ITEM_0623",
+          "ITEM_0515",
+          "ITEM_0100",
+          "ITEM_0183",
+          "ITEM_0196",
+          "ITEM_0188",
+          "ITEM_0424",
+          "ITEM_0425",
+          "ITEM_0426",
+          "ITEM_0427",
+          "ITEM_0433"
+        ],
+        "required_document_keys": [],
+        "external_item_dependencies": [
+          {
+            "key": "ITEM_0176",
+            "source": "translation/segments/S02/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0534",
+            "source": "translation/segments/S02/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0180",
+            "source": "translation/segments/S04/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0181",
+            "source": "translation/segments/S04/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0182",
+            "source": "translation/segments/S04/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0634",
+            "source": "translation/segments/S04/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0554",
+            "source": "translation/segments/S06/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0066",
+            "source": "translation/segments/S08/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          }
+        ],
+        "external_document_dependencies": [
+          {
+            "key": "ITEM_0066:read",
+            "source": "translation/segments/S08/items.json",
+            "binding_status": "content_candidate_read_dispatch_unconfirmed"
+          }
+        ],
+        "counts": {
+          "mes": 166,
+          "unmarked": 126,
+          "item_candidates": 18,
+          "item_fields": 36,
+          "documents": 0
+        },
+        "open_checks": [
+          "Independent JP review and separate English editorial pass.",
+          "Actual item grants/use, fence/pliers, tire/car, stove/cooking and inventory notifications.",
+          "Exact window profiles, dynamic names and riddle/song-title display.",
+          "Fuku pun renders original wordplay explicitly; confirm tone and layout without cutting sense.",
+          "Shintomi Pharmaceuticals proposed with S09; new item/song-title terms need glossary acceptance.",
+          "External ISO2067 defaults_only_v1 does not integrate S10 or prove new runtime behavior."
+        ]
+      }
+    },
+    "translation/segments/S12/manifest.json": {
+      "sha256": "543f48aef11a1e142928c6bd39cc3f0e59614b1881989c39c95f3b57952369eb",
+      "content": {
+        "segment": "S12",
+        "scene_sources": [
+          "translation/segments/S12/scene.json"
+        ],
+        "unmarked_sources": [
+          "translation/segments/S12/unmarked.json"
+        ],
+        "item_source": "translation/segments/S12/items.json",
+        "status": "draft_author_complete_independent_review_pending",
+        "build_status": "not_integrated",
+        "runtime_verified": false,
+        "active_build_manifest_changed": false,
+        "source_sha256": {
+          "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_08_00.BIN": "ea12bc467fa55f2e3ee9ff597e0e2b5468e84a33a4dcd8f0b83429393736defb",
+          "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_08_00.BIN": "ed102b9606fcb5335edd6b58a25cbc25a5828a546a2873b2ff307d920879b564",
+          "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+          "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+        },
+        "required_item_keys": [
+          "ITEM_0551",
+          "ITEM_0229",
+          "ITEM_0428"
+        ],
+        "required_document_keys": [
+          "ITEM_0229:read",
+          "ITEM_0145:read"
+        ],
+        "external_item_dependencies": [
+          {
+            "key": "ITEM_0504",
+            "source": "translation/segments/S04/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0145",
+            "source": "translation/segments/S07/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          }
+        ],
+        "counts": {
+          "mes": 102,
+          "unmarked": 56,
+          "item_candidates": 3,
+          "item_fields": 6,
+          "documents": 2
+        },
+        "open_checks": [
+          "Independent complete JP-first review and separate English editorial pass.",
+          "Item pickup/use/read dispatch and the actual disc/letter relation.",
+          "Document wrapping/native page parser/419byte buffer and actual windows.",
+          "All actual branch/speaker execution and dynamic names.",
+          "Diabolical research preserves JP metaphor without positing a literal supernatural agent; context needs reviewer.",
+          "ISO2067 defaults_only_v1 is separate work; S12 not integrated or runtime-verified."
+        ]
+      }
+    },
+    "translation/segments/S12/items.json": {
+      "sha256": "1db44a0cf97d2c7fdebab6c781fd39db058919eaca69401306e51b54bcb45f5c",
+      "content": {
+        "schema_version": 1,
+        "segment": "S12",
+        "scope": "Three new model candidates,sixfields; two existing item dependencies and two related read candidates.",
+        "items": [
+          {
+            "key": "ITEM_0551",
+            "item_id": 551,
+            "global_table_index": 120,
+            "category": 1,
+            "model": "item_0551_other_j_pl01_map.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2955848,
+            "jp": {
+              "name": "ゴーグル",
+              "description": "吹雪の中で視界を保持させる\n高級なゴーグル"
+            },
+            "source_en": {
+              "name": "Goggles ",
+              "description": "A pair of expensive goggles that helps\nmaintain sight in snowstorms."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2957768,
+            "fields": {
+              "name": {
+                "offset": 3559360,
+                "pointer_offset": 2955864,
+                "source_en_offset": 3564336,
+                "source_en_pointer_offset": 2957784,
+                "jp_raw_hex": "8353815b834f838b",
+                "source_en_raw_hex": "476f67676c657320"
+              },
+              "description": {
+                "offset": 3559376,
+                "pointer_offset": 2955868,
+                "source_en_offset": 3564352,
+                "source_en_pointer_offset": 2957788,
+                "jp_raw_hex": "908190e182cc928682c58e8b8a4582f095db8e9d82b382b982e90a8d828b8982c88353815b834f838b",
+                "source_en_raw_hex": "412070616972206f6620657870656e7369766520676f67676c657320746861742068656c70730a6d61696e7461696e20736967687420696e20736e6f7773746f726d732e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0551",
+              "item_id": 551,
+              "jp": {
+                "index": 120,
+                "item_id": 551,
+                "category": 1,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2955848,
+                "name": {
+                  "offset": 3559360,
+                  "text": "ゴーグル",
+                  "raw_hex": "8353815b834f838b",
+                  "pointer_offset": 2955864
+                },
+                "description": {
+                  "offset": 3559376,
+                  "text": "吹雪の中で視界を保持させる\n高級なゴーグル",
+                  "raw_hex": "908190e182cc928682c58e8b8a4582f095db8e9d82b382b982e90a8d828b8982c88353815b834f838b",
+                  "pointer_offset": 2955868
+                },
+                "model": {
+                  "offset": 3559424,
+                  "text": "item_0551_other_j_pl01_map.imd",
+                  "raw_hex": "6974656d5f303535315f6f746865725f6a5f706c30315f6d61702e696d64",
+                  "pointer_offset": 2955892
+                }
+              },
+              "source_en": {
+                "index": 120,
+                "item_id": 551,
+                "category": 1,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2957768,
+                "name": {
+                  "offset": 3564336,
+                  "text": "Goggles ",
+                  "raw_hex": "476f67676c657320",
+                  "pointer_offset": 2957784
+                },
+                "description": {
+                  "offset": 3564352,
+                  "text": "A pair of expensive goggles that helps\nmaintain sight in snowstorms.",
+                  "raw_hex": "412070616972206f6620657870656e7369766520676f67676c657320746861742068656c70730a6d61696e7461696e20736967687420696e20736e6f7773746f726d732e",
+                  "pointer_offset": 2957788
+                },
+                "model": {
+                  "offset": 3564432,
+                  "text": "item_0551_other_j_pl01_map.imd",
+                  "raw_hex": "6974656d5f303535315f6f746865725f6a5f706c30315f6d61702e696d64",
+                  "pointer_offset": 2957812
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Goggles",
+              "description": "High-quality goggles that help maintain\nvisibility in blizzards."
+            },
+            "reason": "Восстановлены качество и назначение видимости в метели; хороший US сохранён по смыслу.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_08_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model presence is not pickup/use proof.",
+              "Actual list/equipment/description window metrics unknown."
+            ]
+          },
+          {
+            "key": "ITEM_0229",
+            "item_id": 229,
+            "global_table_index": 269,
+            "category": 11,
+            "model": "ITEM_0229_DAM_PAMPHLET.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2967172,
+            "jp": {
+              "name": "パンフレット",
+              "description": "奥富ダムの観光案内パンフレット"
+            },
+            "source_en": {
+              "name": "Dam Brochure",
+              "description": "A tourist guide for Cascade Dam."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2969092,
+            "fields": {
+              "name": {
+                "offset": 3572256,
+                "pointer_offset": 2967188,
+                "source_en_offset": 3579328,
+                "source_en_pointer_offset": 2969108,
+                "jp_raw_hex": "837083938374838c83628367",
+                "source_en_raw_hex": "44616d2042726f6368757265"
+              },
+              "description": {
+                "offset": 3572272,
+                "pointer_offset": 2967192,
+                "source_en_offset": 3579344,
+                "source_en_pointer_offset": 2969112,
+                "jp_raw_hex": "899c9578835f838082cc8acf8cf588c493e0837083938374838c83628367",
+                "source_en_raw_hex": "4120746f757269737420677569646520666f7220436173636164652044616d2e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0229",
+              "item_id": 229,
+              "jp": {
+                "index": 269,
+                "item_id": 229,
+                "category": 11,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2967172,
+                "name": {
+                  "offset": 3572256,
+                  "text": "パンフレット",
+                  "raw_hex": "837083938374838c83628367",
+                  "pointer_offset": 2967188
+                },
+                "description": {
+                  "offset": 3572272,
+                  "text": "奥富ダムの観光案内パンフレット",
+                  "raw_hex": "899c9578835f838082cc8acf8cf588c493e0837083938374838c83628367",
+                  "pointer_offset": 2967192
+                },
+                "model": {
+                  "offset": 3572304,
+                  "text": "ITEM_0229_DAM_PAMPHLET.imd",
+                  "raw_hex": "4954454d5f303232395f44414d5f50414d50484c45542e696d64",
+                  "pointer_offset": 2967216
+                }
+              },
+              "source_en": {
+                "index": 269,
+                "item_id": 229,
+                "category": 11,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2969092,
+                "name": {
+                  "offset": 3579328,
+                  "text": "Dam Brochure",
+                  "raw_hex": "44616d2042726f6368757265",
+                  "pointer_offset": 2969108
+                },
+                "description": {
+                  "offset": 3579344,
+                  "text": "A tourist guide for Cascade Dam.",
+                  "raw_hex": "4120746f757269737420677569646520666f7220436173636164652044616d2e",
+                  "pointer_offset": 2969112
+                },
+                "model": {
+                  "offset": 3579392,
+                  "text": "ITEM_0229_DAM_PAMPHLET.imd",
+                  "raw_hex": "4954454d5f303232395f44414d5f50414d50484c45542e696d64",
+                  "pointer_offset": 2969136
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Dam Brochure",
+              "description": "A tourist guide to Okutomi Dam."
+            },
+            "reason": "Хорошее имя US соответствует контексту описания; Okutomi вместо Cascade.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_08_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model presence is not pickup/use proof.",
+              "Actual list/equipment/description window metrics unknown."
+            ]
+          },
+          {
+            "key": "ITEM_0428",
+            "item_id": 428,
+            "global_table_index": 313,
+            "category": 14,
+            "model": "ITEM_0428_COMPASS.imd",
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "record_offset": 2970516,
+            "jp": {
+              "name": "ダムコンパス",
+              "description": "奥富ダムとその周辺の地形を模したコンパス"
+            },
+            "source_en": {
+              "name": "Dam Compass",
+              "description": "A compass created to resemble the \nterrain surrounding the Cascade Dam."
+            },
+            "source_en_path": "extracted/undub/disc/SLUS_215.01",
+            "source_en_record_offset": 2972436,
+            "fields": {
+              "name": {
+                "offset": 3577400,
+                "pointer_offset": 2970532,
+                "source_en_offset": 3584488,
+                "source_en_pointer_offset": 2972452,
+                "jp_raw_hex": "835f83808352839383708358",
+                "source_en_raw_hex": "44616d20436f6d70617373"
+              },
+              "description": {
+                "offset": 3577424,
+                "pointer_offset": 2970536,
+                "source_en_offset": 3584512,
+                "source_en_pointer_offset": 2972456,
+                "jp_raw_hex": "899c9578835f838082c682bb82cc8efc95d382cc926e8c6082f096cd82b582bd8352839383708358",
+                "source_en_raw_hex": "4120636f6d70617373206372656174656420746f20726573656d626c6520746865200a7465727261696e20737572726f756e64696e672074686520436173636164652044616d2e"
+              }
+            },
+            "source_bindings": {
+              "key": "ITEM_0428",
+              "item_id": 428,
+              "jp": {
+                "index": 313,
+                "item_id": 428,
+                "category": 14,
+                "source_file": "SLPS_256.06",
+                "record_offset": 2970516,
+                "name": {
+                  "offset": 3577400,
+                  "text": "ダムコンパス",
+                  "raw_hex": "835f83808352839383708358",
+                  "pointer_offset": 2970532
+                },
+                "description": {
+                  "offset": 3577424,
+                  "text": "奥富ダムとその周辺の地形を模したコンパス",
+                  "raw_hex": "899c9578835f838082c682bb82cc8efc95d382cc926e8c6082f096cd82b582bd8352839383708358",
+                  "pointer_offset": 2970536
+                },
+                "model": {
+                  "offset": 3577472,
+                  "text": "ITEM_0428_COMPASS.imd",
+                  "raw_hex": "4954454d5f303432385f434f4d504153532e696d64",
+                  "pointer_offset": 2970560
+                }
+              },
+              "source_en": {
+                "index": 313,
+                "item_id": 428,
+                "category": 14,
+                "source_file": "SLUS_215.01",
+                "record_offset": 2972436,
+                "name": {
+                  "offset": 3584488,
+                  "text": "Dam Compass",
+                  "raw_hex": "44616d20436f6d70617373",
+                  "pointer_offset": 2972452
+                },
+                "description": {
+                  "offset": 3584512,
+                  "text": "A compass created to resemble the \nterrain surrounding the Cascade Dam.",
+                  "raw_hex": "4120636f6d70617373206372656174656420746f20726573656d626c6520746865200a7465727261696e20737572726f756e64696e672074686520436173636164652044616d2e",
+                  "pointer_offset": 2972456
+                },
+                "model": {
+                  "offset": 3584592,
+                  "text": "ITEM_0428_COMPASS.imd",
+                  "raw_hex": "4954454d5f303432385f434f4d504153532e696d64",
+                  "pointer_offset": 2972480
+                }
+              },
+              "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+            },
+            "target_en": {
+              "name": "Dam Compass",
+              "description": "A compass modeled after Okutomi Dam\nand the surrounding terrain."
+            },
+            "reason": "JP включает саму дамбу, не только местность US. Okutomi вместо Cascade.",
+            "availability_status": "model_candidate",
+            "model_files": [
+              "M2_08_00.BIN"
+            ],
+            "meaning_status": "draft",
+            "field_meaning_status": {
+              "name": "draft",
+              "description": "draft"
+            },
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "runtime_verified": false,
+            "open_checks": [
+              "Model presence is not pickup/use proof.",
+              "Actual list/equipment/description window metrics unknown."
+            ]
+          }
+        ],
+        "documents": [
+          {
+            "key": "ITEM_0229:read",
+            "item_id": 229,
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "source_record_key": "SLPS_256.06:record@0x002CD290",
+            "record_offset": 2937488,
+            "offset": 3540480,
+            "pointer_offsets": [
+              2937492
+            ],
+            "jp": "富坂市が世界に誇る迫力の建造物\n奥富ダム\n\n富坂市を一望できる\n豊かな自然に囲まれた奥富ダムでは、\n皆さまの来訪を\n心よりお待ちしております",
+            "jp_raw_hex": "95788de28e7382aa90a28a4582c98cd682e9949797cd82cc8c9a91a295a80a899c9578835f83800a0a95788de28e7382f088ea965d82c582ab82e90a964c82a982c88ea9915282c988cd82dc82ea82bd899c9578835f838082c582cd81410a8a4682b382dc82cc9788964b82f00a905382e682e882a891d282bf82b582c482a882e882dc82b7",
+            "record_flags": 16842751,
+            "target_en": "Okutomi Dam\n\nAn impressive structure that Tomisaka proudly presents to the world.\n\nSurrounded by rich natural beauty, Okutomi Dam offers a panoramic view of Tomisaka.\n\nWe look forward to welcoming you.",
+            "source_en": null,
+            "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+            "reason": "Восстановлены название, гордость города, впечатляющее сооружение, природа, панорама и приглашение. Без US Cascade. Полный текст, без скрытого сокращения.",
+            "item_binding_status": "matching_content_and_title_needs_read_dispatch_confirmation",
+            "meaning_status": "draft",
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "layout_status": "unwrapped_full_text_needs_native_paging",
+            "runtime_verified": false
+          },
+          {
+            "key": "ITEM_0145:read",
+            "item_id": 145,
+            "source_path": "extracted/jp/disc/SLPS_256.06",
+            "source_record_key": "SLPS_256.06:record@0x002CD2B0",
+            "record_offset": 2937520,
+            "offset": 3540624,
+            "pointer_offsets": [
+              2937524
+            ],
+            "jp": "もし、このディスクを見つけたのが…\n[PIF,2]、お前だったら…\n\nこの手紙を見た時には、僕はもう\nこの世にはいないかもしれない\n\nだから…　すまない　お前にどうしても\n頼みたいことがあるんだ\n\n僕は悪魔の研究に\n力を貸してしまったんだ\n\nこのディスクには、その悪魔の力から\n世界を救う方法が記してある\n\nこのディスクを、同僚の根岸という男に\n渡してほしい　頼んだよ\n\n追伸\n\n[PIF,2]、お前に贈ったオルゴール\nその曲は　気に入ってくれたかい？\n\nお前の幸せを祈っているよ\n\n　　　　　　　　　　　　聡より",
+            "jp_raw_hex": "82e082b5814182b182cc836683428358834e82f08ca982c282af82bd82cc82aa81630a5b5049462c325d814182a8914f82be82c182bd82e781630a0a82b182cc8ee88e8682f08ca982bd8e9e82c982cd8141966c82cd82e082a40a82b182cc90a282c982cd82a282c882a282a982e082b582ea82c882a20a0a82be82a982e78163814082b782dc82c882a2814082a8914f82c982c782a482b582c482e00a978a82dd82bd82a282b182c682aa82a082e982f182be0a0a966c82cd88ab968282cc8ca48b8682c90a97cd82f091dd82b582c482b582dc82c182bd82f182be0a0a82b182cc836683428358834e82c982cd814182bb82cc88ab968282cc97cd82a982e70a90a28a4582f08b7e82a495fb964082aa8b4c82b582c482a082e90a0a82b182cc836683428358834e82f0814193af97bb82cc8daa8add82c682a282a4926a82c90a936e82b582c482d982b582a28140978a82f182be82e60a0a92c7904c0a0a5b5049462c325d814182a8914f82c991a182c182bd8349838b8353815b838b0a82bb82cc8bc882cd81408b4382c993fc82c182c482ad82ea82bd82a982a281480a0a82a8914f82cc8d4b82b982f08b4682c182c482a282e982e60a0a814081408140814081408140814081408140814081408140918f82e682e8",
+            "record_flags": 16842751,
+            "target_en": "If you're the one who found this disc, [PIF,2]...\n\nBy the time you read this letter,\nI may no longer be in this world.\n\nSo... I'm sorry, but there's something\nI really need to ask you to do.\n\nI helped with diabolical research.\n\nThis disc contains a way to save the world\nfrom that evil power.\n\nPlease give this disc to a colleague of mine,\na man named Negishi. I'm counting on you.\n\nP.S.\n\n[PIF,2], the music box I gave you...\nDid you like its tune?\n\nI wish you happiness.\n\nFrom Satoshi",
+            "source_en": null,
+            "source_en_pair_status": "not_mapped_no_same_offset_assumption",
+            "reason": "Полное письмо сверено со всеми соответствующими MES091–112. JP written僕/spoken俺 не создаёт другого английского факта. Сохранены PIF, возможная смерть, мировая угроза, коллега Negishi, именно мелодия и подпись Satoshi; US trusted friend/thousands/David не добавлены. S12-E01: Тяжёлая английская условная конструкция отредактирована естественно; сохранены условие, уже найденный диск, обращение и незавершённость. Письмо исправляется совместно.",
+            "item_binding_status": "matching_content_and_title_needs_read_dispatch_confirmation",
+            "meaning_status": "draft",
+            "author_check_status": "jp_compared_by_author_not_independent",
+            "build_status": "not_integrated",
+            "layout_status": "unwrapped_full_text_needs_native_paging",
+            "runtime_verified": false
+          }
+        ],
+        "external_item_dependencies": [
+          {
+            "key": "ITEM_0504",
+            "source": "translation/segments/S04/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          },
+          {
+            "key": "ITEM_0145",
+            "source": "translation/segments/S07/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_unconfirmed"
+          }
+        ]
+      }
+    },
+    "translation/segments/S14/manifest.json": {
+      "sha256": "6cd0398d420691fc1fade2be2418d7536a8c08217f486a55effced76bc20533d",
+      "content": {
+        "segment": "S14",
+        "scene_sources": [
+          "translation/segments/S14/scene.json"
+        ],
+        "unmarked_sources": [
+          "translation/segments/S14/unmarked.json"
+        ],
+        "item_source": "translation/segments/S14/items.json",
+        "required_item_keys": [],
+        "required_document_keys": [],
+        "required_inventory_ui_keys": [],
+        "external_item_dependencies": [
+          {
+            "key": "ITEM_0004",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0051",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0174",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0181",
+            "source": "translation/segments/S04/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0182",
+            "source": "translation/segments/S04/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0187",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0501",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0541",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0505",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0521",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0616",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0623",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0634",
+            "source": "translation/segments/S04/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0554",
+            "source": "translation/segments/S06/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0063",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0183",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0015",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0119",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0025",
+            "source": "translation/segments/S13/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0188",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0122",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0189",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0426",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0427",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0433",
+            "source": "translation/segments/S10/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0066",
+            "source": "translation/segments/S08/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          }
+        ],
+        "external_document_dependencies": [
+          {
+            "key": "ITEM_0066:read",
+            "source": "translation/segments/S08/items.json",
+            "binding_status": "read_dispatch_in_S14_unconfirmed"
+          }
+        ],
+        "expected_queue_item_keys": [
+          "ITEM_0025",
+          "ITEM_0066",
+          "ITEM_0174",
+          "ITEM_0181",
+          "ITEM_0182",
+          "ITEM_0183",
+          "ITEM_0187",
+          "ITEM_0188",
+          "ITEM_0426",
+          "ITEM_0427",
+          "ITEM_0433",
+          "ITEM_0501",
+          "ITEM_0505",
+          "ITEM_0521",
+          "ITEM_0541",
+          "ITEM_0554",
+          "ITEM_0616",
+          "ITEM_0623",
+          "ITEM_0634"
+        ],
+        "status": "draft_author_complete_independent_review_pending",
+        "source_hashes": "translation/segments/S14/source-hashes.json",
+        "build_status": "not_integrated",
+        "runtime_verified": false,
+        "active_build_manifest_changed": false
+      }
+    },
+    "translation/segments/S23/manifest.json": {
+      "sha256": "2ede4fd7d49edb75e5ba519c194e6d846f7a69540ed80ba465b1da1da836678f",
+      "content": {
+        "segment": "S23",
+        "scene_sources": [
+          "translation/segments/S23/scene.json"
+        ],
+        "unmarked_sources": [
+          "translation/segments/S23/unmarked.json"
+        ],
+        "item_source": "translation/segments/S23/items.json",
+        "required_item_keys": [
+          "ITEM_0274",
+          "ITEM_0275",
+          "ITEM_0457",
+          "ITEM_0462"
+        ],
+        "required_document_keys": [
+          "ITEM_0274:read",
+          "ITEM_0275:read"
+        ],
+        "required_inventory_ui_keys": [],
+        "external_item_dependencies": [
+          {
+            "key": "ITEM_0004",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0051",
+            "source": "translation/chapter1/resource_item_candidates.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0416",
+            "source": "translation/segments/S07/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0461",
+            "source": "translation/segments/S07/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0464",
+            "source": "translation/segments/S07/items.json",
+            "availability_status": "model_candidate",
+            "binding_status": "grant_use_read_unconfirmed"
+          },
+          {
+            "key": "ITEM_0145",
+            "source": "translation/segments/S07/items.json",
+            "availability_status": "absent_model_thematic_disc_candidate",
+            "binding_status": "M6MES017_019disc_no_exact_item_ID_request_proof_no_letter_read_binding"
+          }
+        ],
+        "external_document_dependencies": [],
+        "expected_queue_item_keys": [
+          "ITEM_0274",
+          "ITEM_0275",
+          "ITEM_0416",
+          "ITEM_0457",
+          "ITEM_0461",
+          "ITEM_0462",
+          "ITEM_0464"
+        ],
+        "status": "draft_author_complete_independent_review_pending",
+        "source_hashes": "translation/segments/S23/source-hashes.json",
+        "build_status": "not_integrated",
+        "runtime_verified": false,
+        "active_build_manifest_changed": false
+      }
+    }
+  },
+  "aliases": [
+    {
+      "source": "translation/segments/S08/items.json",
+      "old_key": "ITEM_0066:read",
+      "record_offset": 2937392,
+      "new_key": "ITEM_0168:read"
+    },
+    {
+      "source": "translation/segments/S12/items.json",
+      "old_key": "ITEM_0145:read",
+      "record_offset": 2937520,
+      "new_key": "ITEM_0264:read"
+    }
+  ]
+}

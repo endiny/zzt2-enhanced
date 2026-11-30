@@ -1,0 +1,300 @@
+{
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "scope": "Corrected proof wording only; six calls/23arguments across S02/S03/S04/S10",
+  "sidecar_hashes": {
+    "translation/segments/S02/coordinator-choice-evidence.json": "f2a90d23f941ab12c50c91870cccd4b74740f39a62526e066d4b4e10a6da39a5",
+    "translation/segments/S03/coordinator-choice-evidence.json": "7b745fc3d43676b241a2d4c16b98f32a669024252ee32fc209ec6dac82a2bf39",
+    "translation/segments/S04/coordinator-choice-evidence.json": "5e203c8eeeb59bc9ad54c4d61e6bb87449c446f8dc548020c26017eb41605a37",
+    "translation/segments/S10/coordinator-choice-evidence.json": "cedc7e3486f83037129f9e908d4dc40c9051c876d0433f859e4b107279ef0dac"
+  },
+  "source_hashes": {
+    "SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "M1_05_00.BIN": "d62d9c91f2123d3ad2faabf7b3f9442ac36f3ba8bd86dcfad69b46db366e9c68",
+    "M2_06_00.BIN": "7f2868f75eb36af49eeb7af25be0950d622fddc3ac74fd3aaf3b6c8625e53a1e"
+  },
+  "calls": [
+    {
+      "segment": "S02",
+      "caller_file": "M1_03_00.BIN",
+      "call_offset": 18992,
+      "proof": "Original constant register slice and terminator; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "stack_slots_including_terminator": 0,
+      "options": [
+        {
+          "key": "SLPS_256.06:record@0x00344570",
+          "kind": "ELF",
+          "argument_va": 4470000,
+          "record_offset": 3425648,
+          "pointer_offset": 3425652,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "SLPS_256.06:record@0x00344590",
+          "kind": "ELF",
+          "argument_va": 4470032,
+          "record_offset": 3425680,
+          "pointer_offset": 3425684,
+          "JP_bytes_and_pointer_verified": true
+        }
+      ],
+      "result": "correct_source_namespace_and_stack_claims",
+      "runtime_checked": false
+    },
+    {
+      "segment": "S02",
+      "caller_file": "M1_03_00.BIN",
+      "call_offset": 19296,
+      "proof": "Original constant register slice and terminator; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "stack_slots_including_terminator": 0,
+      "options": [
+        {
+          "key": "SLPS_256.06:record@0x00344610",
+          "kind": "ELF",
+          "argument_va": 4470160,
+          "record_offset": 3425808,
+          "pointer_offset": 3425812,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "SLPS_256.06:record@0x00344590",
+          "kind": "ELF",
+          "argument_va": 4470032,
+          "record_offset": 3425680,
+          "pointer_offset": 3425684,
+          "JP_bytes_and_pointer_verified": true
+        }
+      ],
+      "result": "correct_source_namespace_and_stack_claims",
+      "runtime_checked": false
+    },
+    {
+      "segment": "S03",
+      "caller_file": "M1_05_00.BIN",
+      "call_offset": 28276,
+      "proof": "Original constant slice, bounded stack SD slots and checked varargs callee; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "stack_slots_including_terminator": 2,
+      "options": [
+        {
+          "key": "M1_05_00.BIN:record@0x0002D290",
+          "kind": "overlay",
+          "argument_va": 7802384,
+          "record_offset": 184976,
+          "pointer_offset": 184980,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M1_05_00.BIN:record@0x0002D2B0",
+          "kind": "overlay",
+          "argument_va": 7802416,
+          "record_offset": 185008,
+          "pointer_offset": 185012,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M1_05_00.BIN:record@0x0002D2D0",
+          "kind": "overlay",
+          "argument_va": 7802448,
+          "record_offset": 185040,
+          "pointer_offset": 185044,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M1_05_00.BIN:record@0x0002D2F0",
+          "kind": "overlay",
+          "argument_va": 7802480,
+          "record_offset": 185072,
+          "pointer_offset": 185076,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M1_05_00.BIN:record@0x0002D310",
+          "kind": "overlay",
+          "argument_va": 7802512,
+          "record_offset": 185104,
+          "pointer_offset": 185108,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M1_05_00.BIN:record@0x0002D330",
+          "kind": "overlay",
+          "argument_va": 7802544,
+          "record_offset": 185136,
+          "pointer_offset": 185140,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M1_05_00.BIN:record@0x0002D350",
+          "kind": "overlay",
+          "argument_va": 7802576,
+          "record_offset": 185168,
+          "pointer_offset": 185172,
+          "JP_bytes_and_pointer_verified": true
+        }
+      ],
+      "result": "correct_source_namespace_and_stack_claims",
+      "runtime_checked": false
+    },
+    {
+      "segment": "S04",
+      "caller_file": "M1_05_01.BIN",
+      "call_offset": 41000,
+      "proof": "Original constant register slice and terminator; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "stack_slots_including_terminator": 0,
+      "options": [
+        {
+          "key": "SLPS_256.06:record@0x00344570",
+          "kind": "ELF",
+          "argument_va": 4470000,
+          "record_offset": 3425648,
+          "pointer_offset": 3425652,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "SLPS_256.06:record@0x00344590",
+          "kind": "ELF",
+          "argument_va": 4470032,
+          "record_offset": 3425680,
+          "pointer_offset": 3425684,
+          "JP_bytes_and_pointer_verified": true
+        }
+      ],
+      "result": "correct_source_namespace_and_stack_claims",
+      "runtime_checked": false
+    },
+    {
+      "segment": "S04",
+      "caller_file": "M1_05_01.BIN",
+      "call_offset": 41304,
+      "proof": "Original constant register slice and terminator; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "stack_slots_including_terminator": 0,
+      "options": [
+        {
+          "key": "SLPS_256.06:record@0x00344610",
+          "kind": "ELF",
+          "argument_va": 4470160,
+          "record_offset": 3425808,
+          "pointer_offset": 3425812,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "SLPS_256.06:record@0x00344590",
+          "kind": "ELF",
+          "argument_va": 4470032,
+          "record_offset": 3425680,
+          "pointer_offset": 3425684,
+          "JP_bytes_and_pointer_verified": true
+        }
+      ],
+      "result": "correct_source_namespace_and_stack_claims",
+      "runtime_checked": false
+    },
+    {
+      "segment": "S10",
+      "caller_file": "M2_06_00.BIN",
+      "call_offset": 19476,
+      "proof": "Original constant slice, bounded stack SD slots and checked varargs callee; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "stack_slots_including_terminator": 3,
+      "options": [
+        {
+          "key": "M2_06_00.BIN:record@0x00049020",
+          "kind": "overlay",
+          "argument_va": 7916448,
+          "record_offset": 299040,
+          "pointer_offset": 299044,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M2_06_00.BIN:record@0x00049040",
+          "kind": "overlay",
+          "argument_va": 7916480,
+          "record_offset": 299072,
+          "pointer_offset": 299076,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M2_06_00.BIN:record@0x00049060",
+          "kind": "overlay",
+          "argument_va": 7916512,
+          "record_offset": 299104,
+          "pointer_offset": 299108,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M2_06_00.BIN:record@0x00049080",
+          "kind": "overlay",
+          "argument_va": 7916544,
+          "record_offset": 299136,
+          "pointer_offset": 299140,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M2_06_00.BIN:record@0x000490A0",
+          "kind": "overlay",
+          "argument_va": 7916576,
+          "record_offset": 299168,
+          "pointer_offset": 299172,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M2_06_00.BIN:record@0x000490C0",
+          "kind": "overlay",
+          "argument_va": 7916608,
+          "record_offset": 299200,
+          "pointer_offset": 299204,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M2_06_00.BIN:record@0x000490E0",
+          "kind": "overlay",
+          "argument_va": 7916640,
+          "record_offset": 299232,
+          "pointer_offset": 299236,
+          "JP_bytes_and_pointer_verified": true
+        },
+        {
+          "key": "M2_06_00.BIN:record@0x00049100",
+          "kind": "overlay",
+          "argument_va": 7916672,
+          "record_offset": 299264,
+          "pointer_offset": 299268,
+          "JP_bytes_and_pointer_verified": true
+        }
+      ],
+      "result": "correct_source_namespace_and_stack_claims",
+      "runtime_checked": false
+    }
+  ],
+  "target_integrity": [
+    {
+      "segment": "S02",
+      "reviewed_key_count": 275,
+      "JP_and_targets_match_completed_manual_review_and_accepted_rechecks": true,
+      "current_pair_digest": "95ff030846a6fb369eb1e0c52a70da08cc8808f8bd1d4b4882c91e4ebf0d85f6"
+    },
+    {
+      "segment": "S03",
+      "reviewed_key_count": 151,
+      "JP_and_targets_match_completed_manual_review_and_accepted_rechecks": true,
+      "current_pair_digest": "5215fde7198457d4e8c2284daa0ad0b8a3d4aecb5eab1d0f1dc758b8ff1f9f99"
+    },
+    {
+      "segment": "S04",
+      "reviewed_key_count": 340,
+      "JP_and_targets_match_completed_manual_review_and_accepted_rechecks": true,
+      "current_pair_digest": "7c48bc84b92292c42cb5376dc2d715e0ed16adc71632bdd7f6adf0d38ad14ea0"
+    },
+    {
+      "segment": "S10",
+      "reviewed_key_count": 328,
+      "JP_and_targets_match_completed_manual_review_and_accepted_rechecks": true,
+      "current_pair_digest": "eb20247cbd849cbe5d19b013a92cfcf3bac055f551fe5ae611be331e66545a52"
+    }
+  ],
+  "limitations": [
+    "Current options.file/key/VA/pointer/JPbytes and stack-versus-register wording checked independently.",
+    "Coordinator before/after non_proof_fields_unchanged claim recorded in separate coordinator journal; reviewer did not possess all prior sidecars to independently repeat that exact diff.",
+    "No callee execution repeated here, no runtime checks or ISO changes."
+  ],
+  "result": "metadata_correction_independently_confirmed"
+}

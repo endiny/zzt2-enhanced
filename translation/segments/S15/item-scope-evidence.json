@@ -1,0 +1,41 @@
+{
+  "all_keys": [
+    "ITEM_0004",
+    "ITEM_0131",
+    "ITEM_0600",
+    "ITEM_0510",
+    "ITEM_0534",
+    "ITEM_0253",
+    "ITEM_0015",
+    "ITEM_0025",
+    "ITEM_0434",
+    "ITEM_0435",
+    "ITEM_0436"
+  ],
+  "new_keys": [
+    "ITEM_0253",
+    "ITEM_0434",
+    "ITEM_0435",
+    "ITEM_0436"
+  ],
+  "external_sources": {
+    "ITEM_0004": "translation/chapter1/resource_item_candidates.json",
+    "ITEM_0131": "translation/chapter1/resource_item_candidates.json",
+    "ITEM_0600": "translation/segments/S04/items.json",
+    "ITEM_0510": "translation/segments/S07/items.json",
+    "ITEM_0534": "translation/segments/S02/items.json",
+    "ITEM_0015": "translation/chapter1/resource_item_candidates.json",
+    "ITEM_0025": "translation/segments/S13/items.json"
+  },
+  "expected_queue_item_keys": [
+    "ITEM_0025",
+    "ITEM_0253",
+    "ITEM_0434",
+    "ITEM_0435",
+    "ITEM_0436",
+    "ITEM_0510",
+    "ITEM_0534",
+    "ITEM_0600"
+  ],
+  "resource_model_is_not_grant": true
+}

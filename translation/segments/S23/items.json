@@ -1,0 +1,504 @@
+{
+  "segment": "S23",
+  "status": "draft",
+  "items": [
+    {
+      "key": "ITEM_0274",
+      "item_id": 274,
+      "global_table_index": 280,
+      "category": 11,
+      "model": "ITEM_0274_HOUTO_SINBUN.imd",
+      "record_offset": 2968008,
+      "jp": {
+        "name": "報都新聞",
+        "description": "１９８０年１２月２５日の報都新聞"
+      },
+      "source_en": {
+        "name": "Capitol Post",
+        "description": "A copy of the Capitol Post newspaper,\npublished on December 25, 1980."
+      },
+      "target_en": {
+        "name": "Hoto Newspaper",
+        "description": "The December 25, 1980 edition of the Hoto Newspaper."
+      },
+      "fields": {
+        "name": {
+          "offset": 3570608,
+          "pointer_offset": 2968024,
+          "jp_raw_hex": "95f19373905695b7",
+          "source_en_offset": 3576960,
+          "source_en_pointer_offset": 2969944,
+          "source_en_raw_hex": "43617069746f6c20506f7374"
+        },
+        "description": {
+          "offset": 3573360,
+          "pointer_offset": 2968028,
+          "jp_raw_hex": "825082588257824f944e825082518c8e8251825493fa82cc95f19373905695b7",
+          "source_en_offset": 3580400,
+          "source_en_pointer_offset": 2969948,
+          "source_en_raw_hex": "4120636f7079206f66207468652043617069746f6c20506f7374206e65777370617065722c0a7075626c6973686564206f6e20446563656d6265722032352c20313938302e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0274",
+        "item_id": 274,
+        "jp": {
+          "index": 280,
+          "item_id": 274,
+          "category": 11,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2968008,
+          "name": {
+            "offset": 3570608,
+            "text": "報都新聞",
+            "raw_hex": "95f19373905695b7",
+            "pointer_offset": 2968024
+          },
+          "description": {
+            "offset": 3573360,
+            "text": "１９８０年１２月２５日の報都新聞",
+            "raw_hex": "825082588257824f944e825082518c8e8251825493fa82cc95f19373905695b7",
+            "pointer_offset": 2968028
+          },
+          "model": {
+            "offset": 3573408,
+            "text": "ITEM_0274_HOUTO_SINBUN.imd",
+            "raw_hex": "4954454d5f303237345f484f55544f5f53494e42554e2e696d64",
+            "pointer_offset": 2968052
+          }
+        },
+        "source_en": {
+          "index": 280,
+          "item_id": 274,
+          "category": 11,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2969928,
+          "name": {
+            "offset": 3576960,
+            "text": "Capitol Post",
+            "raw_hex": "43617069746f6c20506f7374",
+            "pointer_offset": 2969944
+          },
+          "description": {
+            "offset": 3580400,
+            "text": "A copy of the Capitol Post newspaper,\npublished on December 25, 1980.",
+            "raw_hex": "4120636f7079206f66207468652043617069746f6c20506f7374206e65777370617065722c0a7075626c6973686564206f6e20446563656d6265722032352c20313938302e",
+            "pointer_offset": 2969948
+          },
+          "model": {
+            "offset": 3580480,
+            "text": "ITEM_0274_HOUTO_SINBUN.imd",
+            "raw_hex": "4954454d5f303237345f484f55544f5f53494e42554e2e696d64",
+            "pointer_offset": 2969972
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M6_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0275",
+      "item_id": 275,
+      "global_table_index": 281,
+      "category": 11,
+      "model": "ITEM_0275_SYUKAN_HOUTO.imd",
+      "record_offset": 2968084,
+      "jp": {
+        "name": "週刊報都",
+        "description": "週刊報都　１９７０年１月１２日号"
+      },
+      "source_en": {
+        "name": "Capitol Weekly",
+        "description": "A copy of the Capitol Weekly magazine,\npublished on January 12, 1970."
+      },
+      "target_en": {
+        "name": "Weekly Hoto",
+        "description": "The January 12, 1970 issue of Weekly Hoto."
+      },
+      "fields": {
+        "name": {
+          "offset": 3573440,
+          "pointer_offset": 2968100,
+          "jp_raw_hex": "8f548aa795f19373",
+          "source_en_offset": 3580512,
+          "source_en_pointer_offset": 2970020,
+          "source_en_raw_hex": "43617069746f6c205765656b6c79"
+        },
+        "description": {
+          "offset": 3573456,
+          "pointer_offset": 2968104,
+          "jp_raw_hex": "8f548aa795f193738140825082588256824f944e82508c8e8250825193fa8d86",
+          "source_en_offset": 3580528,
+          "source_en_pointer_offset": 2970024,
+          "source_en_raw_hex": "4120636f7079206f66207468652043617069746f6c205765656b6c79206d6167617a696e652c0a7075626c6973686564206f6e204a616e756172792031322c20313937302e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0275",
+        "item_id": 275,
+        "jp": {
+          "index": 281,
+          "item_id": 275,
+          "category": 11,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2968084,
+          "name": {
+            "offset": 3573440,
+            "text": "週刊報都",
+            "raw_hex": "8f548aa795f19373",
+            "pointer_offset": 2968100
+          },
+          "description": {
+            "offset": 3573456,
+            "text": "週刊報都　１９７０年１月１２日号",
+            "raw_hex": "8f548aa795f193738140825082588256824f944e82508c8e8250825193fa8d86",
+            "pointer_offset": 2968104
+          },
+          "model": {
+            "offset": 3573504,
+            "text": "ITEM_0275_SYUKAN_HOUTO.imd",
+            "raw_hex": "4954454d5f303237355f5359554b414e5f484f55544f2e696d64",
+            "pointer_offset": 2968128
+          }
+        },
+        "source_en": {
+          "index": 281,
+          "item_id": 275,
+          "category": 11,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2970004,
+          "name": {
+            "offset": 3580512,
+            "text": "Capitol Weekly",
+            "raw_hex": "43617069746f6c205765656b6c79",
+            "pointer_offset": 2970020
+          },
+          "description": {
+            "offset": 3580528,
+            "text": "A copy of the Capitol Weekly magazine,\npublished on January 12, 1970.",
+            "raw_hex": "4120636f7079206f66207468652043617069746f6c205765656b6c79206d6167617a696e652c0a7075626c6973686564206f6e204a616e756172792031322c20313937302e",
+            "pointer_offset": 2970024
+          },
+          "model": {
+            "offset": 3580608,
+            "text": "ITEM_0275_SYUKAN_HOUTO.imd",
+            "raw_hex": "4954454d5f303237355f5359554b414e5f484f55544f2e696d64",
+            "pointer_offset": 2970048
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M6_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0457",
+      "item_id": 457,
+      "global_table_index": 342,
+      "category": 14,
+      "model": "ITEM_0457_COMPASS.imd",
+      "record_offset": 2972720,
+      "jp": {
+        "name": "蛇口コンパス",
+        "description": "今回はストーブにお株を奪われて、出番が\nなくなった蛇口のコンパス　なつかしい。"
+      },
+      "source_en": {
+        "name": "Faucet Compass",
+        "description": "A compass designed to resemble a faucet."
+      },
+      "target_en": {
+        "name": "Faucet Compass",
+        "description": "A nostalgic faucet compass. The stove has stolen its role this time, leaving it with nothing to do."
+      },
+      "fields": {
+        "name": {
+          "offset": 3581128,
+          "pointer_offset": 2972736,
+          "jp_raw_hex": "8ed68cfb8352839383708358",
+          "source_en_offset": 3588088,
+          "source_en_pointer_offset": 2974656,
+          "source_en_raw_hex": "46617563657420436f6d70617373"
+        },
+        "description": {
+          "offset": 3581152,
+          "pointer_offset": 2972740,
+          "jp_raw_hex": "8da189f182cd83588367815b837582c982a88a9482f0924482ed82ea82c481418f6f94d482aa0a82c882ad82c882c182bd8ed68cfb82cc8352839383708358814082c882c282a982b582a28142",
+          "source_en_offset": 3588112,
+          "source_en_pointer_offset": 2974660,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c652061206661756365742e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0457",
+        "item_id": 457,
+        "jp": {
+          "index": 342,
+          "item_id": 457,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972720,
+          "name": {
+            "offset": 3581128,
+            "text": "蛇口コンパス",
+            "raw_hex": "8ed68cfb8352839383708358",
+            "pointer_offset": 2972736
+          },
+          "description": {
+            "offset": 3581152,
+            "text": "今回はストーブにお株を奪われて、出番が\nなくなった蛇口のコンパス　なつかしい。",
+            "raw_hex": "8da189f182cd83588367815b837582c982a88a9482f0924482ed82ea82c481418f6f94d482aa0a82c882ad82c882c182bd8ed68cfb82cc8352839383708358814082c882c282a982b582a28142",
+            "pointer_offset": 2972740
+          },
+          "model": {
+            "offset": 3581232,
+            "text": "ITEM_0457_COMPASS.imd",
+            "raw_hex": "4954454d5f303435375f434f4d504153532e696d64",
+            "pointer_offset": 2972764
+          }
+        },
+        "source_en": {
+          "index": 342,
+          "item_id": 457,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974640,
+          "name": {
+            "offset": 3588088,
+            "text": "Faucet Compass",
+            "raw_hex": "46617563657420436f6d70617373",
+            "pointer_offset": 2974656
+          },
+          "description": {
+            "offset": 3588112,
+            "text": "A compass designed to resemble a faucet.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c652061206661756365742e",
+            "pointer_offset": 2974660
+          },
+          "model": {
+            "offset": 3588160,
+            "text": "ITEM_0457_COMPASS.imd",
+            "raw_hex": "4954454d5f303435375f434f4d504153532e696d64",
+            "pointer_offset": 2974684
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M6_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0462",
+      "item_id": 462,
+      "global_table_index": 347,
+      "category": 14,
+      "model": "ITEM_0462_COMPASS.imd",
+      "record_offset": 2973100,
+      "jp": {
+        "name": "バールコンパス",
+        "description": "解体作業などに使う金属製の棒状のコンパス\n赤い方が北を指す"
+      },
+      "source_en": {
+        "name": "Crowbar Compass",
+        "description": "A compass designed to resemble a crowbar."
+      },
+      "target_en": {
+        "name": "Crowbar Compass",
+        "description": "A metal rod-shaped compass used for demolition and similar work. The red end points north."
+      },
+      "fields": {
+        "name": {
+          "offset": 3581816,
+          "pointer_offset": 2973116,
+          "jp_raw_hex": "836f815b838b8352839383708358",
+          "source_en_offset": 3588672,
+          "source_en_pointer_offset": 2975036,
+          "source_en_raw_hex": "43726f7762617220436f6d70617373"
+        },
+        "description": {
+          "offset": 3581840,
+          "pointer_offset": 2973120,
+          "jp_raw_hex": "89f091cc8dec8bc682c882c782c98e6782a48be091ae90bb82cc965f8ff382cc83528393837083580a90d482a295fb82aa966b82f08e7782b7",
+          "source_en_offset": 3588688,
+          "source_en_pointer_offset": 2975040,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c6520612063726f776261722e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0462",
+        "item_id": 462,
+        "jp": {
+          "index": 347,
+          "item_id": 462,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2973100,
+          "name": {
+            "offset": 3581816,
+            "text": "バールコンパス",
+            "raw_hex": "836f815b838b8352839383708358",
+            "pointer_offset": 2973116
+          },
+          "description": {
+            "offset": 3581840,
+            "text": "解体作業などに使う金属製の棒状のコンパス\n赤い方が北を指す",
+            "raw_hex": "89f091cc8dec8bc682c882c782c98e6782a48be091ae90bb82cc965f8ff382cc83528393837083580a90d482a295fb82aa966b82f08e7782b7",
+            "pointer_offset": 2973120
+          },
+          "model": {
+            "offset": 3581904,
+            "text": "ITEM_0462_COMPASS.imd",
+            "raw_hex": "4954454d5f303436325f434f4d504153532e696d64",
+            "pointer_offset": 2973144
+          }
+        },
+        "source_en": {
+          "index": 347,
+          "item_id": 462,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2975020,
+          "name": {
+            "offset": 3588672,
+            "text": "Crowbar Compass",
+            "raw_hex": "43726f7762617220436f6d70617373",
+            "pointer_offset": 2975036
+          },
+          "description": {
+            "offset": 3588688,
+            "text": "A compass designed to resemble a crowbar.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c6520612063726f776261722e",
+            "pointer_offset": 2975040
+          },
+          "model": {
+            "offset": 3588736,
+            "text": "ITEM_0462_COMPASS.imd",
+            "raw_hex": "4954454d5f303436325f434f4d504153532e696d64",
+            "pointer_offset": 2975064
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M6_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    }
+  ],
+  "documents": [
+    {
+      "file": "SLPS_256.06",
+      "key": "ITEM_0274:read",
+      "record_offset": 2937872,
+      "offset": 3545856,
+      "pointer_offsets": [
+        2937876
+      ],
+      "jp": "【報都新聞\n　１９８０年１２月１５日（月）】\n\n年間医学賞に田辺宗一郎氏\n\n今年発表された医学研究の中で\nもっとも医学の進歩に貢献した\n人に与えられる年間医学賞に、\n富坂市の田辺宗一郎さんが選出\nされた。\n\n田辺さんは旧奥富村の出身で、\n現在は市内にある田辺病院の院\n長をしている。",
+      "jp_raw_hex": "817995f19373905695b70a8140825082588257824f944e825082518c8e8250825493fa81698c8e816a817a0a0a944e8ad488e38a778fdc82c9936395d38f4088ea98598e810a0a8da1944e94ad955c82b382ea82bd88e38a778ca48b8682cc928682c50a82e082c182c682e088e38a7782cc906995e082c98d768ca382b582bd0a906c82c9975e82a682e782ea82e9944e8ad488e38a778fdc82c981410a95788de28e7382cc936395d38f4088ea985982b382f182aa91498f6f0a82b382ea82bd81420a0a936395d382b382f182cd8b8c899c957891ba82cc8f6f906782c581410a8cbb8ddd82cd8e7393e082c982a082e9936395d39561894082cc89400a92b782f082b582c482a282e98142",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "item_id": 274,
+      "target_en": "Hoto Newspaper\nMonday, December 15, 1980\n\nSoichiro Tanabe Wins Annual Medical Award\n\nTomisaka resident Soichiro Tanabe has been selected\nfor the annual medical award, given to the person\nwhose research announced this year contributed most\nto the advancement of medicine.\n\nMr. Tanabe is from the former village of Okutomi.\nHe is currently the director of Tanabe Hospital\nin the city.",
+      "source_record_key": "SLPS_256.06:record@0x002CD410",
+      "source_en": null,
+      "source_en_pair_status": "no_unique_US_archive_pair_established",
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "Complete historical article, title/date/reported uncertainty retained. Item274descriptiondate25 differs from article15 in JP; preserve both, do not harmonize.",
+      "runtime_verified": false,
+      "reader_binding_status": "title_content_match_pending_static_link"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "ITEM_0275:read",
+      "record_offset": 2937904,
+      "offset": 3546128,
+      "pointer_offsets": [
+        2937908
+      ],
+      "jp": "【週刊報都\n　１９７０年１月１２日号】\n\n奥富村の山火事は\n　本当にあったのか？\n\nさる１２月２５日、富坂市の北\nにある奥富村が山火事の被害に\n遭い、村民全員が死亡するとい\nう痛ましい事件があった。\n\nしかしこれは政府の発表に過ぎ\nない。本誌記者の調べによると\n奥富村では山火事の直前に原因\n不明の疫病が流行していたとい\nう。\nこの対応に苦慮した政府は、奥\n富村を隔離し、疫病が鎮静化す\nるのを待つという手段を採った。\n\n\n\nしかし再び村に入ったときには\n全滅状態になっており、政府は\n証拠隠蔽のため村に火をかけた\nという…！",
+      "jp_raw_hex": "81798f548aa795f193730a8140825082588256824f944e82508c8e8250825193fa8d86817a0a0a899c957891ba82cc8e5289ce8e9682cd0a8140967b939682c982a082c182bd82cc82a981480a0a82b382e9825082518c8e8251825493fa814195788de28e7382cc966b0a82c982a082e9899c957891ba82aa8e5289ce8e9682cc94ed8a5182c90a919882a2814191ba96af915388f582aa8e80965382b782e982c682a20a82a492c982dc82b582a28e968c8f82aa82a082c182bd81420a0a82b582a982b582b182ea82cd90ad957b82cc94ad955c82c989df82ac0a82c882a28142967b8e8f8b4c8ed282cc92b282d782c982e682e982c60a899c957891ba82c582cd8e5289ce8e9682cc92bc914f82c98cb488f60a957396be82cc8975956182aa97ac8d7382b582c482a282bd82c682a20a82a481420a82b182cc91ce899e82c98bea97b682b582bd90ad957b82cd8141899c0a957891ba82f08a7597a382b581418975956182aa92c190c389bb82b70a82e982cc82f091d282c282c682a282a48ee8926982f08dcc82c182bd81420a0a0a0a82b582a982b58dc482d191ba82c993fc82c182bd82c682ab82c982cd0a915396c58ff391d482c982c882c182c482a882e8814190ad957b82cd0a8fd88b92894295c182cc82bd82df91ba82c989ce82f082a982af82bd0a82c682a282a481638149",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "item_id": 275,
+      "target_en": "Weekly Hoto\nJanuary 12, 1970 Issue\n\nWas There Really a Forest Fire\nin Okutomi Village?\n\nLast December 25, a tragic incident occurred\nin Okutomi Village, north of Tomisaka.\nA forest fire struck the village,\nand all its residents died.\n\nHowever, that is merely the government's announcement.\nAccording to our reporter's investigation,\nan epidemic of unknown origin was spreading\nin Okutomi Village just before the fire.\nStruggling to respond, the government chose\nto isolate Okutomi Village and wait\nfor the epidemic to subside.\n\n\n\nBut when they entered the village again,\neveryone was dead. The government reportedly\nset fire to the village to conceal the evidence...!",
+      "source_record_key": "SLPS_256.06:record@0x002CD430",
+      "source_en": null,
+      "source_en_pair_status": "no_unique_US_archive_pair_established",
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "Complete historical article, title/date/reported uncertainty retained. Item274descriptiondate25 differs from article15 in JP; preserve both, do not harmonize.",
+      "runtime_verified": false,
+      "reader_binding_status": "title_content_match_pending_static_link"
+    }
+  ],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0004",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0416",
+      "source": "translation/segments/S07/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0461",
+      "source": "translation/segments/S07/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0464",
+      "source": "translation/segments/S07/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0145",
+      "source": "translation/segments/S07/items.json",
+      "availability_status": "absent_model_thematic_disc_candidate",
+      "binding_status": "M6MES017_019disc_no_exact_item_ID_request_proof_no_letter_read_binding"
+    }
+  ],
+  "runtime_verified": false
+}

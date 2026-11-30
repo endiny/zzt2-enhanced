@@ -1,0 +1,37 @@
+{
+  "status": "provisional_until_full681review_not_ready_for_author_edits",
+  "candidates": [
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_000_EVE",
+      "category": "editorial",
+      "jp": "いらっしゃいませ\n富坂市民災害センターへようこそ",
+      "before": "Welcome.\nWelcome to the Tomisaka Civic Disaster Center.",
+      "proposed": "Welcome to the Tomisaka Civic Disaster Center.",
+      "reason": "Avoid duplicate literal greeting; one natural welcome preserves both service greeting and welcome."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_211_EVE",
+      "category": "editorial",
+      "jp": "あなたは当センターを完全に攻略されました\nおめでとうございます！",
+      "before": "You've completely mastered our center.\nCongratulations!",
+      "proposed": "You've mastered everything at our center.\nCongratulations!",
+      "reason": "Mastered center collocation awkward; sourcecomplete攻略object is experiences/challenges, not mastering a building."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_093_EVE",
+      "category": "meaning_spatial_precision",
+      "jp": "ジオくんがあんなところに…",
+      "before": "Geo is up there...",
+      "proposed": "Geo is over there...",
+      "reason": "JP here does not state up; distinguish explicitfar095. Actual height not independently scene-proven."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_226_EVE",
+      "category": "editorial_action_consistency",
+      "jp": "ぶら下がって 降りてみてください",
+      "before": "Try hanging down and dropping off.",
+      "proposed": "Try hanging on, then dropping down.",
+      "reason": "Natural instruction and canonicalDropDown; check AREA157054parallel before finalizing."
+    }
+  ]
+}

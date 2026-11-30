@@ -1,0 +1,33 @@
+{
+  "segment": "U02",
+  "parent": "U02",
+  "manual_stage_ledger": true,
+  "manual_review_recording": "Records actual completed independent JP/US review, English editorial and changed-target JP rechecks; never inferred from source checks.",
+  "local_target_fields": 8,
+  "jp_meaning_review": "full_independent_complete_changed_targets_rechecked",
+  "english_editorial_review": "connected_EN_read_separately_from_static_source_checks",
+  "review_sources": [
+    "translation/reviews/U02/final_receipt.json"
+  ],
+  "review_receipt_sha256": {
+    "translation/reviews/U02/final_receipt.json": "e5c34c7f82fd521e8cb266931f665f9d2bf91a24872552aef038d54def470761"
+  },
+  "reviewed_target_file_sha256": {
+    "translation/segments/U02/unmarked.json": "550c6d719cf3b649bbdc04b06b6f9db565e13b2a2ad61b0def54e280db81e4f1"
+  },
+  "current_manifest_sha256": "093d34d5b261c16aa3a90d3580b90ce4a7c99d30c5bd42987dedfccc96036c61",
+  "source_context_file_sha256": {
+    "translation/segments/U02/manifest.json": "093d34d5b261c16aa3a90d3580b90ce4a7c99d30c5bd42987dedfccc96036c61",
+    "translation/segments/U02/scene.json": "c62b13c84d68ade4f45767f333639a6c227325baea8b0a654ebe65580e602bd6",
+    "translation/segments/U02/unmarked.json": "550c6d719cf3b649bbdc04b06b6f9db565e13b2a2ad61b0def54e280db81e4f1",
+    "translation/segments/U02/items.json": "5b3d7caea2e92d8a6507ca9aff0cbc26530aa9ca0f0ff6e2fb9c2a2b307f8952",
+    "translation/segments/U02/source-hashes.json": "14c844184137782f4ad6625c75b347609cad9925219d132d08a6b7b60fcb9110"
+  },
+  "source_validation": "passed_exact_original_bindings_and_complete_assigned_scope",
+  "timing_status": "pending_actual_intervals_and_consumers",
+  "layout_status": "pending_actual_widths_fonts_rows_buffers_dynamic_expansion_and_page_count",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Pending/draft words in author journals and earlier receipts are history; current manual review chain is listed here. No fit/visibility/runtime approval."
+}

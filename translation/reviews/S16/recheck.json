@@ -1,0 +1,111 @@
+{
+  "segment": "S16",
+  "reviewer": "/root/reviewer",
+  "status": "both_edited_targets_independently_verified",
+  "checks": [
+    {
+      "key": "M3_11_00.BIN:MES_03_11_00_120_EVE",
+      "jp": "眼球認証にパスしないと解除されない\nだからあんたは待っているしかないぞ",
+      "target_en": "It can only be deactivated with a successful eye scan.\nSo all you can do is wait.",
+      "status": "resolved_verified",
+      "reason_ru": "После119 The security system... фраза It will not deactivate without passing an eye scan грамматически подвешивает passing к системе. Successful eye scan естественно передаёт условие 認証にパス, не назначает нового субъекта I/you и не уточняет retina/iris сверх眼球. Ограничение ожиданием остаётся, US cannot leave without me не добавляется."
+    },
+    {
+      "key": "M3_11_00.BIN:MES_03_11_00_143_EVE",
+      "jp": "ああ、友人の形見を取り戻したよ",
+      "target_en": "Yes. I got back a keepsake of my late friend.",
+      "status": "resolved_verified",
+      "reason_ru": "Современное 形見 обозначает вещь на память об умершем. Просто keepsake of my friend по-английски допускает живого друга; late делает раскрытие ясным там, где оно появляется вJP. Это уточнение оттенка, не заявление, будто слово keepsake неверно. Раннее M3_07/147 остаётся neutral left behind; имя/тип вещи/причина смерти не добавляются."
+    }
+  ],
+  "all342JP_unchanged": true,
+  "only2journaled_targets_changed": true,
+  "connected_context": [
+    "11/119–121 deactivation successful eye scan and waiting; no retina/iris/userassignment",
+    "07/146–149 leftbehind stays neutral;11/138/142–149 latefriend onlyat形見143, no earlyname/object/deathcause"
+  ],
+  "source_check": {
+    "segment": "S16",
+    "mes": 82,
+    "unmarked": 171,
+    "resolved_choice_calls": 12,
+    "unresolved_choice_calls": [
+      {
+        "file": "M3_09_00.BIN",
+        "call_offset": 15824,
+        "target_va": 1912576,
+        "block_start": 15796,
+        "code_hex": "2d2000022d2840003e00063c60b0c6243e00073c80b0e7242d400000c04b070c00000000",
+        "argument_values": [
+          4042848,
+          4042880,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      }
+    ],
+    "items": 5,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 2,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 38,
+    "external_documents": 1,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "final_source_sha256": {
+    "translation/segments/S16/author_source_check.json": "ad7677cb89467bb7fd72d281fdb07ce48484c56fecaad2af0e1e9212c85000a5",
+    "translation/segments/S16/choice-extension-evidence.json": "59b6615adadceef7a29492ebc405ccf2034f3d51d6b0275ad2401d769a82c87c",
+    "translation/segments/S16/context.md": "32ba79b5791591e23d4a7d29b33dd71744d26298f3adfb21a3979aba93ec908e",
+    "translation/segments/S16/coordinator_edits.json": "19026c7fabc4b58c5911ad44c99d747ca02ff3412a41a6bed1363aa2e616d72b",
+    "translation/segments/S16/exact-jp-reuse.json": "95006bea9299b53763c87f48bb4abe63857bc09675ee12c7bf64590d8428370b",
+    "translation/segments/S16/global_dependencies.json": "cd1fdeafbd6342d9885246f2e4884d036ecaef5cd0f4b7b8a1ac1b1abba23a44",
+    "translation/segments/S16/item-scope-evidence.json": "8fdce0303c6b014ae895b420371182baa55772adca1259cfba48b3ecec0b55be",
+    "translation/segments/S16/item-targets.tsv": "5940c3f2f2f672cf814dcc906cc9d96869bc6f405fe3d807d536bc460e27acf0",
+    "translation/segments/S16/items.json": "d150472b52c7d455e5ddd9a19620d2960d78d98a3e473bd456eaabd7b798bc8d",
+    "translation/segments/S16/manifest.json": "05ee0a8ff08776fda140319540be1f01a34453930d62e5c60e02b7eafe297273",
+    "translation/segments/S16/mes-targets.tsv": "30e696dfd701c78a4bed1fa0d18c4b969f23f5e06bfb1bca86b68db25bc1702f",
+    "translation/segments/S16/new-unmarked-targets.tsv": "e30b49109c38d80ffe5e9d7c76ddde3b2fb95b762a1142adc75bbdcd41cb7727",
+    "translation/segments/S16/prepare_draft.py": "4d7bf27debab52d5e44ac2b8ddab578ff3378931b002c45941f2a7bf37d785c1",
+    "translation/segments/S16/scene-card.md": "32ba79b5791591e23d4a7d29b33dd71744d26298f3adfb21a3979aba93ec908e",
+    "translation/segments/S16/scene.json": "29b4375f516b6c35b1cd8806d0f44a06443ea82d1f496588fb2e3598a19269f8",
+    "translation/segments/S16/source-hashes.json": "310b475e9983eff64d0c9bcd3e85615694b93880d786a5c1240bbfffdc1d604c",
+    "translation/segments/S16/timing_status.json": "70f4368328894d0b80174f9c26181b7b887962a3c729ee726ab3dc590bad74d5",
+    "translation/segments/S16/unmarked-targets.tsv": "94daa1460be0facad0a4f99d7e6e1bb15e3d0b295033be7be505f1be314043f6",
+    "translation/segments/S16/unmarked.json": "74358a41872aed43e59d09cbb69d3bf4aee971a66f49c8708db2fb9e43fd78b4",
+    "translation/segments/S04/items.json": "2f5576a41d63ec0ce86a6ce4c175934ad2938e7c9121a6a52845bc30b61eb3eb",
+    "translation/segments/S02/items.json": "a753a522ab8ae2ed798ad2eb4271a312c16be42ad8d7384a7f2afc7fa9017a18",
+    "translation/segments/S01/items.json": "9720ed1bc77923e5aedf9926049daa3b58c69faf959f2efcc3e471e4911b9253",
+    "translation/segments/S13/items.json": "ff1a016a7aa71385142abafd8fad1585329c012b6cc3e5af30cf1370da08217c",
+    "translation/segments/S12/items.json": "1db44a0cf97d2c7fdebab6c781fd39db058919eaca69401306e51b54bcb45f5c",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_07_00.BIN": "2ea977befe4718006521666c1c8ec08d1046b09ad7a2a76f98e66a7ad2bf1296",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_08_00.BIN": "f6972eb5cec8c19183a1944decd5e83b25d65ea7765be8faed4c3810ed2a0aea",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_09_00.BIN": "479930aee64c4a388d540b64dda30b2bd288aac46b7196115986220b657b7aec",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_10_00.BIN": "95f9046efc0fb6f1ffeebe8abdd9aaed6f32fc92add4e87eb01b7ea839f35c9e",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_11_00.BIN": "a803a4b1431132e5efe72930ff038024145e1dda037a16586a2742a3eb70debe",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_07_00.BIN": "44b92f9a174084e9bf2fd8cc51961ba5b2de1ac79589f945aeb211884224e4be",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_08_00.BIN": "966226d5b351c2311ccbc082828bac89aa44d42e5852badee46574d9dfed74af",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_09_00.BIN": "6c1981e12c3b5f506579abf3530a44ae489ea2d7a83e6519e84d7fb1f9598543",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_10_00.BIN": "7aae7df8615a8946a6b4397dd5d97d53b9de9cf8bbac644d8aa7c6d398240e26",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_11_00.BIN": "cdf145fa24db12b42f70140599207ea8f2d38569b1ef3357491ab204e7929f29"
+  },
+  "canonical_JP_target_sha256": "a86ce2c2d05908ee3babebaede11c02b5a6b8a880990f8b9106726f6a4997f42",
+  "context_questions_retained": true,
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

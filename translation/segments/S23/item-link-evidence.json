@@ -1,0 +1,41 @@
+{
+  "segment": "S23",
+  "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "read_overlay_sha256": "ce5f0bbd8b5abb88158b8e30c2bd58ebbf0c87738d99d00153dc67576688b093",
+  "links": [
+    {
+      "item_key": "ITEM_0274",
+      "document_key": "ITEM_0274:read",
+      "catalog_record_offset": 2968008,
+      "definition_offset": 2968016,
+      "association_pointer_offset": 2968076,
+      "association_offset": 3719648,
+      "association_action_id": 11938,
+      "document_record_va": 3982224,
+      "binding_status": "static_item_definition_to_document_record_confirmed",
+      "runtime_available": false,
+      "full_read_dispatch_executed": false
+    },
+    {
+      "item_key": "ITEM_0275",
+      "document_key": "ITEM_0275:read",
+      "catalog_record_offset": 2968084,
+      "definition_offset": 2968092,
+      "association_pointer_offset": 2968152,
+      "association_offset": 3719656,
+      "association_action_id": 11939,
+      "document_record_va": 3982256,
+      "binding_status": "static_item_definition_to_document_record_confirmed",
+      "runtime_available": false,
+      "full_read_dispatch_executed": false
+    }
+  ],
+  "non_inventory_documents": [],
+  "original_instruction_words_checked": 12,
+  "limitations": [
+    "Item acquisition/use IDs and executed branches not confirmed.",
+    "Selected runtime node+0xc population was not traced; this is not full dispatch execution.",
+    "Window dimensions, document wrapping and gameplay not checked."
+  ],
+  "iso_written": false
+}

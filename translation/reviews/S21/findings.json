@@ -1,0 +1,97 @@
+{
+  "segment": "S21",
+  "reviewer": "/root/reviewer",
+  "status": "full_review_completed_edits_pending",
+  "findings": [
+    {
+      "id": "S21-R01",
+      "category": "meaning_added_physical_action",
+      "severity": "moderate",
+      "keys": [
+        "M5_03_00.BIN:MES_05_03_00_138_EVE",
+        "M5_03_00.BIN:record@0x00042100"
+      ],
+      "jp": [
+        "何をぼーっとしてるんだ！",
+        "何をぼーっとしてるんだ！"
+      ],
+      "current_en": [
+        "What are you just standing there for!?",
+        "What are you just standing there for!?"
+      ],
+      "source_en": [
+        "What were you thinking?",
+        null
+      ],
+      "proposed_en": [
+        "Why are you spacing out!?",
+        "Why are you spacing out!?"
+      ],
+      "reason_ru": "ぼーっとしてる — растерянно/рассеянно замереть или витать в мыслях, не физически standing. Соседняя139говорит, что девушка не может освободиться из обломков, поэтому standing there добавляет неподтверждённую позу. Сохраняется злой упрёк/вопрос безUSwhatwereyouthinking и без оправдания/помощи.",
+      "status": "resolved_verified"
+    },
+    {
+      "id": "S21-R02",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "ITEM_0444:description"
+      ],
+      "jp": [
+        "勤勉の象徴・二宮尊徳のコンパス　農村の\n建て直しや、飢饉への対応などで活躍した"
+      ],
+      "current_en": [
+        "A compass of Ninomiya Sontoku, a symbol of diligence who helped rebuild rural communities and respond to famines."
+      ],
+      "source_en": [
+        "A compass crafted after a famed stature."
+      ],
+      "proposed_en": [
+        "A compass featuring Ninomiya Sontoku, a symbol of diligence who helped rebuild rural communities and respond to famines."
+      ],
+      "reason_ru": "A compass of a person — тяжёлая буквальная связь. Featuring естественно называет изображённого/представленного персонажа без добавления владения, нового вида статуи или намерения почтить память. Имя/勤勉/農村建て直し/飢饉対応 сохранены, как редакторское решениеS17для441.",
+      "status": "resolved_verified"
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "S21-C01",
+      "keys": [
+        "M5_03_00.BIN:record@0x0003C870"
+      ],
+      "status": "object_context_pending",
+      "reason_ru": "Up впереноскеингредиентов опирается на другойосмотр3CEB0with2floor, неявныйтекст этойстроки. Общийобъект/sourceexecution не доказан, какS11/S16. Все разныеголоса/reuseнеозначаютсценарнойактивации."
+    },
+    {
+      "id": "S21-C02",
+      "keys": [
+        "ITEM_0240:read"
+      ],
+      "status": "static_link_verified_runtime_pending",
+      "reason_ru": "Самостоятельно повторенread-onlyaudit с12оригинальнымиinstructionguards иdefinition+0x3c/association+4 кrecordVA0x3CC370. Это staticitemdefinition-link, неtraceвыбранногоruntime node+0xc, неgrant, неактивацияviewer. Native7pagesunder419безwidth/dynamicPILbudget/layoutclaim."
+    },
+    {
+      "id": "S21-C03",
+      "keys": [
+        "PC_RESEARCHER:mail",
+        "PC_APOLLON:mail"
+      ],
+      "status": "PCreader_pending",
+      "reason_ru": "Два externalnoninventoryrecordS20 прочитаныполностьюповторно вновомконтексте. 6тел и10<p>связанысmemoryclues, фактическийPCreader/dispatchнеподтверждены. УсловныйIMENU_READаудитS20 не заменяетPCUI."
+    },
+    {
+      "id": "S21-C04",
+      "keys": [
+        "ITEM_0444:name",
+        "ITEM_0444:description"
+      ],
+      "status": "project_names",
+      "reason_ru": "Kinjiro/Sontoku — проектныечтениядвухJPимён, внеэтогоисточникабиографическихфактовне добавлено. Maskclaim—предметныйJPтекст орассеивании/вдыхании, не медицинская рекомендация рецензента."
+    },
+    {
+      "id": "S21-C05",
+      "status": "timing_runtime_pending",
+      "reason_ru": "Письмо082–091прочитаноединымтекстом; отдельныйinventoryreadIDневыдуман. UIlabelsfragments/romancebranchнеобъективнаяпостояннаячерта. Timingunknown, окна/буферы/динамика/readexecutionpending."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "scope": "All148MES+139unmarked+44item fields+9globals read in English with JP and branches; shared S21 context retained. R01-R11 accepted, C01 tone edited; C02 man context pending.",
+  "changes": [
+    {
+      "key": "MES_01_05_01_337_EVE",
+      "jp": "ちっ　手のかかる女だなあ",
+      "before": "Tch. You're such a handful.",
+      "after": "Tch. You're such a pain.",
+      "reason_ru": "S04-C01: сохранён грубый упрёк 手のかかる女; pain из удачного US естественнее и менее ласковое, чем handful."
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x000357C0",
+      "jp": "おいしそうなスイーツを見ても\n食欲がわいてこないわ",
+      "before": "Even these delicious-looking desserts\ndon't give me an appetite.",
+      "after": "Even these delicious-looking desserts\ndon't make me feel hungry.",
+      "reason_ru": "S04-R03: Don't give me an appetite — калька. Нужна естественная фраза об отсутствии аппетита, без усиления до отвращения/тошноты."
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x00035820",
+      "jp": "こんな所をあさるなんて私にはできない…\n本当の犯罪者になってしまうわ…",
+      "before": "I can't rummage through somewhere like this...\nI'd become an actual criminal...",
+      "after": "I can't go rummaging around in here...\nI'd become an actual criminal...",
+      "reason_ru": "S04-R04: Rummage through somewhere — неестественная сочетаемость. Around in here исправляет английский и сохраняет отказ из опасения стать настоящей преступницей."
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x00035AC0",
+      "jp": "さすがクリスマスイブだな…\n結構混んでたみたいだ",
+      "before": "Christmas Eve, all right...\nLooks like it was pretty crowded.",
+      "after": "Just what you'd expect on Christmas Eve...\nLooks like it was pretty crowded.",
+      "reason_ru": "S04-R06: Christmas Eve, all right неестественно передаёт さすが. Ожидание праздничной толпы уже выражено этим словом; не превращать осмотр прошлого состояния в утверждение, что посетители сейчас присутствуют."
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x00035DC0",
+      "jp": "きめの細かいモニターだな\n『ＥＥＺＯ』ってメーカーが発売したものだ",
+      "before": "That's a crisp monitor.\nIt's made by a company called \"EEZO.\"",
+      "after": "That monitor has a sharp picture.\nIt's made by a company called \"EEZO.\"",
+      "reason_ru": "S04-R05: Crisp monitor описывает сам прибор вместо качества изображения. きめの細かい относится к детальности изображения/экрана. Не исправлять EEZO на реальную марку EIZO: исходная вымышленная надпись сохраняется."
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x0003B910",
+      "jp": "ちっ　手のかかる女だなあ",
+      "before": "Tch. You're such a handful.",
+      "after": "Tch. You're such a pain.",
+      "reason_ru": "S04-C01: сохранён грубый упрёк 手のかかる女; pain из удачного US естественнее и менее ласковое, чем handful."
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x0003C8B0",
+      "jp": "もう少し食べ物を探してみるよ",
+      "before": "I'll look for a little more food.",
+      "after": "I'll look for food a little longer.",
+      "reason_ru": "S04-R01: もう少し естественно относится к продолжению поиска. A little more food превращает его в количество дополнительной еды и может предполагать уже найденную порцию. Сохранить возможность продолжить поиск, не добавляя количества."
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x0003D2C0",
+      "jp": "苦しそうにしている藤宮の看病を優先させる",
+      "before": "Put caring for the unwell Fujimiya first.",
+      "after": "Focus on caring for Fujimiya, who looks unwell.",
+      "reason_ru": "S04-R02: The unwell Fujimiya/Haruka — неестественная конструкция с определённым артиклем перед личным именем. 苦しそう сохраняет наблюдаемое состояние, а 優先 — приоритет ухода. Именной вариант: Focus on caring for Haruka, who looks unwell."
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x0003D2E0",
+      "jp": "苦しそうにしている春香の看病を優先させる",
+      "before": "Put caring for the unwell Haruka first.",
+      "after": "Focus on caring for Haruka, who looks unwell.",
+      "reason_ru": "S04-R02: The unwell Fujimiya/Haruka — неестественная конструкция с определённым артиклем перед личным именем. 苦しそう сохраняет наблюдаемое состояние, а 優先 — приоритет ухода. Именной вариант: Focus on caring for Haruka, who looks unwell."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344510",
+      "jp": "これから料理を始めます",
+      "before": "Start cooking now.",
+      "after": "Cooking will now begin.",
+      "reason_ru": "S04-R09: これから料理を始めます — объявление начала, не приказ Start cooking now. Нейтральное сообщение не добавляет субъекта I/we. Точный вызывающий путь пока только соседний cooking-context candidate, поэтому не превращать эту редактуру в утверждение runtime."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344570",
+      "jp": "追加する",
+      "before": "Add",
+      "after": "Add.",
+      "reason_ru": "S04-R11: единая цель для exact ELF-key S02/S04; やめておく не утверждает отмену всей готовки."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344590",
+      "jp": "やめておく",
+      "before": "Leave it.",
+      "after": "Leave it.",
+      "reason_ru": "S04-R11: единая цель для exact ELF-key S02/S04; やめておく не утверждает отмену всей готовки."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003445F0",
+      "jp": "料理をとりやめます",
+      "before": "Cancel cooking.",
+      "after": "Cooking will be canceled.",
+      "reason_ru": "S04-R10: 料理をとりやめます — сообщение об отмене, не императив/пункт выбора Cancel cooking. Флаги этого record отличаются от option records344570/344590/344610. Нейтральное объявление сохраняет отсутствие субъекта; точный вызывающий путь остаётся отдельной проверкой."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344610",
+      "jp": "料理する",
+      "before": "Cook",
+      "after": "Cook.",
+      "reason_ru": "S04-R11: единая цель для exact ELF-key S02/S04; やめておく не утверждает отмену всей готовки."
+    },
+    {
+      "key": "ITEM_0053:description",
+      "jp": "しばらくの間ＴＰが回復し続ける\n調理が必要なジオシティ完成記念グッズ",
+      "before": "A Geo City completion souvenir that requires cooking.\nRestores BT continuously for a while.",
+      "after": "A souvenir celebrating Geo City's completion. Requires cooking.\nRestores BT continuously for a while.",
+      "reason_ru": "Geo City completion souvenir — тяжёлая калька цепочки существительных. Celebrating completion передаёт 完成記念, механика непрерывного BT и готовка сохраняются."
+    },
+    {
+      "key": "ITEM_0411:description",
+      "jp": "寒い夜にはたまらない、大切な人の真心が\n伝わるコンパス　さあ召し上がれ",
+      "before": "A compass that conveys a dear person's heartfelt care,\nirresistible on a cold night. Help yourself!",
+      "after": "A compass that conveys the heartfelt care of someone dear to you.\nIrresistible on a cold night. Help yourself!",
+      "reason_ru": "A dear person's heartfelt care — буквальная неестественная конструкция. Перестановка сохраняет 大切な人の真心 и игривое сравнение компаса с супом; не объявляет предмет реальной едой и не заменяет potage на porridge."
+    },
+    {
+      "key": "M1_05_01.BIN:record@0x00035CE0",
+      "jp": "好きな食べ物って何だったのだろう…",
+      "before": "What foods did I used to like...?",
+      "after": "What foods did I use to like...?",
+      "reason_ru": "S11 author caught did I used to -> did I use to. Only English grammar; JP recheck pending."
+    }
+  ],
+  "independent_recheck": "pending"
+}

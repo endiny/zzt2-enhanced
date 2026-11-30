@@ -1,0 +1,68 @@
+# S21 — квартира исследователя, дневник и школа
+
+Автор/root прочитал все136JP MES/204unmarked доUS, затем136USпар,
+6new/74externalitemfields, полныйдневник240 иобаsharedmailS20.
+Draftpendingindependentreview.100exactJPunmarkedповторовS01–S19 имеют
+sourcekey/SHA; новыеM5file/records/voicecontextпроверятьзаново.
+ВтомчислеповторыосмотровS04/S21, непереноситьнамерения/полдругихветвей.
+
+M5_03/124–156: подходимкквартире, памятьничего/vaguelyfamiliar, девушкав
+debris/невыбраться. Реакцииcare/anger/selfpanic, четыреoptionhelp/tool/
+search/leave.153notaddedbyUSby myself/154notaddedcomingback,156помочь
+чтобыузнатьадрес — эгоистичномотивированныйвариантсохранён.
+157–173встречасShinohara/helper/illcompanion, репликиподобныS04, но
+необщийexecution: обращениекврачу/степеньfever/нельзяexert/leaveher vs
+pleasehelp.173damn/jerkнеUSwhateverсмягчение.180–192работасdebris,
+различныеголосаиHaruka/Fujimiyaварианты,189youcan'tletyourgirlfriend
+endupthiswayнеUSsimplewarning; 190отрицаниеромантики, анеистинныйloveflag.
+
+193–243квартира/дневник/тристрашно/прекрасно/прелестноcontainer,
+иэкстатическийkillerviruschoice. СохранёнJPsecurecontainerво**всех**
+236–238, неUSdestroyonlynegative. SourceузнаётEchidna/appolonпостепенно,
+неименоватьblackclothedmanлишнимreveal.239Dr.Kawamurashouldbewaiting.
+M5_04/036–070школа/кудаискать/нарциссилиpervertкакS19/опасностьApollon/
+highvoltage/каетсяответственностьипогрешности/worldnotUSpeople.
+Неисправлятьсюжетнуюбиологиювируса; этоигровойsciencefictionисходник.
+
+074–115геройотвращениеvsвосторгкresearch, SayaхочетисполнитьSatoshiwish,
+вспоминаетполноеписьмо082–091: goodbye/unworthy/terribleplan/livesfor
+research/decisionprotect/enddanger/breakup/atonement/deadnotreturn/
+be happy/Satoshi. Этоединыйтекст, совместнопрочитан/переведён; USlove/
+newpartner/prayerне добавлены. ОтдельныйELFreadrecordписьманенайден,
+неприсвоенfakeinventoryID.098no becausecouldn'tfaceSatoshiнеUShe'drefuse;
+threetrueoptionsprotect/love/burdenиответIwait, finalecontainerdrifts.
+
+Unmarkedmemory-colours/namecommandsвпервоначальномпорядке, Englishspace
+междуPIL/PIFбезswap. ЭтиUIкатегориисогласованысS20покакакprojecttargets,
+U/Gобщийscopeнеобъявленreviewed. 3B870LikesSayaNaruseнеобъективная
+постояннаячерта, аacquiredfragmentпоbranch. Groundsroombasics/airbed
+deflates/goal/ball/basketballrulesallretained, nonativeexecutionclaims.
+
+## Предметы, почта и дневник
+
+39models3new/36externalплюсairmattress199изS20какexternaltextualdependency
+поdeflated3BA30: итого3localitems6fields37external74fields. МаскаJPкак
+обещаниепредметногоописанияпротивUSтолькоinhaled, неуказаниемедпомощи.
+Дневник240[PIL5]title/PIL5→PIF5description, неUSgiven→surname.444Kinjiro
+StatueCompass/descSontoku — проектныероманизации, неизвнешнейэнциклопедии;
+勤勉/ruralrevival/famineисполнительизJPсохранён, неUSgenericstatue.
+
+Diary240full7datedentriesApril20/July23/Aug14/Aug15/Aug17/Oct31/Nov19.
+ExperimentalvirusfornewdrugsформулировкакпредположениюSatoshiнецель
+всегоплана. Apollontrust/Satoshipersonality/обедсgirlfriendнемоментвыдачи
+имениSaya. StaticshockweaknessAug17развиваетсявOct31everydayresistance,
+неудалятьодноизутвержденийрадипростогосовременногоописаниявируса.
+Nov19killallTomisakaresidentsнеуменьшеноUSdefeat. Все5<p>исходны.
+Exactstaticitem240definition+0x3C→association0x38C1D8→recordVA0x3CC370
+проверенaudit_segment_item_links с12originalwords, ноruntimeinventorynode/
+acquisition/actualreaderexecutionpending. Сверитьчислапоevidence, неcard.
+Nativeparserpages232/219/332/92/236/247/165under419доeditorial, dynamic
+namebudget/actualwidth/интервалы/пагинацияpending. Неclaimlayoutpass.
+
+ОбаPCmail2CD3B0/3D0внешниеauthoritiesS20бездублированияцелей. Content
+совпадаетсmemoryclues, ноrealcomputerUI/scriptdispatchещёunknown.
+NativeIMENU_READтестусловныйнеподменяетPCreader. Меткинеitemdefinitions.
+
+Sourcecheck14menus0unresolved/0encoding, всёdraftдоindependentreview.
+НовыхMES/displays/смысловыхсокращенийнет. ISO/activebank/RU/extracted
+неизменны. Точка: C S20recheck→S21fullreview, rootS22/S23limitedwave.

@@ -1,0 +1,76 @@
+# S20 — амнезия, помощь, Satoshi и Echidna
+
+Автор/root. ПолныйJP-first185MES/138unmarked доUS, затем185USпар,
+14newitemfields/70externalfields и2полных JP mailrecords. Всеdraft.
+Двафайла/14меню, источник+команды+поля+SHAпроверены, encoding0blockers.
+
+M5_01/182–215: девушкаищетмужчину/разныевопросы/туннельUmekawaexit
+HaneshiroRiver/илиlaundromat. Мужчинавblueclothesнеобязательноsuit,
+имяневыдал, заключениеgoodpeopleсохранено.215somethingwarmнеUSfood.
+192[PL02]сохранён,231[PIL,2]другаякоманда, неунифицироватьмеханически.
+ИмяSatoshiизJP/словокой, неизвестностьгероясохраняетсядо306/245.
+219–241девушкабезсознания/когоуведомить/наtable/запретвхода/головнаярана/
+fluиweakoldmedicines, неUSjustflu/contagiousдругойакцент. Этоигровыереплики,
+немедсоветыилидоказанныефактырецензента. 008–156врачпередаётоборудование,
+doctoridentityгипотезагероя; tired/nurse/неlife-threateningтаккакJP.
+
+020–265: четыречестныхвариантанеузнаю/несебя/непочему/ничего; headinjury/
+memoryloss/name, PIL5→space→PIF5порядоксохранён. Девушкабывшаяgirlfriend
+Satoshi, егосестраapparentlykilled, incredulity/close siblingsfromhim/хочу
+выяснить/怖い/心細い. Пятьсогласийвплотьдонеохоты, нежноекомплиментарное
+agreeнепереводитьвпредопределённуюромантику. ResidenceIchinotaniодноименно
+S13–14, неUSLandmark/Unionразныминазваниямиодногоресурса.
+
+176/221–295airmattress/boat/prohibition/borrowforrest/doctorcharitable
+pretence/helper. Каждуюложь иответсохранить, неутверждатьвсеобоснования.
+Лечебныеunmarkedсыпь/fever/cough/chills/оценки/недостатоклекарств/blanket/
+передозированиенеупомянуто, неверныйitemможетнепомочь/ухудшить.
+Помощьмерзнущемучеловекуcardboard+tape/подарок/missingcapacitycomplete.
+012notificationmemorycategories/colours: [C]командыточновисходномпорядке.
+Recover Memories/My name/My work/My personality/About Apollon/Echidna and Me
+проектныеUIназвания; общийU/G ещёпотребуетcross-reference. НеclaimUIruntime.
+Исходныйblank2B760одинASCIIspaceсexplicitflag. Shape/voiceдляpatient
+нельзяназначитьвсемприсутствующимпоодномуфайлу, generictheyгденеизвестно.
+
+M5_02/047–097: apt402, Dr.Kawamuraпроектныйsurnameизnames.csv;050он
+собиралсявapartmentгероя, неUSwhatdoinghere.055опасноеосуждениеSatoshi
+ссамопоправкойperhapsgoingtoofar, неUScategoricaldeserved.058PIL5→PIL2
+порядоксохранён. Containerapparentlywashedhighschool, собратьdisposalmethod
+иcome, неUSStayhere. 070恩師respectedteacher, неизвестноroleDr/academic
+butUSDrandprior先生medicalcontextsupport, proposedtitlesnotofficial.
+Echidna/Apollonкатакана, неUSлокализация.79easternTomisaka/Umekawa,
+неубиратьнаправление.83knowpasswordvsUSIthink,85seemsnotquestion.
+
+099–158jewelrywomanunreliableclaims/theft/evacuate/myjewels/hungry/food/
+payback/jewelsvsbag/jealouswoman/leaveNaruse/notdating, разныереакции
+сrewardнельзясклеить.112JPmyhouseнеUSmyjewels.143thisjewelryнеUSall.
+152romantichopes/woman/неforgiveнеUSinsulttoo muchwoman;157thinkasme
+сохранено. Itemgrantнаградыещёcodeнепроверен.
+
+## Предметы и read candidates
+
+39models:4new/35external. Дополнительно156blanket/556stethoscope/199air
+mattress подготовленыкакabsenttextualcandidates, всегонов7/14fields.
+199явноименованMES221,156имясодержитсяв2BE80+2CC60помощь,556только
+кандидатнеименованногооборудованияMES008/examine/doctor; этоНЕдоказанный
+IDиливыдача. DescriptionUSairmattressinflatablebedсохранён, полныероли/
+названияджерси ипрочихзависимостейнепереводилисьснова.452growsrolling/
+useresponsibly,453pointnorthdefinesnorthсатирическийJP, неUSsamurai.
+
+Дваполныхкомпьютерныхmailrecords2CD3B0/2CD3D0подготовленыкак
+PC_RESEARCHER:mail/PC_APOLLON:mail. Не выдуманыinventoryitemIDs;
+content/script/реальныйcomputerreaderнепривязаны.5<p>вкаждомсохранены,
+триfromnamesPIL5→PIF5впервом. Все6mailbodiesполные: upcoming24Friday/
+удаление/backups/производство/Apollon/24Christmas/worldresults/Okutomi/
+leavecountry/Kashiwahara/specialcontainer/attendgovernorparty/secretary/
+patentsandequipment. РольsecretaryнеименоватьраскрытиемраньшеJP.
+
+Nativepagingаудит**условный**: parserдокументовизIMENU_READпроверен
+визоляции, применениеегоcomputerUIНЕдоказано. Дляэтогопарсераpages
+43/217/56/210/34/285 и41/290/41/284/39/242доeditorial, under419;
+dynamicnames/actualprofiles/timing/layoutнеодобрены. audit_segment_item_links
+явноотделяетэти2noninventorydocs, неclaimitemassociation/fullreaderdispatch.
+
+Точка: fullindependentS20reviewпослеS19, connectedENedit/recheck/SHA;
+затемS21–S23. Timingunknown/интервалы/буферы/документы/windowsunknown,
+новыхdisplays/смысловыхсокращенийнет. ISO/activebank/RU/extractedнеизменны.

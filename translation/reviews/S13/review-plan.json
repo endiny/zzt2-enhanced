@@ -1,0 +1,4736 @@
+{
+  "segment": "S13",
+  "reviewer": "/root/reviewer independent C",
+  "author": "/root",
+  "date": "2026-11-28",
+  "stage": "JP_pre_read_only_no_EN_approval",
+  "counts": {
+    "MES": 114,
+    "unmarked": 150,
+    "item_scope_candidates": 52,
+    "new_items": 16,
+    "new_item_fields": 32,
+    "external_items": 36,
+    "external_fields": 72,
+    "external_documents": 2
+  },
+  "by_file": {
+    "MES": {
+      "M3_01_00.BIN": 20,
+      "M3_02_00.BIN": 35,
+      "M3_02_01.BIN": 59
+    },
+    "unmarked": {
+      "M3_01_00.BIN": 46,
+      "M3_02_00.BIN": 6,
+      "M3_02_01.BIN": 41,
+      "M3_03_00.BIN": 57
+    }
+  },
+  "JP_entries": [
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_000_EVE",
+      "category": "MES",
+      "jp": "そういえば今日どこかで\n式典があるんじゃなかったか？",
+      "raw_hex": "82bb82a482a282a682ce8da193fa82c782b182a982c50a8eae935482aa82a082e982f182b682e182c882a982c182bd82a98148",
+      "text_offset": 172496,
+      "text_pointer_offset": 148644,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_001_EVE",
+      "category": "MES",
+      "jp": "ああ、ジオフロンティア計画の…\nでしょう？",
+      "raw_hex": "82a082a08141835783498374838d83938365834283418c7689e682cc81630a82c582b582e582a48148",
+      "text_offset": 172592,
+      "text_pointer_offset": 148676,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_002_EVE",
+      "category": "MES",
+      "jp": "確か、韮沢ジオセクションでやってるって\nテレビで言ってたよ",
+      "raw_hex": "8a6d82a98141944291f283578349835a834e83568387839382c582e282c182c482e982c182c40a8365838c837282c58cbe82c182c482bd82e6",
+      "text_offset": 172672,
+      "text_pointer_offset": 148708,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_042_EVE",
+      "category": "MES",
+      "jp": "田辺知事も来てるのかなあ",
+      "raw_hex": "936395d3926d8e9682e0978882c482e982cc82a982c882a0",
+      "text_offset": 172768,
+      "text_pointer_offset": 148740,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_043_EVE",
+      "category": "MES",
+      "jp": "どうせ、私たちみたいな\n一般市民には関係のない話よ",
+      "raw_hex": "82c782a482b981418e8482bd82bf82dd82bd82a282c80a88ea94ca8e7396af82c982cd8ad68c5782cc82c882a2986282e6",
+      "text_offset": 172832,
+      "text_pointer_offset": 148772,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_003_EVE",
+      "category": "MES",
+      "jp": "韮沢ジオセクションか…",
+      "raw_hex": "944291f283578349835a834e83568387839382a98163",
+      "text_offset": 172928,
+      "text_pointer_offset": 148804,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_004_EVE",
+      "category": "MES",
+      "jp": "金払いのいい客が拾えそうだな…",
+      "raw_hex": "8be095a582a282cc82a282a28b7182aa8f4582a682bb82a482be82c88163",
+      "text_offset": 173152,
+      "text_pointer_offset": 148964,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_048_EVE",
+      "category": "MES",
+      "jp": "俺も田辺知事とやらに\n会ってみたいもんだな…",
+      "raw_hex": "89b482e0936395d3926d8e9682c682e282e782c90a89ef82c182c482dd82bd82a282e082f182be82c88163",
+      "text_offset": 173216,
+      "text_pointer_offset": 148996,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_049_EVE",
+      "category": "MES",
+      "jp": "式典か…\n高い酒が飲み放題なんだろうなあ…",
+      "raw_hex": "8eae935482a981630a8d8282a28ef082aa88f982dd95fa91e882c882f182be82eb82a482c882a08163",
+      "text_offset": 173296,
+      "text_pointer_offset": 149028,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_050_EVE",
+      "category": "MES",
+      "jp": "そろそろ　仕事でもするかな",
+      "raw_hex": "82bb82eb82bb82eb81408e648e9682c582e082b782e982a982c8",
+      "text_offset": 173120,
+      "text_pointer_offset": 149060,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_008_EVE",
+      "category": "MES",
+      "jp": "ああ！　運転手さん！　ちょうどよかった！",
+      "raw_hex": "82a082a081498140895e935d8ee882b382f18149814082bf82e582a482c782e682a982c182bd8149",
+      "text_offset": 173408,
+      "text_pointer_offset": 149092,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_009_EVE",
+      "category": "MES",
+      "jp": "？",
+      "raw_hex": "8148",
+      "text_offset": 173480,
+      "text_pointer_offset": 149124,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_010_EVE",
+      "category": "MES",
+      "jp": "い、急いでくれ！\n韮沢ジオセクションまで頼む！",
+      "raw_hex": "82a281418b7d82a282c582ad82ea81490a944291f283578349835a834e83568387839382dc82c5978a82de8149",
+      "text_offset": 173520,
+      "text_pointer_offset": 149156,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_011_EVE",
+      "category": "MES",
+      "jp": "あっ！　ここも…！ \nう、運転手さん！　急いで！",
+      "raw_hex": "82a082c18149814082b182b182e081638149200a82a48141895e935d8ee882b382f1814981408b7d82a282c58149",
+      "text_offset": 173600,
+      "text_pointer_offset": 149188,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_035_EVE",
+      "category": "MES",
+      "jp": "お、おい！　赤信号だぞ！",
+      "raw_hex": "82a8814182a882a28149814090d4904d8d8682be82bc8149",
+      "text_offset": 173680,
+      "text_pointer_offset": 149220,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_036_EVE",
+      "category": "MES",
+      "jp": "おい！　そっちは \n韮沢ジオセクションじゃないぞ！",
+      "raw_hex": "82a882a28149814082bb82c182bf82cd200a944291f283578349835a834e83568387839382b682e182c882a282bc8149",
+      "text_offset": 173744,
+      "text_pointer_offset": 149252,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_037_EVE",
+      "category": "MES",
+      "jp": "ぬわっ！　運転手さん　乱暴すぎるよ！",
+      "raw_hex": "82ca82ed82c181498140895e935d8ee882b382f181409790965c82b782ac82e982e68149",
+      "text_offset": 173840,
+      "text_pointer_offset": 149284,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_038_EVE",
+      "category": "MES",
+      "jp": "いたっ！　気をつけてくれよ！",
+      "raw_hex": "82a282bd82c1814981408b4382f082c282af82c482ad82ea82e68149",
+      "text_offset": 173920,
+      "text_pointer_offset": 149316,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_039_EVE",
+      "category": "MES",
+      "jp": "ひゃあ！　逆だよ　逆！",
+      "raw_hex": "82d082e182a0814981408b7482be82e681408b748149",
+      "text_offset": 173984,
+      "text_pointer_offset": 149348,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:MES_03_01_00_040_EVE",
+      "category": "MES",
+      "jp": "ひいっ！　スピード出しすぎだよ！",
+      "raw_hex": "82d082a282c18149814083588373815b83688f6f82b582b782ac82be82e68149",
+      "text_offset": 174048,
+      "text_pointer_offset": 149380,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_018_EVE",
+      "category": "MES",
+      "jp": "ああ、もうここでいい",
+      "raw_hex": "82a082a0814182e082a482b182b182c582a282a2",
+      "text_offset": 100192,
+      "text_pointer_offset": 71332,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_019_EVE",
+      "category": "MES",
+      "jp": "はい　お釣りはいいよ",
+      "raw_hex": "82cd82a2814082a892de82e882cd82a282a282e6",
+      "text_offset": 100256,
+      "text_pointer_offset": 71364,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_034_EVE",
+      "category": "MES",
+      "jp": "君は運転がうまいねえ　ありがとう",
+      "raw_hex": "8c4e82cd895e935d82aa82a482dc82a282cb82a6814082a082e882aa82c682a4",
+      "text_offset": 100320,
+      "text_pointer_offset": 71396,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_035_EVE",
+      "category": "MES",
+      "jp": "それじゃあ\n…急がないと…！",
+      "raw_hex": "82bb82ea82b682e182a00a81638b7d82aa82c882a282c681638149",
+      "text_offset": 100400,
+      "text_pointer_offset": 71428,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_024_EVE",
+      "category": "MES",
+      "jp": "ああ　ここでおりるよ\nすまないね　急がせちゃって",
+      "raw_hex": "82a082a0814082b182b182c582a882e882e982e60a82b782dc82c882a282cb81408b7d82aa82b982bf82e182c182c4",
+      "text_offset": 100464,
+      "text_pointer_offset": 71460,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_025_EVE",
+      "category": "MES",
+      "jp": "それじゃ",
+      "raw_hex": "82bb82ea82b682e1",
+      "text_offset": 100536,
+      "text_pointer_offset": 71492,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_026_EVE",
+      "category": "MES",
+      "jp": "まったく！　なんて運転だ！",
+      "raw_hex": "82dc82c182bd82ad8149814082c882f182c4895e935d82be8149",
+      "text_offset": 100592,
+      "text_pointer_offset": 71524,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_027_EVE",
+      "category": "MES",
+      "jp": "名前は？　[PIL,3][PIF,3]か！",
+      "raw_hex": "96bc914f82cd814881405b50494c2c335d5b5049462c335d82a98149",
+      "text_offset": 100656,
+      "text_pointer_offset": 71556,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_064_EVE",
+      "category": "MES",
+      "jp": "名前は？　[PIL,3][PIF,3]か！",
+      "raw_hex": "96bc914f82cd814881405b50494c2c335d5b5049462c335d82a98149",
+      "text_offset": 100656,
+      "text_pointer_offset": 71588,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_033_EVE",
+      "category": "MES",
+      "jp": "あとで会社に電話してやるからな！",
+      "raw_hex": "82a082c682c589ef8ed082c99364986282b582c482e282e982a982e782c88149",
+      "text_offset": 100752,
+      "text_pointer_offset": 71620,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_028_EVE",
+      "category": "MES",
+      "jp": "も、もう　ここで結構です\nはい　料金！",
+      "raw_hex": "82e0814182e082a4814082b182b182c58c8b8d5c82c582b70a82cd82a2814097bf8be08149",
+      "text_offset": 100832,
+      "text_pointer_offset": 71652,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_030_EVE",
+      "category": "MES",
+      "jp": "お客さん！　おつり…",
+      "raw_hex": "82a88b7182b382f18149814082a882c282e88163",
+      "text_offset": 100912,
+      "text_pointer_offset": 71684,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_031_EVE",
+      "category": "MES",
+      "jp": "運転手さん　梅川区の\n「レジデンス市ノ谷」までお願い　急いでね",
+      "raw_hex": "895e935d8ee882b382f18140947e90ec8be682cc0a8175838c83578366839383588e73836d924a817682dc82c582a88ae882a281408b7d82a282c582cb",
+      "text_offset": 100976,
+      "text_pointer_offset": 71716,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_036_EVE",
+      "category": "MES",
+      "jp": "ああっ！",
+      "raw_hex": "82a082a082c18149",
+      "text_offset": 101064,
+      "text_pointer_offset": 71748,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_037_EVE",
+      "category": "MES",
+      "jp": "どうしよう…",
+      "raw_hex": "82c782a482b582e682a48163",
+      "text_offset": 101112,
+      "text_pointer_offset": 71780,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_044_EVE",
+      "category": "MES",
+      "jp": "お客さん、どうしました？",
+      "raw_hex": "82a88b7182b382f1814182c782a482b582dc82b582bd8148",
+      "text_offset": 101248,
+      "text_pointer_offset": 71876,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_045_EVE",
+      "category": "MES",
+      "jp": "ごめんなさい\n持ち合わせが少ないみたい",
+      "raw_hex": "82b282df82f182c882b382a20a8e9d82bf8d8782ed82b982aa8fad82c882a282dd82bd82a2",
+      "text_offset": 101312,
+      "text_pointer_offset": 71908,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_046_EVE",
+      "category": "MES",
+      "jp": "…………",
+      "raw_hex": "8163816381638163",
+      "text_offset": 101384,
+      "text_pointer_offset": 71940,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_047_EVE",
+      "category": "MES",
+      "jp": "運転手さん　聞いてる？",
+      "raw_hex": "895e935d8ee882b382f1814095b782a282c482e98148",
+      "text_offset": 101440,
+      "text_pointer_offset": 71972,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_048_EVE",
+      "category": "MES",
+      "jp": "私、持ち合わせが足りないみたいなの",
+      "raw_hex": "8e8481418e9d82bf8d8782ed82b982aa91ab82e882c882a282dd82bd82a282c882cc",
+      "text_offset": 101504,
+      "text_pointer_offset": 72004,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_049_EVE",
+      "category": "MES",
+      "jp": "じゃあ降りてください",
+      "raw_hex": "82b682e182a08d7e82e882c482ad82be82b382a2",
+      "text_offset": 101760,
+      "text_pointer_offset": 72164,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_050_EVE",
+      "category": "MES",
+      "jp": "そんなこと言わないで…\nあ、そうだ！",
+      "raw_hex": "82bb82f182c882b182c68cbe82ed82c882a282c581630a82a0814182bb82a482be8149",
+      "text_offset": 101824,
+      "text_pointer_offset": 72196,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_051_EVE",
+      "category": "MES",
+      "jp": "向こうに着いたら　払ってくれる人が\nいるから　それでいいでしょう？",
+      "raw_hex": "8cfc82b182a482c9928582a282bd82e7814095a582c182c482ad82ea82e9906c82aa0a82a282e982a982e7814082bb82ea82c582a282a282c582b582e582a48148",
+      "text_offset": 101904,
+      "text_pointer_offset": 72228,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_052_EVE",
+      "category": "MES",
+      "jp": "じゃあ、目的地で　代わりに\n払ってくれる人はいませんか？",
+      "raw_hex": "82b682e182a0814196da9349926e82c5814091e382ed82e882c90a95a582c182c482ad82ea82e9906c82cd82a282dc82b982f182a98148",
+      "text_offset": 102016,
+      "text_pointer_offset": 72260,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_053_EVE",
+      "category": "MES",
+      "jp": "えっ！？　ああ、いるいるいる！\n大丈夫　ばっちり払ってくれるから",
+      "raw_hex": "82a682c181498148814082a082a0814182a282e982a282e982a282e981490a91e58fe49576814082ce82c182bf82e895a582c182c482ad82ea82e982a982e7",
+      "text_offset": 102112,
+      "text_pointer_offset": 72292,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_054_EVE",
+      "category": "MES",
+      "jp": "お客さん美人だし…",
+      "raw_hex": "82a88b7182b382f194fc906c82be82b58163",
+      "text_offset": 102208,
+      "text_pointer_offset": 72324,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_055_EVE",
+      "category": "MES",
+      "jp": "本当？　よく言われるの\nじゃあ、タダにしてくれる？",
+      "raw_hex": "967b93968148814082e682ad8cbe82ed82ea82e982cc0a82b682e182a08141835e835f82c982b582c482ad82ea82e98148",
+      "text_offset": 102272,
+      "text_pointer_offset": 72356,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_056_EVE",
+      "category": "MES",
+      "jp": "そういうわけにもいかなくてね",
+      "raw_hex": "82bb82a482a282a482ed82af82c982e082a282a982c882ad82c482cb",
+      "text_offset": 102368,
+      "text_pointer_offset": 72388,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_057_EVE",
+      "category": "MES",
+      "jp": "何よそれ、紛らわしいこと言わないでよ",
+      "raw_hex": "89bd82e682bb82ea814195b482e782ed82b582a282b182c68cbe82ed82c882a282c582e6",
+      "text_offset": 102432,
+      "text_pointer_offset": 72420,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_058_EVE",
+      "category": "MES",
+      "jp": "…あ、そうだ！",
+      "raw_hex": "816382a0814182bb82a482be8149",
+      "text_offset": 102504,
+      "text_pointer_offset": 72452,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_059_EVE",
+      "category": "MES",
+      "jp": "向こうに着いたら　払ってくれる人が\nいるから　それでいいでしょう？",
+      "raw_hex": "8cfc82b182a482c9928582a282bd82e7814095a582c182c482ad82ea82e9906c82aa0a82a282e982a982e7814082bb82ea82c582a282a282c582b582e582a48148",
+      "text_offset": 101904,
+      "text_pointer_offset": 72484,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_060_EVE",
+      "category": "MES",
+      "jp": "最初から\nタダ乗りするつもりだったんだろ？",
+      "raw_hex": "8dc58f8982a982e70a835e835f8fe682e882b782e982c282e082e882be82c182bd82f182be82eb8148",
+      "text_offset": 102592,
+      "text_pointer_offset": 72516,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_061_EVE",
+      "category": "MES",
+      "jp": "何言ってるの？\nそんなわけないじゃない",
+      "raw_hex": "89bd8cbe82c182c482e982cc81480a82bb82f182c882ed82af82c882a282b682e182c882a2",
+      "text_offset": 102672,
+      "text_pointer_offset": 72548,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_062_EVE",
+      "category": "MES",
+      "jp": "あ、そうだ　向こうに着いたら\n払ってくれる人がいるから大丈夫よ",
+      "raw_hex": "82a0814182bb82a482be81408cfc82b182a482c9928582a282bd82e70a95a582c182c482ad82ea82e9906c82aa82a282e982a982e791e58fe4957682e6",
+      "text_offset": 102752,
+      "text_pointer_offset": 72580,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:MES_03_02_00_063_EVE",
+      "category": "MES",
+      "jp": "じゃあ、梅川区の\n「レジデンス市ノ谷」まで　お願いね",
+      "raw_hex": "82b682e182a08141947e90ec8be682cc0a8175838c83578366839383588e73836d924a817682dc82c5814082a88ae882a282cb",
+      "text_offset": 102848,
+      "text_pointer_offset": 72612,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_023_EVE",
+      "category": "MES",
+      "jp": "ビックリしたわね\nさっ　急いでちょうだい",
+      "raw_hex": "83728362834e838a82b582bd82ed82cb0a82b382c181408b7d82a282c582bf82e582a482be82a2",
+      "text_offset": 267392,
+      "text_pointer_offset": 241780,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_024_EVE",
+      "category": "MES",
+      "jp": "きゃあっ！？",
+      "raw_hex": "82ab82e182a082c181498148",
+      "text_offset": 267464,
+      "text_pointer_offset": 241812,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_026_EVE",
+      "category": "MES",
+      "jp": "あ…！　…ちょっと見てくるわ\n待ってて",
+      "raw_hex": "82a0816381498140816382bf82e582c182c68ca982c482ad82e982ed0a91d282c182c482c4",
+      "text_offset": 267520,
+      "text_pointer_offset": 241844,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_083_EVE",
+      "category": "MES",
+      "jp": "（遅いな…）",
+      "raw_hex": "8169927882a282c88163816a",
+      "text_offset": 267592,
+      "text_pointer_offset": 241876,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_088_EVE",
+      "category": "MES",
+      "jp": "呼びに行った方がいいかな…",
+      "raw_hex": "8cc482d182c98d7382c182bd95fb82aa82a282a282a982c88163",
+      "text_offset": 267648,
+      "text_pointer_offset": 242036,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_089_EVE",
+      "category": "MES",
+      "jp": "ラジオでも聞くか",
+      "raw_hex": "83898357834982c582e095b782ad82a9",
+      "text_offset": 267680,
+      "text_pointer_offset": 242068,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_090_EVE",
+      "category": "MES",
+      "jp": "タバコでも吸うか…",
+      "raw_hex": "835e836f835282c582e08b7a82a482a98163",
+      "text_offset": 267712,
+      "text_pointer_offset": 242100,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_091_EVE",
+      "category": "MES",
+      "jp": "コーヒー牛乳でも飲むか…",
+      "raw_hex": "8352815b8371815b8b8d93fb82c582e088f982de82a98163",
+      "text_offset": 267744,
+      "text_pointer_offset": 242132,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_092_EVE",
+      "category": "MES",
+      "jp": "ふう…　まだ帰ってこないな…",
+      "raw_hex": "82d382a48163814082dc82be8b4182c182c482b182c882a282c88163",
+      "text_offset": 267904,
+      "text_pointer_offset": 242164,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_093_EVE",
+      "category": "MES",
+      "jp": "迎えに行った方がいいかな…",
+      "raw_hex": "8c7d82a682c98d7382c182bd95fb82aa82a282a282a982c88163",
+      "text_offset": 267968,
+      "text_pointer_offset": 242196,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_094_EVE",
+      "category": "MES",
+      "jp": "ええっ　本当に？\n私、今から彼に会おうと思ってたのに…",
+      "raw_hex": "82a682a682c18140967b939682c981480a8e8481418da182a982e794de82c989ef82a882a482c68e7682c182c482bd82cc82c98163",
+      "text_offset": 268032,
+      "text_pointer_offset": 242228,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_095_EVE",
+      "category": "MES",
+      "jp": "それで…　犯人は…？",
+      "raw_hex": "82bb82ea82c58163814094c6906c82cd81638148",
+      "text_offset": 268128,
+      "text_pointer_offset": 242260,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_096_EVE",
+      "category": "MES",
+      "jp": "留置所にいるよ　…これは\n内緒の話なんだけど…",
+      "raw_hex": "97af92758f8a82c982a282e982e68140816382b182ea82cd0a93e08f8f82cc986282c882f182be82af82c78163",
+      "text_offset": 268192,
+      "text_pointer_offset": 242292,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_097_EVE",
+      "category": "MES",
+      "jp": "なになに？",
+      "raw_hex": "82c882c982c882c98148",
+      "text_offset": 268264,
+      "text_pointer_offset": 242324,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_098_EVE",
+      "category": "MES",
+      "jp": "犯人は、被害者の妹らしいぜ…！",
+      "raw_hex": "94c6906c82cd814194ed8a518ed282cc968582e782b582a282ba81638149",
+      "text_offset": 268320,
+      "text_pointer_offset": 242356,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_099_EVE",
+      "category": "MES",
+      "jp": "妹が！？　どうして…？",
+      "raw_hex": "968582aa81498148814082c782a482b582c481638148",
+      "text_offset": 268384,
+      "text_pointer_offset": 242388,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_100_EVE",
+      "category": "MES",
+      "jp": "分からない　今のところ\n本人は犯行を否定しているけど…",
+      "raw_hex": "95aa82a982e782c882a281408da182cc82c682b182eb0a967b906c82cd94c68d7382f094db92e882b582c482a282e982af82c78163",
+      "text_offset": 268448,
+      "text_pointer_offset": 242420,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_101_EVE",
+      "category": "MES",
+      "jp": "分からない　犯人は\n別にいると言っているけど…",
+      "raw_hex": "95aa82a982e782c882a2814094c6906c82cd0a95ca82c982a282e982c68cbe82c182c482a282e982af82c78163",
+      "text_offset": 268544,
+      "text_pointer_offset": 242452,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_102_EVE",
+      "category": "MES",
+      "jp": "財産目当てだと自白しているよ\n彼の収入はかなりのものだったようだしね",
+      "raw_hex": "8de08e5996da939682c482be82c68ea9949282b582c482a282e982e60a94de82cc8efb93fc82cd82a982c882e882cc82e082cc82be82c182bd82e682a482be82b582cb",
+      "text_offset": 268624,
+      "text_pointer_offset": 242484,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_103_EVE",
+      "category": "MES",
+      "jp": "ふむ…　そうなの…",
+      "raw_hex": "82d382de8163814082bb82a482c882cc8163",
+      "text_offset": 268736,
+      "text_pointer_offset": 242516,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_104_EVE",
+      "category": "MES",
+      "jp": "このままマンションに行くか、それとも\n勤め先の方に行くか、どうしようかなあ…",
+      "raw_hex": "82b182cc82dc82dc837d839383568387839382c98d7382ad82a9814182bb82ea82c682e00a8bce82df90e682cc95fb82c98d7382ad82a9814182c782a482b582e682a482a982c882a08163",
+      "text_offset": 268800,
+      "text_pointer_offset": 242548,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_105_EVE",
+      "category": "MES",
+      "jp": "この事件には、あまり首を突っ込まない方が\nいいと思うけどなあ",
+      "raw_hex": "82b182cc8e968c8f82c982cd814182a082dc82e88ef182f093cb82c18d9e82dc82c882a295fb82aa0a82a282a282c68e7682a482af82c782c882a0",
+      "text_offset": 268912,
+      "text_pointer_offset": 242580,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_106_EVE",
+      "category": "MES",
+      "jp": "それに羽代川が決壊してるんだ",
+      "raw_hex": "82bb82ea82c9894891e390ec82aa8c8889f382b582c482e982f182be",
+      "text_offset": 269008,
+      "text_pointer_offset": 242612,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_107_EVE",
+      "category": "MES",
+      "jp": "お前さんも\n早く避難した方がいいんじゃないか？",
+      "raw_hex": "82a8914f82b382f182e00a918182ad94f093ef82b582bd95fb82aa82a282a282f182b682e182c882a282a98148",
+      "text_offset": 269072,
+      "text_pointer_offset": 242644,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_108_EVE",
+      "category": "MES",
+      "jp": "私？　私なら大丈夫　ほら",
+      "raw_hex": "8e84814881408e8482c882e791e58fe49576814082d982e7",
+      "text_offset": 269152,
+      "text_pointer_offset": 242676,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_109_EVE",
+      "category": "MES",
+      "jp": "（この女…\n何かを調べているようだが…）",
+      "raw_hex": "816982b182cc8f9781630a89bd82a982f092b282d782c482a282e982e682a482be82aa8163816a",
+      "text_offset": 269216,
+      "text_pointer_offset": 242708,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_114_EVE",
+      "category": "MES",
+      "jp": "これは面白いことになってきたな…！",
+      "raw_hex": "82b182ea82cd96ca949282a282b182c682c982c882c182c482ab82bd82c881638149",
+      "text_offset": 269296,
+      "text_pointer_offset": 242868,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_115_EVE",
+      "category": "MES",
+      "jp": "ね、こんな頼もしそうな人がいるから\n大丈夫よ",
+      "raw_hex": "82cb814182b182f182c8978a82e082b582bb82a482c8906c82aa82a282e982a982e70a91e58fe4957682e6",
+      "text_offset": 269504,
+      "text_pointer_offset": 242900,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_116_EVE",
+      "category": "MES",
+      "jp": "これは面倒なことになってきたな…",
+      "raw_hex": "82b182ea82cd96ca937c82c882b182c682c982c882c182c482ab82bd82c88163",
+      "text_offset": 269344,
+      "text_pointer_offset": 242932,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_117_EVE",
+      "category": "MES",
+      "jp": "ちょっと神経質そうだけど、\n頼りになりそうでしょ？",
+      "raw_hex": "82bf82e582c182c6905f8c6f8ebf82bb82a482be82af82c781410a978a82e882c982c882e882bb82a482c582b582e58148",
+      "text_offset": 269616,
+      "text_pointer_offset": 242964,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_118_EVE",
+      "category": "MES",
+      "jp": "この女、一体何者だ…？",
+      "raw_hex": "82b182cc8f97814188ea91cc89bd8ed282be81638148",
+      "text_offset": 269392,
+      "text_pointer_offset": 242996,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_119_EVE",
+      "category": "MES",
+      "jp": "ほら、ちょっと恐そうだけど\n頼りになりそうでしょ？",
+      "raw_hex": "82d982e7814182bf82e582c182c68bb082bb82a482be82af82c70a978a82e882c982c882e882bb82a482c582b582e58148",
+      "text_offset": 269744,
+      "text_pointer_offset": 243028,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_120_EVE",
+      "category": "MES",
+      "jp": "この警官がタクシー代を\n立て替えてくれるのか…？",
+      "raw_hex": "82b182cc8c788aaf82aa835e834e8356815b91e382f00a97a782c491d682a682c482ad82ea82e982cc82a981638148",
+      "text_offset": 269840,
+      "text_pointer_offset": 243060,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_121_EVE",
+      "category": "MES",
+      "jp": "ね、こんな頼もしそうな人がいるから\n大丈夫よ",
+      "raw_hex": "82cb814182b182f182c8978a82e082b582bb82a482c8906c82aa82a282e982a982e70a91e58fe4957682e6",
+      "text_offset": 269504,
+      "text_pointer_offset": 243092,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_124_EVE",
+      "category": "MES",
+      "jp": "さあ、行きましょうか",
+      "raw_hex": "82b382a081418d7382ab82dc82b582e582a482a9",
+      "text_offset": 269952,
+      "text_pointer_offset": 243124,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_048_EVE",
+      "category": "MES",
+      "jp": "熱っ…！　どうしよう…\nこれじゃ…　他に出口は…？",
+      "raw_hex": "944d82c181638149814082c782a482b582e682a481630a82b182ea82b682e18163814091bc82c98f6f8cfb82cd81638148",
+      "text_offset": 270016,
+      "text_pointer_offset": 243156,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_125_EVE",
+      "category": "MES",
+      "jp": "ゴホッゴホッ…",
+      "raw_hex": "8353837a83628353837a83628163",
+      "text_offset": 270104,
+      "text_pointer_offset": 243188,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_126_EVE",
+      "category": "MES",
+      "jp": "ゴホッゴホッ…",
+      "raw_hex": "8353837a83628353837a83628163",
+      "text_offset": 270104,
+      "text_pointer_offset": 243252,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_127_EVE",
+      "category": "MES",
+      "jp": "ふう…　ひどい目にあったわ…",
+      "raw_hex": "82d382a48163814082d082c782a296da82c982a082c182bd82ed8163",
+      "text_offset": 270224,
+      "text_pointer_offset": 243284,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_128_EVE",
+      "category": "MES",
+      "jp": "さあ！　行きましょう！",
+      "raw_hex": "82b382a0814981408d7382ab82dc82b582e582a48149",
+      "text_offset": 270288,
+      "text_pointer_offset": 243316,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_129_EVE",
+      "category": "MES",
+      "jp": "確か、行き先は…",
+      "raw_hex": "8a6d82a981418d7382ab90e682cd8163",
+      "text_offset": 270352,
+      "text_pointer_offset": 243348,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_134_EVE",
+      "category": "MES",
+      "jp": "梅川区のレジデンス市ノ谷でしたね",
+      "raw_hex": "947e90ec8be682cc838c83578366839383588e73836d924a82c582b582bd82cb",
+      "text_offset": 270416,
+      "text_pointer_offset": 243508,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_135_EVE",
+      "category": "MES",
+      "jp": "さすが！　タクシーの運転手さんね\nちゃんと覚えてたのね",
+      "raw_hex": "82b382b782aa81498140835e834e8356815b82cc895e935d8ee882b382f182cb0a82bf82e182f182c68a6f82a682c482bd82cc82cb",
+      "text_offset": 270608,
+      "text_pointer_offset": 243540,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_136_EVE",
+      "category": "MES",
+      "jp": "韮沢区の韮沢ジオセクションでしたね",
+      "raw_hex": "944291f28be682cc944291f283578349835a834e83568387839382c582b582bd82cb",
+      "text_offset": 270464,
+      "text_pointer_offset": 243572,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_137_EVE",
+      "category": "MES",
+      "jp": "違うわよ！　それはさっきいた所でしょう！\n梅川区のレジデンス市ノ谷よ！",
+      "raw_hex": "88e182a482ed82e68149814082bb82ea82cd82b382c182ab82a282bd8f8a82c582b582e582a481490a947e90ec8be682cc838c83578366839383588e73836d924a82e68149",
+      "text_offset": 270736,
+      "text_pointer_offset": 243604,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_138_EVE",
+      "category": "MES",
+      "jp": "中央区のメディアタワーでしたね",
+      "raw_hex": "9286899b8be682cc8381836683428341835e838f815b82c582b582bd82cb",
+      "text_offset": 270512,
+      "text_pointer_offset": 243636,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_139_EVE",
+      "category": "MES",
+      "jp": "違うわよ！　観光に行くわけじゃないわよ！\n梅川区のレジデンス市ノ谷よ！",
+      "raw_hex": "88e182a482ed82e6814981408acf8cf582c98d7382ad82ed82af82b682e182c882a282ed82e681490a947e90ec8be682cc838c83578366839383588e73836d924a82e68149",
+      "text_offset": 270880,
+      "text_pointer_offset": 243668,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_140_EVE",
+      "category": "MES",
+      "jp": "蓮野区の富坂商業高校でしたね",
+      "raw_hex": "984096ec8be682cc95788de28fa48bc68d828d5a82c582b582bd82cb",
+      "text_offset": 270544,
+      "text_pointer_offset": 243700,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_141_EVE",
+      "category": "MES",
+      "jp": "違うわよ！　何言ってるの！\n梅川区のレジデンス市ノ谷よ！",
+      "raw_hex": "88e182a482ed82e68149814089bd8cbe82c182c482e982cc81490a947e90ec8be682cc838c83578366839383588e73836d924a82e68149",
+      "text_offset": 271024,
+      "text_pointer_offset": 243732,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_142_EVE",
+      "category": "MES",
+      "jp": "さあ！　行きましょう！",
+      "raw_hex": "82b382a0814981408d7382ab82dc82b582e582a48149",
+      "text_offset": 270288,
+      "text_pointer_offset": 243764,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_051_EVE",
+      "category": "MES",
+      "jp": "そこのあなた！",
+      "raw_hex": "82bb82b182cc82a082c882bd8149",
+      "text_offset": 271144,
+      "text_pointer_offset": 243796,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_052_EVE",
+      "category": "MES",
+      "jp": "道路が水没する可能性があります！\n車で移動するのは危険ですよ！",
+      "raw_hex": "93b9984882aa9085967682b782e989c2945c90ab82aa82a082e882dc82b781490a8ed482c588da93ae82b782e982cc82cd8aeb8caf82c582b782e68149",
+      "text_offset": 271200,
+      "text_pointer_offset": 243828,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_143_EVE",
+      "category": "MES",
+      "jp": "さぁ！　こちらへ避難してください！",
+      "raw_hex": "82b3829f8149814082b182bf82e782d694f093ef82b582c482ad82be82b382a28149",
+      "text_offset": 271296,
+      "text_pointer_offset": 243860,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_146_EVE",
+      "category": "MES",
+      "jp": "（…本当に、あの客をおいて\n脱出していいんだろうか…？）",
+      "raw_hex": "81698163967b939682c9814182a082cc8b7182f082a882a282c40a92458f6f82b582c482a282a282f182be82eb82a482a981638148816a",
+      "text_offset": 271440,
+      "text_pointer_offset": 243956,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_053_EVE",
+      "category": "MES",
+      "jp": "きゃあああああ",
+      "raw_hex": "82ab82e182a082a082a082a082a0",
+      "text_offset": 271624,
+      "text_pointer_offset": 244052,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_054_EVE",
+      "category": "MES",
+      "jp": "いや、客が待ってるんだ\n放っていくわけにもいかないんでな",
+      "raw_hex": "82a282e281418b7182aa91d282c182c482e982f182be0a95fa82c182c482a282ad82ed82af82c982e082a282a982c882a282f182c582c8",
+      "text_offset": 271680,
+      "text_pointer_offset": 244084,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_150_EVE",
+      "category": "MES",
+      "jp": "えっ…？　そ、そうですか…",
+      "raw_hex": "82a682c181638148814082bb814182bb82a482c582b782a98163",
+      "text_offset": 271776,
+      "text_pointer_offset": 244116,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_151_EVE",
+      "category": "MES",
+      "jp": "とにかく、危険なのには違いないですから\n避難してくださいよ！",
+      "raw_hex": "82c682c982a982ad81418aeb8caf82c882cc82c982cd88e182a282c882a282c582b782a982e70a94f093ef82b582c482ad82be82b382a282e68149",
+      "text_offset": 271840,
+      "text_pointer_offset": 244148,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:MES_03_02_01_153_EVE",
+      "category": "MES",
+      "jp": "………",
+      "raw_hex": "816381638163",
+      "text_offset": 272784,
+      "text_pointer_offset": 244884,
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024560",
+      "category": "unmarked",
+      "jp": "金払いのいい客が拾えそうだな",
+      "raw_hex": "8be095a582a282cc82a282a28b7182aa8f4582a682bb82a482be82c8",
+      "offset": 172992,
+      "pointer_offsets": [
+        148836
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024580",
+      "category": "unmarked",
+      "jp": "俺も田辺知事とやらに会ってみたいもんだな",
+      "raw_hex": "89b482e0936395d3926d8e9682c682e282e782c989ef82c182c482dd82bd82a282e082f182be82c8",
+      "offset": 173024,
+      "pointer_offsets": [
+        148868
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000245A0",
+      "category": "unmarked",
+      "jp": "式典か…　高い酒が飲み放題なんだろうなあ…",
+      "raw_hex": "8eae935482a9816381408d8282a28ef082aa88f982dd95fa91e882c882f182be82eb82a482c882a08163",
+      "offset": 173072,
+      "pointer_offsets": [
+        148900
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000245C0",
+      "category": "unmarked",
+      "jp": "そろそろ　仕事でもするかな",
+      "raw_hex": "82bb82eb82bb82eb81408e648e9682c582e082b782e982a982c8",
+      "offset": 173120,
+      "pointer_offsets": [
+        148932
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000247A0",
+      "category": "unmarked",
+      "jp": "お客さん！\nお勘定してから外に出てください！",
+      "raw_hex": "82a88b7182b382f181490a82a88aa892e882b582c482a982e78a4f82c98f6f82c482ad82be82b382a28149",
+      "offset": 174128,
+      "pointer_offsets": [
+        149412
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000247C0",
+      "category": "unmarked",
+      "jp": "こちらに入ってこないでください\n警察呼びますよ！？",
+      "raw_hex": "82b182bf82e782c993fc82c182c482b182c882a282c582ad82be82b382a20a8c788e408cc482d182dc82b782e681498148",
+      "offset": 174176,
+      "pointer_offsets": [
+        149444
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000247E0",
+      "category": "unmarked",
+      "jp": "お客さん！\nそこには入らないでください",
+      "raw_hex": "82a88b7182b382f181490a82bb82b182c982cd93fc82e782c882a282c582ad82be82b382a2",
+      "offset": 174240,
+      "pointer_offsets": [
+        149476
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024800",
+      "category": "unmarked",
+      "jp": "いらっしゃいませー",
+      "raw_hex": "82a282e782c182b582e182a282dc82b9815b",
+      "offset": 174288,
+      "pointer_offsets": [
+        149508
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024820",
+      "category": "unmarked",
+      "jp": "期間限定『マグロまん』はいかがですか？",
+      "raw_hex": "8afa8ad48cc092e88177837d834f838d82dc82f1817882cd82a282a982aa82c582b782a98148",
+      "offset": 174320,
+      "pointer_offsets": [
+        149540
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024840",
+      "category": "unmarked",
+      "jp": "ご家族にクリスマスケーキはいかがですか？",
+      "raw_hex": "82b289c691b082c9834e838a8358837d83588350815b834c82cd82a282a982aa82c582b782a98148",
+      "offset": 174368,
+      "pointer_offsets": [
+        149572
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024860",
+      "category": "unmarked",
+      "jp": "ありがとうございました",
+      "raw_hex": "82a082e882aa82c682a482b282b482a282dc82b582bd",
+      "offset": 174416,
+      "pointer_offsets": [
+        149604
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024880",
+      "category": "unmarked",
+      "jp": "ねぇ　まさか今日の夕食コンビニで\nすまそうなんて思ってないでしょうね",
+      "raw_hex": "82cb82a5814082dc82b382a98da193fa82cc975b9048835283938372836a82c50a82b782dc82bb82a482c882f182c48e7682c182c482c882a282c582b582e582a482cb",
+      "offset": 174448,
+      "pointer_offsets": [
+        149636
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000248A0",
+      "category": "unmarked",
+      "jp": "え？　いや　ほら\nケーキもシャンパンも揃うかなと…",
+      "raw_hex": "82a68148814082a282e2814082d982e70a8350815b834c82e08356838383938370839382e091b582a482a982c882c68163",
+      "offset": 174528,
+      "pointer_offsets": [
+        149668
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000248C0",
+      "category": "unmarked",
+      "jp": "うーん…　ジオくんせんべい　にすべきか\nそれとも　ジオくんあられか…",
+      "raw_hex": "82a4815b82f1816381408357834982ad82f182b982f182d782a2814082c982b782d782ab82a90a82bb82ea82c682e081408357834982ad82f182a082e782ea82a98163",
+      "offset": 174592,
+      "pointer_offsets": [
+        149700
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000248E0",
+      "category": "unmarked",
+      "jp": "さぁ　今日は食って飲んで騒ぐぞー！\nおごってくれるんだよな？　な？",
+      "raw_hex": "82b3829f81408da193fa82cd904882c182c488f982f182c5919b82ae82bc815b81490a82a882b282c182c482ad82ea82e982f182be82e682c88148814082c88148",
+      "offset": 174672,
+      "pointer_offsets": [
+        149732
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024900",
+      "category": "unmarked",
+      "jp": "はぁ…　プレゼントだけとられたからって…",
+      "raw_hex": "82cd829f816381408376838c835b8393836782be82af82c682e782ea82bd82a982e782c182c48163",
+      "offset": 174752,
+      "pointer_offsets": [
+        149764
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024920",
+      "category": "unmarked",
+      "jp": "なぁ！　ウイスキーあと２本いいだろ？\nお前は日本酒の方がいいか？",
+      "raw_hex": "82c8829f81498140834583438358834c815b82a082c68251967b82a282a282be82eb81480a82a8914f82cd93fa967b8ef082cc95fb82aa82a282a282a98148",
+      "offset": 174800,
+      "pointer_offsets": [
+        149796
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024940",
+      "category": "unmarked",
+      "jp": "はぁ…　好きにしてくれ…",
+      "raw_hex": "82cd829f816381408d4482ab82c982b582c482ad82ea8163",
+      "offset": 174864,
+      "pointer_offsets": [
+        149828
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024960",
+      "category": "unmarked",
+      "jp": "どうも羽代川の水位が\nすごくあがっているみたいなんだ",
+      "raw_hex": "82c782a482e0894891e390ec82cc908588ca82aa0a82b782b282ad82a082aa82c182c482a282e982dd82bd82a282c882f182be",
+      "offset": 174896,
+      "pointer_offsets": [
+        149860
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024980",
+      "category": "unmarked",
+      "jp": "すごいことになっているといいなぁ\nワクワクするなぁ",
+      "raw_hex": "82b782b282a282b182c682c982c882c182c482a282e982c682a282a282c8829f0a838f834e838f834e82b782e982c8829f",
+      "offset": 174960,
+      "pointer_offsets": [
+        149892
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000249A0",
+      "category": "unmarked",
+      "jp": "今日は雨に打たれて歩きたいんだ…\nう…　うう…",
+      "raw_hex": "8da193fa82cd894a82c991c582bd82ea82c495e082ab82bd82a282f182be81630a82a48163814082a482a48163",
+      "offset": 175024,
+      "pointer_offsets": [
+        149924
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000249C0",
+      "category": "unmarked",
+      "jp": "道路に水が溢れてきてるみたいだけど…\n大丈夫かしら…",
+      "raw_hex": "93b9984882c9908582aa88ec82ea82c482ab82c482e982dd82bd82a282be82af82c781630a91e58fe4957682a982b582e78163",
+      "offset": 175072,
+      "pointer_offsets": [
+        149956
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x000249E0",
+      "category": "unmarked",
+      "jp": "開くかな…",
+      "raw_hex": "8a4a82ad82a982c88163",
+      "offset": 175128,
+      "pointer_offsets": [
+        149988
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024A00",
+      "category": "unmarked",
+      "jp": "冷凍食品が陳列されている\nタクシーに電子レンジでもあればな…",
+      "raw_hex": "97e293809048956982aa92c297f182b382ea82c482a282e90a835e834e8356815b82c993648e71838c8393835782c582e082a082ea82ce82c88163",
+      "offset": 175152,
+      "pointer_offsets": [
+        150020
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024A20",
+      "category": "unmarked",
+      "jp": "期間限定のビールか…\nさすがに今はやめておくか…",
+      "raw_hex": "8afa8ad48cc092e882cc8372815b838b82a981630a82b382b782aa82c98da182cd82e282df82c482a882ad82a98163",
+      "offset": 175216,
+      "pointer_offsets": [
+        150052
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024A40",
+      "category": "unmarked",
+      "jp": "プリンか…\nあまりおいしそうじゃないな",
+      "raw_hex": "8376838a839382a981630a82a082dc82e882a882a282b582bb82a482b682e182c882a282c8",
+      "offset": 175264,
+      "pointer_offsets": [
+        150084
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024A60",
+      "category": "unmarked",
+      "jp": "かわりばえのしない弁当がおいてある\nいいかげん食べ飽きたな…",
+      "raw_hex": "82a982ed82e882ce82a682cc82b582c882a295d9939682aa82a882a282c482a082e90a82a282a282a982b082f1904882d7964f82ab82bd82c88163",
+      "offset": 175312,
+      "pointer_offsets": [
+        150116
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024A80",
+      "category": "unmarked",
+      "jp": "みたらし団子か…\nたまに食べたくなるんだよな",
+      "raw_hex": "82dd82bd82e782b592638e7182a981630a82bd82dc82c9904882d782bd82ad82c882e982f182be82e682c8",
+      "offset": 175376,
+      "pointer_offsets": [
+        150148
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024AA0",
+      "category": "unmarked",
+      "jp": "”ジオチップス”…\nなんでもつくってるんだな…",
+      "raw_hex": "8168835783498360836283768358816881630a82c882f182c582e082c282ad82c182c482e982f182be82c88163",
+      "offset": 175424,
+      "pointer_offsets": [
+        150180
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024AC0",
+      "category": "unmarked",
+      "jp": "洗剤か…　そういえば\n洗濯物たまってたな…",
+      "raw_hex": "90f48ddc82a98163814082bb82a482a282a682ce0a90f491f395a882bd82dc82c182c482bd82c88163",
+      "offset": 175472,
+      "pointer_offsets": [
+        150212
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024AE0",
+      "category": "unmarked",
+      "jp": "お、このパンまだ売ってたのか\n癖になる不味さなんだよな　これが",
+      "raw_hex": "82a8814182b182cc8370839382dc82be948482c182c482bd82cc82a90a95c882c982c882e9957396a182b382c882f182be82e682c8814082b182ea82aa",
+      "offset": 175520,
+      "pointer_offsets": [
+        150244
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024B00",
+      "category": "unmarked",
+      "jp": "食玩か…　興味はないな…\nん？　いや　まて…　これは…",
+      "raw_hex": "90488adf82a9816381408bbb96a182cd82c882a282c881630a82f18148814082a282e2814082dc82c48163814082b182ea82cd8163",
+      "offset": 175584,
+      "pointer_offsets": [
+        150276
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024B20",
+      "category": "unmarked",
+      "jp": "のど用スプレーか…\n効くのかな…",
+      "raw_hex": "82cc82c7977083588376838c815b82a981630a8cf882ad82cc82a982c88163",
+      "offset": 175648,
+      "pointer_offsets": [
+        150308
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024B40",
+      "category": "unmarked",
+      "jp": "つまみ用の菓子がおいてある\nとくに買わなくてもいいな…",
+      "raw_hex": "82c282dc82dd977082cc89d98e7182aa82a882a282c482a082e90a82c682ad82c9948382ed82c882ad82c482e082a282a282c88163",
+      "offset": 175680,
+      "pointer_offsets": [
+        150340
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024B60",
+      "category": "unmarked",
+      "jp": "健康と美容のサプリメントか…\nビタミンはいるよな",
+      "raw_hex": "8c928d4e82c694fc976582cc83548376838a83818393836782a981630a8372835e837e839382cd82a282e982e682c8",
+      "offset": 175744,
+      "pointer_offsets": [
+        150372
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024B80",
+      "category": "unmarked",
+      "jp": "靴下やタオルがおいてある\n便利になったもんだ",
+      "raw_hex": "8c4389ba82e2835e8349838b82aa82a882a282c482a082e90a95d6979882c982c882c182bd82e082f182be",
+      "offset": 175792,
+      "pointer_offsets": [
+        150404
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024BA0",
+      "category": "unmarked",
+      "jp": "う…　”ジオチョコ”…\nジオくんの立体型チョコか…",
+      "raw_hex": "82a481638140816883578349836083878352816881630a8357834982ad82f182cc97a791cc8c5e83608387835282a98163",
+      "offset": 175840,
+      "pointer_offsets": [
+        150436
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024BC0",
+      "category": "unmarked",
+      "jp": "”ジオヌードル”か…\n売れてるみたいだな",
+      "raw_hex": "816883578349836b815b8368838b816882a981630a948482ea82c482e982dd82bd82a282be82c8",
+      "offset": 175904,
+      "pointer_offsets": [
+        150468
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024BE0",
+      "category": "unmarked",
+      "jp": "”ジオ美容パック”？\nただの泥じゃないのか…？",
+      "raw_hex": "81688357834994fc976583708362834e816881480a82bd82be82cc934482b682e182c882a282cc82a981638148",
+      "offset": 175952,
+      "pointer_offsets": [
+        150500
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024C00",
+      "category": "unmarked",
+      "jp": "一般的な雑誌が置いてある\nここは気にしなくていいだろう",
+      "raw_hex": "88ea94ca934982c88e478e8f82aa927582a282c482a082e90a82b182b182cd8b4382c982b582c882ad82c482a282a282be82eb82a4",
+      "offset": 176000,
+      "pointer_offsets": [
+        150532
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024C20",
+      "category": "unmarked",
+      "jp": "この棚の雑誌は成人向けだ\n今度はどれをみるかな…",
+      "raw_hex": "82b182cc924982cc8e478e8f82cd90ac906c8cfc82af82be0a8da1937882cd82c782ea82f082dd82e982a982c88163",
+      "offset": 176064,
+      "pointer_offsets": [
+        150564
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024C40",
+      "category": "unmarked",
+      "jp": "アイスの陳列ケースだ\n色々な種類のアイスが入っている",
+      "raw_hex": "83418343835882cc92c297f18350815b835882be0a9046815882c88eed97de82cc83418343835882aa93fc82c182c482a282e9",
+      "offset": 176112,
+      "pointer_offsets": [
+        150596
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024C60",
+      "category": "unmarked",
+      "jp": "おでんか…\nここのは結構うまいからなぁ",
+      "raw_hex": "82a882c582f182a981630a82b182b182cc82cd8c8b8d5c82a482dc82a282a982e782c8829f",
+      "offset": 176176,
+      "pointer_offsets": [
+        150628
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024C80",
+      "category": "unmarked",
+      "jp": "ポットが置いてある\nいつもカップめんで世話になっている",
+      "raw_hex": "837c8362836782aa927582a282c482a082e90a82a282c282e0834a8362837682df82f182c590a2986282c982c882c182c482a282e9",
+      "offset": 176224,
+      "pointer_offsets": [
+        150660
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024CA0",
+      "category": "unmarked",
+      "jp": "ホットドリンクのケースだ\nお茶がうまそうだ…",
+      "raw_hex": "837a836283678368838a8393834e82cc8350815b835882be0a82a8928382aa82a482dc82bb82a482be8163",
+      "offset": 176288,
+      "pointer_offsets": [
+        150692
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "key": "M3_01_00.BIN:record@0x00024CC0",
+      "category": "unmarked",
+      "jp": "中華まんが並んでいる\n結構キワモノも売れているみたいだ…",
+      "raw_hex": "928689d882dc82f182aa95c082f182c582a282e90a8c8b8d5c834c838f8382836d82e0948482ea82c482a282e982dd82bd82a282be8163",
+      "offset": 176336,
+      "pointer_offsets": [
+        150724
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:record@0x00011880",
+      "category": "unmarked",
+      "jp": "お客さん、どうしました？　と聞く",
+      "raw_hex": "82a88b7182b382f1814182c782a482b582dc82b582bd8148814082c695b782ad",
+      "offset": 101168,
+      "pointer_offsets": [
+        71812
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:record@0x000118A0",
+      "category": "unmarked",
+      "jp": "やっかいそうなので黙っている",
+      "raw_hex": "82e282c182a982a282bb82a482c882cc82c596d982c182c482a282e9",
+      "offset": 101216,
+      "pointer_offsets": [
+        71844
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:record@0x00011960",
+      "category": "unmarked",
+      "jp": "じゃあ降りてください　とすごむ",
+      "raw_hex": "82b682e182a08d7e82e882c482ad82be82b382a2814082c682b782b282de",
+      "offset": 101584,
+      "pointer_offsets": [
+        72036
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:record@0x00011980",
+      "category": "unmarked",
+      "jp": "目的地で払ってくれる人はいませんか？",
+      "raw_hex": "96da9349926e82c595a582c182c482ad82ea82e9906c82cd82a282dc82b982f182a98148",
+      "offset": 101616,
+      "pointer_offsets": [
+        72068
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:record@0x000119A0",
+      "category": "unmarked",
+      "jp": "お客さん美人だし、タダにしてあげたいんだけど…",
+      "raw_hex": "82a88b7182b382f194fc906c82be82b58141835e835f82c982b582c482a082b082bd82a282f182be82af82c78163",
+      "offset": 101664,
+      "pointer_offsets": [
+        72100
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "key": "M3_02_00.BIN:record@0x000119C0",
+      "category": "unmarked",
+      "jp": "最初からタダ乗りするつもりだったんだろ？",
+      "raw_hex": "8dc58f8982a982e7835e835f8fe682e882b782e982c282e082e882be82c182bd82f182be82eb8148",
+      "offset": 101712,
+      "pointer_offsets": [
+        72132
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B0F0",
+      "category": "unmarked",
+      "jp": "呼びに行った方がいいかな…",
+      "raw_hex": "8cc482d182c98d7382c182bd95fb82aa82a282a282a982c88163",
+      "offset": 267648,
+      "pointer_offsets": [
+        241908
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B110",
+      "category": "unmarked",
+      "jp": "ラジオでも聞くか",
+      "raw_hex": "83898357834982c582e095b782ad82a9",
+      "offset": 267680,
+      "pointer_offsets": [
+        241940
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B130",
+      "category": "unmarked",
+      "jp": "タバコでも吸うか…",
+      "raw_hex": "835e836f835282c582e08b7a82a482a98163",
+      "offset": 267712,
+      "pointer_offsets": [
+        241972
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B150",
+      "category": "unmarked",
+      "jp": "コーヒー牛乳でも飲むか…",
+      "raw_hex": "8352815b8371815b8b8d93fb82c582e088f982de82a98163",
+      "offset": 267744,
+      "pointer_offsets": [
+        242004
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B430",
+      "category": "unmarked",
+      "jp": "これは面白いことになってきたな…！",
+      "raw_hex": "82b182ea82cd96ca949282a282b182c682c982c882c182c482ab82bd82c881638149",
+      "offset": 269296,
+      "pointer_offsets": [
+        242740
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B450",
+      "category": "unmarked",
+      "jp": "これは面倒なことになってきたな…",
+      "raw_hex": "82b182ea82cd96ca937c82c882b182c682c982c882c182c482ab82bd82c88163",
+      "offset": 269344,
+      "pointer_offsets": [
+        242772
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B470",
+      "category": "unmarked",
+      "jp": "この女、一体何者だ…？",
+      "raw_hex": "82b182cc8f97814188ea91cc89bd8ed282be81638148",
+      "offset": 269392,
+      "pointer_offsets": [
+        242804
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B490",
+      "category": "unmarked",
+      "jp": "この警官がタクシー代を立て替えてくれるのか…？",
+      "raw_hex": "82b182cc8c788aaf82aa835e834e8356815b91e382f097a782c491d682a682c482ad82ea82e982cc82a981638148",
+      "offset": 269424,
+      "pointer_offsets": [
+        242836
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B610",
+      "category": "unmarked",
+      "jp": "気を失っているようだ",
+      "raw_hex": "8b4382f08eb882c182c482a282e982e682a482be",
+      "offset": 270160,
+      "pointer_offsets": [
+        243220
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B6B0",
+      "category": "unmarked",
+      "jp": "梅川区のレジデンス市ノ谷でしたね",
+      "raw_hex": "947e90ec8be682cc838c83578366839383588e73836d924a82c582b582bd82cb",
+      "offset": 270416,
+      "pointer_offsets": [
+        243380
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B6D0",
+      "category": "unmarked",
+      "jp": "韮沢区の韮沢ジオセクションでしたね",
+      "raw_hex": "944291f28be682cc944291f283578349835a834e83568387839382c582b582bd82cb",
+      "offset": 270464,
+      "pointer_offsets": [
+        243412
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B6F0",
+      "category": "unmarked",
+      "jp": "中央区のメディアタワーでしたね",
+      "raw_hex": "9286899b8be682cc8381836683428341835e838f815b82c582b582bd82cb",
+      "offset": 270512,
+      "pointer_offsets": [
+        243444
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B710",
+      "category": "unmarked",
+      "jp": "蓮野区の富坂商業高校でしたね",
+      "raw_hex": "984096ec8be682cc95788de28fa48bc68d828d5a82c582b582bd82cb",
+      "offset": 270544,
+      "pointer_offsets": [
+        243476
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B8B0",
+      "category": "unmarked",
+      "jp": "客をおいて、この街から脱出する",
+      "raw_hex": "8b7182f082a882a282c4814182b182cc8a5882a982e792458f6f82b782e9",
+      "offset": 271376,
+      "pointer_offsets": [
+        243892
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B8D0",
+      "category": "unmarked",
+      "jp": "いや、客を放っておけない",
+      "raw_hex": "82a282e281418b7182f095fa82c182c482a882af82c882a2",
+      "offset": 271408,
+      "pointer_offsets": [
+        243924
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B910",
+      "category": "unmarked",
+      "jp": "この状況じゃあなあ…　客をおいて街から脱出する",
+      "raw_hex": "82b182cc8ff38bb582b682e182a082c882a0816381408b7182f082a882a282c48a5882a982e792458f6f82b782e9",
+      "offset": 271536,
+      "pointer_offsets": [
+        243988
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B930",
+      "category": "unmarked",
+      "jp": "客を放っていくわけにはいかない…",
+      "raw_hex": "8b7182f095fa82c182c482a282ad82ed82af82c982cd82a282a982c882a28163",
+      "offset": 271584,
+      "pointer_offsets": [
+        244020
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B9D0",
+      "category": "unmarked",
+      "jp": "ジュースの自動販売機だ",
+      "raw_hex": "83578385815b835882cc8ea993ae94cc94848b4082be",
+      "offset": 271936,
+      "pointer_offsets": [
+        244180
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003B9F0",
+      "category": "unmarked",
+      "jp": "うう…",
+      "raw_hex": "82a482a48163",
+      "offset": 271960,
+      "pointer_offsets": [
+        244212
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BA10",
+      "category": "unmarked",
+      "jp": "そこは危ない！　早くこっちへ！",
+      "raw_hex": "82bb82b182cd8aeb82c882a281498140918182ad82b182c182bf82d68149",
+      "offset": 271968,
+      "pointer_offsets": [
+        244244
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BA30",
+      "category": "unmarked",
+      "jp": "こ　こっちってドコ？",
+      "raw_hex": "82b1814082b182c182bf82c182c4836883528148",
+      "offset": 272000,
+      "pointer_offsets": [
+        244276
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BA50",
+      "category": "unmarked",
+      "jp": "け　煙で前が見えない！",
+      "raw_hex": "82af8140898c82c5914f82aa8ca982a682c882a28149",
+      "offset": 272032,
+      "pointer_offsets": [
+        244308
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BA70",
+      "category": "unmarked",
+      "jp": "オレが呼ぶ方へ来るんだ！",
+      "raw_hex": "8349838c82aa8cc482d495fb82d6978882e982f182be8149",
+      "offset": 272064,
+      "pointer_offsets": [
+        244340
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BA90",
+      "category": "unmarked",
+      "jp": "ど、どこ？",
+      "raw_hex": "82c7814182c782b18148",
+      "offset": 272096,
+      "pointer_offsets": [
+        244372
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BAB0",
+      "category": "unmarked",
+      "jp": "どっちへ行けばいいの？",
+      "raw_hex": "82c782c182bf82d68d7382af82ce82a282a282cc8148",
+      "offset": 272112,
+      "pointer_offsets": [
+        244404
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BAD0",
+      "category": "unmarked",
+      "jp": "きゃあ！",
+      "raw_hex": "82ab82e182a08149",
+      "offset": 272136,
+      "pointer_offsets": [
+        244436
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BAF0",
+      "category": "unmarked",
+      "jp": "ちょっと！\nもっとちゃんと誘導しなさいよ！",
+      "raw_hex": "82bf82e582c182c681490a82e082c182c682bf82e182f182c6975593b182b582c882b382a282e68149",
+      "offset": 272160,
+      "pointer_offsets": [
+        244468
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BB10",
+      "category": "unmarked",
+      "jp": "…何もないのに叫んでいると\n怪しいヤツと思われそうだ",
+      "raw_hex": "816389bd82e082c882a282cc82c98ba982f182c582a282e982c60a89f682b582a28384836382c68e7682ed82ea82bb82a482be",
+      "offset": 272208,
+      "pointer_offsets": [
+        244500
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BB30",
+      "category": "unmarked",
+      "jp": "叫んでも助けは来ないようだ",
+      "raw_hex": "8ba982f182c582e08f9582af82cd978882c882a282e682a482be",
+      "offset": 272272,
+      "pointer_offsets": [
+        244532
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BB50",
+      "category": "unmarked",
+      "jp": "…返事はない",
+      "raw_hex": "816395d48e9682cd82c882a2",
+      "offset": 272304,
+      "pointer_offsets": [
+        244564
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BB70",
+      "category": "unmarked",
+      "jp": "…ここで叫んでも彼女には\n聞こえないようだ",
+      "raw_hex": "816382b182b182c58ba982f182c582e094de8f9782c982cd0a95b782b182a682c882a282e682a482be",
+      "offset": 272320,
+      "pointer_offsets": [
+        244596
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BB90",
+      "category": "unmarked",
+      "jp": "君なんかに彼女を任せておくなんて\n心配でたまらないよ",
+      "raw_hex": "8c4e82c882f182a982c994de8f9782f0944382b982c482a882ad82c882f182c40a9053947a82c582bd82dc82e782c882a282e6",
+      "offset": 272368,
+      "pointer_offsets": [
+        244628
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BBB0",
+      "category": "unmarked",
+      "jp": "…早くここから上がらないと\n炎に巻き込まれてしまうわ",
+      "raw_hex": "8163918182ad82b182b182a982e78fe382aa82e782c882a282c60a898a82c98aaa82ab8d9e82dc82ea82c482b582dc82a482ed",
+      "offset": 272432,
+      "pointer_offsets": [
+        244660
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BBD0",
+      "category": "unmarked",
+      "jp": "お客を放って行くわけにもいかねえか…",
+      "raw_hex": "82a88b7182f095fa82c182c48d7382ad82ed82af82c982e082a282a982cb82a682a98163",
+      "offset": 272496,
+      "pointer_offsets": [
+        244692
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BBF0",
+      "category": "unmarked",
+      "jp": "現在建物内は危険なので一般の方は\n入らないでください",
+      "raw_hex": "8cbb8ddd8c9a95a893e082cd8aeb8caf82c882cc82c588ea94ca82cc95fb82cd0a93fc82e782c882a282c582ad82be82b382a2",
+      "offset": 272544,
+      "pointer_offsets": [
+        244724
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BC10",
+      "category": "unmarked",
+      "jp": "危ないですから\n近づかないようにしてください",
+      "raw_hex": "8aeb82c882a282c582b782a982e70a8bdf82c382a982c882a282e682a482c982b582c482ad82be82b382a2",
+      "offset": 272608,
+      "pointer_offsets": [
+        244756
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BC30",
+      "category": "unmarked",
+      "jp": "ああ…　何てことだ…\nアナタも気をつけてくださいね",
+      "raw_hex": "82a082a08163814089bd82c482b182c682be81630a83418369835e82e08b4382f082c282af82c482ad82be82b382a282cb",
+      "offset": 272656,
+      "pointer_offsets": [
+        244788
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BC50",
+      "category": "unmarked",
+      "jp": "中の人大丈夫かなぁ…",
+      "raw_hex": "928682cc906c91e58fe4957682a982c8829f8163",
+      "offset": 272720,
+      "pointer_offsets": [
+        244820
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BC70",
+      "category": "unmarked",
+      "jp": "あ～ぁ、派手にやっちゃったなぁ",
+      "raw_hex": "82a08160829f814194688ee882c982e282c182bf82e182c182bd82c8829f",
+      "offset": 272752,
+      "pointer_offsets": [
+        244852
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BCB0",
+      "category": "unmarked",
+      "jp": "こんなことよりも、ここから早く\n脱出しないと危険だ…",
+      "raw_hex": "82b182f182c882b182c682e682e882e0814182b182b182a982e7918182ad0a92458f6f82b582c882a282c68aeb8caf82be8163",
+      "offset": 272832,
+      "pointer_offsets": [
+        244916
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "key": "M3_02_01.BIN:record@0x0003BCD0",
+      "category": "unmarked",
+      "jp": "さあ　行きましょう",
+      "raw_hex": "82b382a081408d7382ab82dc82b582e582a4",
+      "offset": 272896,
+      "pointer_offsets": [
+        244948
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023330",
+      "category": "unmarked",
+      "jp": "（誰もいないな…）",
+      "raw_hex": "8169924e82e082a282c882a282c88163816a",
+      "offset": 227072,
+      "pointer_offsets": [
+        144180
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023350",
+      "category": "unmarked",
+      "jp": "（駅の北側にまわってみるか）",
+      "raw_hex": "8169897782cc966b91a482c982dc82ed82c182c482dd82e982a9816a",
+      "offset": 227104,
+      "pointer_offsets": [
+        144212
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023370",
+      "category": "unmarked",
+      "jp": "（なんだこれは…？\n駅ごと沈んだのか…？）",
+      "raw_hex": "816982c882f182be82b182ea82cd816381480a897782b282c692be82f182be82cc82a981638148816a",
+      "offset": 227136,
+      "pointer_offsets": [
+        144244
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023390",
+      "category": "unmarked",
+      "jp": "（…これじゃあ　根岸を探しようもないな\nさっさと別の場所に行くか…）",
+      "raw_hex": "8169816382b182ea82b682e182a081408daa8add82f0925482b582e682a482e082c882a282c80a82b382c182b382c695ca82cc8fea8f8a82c98d7382ad82a98163816a",
+      "offset": 227184,
+      "pointer_offsets": [
+        144276
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000233B0",
+      "category": "unmarked",
+      "jp": "どうもありがとうございました",
+      "raw_hex": "82c782a482e082a082e882aa82c682a482b282b482a282dc82b582bd",
+      "offset": 227264,
+      "pointer_offsets": [
+        144308
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000233D0",
+      "category": "unmarked",
+      "jp": "もうなんとお礼を言っていいのか…",
+      "raw_hex": "82e082a482c882f182c682a897e782f08cbe82c182c482a282a282cc82a98163",
+      "offset": 227296,
+      "pointer_offsets": [
+        144340
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000233F0",
+      "category": "unmarked",
+      "jp": "あ　あの…　よければこれを…",
+      "raw_hex": "82a0814082a082cc8163814082e682af82ea82ce82b182ea82f08163",
+      "offset": 227344,
+      "pointer_offsets": [
+        144372
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023410",
+      "category": "unmarked",
+      "jp": "受け取る",
+      "raw_hex": "8ef382af8ee682e9",
+      "offset": 227376,
+      "pointer_offsets": [
+        144404
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023430",
+      "category": "unmarked",
+      "jp": "遠慮する",
+      "raw_hex": "899397b682b782e9",
+      "offset": 227392,
+      "pointer_offsets": [
+        144436
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023450",
+      "category": "unmarked",
+      "jp": "じゃあ　遠慮なく頂くよ",
+      "raw_hex": "82b682e182a08140899397b682c882ad92b882ad82e6",
+      "offset": 227408,
+      "pointer_offsets": [
+        144468
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023470",
+      "category": "unmarked",
+      "jp": "それでは　失礼します",
+      "raw_hex": "82bb82ea82c582cd81408eb897e782b582dc82b7",
+      "offset": 227440,
+      "pointer_offsets": [
+        144500
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023490",
+      "category": "unmarked",
+      "jp": "あー　いや　気にしないでくれ\nそれは自分達に使ってくれ",
+      "raw_hex": "82a0815b814082a282e281408b4382c982b582c882a282c582ad82ea0a82bb82ea82cd8ea995aa924282c98e6782c182c482ad82ea",
+      "offset": 227472,
+      "pointer_offsets": [
+        144532
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000234B0",
+      "category": "unmarked",
+      "jp": "あ　ありがとうございます",
+      "raw_hex": "82a0814082a082e882aa82c682a482b282b482a282dc82b7",
+      "offset": 227536,
+      "pointer_offsets": [
+        144564
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000234D0",
+      "category": "unmarked",
+      "jp": "あなたのような人がいて本当に\n助かりました",
+      "raw_hex": "82a082c882bd82cc82e682a482c8906c82aa82a282c4967b939682c90a8f9582a982e882dc82b582bd",
+      "offset": 227568,
+      "pointer_offsets": [
+        144596
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000234F0",
+      "category": "unmarked",
+      "jp": "後日改めてお礼に伺います",
+      "raw_hex": "8ce393fa89fc82df82c482a897e782c98e6682a282dc82b7",
+      "offset": 227616,
+      "pointer_offsets": [
+        144628
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023510",
+      "category": "unmarked",
+      "jp": "では…",
+      "raw_hex": "82c582cd8163",
+      "offset": 227648,
+      "pointer_offsets": [
+        144660
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023530",
+      "category": "unmarked",
+      "jp": "何を聞きますか？",
+      "raw_hex": "89bd82f095b782ab82dc82b782a98148",
+      "offset": 227664,
+      "pointer_offsets": [
+        144692
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023550",
+      "category": "unmarked",
+      "jp": "被害について聞く",
+      "raw_hex": "94ed8a5182c982c282a282c495b782ad",
+      "offset": 227696,
+      "pointer_offsets": [
+        144724
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023570",
+      "category": "unmarked",
+      "jp": "根岸について聞く",
+      "raw_hex": "8daa8add82c982c282a282c495b782ad",
+      "offset": 227728,
+      "pointer_offsets": [
+        144756
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023590",
+      "category": "unmarked",
+      "jp": "何も聞かない",
+      "raw_hex": "89bd82e095b782a982c882a2",
+      "offset": 227752,
+      "pointer_offsets": [
+        144788
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000235B0",
+      "category": "unmarked",
+      "jp": "根岸という男を探しているんですが…",
+      "raw_hex": "8daa8add82c682a282a4926a82f0925482b582c482a282e982f182c582b782aa8163",
+      "offset": 227776,
+      "pointer_offsets": [
+        144820
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000235D0",
+      "category": "unmarked",
+      "jp": "ここは危険だ\n君もはやくあのバスで北に逃げなさい",
+      "raw_hex": "82b182b182cd8aeb8caf82be0a8c4e82e082cd82e282ad82a082cc836f835882c5966b82c993a682b082c882b382a2",
+      "offset": 227824,
+      "pointer_offsets": [
+        144852
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000235F0",
+      "category": "unmarked",
+      "jp": "…そういう男は見かけていないな…",
+      "raw_hex": "816382bb82a482a282a4926a82cd8ca982a982af82c482a282c882a282c88163",
+      "offset": 227872,
+      "pointer_offsets": [
+        144884
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023610",
+      "category": "unmarked",
+      "jp": "田辺知事！",
+      "raw_hex": "936395d3926d8e968149",
+      "offset": 227912,
+      "pointer_offsets": [
+        144916
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023630",
+      "category": "unmarked",
+      "jp": "そろそろ　次の避難所に行く時刻です",
+      "raw_hex": "82bb82eb82bb82eb81408e9f82cc94f093ef8f8a82c98d7382ad8e9e8d8f82c582b7",
+      "offset": 227936,
+      "pointer_offsets": [
+        144948
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023650",
+      "category": "unmarked",
+      "jp": "おお　分かった",
+      "raw_hex": "82a882a8814095aa82a982c182bd",
+      "offset": 227976,
+      "pointer_offsets": [
+        144980
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023670",
+      "category": "unmarked",
+      "jp": "それでは　失礼するよ",
+      "raw_hex": "82bb82ea82c582cd81408eb897e782b782e982e6",
+      "offset": 228000,
+      "pointer_offsets": [
+        145012
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023690",
+      "category": "unmarked",
+      "jp": "ここには根岸はいないようだな…",
+      "raw_hex": "82b182b182c982cd8daa8add82cd82a282c882a282e682a482be82c88163",
+      "offset": 228032,
+      "pointer_offsets": [
+        145044
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000236B0",
+      "category": "unmarked",
+      "jp": "韮沢ジオセクションは\n水没してしまったようだ",
+      "raw_hex": "944291f283578349835a834e83568387839382cd0a9085967682b582c482b582dc82c182bd82e682a482be",
+      "offset": 228064,
+      "pointer_offsets": [
+        145076
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000236D0",
+      "category": "unmarked",
+      "jp": "それよりウェイターの格好をした男を\n見かけなかったか？",
+      "raw_hex": "82bb82ea82e682e8834583468343835e815b82cc8a698d4482f082b582bd926a82f00a8ca982a982af82c882a982c182bd82a98148",
+      "offset": 228112,
+      "pointer_offsets": [
+        145108
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000236F0",
+      "category": "unmarked",
+      "jp": "ここも危険らしい\nそこらじゅうで陥没しているからな",
+      "raw_hex": "82b182b182e08aeb8caf82e782b582a20a82bb82b182e782b682e382a482c58ad7967682b582c482a282e982a982e782c8",
+      "offset": 228176,
+      "pointer_offsets": [
+        145140
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023710",
+      "category": "unmarked",
+      "jp": "すまんが　わからんな…",
+      "raw_hex": "82b782dc82f182aa814082ed82a982e782f182c88163",
+      "offset": 228240,
+      "pointer_offsets": [
+        145172
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023730",
+      "category": "unmarked",
+      "jp": "ごほっ　ごほっ\nすまんな　さっきから咳がでだして…",
+      "raw_hex": "82b282d982c1814082b282d982c10a82b782dc82f182c8814082b382c182ab82a982e78a5082aa82c582be82b582c48163",
+      "offset": 228272,
+      "pointer_offsets": [
+        145204
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023750",
+      "category": "unmarked",
+      "jp": "こっちが聞きたいくらいだよ\nもう何がどうなってるのか…",
+      "raw_hex": "82b182c182bf82aa95b782ab82bd82a282ad82e782a282be82e60a82e082a489bd82aa82c782a482c882c182c482e982cc82a98163",
+      "offset": 228336,
+      "pointer_offsets": [
+        145236
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023770",
+      "category": "unmarked",
+      "jp": "さっき駅の構内も陥没したんだ\nほら　見えるだろ？",
+      "raw_hex": "82b382c182ab897782cc8d5c93e082e08ad7967682b582bd82f182be0a82d982e781408ca982a682e982be82eb8148",
+      "offset": 228400,
+      "pointer_offsets": [
+        145268
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023790",
+      "category": "unmarked",
+      "jp": "あんたも避難用の臨時便に\n乗ったほうがいいぞ",
+      "raw_hex": "82a082f182bd82e094f093ef977082cc97d58e9e95d682c90a8fe682c182bd82d982a482aa82a282a282bc",
+      "offset": 228448,
+      "pointer_offsets": [
+        145300
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000237B0",
+      "category": "unmarked",
+      "jp": "ごほっ　ごほっ\nこんな時に風邪ひくなんて…",
+      "raw_hex": "82b282d982c1814082b282d982c10a82b182f182c88e9e82c995978ed782d082ad82c882f182c48163",
+      "offset": 228496,
+      "pointer_offsets": [
+        145332
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000237D0",
+      "category": "unmarked",
+      "jp": "いや　見かけてないな",
+      "raw_hex": "82a282e281408ca982a982af82c482c882a282c8",
+      "offset": 228544,
+      "pointer_offsets": [
+        145364
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000237F0",
+      "category": "unmarked",
+      "jp": "さぁ…\nこんな時に他人を気にしてられないからな",
+      "raw_hex": "82b3829f81630a82b182f182c88e9e82c991bc906c82f08b4382c982b582c482e782ea82c882a282a982e782c8",
+      "offset": 228576,
+      "pointer_offsets": [
+        145396
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023810",
+      "category": "unmarked",
+      "jp": "こっちが聞きたいわよ\nもうデートどころじゃないわ",
+      "raw_hex": "82b182c182bf82aa95b782ab82bd82a282ed82e60a82e082a48366815b836782c782b182eb82b682e182c882a282ed",
+      "offset": 228624,
+      "pointer_offsets": [
+        145428
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023830",
+      "category": "unmarked",
+      "jp": "ごほっ　ごほっ\nこんな時に風邪ひくなんて…",
+      "raw_hex": "82b282d982c1814082b282d982c10a82b182f182c88e9e82c995978ed782d082ad82c882f182c48163",
+      "offset": 228496,
+      "pointer_offsets": [
+        145460
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023850",
+      "category": "unmarked",
+      "jp": "ごめんなさい　わからないわ",
+      "raw_hex": "82b282df82f182c882b382a2814082ed82a982e782c882a282ed",
+      "offset": 228672,
+      "pointer_offsets": [
+        145492
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023870",
+      "category": "unmarked",
+      "jp": "見てのとおり　ここももう危なそうだ\n君も早く逃げたほうがいいぞ",
+      "raw_hex": "8ca982c482cc82c682a882e8814082b182b182e082e082a48aeb82c882bb82a482be0a8c4e82e0918182ad93a682b082bd82d982a482aa82a282a282bc",
+      "offset": 228720,
+      "pointer_offsets": [
+        145524
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023890",
+      "category": "unmarked",
+      "jp": "くそっ\nどうしてこんなときに動かなくなるんだ？！",
+      "raw_hex": "82ad82bb82c10a82c782a482b582c482b182f182c882c682ab82c993ae82a982c882ad82c882e982f182be81488149",
+      "offset": 228784,
+      "pointer_offsets": [
+        145556
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000238B0",
+      "category": "unmarked",
+      "jp": "すみません　今それどころじゃないんです",
+      "raw_hex": "82b782dd82dc82b982f181408da182bb82ea82c782b182eb82b682e182c882a282f182c582b7",
+      "offset": 228832,
+      "pointer_offsets": [
+        145588
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000238D0",
+      "category": "unmarked",
+      "jp": "このバスで避難するんですが…",
+      "raw_hex": "82b182cc836f835882c594f093ef82b782e982f182c582b782aa8163",
+      "offset": 228880,
+      "pointer_offsets": [
+        145620
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000238F0",
+      "category": "unmarked",
+      "jp": "どうですか？\nバス…　動きそうですか？",
+      "raw_hex": "82c782a482c582b782a981480a836f83588163814093ae82ab82bb82a482c582b782a98148",
+      "offset": 228912,
+      "pointer_offsets": [
+        145652
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023910",
+      "category": "unmarked",
+      "jp": "誰ですか？　その人…",
+      "raw_hex": "924e82c582b782a98148814082bb82cc906c8163",
+      "offset": 228960,
+      "pointer_offsets": [
+        145684
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023930",
+      "category": "unmarked",
+      "jp": "これ以上　行かない方がいいな…",
+      "raw_hex": "82b182ea88c88fe381408d7382a982c882a295fb82aa82a282a282c88163",
+      "offset": 228992,
+      "pointer_offsets": [
+        145716
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023950",
+      "category": "unmarked",
+      "jp": "別の場所に行ってみるか…",
+      "raw_hex": "95ca82cc8fea8f8a82c98d7382c182c482dd82e982a98163",
+      "offset": 229024,
+      "pointer_offsets": [
+        145748
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023970",
+      "category": "unmarked",
+      "jp": "別の場所に行く",
+      "raw_hex": "95ca82cc8fea8f8a82c98d7382ad",
+      "offset": 229056,
+      "pointer_offsets": [
+        145780
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023990",
+      "category": "unmarked",
+      "jp": "もう少しここに留まる",
+      "raw_hex": "82e082a48fad82b582b182b182c997af82dc82e9",
+      "offset": 229072,
+      "pointer_offsets": [
+        145812
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000239B0",
+      "category": "unmarked",
+      "jp": "タクシーを置いていくわけにはいかないな…",
+      "raw_hex": "835e834e8356815b82f0927582a282c482a282ad82ed82af82c982cd82a282a982c882a282c88163",
+      "offset": 229104,
+      "pointer_offsets": [
+        145844
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000239D0",
+      "category": "unmarked",
+      "jp": "ここは通行禁止です\n早く戻って避難してください",
+      "raw_hex": "82b182b182cd92ca8d738bd68e7e82c582b70a918182ad96df82c182c494f093ef82b582c482ad82be82b382a2",
+      "offset": 229152,
+      "pointer_offsets": [
+        145876
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x000239F0",
+      "category": "unmarked",
+      "jp": "修理工場だ…",
+      "raw_hex": "8f43979d8d488fea82be8163",
+      "offset": 229200,
+      "pointer_offsets": [
+        145908
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023A10",
+      "category": "unmarked",
+      "jp": "タクシーを修理する",
+      "raw_hex": "835e834e8356815b82f08f43979d82b782e9",
+      "offset": 229216,
+      "pointer_offsets": [
+        145940
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "key": "M3_03_00.BIN:record@0x00023A30",
+      "category": "unmarked",
+      "jp": "何もしない",
+      "raw_hex": "89bd82e082b582c882a2",
+      "offset": 229240,
+      "pointer_offsets": [
+        145972
+      ],
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    }
+  ],
+  "JP_item_fields": [
+    {
+      "key": "ITEM_0004:name",
+      "jp": "救急セット",
+      "original_binding": {
+        "offset": 3547256,
+        "text": "救急セット",
+        "raw_hex": "8b7e8b7d835a83628367",
+        "pointer_offset": 2946896
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0004:description",
+      "jp": "ＴＰを完全回復する\nさまざまな応急処置ができる医療セット",
+      "original_binding": {
+        "offset": 3547280,
+        "text": "ＴＰを完全回復する\nさまざまな応急処置ができる医療セット",
+        "raw_hex": "8273826f82f08aae915389f1959c82b782e90a82b382dc82b482dc82c8899e8b7d8f88927582aa82c582ab82e988e397c3835a83628367",
+        "pointer_offset": 2946900
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0041:name",
+      "jp": "栄養ドリンク",
+      "original_binding": {
+        "offset": 3547368,
+        "text": "栄養ドリンク",
+        "raw_hex": "8968977b8368838a8393834e",
+        "pointer_offset": 2946972
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0041:description",
+      "jp": "短い間ＴＰの減少を防ぐ\n栄養を摂取し英気を養うドリンク剤",
+      "original_binding": {
+        "offset": 3547392,
+        "text": "短い間ＴＰの減少を防ぐ\n栄養を摂取し英気を養うドリンク剤",
+        "raw_hex": "925a82a28ad48273826f82cc8cb88fad82f0966882ae0a8968977b82f090db8ee682b589708b4382f0977b82a48368838a8393834e8ddc",
+        "pointer_offset": 2946976
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0051:name",
+      "jp": "使い捨てカイロ",
+      "original_binding": {
+        "offset": 3547480,
+        "text": "使い捨てカイロ",
+        "raw_hex": "8e6782a28ecc82c4834a8343838d",
+        "pointer_offset": 2947048
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0051:description",
+      "jp": "しばらくの間ＴＰの減少を防ぐ\n使い捨てで便利なカイロ",
+      "original_binding": {
+        "offset": 3547504,
+        "text": "しばらくの間ＴＰの減少を防ぐ\n使い捨てで便利なカイロ",
+        "raw_hex": "82b582ce82e782ad82cc8ad48273826f82cc8cb88fad82f0966882ae0a8e6782a28ecc82c482c595d6979882c8834a8343838d",
+        "pointer_offset": 2947052
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0053:name",
+      "jp": "ジオ・ヌードル",
+      "original_binding": {
+        "offset": 3547592,
+        "text": "ジオ・ヌードル",
+        "raw_hex": "835783498145836b815b8368838b",
+        "pointer_offset": 2947124
+      },
+      "authority": "translation/segments/S04/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0053:description",
+      "jp": "しばらくの間ＴＰが回復し続ける\n調理が必要なジオシティ完成記念グッズ",
+      "original_binding": {
+        "offset": 3547616,
+        "text": "しばらくの間ＴＰが回復し続ける\n調理が必要なジオシティ完成記念グッズ",
+        "raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa89f1959c82b591b182af82e90a92b2979d82aa954b977682c8835783498356836583428aae90ac8b4c944f834f83628359",
+        "pointer_offset": 2947128
+      },
+      "authority": "translation/segments/S04/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0054:name",
+      "jp": "チーズ",
+      "original_binding": {
+        "offset": 3547720,
+        "text": "チーズ",
+        "raw_hex": "8360815b8359",
+        "pointer_offset": 2947200
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0054:description",
+      "jp": "調理した食べ物のトッピングとして使う\nとろけるチーズ",
+      "original_binding": {
+        "offset": 3547728,
+        "text": "調理した食べ物のトッピングとして使う\nとろけるチーズ",
+        "raw_hex": "92b2979d82b582bd904882d795a882cc8367836283738393834f82c682b582c48e6782a40a82c682eb82af82e98360815b8359",
+        "pointer_offset": 2947204
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0055:name",
+      "jp": "バター",
+      "original_binding": {
+        "offset": 3547784,
+        "text": "バター",
+        "raw_hex": "836f835e815b",
+        "pointer_offset": 2947276
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0055:description",
+      "jp": "調理した食べ物のトッピングとして使う\n濃厚な味わいのバター",
+      "original_binding": {
+        "offset": 3547792,
+        "text": "調理した食べ物のトッピングとして使う\n濃厚な味わいのバター",
+        "raw_hex": "92b2979d82b582bd904882d795a882cc8367836283738393834f82c682b582c48e6782a40a945a8cfa82c896a182ed82a282cc836f835e815b",
+        "pointer_offset": 2947280
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0056:name",
+      "jp": "卵",
+      "original_binding": {
+        "offset": 3547856,
+        "text": "卵",
+        "raw_hex": "9791",
+        "pointer_offset": 2947352
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0056:description",
+      "jp": "調理した食べ物のトッピングとして使う\n栄養価の高い卵",
+      "original_binding": {
+        "offset": 3547872,
+        "text": "調理した食べ物のトッピングとして使う\n栄養価の高い卵",
+        "raw_hex": "92b2979d82b582bd904882d795a882cc8367836283738393834f82c682b582c48e6782a40a8968977b89bf82cc8d8282a29791",
+        "pointer_offset": 2947356
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0057:name",
+      "jp": "ガーリック",
+      "original_binding": {
+        "offset": 3547928,
+        "text": "ガーリック",
+        "raw_hex": "834b815b838a8362834e",
+        "pointer_offset": 2947428
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0057:description",
+      "jp": "調理した食べ物のトッピングとして使う\n刺激の強いガーリック",
+      "original_binding": {
+        "offset": 3547952,
+        "text": "調理した食べ物のトッピングとして使う\n刺激の強いガーリック",
+        "raw_hex": "92b2979d82b582bd904882d795a882cc8367836283738393834f82c682b582c48e6782a40a8e688c8382cc8bad82a2834b815b838a8362834e",
+        "pointer_offset": 2947432
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0058:name",
+      "jp": "カップみそ汁",
+      "original_binding": {
+        "offset": 3548016,
+        "text": "カップみそ汁",
+        "raw_hex": "834a8362837682dd82bb8f60",
+        "pointer_offset": 2947504
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0058:description",
+      "jp": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なおふくろの味のみそ汁",
+      "original_binding": {
+        "offset": 3548032,
+        "text": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なおふくろの味のみそ汁",
+        "raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa8fad82b589f1959c82b591b182af82e90a92b2979d82aa954b977682c882a882d382ad82eb82cc96a182cc82dd82bb8f60",
+        "pointer_offset": 2947508
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0174:name",
+      "jp": "ポタージュ",
+      "original_binding": {
+        "offset": 3548248,
+        "text": "ポタージュ",
+        "raw_hex": "837c835e815b83578385",
+        "pointer_offset": 2947656
+      },
+      "authority": "translation/segments/S10/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0174:description",
+      "jp": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なクルトンがうまいスープ",
+      "original_binding": {
+        "offset": 3548272,
+        "text": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なクルトンがうまいスープ",
+        "raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa8fad82b589f1959c82b591b182af82e90a92b2979d82aa954b977682c8834e838b8367839382aa82a482dc82a28358815b8376",
+        "pointer_offset": 2947660
+      },
+      "authority": "translation/segments/S10/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0178:name",
+      "jp": "うどん",
+      "original_binding": {
+        "offset": 3548712,
+        "text": "うどん",
+        "raw_hex": "82a482c782f1",
+        "pointer_offset": 2947960
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0178:description",
+      "jp": "しばらくの間ＴＰが大きく回復し続ける\n調理が必要なダシが決め手のうどん",
+      "original_binding": {
+        "offset": 3548720,
+        "text": "しばらくの間ＴＰが大きく回復し続ける\n調理が必要なダシが決め手のうどん",
+        "raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa91e582ab82ad89f1959c82b591b182af82e90a92b2979d82aa954b977682c8835f835682aa8c8882df8ee882cc82a482c782f1",
+        "pointer_offset": 2947964
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0503:name",
+      "jp": "サンタ帽",
+      "original_binding": {
+        "offset": 3550144,
+        "text": "サンタ帽",
+        "raw_hex": "83548393835e9658",
+        "pointer_offset": 2948948
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0503:description",
+      "jp": "サンタクロースが身につけている\n幸せそうな帽子",
+      "original_binding": {
+        "offset": 3550160,
+        "text": "サンタクロースが身につけている\n幸せそうな帽子",
+        "raw_hex": "83548393835e834e838d815b835882aa906782c982c282af82c482a282e90a8d4b82b982bb82a482c896588e71",
+        "pointer_offset": 2948952
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0540:name",
+      "jp": "コック帽",
+      "original_binding": {
+        "offset": 3550720,
+        "text": "コック帽",
+        "raw_hex": "83528362834e9658",
+        "pointer_offset": 2949404
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0540:description",
+      "jp": "料理人が身につける\n清潔さを強調した白がまぶしい帽子",
+      "original_binding": {
+        "offset": 3550736,
+        "text": "料理人が身につける\n清潔さを強調した白がまぶしい帽子",
+        "raw_hex": "97bf979d906c82aa906782c982c282af82e90a90b48c8982b382f08bad92b282b582bd949282aa82dc82d482b582a296588e71",
+        "pointer_offset": 2949408
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0506:name",
+      "jp": "作業用コート",
+      "original_binding": {
+        "offset": 3551200,
+        "text": "作業用コート",
+        "raw_hex": "8dec8bc697708352815b8367",
+        "pointer_offset": 2949784
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0506:description",
+      "jp": "動きやすさと暖かさを追求した\n工事作業員用の上着",
+      "original_binding": {
+        "offset": 3551216,
+        "text": "動きやすさと暖かさを追求した\n工事作業員用の上着",
+        "raw_hex": "93ae82ab82e282b782b382c6926782a982b382f092c78b8182b582bd0a8d488e968dec8bc688f5977082cc8fe39285",
+        "pointer_offset": 2949788
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0545:name",
+      "jp": "サンタコート",
+      "original_binding": {
+        "offset": 3551744,
+        "text": "サンタコート",
+        "raw_hex": "83548393835e8352815b8367",
+        "pointer_offset": 2950240
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0545:description",
+      "jp": "サンタクロースが身につける\n幸せそうな男性用上着",
+      "original_binding": {
+        "offset": 3551760,
+        "text": "サンタクロースが身につける\n幸せそうな男性用上着",
+        "raw_hex": "83548393835e834e838d815b835882aa906782c982c282af82e90a8d4b82b982bb82a482c8926a90ab97708fe39285",
+        "pointer_offset": 2950244
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0546:name",
+      "jp": "スカジャン",
+      "original_binding": {
+        "offset": 3551840,
+        "text": "スカジャン",
+        "raw_hex": "8358834a835783838393",
+        "pointer_offset": 2950316
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0546:description",
+      "jp": "背中の竜虎が騒々しい\n特定の人に人気の高い上着",
+      "original_binding": {
+        "offset": 3551856,
+        "text": "背中の竜虎が騒々しい\n特定の人に人気の高い上着",
+        "raw_hex": "9477928682cc97b38cd582aa919b815882b582a20a93c192e882cc906c82c9906c8b4382cc8d8282a28fe39285",
+        "pointer_offset": 2950320
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0558:name",
+      "jp": "サンタズボン",
+      "original_binding": {
+        "offset": 3555664,
+        "text": "サンタズボン",
+        "raw_hex": "83548393835e8359837b8393",
+        "pointer_offset": 2953052
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0558:description",
+      "jp": "サンタクロースが身につける\n幸せそうな男性用ズボン",
+      "original_binding": {
+        "offset": 3555680,
+        "text": "サンタクロースが身につける\n幸せそうな男性用ズボン",
+        "raw_hex": "83548393835e834e838d815b835882aa906782c982c282af82e90a8d4b82b982bb82a482c8926a90ab97708359837b8393",
+        "pointer_offset": 2953056
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0560:name",
+      "jp": "サンタブーツ",
+      "original_binding": {
+        "offset": 3557328,
+        "text": "サンタブーツ",
+        "raw_hex": "83548393835e8375815b8363",
+        "pointer_offset": 2954268
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0560:description",
+      "jp": "サンタクロースが身につける\n幸せそうな男性用ブーツ",
+      "original_binding": {
+        "offset": 3557344,
+        "text": "サンタクロースが身につける\n幸せそうな男性用ブーツ",
+        "raw_hex": "83548393835e834e838d815b835882aa906782c982c282af82e90a8d4b82b982bb82a482c8926a90ab97708375815b8363",
+        "pointer_offset": 2954272
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0630:name",
+      "jp": "レースアップ",
+      "original_binding": {
+        "offset": 3557856,
+        "text": "レースアップ",
+        "raw_hex": "838c815b8358834183628376",
+        "pointer_offset": 2954648
+      },
+      "authority": "translation/segments/S05/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0630:description",
+      "jp": "野性的な編み上げデザインを施した\n女性用の長靴",
+      "original_binding": {
+        "offset": 3557872,
+        "text": "野性的な編み上げデザインを施した\n女性用の長靴",
+        "raw_hex": "96ec90ab934982c895d282dd8fe382b0836683558343839382f08e7b82b582bd0a8f9790ab977082cc92b78c43",
+        "pointer_offset": 2954652
+      },
+      "authority": "translation/segments/S05/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0514:name",
+      "jp": "イヤーウォーマー",
+      "original_binding": {
+        "offset": 3558880,
+        "text": "イヤーウォーマー",
+        "raw_hex": "83438384815b83458348815b837d815b",
+        "pointer_offset": 2955484
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0514:description",
+      "jp": "身を切るような寒さから耳を保護する\n",
+      "original_binding": {
+        "offset": 3558912,
+        "text": "身を切るような寒さから耳を保護する\n",
+        "raw_hex": "906782f090d882e982e682a482c88aa682b382a982e78ea882f095db8cec82b782e90a",
+        "pointer_offset": 2955488
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0516:name",
+      "jp": "ざますメガネ",
+      "original_binding": {
+        "offset": 3559088,
+        "text": "ざますメガネ",
+        "raw_hex": "82b482dc82b78381834b836c",
+        "pointer_offset": 2955636
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0516:description",
+      "jp": "教育熱心な母親が好んで使う\nふちがとがったメガネ",
+      "original_binding": {
+        "offset": 3559104,
+        "text": "教育熱心な母親が好んで使う\nふちがとがったメガネ",
+        "raw_hex": "8bb388e7944d905382c895ea906582aa8d4482f182c58e6782a40a82d382bf82aa82c682aa82c182bd8381834b836c",
+        "pointer_offset": 2955640
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0552:name",
+      "jp": "トンボめがね",
+      "original_binding": {
+        "offset": 3559456,
+        "text": "トンボめがね",
+        "raw_hex": "83678393837b82df82aa82cb",
+        "pointer_offset": 2955940
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0552:description",
+      "jp": "レンズの度が強い近視用めがね",
+      "original_binding": {
+        "offset": 3559296,
+        "text": "レンズの度が強い近視用めがね",
+        "raw_hex": "838c8393835982cc937882aa8bad82a28bdf8e8b977082df82aa82cb",
+        "pointer_offset": 2955944
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0000:name",
+      "jp": "非常持出袋",
+      "original_binding": {
+        "offset": 3560376,
+        "text": "非常持出袋",
+        "raw_hex": "94f18fed8e9d8f6f91dc",
+        "pointer_offset": 2956776
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0000:description",
+      "jp": "災害時に役に立つ背負うタイプの袋",
+      "original_binding": {
+        "offset": 3560400,
+        "text": "災害時に役に立つ背負うタイプの袋",
+        "raw_hex": "8dd08a518e9e82c996f082c997a782c29477958982a4835e8343837682cc91dc",
+        "pointer_offset": 2956780
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0208:name",
+      "jp": "ショルダーバッグ",
+      "original_binding": {
+        "offset": 3560592,
+        "text": "ショルダーバッグ",
+        "raw_hex": "83568387838b835f815b836f8362834f",
+        "pointer_offset": 2956928
+      },
+      "authority": "translation/segments/S08/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0208:description",
+      "jp": "身近な物を気楽に運べる\n肩にかけるおしゃれなバッグ",
+      "original_binding": {
+        "offset": 3560624,
+        "text": "身近な物を気楽に運べる\n肩にかけるおしゃれなバッグ",
+        "raw_hex": "90678bdf82c895a882f08b438a7982c9895e82d782e90a8ca882c982a982af82e982a882b582e182ea82c8836f8362834f",
+        "pointer_offset": 2956932
+      },
+      "authority": "translation/segments/S08/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0134:name",
+      "jp": "ウエストポーチ",
+      "original_binding": {
+        "offset": 3560976,
+        "text": "ウエストポーチ",
+        "raw_hex": "8345834783588367837c815b8360",
+        "pointer_offset": 2957156
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0134:description",
+      "jp": "小物を入れておくのに最適な\n腰につけるポーチ",
+      "original_binding": {
+        "offset": 3560992,
+        "text": "小物を入れておくのに最適な\n腰につけるポーチ",
+        "raw_hex": "8fac95a882f093fc82ea82c482a882ad82cc82c98dc5934b82c80a8d9882c982c282af82e9837c815b8360",
+        "pointer_offset": 2957160
+      },
+      "authority": "translation/segments/S02/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0137:name",
+      "jp": "バックパック",
+      "original_binding": {
+        "offset": 3561072,
+        "text": "バックパック",
+        "raw_hex": "836f8362834e83708362834e",
+        "pointer_offset": 2957232
+      },
+      "authority": "translation/chapter1/items_catalog.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0137:description",
+      "jp": "重い物でも便利に運べる\nコロンビア製のバックパック",
+      "original_binding": {
+        "offset": 3561088,
+        "text": "重い物でも便利に運べる\nコロンビア製のバックパック",
+        "raw_hex": "8f6482a295a882c582e095d6979882c9895e82d782e90a8352838d83938372834190bb82cc836f8362834e83708362834e",
+        "pointer_offset": 2957236
+      },
+      "authority": "translation/chapter1/items_catalog.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0063:name",
+      "jp": "ガムテープ",
+      "original_binding": {
+        "offset": 3562456,
+        "text": "ガムテープ",
+        "raw_hex": "834b83808365815b8376",
+        "pointer_offset": 2958296
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0063:description",
+      "jp": "強力な粘着力で\n物と物を繋ぎ合わせるテープ",
+      "original_binding": {
+        "offset": 3562480,
+        "text": "強力な粘着力で\n物と物を繋ぎ合わせるテープ",
+        "raw_hex": "8bad97cd82c89453928597cd82c50a95a882c695a882f08c7182ac8d8782ed82b982e98365815b8376",
+        "pointer_offset": 2958300
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0111:name",
+      "jp": "クランクハンドル",
+      "original_binding": {
+        "offset": 3563856,
+        "text": "クランクハンドル",
+        "raw_hex": "834e83898393834e836e83938368838b",
+        "pointer_offset": 2959436
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0111:description",
+      "jp": "取り付け口に挿入し\n動力を伝え器具を動作させる道具",
+      "original_binding": {
+        "offset": 3563888,
+        "text": "取り付け口に挿入し\n動力を伝え器具を動作させる道具",
+        "raw_hex": "8ee682e8957482af8cfb82c9917d93fc82b50a93ae97cd82f0936082a68aed8bef82f093ae8dec82b382b982e993b98bef",
+        "pointer_offset": 2959440
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0155:name",
+      "jp": "冷めるシート",
+      "original_binding": {
+        "offset": 3565040,
+        "text": "冷めるシート",
+        "raw_hex": "97e282df82e98356815b8367",
+        "pointer_offset": 2960348
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0155:description",
+      "jp": "患部の熱を吸収してくれるシート\n主に発熱した時に使われている",
+      "original_binding": {
+        "offset": 3565056,
+        "text": "患部の熱を吸収してくれるシート\n主に発熱した時に使われている",
+        "raw_hex": "8ab3959482cc944d82f08b7a8efb82b582c482ad82ea82e98356815b83670a8ee582c994ad944d82b582bd8e9e82c98e6782ed82ea82c482a282e9",
+        "pointer_offset": 2960352
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0157:name",
+      "jp": "フライパン",
+      "original_binding": {
+        "offset": 3565240,
+        "text": "フライパン",
+        "raw_hex": "83748389834383708393",
+        "pointer_offset": 2960500
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0157:description",
+      "jp": "底が深く幅が広い\n調理には欠かせない調理器具",
+      "original_binding": {
+        "offset": 3565264,
+        "text": "底が深く幅が広い\n調理には欠かせない調理器具",
+        "raw_hex": "92ea82aa905b82ad959d82aa8d4c82a20a92b2979d82c982cd8c8782a982b982c882a292b2979d8aed8bef",
+        "pointer_offset": 2960504
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0158:name",
+      "jp": "ホウキ",
+      "original_binding": {
+        "offset": 3565336,
+        "text": "ホウキ",
+        "raw_hex": "837a8345834c",
+        "pointer_offset": 2960576
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0158:description",
+      "jp": "持ち手となる柄が長い掃除用具",
+      "original_binding": {
+        "offset": 3565344,
+        "text": "持ち手となる柄が長い掃除用具",
+        "raw_hex": "8e9d82bf8ee882c682c882e995bf82aa92b782a2917c8f9c97708bef",
+        "pointer_offset": 2960580
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0159:name",
+      "jp": "物干し竿",
+      "original_binding": {
+        "offset": 3565400,
+        "text": "物干し竿",
+        "raw_hex": "95a88ab182b58ac6",
+        "pointer_offset": 2960652
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0159:description",
+      "jp": "洗濯には欠かせない\n柄の長い物干し竿",
+      "original_binding": {
+        "offset": 3565424,
+        "text": "洗濯には欠かせない\n柄の長い物干し竿",
+        "raw_hex": "90f491f382c982cd8c8782a982b982c882a20a95bf82cc92b782a295a88ab182b58ac6",
+        "pointer_offset": 2960656
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0160:name",
+      "jp": "オール",
+      "original_binding": {
+        "offset": 3565504,
+        "text": "オール",
+        "raw_hex": "8349815b838b",
+        "pointer_offset": 2960728
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0160:description",
+      "jp": "ボートの推進力を生み出す\n先に幅広の水掻きがついた長い棒",
+      "original_binding": {
+        "offset": 3565520,
+        "text": "ボートの推進力を生み出す\n先に幅広の水掻きがついた長い棒",
+        "raw_hex": "837b815b836782cc9084906997cd82f090b682dd8f6f82b70a90e682c9959d8d4c82cc9085917e82ab82aa82c282a282bd92b782a2965f",
+        "pointer_offset": 2960732
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0184:name",
+      "jp": "さわやかスプレー",
+      "original_binding": {
+        "offset": 3566048,
+        "text": "さわやかスプレー",
+        "raw_hex": "82b382ed82e282a983588376838c815b",
+        "pointer_offset": 2961184
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0184:description",
+      "jp": "喉荒れに最適な\nさわやかミント味のスプレー",
+      "original_binding": {
+        "offset": 3566080,
+        "text": "喉荒れに最適な\nさわやかミント味のスプレー",
+        "raw_hex": "8d418d7282ea82c98dc5934b82c80a82b382ed82e282a9837e8393836796a182cc83588376838c815b",
+        "pointer_offset": 2961188
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0192:name",
+      "jp": "ダンボール",
+      "original_binding": {
+        "offset": 3566368,
+        "text": "ダンボール",
+        "raw_hex": "835f8393837b815b838b",
+        "pointer_offset": 2961412
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0192:description",
+      "jp": "箱としての機能を期待できそうにない\nヨレヨレの大きなダンボール",
+      "original_binding": {
+        "offset": 3566384,
+        "text": "箱としての機能を期待できそうにない\nヨレヨレの大きなダンボール",
+        "raw_hex": "94a082c682b582c482cc8b40945c82f08afa91d282c582ab82bb82a482c982c882a20a8388838c8388838c82cc91e582ab82c8835f8393837b815b838b",
+        "pointer_offset": 2961416
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0015:name",
+      "jp": "富坂市指定ゴミ袋",
+      "original_binding": {
+        "offset": 3568256,
+        "text": "富坂市指定ゴミ袋",
+        "raw_hex": "95788de28e738e7792e88353837e91dc",
+        "pointer_offset": 2963008
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0015:description",
+      "jp": "ビニールでできた白色のゴミ袋",
+      "original_binding": {
+        "offset": 3568288,
+        "text": "ビニールでできた白色のゴミ袋",
+        "raw_hex": "8372836a815b838b82c582c582ab82bd9492904682cc8353837e91dc",
+        "pointer_offset": 2963012
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0119:name",
+      "jp": "ゴミ箱",
+      "original_binding": {
+        "offset": 3568504,
+        "text": "ゴミ箱",
+        "raw_hex": "8353837e94a0",
+        "pointer_offset": 2963236
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0119:description",
+      "jp": "アイテムを入れることができます",
+      "original_binding": {
+        "offset": 3568512,
+        "text": "アイテムを入れることができます",
+        "raw_hex": "834183438365838082f093fc82ea82e982b182c682aa82c582ab82dc82b7",
+        "pointer_offset": 2963240
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0025:name",
+      "jp": "懐中電灯",
+      "original_binding": {
+        "offset": 3568640,
+        "text": "懐中電灯",
+        "raw_hex": "89f9928693649394",
+        "pointer_offset": 2963388
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0025:description",
+      "jp": "水に浸かると壊れてしまう小さな電灯",
+      "original_binding": {
+        "offset": 3568656,
+        "text": "水に浸かると壊れてしまう小さな電灯",
+        "raw_hex": "908582c9905a82a982e982c689f382ea82c482b582dc82a48fac82b382c893649394",
+        "pointer_offset": 2963392
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0037:name",
+      "jp": "１００円ライター",
+      "original_binding": {
+        "offset": 3569024,
+        "text": "１００円ライター",
+        "raw_hex": "8250824f824f897e83898343835e815b",
+        "pointer_offset": 2963692
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0037:description",
+      "jp": "周りを明るくしたり\n火を点けたりできるライター",
+      "original_binding": {
+        "offset": 3569056,
+        "text": "周りを明るくしたり\n火を点けたりできるライター",
+        "raw_hex": "8efc82e882f096be82e982ad82b582bd82e80a89ce82f0935f82af82bd82e882c582ab82e983898343835e815b",
+        "pointer_offset": 2963696
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0249:name",
+      "jp": "携帯コンロ（空）",
+      "original_binding": {
+        "offset": 3569408,
+        "text": "携帯コンロ（空）",
+        "raw_hex": "8c6791d183528393838d81698bf3816a",
+        "pointer_offset": 2963996
+      },
+      "authority": "translation/segments/S04/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0249:description",
+      "jp": "ガスボンベをセットすれば\n暖まることができる携帯コンロ",
+      "original_binding": {
+        "offset": 3569440,
+        "text": "ガスボンベをセットすれば\n暖まることができる携帯コンロ",
+        "raw_hex": "834b8358837b8393837882f0835a8362836782b782ea82ce0a926782dc82e982b182c682aa82c582ab82e98c6791d183528393838d",
+        "pointer_offset": 2964000
+      },
+      "authority": "translation/segments/S04/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0121:name",
+      "jp": "雨傘",
+      "original_binding": {
+        "offset": 3569544,
+        "text": "雨傘",
+        "raw_hex": "894a8e50",
+        "pointer_offset": 2964072
+      },
+      "authority": "translation/segments/S03/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0121:description",
+      "jp": "ベーシックなデザインの雨を防ぐ道具",
+      "original_binding": {
+        "offset": 3569552,
+        "text": "ベーシックなデザインの雨を防ぐ道具",
+        "raw_hex": "8378815b83568362834e82c8836683558343839382cc894a82f0966882ae93b98bef",
+        "pointer_offset": 2964076
+      },
+      "authority": "translation/segments/S03/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0109:name",
+      "jp": "ＺＺスポーツ",
+      "original_binding": {
+        "offset": 3571280,
+        "text": "ＺＺスポーツ",
+        "raw_hex": "827982798358837c815b8363",
+        "pointer_offset": 2966048
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0109:description",
+      "jp": "地域限定のスポーツ新聞",
+      "original_binding": {
+        "offset": 3571296,
+        "text": "地域限定のスポーツ新聞",
+        "raw_hex": "926e88e68cc092e882cc8358837c815b8363905695b7",
+        "pointer_offset": 2966052
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0128:name",
+      "jp": "韮沢駅の日誌",
+      "original_binding": {
+        "offset": 3571504,
+        "text": "韮沢駅の日誌",
+        "raw_hex": "944291f2897782cc93fa8e8f",
+        "pointer_offset": 2966276
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0128:description",
+      "jp": "駅員室にあった日誌",
+      "original_binding": {
+        "offset": 3571520,
+        "text": "駅員室にあった日誌",
+        "raw_hex": "897788f58eba82c982a082c182bd93fa8e8f",
+        "pointer_offset": 2966280
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0406:name",
+      "jp": "モノレール車両コンパス",
+      "original_binding": {
+        "offset": 3574528,
+        "text": "モノレール車両コンパス",
+        "raw_hex": "8382836d838c815b838b8ed497bc8352839383708358",
+        "pointer_offset": 2968860
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0406:description",
+      "jp": "富坂市を走る懸垂式モノレール、\n「ジオライナー」を模したコンパス",
+      "original_binding": {
+        "offset": 3574560,
+        "text": "富坂市を走る懸垂式モノレール、\n「ジオライナー」を模したコンパス",
+        "raw_hex": "95788de28e7382f0919682e98c9c90828eae8382836d838c815b838b81410a817583578349838983438369815b817682f096cd82b582bd8352839383708358",
+        "pointer_offset": 2968864
+      },
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0418:name",
+      "jp": "凍てついたコンパス",
+      "original_binding": {
+        "offset": 3576096,
+        "text": "凍てついたコンパス",
+        "raw_hex": "938082c482c282a282bd8352839383708358",
+        "pointer_offset": 2969772
+      },
+      "authority": "translation/segments/S08/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0418:description",
+      "jp": "強烈な冷気を発し、\n常に氷に覆われている冷た～いコンパス",
+      "original_binding": {
+        "offset": 3576128,
+        "text": "強烈な冷気を発し、\n常に氷に覆われている冷た～いコンパス",
+        "raw_hex": "8bad97f382c897e28b4382f094ad82b581410a8fed82c9955882c995a282ed82ea82c482a282e997e282bd816082a28352839383708358",
+        "pointer_offset": 2969776
+      },
+      "authority": "translation/segments/S08/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0429:name",
+      "jp": "銀玉の狼コンパス",
+      "original_binding": {
+        "offset": 3577504,
+        "text": "銀玉の狼コンパス",
+        "raw_hex": "8be28bca82cc98548352839383708358",
+        "pointer_offset": 2970608
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0429:description",
+      "jp": "伝説のパチプロ「銀玉の狼」の象徴である\n狼のマークが刻印された銀玉のコンパス",
+      "original_binding": {
+        "offset": 3577536,
+        "text": "伝説のパチプロ「銀玉の狼」の象徴である\n狼のマークが刻印された銀玉のコンパス",
+        "raw_hex": "936090e082cc837083608376838d81758be28bca82cc9854817682cc8fdb92a582c582a082e90a985482cc837d815b834e82aa8d8f88f382b382ea82bd8be28bca82cc8352839383708358",
+        "pointer_offset": 2970612
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0430:name",
+      "jp": "七面鳥の丸焼きコンパス",
+      "original_binding": {
+        "offset": 3577648,
+        "text": "七面鳥の丸焼きコンパス",
+        "raw_hex": "8eb596ca92b982cc8adb8fc482ab8352839383708358",
+        "pointer_offset": 2970684
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0430:description",
+      "jp": "クリスマスのテーブルには欠かせない\n七面鳥の丸焼きの脚部分のコンパス",
+      "original_binding": {
+        "offset": 3577680,
+        "text": "クリスマスのテーブルには欠かせない\n七面鳥の丸焼きの脚部分のコンパス",
+        "raw_hex": "834e838a8358837d835882cc8365815b8375838b82c982cd8c8782a982b982c882a20a8eb596ca92b982cc8adb8fc482ab82cc8b72959495aa82cc8352839383708358",
+        "pointer_offset": 2970688
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0431:name",
+      "jp": "ラッパのコンパス",
+      "original_binding": {
+        "offset": 3577792,
+        "text": "ラッパのコンパス",
+        "raw_hex": "83898362837082cc8352839383708358",
+        "pointer_offset": 2970760
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0431:description",
+      "jp": "勇ましい音が鳴り響くラッパコンパス\nラッパのコンパスはかっこいいぞ！",
+      "original_binding": {
+        "offset": 3577824,
+        "text": "勇ましい音が鳴り響くラッパコンパス\nラッパのコンパスはかっこいいぞ！",
+        "raw_hex": "974582dc82b582a289b982aa96c282e88bbf82ad83898362837083528393837083580a83898362837082cc835283938370835882cd82a982c182b182a282a282bc8149",
+        "pointer_offset": 2970764
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0432:name",
+      "jp": "源さんコンパス",
+      "original_binding": {
+        "offset": 3577928,
+        "text": "源さんコンパス",
+        "raw_hex": "8cb982b382f18352839383708358",
+        "pointer_offset": 2970836
+      },
+      "authority": "translation/segments/S08/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0432:description",
+      "jp": "大工だった頃の源さんを再現したコンパス\n本名、田村源三　後に職業を転々とする",
+      "original_binding": {
+        "offset": 3577952,
+        "text": "大工だった頃の源さんを再現したコンパス\n本名、田村源三　後に職業を転々とする",
+        "raw_hex": "91e58d4882be82c182bd8da082cc8cb982b382f182f08dc48cbb82b582bd83528393837083580a967b96bc8141936391ba8cb98e4f81408ce382c990458bc682f0935d815882c682b782e9",
+        "pointer_offset": 2970840
+      },
+      "authority": "translation/segments/S08/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0450:name",
+      "jp": "トナカイのコンパス",
+      "original_binding": {
+        "offset": 3580256,
+        "text": "トナカイのコンパス",
+        "raw_hex": "83678369834a834382cc8352839383708358",
+        "pointer_offset": 2972204
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0450:description",
+      "jp": "方向音痴なサンタさんがいつも持っている\n特製コンパス　鼻の向いている方が北",
+      "original_binding": {
+        "offset": 3580288,
+        "text": "方向音痴なサンタさんがいつも持っている\n特製コンパス　鼻の向いている方が北",
+        "raw_hex": "95fb8cfc89b9927382c883548393835e82b382f182aa82a282c282e08e9d82c182c482a282e90a93c190bb83528393837083588140954082cc8cfc82a282c482a282e995fb82aa966b",
+        "pointer_offset": 2972208
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0451:name",
+      "jp": "Ｒ－９Ｄコンパス",
+      "original_binding": {
+        "offset": 3580400,
+        "text": "Ｒ－９Ｄコンパス",
+        "raw_hex": "8271817c825882638352839383708358",
+        "pointer_offset": 2972280
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0451:description",
+      "jp": "最大射程３８万キロを誇る長射程タイプの\nコンパス　通称は「シューティングスター」",
+      "original_binding": {
+        "offset": 3580432,
+        "text": "最大射程３８万キロを誇る長射程タイプの\nコンパス　通称は「シューティングスター」",
+        "raw_hex": "8dc591e58ecb92f682528257969c834c838d82f08cd682e992b78ecb92f6835e8343837682cc0a8352839383708358814092ca8fcc82cd817583568385815b836583428393834f8358835e815b8176",
+        "pointer_offset": 2972284
+      },
+      "authority": "S13_new_definition_pending",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0059:name",
+      "jp": "高級片手鍋",
+      "original_binding": {
+        "offset": 3582408,
+        "text": "高級片手鍋",
+        "raw_hex": "8d828b8995d08ee893e7",
+        "pointer_offset": 2973648
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    },
+    {
+      "key": "ITEM_0059:description",
+      "jp": "調理には欠かせない片手鍋",
+      "original_binding": {
+        "offset": 3582432,
+        "text": "調理には欠かせない片手鍋",
+        "raw_hex": "92b2979d82c982cd8c8782a982b982c882a295d08ee893e7",
+        "pointer_offset": 2973652
+      },
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started",
+      "availability": "model_candidate_not_grant"
+    }
+  ],
+  "JP_external_documents": [
+    {
+      "key": "ITEM_0128:read",
+      "jp": "韮沢駅日誌\n\n１２月２３日\n天気　　 雨\n利用者数 １９８,２７３人\n\nクリスマスを前日に控え、駅も\nクリスマス一色になっている。\n沿線のマンションのベランダ\nにも豪華なイルミネーションが\nたくさん彩られている。 ",
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    },
+    {
+      "key": "ITEM_0109:read",
+      "jp": "ＺＺスポーツ\n\n絶対本命　タナベルマンゴー！\n\n田辺知事が保有する、\n競走馬「タナベルマンゴー」が\n韮沢競馬最終レースに出走する\n\n最新オッズはダントツ１番人気\n市の発展と同様に、田辺知事に\n期待を寄せる人は多いようだ",
+      "authority": "translation/segments/S01/items.json",
+      "JP_pre_read": "completed",
+      "EN_review": "not_started"
+    }
+  ],
+  "source_hashes": {
+    "analysis/segmentation/segments/S13.json": "a820449900c8c1ed7c6433c7c8e003c068ff32659188bcfb6d62230a0815921b",
+    "analysis/segmentation/S13_item_scope.json": "5a68ac2da6288d31075e7e13615cdf0a5f952cd147aa342cc0b38f237a2b63ad",
+    "translation/segments/S13/context.md": "0210b56c226ea4cdb9f77fa8eea728c02f57565bbd5ebe4b49bdace0317f9000",
+    "analysis/items/global_catalog.json": "0a83a49ba2bac70beb6ea4827a630c1e6b8c222e0ac88313533fb169d1f50b45",
+    "translation/segments/S01/items.json": "9720ed1bc77923e5aedf9926049daa3b58c69faf959f2efcc3e471e4911b9253",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_01_00.BIN": "857daec7d6bf9cc63ac3b575ab40db07b0c13a339f562bfedc90c767104eb77e",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_02_00.BIN": "b0121a3c35cdded56b6b4de74a9cc031d6402c74178cda3bbdf41b56c08a78d5",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_02_01.BIN": "3956b1238f32aff16ab71c988a4c85abf5b461180e5a5246884be60e03df8616",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_03_00.BIN": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "translation/glossary/chapter1_terms.json": "7983a55d93b1662c49826bab7d26eddedef0a9bc332571ff7b6b3c5cb00882cf",
+    "translation/glossary/names.csv": "555f487704e6fef68ad7b5c246b20be4c5fbd544310b363f0de529d730e9dcba",
+    "translation/glossary/places.csv": "660c5c05083853bbcfab53d3aa59c7def7a630828a97771dcd57bd6385ac3568"
+  },
+  "original_JP_bytes_checked": true,
+  "original_pointer_validation": "full validator to repeat after stable draft; byte slices currently matched exact queue/globalcatalog",
+  "EN_targets_not_reviewed": true,
+  "meaning_approved": false,
+  "editorial_approved": false,
+  "source_validated": false,
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "continuation": "Wait for stable S13 manifest/targets; record fresh SHA, read every EN/US against this full JP context, all options/reactions +104item fields+2external docs. No blanket acceptance of reused sources."
+}

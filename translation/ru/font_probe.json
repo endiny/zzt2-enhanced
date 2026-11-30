@@ -1,0 +1,2092 @@
+{
+  "name": "ru_font_dialogue_inventory_probe",
+  "language": "ru",
+  "source": "original_jp",
+  "entries": [
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_897_EVE",
+      "offset": 991776,
+      "pointer_offsets": [
+        664452
+      ],
+      "expected_jp": "知ってるか？　あの藤宮って娘\nすげー金持ちの娘らしいぜ",
+      "ru_source_id": 1813,
+      "target_ru": "Ты знаешь? Говорят, эта Фудзимия из\nочень богатой семьи.",
+      "max_line_length": 1000,
+      "max_lines": 2,
+      "width_budget_native24": 432,
+      "semantic_shortening": false
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_898_EVE",
+      "offset": 991872,
+      "pointer_offsets": [
+        664484
+      ],
+      "expected_jp": "それは興味しんしんだな",
+      "ru_source_id": 1814,
+      "target_ru": "Очень интересно.",
+      "max_line_length": 1000,
+      "max_lines": 2,
+      "width_budget_native24": 432,
+      "semantic_shortening": false
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_899_EVE",
+      "offset": 991936,
+      "pointer_offsets": [
+        664516
+      ],
+      "expected_jp": "ああ　お前逆タマでも狙ってみたらどうだ？",
+      "ru_source_id": 1815,
+      "target_ru": "Ага. Может, попробуешь жениться\nна богатой?",
+      "max_line_length": 1000,
+      "max_lines": 2,
+      "width_budget_native24": 432,
+      "semantic_shortening": false
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_900_EVE",
+      "offset": 992016,
+      "pointer_offsets": [
+        664548
+      ],
+      "expected_jp": "はは…　どうかなあ",
+      "ru_source_id": 1816,
+      "target_ru": "Ха-ха... Не знаю даже.",
+      "max_line_length": 1000,
+      "max_lines": 2,
+      "width_budget_native24": 432,
+      "semantic_shortening": false
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_901_EVE",
+      "offset": 992080,
+      "pointer_offsets": [
+        664580
+      ],
+      "expected_jp": "なんでそんな娘がバイトをしているんだ？",
+      "ru_source_id": 1817,
+      "target_ru": "Зачем такая девушка подрабатывает?",
+      "max_line_length": 1000,
+      "max_lines": 2,
+      "width_budget_native24": 432,
+      "semantic_shortening": false
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_902_EVE",
+      "offset": 992160,
+      "pointer_offsets": [
+        664612
+      ],
+      "expected_jp": "さあ？　お嬢様の気まぐれってやつか？",
+      "ru_source_id": 1818,
+      "target_ru": "Кто знает? Может, прихоть богатой\nдевочки.",
+      "max_line_length": 1000,
+      "max_lines": 2,
+      "width_budget_native24": 432,
+      "semantic_shortening": false
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_903_EVE",
+      "offset": 992240,
+      "pointer_offsets": [
+        664644
+      ],
+      "expected_jp": "う～ん　興味ないなあ",
+      "ru_source_id": 1819,
+      "target_ru": "М-м... Мне неинтересно.",
+      "max_line_length": 1000,
+      "max_lines": 2,
+      "width_budget_native24": 432,
+      "semantic_shortening": false
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_904_EVE",
+      "offset": 992304,
+      "pointer_offsets": [
+        664676
+      ],
+      "expected_jp": "そうか？　お前冷めすぎじゃないか？",
+      "ru_source_id": 1820,
+      "target_ru": "Да? Ты не слишком равнодушен?",
+      "max_line_length": 1000,
+      "max_lines": 2,
+      "width_budget_native24": 432,
+      "semantic_shortening": false
+    },
+    {
+      "file": "IMENU.BIN",
+      "id": "IMENU_HELP@0x0001E6A4",
+      "offset": 127984,
+      "pointer_offsets": [
+        124580
+      ],
+      "expected_jp": "服などのアイテムを装備したり\n外したりできます",
+      "ru_source_id": 1471,
+      "target_ru": "Надеть или снять одежду и\nдругое снаряжение.",
+      "width_budget_native24": 384,
+      "max_lines": 2,
+      "semantic_shortening": false
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_00",
+      "offset": 22608,
+      "pointer_offsets": [
+        15636
+      ],
+      "expected_jp": "メモリーカード差込口１の\nメモリーカード（ＰＳ２）を\nチェックしています\n\n電源を切ったり\nメモリーカード（ＰＳ２）の\n抜き差しをしないでください",
+      "ru_source_id": 1827,
+      "target_ru": "Идёт проверка карты памяти (PS2)\nв слоте 1.\n\nНе выключайте консоль. Не\nизвлекайте и не вставляйте карту\nпамяти (PS2).",
+      "max_line_length": 1000,
+      "max_lines": 7,
+      "width_budget_native24": 396,
+      "semantic_shortening": false
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_06",
+      "offset": 23600,
+      "pointer_offsets": [
+        15828
+      ],
+      "expected_jp": "メモリーカード差込口１の\nメモリーカード（ＰＳ２）から\n「絶体絶命都市２」の\nシステムデータをロードしています\n電源を切ったり\nメモリーカード（ＰＳ２）の\n抜き差しをしないでください",
+      "ru_source_id": 1833,
+      "target_ru": "Загрузка системных данных\nZettai Zetsumei Toshi 2 с карты\nпамяти (PS2) в слоте 1.\n\nНе выключайте консоль. Не\nизвлекайте и не вставляйте карту\nпамяти (PS2).",
+      "max_line_length": 1000,
+      "max_lines": 7,
+      "width_budget_native24": 396,
+      "semantic_shortening": false
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_08",
+      "offset": 23824,
+      "pointer_offsets": [
+        15892
+      ],
+      "expected_jp": "\n\n\nロードに成功しました",
+      "ru_source_id": 1835,
+      "target_ru": "Загрузка выполнена.",
+      "max_line_length": 1000,
+      "max_lines": 7,
+      "width_budget_native24": 396,
+      "semantic_shortening": false
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_09",
+      "offset": 23856,
+      "pointer_offsets": [
+        15924
+      ],
+      "expected_jp": "\n\nロードに成功しました\n\n\nボタンを押すとゲームが始まります",
+      "ru_source_id": 1836,
+      "target_ru": "Загрузка выполнена.\n\nНажмите кнопку, чтобы начать\nигру.",
+      "max_line_length": 1000,
+      "max_lines": 7,
+      "width_budget_native24": 396,
+      "semantic_shortening": false
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_10",
+      "offset": 23920,
+      "pointer_offsets": [
+        15956
+      ],
+      "expected_jp": "メモリーカード差込口１に\nメモリーカード（ＰＳ２）が\n差されていません",
+      "ru_source_id": 1837,
+      "target_ru": "В слот 1 не вставлена карта\nпамяти (PS2).",
+      "max_line_length": 1000,
+      "max_lines": 7,
+      "width_budget_native24": 396,
+      "semantic_shortening": false
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_16",
+      "offset": 24880,
+      "pointer_offsets": [
+        16148
+      ],
+      "expected_jp": "メモリーカード差込口１の\nメモリーカード（ＰＳ２）に\n「絶体絶命都市２」の\nシステムデータがありません",
+      "ru_source_id": 1843,
+      "target_ru": "На карте памяти (PS2) в слоте 1\nнет системных данных Zettai\nZetsumei Toshi 2.",
+      "max_line_length": 1000,
+      "max_lines": 7,
+      "width_budget_native24": 396,
+      "semantic_shortening": false
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_23",
+      "offset": 25488,
+      "pointer_offsets": [
+        16372
+      ],
+      "expected_jp": "このままゲームを始めますか？",
+      "ru_source_id": 1850,
+      "target_ru": "Всё равно начать игру?",
+      "max_line_length": 1000,
+      "max_lines": 7,
+      "width_budget_native24": 396,
+      "semantic_shortening": false
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_32",
+      "offset": 25960,
+      "pointer_offsets": [
+        16660
+      ],
+      "expected_jp": "はい",
+      "ru_source_id": 1533,
+      "target_ru": "Да",
+      "max_line_length": 1000,
+      "max_lines": 7,
+      "width_budget_native24": 396,
+      "semantic_shortening": false
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_33",
+      "offset": 25968,
+      "pointer_offsets": [
+        16692
+      ],
+      "expected_jp": "いいえ",
+      "ru_source_id": 1534,
+      "target_ru": "Нет",
+      "max_line_length": 1000,
+      "max_lines": 7,
+      "width_budget_native24": 396,
+      "semantic_shortening": false
+    }
+  ],
+  "runtime_verified": false,
+  "profile": "FIT; dialogue/choice 432 native24 units and <=2 rows; inventory 384 and <=2 rows; MCMENU 396 within known 432-unit window and <=7 rows",
+  "engine": {
+    "print_end": 3338800,
+    "advance_end": 3339632,
+    "measurement_end": 1600704,
+    "data_end": 1600788,
+    "entries": {
+      "enabled": 3338644,
+      "disabled": 3338728,
+      "fragment": 3338736,
+      "old_position": 3338792,
+      "advance": 3339232,
+      "fallback": 3339280,
+      "original_advance": 3339292,
+      "original_state": 3339456,
+      "metric": 3339532,
+      "scale": 3339584,
+      "space": 3339612,
+      "no_metric": 3339624,
+      "measure": 1600480,
+      "measure_window": 1600492,
+      "measure_common": 1600500,
+      "measure_loop": 1600540,
+      "measure_pair": 1600588,
+      "measure_char": 1600604,
+      "measure_add": 1600636,
+      "newline": 1600648,
+      "measure_end": 1600664,
+      "metrics": 1600704
+    },
+    "grid": {
+      "entries": {
+        "resize": 1653072,
+        "capacity": 1653132,
+        "row": 1653140,
+        "column": 1653160,
+        "blank": 1653188,
+        "store": 1653196,
+        "bounds": 1653236,
+        "invalid": 1653256,
+        "prepare": 1653264,
+        "staged": 1653340,
+        "scan_start": 1653360,
+        "scan": 1653368,
+        "pair": 1653428,
+        "next": 1653432,
+        "found": 1653452,
+        "prepare_end": 1653492,
+        "restore": 1653500,
+        "restored": 1653516,
+        "origin": 1653528,
+        "skip_space": 1653592,
+        "first_ink": 1653616,
+        "origin_end": 1653644,
+        "pair_colors": 1654336,
+        "color_row": 1654408,
+        "color_byte": 1654412,
+        "ru_pair": 1654476,
+        "skip_color_pair": 1654528,
+        "next_color_row": 1654536,
+        "viewport": 1654556,
+        "colors_return": 1654576,
+        "safe_pair": 1654584,
+        "valid_pair": 1654600,
+        "print_fragment": 1654612,
+        "fragment_end": 1654636,
+        "trim_padding": 1654656,
+        "print_fragment_tail": 1654700
+      },
+      "code_end": 1653656,
+      "extent": [
+        1653064,
+        1653672
+      ],
+      "color_extent": [
+        1654328,
+        1654744
+      ],
+      "color_end": 1654708
+    },
+    "choice_measure": {
+      "entries": {
+        "choice_measure": 1646768,
+        "scan": 1646800,
+        "next": 1646840,
+        "measured": 1646848,
+        "return": 1646888
+      },
+      "extent": [
+        1646760,
+        1646960
+      ],
+      "code_end": 1646900,
+      "width_unit": "ceil(native24_pixels / 24)",
+      "fallback": "stock for non-RU, JP or dynamic markup"
+    },
+    "grid_clear": {
+      "entries": {
+        "clear_ru": 1646368,
+        "row": 1646464,
+        "scan": 1646484,
+        "pair": 1646540,
+        "next_row": 1646548,
+        "wide": 1646556,
+        "stock_clear": 1646564,
+        "original_return": 1646572
+      },
+      "extent": [
+        1646360,
+        1646584
+      ],
+      "code_end": 1646580
+    },
+    "runtime_verified": false
+  },
+  "storage": [
+    {
+      "file": "OVERLAY/DISC/M1_01_00.BIN",
+      "ranges": [
+        {
+          "offset": 991776,
+          "capacity": 608,
+          "id": "string_pool",
+          "kind": "pool"
+        },
+        {
+          "offset": 664452,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664456,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664484,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664488,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664516,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664520,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664548,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664552,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664580,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664584,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664612,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664616,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664644,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664648,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664676,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 664680,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 962752,
+          "capacity": 2664,
+          "id": "string_pool",
+          "kind": "pool"
+        },
+        {
+          "offset": 649124,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649128,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649156,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649160,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649188,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649192,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649220,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649224,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649252,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649256,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649284,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649288,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649316,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649320,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649348,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649352,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649380,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649384,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649412,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649416,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649444,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649476,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649508,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649512,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649540,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649544,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649572,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649576,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649604,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649608,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649636,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649640,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649668,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649672,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649700,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649704,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649732,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649736,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649764,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649768,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649796,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649800,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649828,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649832,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649860,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649864,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649892,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649924,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649956,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649988,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 649992,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650020,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650024,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650052,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650056,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650084,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650088,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650116,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650120,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650148,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650152,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650180,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650184,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650212,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650216,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650244,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650276,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650308,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650312,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650340,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 650344,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 653732,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 655076,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 656740,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 657924,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 658020,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 666884,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 666916,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 666948,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 667108,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 670500,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 670532,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 671876,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 672036,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        }
+      ],
+      "pool_report": {
+        "start": 991776,
+        "end": 992384,
+        "alignment": 8,
+        "strings": 16,
+        "translated_strings": 5,
+        "references": 16,
+        "used_bytes": 605,
+        "free_bytes": 3,
+        "resolved_false_code_candidates": 2,
+        "mapping": [
+          {
+            "old_offset": 991776,
+            "new_offset": 991776
+          },
+          {
+            "old_offset": 991840,
+            "new_offset": 991832
+          },
+          {
+            "old_offset": 991872,
+            "new_offset": 991856
+          },
+          {
+            "old_offset": 991904,
+            "new_offset": 991880
+          },
+          {
+            "old_offset": 991936,
+            "new_offset": 991904
+          },
+          {
+            "old_offset": 991984,
+            "new_offset": 991952
+          },
+          {
+            "old_offset": 992016,
+            "new_offset": 991976
+          },
+          {
+            "old_offset": 992048,
+            "new_offset": 992016
+          },
+          {
+            "old_offset": 992080,
+            "new_offset": 992040
+          },
+          {
+            "old_offset": 992128,
+            "new_offset": 992112
+          },
+          {
+            "old_offset": 992160,
+            "new_offset": 992136
+          },
+          {
+            "old_offset": 992208,
+            "new_offset": 992216
+          },
+          {
+            "old_offset": 992240,
+            "new_offset": 992240
+          },
+          {
+            "old_offset": 992272,
+            "new_offset": 992280
+          },
+          {
+            "old_offset": 992304,
+            "new_offset": 992304
+          },
+          {
+            "old_offset": 992352,
+            "new_offset": 992360
+          }
+        ]
+      },
+      "bank_report": {
+        "start": 962752,
+        "end": 965416,
+        "alignment": 8,
+        "strings": 72,
+        "translated_strings": 0,
+        "references": 84,
+        "used_bytes": 2301,
+        "free_bytes": 363,
+        "resolved_false_code_candidates": 41,
+        "mapping": [
+          {
+            "old_offset": 962752,
+            "new_offset": 962752
+          },
+          {
+            "old_offset": 962832,
+            "new_offset": 962824
+          },
+          {
+            "old_offset": 962864,
+            "new_offset": 962848
+          },
+          {
+            "old_offset": 962944,
+            "new_offset": 962920
+          },
+          {
+            "old_offset": 962976,
+            "new_offset": 962944
+          },
+          {
+            "old_offset": 963056,
+            "new_offset": 963024
+          },
+          {
+            "old_offset": 963088,
+            "new_offset": 963048
+          },
+          {
+            "old_offset": 963168,
+            "new_offset": 963128
+          },
+          {
+            "old_offset": 963200,
+            "new_offset": 963152
+          },
+          {
+            "old_offset": 963280,
+            "new_offset": 963232
+          },
+          {
+            "old_offset": 963312,
+            "new_offset": 963256
+          },
+          {
+            "old_offset": 963344,
+            "new_offset": 963280
+          },
+          {
+            "old_offset": 963368,
+            "new_offset": 963304
+          },
+          {
+            "old_offset": 963376,
+            "new_offset": 963312
+          },
+          {
+            "old_offset": 963400,
+            "new_offset": 963336
+          },
+          {
+            "old_offset": 963424,
+            "new_offset": 963352
+          },
+          {
+            "old_offset": 963456,
+            "new_offset": 963376
+          },
+          {
+            "old_offset": 963488,
+            "new_offset": 963400
+          },
+          {
+            "old_offset": 963520,
+            "new_offset": 963424
+          },
+          {
+            "old_offset": 963568,
+            "new_offset": 963472
+          },
+          {
+            "old_offset": 963600,
+            "new_offset": 963496
+          },
+          {
+            "old_offset": 963696,
+            "new_offset": 963592
+          },
+          {
+            "old_offset": 963792,
+            "new_offset": 963680
+          },
+          {
+            "old_offset": 963816,
+            "new_offset": 963704
+          },
+          {
+            "old_offset": 963824,
+            "new_offset": 963712
+          },
+          {
+            "old_offset": 963856,
+            "new_offset": 963736
+          },
+          {
+            "old_offset": 963888,
+            "new_offset": 963760
+          },
+          {
+            "old_offset": 963952,
+            "new_offset": 963816
+          },
+          {
+            "old_offset": 963984,
+            "new_offset": 963840
+          },
+          {
+            "old_offset": 964048,
+            "new_offset": 963896
+          },
+          {
+            "old_offset": 964080,
+            "new_offset": 963920
+          },
+          {
+            "old_offset": 964112,
+            "new_offset": 963952
+          },
+          {
+            "old_offset": 964144,
+            "new_offset": 963976
+          },
+          {
+            "old_offset": 964208,
+            "new_offset": 964032
+          },
+          {
+            "old_offset": 964240,
+            "new_offset": 964056
+          },
+          {
+            "old_offset": 964272,
+            "new_offset": 964080
+          },
+          {
+            "old_offset": 964304,
+            "new_offset": 964104
+          },
+          {
+            "old_offset": 964352,
+            "new_offset": 964144
+          },
+          {
+            "old_offset": 964384,
+            "new_offset": 964168
+          },
+          {
+            "old_offset": 964416,
+            "new_offset": 964200
+          },
+          {
+            "old_offset": 964448,
+            "new_offset": 964224
+          },
+          {
+            "old_offset": 964496,
+            "new_offset": 964272
+          },
+          {
+            "old_offset": 964528,
+            "new_offset": 964296
+          },
+          {
+            "old_offset": 964576,
+            "new_offset": 964344
+          },
+          {
+            "old_offset": 964608,
+            "new_offset": 964368
+          },
+          {
+            "old_offset": 964672,
+            "new_offset": 964432
+          },
+          {
+            "old_offset": 964696,
+            "new_offset": 964456
+          },
+          {
+            "old_offset": 964704,
+            "new_offset": 964464
+          },
+          {
+            "old_offset": 964736,
+            "new_offset": 964488
+          },
+          {
+            "old_offset": 964760,
+            "new_offset": 964512
+          },
+          {
+            "old_offset": 964776,
+            "new_offset": 964528
+          },
+          {
+            "old_offset": 964800,
+            "new_offset": 964544
+          },
+          {
+            "old_offset": 964832,
+            "new_offset": 964568
+          },
+          {
+            "old_offset": 964880,
+            "new_offset": 964616
+          },
+          {
+            "old_offset": 964912,
+            "new_offset": 964640
+          },
+          {
+            "old_offset": 964944,
+            "new_offset": 964672
+          },
+          {
+            "old_offset": 964976,
+            "new_offset": 964696
+          },
+          {
+            "old_offset": 965008,
+            "new_offset": 964720
+          },
+          {
+            "old_offset": 965032,
+            "new_offset": 964744
+          },
+          {
+            "old_offset": 965056,
+            "new_offset": 964760
+          },
+          {
+            "old_offset": 965088,
+            "new_offset": 964784
+          },
+          {
+            "old_offset": 965120,
+            "new_offset": 964808
+          },
+          {
+            "old_offset": 965152,
+            "new_offset": 964832
+          },
+          {
+            "old_offset": 965184,
+            "new_offset": 964864
+          },
+          {
+            "old_offset": 965216,
+            "new_offset": 964888
+          },
+          {
+            "old_offset": 965248,
+            "new_offset": 964920
+          },
+          {
+            "old_offset": 965272,
+            "new_offset": 964944
+          },
+          {
+            "old_offset": 965280,
+            "new_offset": 964952
+          },
+          {
+            "old_offset": 965296,
+            "new_offset": 964960
+          },
+          {
+            "old_offset": 965328,
+            "new_offset": 964984
+          },
+          {
+            "old_offset": 965360,
+            "new_offset": 965008
+          },
+          {
+            "old_offset": 965392,
+            "new_offset": 965032
+          }
+        ]
+      },
+      "bank_texts": [
+        {
+          "id": "MES_01_01_00_897_EVE",
+          "offset": 965053,
+          "bytes": 102
+        },
+        {
+          "id": "MES_01_01_00_898_EVE",
+          "offset": 965155,
+          "bytes": 31
+        },
+        {
+          "id": "MES_01_01_00_899_EVE",
+          "offset": 965186,
+          "bytes": 79
+        }
+      ],
+      "byte_alignment": 1
+    },
+    {
+      "file": "OVERLAY/DISC/IMENU.BIN",
+      "ranges": [
+        {
+          "offset": 127152,
+          "capacity": 832,
+          "id": "string_pool",
+          "kind": "pool"
+        },
+        {
+          "offset": 124004,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124036,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124068,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124100,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124132,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124164,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124196,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124228,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124260,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124292,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124324,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124356,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124388,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124420,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124452,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124484,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124516,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124548,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 124580,
+          "capacity": 4,
+          "kind": "ru_help_pointer"
+        }
+      ],
+      "pool_report": {
+        "start": 127152,
+        "end": 127984,
+        "alignment": 8,
+        "strings": 18,
+        "translated_strings": 0,
+        "references": 18,
+        "used_bytes": 749,
+        "free_bytes": 83,
+        "resolved_false_code_candidates": 0,
+        "mapping": [
+          {
+            "old_offset": 127152,
+            "new_offset": 127152
+          },
+          {
+            "old_offset": 127184,
+            "new_offset": 127184
+          },
+          {
+            "old_offset": 127264,
+            "new_offset": 127256
+          },
+          {
+            "old_offset": 127312,
+            "new_offset": 127304
+          },
+          {
+            "old_offset": 127376,
+            "new_offset": 127368
+          },
+          {
+            "old_offset": 127424,
+            "new_offset": 127408
+          },
+          {
+            "old_offset": 127456,
+            "new_offset": 127432
+          },
+          {
+            "old_offset": 127504,
+            "new_offset": 127480
+          },
+          {
+            "old_offset": 127552,
+            "new_offset": 127520
+          },
+          {
+            "old_offset": 127600,
+            "new_offset": 127560
+          },
+          {
+            "old_offset": 127648,
+            "new_offset": 127600
+          },
+          {
+            "old_offset": 127680,
+            "new_offset": 127632
+          },
+          {
+            "old_offset": 127728,
+            "new_offset": 127672
+          },
+          {
+            "old_offset": 127792,
+            "new_offset": 127728
+          },
+          {
+            "old_offset": 127856,
+            "new_offset": 127792
+          },
+          {
+            "old_offset": 127888,
+            "new_offset": 127824
+          },
+          {
+            "old_offset": 127920,
+            "new_offset": 127848
+          },
+          {
+            "old_offset": 127952,
+            "new_offset": 127880
+          }
+        ]
+      },
+      "added_text_offset": 127901,
+      "added_bytes": 82,
+      "byte_alignment": 1
+    },
+    {
+      "file": "OVERLAY/DISC/MCMENU.BIN",
+      "ranges": [
+        {
+          "offset": 22608,
+          "capacity": 3760,
+          "id": "string_pool",
+          "kind": "pool"
+        },
+        {
+          "offset": 15636,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15668,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15700,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15732,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15764,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15796,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15828,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15860,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15892,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15924,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15956,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 15988,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16020,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16052,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16084,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16116,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16148,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16180,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16212,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16244,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16276,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16308,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16340,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16372,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16404,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16436,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16468,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16500,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16532,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16564,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16596,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16628,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16660,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16692,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16724,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16756,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16788,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16820,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16852,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16884,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16916,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 16948,
+          "capacity": 4,
+          "id": "pool_reference",
+          "kind": "pointer"
+        },
+        {
+          "offset": 6020,
+          "capacity": 4,
+          "kind": "mcmenu_measure_call"
+        },
+        {
+          "offset": 6036,
+          "capacity": 36,
+          "kind": "mcmenu_center_font_units"
+        }
+      ],
+      "pool_report": {
+        "start": 22608,
+        "end": 26368,
+        "alignment": 1,
+        "strings": 41,
+        "translated_strings": 9,
+        "references": 42,
+        "used_bytes": 3679,
+        "free_bytes": 81,
+        "resolved_false_code_candidates": 0,
+        "mapping": [
+          {
+            "old_offset": 22608,
+            "new_offset": 22608
+          },
+          {
+            "old_offset": 22752,
+            "new_offset": 22810
+          },
+          {
+            "old_offset": 22912,
+            "new_offset": 22955
+          },
+          {
+            "old_offset": 23072,
+            "new_offset": 23104
+          },
+          {
+            "old_offset": 23248,
+            "new_offset": 23271
+          },
+          {
+            "old_offset": 23424,
+            "new_offset": 23446
+          },
+          {
+            "old_offset": 23600,
+            "new_offset": 23615
+          },
+          {
+            "old_offset": 23792,
+            "new_offset": 23867
+          },
+          {
+            "old_offset": 23824,
+            "new_offset": 23891
+          },
+          {
+            "old_offset": 23856,
+            "new_offset": 23928
+          },
+          {
+            "old_offset": 23920,
+            "new_offset": 24029
+          },
+          {
+            "old_offset": 24000,
+            "new_offset": 24098
+          },
+          {
+            "old_offset": 24192,
+            "new_offset": 24283
+          },
+          {
+            "old_offset": 24400,
+            "new_offset": 24476
+          },
+          {
+            "old_offset": 24592,
+            "new_offset": 24667
+          },
+          {
+            "old_offset": 24784,
+            "new_offset": 24844
+          },
+          {
+            "old_offset": 24880,
+            "new_offset": 24936
+          },
+          {
+            "old_offset": 24992,
+            "new_offset": 25051
+          },
+          {
+            "old_offset": 25072,
+            "new_offset": 25130
+          },
+          {
+            "old_offset": 25152,
+            "new_offset": 25205
+          },
+          {
+            "old_offset": 25232,
+            "new_offset": 25284
+          },
+          {
+            "old_offset": 25328,
+            "new_offset": 25367
+          },
+          {
+            "old_offset": 25408,
+            "new_offset": 25442
+          },
+          {
+            "old_offset": 25488,
+            "new_offset": 25519
+          },
+          {
+            "old_offset": 25520,
+            "new_offset": 25560
+          },
+          {
+            "old_offset": 25552,
+            "new_offset": 25589
+          },
+          {
+            "old_offset": 25600,
+            "new_offset": 25622
+          },
+          {
+            "old_offset": 25632,
+            "new_offset": 25645
+          },
+          {
+            "old_offset": 25664,
+            "new_offset": 25668
+          },
+          {
+            "old_offset": 25696,
+            "new_offset": 25691
+          },
+          {
+            "old_offset": 25728,
+            "new_offset": 25714
+          },
+          {
+            "old_offset": 25760,
+            "new_offset": 25743
+          },
+          {
+            "old_offset": 25960,
+            "new_offset": 25936
+          },
+          {
+            "old_offset": 25968,
+            "new_offset": 25941
+          },
+          {
+            "old_offset": 25976,
+            "new_offset": 25948
+          },
+          {
+            "old_offset": 25992,
+            "new_offset": 25963
+          },
+          {
+            "old_offset": 26008,
+            "new_offset": 25978
+          },
+          {
+            "old_offset": 26032,
+            "new_offset": 25991
+          },
+          {
+            "old_offset": 26080,
+            "new_offset": 26024
+          },
+          {
+            "old_offset": 26128,
+            "new_offset": 26057
+          },
+          {
+            "old_offset": 26256,
+            "new_offset": 26177
+          }
+        ]
+      },
+      "byte_alignment": 1
+    }
+  ],
+  "diagnostic_entries": [],
+  "diagnostic_storage": null,
+  "font_guard_glyph": 3547,
+  "font_glyphs": 3548,
+  "fat_changes": [
+    {
+      "file": "FONT/FONTALL.DAT",
+      "fat_offset": 292,
+      "old_offset": 88064,
+      "old_size": 501296,
+      "new_offset": 1244172288,
+      "new_size": 510944
+    },
+    {
+      "file": "FONT/FONT_IMENU.DAT",
+      "fat_offset": 316,
+      "old_offset": 608256,
+      "old_size": 501296,
+      "new_offset": 1244684288,
+      "new_size": 510944
+    }
+  ]
+}

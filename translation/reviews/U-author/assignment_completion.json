@@ -1,0 +1,127 @@
+{
+  "agent": "/root/author_u",
+  "date": "2026-11-29",
+  "author_scope": {
+    "U02_local": 8,
+    "U01_local": 134,
+    "U01_existing_context_refs": 41,
+    "U03_local": 214,
+    "total_new_UI_records": 356,
+    "author_stage": "Draft initially delivered; independent C/root editorial are separate. Current targets may include root review edits, use their acceptance ledgers."
+  },
+  "independent_review_scope": {
+    "G02_A": 27,
+    "G02_B": 95,
+    "G01_documents": 8,
+    "G01_reader_labels": 2,
+    "G04_A_fields": 80,
+    "G04_B_fields": 80,
+    "G04_C_fields": 80,
+    "G04_D_fields": 64,
+    "total_semantic_fields_or_records": 436
+  },
+  "additional_English_stage": {
+    "T01_current_English_read": 356,
+    "JP_checked_root_edits": 7,
+    "chained_to_full_JP_C_baseline": true
+  },
+  "receipts": [
+    {
+      "review": "G02-A",
+      "receipt": "translation/reviews/G02-A/final_receipt.json",
+      "receipt_sha256": "1f1d94b6e29b2d61925d009484ea6c9ffa0340c21836d2a4c6a27c203954945e",
+      "current_canonical_hashes_match": true,
+      "canonical_match": {
+        "translation/segments/G02-A/messages.json": true,
+        "translation/segments/G02-A/manifest.json": true
+      },
+      "pending_target_findings": 0
+    },
+    {
+      "review": "G02-B",
+      "receipt": "translation/reviews/G02-B/final_receipt.json",
+      "receipt_sha256": "f6070205391646004e90eb8b57871544745ebdffb0e54f96a481d6d93757329a",
+      "current_canonical_hashes_match": true,
+      "canonical_match": {
+        "translation/segments/G02-B/messages.json": true,
+        "translation/segments/G02-B/manifest.json": true
+      },
+      "pending_target_findings": 0
+    },
+    {
+      "review": "G01",
+      "receipt": "translation/reviews/G01/final_receipt.json",
+      "receipt_sha256": "916ca98c9c35c4c041447c085aff4184e52dfc8d1e4ca195fcd1e95f4bd2ebe6",
+      "current_canonical_hashes_match": true,
+      "canonical_match": {
+        "translation/segments/G01/items.json": true,
+        "translation/segments/G01/manifest.json": true,
+        "translation/segments/G01/unmarked.json": true
+      },
+      "pending_target_findings": 0
+    },
+    {
+      "review": "G04-A",
+      "receipt": "translation/reviews/G04-A/final_receipt.json",
+      "receipt_sha256": "39ef76e021464a309af42475f6147184777fcd28be508e1169ae1100a907f38d",
+      "current_canonical_hashes_match": true,
+      "canonical_match": {
+        "translation/segments/G04-A/items.json": true,
+        "translation/segments/G04-A/manifest.json": true
+      },
+      "pending_target_findings": 0
+    },
+    {
+      "review": "G04-B",
+      "receipt": "translation/reviews/G04-B/final_receipt.json",
+      "receipt_sha256": "2162ab2c512a3845590d6e981be6444a558c9456af923681bed5144f26c0df35",
+      "current_canonical_hashes_match": true,
+      "canonical_match": {
+        "translation/segments/G04-B/items.json": true,
+        "translation/segments/G04-B/manifest.json": true
+      },
+      "pending_target_findings": 0
+    },
+    {
+      "review": "G04-C",
+      "receipt": "translation/reviews/G04-C/final_receipt.json",
+      "receipt_sha256": "ecf9910557def0219010cf2d45b473f513214d2af5a00e2821e1bd7da9b00303",
+      "current_canonical_hashes_match": true,
+      "canonical_match": {
+        "translation/segments/G04-C/items.json": true,
+        "translation/segments/G04-C/manifest.json": true
+      },
+      "pending_target_findings": 0
+    },
+    {
+      "review": "G04-D",
+      "receipt": "translation/reviews/G04-D/final_receipt.json",
+      "receipt_sha256": "4f66fa034a1f212ef44cbd6254162324c94e0629e391cad523699de4be142015",
+      "current_canonical_hashes_match": true,
+      "canonical_match": {
+        "translation/segments/G04-D/items.json": true,
+        "translation/segments/G04-D/manifest.json": true
+      },
+      "pending_target_findings": 0
+    },
+    {
+      "review": "T01-english",
+      "receipt": "translation/reviews/T01-english/final_receipt.json",
+      "receipt_sha256": "9136b8f40e3608bb818639ec1c2881cb981864711ca2064d68a64dd32126d547",
+      "current_canonical_hashes_match": true,
+      "canonical_match": {
+        "translation/segments/T01/scene.json": true,
+        "translation/segments/T01/unmarked.json": true
+      },
+      "pending_target_findings": 0
+    }
+  ],
+  "UI_shared_policy_edits": {
+    "dynamic_fixed_names": 18,
+    "mascot_heading": 1,
+    "independent_C_recheck": "Required as part of full214U03; see reviewerC receipt, not this author summary."
+  },
+  "no_game_files_changed": true,
+  "layout_and_runtime_approval": false,
+  "continuation": "Parent coordinator integrates acceptance stages. Any later target edits require fresh JP/English delta recheck; do not regenerate targets from historical prepare/TSV."
+}

@@ -1,0 +1,279 @@
+{
+  "date": "2026-11-29",
+  "units": 1442,
+  "catalogs": 13,
+  "tests": {
+    "command": "python -m unittest discover -s tests -p test_po_pilot.py",
+    "passed": 21
+  },
+  "baseline_sha256": "fa591d392aebec2b53d88b05e6b076202280549807db120d98e19151e11337d9",
+  "resources": {
+    "equal": {
+      "manifest": true,
+      "bank": true,
+      "elf": true,
+      "overlays": true,
+      "patches": true,
+      "report": true
+    },
+    "bank_sha256": "931ad01c253a29d0683f1f7065113d53465ff79264237af4319c06d858033e43",
+    "elf_sha256": "ad047a68747565f7cb93499af3e3964c5747a8c2746b388a4eee7eaabce8e3a6",
+    "overlays": {
+      "AREA01.BIN": "c1db5383f120612e08be8a94f449e19a52258d8662d0ef24150447b644dc3cf4",
+      "IMENU.BIN": "52f65e56ef369d602cfe2d4d66b8488e751398c4fb4fb7eb9be12f6e25f6d4f2",
+      "M1_00_00.BIN": "9b62ea79a1a723911e878a377a4f4b06c5bb6bd0b97fac15de284419a3969a82",
+      "M1_01_00.BIN": "f25d6f1f5359f27bc99941ec09d1f8b61561a05e2b668dac3ace0b121fe315df",
+      "M1_01_01.BIN": "b1859f5dae95c6ad9caed95097588f47de3fbd87662b1b4b4f25743990bef552",
+      "M1_01_05.BIN": "dbb7859fefa8a7b309558f1da998d32868c6fd29a5b0eb3f903f4c85785370fe",
+      "MCMENU.BIN": "d26bea3b35bfc3201716e3d3ffcc72d00c01869e38a3b858367806960af48c21",
+      "TITLE.BIN": "3a605cf5aab6f2d618114da8a1cc319bfd73fbf58979308b1820aeeb7adcbf07"
+    },
+    "patch_count": 1822,
+    "entries": 2073,
+    "iso_written": false,
+    "runtime_verified": false
+  },
+  "warnings": [
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_001_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_002_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_003_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_004_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_005_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_011_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_012_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_013_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_014_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_006_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_007_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_008_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_009_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_00_00.BIN/MES_01_00_00_010_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_257_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_258_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_259_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_260_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_261_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_897_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_898_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_899_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_900_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_901_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_902_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_903_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_904_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_458_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_459_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_269_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_007_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_091_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_246_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_064_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_088_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_270_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_271_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_100_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_367_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_273_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_428_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_274_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_272_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_539_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_540_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_541_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_542_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_543_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_544_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_545_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_546_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_549_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_550_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    },
+    {
+      "id": "M1_01_00.BIN/MES_01_01_00_875_EVE",
+      "reason": "unknown_layout_profile_preserved_only"
+    }
+  ],
+  "manual_candidate_rows": 1103,
+  "missing_manual_candidate_keys": 0,
+  "synthetic_edit_preflight_entries": 2073,
+  "iso_written": false,
+  "runtime_verified": false,
+  "weblate_tested": false,
+  "git_initialized": false,
+  "files": {
+    "area01_related.po": "c543523bbf165522a2f714317ecde05bbf1d5cc9eaba666071e00af91f0900d9",
+    "banquet_choices_examine.po": "3751a70cbf95f039146422373da15e3a90478f55d7e2c9d0520c20425c0ec2df",
+    "banquet_evacuation.po": "cc1b3b4b3357db99ce897ea751eac3a88fa5a9a25e94afa56b081e57b9edf99d",
+    "banquet_look.po": "409d62bcf99a19c088c5ad3fa375d22583f678543adc0b37383be8b419d6320d",
+    "banquet_remaining_eve.po": "1394257f61e905c15e73f4f4fdb4e9b6265de4f09cbdc7c1b8d34a192422fff0",
+    "banquet_service.po": "18ddd1b1270d0004038a53ec746a2dbce5f869a6cf47b3a55f7a16a1d38f4ad3",
+    "banquet_start.po": "75b3bf62492bbb1f497b855f3dfcf356e2837ac6382e5aa745ff5a11a2eaf932",
+    "banquet_tasks.po": "54d9ac9b1b326667d094284447ff63147d41b7f1640d8e6508a0caf28059ea85",
+    "baseline_spec.json": "fa591d392aebec2b53d88b05e6b076202280549807db120d98e19151e11337d9",
+    "bindings.json": "f74d55d8bae62454687ff3a68c22f938397b7e696fe79f70e30066aa94774181",
+    "documents_shared.po": "51b8258aa187a5e802155d088d7694402563a1ce26c4c8131efd94954cfb040f",
+    "inventory_shared.po": "58f0b62d09af3012d2ce3069fca73e108218172a792b30fd39b88c17f09f4fcf",
+    "items_shared.po": "44e57674a2e49130a31a47d817823697dcea1a439fed3085f87b3db1bc1d0a33",
+    "opening.po": "3c720f4f63c8593ce19a1592b7e9331ef22a61789bab58495fcf0e695e780305",
+    "profiles.json": "5bce57cabcbcb5549626a507ad71bce619425b1a9c17b9dbf56c981c4fd3647f",
+    "reporter_uniform.po": "0316ecf3728006aa4dbf0ecc9c672bf821ebd48f1f3b40674d1ceaaee304998c"
+  }
+}

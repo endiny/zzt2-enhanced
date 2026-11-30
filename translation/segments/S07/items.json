@@ -1,0 +1,800 @@
+{
+  "schema_version": 1,
+  "segment": "S07",
+  "items": [
+    {
+      "key": "ITEM_0510",
+      "item_id": 510,
+      "global_table_index": 111,
+      "category": 1,
+      "model": "item_0510_other_a_pl01_map.imd",
+      "model_source_files": [
+        "M1_07_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2955164,
+      "jp": {
+        "name": "ゴム手袋",
+        "description": "手先をぬらさないゴム製の手袋"
+      },
+      "source_en": {
+        "name": "Rubber Gloves",
+        "description": "A pair of rubber gloves for\nkeeping your fingers dry."
+      },
+      "jp_record": {
+        "index": 111,
+        "item_id": 510,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2955164,
+        "name": {
+          "offset": 3558480,
+          "text": "ゴム手袋",
+          "raw_hex": "835383808ee891dc",
+          "pointer_offset": 2955180
+        },
+        "description": {
+          "offset": 3558496,
+          "text": "手先をぬらさないゴム製の手袋",
+          "raw_hex": "8ee890e682f082ca82e782b382c882a28353838090bb82cc8ee891dc",
+          "pointer_offset": 2955184
+        },
+        "model": {
+          "offset": 3558528,
+          "text": "item_0510_other_a_pl01_map.imd",
+          "raw_hex": "6974656d5f303531305f6f746865725f615f706c30315f6d61702e696d64",
+          "pointer_offset": 2955208
+        }
+      },
+      "source_en_record": {
+        "index": 111,
+        "item_id": 510,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2957084,
+        "name": {
+          "offset": 3563408,
+          "text": "Rubber Gloves",
+          "raw_hex": "52756262657220476c6f766573",
+          "pointer_offset": 2957100
+        },
+        "description": {
+          "offset": 3563424,
+          "text": "A pair of rubber gloves for\nkeeping your fingers dry.",
+          "raw_hex": "412070616972206f662072756262657220676c6f76657320666f720a6b656570696e6720796f75722066696e67657273206472792e",
+          "pointer_offset": 2957104
+        },
+        "model": {
+          "offset": 3563488,
+          "text": "item_0510_other_a_pl01_map.imd",
+          "raw_hex": "6974656d5f303531305f6f746865725f615f706c30315f6d61702e696d64",
+          "pointer_offset": 2957128
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2957084,
+      "fields": {
+        "name": {
+          "offset": 3558480,
+          "pointer_offset": 2955180,
+          "source_en_offset": 3563408,
+          "source_en_pointer_offset": 2957100
+        },
+        "description": {
+          "offset": 3558496,
+          "pointer_offset": 2955184,
+          "source_en_offset": 3563424,
+          "source_en_pointer_offset": 2957104
+        }
+      },
+      "target_en": {
+        "name": "Rubber Gloves",
+        "description": "A pair of rubber gloves for\nkeeping your fingers dry."
+      },
+      "reason": "US соответствует JP, сохранён полностью.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0145",
+      "item_id": 145,
+      "global_table_index": 276,
+      "category": 11,
+      "model": "item_0145_DATA_DISK.imd",
+      "model_source_files": [],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2967704,
+      "jp": {
+        "name": "データディスク",
+        "description": "[PIL,2]聡の残したデータが\n記録されているディスク"
+      },
+      "source_en": {
+        "name": "Data Disk",
+        "description": "A disk that contains research data\ndone by David [PIL,2]. "
+      },
+      "jp_record": {
+        "index": 276,
+        "item_id": 145,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2967704,
+        "name": {
+          "offset": 3572920,
+          "text": "データディスク",
+          "raw_hex": "8366815b835e836683428358834e",
+          "pointer_offset": 2967720
+        },
+        "description": {
+          "offset": 3572944,
+          "text": "[PIL,2]聡の残したデータが\n記録されているディスク",
+          "raw_hex": "5b50494c2c325d918f82cc8e6382b582bd8366815b835e82aa0a8b4c985e82b382ea82c482a282e9836683428358834e",
+          "pointer_offset": 2967724
+        },
+        "model": {
+          "offset": 3573008,
+          "text": "item_0145_DATA_DISK.imd",
+          "raw_hex": "6974656d5f303134355f444154415f4449534b2e696d64",
+          "pointer_offset": 2967748
+        }
+      },
+      "source_en_record": {
+        "index": 276,
+        "item_id": 145,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2969624,
+        "name": {
+          "offset": 3579976,
+          "text": "Data Disk",
+          "raw_hex": "44617461204469736b",
+          "pointer_offset": 2969640
+        },
+        "description": {
+          "offset": 3580000,
+          "text": "A disk that contains research data\ndone by David [PIL,2]. ",
+          "raw_hex": "41206469736b207468617420636f6e7461696e7320726573656172636820646174610a646f6e65206279204461766964205b50494c2c325d2e20",
+          "pointer_offset": 2969644
+        },
+        "model": {
+          "offset": 3580064,
+          "text": "item_0145_DATA_DISK.imd",
+          "raw_hex": "6974656d5f303134355f444154415f4449534b2e696d64",
+          "pointer_offset": 2969668
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2969624,
+      "fields": {
+        "name": {
+          "offset": 3572920,
+          "pointer_offset": 2967720,
+          "source_en_offset": 3579976,
+          "source_en_pointer_offset": 2969640
+        },
+        "description": {
+          "offset": 3572944,
+          "pointer_offset": 2967724,
+          "source_en_offset": 3580000,
+          "source_en_pointer_offset": 2969644
+        }
+      },
+      "target_en": {
+        "name": "Data Disk",
+        "description": "A disc containing the data left behind by [PIL,2] Satoshi."
+      },
+      "reason": "JP聡 передано предлагаемым Satoshi, PIL сохранён; US David/research не подтверждаются JP. Точный ID выдаваемого диска ещё не доказан.",
+      "availability_status": "textual_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "model_status": "absent_textual_candidate",
+      "source_mes_keys": [
+        "MES_01_09_00_033_EVE",
+        "MES_01_09_00_035_EVE",
+        "MES_01_09_00_045_EVE",
+        "MES_01_09_00_046_EVE",
+        "MES_01_09_00_050_EVE",
+        "MES_01_09_00_051_EVE"
+      ],
+      "item_binding_questions": [
+        "Точный ID диска, выдаваемого в сцене, не подтверждён кодом;0145 — кандидат по имени/описанию.",
+        "Модель0145 отсутствует в обоих оверлеях; attachment IDs273/279 отдельны и не объявляются инвентарной выдачей.",
+        "Путь просмотра/использования/передачи диска и имя聡/PIL,2 требуют контекста/проверки."
+      ]
+    },
+    {
+      "key": "ITEM_0415",
+      "item_id": 415,
+      "global_table_index": 300,
+      "category": 14,
+      "model": "ITEM_0415_COMPASS.imd",
+      "model_source_files": [
+        "M1_07_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969528,
+      "jp": {
+        "name": "機関車コンパス",
+        "description": "どっこい、どっこい、どっこい、どっこい！\nなつかしくも力強いコンパス"
+      },
+      "source_en": {
+        "name": "Train Compass",
+        "description": "A compass designed to capture a child's\nsense of wonder and amazement. \n"
+      },
+      "jp_record": {
+        "index": 300,
+        "item_id": 415,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2969528,
+        "name": {
+          "offset": 3575704,
+          "text": "機関車コンパス",
+          "raw_hex": "8b408ad68ed48352839383708358",
+          "pointer_offset": 2969544
+        },
+        "description": {
+          "offset": 3575728,
+          "text": "どっこい、どっこい、どっこい、どっこい！\nなつかしくも力強いコンパス",
+          "raw_hex": "82c782c182b182a2814182c782c182b182a2814182c782c182b182a2814182c782c182b182a281490a82c882c282a982b582ad82e097cd8bad82a28352839383708358",
+          "pointer_offset": 2969548
+        },
+        "model": {
+          "offset": 3575808,
+          "text": "ITEM_0415_COMPASS.imd",
+          "raw_hex": "4954454d5f303431355f434f4d504153532e696d64",
+          "pointer_offset": 2969572
+        }
+      },
+      "source_en_record": {
+        "index": 300,
+        "item_id": 415,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2971448,
+        "name": {
+          "offset": 3582872,
+          "text": "Train Compass",
+          "raw_hex": "547261696e20436f6d70617373",
+          "pointer_offset": 2971464
+        },
+        "description": {
+          "offset": 3582896,
+          "text": "A compass designed to capture a child's\nsense of wonder and amazement. \n",
+          "raw_hex": "4120636f6d706173732064657369676e656420746f20636170747572652061206368696c6427730a73656e7365206f6620776f6e64657220616e6420616d617a656d656e742e200a",
+          "pointer_offset": 2971468
+        },
+        "model": {
+          "offset": 3582976,
+          "text": "ITEM_0415_COMPASS.imd",
+          "raw_hex": "4954454d5f303431355f434f4d504153532e696d64",
+          "pointer_offset": 2971492
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971448,
+      "fields": {
+        "name": {
+          "offset": 3575704,
+          "pointer_offset": 2969544,
+          "source_en_offset": 3582872,
+          "source_en_pointer_offset": 2971464
+        },
+        "description": {
+          "offset": 3575728,
+          "pointer_offset": 2969548,
+          "source_en_offset": 3582896,
+          "source_en_pointer_offset": 2971468
+        }
+      },
+      "target_en": {
+        "name": "Locomotive Cmp.",
+        "description": "Heave-ho, heave-ho, heave-ho, heave-ho!\nA nostalgic yet powerful compass."
+      },
+      "reason": "US полностью заменяет JP на детское удивление; восстановлены ритмический возглас и ностальгическая сила.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0416",
+      "item_id": 416,
+      "global_table_index": 301,
+      "category": 14,
+      "model": "ITEM_0416_COMPASS.imd",
+      "model_source_files": [
+        "M1_09_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969604,
+      "jp": {
+        "name": "メディアタワーコンパス",
+        "description": "富坂市のシンボルタワー\n「メディアタワー」のコンパス"
+      },
+      "source_en": {
+        "name": "Media Tower Compass",
+        "description": "A compass designed to honor the \n\"Media Tower,\" a symbol of Del Ray."
+      },
+      "jp_record": {
+        "index": 301,
+        "item_id": 416,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2969604,
+        "name": {
+          "offset": 3575840,
+          "text": "メディアタワーコンパス",
+          "raw_hex": "8381836683428341835e838f815b8352839383708358",
+          "pointer_offset": 2969620
+        },
+        "description": {
+          "offset": 3575872,
+          "text": "富坂市のシンボルタワー\n「メディアタワー」のコンパス",
+          "raw_hex": "95788de28e7382cc83568393837b838b835e838f815b0a81758381836683428341835e838f815b817682cc8352839383708358",
+          "pointer_offset": 2969624
+        },
+        "model": {
+          "offset": 3575936,
+          "text": "ITEM_0416_COMPASS.imd",
+          "raw_hex": "4954454d5f303431365f434f4d504153532e696d64",
+          "pointer_offset": 2969648
+        }
+      },
+      "source_en_record": {
+        "index": 301,
+        "item_id": 416,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2971524,
+        "name": {
+          "offset": 3583008,
+          "text": "Media Tower Compass",
+          "raw_hex": "4d6564696120546f77657220436f6d70617373",
+          "pointer_offset": 2971540
+        },
+        "description": {
+          "offset": 3583040,
+          "text": "A compass designed to honor the \n\"Media Tower,\" a symbol of Del Ray.",
+          "raw_hex": "4120636f6d706173732064657369676e656420746f20686f6e6f7220746865200a224d6564696120546f7765722c2220612073796d626f6c206f662044656c205261792e",
+          "pointer_offset": 2971544
+        },
+        "model": {
+          "offset": 3583120,
+          "text": "ITEM_0416_COMPASS.imd",
+          "raw_hex": "4954454d5f303431365f434f4d504153532e696d64",
+          "pointer_offset": 2971568
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971524,
+      "fields": {
+        "name": {
+          "offset": 3575840,
+          "pointer_offset": 2969620,
+          "source_en_offset": 3583008,
+          "source_en_pointer_offset": 2971540
+        },
+        "description": {
+          "offset": 3575872,
+          "pointer_offset": 2969624,
+          "source_en_offset": 3583040,
+          "source_en_pointer_offset": 2971544
+        }
+      },
+      "target_en": {
+        "name": "Media Tower Cmp.",
+        "description": "A compass featuring Media Tower, the landmark tower of Tomisaka."
+      },
+      "reason": "Восстановлен Tomisaka; US to honor не подтверждено. S07-R03: A compass of Media Tower — неестественная связь предмета и изображённой достопримечательности. Featuring сохраняет содержание без неподтверждённого утверждения конкретного способа моделирования/изготовления.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0461",
+      "item_id": 461,
+      "global_table_index": 346,
+      "category": 14,
+      "model": "ITEM_0461_COMPASS.imd",
+      "model_source_files": [
+        "M1_09_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2973024,
+      "jp": {
+        "name": "ニセカートンくんコンパス",
+        "description": "一見すると見慣れたカートンくんのようだが\nどこかいつもと違うぞ！？"
+      },
+      "source_en": {
+        "name": "Cartoon Compass",
+        "description": "A compass designed to resemble a \ncarton cartoon character."
+      },
+      "jp_record": {
+        "index": 346,
+        "item_id": 461,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2973024,
+        "name": {
+          "offset": 3581680,
+          "text": "ニセカートンくんコンパス",
+          "raw_hex": "836a835a834a815b8367839382ad82f18352839383708358",
+          "pointer_offset": 2973040
+        },
+        "description": {
+          "offset": 3581712,
+          "text": "一見すると見慣れたカートンくんのようだが\nどこかいつもと違うぞ！？",
+          "raw_hex": "88ea8ca982b782e982c68ca98ab582ea82bd834a815b8367839382ad82f182cc82e682a482be82aa0a82c782b182a982a282c282e082c688e182a482bc81498148",
+          "pointer_offset": 2973044
+        },
+        "model": {
+          "offset": 3581792,
+          "text": "ITEM_0461_COMPASS.imd",
+          "raw_hex": "4954454d5f303436315f434f4d504153532e696d64",
+          "pointer_offset": 2973068
+        }
+      },
+      "source_en_record": {
+        "index": 346,
+        "item_id": 461,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2974944,
+        "name": {
+          "offset": 3588560,
+          "text": "Cartoon Compass",
+          "raw_hex": "436172746f6f6e20436f6d70617373",
+          "pointer_offset": 2974960
+        },
+        "description": {
+          "offset": 3588576,
+          "text": "A compass designed to resemble a \ncarton cartoon character.",
+          "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c652061200a636172746f6e20636172746f6f6e206368617261637465722e",
+          "pointer_offset": 2974964
+        },
+        "model": {
+          "offset": 3588640,
+          "text": "ITEM_0461_COMPASS.imd",
+          "raw_hex": "4954454d5f303436315f434f4d504153532e696d64",
+          "pointer_offset": 2974988
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2974944,
+      "fields": {
+        "name": {
+          "offset": 3581680,
+          "pointer_offset": 2973040,
+          "source_en_offset": 3588560,
+          "source_en_pointer_offset": 2974960
+        },
+        "description": {
+          "offset": 3581712,
+          "pointer_offset": 2973044,
+          "source_en_offset": 3588576,
+          "source_en_pointer_offset": 2974964
+        }
+      },
+      "target_en": {
+        "name": "Fake Carton-kun Cmp.",
+        "description": "At first glance, it looks like the familiar Carton-kun, but something's different!?"
+      },
+      "reason": "Восстановлены Нисэ/fake и странность знакомого персонажа; Carton-kun — проектное написание, не официальное.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0463",
+      "item_id": 463,
+      "global_table_index": 348,
+      "category": 14,
+      "model": "ITEM_0463_COMPASS.imd",
+      "model_source_files": [
+        "M1_09_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2973176,
+      "jp": {
+        "name": "タラバガニコンパス",
+        "description": "茹でても、刺身でも美味しい冬の味覚、\nタラバガニ型のコンパス"
+      },
+      "source_en": {
+        "name": "King Crab Compass ",
+        "description": "A compass designed to resemble one \nof the ocean's finest foods."
+      },
+      "jp_record": {
+        "index": 348,
+        "item_id": 463,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2973176,
+        "name": {
+          "offset": 3581936,
+          "text": "タラバガニコンパス",
+          "raw_hex": "835e8389836f834b836a8352839383708358",
+          "pointer_offset": 2973192
+        },
+        "description": {
+          "offset": 3581968,
+          "text": "茹でても、刺身でも美味しい冬の味覚、\nタラバガニ型のコンパス",
+          "raw_hex": "e4a582c582c482e081418e68906782c582e094fc96a182b582a2937e82cc96a18a6f81410a835e8389836f834b836a8c5e82cc8352839383708358",
+          "pointer_offset": 2973196
+        },
+        "model": {
+          "offset": 3582032,
+          "text": "ITEM_0463_COMPASS.imd",
+          "raw_hex": "4954454d5f303436335f434f4d504153532e696d64",
+          "pointer_offset": 2973220
+        }
+      },
+      "source_en_record": {
+        "index": 348,
+        "item_id": 463,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2975096,
+        "name": {
+          "offset": 3588768,
+          "text": "King Crab Compass ",
+          "raw_hex": "4b696e67204372616220436f6d7061737320",
+          "pointer_offset": 2975112
+        },
+        "description": {
+          "offset": 3588800,
+          "text": "A compass designed to resemble one \nof the ocean's finest foods.",
+          "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65206f6e65200a6f6620746865206f6365616e27732066696e65737420666f6f64732e",
+          "pointer_offset": 2975116
+        },
+        "model": {
+          "offset": 3588880,
+          "text": "ITEM_0463_COMPASS.imd",
+          "raw_hex": "4954454d5f303436335f434f4d504153532e696d64",
+          "pointer_offset": 2975140
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2975096,
+      "fields": {
+        "name": {
+          "offset": 3581936,
+          "pointer_offset": 2973192,
+          "source_en_offset": 3588768,
+          "source_en_pointer_offset": 2975112
+        },
+        "description": {
+          "offset": 3581968,
+          "pointer_offset": 2973196,
+          "source_en_offset": 3588800,
+          "source_en_pointer_offset": 2975116
+        }
+      },
+      "target_en": {
+        "name": "King Crab Compass",
+        "description": "A compass shaped like a king crab, a winter delicacy that's delicious both boiled and as sashimi."
+      },
+      "reason": "US опускает зиму и оба способа подачи, восстановлено. S07-R04: A winter delicacy delicious both... — тяжёлая конструкция. That is оформляет естественное придаточное, сохраняя обе формы подачи и сезонность. Не превращать описание компаса в новый съедобный предмет.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0464",
+      "item_id": 464,
+      "global_table_index": 349,
+      "category": 14,
+      "model": "ITEM_0464_COMPASS.imd",
+      "model_source_files": [
+        "M1_09_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2973252,
+      "jp": {
+        "name": "絶体絶命都市３のコンパス",
+        "description": "表面に「絶体絶命都市３」とだけ書かれて\nいる謎のコンパス"
+      },
+      "source_en": {
+        "name": "Survivor Compass",
+        "description": "A mysterious compass."
+      },
+      "jp_record": {
+        "index": 349,
+        "item_id": 464,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2973252,
+        "name": {
+          "offset": 3582064,
+          "text": "絶体絶命都市３のコンパス",
+          "raw_hex": "90e291cc90e296bd93738e73825282cc8352839383708358",
+          "pointer_offset": 2973268
+        },
+        "description": {
+          "offset": 3582096,
+          "text": "表面に「絶体絶命都市３」とだけ書かれて\nいる謎のコンパス",
+          "raw_hex": "955c96ca82c9817590e291cc90e296bd93738e738252817682c682be82af8f9182a982ea82c40a82a282e993e482cc8352839383708358",
+          "pointer_offset": 2973272
+        },
+        "model": {
+          "offset": 3582160,
+          "text": "ITEM_0464_COMPASS.imd",
+          "raw_hex": "4954454d5f303436345f434f4d504153532e696d64",
+          "pointer_offset": 2973296
+        }
+      },
+      "source_en_record": {
+        "index": 349,
+        "item_id": 464,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2975172,
+        "name": {
+          "offset": 3588912,
+          "text": "Survivor Compass",
+          "raw_hex": "5375727669766f7220436f6d70617373",
+          "pointer_offset": 2975188
+        },
+        "description": {
+          "offset": 3588944,
+          "text": "A mysterious compass.",
+          "raw_hex": "41206d7973746572696f757320636f6d706173732e",
+          "pointer_offset": 2975192
+        },
+        "model": {
+          "offset": 3588976,
+          "text": "ITEM_0464_COMPASS.imd",
+          "raw_hex": "4954454d5f303436345f434f4d504153532e696d64",
+          "pointer_offset": 2975216
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2975172,
+      "fields": {
+        "name": {
+          "offset": 3582064,
+          "pointer_offset": 2973268,
+          "source_en_offset": 3588912,
+          "source_en_pointer_offset": 2975188
+        },
+        "description": {
+          "offset": 3582096,
+          "pointer_offset": 2973272,
+          "source_en_offset": 3588944,
+          "source_en_pointer_offset": 2975192
+        }
+      },
+      "target_en": {
+        "name": "Zettai Zetsumei Toshi 3 Cmp.",
+        "description": "A mysterious compass with nothing but \"Zettai Zetsumei Toshi 3\" written on its surface."
+      },
+      "reason": "US Survivor/mysterious опускает название и загадку маркировки; латинская передача исходного названия, не новое официальное издание.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    }
+  ],
+  "documents": [
+    {
+      "file": "SLPS_256.06",
+      "key": "ITEM_0145:read",
+      "record_offset": 2937936,
+      "offset": 3546640,
+      "pointer_offsets": [
+        2937940
+      ],
+      "jp": "01000001 10011001 \n10101011 01010011 \n10100101 11010001 \n01001001 10101101 \n11001101 00010001 \n01000011 10010001 \n11101001 00001001 \n01001101 10010001 ",
+      "jp_raw_hex": "3031303030303031203130303131303031200a3130313031303131203031303130303131200a3130313030313031203131303130303031200a3031303031303031203130313031313031200a3131303031313031203030303130303031200a3031303030303131203130303130303031200a3131313031303031203030303031303031200a303130303131303120313030313030303120",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "item_id": 145,
+      "target_en": "01000001 10011001 \n10101011 01010011 \n10100101 11010001 \n01001001 10101101 \n11001101 00010001 \n01000011 10010001 \n11101001 00001001 \n01001101 10010001 ",
+      "source_record_key": "SLPS_256.06:record@0x002CD450",
+      "source_en": null,
+      "source_en_pair_status": "no_unique_US_literal_pair_established_JP_payload_retained",
+      "document_kind": "literal_data_payload",
+      "source_ascii_payload_preserved": true,
+      "meaning_status": "source_literal_preserved_pending_independent_byte_review",
+      "binding_status": "static_item_definition_to_document_record_confirmed_runtime_pending",
+      "reason": "Original ASCII payload is not prose to translate or decode speculatively. The former S12 key145was thematic and is corrected to264; record2CD450is the actual direct association.",
+      "runtime_verified": false
+    }
+  ],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0004",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "First Aid Kit",
+        "description": "A medical kit for various first-aid treatments. Fully restores BT."
+      },
+      "availability_status": "model_candidate_in_S07_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Disposable Warmer",
+        "description": "A convenient disposable warmer that prevents BT from decreasing for a while."
+      },
+      "availability_status": "model_candidate_in_S07_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0189",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Gas Canister",
+        "description": "Supplies fuel for lighting a portable stove when fitted to it."
+      },
+      "availability_status": "model_candidate_in_S07_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0053",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Geo Noodles",
+        "description": "A souvenir celebrating Geo City's completion. Requires cooking.\nRestores BT continuously for a while."
+      },
+      "availability_status": "model_candidate_in_S07_no_pickup_proof",
+      "reason": "Единый авторитетный предметный источник S04 после независимой рецензии; прежний отдельный draft S07 сохранён в coordinator_edits."
+    },
+    {
+      "key": "ITEM_0181",
+      "source": "translation/segments/S04/items.json",
+      "target_en": {
+        "name": "Beef Stew",
+        "description": "A melt-in-your-mouth stew that requires cooking.\nPrevents BT loss for a long time."
+      },
+      "availability_status": "model_candidate_in_S07_no_pickup_proof",
+      "reason": "Единый авторитетный предметный источник S04 после независимой рецензии; прежний отдельный draft S07 сохранён в coordinator_edits."
+    }
+  ],
+  "scope": "Eight queue model candidates, an additional unbound disc textual candidate, three initial dependencies. Not grant proof.",
+  "open_questions": [
+    "Exact item grant/use IDs and actual inventory windows remain unverified.",
+    "No readable document among assigned models; management records seen on shelves are not proof of item read dispatch."
+  ]
+}

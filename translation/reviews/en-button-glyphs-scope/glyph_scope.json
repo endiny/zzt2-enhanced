@@ -1,0 +1,1985 @@
+{
+  "scope": "35 exact new pointer fields,36 nonASCII PO units examined; source byte/font lookup/width evidence only",
+  "counts": {
+    "all_nonASCII_PO_units": 36,
+    "include_new_pointer_fields": 35,
+    "excluded_CJK_news_alias_units": 1,
+    "glyph_union": 6,
+    "glyph_occurrences": 35,
+    "active_recipe_entries": 9475
+  },
+  "glyphs": {
+    "×": {
+      "codepoint": "U+00D7",
+      "cp932_hex": "817e",
+      "fonts": {
+        "FONTALL": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "133363ddda33aca917f74c9d4f0fa081459e8ca9b5a0874c718f143070d52d0a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 220,
+          "raster_bbox_inclusive": [
+            5,
+            8,
+            18,
+            23
+          ],
+          "raster_sha256": "24169526d5e537ec3930906988bc444ae2137679d3e1c738c1dcd31d8c916a14",
+          "full_quad": [
+            24,
+            24
+          ]
+        },
+        "FONT_IMENU": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "f3ece37359cdd780ab4dd9d5f17ce10e24454314e71aefc53bce25501a371a2a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 220,
+          "raster_bbox_inclusive": [
+            4,
+            7,
+            19,
+            23
+          ],
+          "raster_sha256": "5a003285e4f09ebdf87a3e58cede8970ad23463f1d9bfc445cc89b9be1d55a2f",
+          "full_quad": [
+            24,
+            24
+          ]
+        }
+      },
+      "original_fullwidth_advances": {
+        "15": 15,
+        "20": 20,
+        "24": 24
+      }
+    },
+    "←": {
+      "codepoint": "U+2190",
+      "cp932_hex": "81a9",
+      "fonts": {
+        "FONTALL": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "133363ddda33aca917f74c9d4f0fa081459e8ca9b5a0874c718f143070d52d0a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 249,
+          "raster_bbox_inclusive": [
+            1,
+            9,
+            23,
+            20
+          ],
+          "raster_sha256": "6a2f2c5e9cf0482a350a7a5ab992aee5131d49b91f56754286074503503ae231",
+          "full_quad": [
+            24,
+            24
+          ]
+        },
+        "FONT_IMENU": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "f3ece37359cdd780ab4dd9d5f17ce10e24454314e71aefc53bce25501a371a2a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 249,
+          "raster_bbox_inclusive": [
+            1,
+            10,
+            22,
+            20
+          ],
+          "raster_sha256": "f2c7f3a8cdf94c8297e7848a4656a3b5695518bbb853ae96b06dc2c2cce33029",
+          "full_quad": [
+            24,
+            24
+          ]
+        }
+      },
+      "original_fullwidth_advances": {
+        "15": 15,
+        "20": 20,
+        "24": 24
+      }
+    },
+    "→": {
+      "codepoint": "U+2192",
+      "cp932_hex": "81a8",
+      "fonts": {
+        "FONTALL": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "133363ddda33aca917f74c9d4f0fa081459e8ca9b5a0874c718f143070d52d0a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 248,
+          "raster_bbox_inclusive": [
+            0,
+            9,
+            22,
+            20
+          ],
+          "raster_sha256": "bb721a49c405c2c2c32211d47228897ad4fb475760eadb404cba97d0d1839460",
+          "full_quad": [
+            24,
+            24
+          ]
+        },
+        "FONT_IMENU": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "f3ece37359cdd780ab4dd9d5f17ce10e24454314e71aefc53bce25501a371a2a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 248,
+          "raster_bbox_inclusive": [
+            1,
+            10,
+            22,
+            20
+          ],
+          "raster_sha256": "ceb950d1a984dcf6d4100e18776f0c3fa546e83460bd1c40919549117db72786",
+          "full_quad": [
+            24,
+            24
+          ]
+        }
+      },
+      "original_fullwidth_advances": {
+        "15": 15,
+        "20": 20,
+        "24": 24
+      }
+    },
+    "□": {
+      "codepoint": "U+25A1",
+      "cp932_hex": "81a0",
+      "fonts": {
+        "FONTALL": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "133363ddda33aca917f74c9d4f0fa081459e8ca9b5a0874c718f143070d52d0a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 240,
+          "raster_bbox_inclusive": [
+            3,
+            5,
+            20,
+            23
+          ],
+          "raster_sha256": "cba72ecdfdf222fa05d08d7ccbcef10108e4836865b8635f0fab6b2e2c6ed8a7",
+          "full_quad": [
+            24,
+            24
+          ]
+        },
+        "FONT_IMENU": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "f3ece37359cdd780ab4dd9d5f17ce10e24454314e71aefc53bce25501a371a2a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 240,
+          "raster_bbox_inclusive": [
+            2,
+            5,
+            20,
+            23
+          ],
+          "raster_sha256": "5d40b529eac1fd1dedb585d8179062dab08e5228767ec1b778cadffd3fb960e7",
+          "full_quad": [
+            24,
+            24
+          ]
+        }
+      },
+      "original_fullwidth_advances": {
+        "15": 15,
+        "20": 20,
+        "24": 24
+      }
+    },
+    "△": {
+      "codepoint": "U+25B3",
+      "cp932_hex": "81a2",
+      "fonts": {
+        "FONTALL": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "133363ddda33aca917f74c9d4f0fa081459e8ca9b5a0874c718f143070d52d0a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 242,
+          "raster_bbox_inclusive": [
+            1,
+            6,
+            22,
+            23
+          ],
+          "raster_sha256": "476488aab6449aa26c53e8070bd6e163fe60ec29a4c06a7dd8a65b90845aabea",
+          "full_quad": [
+            24,
+            24
+          ]
+        },
+        "FONT_IMENU": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "f3ece37359cdd780ab4dd9d5f17ce10e24454314e71aefc53bce25501a371a2a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 242,
+          "raster_bbox_inclusive": [
+            1,
+            6,
+            22,
+            23
+          ],
+          "raster_sha256": "29e0a9ba7dc100365a36c029665117e0709275317df97bd949a0bee1b163ec36",
+          "full_quad": [
+            24,
+            24
+          ]
+        }
+      },
+      "original_fullwidth_advances": {
+        "15": 15,
+        "20": 20,
+        "24": 24
+      }
+    },
+    "○": {
+      "codepoint": "U+25CB",
+      "cp932_hex": "819b",
+      "fonts": {
+        "FONTALL": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "133363ddda33aca917f74c9d4f0fa081459e8ca9b5a0874c718f143070d52d0a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 238,
+          "raster_bbox_inclusive": [
+            1,
+            3,
+            22,
+            23
+          ],
+          "raster_sha256": "f38d045edf632b3e948426a4359e03befc9758170738a8ab73e6854af34b1536",
+          "full_quad": [
+            24,
+            24
+          ]
+        },
+        "FONT_IMENU": {
+          "tbl_sha256": "f4ca636ca13a945dd21b6c8c0c2c288d1cd71d6bff9e717a494866fdfbfa89d0",
+          "dat_sha256": "f3ece37359cdd780ab4dd9d5f17ce10e24454314e71aefc53bce25501a371a2a",
+          "native_lookup_entry": "0x331C00",
+          "native_glyph_index": 238,
+          "raster_bbox_inclusive": [
+            1,
+            2,
+            22,
+            23
+          ],
+          "raster_sha256": "84900f282d4c07d4d16c10e3135e0b223cc472648834192ec4de6cd0fc270dd1",
+          "full_quad": [
+            24,
+            24
+          ]
+        }
+      },
+      "original_fullwidth_advances": {
+        "15": 15,
+        "20": 20,
+        "24": 24
+      }
+    }
+  },
+  "glyph_occurrence_counts": {
+    "○": 18,
+    "←": 1,
+    "→": 4,
+    "×": 6,
+    "△": 4,
+    "□": 2
+  },
+  "approved_units": [
+    "segments/G02-A/messages::SLPS_256.06:record@0x002DC300",
+    "segments/S02/unmarked::M1_04_00.BIN:record@0x000311C0",
+    "segments/S02/unmarked::M1_04_00.BIN:record@0x000311E0",
+    "segments/T01/scene::MES_01_99_00_240_EVE",
+    "segments/T01/scene::MES_01_99_00_015_EVE",
+    "segments/T01/scene::MES_01_99_00_016_EVE",
+    "segments/T01/scene::MES_01_99_00_022_EVE",
+    "segments/T01/scene::MES_01_99_00_023_EVE",
+    "segments/T01/scene::MES_01_99_00_027_EVE",
+    "segments/T01/scene::MES_01_99_00_040_EVE",
+    "segments/T01/scene::MES_01_99_00_042_EVE",
+    "segments/T01/scene::MES_01_99_00_043_EVE",
+    "segments/T01/scene::MES_01_99_00_047_EVE",
+    "segments/T01/scene::MES_01_99_00_068_EVE",
+    "segments/T01/scene::MES_01_99_00_066_EVE",
+    "segments/T01/scene::MES_NPC157_A01_084_VTALK",
+    "segments/T01/scene::MES_NPC157_A01_005_VTALK",
+    "segments/T01/scene::MES_NPC157_A01_006_VTALK",
+    "segments/T01/scene::MES_NPC157_A01_015_VTALK",
+    "segments/T01/scene::MES_NPC157_A01_018_VTALK",
+    "segments/T01/scene::MES_NPC157_A01_019_VTALK",
+    "segments/T01/scene::MES_NPC157_A01_032_VTALK",
+    "segments/T01/scene::MES_NPC157_A01_048_VTALK",
+    "segments/T01/scene::MES_NPC157_A01_057_VTALK",
+    "segments/T01/scene::MES_NPC157_A01_068_VTALK",
+    "segments/T01/unmarked::AREA01.BIN:record@0x00014D50",
+    "segments/T01/unmarked::AREA01.BIN:record@0x00014D70",
+    "segments/T01/unmarked::AREA01.BIN:record@0x00014D90",
+    "segments/T01/unmarked::AREA01.BIN:record@0x00014DB0",
+    "segments/T01/unmarked::AREA01.BIN:record@0x00014E30",
+    "segments/T01/unmarked::AREA01.BIN:record@0x00014E50",
+    "segments/T01/unmarked::AREA01.BIN:record@0x00014F90",
+    "segments/T01/unmarked::AREA01.BIN:record@0x00015070",
+    "segments/T01/unmarked::AREA01.BIN:record@0x000150B0",
+    "segments/T01/unmarked::AREA01.BIN:record@0x000150F0"
+  ],
+  "candidatecopies": [
+    {
+      "unit": "segments/G02-A/messages::SLPS_256.06:record@0x002DC300",
+      "file": "SLPS_256.06",
+      "local_id": "SLPS_256.06:record@0x002DC300",
+      "catalog": "segments/G02-A/messages.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 3598704,
+      "pointer_offsets": [
+        2999044
+      ],
+      "source_file_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+      "original_JP": "[C,5]パンクしたタイヤを交換する場合は\n他の車のそばで○ボタンを押します[C,15]",
+      "original_JP_with_nul_sha256": "900c9eb261096ff1bbc6f2976410dd7eaf9db37b0aa5c2890ed60adcfec8e5f8",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 3598756,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "[C,5]To replace a flat tire, press the ○ button\nnext to another vehicle.[C,15]",
+      "target_sha256": "3667e6f022ce7c49c01c31852b3ce461a2db7d9c7572151d380071cfdc3768ff",
+      "cp932_target_hex": "5b432c355d546f207265706c616365206120666c617420746972652c2070726573732074686520819b20627574746f6e0a6e65787420746f20616e6f746865722076656869636c652e5b432c31355d",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/G02-A/messages::SLPS_256.06:record@0x002DC300",
+          "target_en": "[C,5]To replace a flat tire, press the ○ button\nnext to another vehicle.[C,15]",
+          "target_sha256": "3667e6f022ce7c49c01c31852b3ce461a2db7d9c7572151d380071cfdc3768ff",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/S02/unmarked::M1_04_00.BIN:record@0x000311C0",
+      "file": "M1_04_00.BIN",
+      "local_id": "M1_04_00.BIN:record@0x000311C0",
+      "catalog": "segments/S02/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 218752,
+      "pointer_offsets": [
+        201156
+      ],
+      "source_file_sha256": "b21f7bec7aeeac8ebcaef49046b5cec28658bda0c493b2c600d0f8c5c783c29c",
+      "original_JP": "『←　トイレは西側へ』",
+      "original_JP_with_nul_sha256": "cc61c09117eff4b0be0d4bdc9a1d0222d98e2df5cc08d20f919ec2fa2d124b47",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "←",
+          "absolute_source_byte_offset": 218754,
+          "original_bytes_hex": "81a9"
+        }
+      ],
+      "target_en": "\"← Restrooms to the west\"",
+      "target_sha256": "3acf415b66e7aa455e755b6701ae4a8318e5a8c4d3771a54176c0dd841991105",
+      "cp932_target_hex": "2281a92052657374726f6f6d7320746f20746865207765737422",
+      "glyph_counts": {
+        "←": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/S02/unmarked::M1_04_00.BIN:record@0x000311C0",
+          "target_en": "\"← Restrooms to the west\"",
+          "target_sha256": "3acf415b66e7aa455e755b6701ae4a8318e5a8c4d3771a54176c0dd841991105",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/S02/unmarked::M1_04_00.BIN:record@0x000311E0",
+      "file": "M1_04_00.BIN",
+      "local_id": "M1_04_00.BIN:record@0x000311E0",
+      "catalog": "segments/S02/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 218784,
+      "pointer_offsets": [
+        201188
+      ],
+      "source_file_sha256": "b21f7bec7aeeac8ebcaef49046b5cec28658bda0c493b2c600d0f8c5c783c29c",
+      "original_JP": "『→　お食事コーナー』",
+      "original_JP_with_nul_sha256": "44fd5f51577eaf151c1e0441f04a5cf0176bc79a6d54ec9ba70e81638ac88059",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "→",
+          "absolute_source_byte_offset": 218786,
+          "original_bytes_hex": "81a8"
+        }
+      ],
+      "target_en": "\"→ Dining Area\"",
+      "target_sha256": "f617783a5754decdffcf06bbeba2c4752d0dc59f8e17f82c109cb194915065ca",
+      "cp932_target_hex": "2281a82044696e696e67204172656122",
+      "glyph_counts": {
+        "→": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/S02/unmarked::M1_04_00.BIN:record@0x000311E0",
+          "target_en": "\"→ Dining Area\"",
+          "target_sha256": "f617783a5754decdffcf06bbeba2c4752d0dc59f8e17f82c109cb194915065ca",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_240_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_240_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_240_EVE"
+      },
+      "original_text_offset": 604640,
+      "pointer_offsets": [
+        431876
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "[C,2]×[C,15]ボタンを押した状態で\n[C,14]左スティック[C,15]を傾けてください",
+      "original_JP_with_nul_sha256": "8debb654c8765ac9e5ecd3239fb104838089829033382c0add9ea718161860c0",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "×",
+          "absolute_source_byte_offset": 604645,
+          "original_bytes_hex": "817e"
+        }
+      ],
+      "target_en": "Hold down [C,2]×[C,15]\nand tilt the [C,14]left analog stick[C,15].",
+      "target_sha256": "49f256e2421938a5b3b58bb8a936ce71817383febc661806c4c284ef0f5ce409",
+      "cp932_target_hex": "486f6c6420646f776e205b432c325d817e5b432c31355d0a616e642074696c7420746865205b432c31345d6c65667420616e616c6f6720737469636b5b432c31355d2e",
+      "glyph_counts": {
+        "×": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_240_EVE",
+          "target_en": "Hold down [C,2]×[C,15]\nand tilt the [C,14]left analog stick[C,15].",
+          "target_sha256": "49f256e2421938a5b3b58bb8a936ce71817383febc661806c4c284ef0f5ce409",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_015_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_015_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_015_EVE"
+      },
+      "original_text_offset": 604784,
+      "pointer_offsets": [
+        431940
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "気になるものに向かって[C,4]○[C,15]ボタンを押すと\n「調べる」ことができます",
+      "original_JP_with_nul_sha256": "e29ba05a937ed611edf0770a76fcf293342ef75a9458c6763a32992377ef0f56",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 604811,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+      "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+      "cp932_target_hex": "4661636520736f6d657468696e67207468617420696e7465726573747320796f7520616e642070726573730a5b432c345d819b5b432c31355d20746f20224578616d696e65222069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_015_EVE",
+          "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+          "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": true
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_016_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_016_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_016_EVE"
+      },
+      "original_text_offset": 604896,
+      "pointer_offsets": [
+        431972
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "人に話しかけるときも、\nその人に向かって[C,4]○[C,15]ボタンを押してください",
+      "original_JP_with_nul_sha256": "873712aad9c59fb013d400a871b7cee34a3f1f631755f0042f11c21d31f98e30",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 604940,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "To talk to someone, face them\nand press [C,4]○[C,15].",
+      "target_sha256": "294a42aaae8c8000688d404d7a3d888c194f19904c231ed1bd56c598114c6fa6",
+      "cp932_target_hex": "546f2074616c6b20746f20736f6d656f6e652c2066616365207468656d0a616e64207072657373205b432c345d819b5b432c31355d2e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_016_EVE",
+          "target_en": "To talk to someone, face them\nand press [C,4]○[C,15].",
+          "target_sha256": "294a42aaae8c8000688d404d7a3d888c194f19904c231ed1bd56c598114c6fa6",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_022_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_022_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_022_EVE"
+      },
+      "original_text_offset": 605440,
+      "pointer_offsets": [
+        432196
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "[C,8]△[C,15]ボタンを押すと「主観視点」になります",
+      "original_JP_with_nul_sha256": "5da61039c3a974409f2c82a6f52b2cf451ae3fea657f23f299f623edffb08967",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "△",
+          "absolute_source_byte_offset": 605445,
+          "original_bytes_hex": "81a2"
+        }
+      ],
+      "target_en": "Press [C,8]△[C,15] to enter \"First-Person View.\"",
+      "target_sha256": "2d83723e4ea246b035dc4ae70d6969abf0b1bd620dae7d9c946c2883d9cd596c",
+      "cp932_target_hex": "5072657373205b432c385d81a25b432c31355d20746f20656e746572202246697273742d506572736f6e20566965772e22",
+      "glyph_counts": {
+        "△": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_022_EVE",
+          "target_en": "Press [C,8]△[C,15] to enter \"First-Person View.\"",
+          "target_sha256": "2d83723e4ea246b035dc4ae70d6969abf0b1bd620dae7d9c946c2883d9cd596c",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_023_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_023_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_023_EVE"
+      },
+      "original_text_offset": 605536,
+      "pointer_offsets": [
+        432228
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "[C,8]△[C,15]ボタンを押したまま[C,14]左スティック[C,15]を\n動かすと辺りを見回すことができます",
+      "original_JP_with_nul_sha256": "6ac5a6b188dfa34abbaeba99c8e00b397ae967244cbe63a9de0200b811e35f71",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "△",
+          "absolute_source_byte_offset": 605541,
+          "original_bytes_hex": "81a2"
+        }
+      ],
+      "target_en": "Hold down [C,8]△[C,15] and move the [C,14]left analog stick[C,15]\nto look around.",
+      "target_sha256": "e56ba58d9d648cc2e1a8f9e12fea2ffdcfd25c5c12426e843b4ec3711bb20cf9",
+      "cp932_target_hex": "486f6c6420646f776e205b432c385d81a25b432c31355d20616e64206d6f766520746865205b432c31345d6c65667420616e616c6f6720737469636b5b432c31355d0a746f206c6f6f6b2061726f756e642e",
+      "glyph_counts": {
+        "△": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_023_EVE",
+          "target_en": "Hold down [C,8]△[C,15] and move the [C,14]left analog stick[C,15]\nto look around.",
+          "target_sha256": "e56ba58d9d648cc2e1a8f9e12fea2ffdcfd25c5c12426e843b4ec3711bb20cf9",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_027_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_027_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_027_EVE"
+      },
+      "original_text_offset": 605840,
+      "pointer_offsets": [
+        432324
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "ドアに向かって[C,4]○[C,15]ボタンを押すと\nドアを開けることができますよ",
+      "original_JP_with_nul_sha256": "65c183e6fa0e7ab3676640ced4324a5ae49e4afd8332da8f8873c286be18edc0",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 605859,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face a door and press [C,4]○[C,15]\nto open it.",
+      "target_sha256": "223357960380848f8e71bee4935abeac54471549cbb5fea1e5f1f2b1610058a9",
+      "cp932_target_hex": "46616365206120646f6f7220616e64207072657373205b432c345d819b5b432c31355d0a746f206f70656e2069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_027_EVE",
+          "target_en": "Face a door and press [C,4]○[C,15]\nto open it.",
+          "target_sha256": "223357960380848f8e71bee4935abeac54471549cbb5fea1e5f1f2b1610058a9",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_040_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_040_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_040_EVE"
+      },
+      "original_text_offset": 606832,
+      "pointer_offsets": [
+        432740
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "アイテムに向かって[C,4]○[C,15]ボタンを押すと\nアイテムを取ることができます",
+      "original_JP_with_nul_sha256": "73da532898ab07f66a99bb9db9de2d2ad041d7d7de8500557f436afa04cd70af",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 606855,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face an item and press [C,4]○[C,15]\nto pick it up.",
+      "target_sha256": "6050d5b01dfe6f8e324a2a3555a078b483505e7f094ed0772f5ecbf1b6ba64ba",
+      "cp932_target_hex": "4661636520616e206974656d20616e64207072657373205b432c345d819b5b432c31355d0a746f207069636b2069742075702e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_040_EVE",
+          "target_en": "Face an item and press [C,4]○[C,15]\nto pick it up.",
+          "target_sha256": "6050d5b01dfe6f8e324a2a3555a078b483505e7f094ed0772f5ecbf1b6ba64ba",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_042_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_042_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_042_EVE"
+      },
+      "original_text_offset": 607120,
+      "pointer_offsets": [
+        432868
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "[C,7]□[C,15]ボタンで、アイテムメニューを開きます",
+      "original_JP_with_nul_sha256": "944bd0e39912238cb09c9d162f7c89e0b27fe5dca39d5128f38f64072a7a4ef6",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "□",
+          "absolute_source_byte_offset": 607125,
+          "original_bytes_hex": "81a0"
+        }
+      ],
+      "target_en": "Press [C,7]□[C,15] to open the item menu.",
+      "target_sha256": "ffa4aca9da95c9179def6e89c66e32a6e83082b4b2f8710c73619fac683678de",
+      "cp932_target_hex": "5072657373205b432c375d81a05b432c31355d20746f206f70656e20746865206974656d206d656e752e",
+      "glyph_counts": {
+        "□": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_042_EVE",
+          "target_en": "Press [C,7]□[C,15] to open the item menu.",
+          "target_sha256": "ffa4aca9da95c9179def6e89c66e32a6e83082b4b2f8710c73619fac683678de",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_043_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_043_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_043_EVE"
+      },
+      "original_text_offset": 607216,
+      "pointer_offsets": [
+        432900
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "アイテムメニュー画面から「使う」→\n「使い捨てカイロ」を選択してください",
+      "original_JP_with_nul_sha256": "7e1e132d87a8a1ee2c07f6a115c693986cc7c242743362ffc38e4b4dd4536716",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "→",
+          "absolute_source_byte_offset": 607248,
+          "original_bytes_hex": "81a8"
+        }
+      ],
+      "target_en": "From the item menu, select \"Use\" →\n\"Disposable Warmer.\"",
+      "target_sha256": "9984120f80f2e556cf88a10c4ea49fffc5dbe23a611387214b8fdc4f0f275315",
+      "cp932_target_hex": "46726f6d20746865206974656d206d656e752c2073656c6563742022557365222081a80a22446973706f7361626c65205761726d65722e22",
+      "glyph_counts": {
+        "→": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_043_EVE",
+          "target_en": "From the item menu, select \"Use\" →\n\"Disposable Warmer.\"",
+          "target_sha256": "9984120f80f2e556cf88a10c4ea49fffc5dbe23a611387214b8fdc4f0f275315",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_047_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_047_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_047_EVE"
+      },
+      "original_text_offset": 608576,
+      "pointer_offsets": [
+        433508
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "イスに向かって[C,4]○[C,15]ボタンを押したまま\n[C,14]左スティック[C,15]で動かすことができます",
+      "original_JP_with_nul_sha256": "7c827c68d4630128e27f99830f233153aec4e9292fee062a95f7ed9f78bd6e24",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 608595,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face the chair, hold down [C,4]○[C,15],\nand use the [C,14]left analog stick[C,15] to move it.",
+      "target_sha256": "9c2bf90c83470b7401ac9938a5b2786131ee01cc569292aa63d993cf784c05a7",
+      "cp932_target_hex": "46616365207468652063686169722c20686f6c6420646f776e205b432c345d819b5b432c31355d2c0a616e642075736520746865205b432c31345d6c65667420616e616c6f6720737469636b5b432c31355d20746f206d6f76652069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_047_EVE",
+          "target_en": "Face the chair, hold down [C,4]○[C,15],\nand use the [C,14]left analog stick[C,15] to move it.",
+          "target_sha256": "9c2bf90c83470b7401ac9938a5b2786131ee01cc569292aa63d993cf784c05a7",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_068_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_068_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_068_EVE"
+      },
+      "original_text_offset": 610112,
+      "pointer_offsets": [
+        434212
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "はしごに向かって[C,4]○[C,15]ボタンを押すと\nはしごにつかまります",
+      "original_JP_with_nul_sha256": "f1bd7ed80497e0c70c69aa10d61b22ae5e087bc7574e6aa3aee1e81487366ba2",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 610133,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face the ladder and press [C,4]○[C,15]\nto grab it.",
+      "target_sha256": "6a1b0cfe6eb92e10003e47c0510eaa75db6dd675d1be623be147e5855326c531",
+      "cp932_target_hex": "4661636520746865206c616464657220616e64207072657373205b432c345d819b5b432c31355d0a746f20677261622069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_068_EVE",
+          "target_en": "Face the ladder and press [C,4]○[C,15]\nto grab it.",
+          "target_sha256": "6a1b0cfe6eb92e10003e47c0510eaa75db6dd675d1be623be147e5855326c531",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_066_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_066_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_066_EVE"
+      },
+      "original_text_offset": 610688,
+      "pointer_offsets": [
+        434468
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "ぶら下がった状態で[C,2]×[C,15]ボタンを押すと\n手を離して「降りる」ことができます",
+      "original_JP_with_nul_sha256": "4d90c99ab93419415082cee974ce925653662eaa8bb736c08811d89fa1af41c6",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "×",
+          "absolute_source_byte_offset": 610711,
+          "original_bytes_hex": "817e"
+        }
+      ],
+      "target_en": "While hanging, press [C,2]×[C,15]\nto let go and \"Drop Down.\"",
+      "target_sha256": "f8d43a25216e0e81d74c4f62c789f16d6e29fab435e7c2396cea5a3980b4f914",
+      "cp932_target_hex": "5768696c652068616e67696e672c207072657373205b432c325d817e5b432c31355d0a746f206c657420676f20616e64202244726f7020446f776e2e22",
+      "glyph_counts": {
+        "×": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_066_EVE",
+          "target_en": "While hanging, press [C,2]×[C,15]\nto let go and \"Drop Down.\"",
+          "target_sha256": "f8d43a25216e0e81d74c4f62c789f16d6e29fab435e7c2396cea5a3980b4f914",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_084_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_084_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_084_VTALK"
+      },
+      "original_text_offset": 126240,
+      "pointer_offsets": [
+        96116
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "[C,2]×[C,15]ボタンを押した状態で\n[C,14]左スティック[C,15]を傾けてください",
+      "original_JP_with_nul_sha256": "8debb654c8765ac9e5ecd3239fb104838089829033382c0add9ea718161860c0",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "×",
+          "absolute_source_byte_offset": 126245,
+          "original_bytes_hex": "817e"
+        }
+      ],
+      "target_en": "Hold down [C,2]×[C,15]\nand tilt the [C,14]left analog stick[C,15].",
+      "target_sha256": "49f256e2421938a5b3b58bb8a936ce71817383febc661806c4c284ef0f5ce409",
+      "cp932_target_hex": "486f6c6420646f776e205b432c325d817e5b432c31355d0a616e642074696c7420746865205b432c31345d6c65667420616e616c6f6720737469636b5b432c31355d2e",
+      "glyph_counts": {
+        "×": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_084_VTALK",
+          "target_en": "Hold down [C,2]×[C,15]\nand tilt the [C,14]left analog stick[C,15].",
+          "target_sha256": "49f256e2421938a5b3b58bb8a936ce71817383febc661806c4c284ef0f5ce409",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_005_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_005_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_005_VTALK"
+      },
+      "original_text_offset": 126640,
+      "pointer_offsets": [
+        96244
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "気になるものに向かって[C,4]○[C,15]ボタンを押すと\n「調べる」ことができます",
+      "original_JP_with_nul_sha256": "e29ba05a937ed611edf0770a76fcf293342ef75a9458c6763a32992377ef0f56",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 126667,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+      "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+      "cp932_target_hex": "4661636520736f6d657468696e67207468617420696e7465726573747320796f7520616e642070726573730a5b432c345d819b5b432c31355d20746f20224578616d696e65222069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_005_VTALK",
+          "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+          "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": true
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_006_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_006_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_006_VTALK"
+      },
+      "original_text_offset": 126752,
+      "pointer_offsets": [
+        96276
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "人に話しかけるときも、\nその人に向かって[C,4]○[C,15]ボタンを押してください",
+      "original_JP_with_nul_sha256": "873712aad9c59fb013d400a871b7cee34a3f1f631755f0042f11c21d31f98e30",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 126796,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "To talk to someone, face them\nand press [C,4]○[C,15].",
+      "target_sha256": "294a42aaae8c8000688d404d7a3d888c194f19904c231ed1bd56c598114c6fa6",
+      "cp932_target_hex": "546f2074616c6b20746f20736f6d656f6e652c2066616365207468656d0a616e64207072657373205b432c345d819b5b432c31355d2e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_006_VTALK",
+          "target_en": "To talk to someone, face them\nand press [C,4]○[C,15].",
+          "target_sha256": "294a42aaae8c8000688d404d7a3d888c194f19904c231ed1bd56c598114c6fa6",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_015_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_015_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_015_VTALK"
+      },
+      "original_text_offset": 127072,
+      "pointer_offsets": [
+        96404
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "アイテムに向かって[C,4]○[C,15]ボタンを押すと\nアイテムを取ることができます",
+      "original_JP_with_nul_sha256": "73da532898ab07f66a99bb9db9de2d2ad041d7d7de8500557f436afa04cd70af",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 127095,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face an item and press [C,4]○[C,15]\nto pick it up.",
+      "target_sha256": "6050d5b01dfe6f8e324a2a3555a078b483505e7f094ed0772f5ecbf1b6ba64ba",
+      "cp932_target_hex": "4661636520616e206974656d20616e64207072657373205b432c345d819b5b432c31355d0a746f207069636b2069742075702e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_015_VTALK",
+          "target_en": "Face an item and press [C,4]○[C,15]\nto pick it up.",
+          "target_sha256": "6050d5b01dfe6f8e324a2a3555a078b483505e7f094ed0772f5ecbf1b6ba64ba",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_018_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_018_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_018_VTALK"
+      },
+      "original_text_offset": 127248,
+      "pointer_offsets": [
+        96468
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "[C,7]□[C,15]ボタンで、アイテムメニューを開きます",
+      "original_JP_with_nul_sha256": "944bd0e39912238cb09c9d162f7c89e0b27fe5dca39d5128f38f64072a7a4ef6",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "□",
+          "absolute_source_byte_offset": 127253,
+          "original_bytes_hex": "81a0"
+        }
+      ],
+      "target_en": "Press [C,7]□[C,15] to open the item menu.",
+      "target_sha256": "ffa4aca9da95c9179def6e89c66e32a6e83082b4b2f8710c73619fac683678de",
+      "cp932_target_hex": "5072657373205b432c375d81a05b432c31355d20746f206f70656e20746865206974656d206d656e752e",
+      "glyph_counts": {
+        "□": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_018_VTALK",
+          "target_en": "Press [C,7]□[C,15] to open the item menu.",
+          "target_sha256": "ffa4aca9da95c9179def6e89c66e32a6e83082b4b2f8710c73619fac683678de",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_019_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_019_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_019_VTALK"
+      },
+      "original_text_offset": 127344,
+      "pointer_offsets": [
+        96500
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "アイテムメニュー画面から「使う」→\n「使い捨てカイロ」を選択してください",
+      "original_JP_with_nul_sha256": "7e1e132d87a8a1ee2c07f6a115c693986cc7c242743362ffc38e4b4dd4536716",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "→",
+          "absolute_source_byte_offset": 127376,
+          "original_bytes_hex": "81a8"
+        }
+      ],
+      "target_en": "From the item menu, select \"Use\" →\n\"Disposable Warmer.\"",
+      "target_sha256": "9984120f80f2e556cf88a10c4ea49fffc5dbe23a611387214b8fdc4f0f275315",
+      "cp932_target_hex": "46726f6d20746865206974656d206d656e752c2073656c6563742022557365222081a80a22446973706f7361626c65205761726d65722e22",
+      "glyph_counts": {
+        "→": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_019_VTALK",
+          "target_en": "From the item menu, select \"Use\" →\n\"Disposable Warmer.\"",
+          "target_sha256": "9984120f80f2e556cf88a10c4ea49fffc5dbe23a611387214b8fdc4f0f275315",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_032_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_032_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_032_VTALK"
+      },
+      "original_text_offset": 128192,
+      "pointer_offsets": [
+        96820
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "イスに向かって[C,4]○[C,15]ボタンを押したまま\n左スティックで動かすことができます",
+      "original_JP_with_nul_sha256": "379f68bf2ed58a51fd3076132a1cf0f034d728b1aae4767a1423dfb14ad5c3b8",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 128211,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face the chair, hold down [C,4]○[C,15],\nand use the left analog stick to move it.",
+      "target_sha256": "7b2b1820c49efa08dfae03ef2ba0a93d08e0e63f61929fccb7687cd94ba3b93b",
+      "cp932_target_hex": "46616365207468652063686169722c20686f6c6420646f776e205b432c345d819b5b432c31355d2c0a616e642075736520746865206c65667420616e616c6f6720737469636b20746f206d6f76652069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_032_VTALK",
+          "target_en": "Face the chair, hold down [C,4]○[C,15],\nand use the left analog stick to move it.",
+          "target_sha256": "7b2b1820c49efa08dfae03ef2ba0a93d08e0e63f61929fccb7687cd94ba3b93b",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_048_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_048_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_048_VTALK"
+      },
+      "original_text_offset": 129184,
+      "pointer_offsets": [
+        97172
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "はしごに向かって[C,4]○[C,15]ボタンを押すと\nはしごにつかまります",
+      "original_JP_with_nul_sha256": "f1bd7ed80497e0c70c69aa10d61b22ae5e087bc7574e6aa3aee1e81487366ba2",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 129205,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face the ladder and press [C,4]○[C,15]\nto grab it.",
+      "target_sha256": "6a1b0cfe6eb92e10003e47c0510eaa75db6dd675d1be623be147e5855326c531",
+      "cp932_target_hex": "4661636520746865206c616464657220616e64207072657373205b432c345d819b5b432c31355d0a746f20677261622069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_048_VTALK",
+          "target_en": "Face the ladder and press [C,4]○[C,15]\nto grab it.",
+          "target_sha256": "6a1b0cfe6eb92e10003e47c0510eaa75db6dd675d1be623be147e5855326c531",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_057_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_057_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_057_VTALK"
+      },
+      "original_text_offset": 129760,
+      "pointer_offsets": [
+        97396
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "ぶら下がった状態で[C,2]×[C,15]ボタンを押すと\n手を離して「降りる」ことができます",
+      "original_JP_with_nul_sha256": "4d90c99ab93419415082cee974ce925653662eaa8bb736c08811d89fa1af41c6",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "×",
+          "absolute_source_byte_offset": 129783,
+          "original_bytes_hex": "817e"
+        }
+      ],
+      "target_en": "While hanging, press [C,2]×[C,15]\nto let go and \"Drop Down.\"",
+      "target_sha256": "f8d43a25216e0e81d74c4f62c789f16d6e29fab435e7c2396cea5a3980b4f914",
+      "cp932_target_hex": "5768696c652068616e67696e672c207072657373205b432c325d817e5b432c31355d0a746f206c657420676f20616e64202244726f7020446f776e2e22",
+      "glyph_counts": {
+        "×": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_057_VTALK",
+          "target_en": "While hanging, press [C,2]×[C,15]\nto let go and \"Drop Down.\"",
+          "target_sha256": "f8d43a25216e0e81d74c4f62c789f16d6e29fab435e7c2396cea5a3980b4f914",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_068_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_068_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_068_VTALK"
+      },
+      "original_text_offset": 130560,
+      "pointer_offsets": [
+        97652
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "ドアに向かって[C,4]○[C,15]ボタンを押すと\nドアを開けることができますよ",
+      "original_JP_with_nul_sha256": "65c183e6fa0e7ab3676640ced4324a5ae49e4afd8332da8f8873c286be18edc0",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 130579,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face a door and press [C,4]○[C,15]\nto open it.",
+      "target_sha256": "223357960380848f8e71bee4935abeac54471549cbb5fea1e5f1f2b1610058a9",
+      "cp932_target_hex": "46616365206120646f6f7220616e64207072657373205b432c345d819b5b432c31355d0a746f206f70656e2069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_068_VTALK",
+          "target_en": "Face a door and press [C,4]○[C,15]\nto open it.",
+          "target_sha256": "223357960380848f8e71bee4935abeac54471549cbb5fea1e5f1f2b1610058a9",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014D50",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014D50",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 118960,
+      "pointer_offsets": [
+        85332
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "気になるものに向かって[C,4]○[C,15]ボタンを押すと\n「調べる」ことができます",
+      "original_JP_with_nul_sha256": "e29ba05a937ed611edf0770a76fcf293342ef75a9458c6763a32992377ef0f56",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 118987,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+      "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+      "cp932_target_hex": "4661636520736f6d657468696e67207468617420696e7465726573747320796f7520616e642070726573730a5b432c345d819b5b432c31355d20746f20224578616d696e65222069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014D50",
+          "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+          "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": true
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014D70",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014D70",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 119040,
+      "pointer_offsets": [
+        85364
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "人に話しかけるときも、\nその人に向かって[C,4]○[C,15]ボタンを押してください",
+      "original_JP_with_nul_sha256": "873712aad9c59fb013d400a871b7cee34a3f1f631755f0042f11c21d31f98e30",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 119084,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "To talk to someone, face them\nand press [C,4]○[C,15].",
+      "target_sha256": "294a42aaae8c8000688d404d7a3d888c194f19904c231ed1bd56c598114c6fa6",
+      "cp932_target_hex": "546f2074616c6b20746f20736f6d656f6e652c2066616365207468656d0a616e64207072657373205b432c345d819b5b432c31355d2e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014D70",
+          "target_en": "To talk to someone, face them\nand press [C,4]○[C,15].",
+          "target_sha256": "294a42aaae8c8000688d404d7a3d888c194f19904c231ed1bd56c598114c6fa6",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014D90",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014D90",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 119120,
+      "pointer_offsets": [
+        85396
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "[C,8]△[C,15]ボタンを押すと「主観視点」になります",
+      "original_JP_with_nul_sha256": "5da61039c3a974409f2c82a6f52b2cf451ae3fea657f23f299f623edffb08967",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "△",
+          "absolute_source_byte_offset": 119125,
+          "original_bytes_hex": "81a2"
+        }
+      ],
+      "target_en": "Press [C,8]△[C,15] to enter \"First-Person View.\"",
+      "target_sha256": "2d83723e4ea246b035dc4ae70d6969abf0b1bd620dae7d9c946c2883d9cd596c",
+      "cp932_target_hex": "5072657373205b432c385d81a25b432c31355d20746f20656e746572202246697273742d506572736f6e20566965772e22",
+      "glyph_counts": {
+        "△": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014D90",
+          "target_en": "Press [C,8]△[C,15] to enter \"First-Person View.\"",
+          "target_sha256": "2d83723e4ea246b035dc4ae70d6969abf0b1bd620dae7d9c946c2883d9cd596c",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014DB0",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014DB0",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 119184,
+      "pointer_offsets": [
+        85428
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "[C,8]△[C,15]ボタンを押したまま[C,3]左スティック[C,15]を\n動かすと辺りを見回すことができます",
+      "original_JP_with_nul_sha256": "00153f48b26e00e33096875ece44ebfad94aba6b8ae0d8865c6cbe31f1ae6ee6",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "△",
+          "absolute_source_byte_offset": 119189,
+          "original_bytes_hex": "81a2"
+        }
+      ],
+      "target_en": "Hold down [C,8]△[C,15] and move the [C,3]left analog stick[C,15]\nto look around.",
+      "target_sha256": "9f4a7bf1d84e18d1cdec4a927361c133feedbc67a476ab772992a2c071c1d9e0",
+      "cp932_target_hex": "486f6c6420646f776e205b432c385d81a25b432c31355d20616e64206d6f766520746865205b432c335d6c65667420616e616c6f6720737469636b5b432c31355d0a746f206c6f6f6b2061726f756e642e",
+      "glyph_counts": {
+        "△": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014DB0",
+          "target_en": "Hold down [C,8]△[C,15] and move the [C,3]left analog stick[C,15]\nto look around.",
+          "target_sha256": "9f4a7bf1d84e18d1cdec4a927361c133feedbc67a476ab772992a2c071c1d9e0",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014E30",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014E30",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 119456,
+      "pointer_offsets": [
+        85556
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "アイテムに向かって[C,4]○[C,15]ボタンを押すと\nアイテムを取ることができます",
+      "original_JP_with_nul_sha256": "73da532898ab07f66a99bb9db9de2d2ad041d7d7de8500557f436afa04cd70af",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 119479,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face an item and press [C,4]○[C,15]\nto pick it up.",
+      "target_sha256": "6050d5b01dfe6f8e324a2a3555a078b483505e7f094ed0772f5ecbf1b6ba64ba",
+      "cp932_target_hex": "4661636520616e206974656d20616e64207072657373205b432c345d819b5b432c31355d0a746f207069636b2069742075702e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014E30",
+          "target_en": "Face an item and press [C,4]○[C,15]\nto pick it up.",
+          "target_sha256": "6050d5b01dfe6f8e324a2a3555a078b483505e7f094ed0772f5ecbf1b6ba64ba",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014E50",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014E50",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 119536,
+      "pointer_offsets": [
+        85588
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "「アイテムメニュー」画面で\n「アイテム」→「使う」と選択すると",
+      "original_JP_with_nul_sha256": "70bf1fac9ec38bd0ea732b47ac8a53a5e88ce396dbd9e69d99eeafcc8b1a14b3",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "→",
+          "absolute_source_byte_offset": 119575,
+          "original_bytes_hex": "81a8"
+        }
+      ],
+      "target_en": "On the \"Item Menu\" screen,\nselect \"Item\" → \"Use\"",
+      "target_sha256": "94aa010d36074c0c4f4fff87cdd524b22de51aef064608b44ebf045e3bb1d9e7",
+      "cp932_target_hex": "4f6e2074686520224974656d204d656e75222073637265656e2c0a73656c65637420224974656d222081a8202255736522",
+      "glyph_counts": {
+        "→": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014E50",
+          "target_en": "On the \"Item Menu\" screen,\nselect \"Item\" → \"Use\"",
+          "target_sha256": "94aa010d36074c0c4f4fff87cdd524b22de51aef064608b44ebf045e3bb1d9e7",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014F90",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014F90",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 120096,
+      "pointer_offsets": [
+        85908
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "イスに向かって[C,4]○[C,15]ボタンを押したまま\n[C,3]左スティック[C,15]で動かすことができます",
+      "original_JP_with_nul_sha256": "b641928961cd175fe17fd9819effe95271f0c683140059b21d32d3cc7d93b719",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 120115,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face the chair, hold down [C,4]○[C,15],\nand use the [C,3]left analog stick[C,15] to move it.",
+      "target_sha256": "d1026d1fe89a4b7240fb5c400a8bd839757a69a7f5fdc0053e38e2a998b42cc1",
+      "cp932_target_hex": "46616365207468652063686169722c20686f6c6420646f776e205b432c345d819b5b432c31355d2c0a616e642075736520746865205b432c335d6c65667420616e616c6f6720737469636b5b432c31355d20746f206d6f76652069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014F90",
+          "target_en": "Face the chair, hold down [C,4]○[C,15],\nand use the [C,3]left analog stick[C,15] to move it.",
+          "target_sha256": "d1026d1fe89a4b7240fb5c400a8bd839757a69a7f5fdc0053e38e2a998b42cc1",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00015070",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00015070",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 120544,
+      "pointer_offsets": [
+        86132
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "はしごに向かって[C,4]○[C,15]ボタンを押すと\nはしごにつかまります",
+      "original_JP_with_nul_sha256": "f1bd7ed80497e0c70c69aa10d61b22ae5e087bc7574e6aa3aee1e81487366ba2",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 120565,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face the ladder and press [C,4]○[C,15]\nto grab it.",
+      "target_sha256": "6a1b0cfe6eb92e10003e47c0510eaa75db6dd675d1be623be147e5855326c531",
+      "cp932_target_hex": "4661636520746865206c616464657220616e64207072657373205b432c345d819b5b432c31355d0a746f20677261622069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00015070",
+          "target_en": "Face the ladder and press [C,4]○[C,15]\nto grab it.",
+          "target_sha256": "6a1b0cfe6eb92e10003e47c0510eaa75db6dd675d1be623be147e5855326c531",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x000150B0",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x000150B0",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 120688,
+      "pointer_offsets": [
+        86196
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "[C,2]×[C,15]ボタンを押しながら[C,3]左スティック[C,15]を\n動かすと「歩く」ことができます",
+      "original_JP_with_nul_sha256": "0bf30e0b7add9028f4365e79260beea22e043c5a65445b5c7bb50c5def7bc3a0",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "×",
+          "absolute_source_byte_offset": 120693,
+          "original_bytes_hex": "817e"
+        }
+      ],
+      "target_en": "Hold down [C,2]×[C,15] and move the [C,3]left analog stick[C,15]\nto \"Walk.\"",
+      "target_sha256": "93733ad470382a5ba8d7347c75ef0e7decb80058c8e4cefe80d1d35c9345f7d1",
+      "cp932_target_hex": "486f6c6420646f776e205b432c325d817e5b432c31355d20616e64206d6f766520746865205b432c335d6c65667420616e616c6f6720737469636b5b432c31355d0a746f202257616c6b2e22",
+      "glyph_counts": {
+        "×": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x000150B0",
+          "target_en": "Hold down [C,2]×[C,15] and move the [C,3]left analog stick[C,15]\nto \"Walk.\"",
+          "target_sha256": "93733ad470382a5ba8d7347c75ef0e7decb80058c8e4cefe80d1d35c9345f7d1",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x000150F0",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x000150F0",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 120848,
+      "pointer_offsets": [
+        86260
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "[C,2]×[C,15]ボタンを押すと、手を離して\n下に降りることができます",
+      "original_JP_with_nul_sha256": "d6657578cda80a289bbecf3678e0d57656aff07360e6201c5366f1d46b87324e",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "×",
+          "absolute_source_byte_offset": 120853,
+          "original_bytes_hex": "817e"
+        }
+      ],
+      "target_en": "Press [C,2]×[C,15] to let go\nand drop down.",
+      "target_sha256": "1cc1b5137a1fa3083380a480252dcd0d2da679a9fc3084da256e515de4531bc4",
+      "cp932_target_hex": "5072657373205b432c325d817e5b432c31355d20746f206c657420676f0a616e642064726f7020646f776e2e",
+      "glyph_counts": {
+        "×": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x000150F0",
+          "target_en": "Press [C,2]×[C,15] to let go\nand drop down.",
+          "target_sha256": "1cc1b5137a1fa3083380a480252dcd0d2da679a9fc3084da256e515de4531bc4",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": false
+    }
+  ],
+  "excluded_units": [
+    {
+      "unit": "scenes/news_bulletins::SLPS_256.06@0x0036E660",
+      "file": "SLPS_256.06",
+      "original_JP": "羽代川が決壊　市の西部では大規模な\n浸水により、行方不明者が多数出た模様",
+      "target_en": "The 羽代川 has breached its banks. Extensive flooding in the western part of the city has reportedly left many people missing.",
+      "glyphs": [
+        "代",
+        "川",
+        "羽"
+      ],
+      "pointer_offsets": [
+        2998404
+      ],
+      "aliases": [
+        {
+          "unit": "scenes/news_bulletins::SLPS_256.06@0x0036E660",
+          "target_en": "The 羽代川 has breached its banks. Extensive flooding in the western part of the city has reportedly left many people missing.",
+          "active": false
+        },
+        {
+          "unit": "segments/G02-A/messages::SLPS_256.06:record@0x002DC080",
+          "target_en": "The Haneshiro River has burst its banks. Many people are reportedly missing\ndue to widespread flooding in the western part of the city.",
+          "active": true
+        }
+      ],
+      "reason": "Historical CJK news alias of already active ASCII canonical target; do not add or expand glyph allowlist."
+    }
+  ],
+  "examine_screenshot_variants": [
+    {
+      "unit": "segments/T01/scene::MES_01_99_00_015_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_015_EVE",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_015_EVE"
+      },
+      "original_text_offset": 604784,
+      "pointer_offsets": [
+        431940
+      ],
+      "source_file_sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "original_JP": "気になるものに向かって[C,4]○[C,15]ボタンを押すと\n「調べる」ことができます",
+      "original_JP_with_nul_sha256": "e29ba05a937ed611edf0770a76fcf293342ef75a9458c6763a32992377ef0f56",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 604811,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+      "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+      "cp932_target_hex": "4661636520736f6d657468696e67207468617420696e7465726573747320796f7520616e642070726573730a5b432c345d819b5b432c31355d20746f20224578616d696e65222069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_01_99_00_015_EVE",
+          "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+          "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": true
+    },
+    {
+      "unit": "segments/T01/scene::MES_NPC157_A01_005_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_005_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_005_VTALK"
+      },
+      "original_text_offset": 126640,
+      "pointer_offsets": [
+        96244
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "気になるものに向かって[C,4]○[C,15]ボタンを押すと\n「調べる」ことができます",
+      "original_JP_with_nul_sha256": "e29ba05a937ed611edf0770a76fcf293342ef75a9458c6763a32992377ef0f56",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 126667,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+      "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+      "cp932_target_hex": "4661636520736f6d657468696e67207468617420696e7465726573747320796f7520616e642070726573730a5b432c345d819b5b432c31355d20746f20224578616d696e65222069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/scene::MES_NPC157_A01_005_VTALK",
+          "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+          "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": true
+    },
+    {
+      "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014D50",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014D50",
+      "catalog": "segments/T01/unmarked.po",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 118960,
+      "pointer_offsets": [
+        85332
+      ],
+      "source_file_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "original_JP": "気になるものに向かって[C,4]○[C,15]ボタンを押すと\n「調べる」ことができます",
+      "original_JP_with_nul_sha256": "e29ba05a937ed611edf0770a76fcf293342ef75a9458c6763a32992377ef0f56",
+      "source_glyph_occurrences": [
+        {
+          "glyph": "○",
+          "absolute_source_byte_offset": 118987,
+          "original_bytes_hex": "819b"
+        }
+      ],
+      "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+      "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+      "cp932_target_hex": "4661636520736f6d657468696e67207468617420696e7465726573747320796f7520616e642070726573730a5b432c345d819b5b432c31355d20746f20224578616d696e65222069742e",
+      "glyph_counts": {
+        "○": 1
+      },
+      "all_source_glyph_counts_exact": true,
+      "aliases": [
+        {
+          "unit": "segments/T01/unmarked::AREA01.BIN:record@0x00014D50",
+          "target_en": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+          "target_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+          "active": false
+        }
+      ],
+      "status": "include_after_narrow_CP932_and_fullwidth_formatter_support",
+      "screenshot_examine_variant": true
+    }
+  ],
+  "policy": {
+    "bank_encoding": "cp932 only for exact reviewed units; remaining text stays ASCII",
+    "unit_allowlist_and_target_SHA_required": true,
+    "nonASCII_allowed_only_if_same_glyph_and_count_in_JP": true,
+    "allowed_glyphs": [
+      "×",
+      "←",
+      "→",
+      "□",
+      "△",
+      "○"
+    ],
+    "reject_CJK_and_other_nonASCII": true,
+    "formatter": "For allowed fullwidth glyph: fullquad widthQ, original native advanceS (verified15/20/24); conservative estimator advance=max(S,Q); whenS=Q widthQ. Never ASCII halfadvance. ASCII keeps max(S//2,ceil(metric*Q/24)). line right=max(prefixadvances+quad).",
+    "commands_colors_and_placeholders": "Exact source sequence retained; formatting changes whitespace only.",
+    "source_symbol_substitution": "No Circle or other word replacement."
+  },
+  "input_sha256": {
+    "translation/bindings/en_catalog.json": "d5b5e674235cdaac6719976011b69eaa60551cfeae4b7c4d558c4f264ea36b84",
+    "translation/recipes/en_current.json": "1c02054ff49ff169d704c4394dd8ba3bb1efabdf7e70743c3afdef0c6641d9ed",
+    "translation/reviews/full_playtest_encoding_exceptions.json": "aa276e656ef56715fd11f83529d4f769c02771f6df75d0681a0f1155bb8213c9"
+  },
+  "runtime_verified": false,
+  "PO_recipe_profile_scripts_ISO_changed": false
+}

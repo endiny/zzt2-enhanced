@@ -1,0 +1,92 @@
+{
+  "segment": "S19",
+  "reviewer": "/root/reviewer",
+  "status": "full_review_and_changed_targets_recheck_completed",
+  "findings": [
+    {
+      "id": "S19-R01",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "M4_03_00.BIN:record@0x00045610"
+      ],
+      "jp": [
+        "この辺で罵るのをやめる"
+      ],
+      "current_en": [
+        "Stop insulting her here."
+      ],
+      "source_en": [
+        null
+      ],
+      "proposed_en": [
+        "Stop insulting her at this point."
+      ],
+      "reason_ru": "この辺で обозначает момент прекращения продолжающегося разговора, не географическое here. At this point естественнее связывает вариант с текущей последовательностью оскорблений; смысл остановки и её объект сохранены.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Stop insulting her at this point."
+      ]
+    },
+    {
+      "id": "S19-R02",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "M4_03_00.BIN:record@0x00045650"
+      ],
+      "jp": [
+        "ぼちぼち罵るのをやめる"
+      ],
+      "current_en": [
+        "Stop insulting her soon."
+      ],
+      "source_en": [
+        null
+      ],
+      "proposed_en": [
+        "Maybe it's time to stop insulting her."
+      ],
+      "reason_ru": "ぼちぼち здесь мягкое пора/пожалуй уже заканчивать. Soon звучит как обещание прекратить позднее, хотя вариант меню — прекращение текущих оскорблений. Maybe it is time сохраняет неторопливый оттенок и близость к другим нарочитым stop-вариантам, не добавляет жалости/прощения.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Maybe it's time to stop insulting her."
+      ]
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "S19-C01",
+      "keys": [
+        "ITEM_0043:name",
+        "ITEM_0043:description",
+        "M4_03_00.BIN:MES_04_03_00_184_EVE",
+        "M4_03_00.BIN:record@0x00045ED0"
+      ],
+      "status": "binding_pending",
+      "reason_ru": "GymKey43 source definition подходит к словесной передаче184 и использованию45ED0. Модель43отсутствует, numericID/request/grant/usecode не подтверждены; verbal offer/use label не заменяют точное кодовое доказательство."
+    },
+    {
+      "id": "S19-C02",
+      "keys": [
+        "M4_03_00.BIN:MES_04_03_00_248_EVE"
+      ],
+      "jp": "フフ…　運命よ",
+      "status": "elliptical_context_checked",
+      "reason_ru": "Our fate передаёт ответ на сходство через судьбу; неUSsamehairdo. Не добавлять доказанную общую биографию/родство/личность незнакомки или конкретное предсказание исхода."
+    },
+    {
+      "id": "S19-C03",
+      "keys": [
+        "ITEM_0448:name"
+      ],
+      "status": "project_name",
+      "reason_ru": "Minko — предложенная передачаみんこ, неофициальнаяидентичность. Catstandingtwotlegs сохранён, USfamilysfavorite не добавлен. Lukewarm/gooey447 соответствуеттемпературе/консистенции, нерезинеUS."
+    },
+    {
+      "id": "S19-C04",
+      "status": "layout_timing_runtime_pending",
+      "reason_ru": "133MES/86records содержат разные взаимоисключающие ветви/ложные рассказы. BlankMES231/record44550 ASCIIspace сexplicitflags не расширены. Модели/выборы/подтверждения не доказывают фактический исход; timingunknown,окна/буферы/PLдинамика pending."
+    }
+  ]
+}

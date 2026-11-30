@@ -1,0 +1,98 @@
+"""Historical G04-B author draft; refuses to overwrite manual targets."""
+import json
+import sys
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[3]
+OUT=Path(__file__).parent
+sys.path.insert(0,str(ROOT/'translation/segments/G04-A'))
+from prepare_draft import prepare
+
+scope=json.loads((ROOT/'translation/plan/G04_remaining_scope.json').read_text(encoding='utf-8'))['items'][40:80]
+targets={
+550:('Glasses','A pair of glasses for people with\nstrong myopia.'),
+553:('Driving Gloves','Gloves worn by taxi drivers that give a clean, neat impression.'),
+563:('Intellectual Glasses',"A pair of silver-framed glasses that\ntend to emphasize one's intelligence."),
+532:('Makeshift Raincoat','A simple raincoat assembled from a garbage bag and adhesive tape to provide makeshift shelter from rain and wind.'),
+561:('Jeweled Suit','A special suit packed with useful features.'),
+637:('Leather Jacket','A leather jacket.'),
+638:('Jeans','A pair of jeans.'),
+210:('School Backpack and Recorder','A leather school backpack advertised as sturdy and long-lasting, paired with a recorder.'),
+166:('Infirmary Key','Tentative: A key to the infirmary.'),
+38:('Elevator Key','A key to the elevator.'),
+73:('Bathing Room Key',"A key to the detention center's bathing room."),
+207:('Car Key',"The key to the car [PIL,2] Satoshi used regularly.\nThe car is parked in the apartment building's basement."),
+46:('Commemorative 500-Yen Coin','A coin worth 500 yen. It cannot be used in vending machines, etc., though, because it is of a special commemorative edition.'),
+21:('Rubber Band','A rubber band that is handy for\naffixing objects in place.'),
+70:('Deck Brush','A cleaning brush for scrubbing toilet floors clean.'),
+80:('Empty Can','A can with nothing inside.'),
+81:('Shovel','An easy-to-use professional shovel for digging the ground and clearing away soil and sand.'),
+97:('Cable Reel','A long cable wound on a drum that can supply electricity to distant locations.'),
+98:('Long Rope','A long rope that can be used for\nconnecting and tying things together.'),
+99:('Electric Megaphone','A device that lets your voice carry over long distances.'),
+101:('Hand Saw','A saw for cutting wood.'),
+102:('Teacup','A stylish teacup that was at a casual family restaurant.'),
+103:('Rubber Hose','A long, rubber hose.'),
+104:('Plastic Bucket','A bucket made of polyethylene resin.'),
+105:('Recorder','A soprano recorder that plays nostalgic tones.'),
+140:('Letter from Fujimiya','A letter from Fujimiya.'),
+142:('Pliers','A pair of pliers that can easily cut thin wire.'),
+143:('Car Key','The key to the car [PIL,2] Satoshi used regularly.'),
+144:('Hex Key Wrench','A tool for removing bolts from\ncars and large machinery.'),
+146:('Cigarette','Smoking cigarettes is one of the causes of lung cancer.'),
+147:('Broken Phone','A cell phone with no particular use left.'),
+148:('Cell Phone','The latest model mobile phone that\noffers numerous functions.'),
+149:('Choco-Choco Stick','A snack made of long, thin crackers coated with chocolate.'),
+150:('Duck Folding Umbrella','An easy-to-carry umbrella with a cute hook-shaped handle.'),
+163:('School Flag','A flag with the emblem of Tomisaka Commercial High School printed large on it.'),
+190:('Assembled Oar','An oar assembled from several tools to propel a boat.'),
+193:('Cardboard Wall','A large wall designed to block wind.\nIt was assembled from used cardboard.'),
+194:('Chipped Sapphire',"If only it weren't chipped, it would be worth something..."),
+197:('Crimson Ruby','Also known as the "Ruby of Pain."\nIts color is a dark, blackish red.'),
+198:('Large Diamond','It is imbued with a strong will to be joined together forever.'),
+}
+notes={
+550:'US name and strong-myopia lens description match JP; edge whitespace trimmed.',
+553:'Restore taxi-driver use and clean/neat impression, not actual hygiene.',
+563:'JP intellectual-looking glasses, not specifically reading glasses; silver frame/intelligence preserved.',
+532:'Restore raincoat purpose and makeshift protection against both rain and wind, assembled garbage bag/tape.',
+561:'US invents jewel-covered construction in description; JP states special suit with plentiful functionality.',
+637:'JP/US both simply leather jacket; retained, trailing whitespace trimmed.',
+638:'JP does not specify blue; retain jeans description but remove unsupported color in name.',
+210:'Restore school-backpack form, leather, advertised durability and recorder. Do not claim a specifically identified manufacturer.',
+166:'Original仮 placeholder explicitly retained as Tentative; no claim that unfinished definition is runtime-used.',
+38:'US name and description match JP; retained with padding cleanup.',
+73:'Restore detention-facility bathing area, not unproved showers-only facility.',
+207:'Retain exact PIL2 and project reading Satoshi, not US David; current S07/S12 partial fixed-name order confirmed by root. Restore regular use, parked state and apartment basement.',
+46:'US correctly preserves 500-yen value and commemorative reason for vending-machine exclusion; retained, name casing only.',
+21:'US matches convenient rubber band fixing objects; retained.',
+70:'Restore deck brush/toilet-floor scrubbing purpose, not generic floor cleaning only.',
+80:'JP only empty can, no US aluminum material claim.',
+81:'Restore professional use, digging/clearing earth and sand; remove unmentioned lightweight claim.',
+97:'JP reel carries long cable to supply distant electricity; US storage-stand purpose is incomplete/wrong.',
+98:'US matches long rope/connecting/tying purposes; retained.',
+99:'Restore explicit electric variant in name and transmission of voice over distance; do not invent component list.',
+101:'US matches hand saw for wood; retained.',
+102:'JP family restaurant is not proof of family ownership; preserve stylish teacup and restaurant origin.',
+103:'US matches long rubber hose; retained.',
+104:'US matches bucket and exact polyethylene resin; retained.',
+105:'JP soprano recorder, not US generic horn; nostalgic tone preserved.',
+140:'JP Fujimiya follows project glossary; no US McMurrough or invented given-name/relationship.',
+142:'US meaning retained with explicit pliers as subject, thin-wire cutting ability unchanged.',
+143:'Exact PIL2 preserved, Satoshi project reading; current partial fixed-name order confirmed by root. No new parked-location clause copied from distinct207.',
+144:'US matches hex key and removal of bolts from cars/large machinery; retained.',
+146:'JP one cause, not US leading cause; preserve original warning as game text.',
+147:'JP no particular remaining use, not necessarily a broader technical claim about all possible operation.',
+148:'US latest model/multiple functions match JP; retained.',
+149:'Original fictional Choco-Choco name, not US real-world Pocky; long/thin/chocolate-coated cracker snack preserved. Project product-name rendering.',
+150:'Restore duck/folding form in name and portability/cute hooked handle in description.',
+163:'Restore full Tomisaka Commercial High School name and large printed emblem, consistent current S18 authorities.',
+190:'Restore several tools and propelling a boat, not merely generic assembled items.',
+193:'US exactly preserves reused cardboard and large windbreak wall; retained.',
+194:'Chipped rather than vague flawed; preserve conditional incomplete appraisal without US very-valuable embellishment.',
+197:'US Ruby of Pain usable for辛苦 nickname; remove invented because causal link, preserve separate dark-blackish red statement.',
+198:'JP strong intent/resolve dwelling in gem, not generalized custom/couple-love assertion in US.',
+}
+
+if __name__=='__main__':
+    prepare('G04-B',scope,targets,notes,OUT)

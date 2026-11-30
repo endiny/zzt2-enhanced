@@ -1,0 +1,67 @@
+{
+  "scope": "9596 PO exact file/pointer audit",
+  "status": "read_only_scope_ready_for_explicit_experimental_recipe",
+  "ISO_written": false,
+  "runtime_verified": false,
+  "counts": {
+    "PO_units": 9596,
+    "current_recipe_entries": 2275,
+    "current_active_unique_keys": 2275,
+    "PO_pointer_fields": 9510,
+    "current_active_pointer_fields": 2275,
+    "selected_addition_keys": 7197,
+    "selected_addition_pointer_fields": 7197,
+    "resulting_recipe_entry_count": 9472,
+    "resulting_pointer_fields": 9472,
+    "exact_alias_units": 49,
+    "conflict_pointer_fields": 36,
+    "conflict_whitespace_only": 30,
+    "unique_blocked_units": 108,
+    "blocking_reason_counts": {
+      "different_EN_on_same_pointer": 73,
+      "non_ascii": 36
+    },
+    "special_preserved_outside_PO": 2,
+    "X01_PO_units": 0,
+    "uncovered_PO_pointer_fields": 38,
+    "runtime_layout_verified": false,
+    "pointer_covered_PO_units": 9554,
+    "uncovered_PO_units": 42,
+    "covered_with_same_current_PO_target_units": 9521,
+    "selected_source_equal_target_noop_units": 29,
+    "selected_units_with_commands": 565,
+    "selected_units_with_PIL": 235,
+    "selected_ASCII_bytes_with_NUL_max": 2031,
+    "selected_ASCII_bytes_with_NUL_over419": 12,
+    "candidate_policy": "Experimental layout expressly allowed; structural/encoding/command/conflicting-target checks retained."
+  },
+  "checks": [
+    "7197 unique canonical addition keys; no structural blockers",
+    "7197 unique pointer fields; no overlap with2275active",
+    "all133currentPO hashes and recipe hash unchanged",
+    "36conflicts and49exactaliases explicitly enumerated",
+    "2originalpreserved records exact bytes verified outsidePO;X01 absent",
+    "79 source-locked MWo3 choice scans;324 complete currentPO vectors;50 unresolved retained;777 exact option pointers"
+  ],
+  "files": {
+    "audit_scope.py": "786fbc489c28969cd80802b03e8e9ce7f70447384b590b3c146158456a88dfb6",
+    "audit.json": "65f810a43223ba7d3780355d8944500889b98fe2e0e607e22cead0ba0cd7bc25",
+    "canonical_addition_keys.json": "11c5d36dd442a6d72cc4b32966b825ef5e8541acb5985508e9772fab63b52c94",
+    "findings.md": "7a0e721a93c30d5ab2e5a7da4f1601548d343e2d37e6799286ddb373e4d6bb93",
+    "audit_choices.py": "1be6ee6776fa5a6376f22dda8990e296311f0f99d19b1fb13fe6a62f256c3c4b",
+    "choice_groups.json": "13b82f28d0a7161d30191e2b0ef2076a40a6445696d76ca04ab1a48103700510"
+  },
+  "choice_groups_summary": {
+    "locked_MWo3_files": 79,
+    "direct_calls": 374,
+    "resolved_groups": 324,
+    "unresolved_calls": 50,
+    "unique_option_pointer_fields": 777,
+    "option_pointer_fields_with_multiple_groups": 75,
+    "direct_components": 278,
+    "components_with_shared_groups": 34,
+    "groups_with_complete_selected_PO_target_vector": 324,
+    "skipped_non_MWo3_files": 0,
+    "runtime_verified": false
+  }
+}

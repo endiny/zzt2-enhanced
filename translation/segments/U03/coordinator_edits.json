@@ -1,0 +1,22 @@
+{
+  "changes": [
+    {
+      "finding": "U03-R01",
+      "key": "RELATE.BIN:record@0x00002100",
+      "jp": "兄の部屋を訪れた際、殺害されている兄を発見。\n兄が[PIL,2]に用意していたクリスマスプレゼントの\nオルゴールを見ている時に韮沢署の刑事が現れ、\n逮捕される。",
+      "before": "Upon visiting her brother's room, she finds him murdered. While looking at a music box he had prepared as a Christmas present for [PIL,2], a Nirasawa Police Station detective appears and arrests her.",
+      "after": "Upon visiting her brother's room, she finds him murdered. As she looks at a music box he had prepared as a Christmas present for [PIL,2], a Nirasawa Police Station detective appears and arrests her."
+    },
+    {
+      "finding": "U03-R02",
+      "key": "RELATE.BIN:record@0x00001660",
+      "jp": "自宅だというマンションに向かう途中に出会った男女。\n女性の方は具合が悪そうだった。",
+      "before": "A man and woman met on the way to an apartment building said to be their home. The woman looked unwell.",
+      "after": "A man and a woman encountered on the way to an apartment building said to be someone's home. The woman looked unwell."
+    }
+  ],
+  "before_file_sha256": "e5d3b2d63c71854cd474df430df454c44ac69ab0038d4135c2ffbde17d510fbb",
+  "after_file_sha256": "7e8aed988e302e2f168b349315c500656dcb4df413f18681bd29b43e73659c47",
+  "independent_recheck": "pending",
+  "note": "R02 uses someone's for natural unspecified home ownership; no owner inferred."
+}

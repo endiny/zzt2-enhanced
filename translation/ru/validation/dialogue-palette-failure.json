@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-27",
+  "iso_sha256": "b9474c1de504a3dec6791edebda98704a212092068ec31d885f22a32516c9350",
+  "status": "failed_user_screenshots",
+  "boot": "Пользователь подтвердил полный запуск заново, без savestate.",
+  "evidence": [
+    "docs/ru/evidence/dialogue-palette-fragments-failure.png",
+    "docs/ru/evidence/dialogue-after-choice-failure.png"
+  ],
+  "observations": [
+    "Второй ответ и нижняя реплика повреждены; виден треугольник и хвост другой строки",
+    "После выбора Фудзимия дрожала справа снизу до следующей реплики; новая реплика тоже обрезана"
+  ],
+  "candidate": "Нормализация цвета CP932-пары перед группировкой и остановка print на NUL в хвосте пары",
+  "limits": "Разрыв цветов воспроизведён в MIPS runner; точные байты цвета в живой игре не сняты."
+}

@@ -1,0 +1,245 @@
+{
+  "scope": "Before independent review, duplicate item definitions0053/0181 moved to external S04 authority. No MES/unmarked changed.",
+  "moved_item_drafts": [
+    {
+      "key": "ITEM_0053",
+      "item_id": 53,
+      "global_table_index": 5,
+      "category": 0,
+      "model": "item_0053_GEO.imd",
+      "model_source_files": [
+        "M1_07_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947108,
+      "jp": {
+        "name": "ジオ・ヌードル",
+        "description": "しばらくの間ＴＰが回復し続ける\n調理が必要なジオシティ完成記念グッズ"
+      },
+      "source_en": {
+        "name": "Geo Treat",
+        "description": "A gift from the opening of Geo City.\nRecovers BT over time. Requires cooking."
+      },
+      "jp_record": {
+        "index": 5,
+        "item_id": 53,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2947108,
+        "name": {
+          "offset": 3547592,
+          "text": "ジオ・ヌードル",
+          "raw_hex": "835783498145836b815b8368838b",
+          "pointer_offset": 2947124
+        },
+        "description": {
+          "offset": 3547616,
+          "text": "しばらくの間ＴＰが回復し続ける\n調理が必要なジオシティ完成記念グッズ",
+          "raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa89f1959c82b591b182af82e90a92b2979d82aa954b977682c8835783498356836583428aae90ac8b4c944f834f83628359",
+          "pointer_offset": 2947128
+        },
+        "model": {
+          "offset": 3547696,
+          "text": "item_0053_GEO.imd",
+          "raw_hex": "6974656d5f303035335f47454f2e696d64",
+          "pointer_offset": 2947152
+        }
+      },
+      "source_en_record": {
+        "index": 5,
+        "item_id": 53,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2949028,
+        "name": {
+          "offset": 3552216,
+          "text": "Geo Treat",
+          "raw_hex": "47656f205472656174",
+          "pointer_offset": 2949044
+        },
+        "description": {
+          "offset": 3552240,
+          "text": "A gift from the opening of Geo City.\nRecovers BT over time. Requires cooking.",
+          "raw_hex": "4120676966742066726f6d20746865206f70656e696e67206f662047656f20436974792e0a5265636f76657273204254206f7665722074696d652e20526571756972657320636f6f6b696e672e",
+          "pointer_offset": 2949048
+        },
+        "model": {
+          "offset": 3552320,
+          "text": "item_0053_GEO.imd",
+          "raw_hex": "6974656d5f303035335f47454f2e696d64",
+          "pointer_offset": 2949072
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949028,
+      "fields": {
+        "name": {
+          "offset": 3547592,
+          "pointer_offset": 2947124,
+          "source_en_offset": 3552216,
+          "source_en_pointer_offset": 2949044
+        },
+        "description": {
+          "offset": 3547616,
+          "pointer_offset": 2947128,
+          "source_en_offset": 3552240,
+          "source_en_pointer_offset": 2949048
+        }
+      },
+      "target_en": {
+        "name": "Geo Noodles",
+        "description": "A souvenir celebrating the completion of Geo City. Requires cooking and continuously restores BT for a while."
+      },
+      "reason": "JP именно Noodle/完成記念, US Treat/gift/открытие изменяют название/повод.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0181",
+      "item_id": 181,
+      "global_table_index": 19,
+      "category": 0,
+      "model": "item_0181_BEEFSTEW.imd",
+      "model_source_files": [
+        "M1_07_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2948172,
+      "jp": {
+        "name": "ビーフシチュー",
+        "description": "長い間ＴＰの減少を防ぐ\n調理が必要なとろけるうまさのシチュー"
+      },
+      "source_en": {
+        "name": "Beef Stew",
+        "description": "A succulent stew. Stops BT from lowering\nfor a long duration. Requires cooking."
+      },
+      "jp_record": {
+        "index": 19,
+        "item_id": 181,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2948172,
+        "name": {
+          "offset": 3549032,
+          "text": "ビーフシチュー",
+          "raw_hex": "8372815b8374835683608385815b",
+          "pointer_offset": 2948188
+        },
+        "description": {
+          "offset": 3549056,
+          "text": "長い間ＴＰの減少を防ぐ\n調理が必要なとろけるうまさのシチュー",
+          "raw_hex": "92b782a28ad48273826f82cc8cb88fad82f0966882ae0a92b2979d82aa954b977682c882c682eb82af82e982a482dc82b382cc835683608385815b",
+          "pointer_offset": 2948192
+        },
+        "model": {
+          "offset": 3549120,
+          "text": "item_0181_BEEFSTEW.imd",
+          "raw_hex": "6974656d5f303138315f42454546535445572e696d64",
+          "pointer_offset": 2948216
+        }
+      },
+      "source_en_record": {
+        "index": 19,
+        "item_id": 181,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2950092,
+        "name": {
+          "offset": 3553864,
+          "text": "Beef Stew",
+          "raw_hex": "426565662053746577",
+          "pointer_offset": 2950108
+        },
+        "description": {
+          "offset": 3553888,
+          "text": "A succulent stew. Stops BT from lowering\nfor a long duration. Requires cooking.",
+          "raw_hex": "412073756363756c656e7420737465772e2053746f70732042542066726f6d206c6f776572696e670a666f722061206c6f6e67206475726174696f6e2e20526571756972657320636f6f6b696e672e",
+          "pointer_offset": 2950112
+        },
+        "model": {
+          "offset": 3553968,
+          "text": "item_0181_BEEFSTEW.imd",
+          "raw_hex": "6974656d5f303138315f42454546535445572e696d64",
+          "pointer_offset": 2950136
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2950092,
+      "fields": {
+        "name": {
+          "offset": 3549032,
+          "pointer_offset": 2948188,
+          "source_en_offset": 3553864,
+          "source_en_pointer_offset": 2950108
+        },
+        "description": {
+          "offset": 3549056,
+          "pointer_offset": 2948192,
+          "source_en_offset": 3553888,
+          "source_en_pointer_offset": 2950112
+        }
+      },
+      "target_en": {
+        "name": "Beef Stew",
+        "description": "A melt-in-your-mouth stew that requires cooking and prevents BT from dropping for a long time."
+      },
+      "reason": "Сохраненыとろけるうまさ и long BT prevention; US succulent соответствует общему вкусу, но передан конкретный образ JP.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    }
+  ],
+  "remaining_local_items": 7,
+  "external_items": 5,
+  "reason": "Aggregate candidate detected2conflicting targets for exact ELF pointer fields. Preserve the independently reviewed S04 source.",
+  "english_editorial_scope": "All60MES+20unmarked+14local itemfields read with JP and branches. Four target findings accepted; reason028 softened; R05currentcounts appended preserving author history.",
+  "changes": [
+    {
+      "key": "MES_01_09_00_035_EVE",
+      "jp": "凶悪なウイルスだ…　だが、このディスクを\n公開できれば、ぼうやは世界の救世主だ",
+      "before": "It's a vicious virus... But if you can make this disc\npublic, son, you'll be the savior of the world.",
+      "after": "It's a vicious virus... But if you can make what's on this disc public, son, you'll be the savior of the world.",
+      "finding": "S07-R01"
+    },
+    {
+      "key": "M1_09_00.BIN:record@0x00037E60",
+      "jp": "気にしていられない！　とにかく急ごう！",
+      "before": "I can't worry about that! We have to hurry!",
+      "after": "There's no time to worry about that! We have to hurry!",
+      "finding": "S07-R02"
+    },
+    {
+      "key": "ITEM_0416:description",
+      "jp": "富坂市のシンボルタワー\n「メディアタワー」のコンパス",
+      "before": "A compass of Media Tower, the landmark tower of Tomisaka.",
+      "after": "A compass featuring Media Tower, the landmark tower of Tomisaka.",
+      "finding": "S07-R03"
+    },
+    {
+      "key": "ITEM_0463:description",
+      "jp": "茹でても、刺身でも美味しい冬の味覚、\nタラバガニ型のコンパス",
+      "before": "A compass shaped like a king crab, a winter delicacy delicious both boiled and as sashimi.",
+      "after": "A compass shaped like a king crab, a winter delicacy that's delicious both boiled and as sashimi.",
+      "finding": "S07-R04"
+    }
+  ],
+  "metadata_changes": [
+    "MES028:reason",
+    "context.md:current_counts",
+    "author-notes.md:current_counts"
+  ],
+  "independent_recheck": "pending"
+}

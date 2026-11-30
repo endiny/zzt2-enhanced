@@ -1,0 +1,140 @@
+{
+  "segment": "G03-W",
+  "parent": "G03",
+  "source": "translation/segments/G03-W/messages.json",
+  "required_keys": [
+    "SLPS_256.06:record@0x003064D0",
+    "SLPS_256.06:record@0x003064F0",
+    "SLPS_256.06:record@0x00306510",
+    "SLPS_256.06:record@0x00306530",
+    "SLPS_256.06:record@0x00306550",
+    "SLPS_256.06:record@0x00306570",
+    "SLPS_256.06:record@0x00306590",
+    "SLPS_256.06:record@0x003065B0",
+    "SLPS_256.06:record@0x003065D0",
+    "SLPS_256.06:record@0x003065F0",
+    "SLPS_256.06:record@0x00306610",
+    "SLPS_256.06:record@0x00306630",
+    "SLPS_256.06:record@0x00306650",
+    "SLPS_256.06:record@0x00306670",
+    "SLPS_256.06:record@0x00306690",
+    "SLPS_256.06:record@0x003066B0",
+    "SLPS_256.06:record@0x003066D0",
+    "SLPS_256.06:record@0x003066F0",
+    "SLPS_256.06:record@0x00306710",
+    "SLPS_256.06:record@0x00306730",
+    "SLPS_256.06:record@0x00306750",
+    "SLPS_256.06:record@0x00306770",
+    "SLPS_256.06:record@0x00306790",
+    "SLPS_256.06:record@0x003067B0",
+    "SLPS_256.06:record@0x003067D0",
+    "SLPS_256.06:record@0x003067F0",
+    "SLPS_256.06:record@0x00306810",
+    "SLPS_256.06:record@0x00306830",
+    "SLPS_256.06:record@0x00306850",
+    "SLPS_256.06:record@0x00306870",
+    "SLPS_256.06:record@0x00306890",
+    "SLPS_256.06:record@0x003068B0",
+    "SLPS_256.06:record@0x003068D0",
+    "SLPS_256.06:record@0x003068F0",
+    "SLPS_256.06:record@0x00306910",
+    "SLPS_256.06:record@0x00306930",
+    "SLPS_256.06:record@0x00306950",
+    "SLPS_256.06:record@0x00306970",
+    "SLPS_256.06:record@0x00306990",
+    "SLPS_256.06:record@0x003069B0",
+    "SLPS_256.06:record@0x003069D0",
+    "SLPS_256.06:record@0x003069F0",
+    "SLPS_256.06:record@0x00344510",
+    "SLPS_256.06:record@0x00344530",
+    "SLPS_256.06:record@0x00344550",
+    "SLPS_256.06:record@0x00344570",
+    "SLPS_256.06:record@0x00344590",
+    "SLPS_256.06:record@0x003445B0",
+    "SLPS_256.06:record@0x003445D0",
+    "SLPS_256.06:record@0x003445F0",
+    "SLPS_256.06:record@0x00344610"
+  ],
+  "external_dependencies": [
+    {
+      "key": "SLPS_256.06:record@0x00344510",
+      "source": "translation/segments/S04/global_dependencies.json"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344530",
+      "source": "translation/segments/S04/global_dependencies.json"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344550",
+      "source": "translation/segments/S04/global_dependencies.json"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344570",
+      "source": "translation/segments/S04/global_dependencies.json"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344590",
+      "source": "translation/segments/S04/global_dependencies.json"
+    },
+    {
+      "key": "SLPS_256.06:record@0x003445B0",
+      "source": "translation/segments/S04/global_dependencies.json"
+    },
+    {
+      "key": "SLPS_256.06:record@0x003445D0",
+      "source": "translation/segments/S04/global_dependencies.json"
+    },
+    {
+      "key": "SLPS_256.06:record@0x003445F0",
+      "source": "translation/segments/S04/global_dependencies.json"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344610",
+      "source": "translation/segments/S04/global_dependencies.json"
+    }
+  ],
+  "scope_record_ranges": [
+    [
+      3171536,
+      3172848,
+      32
+    ],
+    [
+      3425552,
+      3425808,
+      32
+    ]
+  ],
+  "stage": "draft",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "scope_note": "42 complete warming/eating/container records plus9authoritative cooking records; does not prove coverage of graphical buttons/save actions.",
+  "open_checks": [
+    {
+      "id": "W-Q01",
+      "status": "visible_option_format_unresolved",
+      "instruction": "No literal standalone あたたまる/セーブする options in structural queue. ELF names WARM/WARM.DAT; possible raster or other format not proved here. Do not claim all visible heater options translated by this scope; X01/graphic/renderer investigation needed."
+    },
+    {
+      "id": "W-Q02",
+      "status": "historical_copy_conflict",
+      "key": "SLPS_256.06:record@0x00344590",
+      "instruction": "S02 common-dependencies old Cancel.; current S02items.inventory_ui and S04global both Leave it. Mark historical/synchronize by coordinator; never overwrite current reviewed authority from stale copy."
+    },
+    {
+      "id": "W-Q03",
+      "status": "dynamic_layout_timing_unknown",
+      "instruction": "WPI/COOK/V0/V1/V2/%s exact ordered; no hardcoded names. Unknown callers, roles, geometry, buffers, pagination/timing. Source byte order not execution."
+    },
+    {
+      "id": "W-Q04",
+      "status": "bounded_extension_choice",
+      "instruction": "Primary39ends306990. Optional3records3069B0–3069F0 form container operation/result/tutorial exclusion; include all3 together if container stage belongs current warming flow. Do not split its operation/result."
+    },
+    {
+      "id": "W-Q05",
+      "status": "unrelated_save_excluded",
+      "instruction": "Memory-card/U01/epilogue fragments355370/355390 are not evidence of heater save option; exclude from this wave."
+    }
+  ]
+}

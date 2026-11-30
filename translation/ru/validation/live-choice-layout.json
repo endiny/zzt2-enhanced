@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-28",
+  "base_iso_sha256": "4f1330d9f599b2baa336d87f30731eb52c732ce5eaa9c31dbca79829bf4b7e1a",
+  "running_crc": "CEF58133",
+  "status": "live_choice_frame_observed_full; cleanup_transition_pending",
+  "live_profile": {
+    "font_va": "0x60da60",
+    "stride_before": 50,
+    "rows": 30,
+    "new_stride": 70,
+    "array_bytes": 2100,
+    "width_pixels_native24": [
+      200,
+      425,
+      299
+    ],
+    "choice_cells_before": [
+      15,
+      32,
+      21
+    ],
+    "choice_cells_after": [
+      9,
+      18,
+      13
+    ]
+  },
+  "cleanup_profile": {
+    "font_va": "0x60c98c",
+    "stride": 84,
+    "rows": 2,
+    "native_clear_last_byte": 41,
+    "observed_suffix": "uт?",
+    "expected_new_text": "Кто знает? Может, прихоть богатой\nдевочки."
+  },
+  "evidence": [
+    "docs/ru/evidence/choice-before-live-fix.png",
+    "docs/ru/evidence/choice-live-hotfix.jpg",
+    "docs/ru/evidence/choice-stale-tail-live.jpg"
+  ],
+  "scope": "Compact frame and complete three options observed after temporary live data/code patches. Later stale suffix observed and reproduced from EE RAM. General cleanup candidate passed 49 tests and all 336 changed words were read back in live RAM, but its next transition and cold ISO boot are not yet confirmed.",
+  "candidate_elf_sha256": "06e5075a8ff2d0c581233514533e5d98bfcec5e47d4fc19a5a5e7a90e44b4933",
+  "memory_access": "User explicitly allowed emulator memory access/hotfixes; code applied through native PCSX2 patch mechanism.",
+  "new_iso_sha256": "2d33685b632fae6bd366b380c3b7edb7f1af3c82570da7c161ac36f1c33c63ee",
+  "new_elf_sha256": "06e5075a8ff2d0c581233514533e5d98bfcec5e47d4fc19a5a5e7a90e44b4933",
+  "tests_passed": 49,
+  "temporary_pnach_removed": true,
+  "cold_iso_runtime_verified": false
+}

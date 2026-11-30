@@ -1,0 +1,60 @@
+{
+  "segment": "U02",
+  "reviewer": "independent C",
+  "date": "2026-11-29",
+  "status": "all8targets_semantic_and_editorial_accepted_with_explicit_runtime_exceptions",
+  "counts": {
+    "keys": 8,
+    "binary_choice": 1,
+    "assigned_source_files": 18
+  },
+  "reviewed_keys": [
+    "ATLAS.BIN:record@0x000082F0",
+    "CMPSMENU.BIN:record@0x00003710",
+    "CMPSMENU.BIN:record@0x00003730",
+    "CMPSMENU.BIN:record@0x00003750",
+    "CMPSMENU.BIN:record@0x00003770",
+    "CMPSMENU.BIN:record@0x00003790",
+    "CMPSMENU.BIN:record@0x000037B0",
+    "CMPSMENU.BIN:record@0x000037D0"
+  ],
+  "pending_target_findings": 0,
+  "coverage": "coverage.json",
+  "findings": "findings.json",
+  "source_and_choice_check": "source_and_choice_check.json",
+  "canonical_sha256": {
+    "translation/segments/U02/manifest.json": "093d34d5b261c16aa3a90d3580b90ce4a7c99d30c5bd42987dedfccc96036c61",
+    "translation/segments/U02/scene.json": "c62b13c84d68ade4f45767f333639a6c227325baea8b0a654ebe65580e602bd6",
+    "translation/segments/U02/unmarked.json": "550c6d719cf3b649bbdc04b06b6f9db565e13b2a2ad61b0def54e280db81e4f1",
+    "translation/segments/U02/items.json": "5b3d7caea2e92d8a6507ca9aff0cbc26530aa9ca0f0ff6e2fb9c2a2b307f8952",
+    "translation/segments/U02/source-hashes.json": "14c844184137782f4ad6625c75b347609cad9925219d132d08a6b7b60fcb9110"
+  },
+  "source_check": {
+    "segment": "U02",
+    "mes": 0,
+    "unmarked": 8,
+    "resolved_choice_calls": 1,
+    "unresolved_choice_calls": [],
+    "items": 0,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 0,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "tests": "No code changed; no additional tests requested. Existing sourcechecker used with fresh current packet and independent original-record checks.",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "ISO_changed": false,
+  "continuation": "Root may save acceptance ledger after English editorial at these exactSHA. New target edits require independent JP recheck; visual map/compass labels outside8records and alignment/buffers/runtime pending."
+}

@@ -1,0 +1,21 @@
+{
+  "changes": [
+    {
+      "finding": "G03-E-R01",
+      "key": "SLPS_256.06:record@0x00335D00",
+      "jp": "羽代川の決壊は広がる一方です。",
+      "before": "The breach in the Haneshiro River's banks continues to widen.",
+      "after": "and the breach in the Haneshiro River's banks continues to widen."
+    },
+    {
+      "finding": "G03-E-R02",
+      "key": "SLPS_256.06:record@0x003361C0",
+      "jp": "車での移動は困難である様子。",
+      "before": "making travel by car difficult.",
+      "after": "and travel by car appears difficult."
+    }
+  ],
+  "before_file_sha256": "7843c02efc063d969774ab885ad8d3d3a2b67ddb67f5ec03913a0e9be758aae7",
+  "after_file_sha256": "2bb74ab562b2963a960523aeaecc0061885c05031b53c4b719a6262a1d87912e",
+  "independent_recheck": "pending"
+}

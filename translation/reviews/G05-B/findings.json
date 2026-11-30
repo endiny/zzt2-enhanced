@@ -1,0 +1,53 @@
+{
+  "segment": "G05-B",
+  "reviewer": "independent C",
+  "status": "full39field_review_and_two_target_recheck_completed",
+  "findings": [
+    {
+      "id": "G05-B-R01",
+      "category": "editorial_role_precision",
+      "severity": "minor",
+      "status": "resolved_verified",
+      "changes": [
+        {
+          "key": "CHAR_040.surname",
+          "jp": "主任ウェイター",
+          "source_en": "Waiter",
+          "before": "Senior Waiter",
+          "proposed_en": "Waiter in Charge"
+        },
+        {
+          "key": "CHAR_042.surname",
+          "jp": "主任ウェイトレス",
+          "source_en": "Waitress",
+          "before": "Senior Waitress",
+          "proposed_en": "Waitress in Charge"
+        }
+      ],
+      "reason_ru": "主任 отмечает ответственную/руководящую должностную функцию. Senior может быть действительным служебным титулом, поэтому draft не назван явной смысловой ошибкой; однако без подтверждения внутренней градации оно допускает чтение «опытнее/старше по стажу». In Charge прямо передаёт функцию и не добавляет возраст или длительность работы. Эти названия не определяют точный ранг относительно チーフ/Head Waiter и не должны использоваться как доказательство иерархии. Меняются только surname-поля; generic display/given остаются Waiter/Waitress."
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "G05-B-C01",
+      "status": "role_hierarchy_unknown",
+      "reason_ru": "Чтение Head Waiter дляチーフ и должностного主任 не доказывает точную внутреннюю иерархию, структуру смен или подчинённость междуID. Новые перечисления обязанностей/пол/имена не добавлять."
+    },
+    {
+      "id": "G05-B-C02",
+      "status": "consumer_layout_pending",
+      "reason_ru": "User will report width issues during playtest; это не одобряет молчаливые сокращения. Actual Give consumer/выборполя/доступность всехID/строки/буферы/globalaliases неизвестны. Localalias splits0 — узкая файловая проверка."
+    },
+    {
+      "id": "G05-B-C03",
+      "status": "scope_runtime_pending",
+      "reason_ru": "Таблица общая; banquet/S01 — контекст ролей, не доказательство одновременного присутствия13NPC. Manual candidate timing не является runtime result."
+    }
+  ],
+  "positive_checks": [
+    "All34correctUS retained where matchingJP.",
+    "Five surname details restored without promoting them into generic display/given.",
+    "Construction Manager/Worker/HeadWaiter/Security role labels retain source sense; Security not confused with police.",
+    "Part-time and trainee descriptions do not add permanent status, age, family or proper names."
+  ]
+}

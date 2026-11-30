@@ -1,0 +1,110 @@
+{
+  "segment": "S10",
+  "extended_resolved": [
+    {
+      "file": "M2_06_00.BIN",
+      "call_offset": 19476,
+      "options": [
+        {
+          "record_offset": 299040,
+          "pointer_offset": 299044,
+          "text_offset": 330144,
+          "jp": "兄を殺した犯人に違いないわ！",
+          "raw_hex": "8c5a82f08e4582b582bd94c6906c82c988e182a282c882a282ed8149",
+          "mes_id": null,
+          "file": "M2_06_00.BIN",
+          "key": "M2_06_00.BIN:record@0x00049020"
+        },
+        {
+          "record_offset": 299072,
+          "pointer_offset": 299076,
+          "text_offset": 330176,
+          "jp": "あの刑事の仲間に違いないわ！",
+          "raw_hex": "82a082cc8c598e9682cc92878ad482c988e182a282c882a282ed8149",
+          "mes_id": null,
+          "file": "M2_06_00.BIN",
+          "key": "M2_06_00.BIN:record@0x00049040"
+        },
+        {
+          "record_offset": 299104,
+          "pointer_offset": 299108,
+          "text_offset": 330208,
+          "jp": "兄さんの同僚に違いないわ！",
+          "raw_hex": "8c5a82b382f182cc93af97bb82c988e182a282c882a282ed8149",
+          "mes_id": null,
+          "file": "M2_06_00.BIN",
+          "key": "M2_06_00.BIN:record@0x00049060"
+        },
+        {
+          "record_offset": 299136,
+          "pointer_offset": 299140,
+          "text_offset": 330240,
+          "jp": "私を通報した人に違いないわ！",
+          "raw_hex": "8e8482f092ca95f182b582bd906c82c988e182a282c882a282ed8149",
+          "mes_id": null,
+          "file": "M2_06_00.BIN",
+          "key": "M2_06_00.BIN:record@0x00049080"
+        },
+        {
+          "record_offset": 299168,
+          "pointer_offset": 299172,
+          "text_offset": 330272,
+          "jp": "国際的な犯罪組織のエージェントに違いないわ！",
+          "raw_hex": "8d918ddb934982c894c68ddf9167904482cc8347815b835783468393836782c988e182a282c882a282ed8149",
+          "mes_id": null,
+          "file": "M2_06_00.BIN",
+          "key": "M2_06_00.BIN:record@0x000490A0"
+        },
+        {
+          "record_offset": 299200,
+          "pointer_offset": 299204,
+          "text_offset": 330320,
+          "jp": "タクシーの運転手に違いないわ！",
+          "raw_hex": "835e834e8356815b82cc895e935d8ee882c988e182a282c882a282ed8149",
+          "mes_id": null,
+          "file": "M2_06_00.BIN",
+          "key": "M2_06_00.BIN:record@0x000490C0"
+        },
+        {
+          "record_offset": 299232,
+          "pointer_offset": 299236,
+          "text_offset": 330352,
+          "jp": "借金取りに違いないわ！",
+          "raw_hex": "8ed88be08ee682e882c988e182a282c882a282ed8149",
+          "mes_id": null,
+          "file": "M2_06_00.BIN",
+          "key": "M2_06_00.BIN:record@0x000490E0"
+        },
+        {
+          "record_offset": 299264,
+          "pointer_offset": 299268,
+          "text_offset": 330384,
+          "jp": "兄のファンに違いないわ！",
+          "raw_hex": "8c5a82cc83748340839382c988e182a282c882a282ed8149",
+          "mes_id": null,
+          "file": "M2_06_00.BIN",
+          "key": "M2_06_00.BIN:record@0x00049100"
+        }
+      ],
+      "option_count": 8,
+      "stack_slots_including_terminator": 3,
+      "argument_values": [
+        7916448,
+        7916480,
+        7916512,
+        7916544,
+        7916576,
+        7916608,
+        7916640,
+        7916672,
+        0
+      ],
+      "proof": "Original constant slice, bounded stack SD slots and checked varargs callee; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "code_hex": "2d3040007900023c60cc42240000a2ff7900053c80cca5240800a5ff1000a0ff2d2000022d28c0007900023ca0cb42242d3040007900103cc0cb10262d3800027900023ce0cb42242d4040007900023c00cc42242d4840007900023c20cc42242d50400079000b3c40cc6b25c04b070c00000000",
+      "runtime_verified": false
+    }
+  ],
+  "unresolved": [],
+  "runtime_verified": false,
+  "iso_written": false
+}

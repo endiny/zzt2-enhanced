@@ -1,0 +1,43 @@
+{
+  "segment": "S23",
+  "reviewer": "independent C",
+  "status": "full_review_and_shared_change_recheck_completed",
+  "findings": [
+    {
+      "id": "S23-R01",
+      "category": "editorial_shared_consistency",
+      "severity": "minor",
+      "status": "resolved_verified",
+      "keys": [
+        "ITEM_0145:description"
+      ],
+      "authority": "translation/segments/S07/items.json",
+      "jp": "[PIL,2]聡の残したデータが\n記録されているディスク",
+      "target_en": "A disc containing the data left behind by Satoshi [PIL,2].",
+      "proposed_en": "A disc containing the data left behind by [PIL,2] Satoshi.",
+      "reason_ru": "Динамическая фамилия и фиксированное личное имя в JP идут [PIL,2]聡. Здесь EN Satoshi [PIL,2], тогда как актуальные S22MES104/179 и identity option2A840 дают [PIL,2] Satoshi. Это вопрос согласованности проектной политики имени, не ошибка смысла и не изменение последовательности двух команд (команда одна). Предлагаю согласовать с JP и уже принятым S22; если project policy допускает обычный EN given-first в таком типе описаний, можно сохранить с явным решением. Нужна правка только координатором общей S07 authority и учёт зависимых снимков."
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "S23-C01",
+      "status": "source_inconsistency_preserved",
+      "keys": [
+        "ITEM_0274:description",
+        "ITEM_0274:read"
+      ],
+      "reason_ru": "JP description December25,1980, полный read MondayDecember15,1980. Обе даты точно сохранены, не историческая ошибка переводчика. Не исправлять без отдельного решения по исходнику."
+    },
+    {
+      "id": "S23-C02",
+      "status": "binding_pending",
+      "key": "ITEM_0145",
+      "reason_ru": "Тематическая связь диска с MES017–019 не доказывает точный grantID и не связывает письмо S12 с этим чтением. Дополнительная выдача31430 также не получила ID по порядку моделей."
+    }
+  ],
+  "runtime_questions": [
+    "Unknown timing/intervals, actual windows and dynamic budgets.",
+    "Original native unwrapped document pages under419 do not establish final line wrap or full in-game read.",
+    "Static12word guards confirm definition/association link, not runtime selection node+0xC population or acquisition."
+  ]
+}

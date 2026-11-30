@@ -1,0 +1,26 @@
+{
+  "segment": "G03-W",
+  "parent": "G03",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_42_local_and9external_plus_one_change_JP_recheck",
+  "english_editorial_review": "coordinator_read_connected_JP_US_EN_reactions_and_all9cooking_authorities",
+  "review_sources": [
+    "translation/reviews/G03-W/coverage.json",
+    "translation/reviews/G03-W/recheck.json",
+    "translation/reviews/G03-W/final_receipt.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/G03-W/messages.json": "900d1d8273dcaa32d84cb36705bc3de6647df6d88c319b60cd19f633be34c3fa"
+  },
+  "current_manifest_sha256": "f88d770366609be7375b4bb461eafe3efc4ba728e5254eac76f7b8103eff527c",
+  "external_authority_sha256": {
+    "translation/segments/S04/global_dependencies.json": "cb80f1086dd0de7f4c7d344bb97b66de798ff17238a1292c6961c3700504c9d8"
+  },
+  "source_validation": "passed_separately",
+  "layout_status": "pending_actual_profiles_dynamic_composition_buffers",
+  "timing_status": "unknown",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Only42messages+9cooking refs. Visible Warm/Eat/Save labels not proven covered; draft flags are historical authoring stage."
+}

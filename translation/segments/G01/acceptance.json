@@ -1,0 +1,32 @@
+{
+  "segment": "G01",
+  "parent": "G01",
+  "manual_stage_ledger": true,
+  "manual_review_recording": "Records actual completed independent JP/US review, English editorial and changed-target JP rechecks; never inferred from source checks.",
+  "local_target_fields": 10,
+  "jp_meaning_review": "full_independent_complete_changed_targets_rechecked",
+  "english_editorial_review": "connected_EN_read_separately_from_static_source_checks",
+  "review_sources": [
+    "translation/reviews/G01/final_receipt.json"
+  ],
+  "review_receipt_sha256": {
+    "translation/reviews/G01/final_receipt.json": "916ca98c9c35c4c041447c085aff4184e52dfc8d1e4ca195fcd1e95f4bd2ebe6"
+  },
+  "reviewed_target_file_sha256": {
+    "translation/segments/G01/items.json": "35e355580e7fc013001457cacc74d6f435b44c58231f052c72c11ea5ba3b142e",
+    "translation/segments/G01/unmarked.json": "7c9caa4f5e1ec6bf70825a6f9111228d127206d25d0af869d0a27b0b4b2d8b93"
+  },
+  "current_manifest_sha256": "8d026cc29851a5c87994d9ac694dfc5df5292cdec4b72402907ffca0c9ad797b",
+  "source_context_file_sha256": {
+    "translation/segments/G01/items.json": "35e355580e7fc013001457cacc74d6f435b44c58231f052c72c11ea5ba3b142e",
+    "translation/segments/G01/manifest.json": "8d026cc29851a5c87994d9ac694dfc5df5292cdec4b72402907ffca0c9ad797b",
+    "translation/segments/G01/unmarked.json": "7c9caa4f5e1ec6bf70825a6f9111228d127206d25d0af869d0a27b0b4b2d8b93"
+  },
+  "source_validation": "passed_exact_original_bindings_and_complete_assigned_scope",
+  "timing_status": "pending_actual_intervals_and_consumers",
+  "layout_status": "pending_actual_widths_fonts_rows_buffers_dynamic_expansion_and_page_count",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Pending/draft words in author journals and earlier receipts are history; current manual review chain is listed here. No fit/visibility/runtime approval."
+}

@@ -1,0 +1,92 @@
+{
+  "segment": "G01",
+  "reviewer": "/root/author_u independent of root author",
+  "scope": {
+    "documents": 8,
+    "reader_labels": 2
+  },
+  "method": "All8JP documents and two JP labels read before targets; complete US/EN reread, then fresh original source/staticlinks/nativeparser checks. Existing18prepared candidate documents are excluded, not newly approved.",
+  "coverage": [
+    {
+      "key": "ITEM_0096:read",
+      "jp": "　　２０１０年１２月２４日\n　　　富坂市民災害センター\n　　　　　ガイド　里中あい\n\n\n\n\n\n\n\n拝啓\n\n歳末ご多忙のおり、\nますますご繁栄の事と\nお喜び申し上げます。\n\n先日は富坂市民災害センターへ\nお越しくださり、\n誠にありがとうございます。\n\nつきましては\n“災害の達人”の称号獲得の\n記念品をお送りいたしました。\nお納めいただければ\n幸いに存じます。\n\nそれでは\n時節柄、お身体ご自愛下さい。\n\n　　　　　　　　　　　かしこ",
+      "source_en": "December 24, 2010\nDel Ray Reief Mangement\n\nDear Trainee, \n\nI hope you had a wonderful 2010 and\nwe wish you a Merry Christmas and\na Happy New Year.\n\nThank you for selecting the Del Ray \nRelief Center to complete your training. \n\nWe are sending a certificate of \ncompletion of all training programs\nwith the honored status of \n\"Master of Survival\". \n\nWe hope you accept this certificate\nand wish you the very best.\n\nBest Regards,\nDel Ray Relief Center",
+      "target_en": "December 24, 2010\nTomisaka Civic Disaster Center\nGuide: Ai Satonaka\n\n\n\n\n\n\n\nDear Sir or Madam,\n\nAt this busy time at the end of the year,\nI am delighted at your continued prosperity.\n\nThank you very much for your recent visit\nto the Tomisaka Civic Disaster Center.\n\nWe have sent you a commemorative gift\nto mark your achievement of the title\n\"Master of Survival.\"\nWe hope you will accept it.\n\nPlease take good care of yourself\nat this time of year.\n\nYours sincerely,",
+      "verdict": "accepted_for_source_semantics_and_English_scope",
+      "JP_US_pair_independently_read": true
+    },
+    {
+      "key": "ITEM_0093:read",
+      "jp": "【ジオくんの心得　その２】\n\n仮メッセージです",
+      "source_en": "【ｼﾞｵくんの心得 その2】\n\n仮ﾒｯｾｰｼﾞです",
+      "target_en": "Geo's Tips 2\n\nThis is a placeholder message.",
+      "verdict": "accepted_for_source_semantics_and_English_scope",
+      "JP_US_pair_independently_read": true
+    },
+    {
+      "key": "ITEM_0110:read",
+      "jp": "【ジオくんの心得　その３】\n\n仮メッセージです",
+      "source_en": "【ｼﾞｵくんの心得 その3】\n\n仮ﾒｯｾｰｼﾞです",
+      "target_en": "Geo's Tips 3\n\nThis is a placeholder message.",
+      "verdict": "accepted_for_source_semantics_and_English_scope",
+      "JP_US_pair_independently_read": true
+    },
+    {
+      "key": "ITEM_0129:read",
+      "jp": "２１ドラッグ\n　　　年末感謝セール開催中！\n\n開催期間中\n店内全品レジにて３５％ＯＦＦ！\nポイントは通常の２倍！！\n\n他店には負けません",
+      "source_en": "High-N-Low Drugs\nYear End Sale!\n\nAll items in the stores are 35% OFF\nand you'll earn double bonus points\non all items purchased!",
+      "target_en": "21 Drug\nYear-End Appreciation Sale Now On!\n\nDuring the sale,\n35% OFF everything in store at the register!\nEarn double the usual points!!\n\nWe won't be beaten by other stores.",
+      "verdict": "accepted_for_source_semantics_and_English_scope",
+      "JP_US_pair_independently_read": true
+    },
+    {
+      "key": "ITEM_0079:read",
+      "jp": "ＰＡＰＣＯのチラシ",
+      "source_en": "ICON brochure",
+      "target_en": "PAPCO Flyer",
+      "verdict": "accepted_for_source_semantics_and_English_scope",
+      "JP_US_pair_independently_read": true
+    },
+    {
+      "key": "ITEM_0133:read",
+      "jp": "根岸の書類",
+      "source_en": "Bradford's Document",
+      "target_en": "Negishi's Documents",
+      "verdict": "accepted_for_source_semantics_and_English_scope",
+      "JP_US_pair_independently_read": true
+    },
+    {
+      "key": "ITEM_0233:read",
+      "jp": "【施設のご案内】\n新富製薬富坂本社敷地内には、本社棟、\n植物プラント、新薬研究棟の三つの建物\nがあります。\n\n本社棟では、新たな製品の企画・開発や、\n営業・販促・流通・品質管理などの業務\nを行っています。\n\n植物プラントでは、世界各国の薬草を\n栽培・研究しています。\n\n新薬研究棟では、未だ特効薬が無いと\n言われている、難病を治す薬の研究を\n行っています。\n\nなお、当社敷地内では全面的に禁煙と\nなっております。\nご協力よろしくお願いします。",
+      "source_en": "[[Facility Guide]\nThe headquarters of NorCal \nPharmaceutical consists of three\nbuildings: Management, green \nhouse, and the  R&D facility. \n\nThe management building has \nmultiple functions including: \naccounting, sales, PR, business\ndevelopment, and marketing.\n \nThe green house is used to grow \nand study various herbs and plants.\n\nThe R&D facility is used to conduct \nresearch and develop of new drugs\nto cure diseases. \n\nSmoking is not allowed. \nWe appreciate your cooperation.\n\n~Management",
+      "target_en": "Facility Guide\nThe Tomisaka headquarters grounds of Shintomi\nPharmaceuticals contain three buildings:\nthe Headquarters Building, the Plant Cultivation\nFacility, and the New Drug Research Building.\n\nThe Headquarters Building handles the planning\nand development of new products, as well as\nsales, sales promotion, distribution,\nquality control, and other operations.\n\nThe Plant Cultivation Facility grows and studies\nmedicinal herbs from countries around the world.\n\nThe New Drug Research Building researches\nmedicines to cure difficult diseases\nsaid to have no effective remedy yet.\n\nSmoking is prohibited throughout our grounds.\nThank you for your cooperation.",
+      "verdict": "minor_term_precision_pending",
+      "JP_US_pair_independently_read": true
+    },
+    {
+      "key": "ITEM_0172:read",
+      "jp": "難解な専門用語で書かれている",
+      "source_en": "This document is written using \ntechnical terminology that can\nonly be understood by a scientist.",
+      "target_en": "It is written in difficult technical terminology.",
+      "verdict": "accepted_for_source_semantics_and_English_scope",
+      "JP_US_pair_independently_read": true
+    },
+    {
+      "key": "IMENU_READ.BIN:record@0x00001C00",
+      "jp": "ＰＡＧＥ",
+      "source_en": "PAGE",
+      "target_en": "PAGE",
+      "verdict": "accepted_for_source_semantics_and_English_scope",
+      "JP_US_pair_independently_read": true
+    },
+    {
+      "key": "IMENU_READ.BIN:record@0x00001C20",
+      "jp": "／",
+      "source_en": "/",
+      "target_en": "/",
+      "verdict": "accepted_for_source_semantics_and_English_scope",
+      "JP_US_pair_independently_read": true
+    }
+  ],
+  "runtime_verified": false
+}

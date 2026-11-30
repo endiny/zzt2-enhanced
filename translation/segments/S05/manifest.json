@@ -1,0 +1,51 @@
+{
+  "segment": "S05",
+  "scene_sources": [
+    "translation/segments/S05/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S05/unmarked.json"
+  ],
+  "item_source": "translation/segments/S05/items.json",
+  "required_item_keys": [
+    "ITEM_0542",
+    "ITEM_0613",
+    "ITEM_0524",
+    "ITEM_0630",
+    "ITEM_0412"
+  ],
+  "required_document_keys": [],
+  "required_inventory_ui_keys": [],
+  "expected_queue_item_keys": [
+    "ITEM_0041",
+    "ITEM_0054",
+    "ITEM_0055",
+    "ITEM_0056",
+    "ITEM_0057",
+    "ITEM_0412",
+    "ITEM_0524",
+    "ITEM_0542",
+    "ITEM_0613",
+    "ITEM_0630"
+  ],
+  "external_item_dependencies": [
+    "ITEM_0041",
+    "ITEM_0054",
+    "ITEM_0055",
+    "ITEM_0056",
+    "ITEM_0057",
+    "ITEM_0015",
+    "ITEM_0051",
+    "ITEM_0063"
+  ],
+  "status": "draft",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "source_hashes": "translation/segments/S05/source-hashes.json",
+  "open_checks": [
+    "Независимая полная JP-рецензия и редактура координатора.",
+    "Подтвердить контекст accident с S04; Care Center -> Civic Park переход с S06.",
+    "Получение/применение/документы по игровым ID; реальные окна и динамические подстановки."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "segment": "G01",
+  "reviewer": "/root/author_u independent",
+  "status": "eight_docs_two_labels_accepted_four_target_edits_rechecked_with_source_anomaly",
+  "scope": {
+    "documents": 8,
+    "reader_labels": 2,
+    "rechecked_document_targets": 4
+  },
+  "reviewed_keys": [
+    "ITEM_0096:read",
+    "ITEM_0093:read",
+    "ITEM_0110:read",
+    "ITEM_0129:read",
+    "ITEM_0079:read",
+    "ITEM_0133:read",
+    "ITEM_0233:read",
+    "ITEM_0172:read",
+    "IMENU_READ.BIN:record@0x00001C00",
+    "IMENU_READ.BIN:record@0x00001C20"
+  ],
+  "pending_target_findings": 0,
+  "canonical_sha256": {
+    "translation/segments/G01/items.json": "35e355580e7fc013001457cacc74d6f435b44c58231f052c72c11ea5ba3b142e",
+    "translation/segments/G01/manifest.json": "8d026cc29851a5c87994d9ac694dfc5df5292cdec4b72402907ffca0c9ad797b",
+    "translation/segments/G01/unmarked.json": "7c9caa4f5e1ec6bf70825a6f9111228d127206d25d0af869d0a27b0b4b2d8b93"
+  },
+  "coverage": "coverage.json",
+  "findings": "findings.json",
+  "recheck": "recheck.json",
+  "source_check": "source-check-final.json",
+  "static_inventory_links": 8,
+  "original_instruction_wordguards": 12,
+  "native_parser": {
+    "documents": 8,
+    "raw_capacity_blockers": 0,
+    "max_page_bytes_with_nul": 367
+  },
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "ISO_changed": false,
+  "exceptions": [
+    "Staticitem110weeklymagazine maps read Guidelines3; no ID rewrite by theme.",
+    "No acquisition/selected runtime node/full read dispatch proof.",
+    "Raw419buffer success is not pixel width or runtime pagination.",
+    "Placeholder/stub visibility and proposed personal-name reading remain explicit."
+  ]
+}

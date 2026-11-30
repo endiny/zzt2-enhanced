@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "language": "ru",
+  "source": "frozen JP addresses and auxiliary EN matching text from the project investigation; no active EN build dependency",
+  "entries": [
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_897_EVE",
+      "offset": 991776,
+      "pointer_offsets": [
+        664452
+      ],
+      "expected_jp": "知ってるか？　あの藤宮って娘\nすげー金持ちの娘らしいぜ",
+      "target_en": "Did you know? I hear Fujimiya\nis from a very rich family."
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_898_EVE",
+      "offset": 991872,
+      "pointer_offsets": [
+        664484
+      ],
+      "expected_jp": "それは興味しんしんだな",
+      "target_en": "That's quite interesting."
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_899_EVE",
+      "offset": 991936,
+      "pointer_offsets": [
+        664516
+      ],
+      "expected_jp": "ああ　お前逆タマでも狙ってみたらどうだ？",
+      "target_en": "Yeah. Why not try marrying into money?"
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_900_EVE",
+      "offset": 992016,
+      "pointer_offsets": [
+        664548
+      ],
+      "expected_jp": "はは…　どうかなあ",
+      "target_en": "Haha... I don't know."
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_901_EVE",
+      "offset": 992080,
+      "pointer_offsets": [
+        664580
+      ],
+      "expected_jp": "なんでそんな娘がバイトをしているんだ？",
+      "target_en": "Why is a girl like her working\npart-time?"
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_902_EVE",
+      "offset": 992160,
+      "pointer_offsets": [
+        664612
+      ],
+      "expected_jp": "さあ？　お嬢様の気まぐれってやつか？",
+      "target_en": "Who knows? Maybe a rich girl's whim."
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_903_EVE",
+      "offset": 992240,
+      "pointer_offsets": [
+        664644
+      ],
+      "expected_jp": "う～ん　興味ないなあ",
+      "target_en": "Hmm... I'm not interested."
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_904_EVE",
+      "offset": 992304,
+      "pointer_offsets": [
+        664676
+      ],
+      "expected_jp": "そうか？　お前冷めすぎじゃないか？",
+      "target_en": "Really? Aren't you being a little too\ncold?"
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_00",
+      "offset": 22608,
+      "pointer_offsets": [
+        15636
+      ],
+      "expected_jp": "メモリーカード差込口１の\nメモリーカード（ＰＳ２）を\nチェックしています\n\n電源を切ったり\nメモリーカード（ＰＳ２）の\n抜き差しをしないでください",
+      "target_en": "Checking memory card (PS2)\nin MEMORY CARD slot 1.\n\nDo not switch off the console\nor insert or remove\nthe memory card (PS2)."
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_06",
+      "offset": 23600,
+      "pointer_offsets": [
+        15828
+      ],
+      "expected_jp": "メモリーカード差込口１の\nメモリーカード（ＰＳ２）から\n「絶体絶命都市２」の\nシステムデータをロードしています\n電源を切ったり\nメモリーカード（ＰＳ２）の\n抜き差しをしないでください",
+      "target_en": "Loading system data\nfor \"Zettai Zetsumei Toshi 2\"\nfrom the memory card (PS2)\nin MEMORY CARD slot 1.\nDo not switch off the console\nor insert or remove\nthe memory card (PS2)."
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_08",
+      "offset": 23824,
+      "pointer_offsets": [
+        15892
+      ],
+      "expected_jp": "\n\n\nロードに成功しました",
+      "target_en": "\n\n\nLoad successful."
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_09",
+      "offset": 23856,
+      "pointer_offsets": [
+        15924
+      ],
+      "expected_jp": "\n\nロードに成功しました\n\n\nボタンを押すとゲームが始まります",
+      "target_en": "\n\nLoad successful.\n\n\nPress a button to start the game."
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_10",
+      "offset": 23920,
+      "pointer_offsets": [
+        15956
+      ],
+      "expected_jp": "メモリーカード差込口１に\nメモリーカード（ＰＳ２）が\n差されていません",
+      "target_en": "No memory card (PS2)\nin MEMORY CARD slot 1."
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_16",
+      "offset": 24880,
+      "pointer_offsets": [
+        16148
+      ],
+      "expected_jp": "メモリーカード差込口１の\nメモリーカード（ＰＳ２）に\n「絶体絶命都市２」の\nシステムデータがありません",
+      "target_en": "There is no system data\nfor \"Zettai Zetsumei Toshi 2\"\non the memory card (PS2)\nin MEMORY CARD slot 1."
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_23",
+      "offset": 25488,
+      "pointer_offsets": [
+        16372
+      ],
+      "expected_jp": "このままゲームを始めますか？",
+      "target_en": "Start the game anyway?"
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_32",
+      "offset": 25960,
+      "pointer_offsets": [
+        16660
+      ],
+      "expected_jp": "はい",
+      "target_en": "Yes"
+    },
+    {
+      "file": "MCMENU.BIN",
+      "id": "MCMENU_CARD_33",
+      "offset": 25968,
+      "pointer_offsets": [
+        16692
+      ],
+      "expected_jp": "いいえ",
+      "target_en": "No"
+    }
+  ],
+  "string_pools": [
+    {
+      "file": "M1_01_00.BIN",
+      "start": 962752,
+      "end": 965416,
+      "alignment": 8
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "start": 991776,
+      "end": 992384,
+      "alignment": 8
+    },
+    {
+      "file": "MCMENU.BIN",
+      "start": 22608,
+      "end": 26368,
+      "alignment": 8,
+      "reference_offsets": [
+        15636,
+        15668,
+        15700,
+        15732,
+        15764,
+        15796,
+        15828,
+        15860,
+        15892,
+        15924,
+        15956,
+        15988,
+        16020,
+        16052,
+        16084,
+        16116,
+        16148,
+        16180,
+        16212,
+        16244,
+        16276,
+        16308,
+        16340,
+        16372,
+        16404,
+        16436,
+        16468,
+        16500,
+        16532,
+        16564,
+        16596,
+        16628,
+        16660,
+        16692,
+        16724,
+        16756,
+        16788,
+        16820,
+        16852,
+        16884,
+        16916,
+        16948
+      ]
+    }
+  ],
+  "executable_pools": [
+    {
+      "file": "SLPS_256.06",
+      "container": "elf",
+      "start": 3597792,
+      "end": 3598352,
+      "alignment": 4,
+      "reference_min_offset": 2949120,
+      "reference_offsets": [
+        2998340,
+        2998372,
+        2998404,
+        2998436,
+        2998468,
+        2998500,
+        2998532,
+        2998564,
+        2998596,
+        2998628,
+        2998660,
+        2998692,
+        2998724
+      ]
+    }
+  ],
+  "inventory_pool": {
+    "file": "IMENU.BIN",
+    "start": 127152,
+    "end": 127984,
+    "alignment": 8,
+    "reference_offsets": [
+      124004,
+      124036,
+      124068,
+      124100,
+      124132,
+      124164,
+      124196,
+      124228,
+      124260,
+      124292,
+      124324,
+      124356,
+      124388,
+      124420,
+      124452,
+      124484,
+      124516,
+      124548
+    ]
+  }
+}

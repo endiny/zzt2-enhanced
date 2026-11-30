@@ -1,0 +1,115 @@
+{
+  "scope": "All126MES+108unmarked+38item fields+3ELF prompts read with JP, branches and neighboring phrases. Twelve findings edited; R06 completion/ability ambiguity remains context_pending.",
+  "changes": [
+    {
+      "key": "MES_01_03_00_283_EVE",
+      "jp": "大丈夫だよ　雷はきらいなの？",
+      "before": "It's okay. Do you dislike thunder?",
+      "after": "It's okay. Does thunder bother you?",
+      "finding": "S02-R01"
+    },
+    {
+      "key": "MES_01_03_00_322_EVE",
+      "jp": "お父さんもその人も、\n君の気持ちに無頓着すぎるよ",
+      "before": "Your father and that woman\nwere far too indifferent to your feelings.",
+      "after": "Neither your father nor that woman gave enough thought to your feelings.",
+      "finding": "S02-R02"
+    },
+    {
+      "key": "MES_01_03_00_359_EVE",
+      "jp": "春香…　仕方ないじゃないか\n悪気があってやったことじゃないんだから",
+      "before": "Haruka... It can't be helped.\nShe didn't mean any harm.",
+      "after": "Haruka... What's done is done.\nShe didn't mean any harm.",
+      "finding": "S02-R11"
+    },
+    {
+      "key": "MES_01_03_00_371_EVE",
+      "jp": "それはひどい！\n大人げないにもほどがあるよ！",
+      "before": "That's terrible!\nThere's a limit to how immature you can be!",
+      "after": "That's terrible! You were being unbelievably childish!",
+      "finding": "S02-R03"
+    },
+    {
+      "key": "MES_01_03_00_410_EVE",
+      "jp": "まったく！　いい迷惑だよ！",
+      "before": "Honestly! What a pain you've been!",
+      "after": "Honestly! What a pain!",
+      "finding": "S02-R04"
+    },
+    {
+      "key": "M1_03_00.BIN:record@0x00025B30",
+      "jp": "ん！　うまい！！！\nこれならいくらでも食べられそうだ！",
+      "before": "Mmm! Delicious!!!\nI could eat any amount of this!",
+      "after": "Mmm! Delicious!!!\nI could eat this all day!",
+      "finding": "S02-R05"
+    },
+    {
+      "key": "M1_03_00.BIN:record@0x00026770",
+      "jp": "それはひどい！　大人げないにもほどがあるよ！",
+      "before": "That's terrible! There's a limit to how immature you can be!",
+      "after": "That's terrible! You were being unbelievably childish!",
+      "finding": "S02-R03"
+    },
+    {
+      "key": "M1_03_00.BIN:record@0x00026D50",
+      "jp": "まったく！　いい迷惑だよ！",
+      "before": "Honestly! What a pain you've been!",
+      "after": "Honestly! What a pain!",
+      "finding": "S02-R04"
+    },
+    {
+      "key": "M1_03_00.BIN:record@0x00027310",
+      "jp": "無理して買った家が水浸しだなんて…",
+      "before": "To think the house I stretched myself to buy is flooded...",
+      "after": "To think the house I stretched my budget to buy is flooded...",
+      "finding": "S02-R07"
+    },
+    {
+      "key": "M1_04_00.BIN:record@0x00030FA0",
+      "jp": "あまり見たことのないジュースが\nたくさん並んでいる",
+      "before": "There are lots of drinks\nI haven't seen much before.",
+      "after": "There are lots of drinks here\nthat I don't often see.",
+      "finding": "S02-R08"
+    },
+    {
+      "key": "M1_04_00.BIN:record@0x000310C0",
+      "jp": "高速道路情報を表示する端末だ",
+      "before": "It's a terminal displaying expressway information.",
+      "after": "It's a terminal for expressway information.",
+      "finding": "S02-R12"
+    },
+    {
+      "key": "ITEM_0176:description",
+      "jp": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なミネラル豊富なスープ",
+      "before": "A mineral-rich soup that requires cooking. Slowly restores a little BT for a while.",
+      "after": "A mineral-rich soup that requires cooking. Continuously restores small amounts of BT for a while.",
+      "finding": "S02-R09"
+    },
+    {
+      "key": "ITEM_0179:description",
+      "jp": "長い間ＴＰの減少を防ぐ\n調理が必要なよく味がしみたおでん",
+      "before": "Oden with thoroughly absorbed flavor. Requires cooking and prevents BT from dropping for a long time.",
+      "after": "Oden infused with plenty of flavor. Requires cooking and prevents BT from dropping for a long time.",
+      "finding": "S02-R10"
+    },
+    {
+      "key": "M1_03_00.BIN:record@0x00026FD0",
+      "jp": "腹が減ってめまいがするよ\n早く料理できないかな…",
+      "before": "I'm so hungry I'm dizzy.\nI wish the food would be ready soon...",
+      "after": "I'm so hungry I'm dizzy. I hope the food's ready soon...",
+      "finding": "S02-R06 editorial_only_context_pending"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00344590",
+      "jp": "やめておく",
+      "before": "Cancel.",
+      "after": "Leave it.",
+      "finding": "S04-R11 shared consistency"
+    }
+  ],
+  "independent_recheck": "pending",
+  "context_pending": [
+    "R06 料理できないかな",
+    "0x27130/0x271B0 gender/scene bindings"
+  ]
+}

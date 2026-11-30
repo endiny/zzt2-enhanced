@@ -1,0 +1,4008 @@
+{
+  "schema_version": 1,
+  "source_file": "M1_01_05.BIN",
+  "scope": "All assigned unmarked text records from initial and supplemental worklists; not all game text or runtime menu triggers.",
+  "source_sha256": "34ab17ff801f43f7ea987c9f0b98829853b49edf9c7d8965336680af6ed01e30",
+  "source_en_sha256": "cdcb485968dac60862ee8d7ec28909afdc9144231410047b232d6ac648ae6104",
+  "loadbase_jp": 7617408,
+  "loadbase_source_en": 7625984,
+  "entries": [
+    {
+      "key": "M1_01_05.BIN:record@0x0003F330",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 258864,
+      "offset": 342208,
+      "pointer_offsets": [
+        258868
+      ],
+      "jp": "おばちゃんを手助けする",
+      "jp_raw_hex": "82a882ce82bf82e182f182f08ee88f9582af82b782e9",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        258868
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Help the older woman.",
+      "reason": "おばちゃん — взрослая/старшая женщина; не вводится имя.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 258736,
+      "source_en_offset": 341856,
+      "source_en_pointer_offsets": [
+        258740
+      ],
+      "source_en": "Help the woman.",
+      "source_en_raw_hex": "48656c702074686520776f6d616e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_270_EVE",
+          "jp_text_pointer_offset": 258836,
+          "source_en_text_pointer_offset": 258708,
+          "jp": "がんばってください　もう少しですよ",
+          "checked_target_en": "Hang in there! Just a little more!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_273_EVE",
+          "jp_text_pointer_offset": 258932,
+          "source_en_text_pointer_offset": 258804,
+          "jp": "ちょっと待ってて\n僕が先に行って引っ張りあげるよ",
+          "checked_target_en": "Hold on... I'll go up first and pull you up.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F350",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 258896,
+      "offset": 342240,
+      "pointer_offsets": [
+        258900
+      ],
+      "jp": "おばちゃんを押しのけて先に行く",
+      "jp_raw_hex": "82a882ce82bf82e182f182f0899f82b582cc82af82c490e682c98d7382ad",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        258900
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Push the older woman aside and go ahead.",
+      "reason": "Восстановлено先に行く, опущенное US.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 258768,
+      "source_en_offset": 341872,
+      "source_en_pointer_offsets": [
+        258772
+      ],
+      "source_en": "Push the woman out of the way.",
+      "source_en_raw_hex": "507573682074686520776f6d616e206f7574206f6620746865207761792e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_270_EVE",
+          "jp_text_pointer_offset": 258836,
+          "source_en_text_pointer_offset": 258708,
+          "jp": "がんばってください　もう少しですよ",
+          "checked_target_en": "Hang in there! Just a little more!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_273_EVE",
+          "jp_text_pointer_offset": 258932,
+          "source_en_text_pointer_offset": 258804,
+          "jp": "ちょっと待ってて\n僕が先に行って引っ張りあげるよ",
+          "checked_target_en": "Hold on... I'll go up first and pull you up.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F470",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259184,
+      "offset": 342832,
+      "pointer_offsets": [
+        259188
+      ],
+      "jp": "番組の途中ですが、\n緊急放送をお送り致します",
+      "jp_raw_hex": "94d4916782cc9372928682c582b782aa81410a8bd98b7d95fa919782f082a8919782e8927682b582dc82b7",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259188
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "We interrupt this program for an emergency broadcast.",
+      "reason": "Восстановлено прерывание передачи; позиционный кандидат относился к другому месту сводки.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259056,
+      "source_en_offset": 342400,
+      "source_en_pointer_offsets": [
+        259060
+      ],
+      "source_en": "Breaking News: \nHudson River Flood Update...",
+      "source_en_raw_hex": "427265616b696e67204e6577733a200a487564736f6e20526976657220466c6f6f64205570646174652e2e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 342688,
+        "pointer_offset": 259188,
+        "text": "An emergency evacuation has been ordered\nfor all areas west of the Hudson River.",
+        "raw_hex": "416e20656d657267656e63792065766163756174696f6e20686173206265656e206f7264657265640a666f7220616c6c2061726561732077657374206f662074686520487564736f6e2052697665722e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F490",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259216,
+      "offset": 342880,
+      "pointer_offsets": [
+        259220
+      ],
+      "jp": "羽代川決壊の続報です",
+      "jp_raw_hex": "894891e390ec8c8889f382cc91b195f182c582b7",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259220
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "An update on the Haneshiro River breach.",
+      "reason": "Сохранено продолжение сводки о прорыве; дополнительный прорыв других дамб из US не утверждается. Независимая проверка: Убрано неестественное breach of the river; факт прорыва сохранён, не заменён общим затоплением.",
+      "questions": [],
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259088,
+      "source_en_offset": 342448,
+      "source_en_pointer_offsets": [
+        259092
+      ],
+      "source_en": "We've confirmed that additional levees\nhave broke along the Hudson River.",
+      "source_en_raw_hex": "576527766520636f6e6669726d65642074686174206164646974696f6e616c206c65766565730a686176652062726f6b6520616c6f6e672074686520487564736f6e2052697665722e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 342784,
+        "pointer_offset": 259220,
+        "text": "We have the names of those injured \nduring a recent evacuation.",
+        "raw_hex": "5765206861766520746865206e616d6573206f662074686f736520696e6a75726564200a647572696e67206120726563656e742065766163756174696f6e2e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "name_status": "project_spelling_see_glossary",
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F4B0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259248,
+      "offset": 342912,
+      "pointer_offsets": [
+        259252
+      ],
+      "jp": "今後もこの豪雨は続くとみられ、増水による\n被害の拡大が懸念されています",
+      "jp_raw_hex": "8da18ce382e082b182cc8d8b894a82cd91b182ad82c682dd82e782ea8141919d908582c982e682e90a94ed8a5182cc8a6791e582aa8c9c944f82b382ea82c482a282dc82b7",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259252
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "The heavy rain is expected to continue, and there are concerns that rising water levels will cause further damage.",
+      "reason": "JP говорит о продолжении текущего ливня, не о дожде через несколько дней из US.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259120,
+      "source_en_offset": 342528,
+      "source_en_pointer_offsets": [
+        259124
+      ],
+      "source_en": "We're expecting heavy rains in a few\ndays and city officials are concerned.",
+      "source_en_raw_hex": "576527726520657870656374696e67206865617679207261696e7320696e2061206665770a6461797320616e642063697479206f6666696369616c732061726520636f6e6365726e65642e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 342848,
+        "pointer_offset": 259252,
+        "text": "The following are in critical condition:\nJim Beam, Will Nelson and Claire Wyatt.",
+        "raw_hex": "54686520666f6c6c6f77696e672061726520696e20637269746963616c20636f6e646974696f6e3a0a4a696d204265616d2c2057696c6c204e656c736f6e20616e6420436c616972652057796174742e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F4D0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259280,
+      "offset": 342992,
+      "pointer_offsets": [
+        259284
+      ],
+      "jp": "被害は富坂市西部を中心に広がっており、\n濁流による建物の倒壊が頻発しております",
+      "jp_raw_hex": "94ed8a5182cd95788de28e7390bc959482f09286905382c98d4c82aa82c182c482a882e881410a91f797ac82c982e682e98c9a95a882cc937c89f382aa957094ad82b582c482a882e882dc82b7",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259284
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "The damage is spreading mainly through western Tomisaka, where raging floodwaters are causing frequent building collapses.",
+      "reason": "Сохранены запад города, расширение ущерба и частые обрушения, не только повреждение зданий.",
+      "questions": [],
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259152,
+      "source_en_offset": 342608,
+      "source_en_pointer_offsets": [
+        259156
+      ],
+      "source_en": "Damage has spread to buildings mainly\nin the west side of Del Ray.",
+      "source_en_raw_hex": "44616d616765206861732073707265616420746f206275696c64696e6773206d61696e6c790a696e2074686520776573742073696465206f662044656c205261792e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 342944,
+        "pointer_offset": 259284,
+        "text": "They are currently being treated at the\nMission Care Center.",
+        "raw_hex": "54686579206172652063757272656e746c79206265696e672074726561746564206174207468650a4d697373696f6e20436172652043656e7465722e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "name_status": "project_spelling_see_glossary",
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F4F0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259312,
+      "offset": 343072,
+      "pointer_offsets": [
+        259316
+      ],
+      "jp": "羽代川より西側の地域では緊急避難命令が\n発令され、住民の避難が始まっています",
+      "jp_raw_hex": "894891e390ec82e682e890bc91a482cc926e88e682c582cd8bd98b7d94f093ef96bd97df82aa0a94ad97df82b382ea81418f5a96af82cc94f093ef82aa8e6e82dc82c182c482a282dc82b7",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259316
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "An emergency evacuation order has been issued for areas west of the Haneshiro River, and residents have begun evacuating.",
+      "reason": "Сохранены приказ и уже начавшаяся эвакуация жителей.",
+      "questions": [],
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259184,
+      "source_en_offset": 342688,
+      "source_en_pointer_offsets": [
+        259188
+      ],
+      "source_en": "An emergency evacuation has been ordered\nfor all areas west of the Hudson River.",
+      "source_en_raw_hex": "416e20656d657267656e63792065766163756174696f6e20686173206265656e206f7264657265640a666f7220616c6c2061726561732077657374206f662074686520487564736f6e2052697665722e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 343008,
+        "pointer_offset": 259316,
+        "text": "Fugitive Alert: ",
+        "raw_hex": "467567697469766520416c6572743a20",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "name_status": "project_spelling_see_glossary",
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F510",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259344,
+      "offset": 343152,
+      "pointer_offsets": [
+        259348
+      ],
+      "jp": "また避難中の事故により、\n以下の方が危篤状態におかれています",
+      "jp_raw_hex": "82dc82bd94f093ef928682cc8e968ccc82c982e682e881410a88c889ba82cc95fb82aa8aeb93c48ff391d482c982a882a982ea82c482a282dc82b7",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259348
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "The following people are also in critical condition after accidents during the evacuation.",
+      "reason": "Сохранены причина происшествий и危篤, а не просто список раненых US.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259216,
+      "source_en_offset": 342784,
+      "source_en_pointer_offsets": [
+        259220
+      ],
+      "source_en": "We have the names of those injured \nduring a recent evacuation.",
+      "source_en_raw_hex": "5765206861766520746865206e616d6573206f662074686f736520696e6a75726564200a647572696e67206120726563656e742065766163756174696f6e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 343040,
+        "pointer_offset": 259348,
+        "text": "Geo Police Department has issued an \nalert for an escaped murder suspect.",
+        "raw_hex": "47656f20506f6c696365204465706172746d656e74206861732069737375656420616e200a616c65727420666f7220616e2065736361706564206d757264657220737573706563742e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F530",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259376,
+      "offset": 343216,
+      "pointer_offsets": [
+        259380
+      ],
+      "jp": "遠野真知子さん、小林秋雄さん、\n浦沢良子さん、片桐芳枝さん…",
+      "jp_raw_hex": "899396ec905e926d8e7182b382f181418fac97d18f48975982b382f181410a895991f297c78e7182b382f1814195d08bcb96468e7d82b382f18163",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259380
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Machiko Tono, Akio Kobayashi, Yoshiko Urasawa, Yoshie Katagiri...",
+      "reason": "Сохранены все четыре явно названных JP-пациента; US три англоязычных имени не переносятся. Три новых чтения проектные, не подтверждены озвучкой.",
+      "questions": [
+        "Чтения трёх фоновых пациентов (遠野真知子→Machiko Tono, 小林秋雄→Akio Kobayashi, 浦沢良子→Yoshiko Urasawa) пока проектные, не подтверждены каной или озвучкой. Особенно 良子 допускает другие чтения. Полные JP-имена явно даны в радио, не выводятся из скрытой сюжетной связи."
+      ],
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259248,
+      "source_en_offset": 342848,
+      "source_en_pointer_offsets": [
+        259252
+      ],
+      "source_en": "The following are in critical condition:\nJim Beam, Will Nelson and Claire Wyatt.",
+      "source_en_raw_hex": "54686520666f6c6c6f77696e672061726520696e20637269746963616c20636f6e646974696f6e3a0a4a696d204265616d2c2057696c6c204e656c736f6e20616e6420436c616972652057796174742e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 343120,
+        "pointer_offset": 259380,
+        "text": "The suspect escaped when the ground \naround the police station caved in.",
+        "raw_hex": "54686520737573706563742065736361706564207768656e207468652067726f756e64200a61726f756e642074686520706f6c6963652073746174696f6e20636176656420696e2e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "name_proposals": [
+        {
+          "jp": "遠野真知子",
+          "target_en": "Machiko Tono",
+          "status": "proposed_reading"
+        },
+        {
+          "jp": "小林秋雄",
+          "target_en": "Akio Kobayashi",
+          "status": "proposed_reading"
+        },
+        {
+          "jp": "浦沢良子",
+          "target_en": "Yoshiko Urasawa",
+          "status": "proposed_reading"
+        }
+      ],
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F550",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259408,
+      "offset": 343280,
+      "pointer_offsets": [
+        259412
+      ],
+      "jp": "この方たちは現在、椿ケアセンターにて\n緊急治療を受けております…",
+      "jp_raw_hex": "82b182cc95fb82bd82bf82cd8cbb8ddd814192d683508341835a8393835e815b82c982c40a8bd98b7d8ea197c382f08ef382af82c482a882e882dc82b78163",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259412
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "They are currently receiving emergency treatment at Tsubaki Care Center...",
+      "reason": "Восстановлено экстренное лечение и JP-название центра вместо Mission.",
+      "questions": [],
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259280,
+      "source_en_offset": 342944,
+      "source_en_pointer_offsets": [
+        259284
+      ],
+      "source_en": "They are currently being treated at the\nMission Care Center.",
+      "source_en_raw_hex": "54686579206172652063757272656e746c79206265696e672074726561746564206174207468650a4d697373696f6e20436172652043656e7465722e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 343200,
+        "pointer_offset": 259412,
+        "text": "The suspect is 5' 6, handcuffed and \nwearing a pink jacket.",
+        "raw_hex": "546865207375737065637420697320352720362c2068616e6463756666656420616e64200a77656172696e6720612070696e6b206a61636b65742e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "name_status": "project_spelling_see_glossary",
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F570",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259440,
+      "offset": 343344,
+      "pointer_offsets": [
+        259444
+      ],
+      "jp": "次のニュースです",
+      "jp_raw_hex": "8e9f82cc836a8385815b835882c582b7",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259444
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "In other news...",
+      "reason": "Сохранён переход к следующей новости; US Fugitive Alert используется только как тематический аналог.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259312,
+      "source_en_offset": 343008,
+      "source_en_pointer_offsets": [
+        259316
+      ],
+      "source_en": "Fugitive Alert: ",
+      "source_en_raw_hex": "467567697469766520416c6572743a20",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F590",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259472,
+      "offset": 343376,
+      "pointer_offsets": [
+        259476
+      ],
+      "jp": "警察庁より市民の方へ警戒を呼びかける\nお知らせが届いております",
+      "jp_raw_hex": "8c788e4092a182e682e88e7396af82cc95fb82d68c7889fa82f08cc482d182a982af82e90a82a8926d82e782b982aa93cd82a282c482a882e882dc82b7",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259476
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "We have received a notice from the National Police Agency urging residents to be on alert.",
+      "reason": "Сохранено警察庁, не подмена US на местное Geo Police Department. Независимая проверка: JP警察庁 и призыв к бдительности сохранены.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259344,
+      "source_en_offset": 343040,
+      "source_en_pointer_offsets": [
+        259348
+      ],
+      "source_en": "Geo Police Department has issued an \nalert for an escaped murder suspect.",
+      "source_en_raw_hex": "47656f20506f6c696365204465706172746d656e74206861732069737375656420616e200a616c65727420666f7220616e2065736361706564206d757264657220737573706563742e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F5B0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259504,
+      "offset": 343440,
+      "pointer_offsets": [
+        259508
+      ],
+      "jp": "韮沢区韮沢署付近の陥没事故に乗じて、\n殺人事件の容疑者が逃亡中とのことです",
+      "jp_raw_hex": "944291f28be6944291f28f9095748bdf82cc8ad796768e968ccc82c98fe682b682c481410a8e45906c8e968c8f82cc97658b5e8ed282aa93a69653928682c682cc82b182c682c582b7",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259508
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "A murder suspect reportedly remains at large after taking advantage of a ground collapse near Nirasawa Police Station in Nirasawa District to escape.",
+      "reason": "Сохранены предположительностьとのこと, место и использование обвала для побега; пол не добавляется. Независимая проверка: 陥没 передано как ground collapse без предположения о пещере; подозрение, место, эксплуатация аварии и пересказ сохранены.",
+      "questions": [],
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259376,
+      "source_en_offset": 343120,
+      "source_en_pointer_offsets": [
+        259380
+      ],
+      "source_en": "The suspect escaped when the ground \naround the police station caved in.",
+      "source_en_raw_hex": "54686520737573706563742065736361706564207768656e207468652067726f756e64200a61726f756e642074686520706f6c6963652073746174696f6e20636176656420696e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "name_status": "project_spelling_see_glossary",
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F5D0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259536,
+      "offset": 343520,
+      "pointer_offsets": [
+        259540
+      ],
+      "jp": "身長は１６０センチ　手錠をはめており\nピンクのセーターを着用…",
+      "jp_raw_hex": "906792b782cd82508255824f835a8393836081408ee88ff982f082cd82df82c482a882e80a83738393834e82cc835a815b835e815b82f0928597708163",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259540
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "The suspect is 160 centimeters tall, handcuffed, and wearing a pink sweater...",
+      "reason": "Восстановлены JP160см и свитер; US5feet6/pink jacket не соответствуют JP.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259408,
+      "source_en_offset": 343200,
+      "source_en_pointer_offsets": [
+        259412
+      ],
+      "source_en": "The suspect is 5' 6, handcuffed and \nwearing a pink jacket.",
+      "source_en_raw_hex": "546865207375737065637420697320352720362c2068616e6463756666656420616e64200a77656172696e6720612070696e6b206a61636b65742e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_099_EVE",
+          "jp_text_pointer_offset": 259156,
+          "source_en_text_pointer_offset": 259028,
+          "jp": "…おい！　あれを見ろ！",
+          "checked_target_en": "...Hey! Look at that!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_281_EVE",
+          "jp_text_pointer_offset": 259572,
+          "source_en_text_pointer_offset": 259444,
+          "jp": "私のせいで逃げ遅れたんだわ…",
+          "checked_target_en": "It's my fault they didn't get out in time...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F690",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259728,
+      "offset": 343912,
+      "pointer_offsets": [
+        259732
+      ],
+      "jp": "それは心配だね",
+      "jp_raw_hex": "82bb82ea82cd9053947a82be82cb",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259732
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "That's worrying.",
+      "reason": "Сохранён соответствующий JP вариант US, согласованный с MES290. Независимая проверка: それは心配 — оценка ситуации; не добавляется отдельное утверждение об эмоциях собеседницы.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259600,
+      "source_en_offset": 343600,
+      "source_en_pointer_offsets": [
+        259604
+      ],
+      "source_en": "You must be worried.",
+      "source_en_raw_hex": "596f75206d75737420626520776f72726965642e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_285_EVE",
+          "jp_text_pointer_offset": 259700,
+          "source_en_text_pointer_offset": 259572,
+          "jp": "私の…　知り合いがいるんです",
+          "checked_target_en": "...is someone I know.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_290_EVE",
+          "jp_text_pointer_offset": 259860,
+          "source_en_text_pointer_offset": 259732,
+          "jp": "そうか…　それは心配だね",
+          "checked_target_en": "I see... You must be worried.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F6B0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259760,
+      "offset": 343936,
+      "pointer_offsets": [
+        259764
+      ],
+      "jp": "こんな状況じゃ助からないよね",
+      "jp_raw_hex": "82b182f182c88ff38bb582b682e18f9582a982e782c882a282e682cb",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259764,
+        259988
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_294_EVE"
+      ],
+      "target_en": "They can't survive in a situation like this, can they?",
+      "reason": "Согласовано с MES294; пол пациента не угадывается по US.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259632,
+      "source_en_offset": 343632,
+      "source_en_pointer_offsets": [
+        259636
+      ],
+      "source_en": "She had no chance...",
+      "source_en_raw_hex": "53686520686164206e6f206368616e63652e2e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_285_EVE",
+          "jp_text_pointer_offset": 259700,
+          "source_en_text_pointer_offset": 259572,
+          "jp": "私の…　知り合いがいるんです",
+          "checked_target_en": "...is someone I know.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_290_EVE",
+          "jp_text_pointer_offset": 259860,
+          "source_en_text_pointer_offset": 259732,
+          "jp": "そうか…　それは心配だね",
+          "checked_target_en": "I see... You must be worried.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F6D0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259792,
+      "offset": 343968,
+      "pointer_offsets": [
+        259796
+      ],
+      "jp": "さっさと逃げればよかったのにね　いい気味だ！",
+      "jp_raw_hex": "82b382c182b382c693a682b082ea82ce82e682a982c182bd82cc82c982cb814082a282a28b4396a182be8149",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259796
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "They should have escaped sooner. Serves them right!",
+      "reason": "Сохранено злорадствоいい気味; пол пациента из US не переносится.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259664,
+      "source_en_offset": 343664,
+      "source_en_pointer_offsets": [
+        259668
+      ],
+      "source_en": "She should have escaped sooner.",
+      "source_en_raw_hex": "5368652073686f756c642068617665206573636170656420736f6f6e65722e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_285_EVE",
+          "jp_text_pointer_offset": 259700,
+          "source_en_text_pointer_offset": 259572,
+          "jp": "私の…　知り合いがいるんです",
+          "checked_target_en": "...is someone I know.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_290_EVE",
+          "jp_text_pointer_offset": 259860,
+          "source_en_text_pointer_offset": 259732,
+          "jp": "そうか…　それは心配だね",
+          "checked_target_en": "I see... You must be worried.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F6F0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 259824,
+      "offset": 344016,
+      "pointer_offsets": [
+        259828
+      ],
+      "jp": "他人のことなんか心配してられないよ！",
+      "jp_raw_hex": "91bc906c82cc82b182c682c882f182a99053947a82b582c482e782ea82c882a282e68149",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        259828
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "I can't afford to worry about other people right now!",
+      "reason": "Согласовано с принятой MES303. Независимая проверка: 心配してられない в выборе игрока сохранено личной репликой, без навязывания we собеседнице.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 259696,
+      "source_en_offset": 343696,
+      "source_en_pointer_offsets": [
+        259700
+      ],
+      "source_en": "We can't worry about others!",
+      "source_en_raw_hex": "57652063616e277420776f7272792061626f7574206f746865727321",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_285_EVE",
+          "jp_text_pointer_offset": 259700,
+          "source_en_text_pointer_offset": 259572,
+          "jp": "私の…　知り合いがいるんです",
+          "checked_target_en": "...is someone I know.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_290_EVE",
+          "jp_text_pointer_offset": 259860,
+          "source_en_text_pointer_offset": 259732,
+          "jp": "そうか…　それは心配だね",
+          "checked_target_en": "I see... You must be worried.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F910",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 260368,
+      "offset": 345064,
+      "pointer_offsets": [
+        260372
+      ],
+      "jp": "そうか…",
+      "jp_raw_hex": "82bb82a482a98163",
+      "record_metadata_hex": "000001010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        260372
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "I see...",
+      "reason": "Сохранён смыслそうか, не новый вопрос.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 260240,
+      "source_en_offset": 344904,
+      "source_en_pointer_offsets": [
+        260244
+      ],
+      "source_en": "Oh...",
+      "source_en_raw_hex": "4f682e2e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_306_EVE",
+          "jp_text_pointer_offset": 260340,
+          "source_en_text_pointer_offset": 260212,
+          "jp": "私なんかが会いに行っても…　あの人は…",
+          "checked_target_en": "Even if someone like me went to see them... they...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_311_EVE",
+          "jp_text_pointer_offset": 260500,
+          "source_en_text_pointer_offset": 260372,
+          "jp": "そんなに気になるなら、とりあえず\n椿ケアセンターを目指してみよう！",
+          "checked_target_en": "If you're that worried, let's head for Tsubaki Care Center for now!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F930",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 260400,
+      "offset": 345088,
+      "pointer_offsets": [
+        260404
+      ],
+      "jp": "そんなに気になるなら、ケアセンターを目指そう",
+      "jp_raw_hex": "82bb82f182c882c98b4382c982c882e982c882e7814183508341835a8393835e815b82f096da8e7782bb82a4",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        260404
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "If you're that worried, let's head for the care center.",
+      "reason": "Сохранено условие беспокойства; JP-превью не называет центр повторно.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 260272,
+      "source_en_offset": 344912,
+      "source_en_pointer_offsets": [
+        260276
+      ],
+      "source_en": "Let's go to the Mission Care Center..",
+      "source_en_raw_hex": "4c6574277320676f20746f20746865204d697373696f6e20436172652043656e7465722e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_306_EVE",
+          "jp_text_pointer_offset": 260340,
+          "source_en_text_pointer_offset": 260212,
+          "jp": "私なんかが会いに行っても…　あの人は…",
+          "checked_target_en": "Even if someone like me went to see them... they...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_311_EVE",
+          "jp_text_pointer_offset": 260500,
+          "source_en_text_pointer_offset": 260372,
+          "jp": "そんなに気になるなら、とりあえず\n椿ケアセンターを目指してみよう！",
+          "checked_target_en": "If you're that worried, let's head for Tsubaki Care Center for now!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F950",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 260432,
+      "offset": 345136,
+      "pointer_offsets": [
+        260436
+      ],
+      "jp": "とにかく、この街から脱出しよう",
+      "jp_raw_hex": "82c682c982a982ad814182b182cc8a5882a982e792458f6f82b582e682a4",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        260436
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Anyway, let's get out of this city.",
+      "reason": "Сохранены街 и предложение выхода; не более широкое/неопределённое US area.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 260304,
+      "source_en_offset": 344960,
+      "source_en_pointer_offsets": [
+        260308
+      ],
+      "source_en": "We need to get out of this area.",
+      "source_en_raw_hex": "5765206e65656420746f20676574206f7574206f66207468697320617265612e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_306_EVE",
+          "jp_text_pointer_offset": 260340,
+          "source_en_text_pointer_offset": 260212,
+          "jp": "私なんかが会いに行っても…　あの人は…",
+          "checked_target_en": "Even if someone like me went to see them... they...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_311_EVE",
+          "jp_text_pointer_offset": 260500,
+          "source_en_text_pointer_offset": 260372,
+          "jp": "そんなに気になるなら、とりあえず\n椿ケアセンターを目指してみよう！",
+          "checked_target_en": "If you're that worried, let's head for Tsubaki Care Center for now!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003F970",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 260464,
+      "offset": 345168,
+      "pointer_offsets": [
+        260468
+      ],
+      "jp": "そんなことより、手近な避難所を目指そう",
+      "jp_raw_hex": "82bb82f182c882b182c682e682e881418ee88bdf82c894f093ef8f8a82f096da8e7782bb82a4",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        260468
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Never mind that. Let's head for a nearby shelter.",
+      "reason": "Сохранены приоритетそんなことより и близость убежища.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 260336,
+      "source_en_offset": 345008,
+      "source_en_pointer_offsets": [
+        260340
+      ],
+      "source_en": "Let's find a shelter first.",
+      "source_en_raw_hex": "4c657427732066696e642061207368656c7465722066697273742e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_306_EVE",
+          "jp_text_pointer_offset": 260340,
+          "source_en_text_pointer_offset": 260212,
+          "jp": "私なんかが会いに行っても…　あの人は…",
+          "checked_target_en": "Even if someone like me went to see them... they...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_311_EVE",
+          "jp_text_pointer_offset": 260500,
+          "source_en_text_pointer_offset": 260372,
+          "jp": "そんなに気になるなら、とりあえず\n椿ケアセンターを目指してみよう！",
+          "checked_target_en": "If you're that worried, let's head for Tsubaki Care Center for now!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003FAD0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 260816,
+      "offset": 346048,
+      "pointer_offsets": [
+        260820
+      ],
+      "jp": "見ていないです　とウソをつく",
+      "jp_raw_hex": "8ca982c482a282c882a282c582b7814082c68345835c82f082c282ad",
+      "record_metadata_hex": "000002010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        260820
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Lie and say, \"I haven't seen her.\"",
+      "reason": "Сохранён явный описательный маркер лжи; женщина установлена JP109, не именем US.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 260688,
+      "source_en_offset": 345840,
+      "source_en_pointer_offsets": [
+        260692
+      ],
+      "source_en": "I haven't seen her...",
+      "source_en_raw_hex": "4920686176656e2774207365656e206865722e2e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_110_EVE",
+          "jp_text_pointer_offset": 260788,
+          "source_en_text_pointer_offset": 260660,
+          "jp": "非常に凶悪な殺人犯でしてね\nこの辺りにひそんでるはずなんですが…",
+          "checked_target_en": "She's an extremely dangerous murderer. She should be hiding somewhere around here...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_113_EVE",
+          "jp_text_pointer_offset": 260884,
+          "source_en_text_pointer_offset": 260756,
+          "jp": "さあ…　見ていないですね…",
+          "checked_target_en": "Well... I haven't seen her...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003FAF0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 260848,
+      "offset": 346080,
+      "pointer_offsets": [
+        260852
+      ],
+      "jp": "そこの車の陰に…　と見たままを言う",
+      "jp_raw_hex": "82bb82b182cc8ed482cc894182c98163814082c68ca982bd82dc82dc82f08cbe82a4",
+      "record_metadata_hex": "000002010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        260852
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Tell the truth: \"Behind that car over there...\"",
+      "reason": "見たまま — сказать увиденное; скрывание за машиной не добавляется сверх JP-формулировки.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 260720,
+      "source_en_offset": 345872,
+      "source_en_pointer_offsets": [
+        260724
+      ],
+      "source_en": "She's over there hiding behind a car.",
+      "source_en_raw_hex": "5368652773206f76657220746865726520686964696e6720626568696e642061206361722e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_110_EVE",
+          "jp_text_pointer_offset": 260788,
+          "source_en_text_pointer_offset": 260660,
+          "jp": "非常に凶悪な殺人犯でしてね\nこの辺りにひそんでるはずなんですが…",
+          "checked_target_en": "She's an extremely dangerous murderer. She should be hiding somewhere around here...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_113_EVE",
+          "jp_text_pointer_offset": 260884,
+          "source_en_text_pointer_offset": 260756,
+          "jp": "さあ…　見ていないですね…",
+          "checked_target_en": "Well... I haven't seen her...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003FBF0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 261104,
+      "offset": 346576,
+      "pointer_offsets": [
+        261108
+      ],
+      "jp": "何か事情がありそうだったから…",
+      "jp_raw_hex": "89bd82a98e968fee82aa82a082e882bb82a482be82c182bd82a982e78163",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        261108,
+        261236
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_344_EVE"
+      ],
+      "target_en": "Because she seemed to have her reasons...",
+      "reason": "Согласовано с MES344; сохранено предположение, не US уверенность.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 260976,
+      "source_en_offset": 346400,
+      "source_en_pointer_offsets": [
+        260980
+      ],
+      "source_en": "I'm sure she has her reasons.",
+      "source_en_raw_hex": "49276d207375726520736865206861732068657220726561736f6e732e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_393_EVE",
+          "jp_text_pointer_offset": 261076,
+          "source_en_text_pointer_offset": 260948,
+          "jp": "[PIL,1]さん　どうして\n本当のことを言わなかったんですか…？",
+          "checked_target_en": "[PIL,1], why didn't you tell the truth...?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_344_EVE",
+          "jp_text_pointer_offset": 261236,
+          "source_en_text_pointer_offset": 261108,
+          "jp": "何か事情がありそうだったから…",
+          "checked_target_en": "Because she seemed to have her reasons...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003FC10",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 261136,
+      "offset": 346608,
+      "pointer_offsets": [
+        261140
+      ],
+      "jp": "いや、あの刑事が悪者に違いない！",
+      "jp_raw_hex": "82a282e2814182a082cc8c598e9682aa88ab8ed282c988e182a282c882a28149",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        261140,
+        261300
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_346_EVE"
+      ],
+      "target_en": "No, that detective must be the bad guy!",
+      "reason": "Согласовано с MES346:刑事 и уверенное обвинение, не просто US плохое предчувствие.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 261008,
+      "source_en_offset": 346432,
+      "source_en_pointer_offsets": [
+        261012
+      ],
+      "source_en": "I have a bad feeling about him.",
+      "source_en_raw_hex": "492068617665206120626164206665656c696e672061626f75742068696d2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_393_EVE",
+          "jp_text_pointer_offset": 261076,
+          "source_en_text_pointer_offset": 260948,
+          "jp": "[PIL,1]さん　どうして\n本当のことを言わなかったんですか…？",
+          "checked_target_en": "[PIL,1], why didn't you tell the truth...?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_344_EVE",
+          "jp_text_pointer_offset": 261236,
+          "source_en_text_pointer_offset": 261108,
+          "jp": "何か事情がありそうだったから…",
+          "checked_target_en": "Because she seemed to have her reasons...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003FC30",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 261168,
+      "offset": 346656,
+      "pointer_offsets": [
+        261172
+      ],
+      "jp": "いやあ　あの女の人ボクの好みなんだ…！",
+      "jp_raw_hex": "82a282e282a0814082a082cc8f9782cc906c837b834e82cc8d4482dd82c882f182be81638149",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        261172,
+        261364
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_348_EVE"
+      ],
+      "target_en": "Well, she's my type...!",
+      "reason": "Согласовано с MES348, без ослабляющего US kind of.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 261040,
+      "source_en_offset": 346464,
+      "source_en_pointer_offsets": [
+        261044
+      ],
+      "source_en": "Well, she's kind of my type.",
+      "source_en_raw_hex": "57656c6c2c207368652773206b696e64206f66206d7920747970652e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_393_EVE",
+          "jp_text_pointer_offset": 261076,
+          "source_en_text_pointer_offset": 260948,
+          "jp": "[PIL,1]さん　どうして\n本当のことを言わなかったんですか…？",
+          "checked_target_en": "[PIL,1], why didn't you tell the truth...?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_344_EVE",
+          "jp_text_pointer_offset": 261236,
+          "source_en_text_pointer_offset": 261108,
+          "jp": "何か事情がありそうだったから…",
+          "checked_target_en": "Because she seemed to have her reasons...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003FC50",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 261200,
+      "offset": 346704,
+      "pointer_offsets": [
+        261204
+      ],
+      "jp": "そんなことしたら、あの女の人に恨まれるよ！",
+      "jp_raw_hex": "82bb82f182c882b182c682b582bd82e7814182a082cc8f9782cc906c82c98da682dc82ea82e982e68149",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        261204
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "She'd hold it against me if I did that!",
+      "reason": "Согласовано с MES350; сохранено恨まれる, не только US если узнает. Редакция естественности 2026-11-28: 恨まれる: естественное hold it against me; не добавлены преследование, месть или действие US come after me.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 261072,
+      "source_en_offset": 346496,
+      "source_en_pointer_offsets": [
+        261076
+      ],
+      "source_en": "What if she found out I told him.",
+      "source_en_raw_hex": "576861742069662073686520666f756e64206f7574204920746f6c642068696d2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_393_EVE",
+          "jp_text_pointer_offset": 261076,
+          "source_en_text_pointer_offset": 260948,
+          "jp": "[PIL,1]さん　どうして\n本当のことを言わなかったんですか…？",
+          "checked_target_en": "[PIL,1], why didn't you tell the truth...?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_344_EVE",
+          "jp_text_pointer_offset": 261236,
+          "source_en_text_pointer_offset": 261108,
+          "jp": "何か事情がありそうだったから…",
+          "checked_target_en": "Because she seemed to have her reasons...",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27",
+      "wording_reviews": [
+        {
+          "date": "2026-11-28",
+          "previous_target_en": "She'd resent me if I did that!",
+          "reason": "恨まれる: естественное hold it against me; не добавлены преследование, месть или действие US come after me."
+        }
+      ]
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x0003FFF0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262128,
+      "offset": 348352,
+      "pointer_offsets": [
+        262132
+      ],
+      "jp": "わかった　踏み台になるよ",
+      "jp_raw_hex": "82ed82a982c182bd814093a582dd91e482c982c882e982e6",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262132,
+        262260
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_328_EVE"
+      ],
+      "target_en": "All right. You can stand on me.",
+      "reason": "Сохранено согласие стать подставкой, а не только US Good idea.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262000,
+      "source_en_offset": 348360,
+      "source_en_pointer_offsets": [
+        262004
+      ],
+      "source_en": "Good idea!",
+      "source_en_raw_hex": "476f6f64206964656121",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_389_EVE",
+          "jp_text_pointer_offset": 262100,
+          "source_en_text_pointer_offset": 261972,
+          "jp": "[PIL,1]さん　台になってくれますか…？",
+          "checked_target_en": "[PIL,1], would you let me stand on you...?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_328_EVE",
+          "jp_text_pointer_offset": 262260,
+          "source_en_text_pointer_offset": 262132,
+          "jp": "わかった　踏み台になるよ",
+          "checked_target_en": "All right. You can stand on me.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040010",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262160,
+      "offset": 348384,
+      "pointer_offsets": [
+        262164
+      ],
+      "jp": "いやだ　踏み台になんかならない！",
+      "jp_raw_hex": "82a282e282be814093a582dd91e482c982c882f182a982c882e782c882a28149",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262164
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "No way! I'm not letting you stand on me!",
+      "reason": "Согласовано с полной реакцией MES331.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262032,
+      "source_en_offset": 348376,
+      "source_en_pointer_offsets": [
+        262036
+      ],
+      "source_en": "No way!",
+      "source_en_raw_hex": "4e6f2077617921",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_389_EVE",
+          "jp_text_pointer_offset": 262100,
+          "source_en_text_pointer_offset": 261972,
+          "jp": "[PIL,1]さん　台になってくれますか…？",
+          "checked_target_en": "[PIL,1], would you let me stand on you...?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_328_EVE",
+          "jp_text_pointer_offset": 262260,
+          "source_en_text_pointer_offset": 262132,
+          "jp": "わかった　踏み台になるよ",
+          "checked_target_en": "All right. You can stand on me.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040030",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262192,
+      "offset": 348432,
+      "pointer_offsets": [
+        262196
+      ],
+      "jp": "…ちょっと考えさせてくれ",
+      "jp_raw_hex": "816382bf82e582c182c68d6c82a682b382b982c482ad82ea",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262196,
+        262452
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_333_EVE"
+      ],
+      "target_en": "Let me think about it for a moment...",
+      "reason": "Согласовано с MES333; сохраненоちょっと.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262064,
+      "source_en_offset": 348384,
+      "source_en_pointer_offsets": [
+        262068
+      ],
+      "source_en": "Let me think about it.",
+      "source_en_raw_hex": "4c6574206d65207468696e6b2061626f75742069742e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_389_EVE",
+          "jp_text_pointer_offset": 262100,
+          "source_en_text_pointer_offset": 261972,
+          "jp": "[PIL,1]さん　台になってくれますか…？",
+          "checked_target_en": "[PIL,1], would you let me stand on you...?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_328_EVE",
+          "jp_text_pointer_offset": 262260,
+          "source_en_text_pointer_offset": 262132,
+          "jp": "わかった　踏み台になるよ",
+          "checked_target_en": "All right. You can stand on me.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040050",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262224,
+      "offset": 348464,
+      "pointer_offsets": [
+        262228
+      ],
+      "jp": "上に行ってどうするつもりだい？　と質問する",
+      "jp_raw_hex": "8fe382c98d7382c182c482c782a482b782e982c282e082e882be82a28148814082c68ebf96e282b782e9",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262228
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Ask, \"What are you going to do once you're up there?\"",
+      "reason": "Сохранён описательный маркер вопроса и содержание MES335.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262096,
+      "source_en_offset": 348416,
+      "source_en_pointer_offsets": [
+        262100
+      ],
+      "source_en": "What are you going to do if you make it?",
+      "source_en_raw_hex": "576861742061726520796f7520676f696e6720746f20646f20696620796f75206d616b652069743f",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_389_EVE",
+          "jp_text_pointer_offset": 262100,
+          "source_en_text_pointer_offset": 261972,
+          "jp": "[PIL,1]さん　台になってくれますか…？",
+          "checked_target_en": "[PIL,1], would you let me stand on you...?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_328_EVE",
+          "jp_text_pointer_offset": 262260,
+          "source_en_text_pointer_offset": 262132,
+          "jp": "わかった　踏み台になるよ",
+          "checked_target_en": "All right. You can stand on me.",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040230",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262704,
+      "offset": 349408,
+      "pointer_offsets": [
+        262708
+      ],
+      "jp": "ロープのようなものありませんか？\nこの辺りに結び付けられそうなんですけど…",
+      "jp_raw_hex": "838d815b837682cc82e682a482c882e082cc82a082e882dc82b982f182a981480a82b182cc95d382e882c98c8b82d1957482af82e782ea82bb82a482c882f182c582b782af82c78163",
+      "record_metadata_hex": "060000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262708
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Is there a rope or something around? I think I could tie it somewhere here...",
+      "reason": "Согласовано с принятой MES330: возможность привязать, не утверждение US I found.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262576,
+      "source_en_offset": 349424,
+      "source_en_pointer_offsets": [
+        262580
+      ],
+      "source_en": "Do you have some rope or something?\nI found something to tie it around.",
+      "source_en_raw_hex": "446f20796f75206861766520736f6d6520726f7065206f7220736f6d657468696e673f0a4920666f756e6420736f6d657468696e6720746f207469652069742061726f756e642e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_339_EVE",
+          "jp_text_pointer_offset": 262676,
+          "source_en_text_pointer_offset": 262548,
+          "jp": "それじゃあ　行きましょう",
+          "checked_target_en": "Let's go!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040250",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262736,
+      "offset": 349488,
+      "pointer_offsets": [
+        262740
+      ],
+      "jp": "さっきの工事現場に使えそうなものが\nあるかもしれませんね",
+      "jp_raw_hex": "82b382c182ab82cc8d488e968cbb8fea82c98e6782a682bb82a482c882e082cc82aa0a82a082e982a982e082b582ea82dc82b982f182cb",
+      "record_metadata_hex": "060000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262740
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "There might be something we can use at the construction site we passed earlier.",
+      "reason": "Сохранено предположение и пригодная вещь, не уверенное наличие верёвки из US.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262608,
+      "source_en_offset": 349504,
+      "source_en_pointer_offsets": [
+        262612
+      ],
+      "source_en": "The construction site has to have some.",
+      "source_en_raw_hex": "54686520636f6e737472756374696f6e20736974652068617320746f206861766520736f6d652e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_339_EVE",
+          "jp_text_pointer_offset": 262676,
+          "source_en_text_pointer_offset": 262548,
+          "jp": "それじゃあ　行きましょう",
+          "checked_target_en": "Let's go!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 349728,
+        "pointer_offset": 262740,
+        "text": "So, she wasn't the murder suspect...\nI didn't think so.",
+        "raw_hex": "536f2c20736865207761736e277420746865206d757264657220737573706563742e2e2e0a49206469646e2774207468696e6b20736f2e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040270",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262768,
+      "offset": 349552,
+      "pointer_offsets": [
+        262772
+      ],
+      "jp": "宝石集めに夢中のようだ",
+      "jp_raw_hex": "95f390ce8f5782df82c996b2928682cc82e682a482be",
+      "record_metadata_hex": "000000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262772
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "She seems engrossed in gathering jewelry.",
+      "reason": "Сохраненоようだ; женский контекст задан соседними JP MES355 и сценой, не US-именем.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262640,
+      "source_en_offset": 349552,
+      "source_en_pointer_offsets": [
+        262644
+      ],
+      "source_en": "She's engrossed in gathering jewelry.",
+      "source_en_raw_hex": "536865277320656e67726f7373656420696e20676174686572696e67206a6577656c72792e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_339_EVE",
+          "jp_text_pointer_offset": 262676,
+          "source_en_text_pointer_offset": 262548,
+          "jp": "それじゃあ　行きましょう",
+          "checked_target_en": "Let's go!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040290",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262800,
+      "offset": 349584,
+      "pointer_offsets": [
+        262804
+      ],
+      "jp": "宝石をかき集めている\n店員だろうか…？",
+      "jp_raw_hex": "95f390ce82f082a982ab8f5782df82c482a282e90a935888f582be82eb82a482a981638148",
+      "record_metadata_hex": "000000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262804
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "She's gathering up the jewelry. Could she be a shop assistant...?",
+      "reason": "JP допускает, что женщина сотрудница; US делает иной вывод о том, что она не владелица.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262672,
+      "source_en_offset": 349600,
+      "source_en_pointer_offsets": [
+        262676
+      ],
+      "source_en": "She's taking all the jewelry.\nI don't think she owns that store!",
+      "source_en_raw_hex": "53686527732074616b696e6720616c6c20746865206a6577656c72792e0a4920646f6e2774207468696e6b20736865206f776e7320746861742073746f726521",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_339_EVE",
+          "jp_text_pointer_offset": 262676,
+          "source_en_text_pointer_offset": 262548,
+          "jp": "それじゃあ　行きましょう",
+          "checked_target_en": "Let's go!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x000402D0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262864,
+      "offset": 349680,
+      "pointer_offsets": [
+        262868
+      ],
+      "jp": "さっきの人　犯人だったんですね\n悪い人には見えなかったけど…",
+      "jp_raw_hex": "82b382c182ab82cc906c814094c6906c82be82c182bd82f182c582b782cb0a88ab82a2906c82c982cd8ca982a682c882a982c182bd82af82c78163",
+      "record_metadata_hex": "060000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262868
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "So she was the culprit... She didn't look like a bad person...",
+      "reason": "Исправлена инверсия US was not the murder suspect; JP прямо говорит犯人だった.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262736,
+      "source_en_offset": 349728,
+      "source_en_pointer_offsets": [
+        262740
+      ],
+      "source_en": "So, she wasn't the murder suspect...\nI didn't think so.",
+      "source_en_raw_hex": "536f2c20736865207761736e277420746865206d757264657220737573706563742e2e2e0a49206469646e2774207468696e6b20736f2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 349968,
+        "pointer_offset": 262868,
+        "text": "You look like your freezing.",
+        "raw_hex": "596f75206c6f6f6b206c696b6520796f757220667265657a696e672e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x000402F0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262896,
+      "offset": 349744,
+      "pointer_offsets": [
+        262900
+      ],
+      "jp": "こんなに水浸しで…\n電車とか動いてるんでしょうか",
+      "jp_raw_hex": "82b182f182c882c99085905a82b582c581630a93648ed482c682a993ae82a282c482e982f182c582b582e582a482a9",
+      "record_metadata_hex": "060000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262900
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Water is everywhere... Do you think the trains are even operating?",
+      "reason": "Сохранён соответствующий JP вариант US.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262768,
+      "source_en_offset": 349792,
+      "source_en_pointer_offsets": [
+        262772
+      ],
+      "source_en": "Water is everywhere... do you think \nthe trains are even operating?",
+      "source_en_raw_hex": "576174657220697320657665727977686572652e2e2e20646f20796f75207468696e6b200a74686520747261696e7320617265206576656e206f7065726174696e673f",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 350000,
+        "pointer_offset": 262900,
+        "text": "Maybe, we should warm up first.",
+        "raw_hex": "4d617962652c2077652073686f756c64207761726d2075702066697273742e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040310",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262928,
+      "offset": 349792,
+      "pointer_offsets": [
+        262932
+      ],
+      "jp": "とにかく　駅に行ってみましょう\nここから北に向かえばいいんですよね",
+      "jp_raw_hex": "82c682c982a982ad8140897782c98d7382c182c482dd82dc82b582e582a40a82b182b182a982e7966b82c98cfc82a982a682ce82a282a282f182c582b782e682cb",
+      "record_metadata_hex": "060000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262932
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Anyway, let's try the station. We should head north from here, right?",
+      "reason": "Сохранены направление и вопрос подтверждения; US just in case отсутствует.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262800,
+      "source_en_offset": 349872,
+      "source_en_pointer_offsets": [
+        262804
+      ],
+      "source_en": "Let's head north and check out the\nstation, just in case.",
+      "source_en_raw_hex": "4c657427732068656164206e6f72746820616e6420636865636b206f7574207468650a73746174696f6e2c206a75737420696e20636173652e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040330",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262960,
+      "offset": 349872,
+      "pointer_offsets": [
+        262964
+      ],
+      "jp": "[PL]さん　寒くないですか？",
+      "jp_raw_hex": "5b504c5d82b382f181408aa682ad82c882a282c582b782a98148",
+      "record_metadata_hex": "060000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262964
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "[PL], are you cold?",
+      "reason": "Сохранён соответствующий JP вариант US и точная команда PL.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262832,
+      "source_en_offset": 349936,
+      "source_en_pointer_offsets": [
+        262836
+      ],
+      "source_en": "[PL], are you cold?",
+      "source_en_raw_hex": "5b504c5d2c2061726520796f7520636f6c643f",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040350",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 262992,
+      "offset": 349904,
+      "pointer_offsets": [
+        262996
+      ],
+      "jp": "寒くないですか？",
+      "jp_raw_hex": "8aa682ad82c882a282c582b782a98148",
+      "record_metadata_hex": "060000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        262996
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Are you cold?",
+      "reason": "Сохранён вопрос, не US утверждение о замерзании.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262864,
+      "source_en_offset": 349968,
+      "source_en_pointer_offsets": [
+        262868
+      ],
+      "source_en": "You look like your freezing.",
+      "source_en_raw_hex": "596f75206c6f6f6b206c696b6520796f757220667265657a696e672e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040370",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263024,
+      "offset": 349936,
+      "pointer_offsets": [
+        263028
+      ],
+      "jp": "寒かったら\nどこかであたたまっていきましょう",
+      "jp_raw_hex": "8aa682a982c182bd82e70a82c782b182a982c582a082bd82bd82dc82c182c482a282ab82dc82b582e582a4",
+      "record_metadata_hex": "060000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263028
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "If you're cold, let's warm up somewhere before we go on.",
+      "reason": "Восстановлено условие寒かったら и место согревания.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262896,
+      "source_en_offset": 350000,
+      "source_en_pointer_offsets": [
+        262900
+      ],
+      "source_en": "Maybe, we should warm up first.",
+      "source_en_raw_hex": "4d617962652c2077652073686f756c64207761726d2075702066697273742e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040390",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263056,
+      "offset": 349984,
+      "pointer_offsets": [
+        263060
+      ],
+      "jp": "そのロープ、\n上に登ったら渡してもらえますか？",
+      "jp_raw_hex": "82bb82cc838d815b837681410a8fe382c9936f82c182bd82e7936e82b582c482e082e782a682dc82b782a98148",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263060
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Once you get to the top, could you pass me that rope?",
+      "reason": "渡す — передать, а не обязательно бросить из US.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262928,
+      "source_en_offset": 350032,
+      "source_en_pointer_offsets": [
+        262932
+      ],
+      "source_en": "After you get to the top, could you\nthrow that rope to me?",
+      "source_en_raw_hex": "416674657220796f752067657420746f2074686520746f702c20636f756c6420796f750a7468726f77207468617420726f706520746f206d653f",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x000403B0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263088,
+      "offset": 350048,
+      "pointer_offsets": [
+        263092
+      ],
+      "jp": "（駅は北の方だったな…）",
+      "jp_raw_hex": "8169897782cd966b82cc95fb82be82c182bd82c88163816a",
+      "record_metadata_hex": "000000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263092
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "(The station should be north of here...)",
+      "reason": "Сохранено US-самонапоминание с исправленным предлогом.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262960,
+      "source_en_offset": 350096,
+      "source_en_pointer_offsets": [
+        262964
+      ],
+      "source_en": "(The station should be north from here.)",
+      "source_en_raw_hex": "285468652073746174696f6e2073686f756c64206265206e6f7274682066726f6d20686572652e29",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x000403D0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263120,
+      "offset": 350080,
+      "pointer_offsets": [
+        263124
+      ],
+      "jp": "この付近は避難勧告が出ています\n速やかに北の[C,11]韮沢駅[C,15]に避難して下さい",
+      "jp_raw_hex": "82b182cc95748bdf82cd94f093ef8aa98d9082aa8f6f82c482a282dc82b70a91ac82e282a982c9966b82cc5b432c31315d944291f289775b432c31355d82c994f093ef82b582c489ba82b382a2",
+      "record_metadata_hex": "360000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263124
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "An evacuation advisory is in effect for this area. Please evacuate promptly to [C,11]Nirasawa Station[C,15] to the north.",
+      "reason": "避難勧告 — рекомендация/объявление об эвакуации, не приказ; восстановлены направление и JP-станция.",
+      "questions": [],
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 262992,
+      "source_en_offset": 350144,
+      "source_en_pointer_offsets": [
+        262996
+      ],
+      "source_en": "An evacuation is ordered for this area, \nproceed to the [C,11]Downtown Station[C,15].",
+      "source_en_raw_hex": "416e2065766163756174696f6e206973206f72646572656420666f72207468697320617265612c200a70726f6365656420746f20746865205b432c31315d446f776e746f776e2053746174696f6e5b432c31355d2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 350304,
+        "pointer_offset": 263124,
+        "text": "The Downtown Station is designated \nas a shelter. Hurry up and get there.",
+        "raw_hex": "54686520446f776e746f776e2053746174696f6e2069732064657369676e61746564200a61732061207368656c7465722e20487572727920757020616e64206765742074686572652e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "name_status": "project_spelling_see_glossary",
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x000403F0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263152,
+      "offset": 350160,
+      "pointer_offsets": [
+        263156
+      ],
+      "jp": "まだいたんですか？　早く避難して下さい",
+      "jp_raw_hex": "82dc82be82a282bd82f182c582b782a981488140918182ad94f093ef82b582c489ba82b382a2",
+      "record_metadata_hex": "360001010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263156
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "You're still here? Please evacuate quickly.",
+      "reason": "Сохраненыまだ и просьба, без US вопроса что вы здесь делаете.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263024,
+      "source_en_offset": 350240,
+      "source_en_pointer_offsets": [
+        263028
+      ],
+      "source_en": "What are you doing here!?\nEvacuate now!",
+      "source_en_raw_hex": "576861742061726520796f7520646f696e672068657265213f0a4576616375617465206e6f7721",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040410",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263184,
+      "offset": 350200,
+      "pointer_offsets": [
+        263188
+      ],
+      "jp": "わかりました",
+      "jp_raw_hex": "82ed82a982e882dc82b582bd",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263188
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "All right.",
+      "reason": "Сохранён естественный откликわかりました.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263056,
+      "source_en_offset": 350280,
+      "source_en_pointer_offsets": [
+        263060
+      ],
+      "source_en": "Okay!",
+      "source_en_raw_hex": "4f6b617921",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040430",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263216,
+      "offset": 350216,
+      "pointer_offsets": [
+        263220
+      ],
+      "jp": "いやだ",
+      "jp_raw_hex": "82a282e282be",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263220
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "No.",
+      "reason": "いやだ — отказ, не US вопрос Why.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263088,
+      "source_en_offset": 350288,
+      "source_en_pointer_offsets": [
+        263092
+      ],
+      "source_en": "Why?",
+      "source_en_raw_hex": "5768793f",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040450",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263248,
+      "offset": 350224,
+      "pointer_offsets": [
+        263252
+      ],
+      "jp": "避難所はここから北にある韮沢駅です\n急いで下さい",
+      "jp_raw_hex": "94f093ef8f8a82cd82b182b182a982e7966b82c982a082e9944291f2897782c582b70a8b7d82a282c589ba82b382a2",
+      "record_metadata_hex": "360000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263252
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "The shelter is Nirasawa Station, north of here. Please hurry.",
+      "reason": "Сохранено назначение убежища и направление.",
+      "questions": [],
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263120,
+      "source_en_offset": 350304,
+      "source_en_pointer_offsets": [
+        263124
+      ],
+      "source_en": "The Downtown Station is designated \nas a shelter. Hurry up and get there.",
+      "source_en_raw_hex": "54686520446f776e746f776e2053746174696f6e2069732064657369676e61746564200a61732061207368656c7465722e20487572727920757020616e64206765742074686572652e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "name_status": "project_spelling_see_glossary",
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040470",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263280,
+      "offset": 350272,
+      "pointer_offsets": [
+        263284
+      ],
+      "jp": "私も早く引き上げたいんです！\nお願いですから早く避難して下さい！",
+      "jp_raw_hex": "8e8482e0918182ad88f882ab8fe382b082bd82a282f182c582b781490a82a88ae882a282c582b782a982e7918182ad94f093ef82b582c489ba82b382a28149",
+      "record_metadata_hex": "360000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263284
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "I'd like to leave soon myself! Please, hurry and evacuate!",
+      "reason": "Сохранены личное желание и просьба офицера, а не US заявление о том, что группа уходит.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263152,
+      "source_en_offset": 350384,
+      "source_en_pointer_offsets": [
+        263156
+      ],
+      "source_en": "We're leaving here soon.\nPlease evacuate now.",
+      "source_en_raw_hex": "5765277265206c656176696e67206865726520736f6f6e2e0a506c65617365206576616375617465206e6f772e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040490",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263312,
+      "offset": 350336,
+      "pointer_offsets": [
+        263316
+      ],
+      "jp": "この先に車両用のロータリーがあります\nそこから地上へ向かって下さい",
+      "jp_raw_hex": "82b182cc90e682c98ed497bc977082cc838d815b835e838a815b82aa82a082e882dc82b70a82bb82b182a982e7926e8fe382d68cfc82a982c182c489ba82b382a2",
+      "record_metadata_hex": "370000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263316
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "There's a traffic circle ahead. Go up to the surface from there.",
+      "reason": "Сохранён автомобильныйロータリー и выход на поверхность.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263184,
+      "source_en_offset": 350432,
+      "source_en_pointer_offsets": [
+        263188
+      ],
+      "source_en": "There's a rotary ahead. \nGo up to the ground level from there.",
+      "source_en_raw_hex": "54686572652773206120726f746172792061686561642e200a476f20757020746f207468652067726f756e64206c6576656c2066726f6d2074686572652e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x000404B0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263344,
+      "offset": 350408,
+      "pointer_offsets": [
+        263348
+      ],
+      "jp": "さあ　急いで！",
+      "jp_raw_hex": "82b382a081408b7d82a282c58149",
+      "record_metadata_hex": "370000010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263348
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Come on, hurry!",
+      "reason": "さあ急いで без добавленного резкого Move it.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263216,
+      "source_en_offset": 350496,
+      "source_en_pointer_offsets": [
+        263220
+      ],
+      "source_en": "Move it!",
+      "source_en_raw_hex": "4d6f766520697421",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_201_EVE",
+          "jp_text_pointer_offset": 262836,
+          "source_en_text_pointer_offset": 262708,
+          "jp": "うるさいわよ！",
+          "checked_target_en": "Shut up!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_218_EVE",
+          "jp_text_pointer_offset": 263380,
+          "source_en_text_pointer_offset": 263252,
+          "jp": "ジオセクションって簡単に言えば\n“大きな穴”なんですよね？",
+          "checked_target_en": "A Geo Section is basically just a 'big hole,' right?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040530",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263472,
+      "offset": 350720,
+      "pointer_offsets": [
+        263476
+      ],
+      "jp": "悲観的になっちゃダメだよ",
+      "jp_raw_hex": "94df8acf934982c982c882c182bf82e1835f838182be82e6",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263476,
+        263540
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_223_EVE"
+      ],
+      "target_en": "Don't be so negative!",
+      "reason": "Согласовано с принятой MES223.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263344,
+      "source_en_offset": 350800,
+      "source_en_pointer_offsets": [
+        263348
+      ],
+      "source_en": "Don't be so negative...",
+      "source_en_raw_hex": "446f6e277420626520736f206e656761746976652e2e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_220_EVE",
+          "jp_text_pointer_offset": 263444,
+          "source_en_text_pointer_offset": 263316,
+          "jp": "街の東側も大変なことになるんじゃ…",
+          "checked_target_en": "Wouldn't the east side of the city be in serious trouble, too...?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_223_EVE",
+          "jp_text_pointer_offset": 263540,
+          "source_en_text_pointer_offset": 263412,
+          "jp": "悲観的になっちゃダメだよ",
+          "checked_target_en": "Don't be so negative!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040550",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263504,
+      "offset": 350752,
+      "pointer_offsets": [
+        263508
+      ],
+      "jp": "おそらくそうなるだろうね",
+      "jp_raw_hex": "82a882bb82e782ad82bb82a482c882e982be82eb82a482cb",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263508
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "That'll probably happen.",
+      "reason": "Сохраненоおそらく; US уверенное согласие не передаёт вероятность.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263376,
+      "source_en_offset": 350832,
+      "source_en_pointer_offsets": [
+        263380
+      ],
+      "source_en": "Yeah, you're right!",
+      "source_en_raw_hex": "596561682c20796f7527726520726967687421",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_220_EVE",
+          "jp_text_pointer_offset": 263444,
+          "source_en_text_pointer_offset": 263316,
+          "jp": "街の東側も大変なことになるんじゃ…",
+          "checked_target_en": "Wouldn't the east side of the city be in serious trouble, too...?",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_223_EVE",
+          "jp_text_pointer_offset": 263540,
+          "source_en_text_pointer_offset": 263412,
+          "jp": "悲観的になっちゃダメだよ",
+          "checked_target_en": "Don't be so negative!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x000406D0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263888,
+      "offset": 351584,
+      "pointer_offsets": [
+        263892
+      ],
+      "jp": "こら！　盗みを止めなさい！",
+      "jp_raw_hex": "82b182e781498140939082dd82f08e7e82df82c882b382a28149",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263892,
+        263988,
+        264212,
+        264308
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_359_EVE",
+        "MES_01_01_05_369_EVE"
+      ],
+      "target_en": "Hey! Stop stealing!",
+      "reason": "Согласовано с MES359/369; US обращение thief не добавляется.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263760,
+      "source_en_offset": 351600,
+      "source_en_pointer_offsets": [
+        263764
+      ],
+      "source_en": "Hey! Stop it, thief!",
+      "source_en_raw_hex": "486579212053746f702069742c20746869656621",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_355_EVE",
+          "jp_text_pointer_offset": 263860,
+          "source_en_text_pointer_offset": 263732,
+          "jp": "（………この女の人、\n　宝石を盗んでいるのか…？）",
+          "checked_target_en": "(...Is this woman stealing jewelry...?)",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_359_EVE",
+          "jp_text_pointer_offset": 263988,
+          "source_en_text_pointer_offset": 263860,
+          "jp": "こら！　盗みを止めなさい！",
+          "checked_target_en": "Hey! Stop stealing!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x000406F0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263920,
+      "offset": 351616,
+      "pointer_offsets": [
+        263924
+      ],
+      "jp": "早く避難した方がいいですよ！ ",
+      "jp_raw_hex": "918182ad94f093ef82b582bd95fb82aa82a282a282c582b782e6814920",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263924,
+        264020,
+        264244,
+        264372
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_360_EVE",
+        "MES_01_01_05_371_EVE"
+      ],
+      "target_en": "You should evacuate right away!",
+      "reason": "Согласовано с MES360/371.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263792,
+      "source_en_offset": 351632,
+      "source_en_pointer_offsets": [
+        263796
+      ],
+      "source_en": "You need to evacuate!",
+      "source_en_raw_hex": "596f75206e65656420746f20657661637561746521",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_355_EVE",
+          "jp_text_pointer_offset": 263860,
+          "source_en_text_pointer_offset": 263732,
+          "jp": "（………この女の人、\n　宝石を盗んでいるのか…？）",
+          "checked_target_en": "(...Is this woman stealing jewelry...?)",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_359_EVE",
+          "jp_text_pointer_offset": 263988,
+          "source_en_text_pointer_offset": 263860,
+          "jp": "こら！　盗みを止めなさい！",
+          "checked_target_en": "Hey! Stop stealing!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040710",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 263952,
+      "offset": 351648,
+      "pointer_offsets": [
+        263956
+      ],
+      "jp": "その宝石は僕の物だ！　こっちによこせ！",
+      "jp_raw_hex": "82bb82cc95f390ce82cd966c82cc95a882be8149814082b182c182bf82c982e682b182b98149",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263956,
+        264052,
+        264276,
+        264436
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_361_EVE",
+        "MES_01_01_05_373_EVE"
+      ],
+      "target_en": "That jewelry is mine! Hand it over!",
+      "reason": "Согласовано с MES361/373; восстановлено требование отдать.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263824,
+      "source_en_offset": 351664,
+      "source_en_pointer_offsets": [
+        263828
+      ],
+      "source_en": "The jewelry is mine! ",
+      "source_en_raw_hex": "546865206a6577656c7279206973206d696e652120",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_355_EVE",
+          "jp_text_pointer_offset": 263860,
+          "source_en_text_pointer_offset": 263732,
+          "jp": "（………この女の人、\n　宝石を盗んでいるのか…？）",
+          "checked_target_en": "(...Is this woman stealing jewelry...?)",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_359_EVE",
+          "jp_text_pointer_offset": 263988,
+          "source_en_text_pointer_offset": 263860,
+          "jp": "こら！　盗みを止めなさい！",
+          "checked_target_en": "Hey! Stop stealing!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x000407B0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 264112,
+      "offset": 351856,
+      "pointer_offsets": [
+        264116
+      ],
+      "jp": "もう一度忠告する",
+      "jp_raw_hex": "82e082a488ea937892898d9082b782e9",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        264116
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Warn her again.",
+      "reason": "Сохранён правильный смысловой US-аналог из actual record40730, а не позиционный You need to evacuate.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 263984,
+      "source_en_offset": 351952,
+      "source_en_pointer_offsets": [
+        263988
+      ],
+      "source_en": "Warn her again.",
+      "source_en_raw_hex": "5761726e2068657220616761696e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_362_EVE",
+          "jp_text_pointer_offset": 264084,
+          "source_en_text_pointer_offset": 263956,
+          "jp": "（無視されてしまったようだ…）",
+          "checked_target_en": "(Looks like she ignored me...)",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_365_EVE",
+          "jp_text_pointer_offset": 264180,
+          "source_en_text_pointer_offset": 264052,
+          "jp": "（よし、もう一度忠告しよう！）",
+          "checked_target_en": "(All right, I'll warn her one more time!)",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 351632,
+        "pointer_offset": 264116,
+        "text": "You need to evacuate!",
+        "raw_hex": "596f75206e65656420746f20657661637561746521",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x000407D0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 264144,
+      "offset": 351888,
+      "pointer_offsets": [
+        264148
+      ],
+      "jp": "もう関わらないでおく",
+      "jp_raw_hex": "82e082a48ad682ed82e782c882a282c582a882ad",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        264148
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "Leave her alone.",
+      "reason": "Сохранён соответствующий JP смысловой US-аналог из actual record40750.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264016,
+      "source_en_offset": 351968,
+      "source_en_pointer_offsets": [
+        264020
+      ],
+      "source_en": "Leave her alone.",
+      "source_en_raw_hex": "4c656176652068657220616c6f6e652e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_362_EVE",
+          "jp_text_pointer_offset": 264084,
+          "source_en_text_pointer_offset": 263956,
+          "jp": "（無視されてしまったようだ…）",
+          "checked_target_en": "(Looks like she ignored me...)",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_365_EVE",
+          "jp_text_pointer_offset": 264180,
+          "source_en_text_pointer_offset": 264052,
+          "jp": "（よし、もう一度忠告しよう！）",
+          "checked_target_en": "(All right, I'll warn her one more time!)",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 351664,
+        "pointer_offset": 264148,
+        "text": "The jewelry is mine! ",
+        "raw_hex": "546865206a6577656c7279206973206d696e652120",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040810",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 264208,
+      "offset": 351584,
+      "pointer_offsets": [
+        264212
+      ],
+      "jp": "こら！　盗みを止めなさい！",
+      "jp_raw_hex": "82b182e781498140939082dd82f08e7e82df82c882b382a28149",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263892,
+        263988,
+        264212,
+        264308
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_359_EVE",
+        "MES_01_01_05_369_EVE"
+      ],
+      "target_en": "Hey! Stop stealing!",
+      "reason": "Тот же JP и единый перевод с406D0.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264080,
+      "source_en_offset": 351600,
+      "source_en_pointer_offsets": [
+        264084
+      ],
+      "source_en": "Hey! Stop it, thief!",
+      "source_en_raw_hex": "486579212053746f702069742c20746869656621",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_365_EVE",
+          "jp_text_pointer_offset": 264180,
+          "source_en_text_pointer_offset": 264052,
+          "jp": "（よし、もう一度忠告しよう！）",
+          "checked_target_en": "(All right, I'll warn her one more time!)",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_369_EVE",
+          "jp_text_pointer_offset": 264308,
+          "source_en_text_pointer_offset": 264180,
+          "jp": "こら！　盗みを止めなさい！",
+          "checked_target_en": "Hey! Stop stealing!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040830",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 264240,
+      "offset": 351616,
+      "pointer_offsets": [
+        264244
+      ],
+      "jp": "早く避難した方がいいですよ！ ",
+      "jp_raw_hex": "918182ad94f093ef82b582bd95fb82aa82a282a282c582b782e6814920",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263924,
+        264020,
+        264244,
+        264372
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_360_EVE",
+        "MES_01_01_05_371_EVE"
+      ],
+      "target_en": "You should evacuate right away!",
+      "reason": "Тот же JP и единый перевод с406F0.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264112,
+      "source_en_offset": 351632,
+      "source_en_pointer_offsets": [
+        264116
+      ],
+      "source_en": "You need to evacuate!",
+      "source_en_raw_hex": "596f75206e65656420746f20657661637561746521",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_365_EVE",
+          "jp_text_pointer_offset": 264180,
+          "source_en_text_pointer_offset": 264052,
+          "jp": "（よし、もう一度忠告しよう！）",
+          "checked_target_en": "(All right, I'll warn her one more time!)",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_369_EVE",
+          "jp_text_pointer_offset": 264308,
+          "source_en_text_pointer_offset": 264180,
+          "jp": "こら！　盗みを止めなさい！",
+          "checked_target_en": "Hey! Stop stealing!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040850",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 264272,
+      "offset": 351648,
+      "pointer_offsets": [
+        264276
+      ],
+      "jp": "その宝石は僕の物だ！　こっちによこせ！",
+      "jp_raw_hex": "82bb82cc95f390ce82cd966c82cc95a882be8149814082b182c182bf82c982e682b182b98149",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        263956,
+        264052,
+        264276,
+        264436
+      ],
+      "shared_mes_alias_ids": [
+        "MES_01_01_05_361_EVE",
+        "MES_01_01_05_373_EVE"
+      ],
+      "target_en": "That jewelry is mine! Hand it over!",
+      "reason": "Тот же JP и единый перевод с40710.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264144,
+      "source_en_offset": 351664,
+      "source_en_pointer_offsets": [
+        264148
+      ],
+      "source_en": "The jewelry is mine! ",
+      "source_en_raw_hex": "546865206a6577656c7279206973206d696e652120",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_365_EVE",
+          "jp_text_pointer_offset": 264180,
+          "source_en_text_pointer_offset": 264052,
+          "jp": "（よし、もう一度忠告しよう！）",
+          "checked_target_en": "(All right, I'll warn her one more time!)",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        },
+        {
+          "id": "MES_01_01_05_369_EVE",
+          "jp_text_pointer_offset": 264308,
+          "source_en_text_pointer_offset": 264180,
+          "jp": "こら！　盗みを止めなさい！",
+          "checked_target_en": "Hey! Stop stealing!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040AD0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 264912,
+      "offset": 353216,
+      "pointer_offsets": [
+        264916
+      ],
+      "jp": "暗くてよく見えない",
+      "jp_raw_hex": "88c382ad82c482e682ad8ca982a682c882a2",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        264916
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "It's too dark to see clearly.",
+      "reason": "Сохраненоよく: плохо видно, не абсолютная невозможность видеть что-либо.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264784,
+      "source_en_offset": 353344,
+      "source_en_pointer_offsets": [
+        264788
+      ],
+      "source_en": "It's too dark to see anything.",
+      "source_en_raw_hex": "4974277320746f6f206461726b20746f2073656520616e797468696e672e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_387_EVE",
+          "jp_text_pointer_offset": 264884,
+          "source_en_text_pointer_offset": 264756,
+          "jp": "これでも持って行きなさい！\n２度と私に話しかけないで！",
+          "checked_target_en": "Fine, take this! Don't ever talk to me again!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 353536,
+        "pointer_offset": 264916,
+        "text": "It looks like a construction schedule.\nMany of the dates were delayed.",
+        "raw_hex": "4974206c6f6f6b73206c696b65206120636f6e737472756374696f6e207363686564756c652e0a4d616e79206f662074686520646174657320776572652064656c617965642e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040AF0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 264944,
+      "offset": 353248,
+      "pointer_offsets": [
+        264948
+      ],
+      "jp": "ダメだ…\n誰もこちらにきてくれそうにない…",
+      "jp_raw_hex": "835f838182be81630a924e82e082b182bf82e782c982ab82c482ad82ea82bb82a482c982c882a28163",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        264948
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "No good... It doesn't look like anyone's going to come this way...",
+      "reason": "JP предполагает, что никто не придёт; US ошибочно говорит о прошедшем времени came.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264816,
+      "source_en_offset": 353376,
+      "source_en_pointer_offsets": [
+        264820
+      ],
+      "source_en": "No...\nI don't think anyone came this way.",
+      "source_en_raw_hex": "4e6f2e2e2e0a4920646f6e2774207468696e6b20616e796f6e652063616d652074686973207761792e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_387_EVE",
+          "jp_text_pointer_offset": 264884,
+          "source_en_text_pointer_offset": 264756,
+          "jp": "これでも持って行きなさい！\n２度と私に話しかけないで！",
+          "checked_target_en": "Fine, take this! Don't ever talk to me again!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 353616,
+        "pointer_offset": 264948,
+        "text": "It's a hook. \nI guess it's used to hang hardhats.",
+        "raw_hex": "49742773206120686f6f6b2e200a492067756573732069742773207573656420746f2068616e672068617264686174732e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040B10",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 264976,
+      "offset": 353296,
+      "pointer_offsets": [
+        264980
+      ],
+      "jp": "動かすのはやめておこう",
+      "jp_raw_hex": "93ae82a982b782cc82cd82e282df82c482a882b182a4",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        264980
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "I shouldn't move it.",
+      "reason": "Сохранён соответствующий JP вариант US.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264848,
+      "source_en_offset": 353424,
+      "source_en_pointer_offsets": [
+        264852
+      ],
+      "source_en": "I shouldn't move it.",
+      "source_en_raw_hex": "492073686f756c646e2774206d6f76652069742e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_387_EVE",
+          "jp_text_pointer_offset": 264884,
+          "source_en_text_pointer_offset": 264756,
+          "jp": "これでも持って行きなさい！\n２度と私に話しかけないで！",
+          "checked_target_en": "Fine, take this! Don't ever talk to me again!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 353680,
+        "pointer_offset": 264980,
+        "text": "It's completely shut.\nIt was closed during the evacuation.",
+        "raw_hex": "4974277320636f6d706c6574656c7920736875742e0a49742077617320636c6f73656420647572696e67207468652065766163756174696f6e2e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040B30",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 265008,
+      "offset": 353328,
+      "pointer_offsets": [
+        265012
+      ],
+      "jp": "テレビでこの災害の実況中継をしている\n思った以上に被害が広がっているようだ",
+      "jp_raw_hex": "8365838c837282c582b182cc8dd08a5182cc8ec08bb592868c7082f082b582c482a282e90a8e7682c182bd88c88fe382c994ed8a5182aa8d4c82aa82c182c482a282e982e682a482be",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        265012
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "The TV is showing live coverage of the disaster. The damage seems more widespread than I thought.",
+      "reason": "Сохранены прямой репортаж и масштаб распространения, не только серьёзность.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264880,
+      "source_en_offset": 353456,
+      "source_en_pointer_offsets": [
+        264884
+      ],
+      "source_en": "There's live coverage about the flood.\nIt's more serious than I thought.",
+      "source_en_raw_hex": "54686572652773206c69766520636f7665726167652061626f75742074686520666c6f6f642e0a49742773206d6f726520736572696f7573207468616e20492074686f756768742e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_387_EVE",
+          "jp_text_pointer_offset": 264884,
+          "source_en_text_pointer_offset": 264756,
+          "jp": "これでも持って行きなさい！\n２度と私に話しかけないで！",
+          "checked_target_en": "Fine, take this! Don't ever talk to me again!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": {
+        "offset": 353744,
+        "pointer_offset": 265012,
+        "text": "It's a store directory for the building.\nThere are many stores targeting women.",
+        "raw_hex": "4974277320612073746f7265206469726563746f727920666f7220746865206275696c64696e672e0a546865726520617265206d616e792073746f72657320746172676574696e6720776f6d656e2e",
+        "status": "metadata_position_candidate_only_not_a_semantically_verified_pair"
+      },
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040B50",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 265040,
+      "offset": 353408,
+      "pointer_offsets": [
+        265044
+      ],
+      "jp": "スケジュールが書かれている\n何度も工期が延ばされているようだ",
+      "jp_raw_hex": "8358835083578385815b838b82aa8f9182a982ea82c482a282e90a89bd937882e08d488afa82aa898482ce82b382ea82c482a282e982e682a482be",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        265044
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "There's a schedule written here. It looks like the construction period has been extended several times.",
+      "reason": "Сохранены неоднократные продления строительства, не просто разные перенесённые даты.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264912,
+      "source_en_offset": 353536,
+      "source_en_pointer_offsets": [
+        264916
+      ],
+      "source_en": "It looks like a construction schedule.\nMany of the dates were delayed.",
+      "source_en_raw_hex": "4974206c6f6f6b73206c696b65206120636f6e737472756374696f6e207363686564756c652e0a4d616e79206f662074686520646174657320776572652064656c617965642e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_387_EVE",
+          "jp_text_pointer_offset": 264884,
+          "source_en_text_pointer_offset": 264756,
+          "jp": "これでも持って行きなさい！\n２度と私に話しかけないで！",
+          "checked_target_en": "Fine, take this! Don't ever talk to me again!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040B70",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 265072,
+      "offset": 353472,
+      "pointer_offsets": [
+        265076
+      ],
+      "jp": "フックだ\n作業着やヘルメットを掛けるんだろう",
+      "jp_raw_hex": "83748362834e82be0a8dec8bc6928582e28377838b83818362836782f08a7c82af82e982f182be82eb82a4",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        265076
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "It's a hook. I guess it's for hanging work clothes and helmets.",
+      "reason": "Восстановлена рабочая одежда, опущенная US.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264944,
+      "source_en_offset": 353616,
+      "source_en_pointer_offsets": [
+        264948
+      ],
+      "source_en": "It's a hook. \nI guess it's used to hang hardhats.",
+      "source_en_raw_hex": "49742773206120686f6f6b2e200a492067756573732069742773207573656420746f2068616e672068617264686174732e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_387_EVE",
+          "jp_text_pointer_offset": 264884,
+          "source_en_text_pointer_offset": 264756,
+          "jp": "これでも持って行きなさい！\n２度と私に話しかけないで！",
+          "checked_target_en": "Fine, take this! Don't ever talk to me again!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040B90",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 265104,
+      "offset": 353520,
+      "pointer_offsets": [
+        265108
+      ],
+      "jp": "完全に閉まっている\n避難時に閉じられたようだ",
+      "jp_raw_hex": "8aae915382c995c282dc82c182c482a282e90a94f093ef8e9e82c995c282b682e782ea82bd82e682a482be",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        265108
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "It's completely shut. It looks like it was closed during the evacuation.",
+      "reason": "Сохраненоようだ, а не уверенное US утверждение причины.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 264976,
+      "source_en_offset": 353680,
+      "source_en_pointer_offsets": [
+        264980
+      ],
+      "source_en": "It's completely shut.\nIt was closed during the evacuation.",
+      "source_en_raw_hex": "4974277320636f6d706c6574656c7920736875742e0a49742077617320636c6f73656420647572696e67207468652065766163756174696f6e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_387_EVE",
+          "jp_text_pointer_offset": 264884,
+          "source_en_text_pointer_offset": 264756,
+          "jp": "これでも持って行きなさい！\n２度と私に話しかけないで！",
+          "checked_target_en": "Fine, take this! Don't ever talk to me again!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    },
+    {
+      "key": "M1_01_05.BIN:record@0x00040BB0",
+      "file": "M1_01_05.BIN",
+      "source_file": "M1_01_05.BIN",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "record_offset": 265136,
+      "offset": 353568,
+      "pointer_offsets": [
+        265140
+      ],
+      "jp": "このビルの案内板だ\n女性向けの雑貨屋が多いな",
+      "jp_raw_hex": "82b182cc8372838b82cc88c493e094c282be0a8f9790ab8cfc82af82cc8e4789dd89ae82aa91bd82a282c8",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "all_shared_pointer_offsets": [
+        265140
+      ],
+      "shared_mes_alias_ids": [],
+      "target_en": "It's a directory for this building. There are lots of shops selling goods for women.",
+      "reason": "Сохранён смысл US и торговля雑貨 без угадывания конкретных товарных категорий.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_01_05.BIN",
+      "source_en_record_offset": 265008,
+      "source_en_offset": 353744,
+      "source_en_pointer_offsets": [
+        265012
+      ],
+      "source_en": "It's a store directory for the building.\nThere are many stores targeting women.",
+      "source_en_raw_hex": "4974277320612073746f7265206469726563746f727920666f7220746865206275696c64696e672e0a546865726520617265206d616e792073746f72657320746172676574696e6720776f6d656e2e",
+      "source_en_pair_status": "content_checked_same_scene_record",
+      "pairing_basis": "Both source records read in full, same scene/topic and neighboring MES anchors checked; all seven non-text-pointer words agree. Actual US record explicitly specified; no automatic offset rule.",
+      "context_anchors": [
+        {
+          "id": "MES_01_01_05_387_EVE",
+          "jp_text_pointer_offset": 264884,
+          "source_en_text_pointer_offset": 264756,
+          "jp": "これでも持って行きなさい！\n２度と私に話しかけないで！",
+          "checked_target_en": "Fine, take this! Don't ever talk to me again!",
+          "relation": "physical_neighbor_only_not_runtime_execution_order"
+        }
+      ],
+      "positional_us_candidate": null,
+      "independent_review": "root_JP_meaning_and_related_MES_states_2026-11-27"
+    }
+  ],
+  "source_validation": {
+    "author_source_bytes_pointers_metadata_commands_checked": true,
+    "independent_meaning_review": true,
+    "records": 70,
+    "unique_source_strings": 67,
+    "source_en_rejected_records": 0
+  },
+  "limitations": [
+    "The records have no MES ID. Neighboring MES IDs provide source context, not execution order.",
+    "US candidates were semantically inspected and may have different record offsets.",
+    "Full English targets are not wrapped, inserted into BIN or runtime checked."
+  ],
+  "review_status": "independently_meaning_checked_with_proposed_names_and_context_notes"
+}

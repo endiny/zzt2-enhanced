@@ -1,0 +1,22 @@
+{
+  "segment": "S11",
+  "questions": [
+    {
+      "keys": [
+        "MES_02_07_00_127_EVE",
+        "MES_02_07_00_128_EVE",
+        "M2_07_00.BIN:record@0x00031A20"
+      ],
+      "status": "restaurant_vehicle_key_exact_ID_pending",
+      "evidence": "Key at register held by Aoyama; may be event state. Keys143/207refer to brother car, not proven same."
+    },
+    {
+      "keys": [
+        "M2_07_00.BIN:record@0x00030780",
+        "M2_07_00.BIN:record@0x000307A0"
+      ],
+      "status": "shutter_tool_exact_ID_pending",
+      "evidence": "Dedicated tool implied, actual inventory ID not established."
+    }
+  ]
+}

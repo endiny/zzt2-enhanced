@@ -1,0 +1,71 @@
+{
+  "changes": [
+    {
+      "finding": "T01-E01",
+      "source": "translation/segments/T01/scene.json",
+      "key": "M1_99_00.BIN:MES_01_99_00_006_EVE",
+      "jp": "あなたの成績は…",
+      "before": "Your score is...",
+      "after": "Your rating is..."
+    },
+    {
+      "finding": "T01-E02",
+      "source": "translation/segments/T01/scene.json",
+      "key": "AREA01.BIN:MES_NPC126_A01_034_VTALK",
+      "jp": "お掃除おわりました\nどうぞお入りください",
+      "before": "I'm done cleaning.\nPlease come in then.",
+      "after": "I've finished cleaning.\nPlease come in."
+    },
+    {
+      "finding": "T01-E03",
+      "source": "translation/segments/T01/scene.json",
+      "key": "AREA01.BIN:MES_NPC155_A01_009_VTALK",
+      "jp": "やっぱり　濡れたら乾かすが基本だね",
+      "before": "As always, drying off when you get wet\nis the basic rule.",
+      "after": "After all, the basic rule is\nto dry off when you get wet."
+    },
+    {
+      "finding": "T01-E04",
+      "source": "translation/segments/T01/scene.json",
+      "key": "AREA01.BIN:MES_NPC157_A01_042_VTALK",
+      "jp": "ぶら下がった状態で[C,14]左スティック[C,15]を傾けると\n「よじ登る」ことができます",
+      "before": "While hanging, use the \n[C,14]left analog stick[C,15] to \"Climb.\"",
+      "after": "While hanging, tilt the [C,14]left analog stick[C,15]\nto \"Climb Up.\""
+    },
+    {
+      "finding": "T01-E05",
+      "source": "translation/segments/T01/unmarked.json",
+      "key": "M1_99_00.BIN:record@0x0006A740",
+      "jp": "裏側からは　何が書いてあるか読めない…",
+      "before": "I can't read anything from the backside.",
+      "after": "I can't read it from the back..."
+    },
+    {
+      "finding": "T01-E06",
+      "source": "translation/segments/T01/unmarked.json",
+      "key": "M1_99_00.BIN:record@0x0006AA40",
+      "jp": "「ｇｅｏ　２１」創刊号が置いてある",
+      "before": "There's the first edition of \"Geo 21.\"",
+      "after": "There's the first issue of \"Geo 21.\""
+    },
+    {
+      "finding": "T01-E07",
+      "source": "translation/segments/T01/unmarked.json",
+      "key": "AREA01.BIN:record@0x000153C0",
+      "jp": "体が濡れているよ",
+      "before": "Your body is wet.",
+      "after": "You're wet."
+    }
+  ],
+  "source_sha256_changes": {
+    "translation/segments/T01/scene.json": {
+      "before": "13ba6f85652a625920bf82baae6fd7b04c89756d562908b935e1955f9b3a5b7c",
+      "after": "e1a2139af17f86825412fccefc9f1e2ed73c3d975d62d959aa724f75a5914a0e"
+    },
+    "translation/segments/T01/unmarked.json": {
+      "before": "39b29df92aa94f7c95d59f515ce8becfd3f80f0dbf2838b3af089193c5d7752e",
+      "after": "eda7b4d0a4a599619b223c04153577f27f6a0ef34db1944624a21c29f272a86c"
+    }
+  },
+  "independent_recheck": "pending"
+}

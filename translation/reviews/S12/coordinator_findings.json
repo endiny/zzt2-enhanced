@@ -1,0 +1,139 @@
+{
+  "segment": "S12",
+  "reviewer": "/root",
+  "findings": [
+    {
+      "id": "S12-E01",
+      "keys": [
+        "M2_08_00.BIN:MES_02_08_00_091_EVE",
+        "M2_08_00.BIN:MES_02_08_00_209_EVE",
+        "ITEM_0145:read"
+      ],
+      "jp": [
+        "もし、このディスクを見つけたのが…\n[PIF,2]、お前だったら…",
+        "もし、このディスクを見つけたのが…\n[PIF,2]、お前だったら…",
+        "もし、このディスクを見つけたのが…\n[PIF,2]、お前だったら…\n\nこの手紙を見た時には、僕はもう\nこの世にはいないかもしれない\n\nだから…　すまない　お前にどうしても\n頼みたいことがあるんだ\n\n僕は悪魔の研究に\n力を貸してしまったんだ\n\nこのディスクには、その悪魔の力から\n世界を救う方法が記してある\n\nこのディスクを、同僚の根岸という男に\n渡してほしい　頼んだよ\n\n追伸\n\n[PIF,2]、お前に贈ったオルゴール\nその曲は　気に入ってくれたかい？\n\nお前の幸せを祈っているよ\n\n　　　　　　　　　　　　聡より"
+      ],
+      "before": [
+        "If the person who found this disc...\nis you, [PIF,2]...",
+        "If the person who found this disc...\nis you, [PIF,2]...",
+        "If the person who found this disc...\nis you, [PIF,2]...\n\nBy the time you read this letter,\nI may no longer be in this world.\n\nSo... I'm sorry, but there's something\nI really need to ask you to do.\n\nI helped with diabolical research.\n\nThis disc contains a way to save the world\nfrom that evil power.\n\nPlease give this disc to a colleague of mine,\na man named Negishi. I'm counting on you.\n\nP.S.\n\n[PIF,2], the music box I gave you...\nDid you like its tune?\n\nI wish you happiness.\n\nFrom Satoshi"
+      ],
+      "suggested_en": [
+        "If you're the one who found this disc, [PIF,2]...",
+        "If you're the one who found this disc, [PIF,2]...",
+        "If you're the one who found this disc, [PIF,2]...\n\nBy the time you read this letter,\nI may no longer be in this world.\n\nSo... I'm sorry, but there's something\nI really need to ask you to do.\n\nI helped with diabolical research.\n\nThis disc contains a way to save the world\nfrom that evil power.\n\nPlease give this disc to a colleague of mine,\na man named Negishi. I'm counting on you.\n\nP.S.\n\n[PIF,2], the music box I gave you...\nDid you like its tune?\n\nI wish you happiness.\n\nFrom Satoshi"
+      ],
+      "reason_ru": "Тяжёлая английская условная конструкция отредактирована естественно; сохранены условие, уже найденный диск, обращение и незавершённость. Письмо исправляется совместно.",
+      "status": "applied_pending_second_agent_recheck"
+    },
+    {
+      "id": "S12-E02",
+      "keys": [
+        "M2_08_00.BIN:MES_02_08_00_119_EVE",
+        "M2_08_00.BIN:record@0x00035EB0"
+      ],
+      "jp": [
+        "お兄ちゃん、いつの間に\nこんな場所にこんな物を…",
+        "いつの間にこんな場所にこんな物を…"
+      ],
+      "before": [
+        "When did my brother\nput something like this in a place like this...?",
+        "When did he put something like this in a place like this...?"
+      ],
+      "suggested_en": [
+        "When could my brother have left this here...?",
+        "When could he have left this here...?"
+      ],
+      "reason_ru": "Повторы something like this/in a place like this создают кальку. Сохранены неизвестное время и размещение здесь, не добавлено hide/почему/занятость.",
+      "status": "applied_pending_second_agent_recheck"
+    },
+    {
+      "id": "S12-E03",
+      "keys": [
+        "M2_08_00.BIN:MES_02_08_00_094_EVE",
+        "M2_08_00.BIN:record@0x00035EF0"
+      ],
+      "jp": [
+        "お兄ちゃん…\nオルゴールの曲、気に入ってるよ…",
+        "オルゴールの曲、気に入ってるよ…　と悲しむ"
+      ],
+      "before": [
+        "Big bro...\nI like the music box's tune...",
+        "Grieve: \"I like the music box's tune...\""
+      ],
+      "suggested_en": [
+        "Big bro...\nI like the tune the music box plays...",
+        "Grieve: \"I like the tune the music box plays...\""
+      ],
+      "reason_ru": "Естественная связь tune/music box вместо тяжёлого притяжательного; сохраняются именно мелодия и настоящее нравится, неUS miss/love.",
+      "status": "applied_pending_second_agent_recheck"
+    },
+    {
+      "id": "S12-E04",
+      "keys": [
+        "M2_08_00.BIN:MES_02_08_00_045_EVE"
+      ],
+      "jp": [
+        "最後までイライラさせる女だ！"
+      ],
+      "before": [
+        "An irritating woman right to the end!"
+      ],
+      "suggested_en": [
+        "You're infuriating, right to the very end!"
+      ],
+      "reason_ru": "Вместо сухого ярлыка An irritating woman — прямой резкий упрёк; раздражение и最後まで сохранены. Женский адресат установлен, нового оскорбления не добавлено.",
+      "status": "applied_pending_second_agent_recheck"
+    },
+    {
+      "id": "S12-E05",
+      "keys": [
+        "M2_08_00.BIN:MES_02_08_00_173_EVE"
+      ],
+      "jp": [
+        "だだだって！\n僕にだって好みと言うものが…！"
+      ],
+      "before": [
+        "B-b-but!\nEven I have my preferences...!"
+      ],
+      "suggested_en": [
+        "B-b-but!\nI have my own tastes...!"
+      ],
+      "reason_ru": "Убран буквальный Even I, создающий лишнее сравнение; 僕にだって好み и запинка сохранены безUS ugly/crazy.",
+      "status": "applied_pending_second_agent_recheck"
+    },
+    {
+      "id": "S12-E06",
+      "keys": [
+        "M2_08_00.BIN:record@0x000369B0"
+      ],
+      "jp": [
+        "だけど、手を差し伸べて助けあげる"
+      ],
+      "before": [
+        "But reach out and save him."
+      ],
+      "suggested_en": [
+        "Reach out and save him anyway."
+      ],
+      "reason_ru": "Естественный вариант меню с контрастомだけど: протянуть руку и всё же спасти. Мотив прощения/доброты не придуман.",
+      "status": "applied_pending_second_agent_recheck"
+    }
+  ],
+  "context_questions": [
+    {
+      "key": "M2_08_00.BIN:MES_02_08_00_163_EVE",
+      "jp": "上の組織に従っただけ",
+      "question": "organization above us сохраняет неопределённую вышестоящую структуру; не заменять губернатором/мотивом угрозы смертиUS. Возможная английская редактура требует сохранения отдельной организации."
+    },
+    {
+      "key": "M2_08_00.BIN:MES_02_08_00_190_EVE",
+      "question": "I accept — нарочитая формула панического согласия с предыдущим愛を受け入れない; не утверждать искреннюю перемену чувств."
+    },
+    {
+      "key": "ITEM_0145:read",
+      "question": "Модель и тематическое письмо в S12 не доказывают grant/read-dispatch S07; источник и показ раздельны."
+    }
+  ]
+}

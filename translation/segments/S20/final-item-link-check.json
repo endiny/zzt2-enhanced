@@ -1,0 +1,25 @@
+{
+  "segment": "S20",
+  "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "read_overlay_sha256": "ce5f0bbd8b5abb88158b8e30c2bd58ebbf0c87738d99d00153dc67576688b093",
+  "links": [],
+  "non_inventory_documents": [
+    {
+      "document_key": "PC_RESEARCHER:mail",
+      "binding_status": "computer_reader_and_script_dispatch_unconfirmed",
+      "reason": "No inventory item ID assigned; item definition mapping cannot establish this reader."
+    },
+    {
+      "document_key": "PC_APOLLON:mail",
+      "binding_status": "computer_reader_and_script_dispatch_unconfirmed",
+      "reason": "No inventory item ID assigned; item definition mapping cannot establish this reader."
+    }
+  ],
+  "original_instruction_words_checked": 12,
+  "limitations": [
+    "Item acquisition/use IDs and executed branches not confirmed.",
+    "Selected runtime node+0xc population was not traced; this is not full dispatch execution.",
+    "Window dimensions, document wrapping and gameplay not checked."
+  ],
+  "iso_written": false
+}

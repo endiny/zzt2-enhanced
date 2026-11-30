@@ -1,0 +1,2726 @@
+{
+  "segment": "G04-B",
+  "parent": "G04",
+  "items": [
+    {
+      "key": "ITEM_0550",
+      "item_id": 550,
+      "jp_record": {
+        "index": 119,
+        "item_id": 550,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2955772,
+        "name": {
+          "offset": 3559280,
+          "text": "めがね",
+          "raw_hex": "82df82aa82cb",
+          "pointer_offset": 2955788
+        },
+        "description": {
+          "offset": 3559296,
+          "text": "レンズの度が強い近視用めがね",
+          "raw_hex": "838c8393835982cc937882aa8bad82a28bdf8e8b977082df82aa82cb",
+          "pointer_offset": 2955792
+        },
+        "model": {
+          "offset": 3559328,
+          "text": "item_0550_other_i_pl01_map.imd",
+          "raw_hex": "6974656d5f303535305f6f746865725f695f706c30315f6d61702e696d64",
+          "pointer_offset": 2955816
+        }
+      },
+      "source_en_record": {
+        "index": 119,
+        "item_id": 550,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2957692,
+        "name": {
+          "offset": 3564224,
+          "text": "Glasses ",
+          "raw_hex": "476c617373657320",
+          "pointer_offset": 2957708
+        },
+        "description": {
+          "offset": 3564240,
+          "text": "A pair of glasses for people with \nstrong myopia.",
+          "raw_hex": "412070616972206f6620676c617373657320666f722070656f706c652077697468200a7374726f6e67206d796f7069612e",
+          "pointer_offset": 2957712
+        },
+        "model": {
+          "offset": 3564304,
+          "text": "item_0550_other_i_pl01_map.imd",
+          "raw_hex": "6974656d5f303535305f6f746865725f695f706c30315f6d61702e696d64",
+          "pointer_offset": 2957736
+        }
+      },
+      "jp_record_hex": "2f0c2f0c0100ffff2602000001000000f03e4600003f46000000803f00000100000000000000267206000000203f460003000000cdcc4c3fcdcc4c3fffffffff0000000020e03c0000000000",
+      "us_record_hex": "2f0c2f0c0100ffff260200000100000040524600505246000000803f000001000000000000002672060000009052460003000000cdcc4c3fcdcc4c3fffffffff00000000a0e73c0000000000",
+      "target_en": {
+        "name": "Glasses",
+        "description": "A pair of glasses for people with\nstrong myopia."
+      },
+      "reason": {
+        "name": "US name and strong-myopia lens description match JP; edge whitespace trimmed.",
+        "description": "US name and strong-myopia lens description match JP; edge whitespace trimmed."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0553",
+      "item_id": 553,
+      "jp_record": {
+        "index": 122,
+        "item_id": 553,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2956000,
+        "name": {
+          "offset": 3559504,
+          "text": "運転手の手袋",
+          "raw_hex": "895e935d8ee882cc8ee891dc",
+          "pointer_offset": 2956016
+        },
+        "description": {
+          "offset": 3559520,
+          "text": "タクシーの運転手が身につける\n清潔なイメージの手袋",
+          "raw_hex": "835e834e8356815b82cc895e935d8ee882aa906782c982c282af82e90a90b48c8982c883438381815b835782cc8ee891dc",
+          "pointer_offset": 2956020
+        },
+        "model": {
+          "offset": 3559584,
+          "text": "item_0553_other_l_pl01_map.imd",
+          "raw_hex": "6974656d5f303535335f6f746865725f6c5f706c30315f6d61702e696d64",
+          "pointer_offset": 2956044
+        }
+      },
+      "source_en_record": {
+        "index": 122,
+        "item_id": 553,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2957920,
+        "name": {
+          "offset": 3564576,
+          "text": "Driving Gloves",
+          "raw_hex": "44726976696e6720476c6f766573",
+          "pointer_offset": 2957936
+        },
+        "description": {
+          "offset": 3564592,
+          "text": "A taxi driver's gloves.",
+          "raw_hex": "41207461786920647269766572277320676c6f7665732e",
+          "pointer_offset": 2957940
+        },
+        "model": {
+          "offset": 3564624,
+          "text": "item_0553_other_l_pl01_map.imd",
+          "raw_hex": "6974656d5f303535335f6f746865725f6c5f706c30315f6d61702e696d64",
+          "pointer_offset": 2957964
+        }
+      },
+      "jp_record_hex": "320c320c0100ffff2902000001000000d03f4600e03f46000000803f000001000100000001002a72030000002040460003000000cdcc4c3fcdcc4c3fffffffff00000000e0e03c0000000000",
+      "us_record_hex": "320c320c0100ffff2902000001000000a0534600b05346000000803f000001000100000001002a7203000000d053460003000000cdcc4c3fcdcc4c3fffffffff0000000060e83c0000000000",
+      "target_en": {
+        "name": "Driving Gloves",
+        "description": "Gloves worn by taxi drivers that give a clean, neat impression."
+      },
+      "reason": {
+        "name": "Restore taxi-driver use and clean/neat impression, not actual hygiene.",
+        "description": "Restore taxi-driver use and clean/neat impression, not actual hygiene."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0563",
+      "item_id": 563,
+      "jp_record": {
+        "index": 125,
+        "item_id": 563,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2956228,
+        "name": {
+          "offset": 3559824,
+          "text": "インテリめがね",
+          "raw_hex": "834383938365838a82df82aa82cb",
+          "pointer_offset": 2956244
+        },
+        "description": {
+          "offset": 3559840,
+          "text": "銀のフレームが知性を強調するめがね\n",
+          "raw_hex": "8be282cc8374838c815b838082aa926d90ab82f08bad92b282b782e982df82aa82cb0a",
+          "pointer_offset": 2956248
+        },
+        "model": {
+          "offset": 3559888,
+          "text": "item_0563_other_p_pl01_map.imd",
+          "raw_hex": "6974656d5f303536335f6f746865725f705f706c30315f6d61702e696d64",
+          "pointer_offset": 2956272
+        }
+      },
+      "source_en_record": {
+        "index": 125,
+        "item_id": 563,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2958148,
+        "name": {
+          "offset": 3564912,
+          "text": "Reading Glasses ",
+          "raw_hex": "52656164696e6720476c617373657320",
+          "pointer_offset": 2958164
+        },
+        "description": {
+          "offset": 3564944,
+          "text": "A pair of silver framed glasses that\ntend to emphasize one's intelligence.",
+          "raw_hex": "412070616972206f662073696c766572206672616d656420676c617373657320746861740a74656e6420746f20656d70686173697a65206f6e65277320696e74656c6c6967656e63652e",
+          "pointer_offset": 2958168
+        },
+        "model": {
+          "offset": 3565024,
+          "text": "item_0563_other_p_pl01_map.imd",
+          "raw_hex": "6974656d5f303536335f6f746865725f705f706c30315f6d61702e696d64",
+          "pointer_offset": 2958192
+        }
+      },
+      "jp_record_hex": "350c350c0100ffff330200000100000010414600204146000000803f000001000100000000003a31000000005041460003000000cdcc4c3fcdcc4c3fffffffff00000000a0e13c0000000000",
+      "us_record_hex": "350c350c0100ffff3302000001000000f0544600105546000000803f000001000100000000003a31000000006055460003000000cdcc4c3fcdcc4c3fffffffff0000000020e93c0000000000",
+      "target_en": {
+        "name": "Intellectual Glasses",
+        "description": "A pair of silver-framed glasses that\ntend to emphasize one's intelligence."
+      },
+      "reason": {
+        "name": "JP intellectual-looking glasses, not specifically reading glasses; silver frame/intelligence preserved.",
+        "description": "JP intellectual-looking glasses, not specifically reading glasses; silver frame/intelligence preserved."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0532",
+      "item_id": 532,
+      "jp_record": {
+        "index": 126,
+        "item_id": 532,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2956304,
+        "name": {
+          "offset": 3559920,
+          "text": "簡易雨ガッパ",
+          "raw_hex": "8ac888d5894a834b83628370",
+          "pointer_offset": 2956320
+        },
+        "description": {
+          "offset": 3559936,
+          "text": "ゴミ袋とガムテープで組み立てた\n簡易的に雨風をしのぐカッパ",
+          "raw_hex": "8353837e91dc82c6834b83808365815b837682c5916782dd97a782c482bd0a8ac888d5934982c9894a959782f082b582cc82ae834a83628370",
+          "pointer_offset": 2956324
+        },
+        "model": {
+          "offset": 3560000,
+          "text": "item_0532_special_a_pl01_map.imd",
+          "raw_hex": "6974656d5f303533325f7370656369616c5f615f706c30315f6d61702e696d64",
+          "pointer_offset": 2956348
+        }
+      },
+      "source_en_record": {
+        "index": 126,
+        "item_id": 532,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2958224,
+        "name": {
+          "offset": 3565056,
+          "text": "Makeshift Coat ",
+          "raw_hex": "4d616b65736869667420436f617420",
+          "pointer_offset": 2958240
+        },
+        "description": {
+          "offset": 3565072,
+          "text": "A simple raincoat put together with a\ngarbage bag and adhesive tape.",
+          "raw_hex": "412073696d706c65207261696e636f61742070757420746f676574686572207769746820610a676172626167652062616720616e6420616468657369766520746170652e",
+          "pointer_offset": 2958244
+        },
+        "model": {
+          "offset": 3565152,
+          "text": "item_0532_special_a_pl01_map.imd",
+          "raw_hex": "6974656d5f303533325f7370656369616c5f615f706c30315f6d61702e696d64",
+          "pointer_offset": 2958268
+        }
+      },
+      "jp_record_hex": "360c360c0100ffff140200000100000070414600804146000000803f01000100000000000000297204000000c041460001000000cdcc8c3fcdcc8c3fffffffff00000000e0e13c0000000000",
+      "us_record_hex": "360c360c0100ffff140200000100000080554600905546000000803f01000100000000000000297204000000e055460001000000cdcc8c3fcdcc8c3fffffffff0000000060e93c0000000000",
+      "target_en": {
+        "name": "Makeshift Raincoat",
+        "description": "A simple raincoat assembled from a garbage bag and adhesive tape to provide makeshift shelter from rain and wind."
+      },
+      "reason": {
+        "name": "Restore raincoat purpose and makeshift protection against both rain and wind, assembled garbage bag/tape.",
+        "description": "Restore raincoat purpose and makeshift protection against both rain and wind, assembled garbage bag/tape."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0561",
+      "item_id": 561,
+      "jp_record": {
+        "index": 129,
+        "item_id": 561,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2956532,
+        "name": {
+          "offset": 3560264,
+          "text": "宝石スーツ",
+          "raw_hex": "95f390ce8358815b8363",
+          "pointer_offset": 2956548
+        },
+        "description": {
+          "offset": 3560288,
+          "text": "機能性にとんだ特殊なスーツ\n",
+          "raw_hex": "8b40945c90ab82c982c682f182be93c18eea82c88358815b83630a",
+          "pointer_offset": 2956552
+        },
+        "model": {
+          "offset": 3560320,
+          "text": "item_0561_special_d_pl01_map.imd",
+          "raw_hex": "6974656d5f303536315f7370656369616c5f645f706c30315f6d61702e696d64",
+          "pointer_offset": 2956576
+        }
+      },
+      "source_en_record": {
+        "index": 129,
+        "item_id": 561,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2958452,
+        "name": {
+          "offset": 3565432,
+          "text": "Jeweled Suit ",
+          "raw_hex": "4a6577656c6564205375697420",
+          "pointer_offset": 2958468
+        },
+        "description": {
+          "offset": 3565456,
+          "text": "A jewel-covered suit.",
+          "raw_hex": "41206a6577656c2d636f766572656420737569742e",
+          "pointer_offset": 2958472
+        },
+        "model": {
+          "offset": 3565488,
+          "text": "item_0561_special_d_pl01_map.imd",
+          "raw_hex": "6974656d5f303536315f7370656369616c5f645f706c30315f6d61702e696d64",
+          "pointer_offset": 2958496
+        }
+      },
+      "jp_record_hex": "390c390c0100ffff3102000001000000c8424600e04246000000803f010001000000000000002072040000000043460001000000cdcc8c3fcdcc8c3fffffffff00000000a0e23c0000000000",
+      "us_record_hex": "390c390c0100ffff3102000001000000f8564600105746000000803f010001000000000000002072040000003057460001000000cdcc8c3fcdcc8c3fffffffff0000000020ea3c0000000000",
+      "target_en": {
+        "name": "Jeweled Suit",
+        "description": "A special suit packed with useful features."
+      },
+      "reason": {
+        "name": "US invents jewel-covered construction in description; JP states special suit with plentiful functionality.",
+        "description": "US invents jewel-covered construction in description; JP states special suit with plentiful functionality."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0637",
+      "item_id": 637,
+      "jp_record": {
+        "index": 130,
+        "item_id": 637,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2956608,
+        "name": {
+          "offset": 3560360,
+          "text": "皮ジャン",
+          "raw_hex": "94e7835783838393",
+          "pointer_offset": 2956624
+        },
+        "description": {
+          "offset": 3560360,
+          "text": "皮ジャン",
+          "raw_hex": "94e7835783838393",
+          "pointer_offset": 2956628
+        },
+        "model": {
+          "offset": 3553440,
+          "text": "item_0517_outer_a_pl01_map.imd",
+          "raw_hex": "6974656d5f303531375f6f757465725f615f706c30315f6d61702e696d64",
+          "pointer_offset": 2956652
+        }
+      },
+      "source_en_record": {
+        "index": 130,
+        "item_id": 637,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2958528,
+        "name": {
+          "offset": 3565528,
+          "text": "Leather Jacket",
+          "raw_hex": "4c656174686572204a61636b6574",
+          "pointer_offset": 2958544
+        },
+        "description": {
+          "offset": 3565552,
+          "text": "A leather jacket. ",
+          "raw_hex": "41206c656174686572206a61636b65742e20",
+          "pointer_offset": 2958548
+        },
+        "model": {
+          "offset": 3558448,
+          "text": "item_0517_outer_a_pl01_map.imd",
+          "raw_hex": "6974656d5f303531375f6f757465725f615f706c30315f6d61702e696d64",
+          "pointer_offset": 2958572
+        }
+      },
+      "jp_record_hex": "3a0c3a0c0100ffff7d02000001000000284346002843460000000000000001000100000001003a310000000020284600000000000000803f0000803fffffffff00000000e0e23c0000000000",
+      "us_record_hex": "3a0c3a0c0100ffff7d02000001000000585746007057460000000000000001000100000001003a3100000000b03b4600000000000000803f0000803fffffffff0000000060ea3c0000000000",
+      "target_en": {
+        "name": "Leather Jacket",
+        "description": "A leather jacket."
+      },
+      "reason": {
+        "name": "JP/US both simply leather jacket; retained, trailing whitespace trimmed.",
+        "description": "JP/US both simply leather jacket; retained, trailing whitespace trimmed."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0638",
+      "item_id": 638,
+      "jp_record": {
+        "index": 131,
+        "item_id": 638,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2956684,
+        "name": {
+          "offset": 3555376,
+          "text": "ジーンズ",
+          "raw_hex": "8357815b83938359",
+          "pointer_offset": 2956700
+        },
+        "description": {
+          "offset": 3555376,
+          "text": "ジーンズ",
+          "raw_hex": "8357815b83938359",
+          "pointer_offset": 2956704
+        },
+        "model": {
+          "offset": 3555232,
+          "text": "item_0522_pants_a_pl01_map.imd",
+          "raw_hex": "6974656d5f303532325f70616e74735f615f706c30315f6d61702e696d64",
+          "pointer_offset": 2956728
+        }
+      },
+      "source_en_record": {
+        "index": 131,
+        "item_id": 638,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2958604,
+        "name": {
+          "offset": 3565576,
+          "text": "Blue Jeans ",
+          "raw_hex": "426c7565204a65616e7320",
+          "pointer_offset": 2958620
+        },
+        "description": {
+          "offset": 3565600,
+          "text": "A pair of jeans.",
+          "raw_hex": "412070616972206f66206a65616e732e",
+          "pointer_offset": 2958624
+        },
+        "model": {
+          "offset": 3560080,
+          "text": "item_0522_pants_a_pl01_map.imd",
+          "raw_hex": "6974656d5f303532325f70616e74735f615f706c30315f6d61702e696d64",
+          "pointer_offset": 2958648
+        }
+      },
+      "jp_record_hex": "3b0c3b0c0100ffff7e02000001000000b02f4600b02f460000000000000001000100000001003a3100000000202f4600000000000000803f0000803fffffffff0000000020e33c0000000000",
+      "us_record_hex": "3b0c3b0c0100ffff7e0200000100000088574600a057460000000000000001000100000001003a310000000010424600000000000000803f0000803fffffffff00000000a0ea3c0000000000",
+      "target_en": {
+        "name": "Jeans",
+        "description": "A pair of jeans."
+      },
+      "reason": {
+        "name": "JP does not specify blue; retain jeans description but remove unsupported color in name.",
+        "description": "JP does not specify blue; retain jeans description but remove unsupported color in name."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0210",
+      "item_id": 210,
+      "jp_record": {
+        "index": 136,
+        "item_id": 210,
+        "category": 2,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2957064,
+        "name": {
+          "offset": 3560848,
+          "text": "ランドセルと縦笛",
+          "raw_hex": "838983938368835a838b82c68f63934a",
+          "pointer_offset": 2957080
+        },
+        "description": {
+          "offset": 3560880,
+          "text": "丈夫で長持ちが売り文句の\n皮製のランドセルと縦笛",
+          "raw_hex": "8fe4957682c592b78e9d82bf82aa948482e895b68be582cc0a94e790bb82cc838983938368835a838b82c68f63934a",
+          "pointer_offset": 2957084
+        },
+        "model": {
+          "offset": 3560928,
+          "text": "ITEM_0210_RUCK_RUNDSERU_WITH_TATEBUE_map.imd",
+          "raw_hex": "4954454d5f303231305f5255434b5f52554e44534552555f574954485f544154454255455f6d61702e696d64",
+          "pointer_offset": 2957108
+        }
+      },
+      "source_en_record": {
+        "index": 136,
+        "item_id": 210,
+        "category": 2,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2958984,
+        "name": {
+          "offset": 3566096,
+          "text": "School children's bag and recorder",
+          "raw_hex": "5363686f6f6c206368696c6472656e27732062616720616e64207265636f72646572",
+          "pointer_offset": 2959000
+        },
+        "description": {
+          "offset": 3566144,
+          "text": "A leather bag that is strong \nand will last long according to \nthe manufacturer, paired with \na recorder. ",
+          "raw_hex": "41206c656174686572206261672074686174206973207374726f6e67200a616e642077696c6c206c617374206c6f6e67206163636f7264696e6720746f200a746865206d616e7566616374757265722c207061697265642077697468200a61207265636f726465722e20",
+          "pointer_offset": 2959004
+        },
+        "model": {
+          "offset": 3566256,
+          "text": "ITEM_0210_RUCK_RUNDSERU_WITH_TATEBUE_map.imd",
+          "raw_hex": "4954454d5f303231305f5255434b5f52554e44534552555f574954485f544154454255455f6d61702e696d64",
+          "pointer_offset": 2959028
+        }
+      },
+      "jp_record_hex": "400c400c0100ffffd20000000200000010454600304546000000803f0100010000000000000031720400000060454600030000000000803f0000803fffffffff0000000098e33c0000000000",
+      "us_record_hex": "400c400c0100ffffd20000000200000090594600c05946000000803f01000100000000000000317204000000305a4600030000000000803f0000803fffffffff0000000018eb3c0000000000",
+      "target_en": {
+        "name": "School Backpack and Recorder",
+        "description": "A leather school backpack advertised as sturdy and long-lasting, paired with a recorder."
+      },
+      "reason": {
+        "name": "Restore school-backpack form, leather, advertised durability and recorder. Do not claim a specifically identified manufacturer.",
+        "description": "Restore school-backpack form, leather, advertised durability and recorder. Do not claim a specifically identified manufacturer."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0166",
+      "item_id": 166,
+      "jp_record": {
+        "index": 142,
+        "item_id": 166,
+        "category": 4,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2957520,
+        "name": {
+          "offset": 3561544,
+          "text": "医務室のカギ",
+          "raw_hex": "88e396b18eba82cc834a834d",
+          "pointer_offset": 2957536
+        },
+        "description": {
+          "offset": 3561568,
+          "text": "仮：医務室のカギ",
+          "raw_hex": "89bc814688e396b18eba82cc834a834d",
+          "pointer_offset": 2957540
+        },
+        "model": {
+          "offset": 3561600,
+          "text": "ITEM_0038_HANNYUU_KEY_A.imd",
+          "raw_hex": "4954454d5f303033385f48414e4e5955555f4b45595f412e696d64",
+          "pointer_offset": 2957564
+        }
+      },
+      "source_en_record": {
+        "index": 142,
+        "item_id": 166,
+        "category": 4,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2959440,
+        "name": {
+          "offset": 3566904,
+          "text": "Infirmary key",
+          "raw_hex": "496e6669726d617279206b6579",
+          "pointer_offset": 2959456
+        },
+        "description": {
+          "offset": 3566928,
+          "text": "Tentative: A key to the infirmary.",
+          "raw_hex": "54656e7461746976653a2041206b657920746f2074686520696e6669726d6172792e",
+          "pointer_offset": 2959460
+        },
+        "model": {
+          "offset": 3566976,
+          "text": "ITEM_0038_HANNYUU_KEY_A.imd",
+          "raw_hex": "4954454d5f303033385f48414e4e5955555f4b45595f412e696d64",
+          "pointer_offset": 2959484
+        }
+      },
+      "jp_record_hex": "460c460c0100ffffa600000004000000c8474600e04746000000803f000001000000000000002f720300000000484600010000000000003f0000003fffffffff000000000000000000000000",
+      "us_record_hex": "460c460c0100ffffa600000004000000b85c4600d05c46000000803f000001000000000000002f7203000000005d4600010000000000003f0000003fffffffff000000000000000000000000",
+      "target_en": {
+        "name": "Infirmary Key",
+        "description": "Tentative: A key to the infirmary."
+      },
+      "reason": {
+        "name": "Original仮 placeholder explicitly retained as Tentative; no claim that unfinished definition is runtime-used.",
+        "description": "Original仮 placeholder explicitly retained as Tentative; no claim that unfinished definition is runtime-used."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0038",
+      "item_id": 38,
+      "jp_record": {
+        "index": 143,
+        "item_id": 38,
+        "category": 4,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2957596,
+        "name": {
+          "offset": 3561632,
+          "text": "昇降機のカギ",
+          "raw_hex": "8fb88d7e8b4082cc834a834d",
+          "pointer_offset": 2957612
+        },
+        "description": {
+          "offset": 3561632,
+          "text": "昇降機のカギ",
+          "raw_hex": "8fb88d7e8b4082cc834a834d",
+          "pointer_offset": 2957616
+        },
+        "model": {
+          "offset": 3561648,
+          "text": "ITEM_0038_SHOUKOUKI_KEY.imd",
+          "raw_hex": "4954454d5f303033385f53484f554b4f554b495f4b45592e696d64",
+          "pointer_offset": 2957640
+        }
+      },
+      "source_en_record": {
+        "index": 143,
+        "item_id": 38,
+        "category": 4,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2959516,
+        "name": {
+          "offset": 3567008,
+          "text": "Elevator Key ",
+          "raw_hex": "456c657661746f72204b657920",
+          "pointer_offset": 2959532
+        },
+        "description": {
+          "offset": 3567024,
+          "text": "A key to the elevator.",
+          "raw_hex": "41206b657920746f2074686520656c657661746f722e",
+          "pointer_offset": 2959536
+        },
+        "model": {
+          "offset": 3567056,
+          "text": "ITEM_0038_SHOUKOUKI_KEY.imd",
+          "raw_hex": "4954454d5f303033385f53484f554b4f554b495f4b45592e696d64",
+          "pointer_offset": 2959560
+        }
+      },
+      "jp_record_hex": "470c470c0100ffff260000000400000020484600204846000000803f000000000000000000002f720300000030484600010000000000003f0000003fffffffff000000000000000000000000",
+      "us_record_hex": "470c470c0100ffff2600000004000000205d4600305d46000000803f000000000000000000002f7203000000505d4600010000000000003f0000003fffffffff000000000000000000000000",
+      "target_en": {
+        "name": "Elevator Key",
+        "description": "A key to the elevator."
+      },
+      "reason": {
+        "name": "US name and description match JP; retained with padding cleanup.",
+        "description": "US name and description match JP; retained with padding cleanup."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0073",
+      "item_id": 73,
+      "jp_record": {
+        "index": 144,
+        "item_id": 73,
+        "category": 4,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2957672,
+        "name": {
+          "offset": 3561680,
+          "text": "浴室のカギ",
+          "raw_hex": "97818eba82cc834a834d",
+          "pointer_offset": 2957688
+        },
+        "description": {
+          "offset": 3561696,
+          "text": "留置所の浴場のカギ",
+          "raw_hex": "97af92758f8a82cc97818fea82cc834a834d",
+          "pointer_offset": 2957692
+        },
+        "model": {
+          "offset": 3561728,
+          "text": "ITEM_0073_YOKUZYOU_KEY.imd",
+          "raw_hex": "4954454d5f303037335f594f4b555a594f555f4b45592e696d64",
+          "pointer_offset": 2957716
+        }
+      },
+      "source_en_record": {
+        "index": 144,
+        "item_id": 73,
+        "category": 4,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2959592,
+        "name": {
+          "offset": 3567088,
+          "text": "Shower Room Key ",
+          "raw_hex": "53686f77657220526f6f6d204b657920",
+          "pointer_offset": 2959608
+        },
+        "description": {
+          "offset": 3567120,
+          "text": "A key to the jail's shower room.",
+          "raw_hex": "41206b657920746f20746865206a61696c27732073686f77657220726f6f6d2e",
+          "pointer_offset": 2959612
+        },
+        "model": {
+          "offset": 3567168,
+          "text": "ITEM_0073_YOKUZYOU_KEY.imd",
+          "raw_hex": "4954454d5f303037335f594f4b555a594f555f4b45592e696d64",
+          "pointer_offset": 2959636
+        }
+      },
+      "jp_record_hex": "480c480c0100ffff490000000400000050484600604846000000803f000001000100000000002f720300000080484600010000000000803f0000803fffffffff000000000000000000000000",
+      "us_record_hex": "480c480c0100ffff4900000004000000705d4600905d46000000803f000001000100000000002f7203000000c05d4600010000000000803f0000803fffffffff000000000000000000000000",
+      "target_en": {
+        "name": "Bathing Room Key",
+        "description": "A key to the detention center's bathing room."
+      },
+      "reason": {
+        "name": "Restore detention-facility bathing area, not unproved showers-only facility.",
+        "description": "Restore detention-facility bathing area, not unproved showers-only facility."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0207",
+      "item_id": 207,
+      "jp_record": {
+        "index": 145,
+        "item_id": 207,
+        "category": 4,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2957748,
+        "name": {
+          "offset": 3561760,
+          "text": "車のカギ",
+          "raw_hex": "8ed482cc834a834d",
+          "pointer_offset": 2957764
+        },
+        "description": {
+          "offset": 3561776,
+          "text": "[PIL,2]聡の愛用した車のカギ\n車はマンション地下に駐車してある",
+          "raw_hex": "5b50494c2c325d918f82cc88a4977082b582bd8ed482cc834a834d0a8ed482cd837d8393835683878393926e89ba82c992938ed482b582c482a082e9",
+          "pointer_offset": 2957768
+        },
+        "model": {
+          "offset": 3561840,
+          "text": "item_0207_CAR_KEY.imd",
+          "raw_hex": "6974656d5f303230375f4341525f4b45592e696d64",
+          "pointer_offset": 2957792
+        }
+      },
+      "source_en_record": {
+        "index": 145,
+        "item_id": 207,
+        "category": 4,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2959668,
+        "name": {
+          "offset": 3567200,
+          "text": "Car Key ",
+          "raw_hex": "436172204b657920",
+          "pointer_offset": 2959684
+        },
+        "description": {
+          "offset": 3567216,
+          "text": "A key to David [PIL,2]'s car.\nThe car is in his condo basement.",
+          "raw_hex": "41206b657920746f204461766964205b50494c2c325d2773206361722e0a5468652063617220697320696e2068697320636f6e646f20626173656d656e742e",
+          "pointer_offset": 2959688
+        },
+        "model": {
+          "offset": 3567280,
+          "text": "item_0207_CAR_KEY.imd",
+          "raw_hex": "6974656d5f303230375f4341525f4b45592e696d64",
+          "pointer_offset": 2959712
+        }
+      },
+      "jp_record_hex": "490c490c0100ffffcf00000004000000a0484600b04846000000803f000001000100000000001b7205000000f0484600010000000000803f0000803fffffffff000000000000000000000000",
+      "us_record_hex": "490c490c0100ffffcf00000004000000e05d4600f05d46000000803f000001000100000000001b7205000000305e4600010000000000803f0000803fffffffff000000000000000000000000",
+      "target_en": {
+        "name": "Car Key",
+        "description": "The key to the car [PIL,2] Satoshi used regularly.\nThe car is parked in the apartment building's basement."
+      },
+      "reason": {
+        "name": "Retain exact PIL2 and project reading Satoshi, not US David; current S07/S12 partial fixed-name order confirmed by root. Restore regular use, parked state and apartment basement.",
+        "description": "Retain exact PIL2 and project reading Satoshi, not US David; current S07/S12 partial fixed-name order confirmed by root. Restore regular use, parked state and apartment basement."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0046",
+      "item_id": 46,
+      "jp_record": {
+        "index": 149,
+        "item_id": 46,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2958052,
+        "name": {
+          "offset": 3562144,
+          "text": "記念５００円硬貨",
+          "raw_hex": "8b4c944f8254824f824f897e8d6489dd",
+          "pointer_offset": 2958068
+        },
+        "description": {
+          "offset": 3562176,
+          "text": "５００円の価値がある硬貨だが\n記念の物なので自販機などでは使えない",
+          "raw_hex": "8254824f824f897e82cc89bf926c82aa82a082e98d6489dd82be82aa0a8b4c944f82cc95a882c882cc82c58ea994cc8b4082c882c782c582cd8e6782a682c882a2",
+          "pointer_offset": 2958072
+        },
+        "model": {
+          "offset": 3562256,
+          "text": "item_0046_COIN_500.imd",
+          "raw_hex": "6974656d5f303034365f434f494e5f3530302e696d64",
+          "pointer_offset": 2958096
+        }
+      },
+      "source_en_record": {
+        "index": 149,
+        "item_id": 46,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2959972,
+        "name": {
+          "offset": 3567616,
+          "text": "Commemorative 500 yen coin ",
+          "raw_hex": "436f6d6d656d6f726174697665203530302079656e20636f696e20",
+          "pointer_offset": 2959988
+        },
+        "description": {
+          "offset": 3567648,
+          "text": "A coin worth 500 yen. It cannot be used in vending machines, etc., though, because it is of a special commemorative edition. ",
+          "raw_hex": "4120636f696e20776f727468203530302079656e2e2049742063616e6e6f74206265207573656420696e2076656e64696e67206d616368696e65732c206574632e2c2074686f7567682c2062656361757365206974206973206f662061207370656369616c20636f6d6d656d6f7261746976652065646974696f6e2e20",
+          "pointer_offset": 2959992
+        },
+        "model": {
+          "offset": 3567776,
+          "text": "item_0046_COIN_500.imd",
+          "raw_hex": "6974656d5f303034365f434f494e5f3530302e696d64",
+          "pointer_offset": 2960016
+        }
+      },
+      "jp_record_hex": "4d0c4d0c0100ffff2e00000003000000204a4600404a46000000803f000001000000000000002e7206000000904a4600010000000000003f0000003fffffffff0000000018af480000000000",
+      "us_record_hex": "4d0c4d0c0100ffff2e00000003000000805f4600a05f46000000803f000001000000000000002e720600000020604600010000000000003f0000003fffffffff0000000098c3480000000000",
+      "target_en": {
+        "name": "Commemorative 500-Yen Coin",
+        "description": "A coin worth 500 yen. It cannot be used in vending machines, etc., though, because it is of a special commemorative edition."
+      },
+      "reason": {
+        "name": "US correctly preserves 500-yen value and commemorative reason for vending-machine exclusion; retained, name casing only.",
+        "description": "US correctly preserves 500-yen value and commemorative reason for vending-machine exclusion; retained, name casing only."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0021",
+      "item_id": 21,
+      "jp_record": {
+        "index": 150,
+        "item_id": 21,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2958128,
+        "name": {
+          "offset": 3562280,
+          "text": "輪ゴム",
+          "raw_hex": "97d683538380",
+          "pointer_offset": 2958144
+        },
+        "description": {
+          "offset": 3562288,
+          "text": "物を押さえつけ留めることができる\n扱いに便利な輪ゴム",
+          "raw_hex": "95a882f0899f82b382a682c282af97af82df82e982b182c682aa82c582ab82e90a88b582a282c995d6979882c897d683538380",
+          "pointer_offset": 2958148
+        },
+        "model": {
+          "offset": 3562352,
+          "text": "ITEM_0021_WAGOMU.imd",
+          "raw_hex": "4954454d5f303032315f5741474f4d552e696d64",
+          "pointer_offset": 2958172
+        }
+      },
+      "source_en_record": {
+        "index": 150,
+        "item_id": 21,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2960048,
+        "name": {
+          "offset": 3567800,
+          "text": "Rubber Band ",
+          "raw_hex": "5275626265722042616e6420",
+          "pointer_offset": 2960064
+        },
+        "description": {
+          "offset": 3567824,
+          "text": "A rubber band that is handy for\naffixing objects in place. ",
+          "raw_hex": "41207275626265722062616e6420746861742069732068616e647920666f720a6166666978696e67206f626a6563747320696e20706c6163652e20",
+          "pointer_offset": 2960068
+        },
+        "model": {
+          "offset": 3567888,
+          "text": "ITEM_0021_WAGOMU.imd",
+          "raw_hex": "4954454d5f303032315f5741474f4d552e696d64",
+          "pointer_offset": 2960092
+        }
+      },
+      "jp_record_hex": "4e0c4e0c0100ffff1500000003000000a84a4600b04a46000000803f000001000000000000002d7205000000f04a4600010000000000003f0000003fffffffff000000001caf480000000000",
+      "us_record_hex": "4e0c4e0c0100ffff150000000300000038604600506046000000803f000001000000000000002d720500000090604600010000000000003f0000003fffffffff000000009cc3480000000000",
+      "target_en": {
+        "name": "Rubber Band",
+        "description": "A rubber band that is handy for\naffixing objects in place."
+      },
+      "reason": {
+        "name": "US matches convenient rubber band fixing objects; retained.",
+        "description": "US matches convenient rubber band fixing objects; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0070",
+      "item_id": 70,
+      "jp_record": {
+        "index": 154,
+        "item_id": 70,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2958432,
+        "name": {
+          "offset": 3562640,
+          "text": "デッキブラシ",
+          "raw_hex": "83668362834c837583898356",
+          "pointer_offset": 2958448
+        },
+        "description": {
+          "offset": 3562656,
+          "text": "トイレの床をキレイにみがく\n清掃用のブラシ",
+          "raw_hex": "83678343838c82cc8fb082f0834c838c834382c982dd82aa82ad0a90b4917c977082cc837583898356",
+          "pointer_offset": 2958452
+        },
+        "model": {
+          "offset": 3562704,
+          "text": "ITEM_0070_DEKKIBURASI.imd",
+          "raw_hex": "4954454d5f303037305f44454b4b494255524153492e696d64",
+          "pointer_offset": 2958476
+        }
+      },
+      "source_en_record": {
+        "index": 154,
+        "item_id": 70,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2960352,
+        "name": {
+          "offset": 3568256,
+          "text": "Brush ",
+          "raw_hex": "427275736820",
+          "pointer_offset": 2960368
+        },
+        "description": {
+          "offset": 3568272,
+          "text": "A brush for cleaning floors.",
+          "raw_hex": "4120627275736820666f7220636c65616e696e6720666c6f6f72732e",
+          "pointer_offset": 2960372
+        },
+        "model": {
+          "offset": 3568304,
+          "text": "ITEM_0070_DEKKIBURASI.imd",
+          "raw_hex": "4954454d5f303037305f44454b4b494255524153492e696d64",
+          "pointer_offset": 2960396
+        }
+      },
+      "jp_record_hex": "520c520c0100ffff4600000003000000104c4600204c46000000404001000100010000000000327203000000504c4600030000000000803f0000803fffffffff000000002caf480000000000",
+      "us_record_hex": "520c520c0100ffff46000000030000000062460010624600000040400100010001000000000032720300000030624600030000000000803f0000803fffffffff00000000acc3480000000000",
+      "target_en": {
+        "name": "Deck Brush",
+        "description": "A cleaning brush for scrubbing toilet floors clean."
+      },
+      "reason": {
+        "name": "Restore deck brush/toilet-floor scrubbing purpose, not generic floor cleaning only.",
+        "description": "Restore deck brush/toilet-floor scrubbing purpose, not generic floor cleaning only."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0080",
+      "item_id": 80,
+      "jp_record": {
+        "index": 155,
+        "item_id": 80,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2958508,
+        "name": {
+          "offset": 3562736,
+          "text": "空き缶",
+          "raw_hex": "8bf382ab8aca",
+          "pointer_offset": 2958524
+        },
+        "description": {
+          "offset": 3562752,
+          "text": "中身の入っていない缶",
+          "raw_hex": "9286906782cc93fc82c182c482a282c882a28aca",
+          "pointer_offset": 2958528
+        },
+        "model": {
+          "offset": 3562784,
+          "text": "ITEM_0080_AKICAN.imd",
+          "raw_hex": "4954454d5f303038305f414b4943414e2e696d64",
+          "pointer_offset": 2958552
+        }
+      },
+      "source_en_record": {
+        "index": 155,
+        "item_id": 80,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2960428,
+        "name": {
+          "offset": 3568336,
+          "text": "Empty Can ",
+          "raw_hex": "456d7074792043616e20",
+          "pointer_offset": 2960444
+        },
+        "description": {
+          "offset": 3568352,
+          "text": "An empty aluminum can.",
+          "raw_hex": "416e20656d70747920616c756d696e756d2063616e2e",
+          "pointer_offset": 2960448
+        },
+        "model": {
+          "offset": 3568384,
+          "text": "ITEM_0080_AKICAN.imd",
+          "raw_hex": "4954454d5f303038305f414b4943414e2e696d64",
+          "pointer_offset": 2960472
+        }
+      },
+      "jp_record_hex": "530c530c0100ffff5000000003000000704c4600804c46000000803f00000100000000000000177203000000a04c4600030000000000803f0000803fffffffff0000000030af480000000000",
+      "us_record_hex": "530c530c0100ffff500000000300000050624600606246000000803f0000010000000000000017720300000080624600030000000000803f0000803fffffffff00000000b0c3480000000000",
+      "target_en": {
+        "name": "Empty Can",
+        "description": "A can with nothing inside."
+      },
+      "reason": {
+        "name": "JP only empty can, no US aluminum material claim.",
+        "description": "JP only empty can, no US aluminum material claim."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0081",
+      "item_id": 81,
+      "jp_record": {
+        "index": 156,
+        "item_id": 81,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2958584,
+        "name": {
+          "offset": 3562808,
+          "text": "スコップ",
+          "raw_hex": "8358835283628376",
+          "pointer_offset": 2958600
+        },
+        "description": {
+          "offset": 3562832,
+          "text": "地面を掘ったり土砂をよけたりする\n業務用の扱いやすいスコップ",
+          "raw_hex": "926e96ca82f08c4082c182bd82e893798dbb82f082e682af82bd82e882b782e90a8bc696b1977082cc88b582a282e282b782a28358835283628376",
+          "pointer_offset": 2958604
+        },
+        "model": {
+          "offset": 3562896,
+          "text": "ITEM_0081_SCOOP_A.imd",
+          "raw_hex": "4954454d5f303038315f53434f4f505f412e696d64",
+          "pointer_offset": 2958628
+        }
+      },
+      "source_en_record": {
+        "index": 156,
+        "item_id": 81,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2960504,
+        "name": {
+          "offset": 3568408,
+          "text": "Shovel ",
+          "raw_hex": "53686f76656c20",
+          "pointer_offset": 2960520
+        },
+        "description": {
+          "offset": 3568416,
+          "text": "A lightweight, easy-to-use shovel.",
+          "raw_hex": "41206c696768747765696768742c20656173792d746f2d7573652073686f76656c2e",
+          "pointer_offset": 2960524
+        },
+        "model": {
+          "offset": 3568464,
+          "text": "ITEM_0081_SCOOP_A.imd",
+          "raw_hex": "4954454d5f303038315f53434f4f505f412e696d64",
+          "pointer_offset": 2960548
+        }
+      },
+      "jp_record_hex": "540c540c0100ffff5100000003000000b84c4600d04c460000004040010001000100000000002f7204000000104d4600000000000000803f0000803fffffffff0000000034af480000000000",
+      "us_record_hex": "540c540c0100ffff510000000300000098624600a062460000004040010001000100000000002f7204000000d0624600000000000000803f0000803fffffffff00000000b4c3480000000000",
+      "target_en": {
+        "name": "Shovel",
+        "description": "An easy-to-use professional shovel for digging the ground and clearing away soil and sand."
+      },
+      "reason": {
+        "name": "Restore professional use, digging/clearing earth and sand; remove unmentioned lightweight claim.",
+        "description": "Restore professional use, digging/clearing earth and sand; remove unmentioned lightweight claim."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0097",
+      "item_id": 97,
+      "jp_record": {
+        "index": 158,
+        "item_id": 97,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2958736,
+        "name": {
+          "offset": 3563000,
+          "text": "コードリール",
+          "raw_hex": "8352815b8368838a815b838b",
+          "pointer_offset": 2958752
+        },
+        "description": {
+          "offset": 3563024,
+          "text": "遠い場所まで電気を引き込むことのできる\nドラムにまとめられたの長いコード",
+          "raw_hex": "899382a28fea8f8a82dc82c593648b4382f088f882ab8d9e82de82b182c682cc82c582ab82e90a83688389838082c982dc82c682df82e782ea82bd82cc92b782a28352815b8368",
+          "pointer_offset": 2958756
+        },
+        "model": {
+          "offset": 3563104,
+          "text": "ITEM_0097_DRUM_CORD_REEL.imd",
+          "raw_hex": "4954454d5f303039375f4452554d5f434f52445f5245454c2e696d64",
+          "pointer_offset": 2958780
+        }
+      },
+      "source_en_record": {
+        "index": 158,
+        "item_id": 97,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2960656,
+        "name": {
+          "offset": 3568600,
+          "text": "Cord Stand",
+          "raw_hex": "436f7264205374616e64",
+          "pointer_offset": 2960672
+        },
+        "description": {
+          "offset": 3568624,
+          "text": "A stand with reel that works great\nfor storing extension cords.",
+          "raw_hex": "41207374616e642077697468207265656c207468617420776f726b732067726561740a666f722073746f72696e6720657874656e73696f6e20636f7264732e",
+          "pointer_offset": 2960676
+        },
+        "model": {
+          "offset": 3568688,
+          "text": "ITEM_0097_DRUM_CORD_REEL.imd",
+          "raw_hex": "4954454d5f303039375f4452554d5f434f52445f5245454c2e696d64",
+          "pointer_offset": 2960700
+        }
+      },
+      "jp_record_hex": "560c560c0100ffff6100000003000000784d4600904d460000004040010001000100000000003a3100000000e04d4600030000000000803f0000803fffffffff000000003caf480000000000",
+      "us_record_hex": "560c560c0100ffff6100000003000000586346007063460000004040010001000100000000003a3100000000b0634600030000000000803f0000803fffffffff00000000bcc3480000000000",
+      "target_en": {
+        "name": "Cable Reel",
+        "description": "A long cable wound on a drum that can supply electricity to distant locations."
+      },
+      "reason": {
+        "name": "JP reel carries long cable to supply distant electricity; US storage-stand purpose is incomplete/wrong.",
+        "description": "JP reel carries long cable to supply distant electricity; US storage-stand purpose is incomplete/wrong."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0098",
+      "item_id": 98,
+      "jp_record": {
+        "index": 159,
+        "item_id": 98,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2958812,
+        "name": {
+          "offset": 3563136,
+          "text": "長いロープ",
+          "raw_hex": "92b782a2838d815b8376",
+          "pointer_offset": 2958828
+        },
+        "description": {
+          "offset": 3563152,
+          "text": "物を繋いだり縛ったりできる長いロープ\n",
+          "raw_hex": "95a882f08c7182a282be82e8949b82c182bd82e882c582ab82e992b782a2838d815b83760a",
+          "pointer_offset": 2958832
+        },
+        "model": {
+          "offset": 3563200,
+          "text": "ITEM_0098_LONG_ROPE.imd",
+          "raw_hex": "4954454d5f303039385f4c4f4e475f524f50452e696d64",
+          "pointer_offset": 2958856
+        }
+      },
+      "source_en_record": {
+        "index": 159,
+        "item_id": 98,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2960732,
+        "name": {
+          "offset": 3568720,
+          "text": "Long Rope ",
+          "raw_hex": "4c6f6e6720526f706520",
+          "pointer_offset": 2960748
+        },
+        "description": {
+          "offset": 3568736,
+          "text": "A long rope that can be used for\nconnecting and tying things together. ",
+          "raw_hex": "41206c6f6e6720726f706520746861742063616e206265207573656420666f720a636f6e6e656374696e6720616e64207479696e67207468696e677320746f6765746865722e20",
+          "pointer_offset": 2960752
+        },
+        "model": {
+          "offset": 3568816,
+          "text": "ITEM_0098_LONG_ROPE.imd",
+          "raw_hex": "4954454d5f303039385f4c4f4e475f524f50452e696d64",
+          "pointer_offset": 2960776
+        }
+      },
+      "jp_record_hex": "570c570c0100ffff6200000003000000004e4600104e460000004040010001000100000001003a3100000000404e4600030000000000803f0000803fffffffff0000000040af480000000000",
+      "us_record_hex": "570c570c0100ffff6200000003000000d0634600e063460000004040010001000100000001003a310000000030644600030000000000803f0000803fffffffff00000000c0c3480000000000",
+      "target_en": {
+        "name": "Long Rope",
+        "description": "A long rope that can be used for\nconnecting and tying things together."
+      },
+      "reason": {
+        "name": "US matches long rope/connecting/tying purposes; retained.",
+        "description": "US matches long rope/connecting/tying purposes; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0099",
+      "item_id": 99,
+      "jp_record": {
+        "index": 160,
+        "item_id": 99,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2958888,
+        "name": {
+          "offset": 3563224,
+          "text": "拡声器（電）",
+          "raw_hex": "8a6790ba8aed81699364816a",
+          "pointer_offset": 2958904
+        },
+        "description": {
+          "offset": 3563248,
+          "text": "声を遠くまで伝えることができる器械",
+          "raw_hex": "90ba82f0899382ad82dc82c5936082a682e982b182c682aa82c582ab82e98aed8a42",
+          "pointer_offset": 2958908
+        },
+        "model": {
+          "offset": 3563296,
+          "text": "ITEM_0099_KAKUSEIKI.imd",
+          "raw_hex": "4954454d5f303039395f4b414b555345494b492e696d64",
+          "pointer_offset": 2958932
+        }
+      },
+      "source_en_record": {
+        "index": 160,
+        "item_id": 99,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2960808,
+        "name": {
+          "offset": 3568840,
+          "text": "Bullhorn",
+          "raw_hex": "42756c6c686f726e",
+          "pointer_offset": 2960824
+        },
+        "description": {
+          "offset": 3568864,
+          "text": "A handheld device that contains a\nmicrophone and loudspeaker.",
+          "raw_hex": "412068616e6468656c6420646576696365207468617420636f6e7461696e7320610a6d6963726f70686f6e6520616e64206c6f7564737065616b65722e",
+          "pointer_offset": 2960828
+        },
+        "model": {
+          "offset": 3568928,
+          "text": "ITEM_0099_KAKUSEIKI.imd",
+          "raw_hex": "4954454d5f303039395f4b414b555345494b492e696d64",
+          "pointer_offset": 2960852
+        }
+      },
+      "jp_record_hex": "580c580c0100ffff6300000003000000584e4600704e460000004040010000000000000000003a3100000000a04e4600030000006666663f6666663f11000b000100000044af480000000000",
+      "us_record_hex": "580c580c0100ffff6300000003000000486446006064460000004040010000000000000000003a3100000000a0644600030000006666663f6666663f11000b0001000000c4c3480000000000",
+      "target_en": {
+        "name": "Electric Megaphone",
+        "description": "A device that lets your voice carry over long distances."
+      },
+      "reason": {
+        "name": "Restore explicit electric variant in name and transmission of voice over distance; do not invent component list.",
+        "description": "Restore explicit electric variant in name and transmission of voice over distance; do not invent component list."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0101",
+      "item_id": 101,
+      "jp_record": {
+        "index": 162,
+        "item_id": 101,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2959040,
+        "name": {
+          "offset": 3563416,
+          "text": "ノコギリ",
+          "raw_hex": "836d8352834d838a",
+          "pointer_offset": 2959056
+        },
+        "description": {
+          "offset": 3563440,
+          "text": "木材を切るために使えるノコギリ",
+          "raw_hex": "96d88dde82f090d882e982bd82df82c98e6782a682e9836d8352834d838a",
+          "pointer_offset": 2959060
+        },
+        "model": {
+          "offset": 3563472,
+          "text": "ITEM_0101_NOKOGIRI",
+          "raw_hex": "4954454d5f303130315f4e4f4b4f47495249",
+          "pointer_offset": 2959084
+        }
+      },
+      "source_en_record": {
+        "index": 162,
+        "item_id": 101,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2960960,
+        "name": {
+          "offset": 3569080,
+          "text": "Hand Saw ",
+          "raw_hex": "48616e642053617720",
+          "pointer_offset": 2960976
+        },
+        "description": {
+          "offset": 3569104,
+          "text": "A saw for cutting wood. ",
+          "raw_hex": "412073617720666f722063757474696e6720776f6f642e20",
+          "pointer_offset": 2960980
+        },
+        "model": {
+          "offset": 3569136,
+          "text": "ITEM_0101_NOKOGIRI",
+          "raw_hex": "4954454d5f303130315f4e4f4b4f47495249",
+          "pointer_offset": 2961004
+        }
+      },
+      "jp_record_hex": "5b0c5b0c0100ffff6500000003000000184f4600304f460000004040010001000000000000003a3100000000504f4600020000000000803f0000803fffffffff000000004caf480000000000",
+      "us_record_hex": "5b0c5b0c0100ffff6500000003000000386546005065460000004040010001000000000000003a310000000070654600020000000000803f0000803fffffffff00000000ccc3480000000000",
+      "target_en": {
+        "name": "Hand Saw",
+        "description": "A saw for cutting wood."
+      },
+      "reason": {
+        "name": "US matches hand saw for wood; retained.",
+        "description": "US matches hand saw for wood; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0102",
+      "item_id": 102,
+      "jp_record": {
+        "index": 163,
+        "item_id": 102,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2959116,
+        "name": {
+          "offset": 3563496,
+          "text": "ティーカップ",
+          "raw_hex": "83658342815b834a83628376",
+          "pointer_offset": 2959132
+        },
+        "description": {
+          "offset": 3563520,
+          "text": "ファミリーレストランに置いてあった\nおしゃれなティーカップ",
+          "raw_hex": "83748340837e838a815b838c835883678389839382c9927582a282c482a082c182bd0a82a882b582e182ea82c883658342815b834a83628376",
+          "pointer_offset": 2959136
+        },
+        "model": {
+          "offset": 3563584,
+          "text": "ITEM_0102_TEACUP.imd",
+          "raw_hex": "4954454d5f303130325f5445414355502e696d64",
+          "pointer_offset": 2959160
+        }
+      },
+      "source_en_record": {
+        "index": 163,
+        "item_id": 102,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2961036,
+        "name": {
+          "offset": 3569160,
+          "text": "Teacup ",
+          "raw_hex": "54656163757020",
+          "pointer_offset": 2961052
+        },
+        "description": {
+          "offset": 3569168,
+          "text": "A classy teacup that was used in\na family owned restaurant. ",
+          "raw_hex": "4120636c6173737920746561637570207468617420776173207573656420696e0a612066616d696c79206f776e65642072657374617572616e742e20",
+          "pointer_offset": 2961056
+        },
+        "model": {
+          "offset": 3569232,
+          "text": "ITEM_0102_TEACUP.imd",
+          "raw_hex": "4954454d5f303130325f5445414355502e696d64",
+          "pointer_offset": 2961080
+        }
+      },
+      "jp_record_hex": "5c0c5c0c0100ffff6600000003000000684f4600804f46000000803f000001000100000000003a3100000000c04f4600020000000000803f0000803fffffffff0000000050af480000000000",
+      "us_record_hex": "5c0c5c0c0100ffff660000000300000088654600906546000000803f000001000100000000003a3100000000d0654600020000000000803f0000803fffffffff00000000d0c3480000000000",
+      "target_en": {
+        "name": "Teacup",
+        "description": "A stylish teacup that was at a casual family restaurant."
+      },
+      "reason": {
+        "name": "JP family restaurant is not proof of family ownership; preserve stylish teacup and restaurant origin.",
+        "description": "JP family restaurant is not proof of family ownership; preserve stylish teacup and restaurant origin."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0103",
+      "item_id": 103,
+      "jp_record": {
+        "index": 164,
+        "item_id": 103,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2959192,
+        "name": {
+          "offset": 3563608,
+          "text": "ゴムホース",
+          "raw_hex": "83538380837a815b8358",
+          "pointer_offset": 2959208
+        },
+        "description": {
+          "offset": 3563632,
+          "text": "ゴムでできた長いホース",
+          "raw_hex": "8353838082c582c582ab82bd92b782a2837a815b8358",
+          "pointer_offset": 2959212
+        },
+        "model": {
+          "offset": 3563664,
+          "text": "ITEM_0103_HOSE.imd",
+          "raw_hex": "4954454d5f303130335f484f53452e696d64",
+          "pointer_offset": 2959236
+        }
+      },
+      "source_en_record": {
+        "index": 164,
+        "item_id": 103,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2961112,
+        "name": {
+          "offset": 3569256,
+          "text": "Rubber Hose ",
+          "raw_hex": "52756262657220486f736520",
+          "pointer_offset": 2961128
+        },
+        "description": {
+          "offset": 3569280,
+          "text": "A long, rubber hose. ",
+          "raw_hex": "41206c6f6e672c2072756262657220686f73652e20",
+          "pointer_offset": 2961132
+        },
+        "model": {
+          "offset": 3569312,
+          "text": "ITEM_0103_HOSE.imd",
+          "raw_hex": "4954454d5f303130335f484f53452e696d64",
+          "pointer_offset": 2961156
+        }
+      },
+      "jp_record_hex": "5d0c5d0c0100ffff6700000003000000d84f4600f04f460000004040010001000000000000003a310000000010504600020000000000803f0000803fffffffff0000000054af480000000000",
+      "us_record_hex": "5d0c5d0c0100ffff6700000003000000e86546000066460000004040010001000000000000003a310000000020664600020000000000803f0000803fffffffff00000000d4c3480000000000",
+      "target_en": {
+        "name": "Rubber Hose",
+        "description": "A long, rubber hose."
+      },
+      "reason": {
+        "name": "US matches long rubber hose; retained.",
+        "description": "US matches long rubber hose; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0104",
+      "item_id": 104,
+      "jp_record": {
+        "index": 165,
+        "item_id": 104,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2959268,
+        "name": {
+          "offset": 3563688,
+          "text": "ポリバケツ",
+          "raw_hex": "837c838a836f83508363",
+          "pointer_offset": 2959284
+        },
+        "description": {
+          "offset": 3563712,
+          "text": "ポリエチレン樹脂でできたバケツ",
+          "raw_hex": "837c838a83478360838c83938ef78e8982c582c582ab82bd836f83508363",
+          "pointer_offset": 2959288
+        },
+        "model": {
+          "offset": 3563744,
+          "text": "ITEM_0104_BAKETSU.imd",
+          "raw_hex": "4954454d5f303130345f42414b455453552e696d64",
+          "pointer_offset": 2959312
+        }
+      },
+      "source_en_record": {
+        "index": 165,
+        "item_id": 104,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2961188,
+        "name": {
+          "offset": 3569344,
+          "text": "Plastic Bucket ",
+          "raw_hex": "506c6173746963204275636b657420",
+          "pointer_offset": 2961204
+        },
+        "description": {
+          "offset": 3569360,
+          "text": "A bucket made of polyethylene resin.",
+          "raw_hex": "41206275636b6574206d616465206f6620706f6c79657468796c656e6520726573696e2e",
+          "pointer_offset": 2961208
+        },
+        "model": {
+          "offset": 3569408,
+          "text": "ITEM_0104_BAKETSU.imd",
+          "raw_hex": "4954454d5f303130345f42414b455453552e696d64",
+          "pointer_offset": 2961232
+        }
+      },
+      "jp_record_hex": "5e0c5e0c0100ffff680000000300000028504600405046000000803f010001000000000000003a310000000060504600020000000000803f0000803fffffffff0000000058af480000000000",
+      "us_record_hex": "5e0c5e0c0100ffff680000000300000040664600506646000000803f010001000000000000003a310000000080664600020000000000803f0000803fffffffff00000000d8c3480000000000",
+      "target_en": {
+        "name": "Plastic Bucket",
+        "description": "A bucket made of polyethylene resin."
+      },
+      "reason": {
+        "name": "US matches bucket and exact polyethylene resin; retained.",
+        "description": "US matches bucket and exact polyethylene resin; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0105",
+      "item_id": 105,
+      "jp_record": {
+        "index": 166,
+        "item_id": 105,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2959344,
+        "name": {
+          "offset": 3563768,
+          "text": "縦笛",
+          "raw_hex": "8f63934a",
+          "pointer_offset": 2959360
+        },
+        "description": {
+          "offset": 3563776,
+          "text": "懐かしい音色を奏でる\nソプラノリコーダー",
+          "raw_hex": "89f982a982b582a289b9904682f0917482c582e90a835c83768389836d838a8352815b835f815b",
+          "pointer_offset": 2959364
+        },
+        "model": {
+          "offset": 3563824,
+          "text": "ITEM_0105_TATEBUE.IMD",
+          "raw_hex": "4954454d5f303130355f544154454255452e494d44",
+          "pointer_offset": 2959388
+        }
+      },
+      "source_en_record": {
+        "index": 166,
+        "item_id": 105,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2961264,
+        "name": {
+          "offset": 3569432,
+          "text": "Horn",
+          "raw_hex": "486f726e",
+          "pointer_offset": 2961280
+        },
+        "description": {
+          "offset": 3569440,
+          "text": "A tubular wind instrument.",
+          "raw_hex": "4120747562756c61722077696e6420696e737472756d656e742e",
+          "pointer_offset": 2961284
+        },
+        "model": {
+          "offset": 3569472,
+          "text": "ITEM_0105_TATEBUE.IMD",
+          "raw_hex": "4954454d5f303130355f544154454255452e494d44",
+          "pointer_offset": 2961308
+        }
+      },
+      "jp_record_hex": "5f0c5f0c0100ffff690000000300000078504600805046000000803f00000100000000000000317205000000b0504600010000000000803f0000803f11000c00010000005caf480000000000",
+      "us_record_hex": "5f0c5f0c0100ffff690000000300000098664600a06646000000803f00000100000000000000317205000000c0664600010000000000803f0000803f11000c0001000000dcc3480000000000",
+      "target_en": {
+        "name": "Recorder",
+        "description": "A soprano recorder that plays nostalgic tones."
+      },
+      "reason": {
+        "name": "JP soprano recorder, not US generic horn; nostalgic tone preserved.",
+        "description": "JP soprano recorder, not US generic horn; nostalgic tone preserved."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0140",
+      "item_id": 140,
+      "jp_record": {
+        "index": 170,
+        "item_id": 140,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2959648,
+        "name": {
+          "offset": 3564192,
+          "text": "藤宮からの手紙",
+          "raw_hex": "93a18b7b82a982e782cc8ee88e86",
+          "pointer_offset": 2959664
+        },
+        "description": {
+          "offset": 3564192,
+          "text": "藤宮からの手紙",
+          "raw_hex": "93a18b7b82a982e782cc8ee88e86",
+          "pointer_offset": 2959668
+        },
+        "model": {
+          "offset": 3564208,
+          "text": "item_0140_FUJIMIYA_LETTER.imd",
+          "raw_hex": "6974656d5f303134305f46554a494d4959415f4c45545445522e696d64",
+          "pointer_offset": 2959692
+        }
+      },
+      "source_en_record": {
+        "index": 170,
+        "item_id": 140,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2961568,
+        "name": {
+          "offset": 3569872,
+          "text": "McMurrough Note",
+          "raw_hex": "4d634d7572726f756768204e6f7465",
+          "pointer_offset": 2961584
+        },
+        "description": {
+          "offset": 3569888,
+          "text": "A letter from McMurrough. ",
+          "raw_hex": "41206c65747465722066726f6d204d634d7572726f7567682e20",
+          "pointer_offset": 2961588
+        },
+        "model": {
+          "offset": 3569920,
+          "text": "item_0140_FUJIMIYA_LETTER.imd",
+          "raw_hex": "6974656d5f303134305f46554a494d4959415f4c45545445522e696d64",
+          "pointer_offset": 2961612
+        }
+      },
+      "jp_record_hex": "640c650c0100ffff8c000000030000002052460020524600000000000000000001000000000011720200000030524600000000000000803f0000803fffffffff000000006caf480000000000",
+      "us_record_hex": "640c650c0100ffff8c000000030000005068460060684600000000000000000001000000000011720200000080684600000000000000803f0000803fffffffff00000000ecc3480000000000",
+      "target_en": {
+        "name": "Letter from Fujimiya",
+        "description": "A letter from Fujimiya."
+      },
+      "reason": {
+        "name": "JP Fujimiya follows project glossary; no US McMurrough or invented given-name/relationship.",
+        "description": "JP Fujimiya follows project glossary; no US McMurrough or invented given-name/relationship."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0142",
+      "item_id": 142,
+      "jp_record": {
+        "index": 171,
+        "item_id": 142,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2959724,
+        "name": {
+          "offset": 3564240,
+          "text": "ペンチ",
+          "raw_hex": "837983938360",
+          "pointer_offset": 2959740
+        },
+        "description": {
+          "offset": 3564256,
+          "text": "細い針金なら難なく切れるペンチ",
+          "raw_hex": "8dd782a2906a8be082c882e793ef82c882ad90d882ea82e9837983938360",
+          "pointer_offset": 2959744
+        },
+        "model": {
+          "offset": 3564288,
+          "text": "item_0142_PENCHI.imd",
+          "raw_hex": "6974656d5f303134325f50454e4348492e696d64",
+          "pointer_offset": 2959768
+        }
+      },
+      "source_en_record": {
+        "index": 171,
+        "item_id": 142,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2961644,
+        "name": {
+          "offset": 3569952,
+          "text": "Pliers",
+          "raw_hex": "506c69657273",
+          "pointer_offset": 2961660
+        },
+        "description": {
+          "offset": 3569968,
+          "text": "A device that can easily cut thin wires. ",
+          "raw_hex": "412064657669636520746861742063616e20656173696c7920637574207468696e2077697265732e20",
+          "pointer_offset": 2961664
+        },
+        "model": {
+          "offset": 3570016,
+          "text": "item_0142_PENCHI.imd",
+          "raw_hex": "6974656d5f303134325f50454e4348492e696d64",
+          "pointer_offset": 2961688
+        }
+      },
+      "jp_record_hex": "660c660c0100ffff8e0000000300000050524600605246000000803f0000010001000000000033720400000080524600000000000000803f0000803fffffffff0000000070af480000000000",
+      "us_record_hex": "660c660c0100ffff8e00000003000000a0684600b06846000000803f00000100010000000000337204000000e0684600000000000000803f0000803fffffffff00000000f0c3480000000000",
+      "target_en": {
+        "name": "Pliers",
+        "description": "A pair of pliers that can easily cut thin wire."
+      },
+      "reason": {
+        "name": "US meaning retained with explicit pliers as subject, thin-wire cutting ability unchanged.",
+        "description": "US meaning retained with explicit pliers as subject, thin-wire cutting ability unchanged."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0143",
+      "item_id": 143,
+      "jp_record": {
+        "index": 172,
+        "item_id": 143,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2959800,
+        "name": {
+          "offset": 3561760,
+          "text": "車のカギ",
+          "raw_hex": "8ed482cc834a834d",
+          "pointer_offset": 2959816
+        },
+        "description": {
+          "offset": 3564320,
+          "text": "[PIL,2]聡の愛用した車のカギ",
+          "raw_hex": "5b50494c2c325d918f82cc88a4977082b582bd8ed482cc834a834d",
+          "pointer_offset": 2959820
+        },
+        "model": {
+          "offset": 3564352,
+          "text": "item_0143_KURUMA_NO_KAGI.imd",
+          "raw_hex": "6974656d5f303134335f4b5552554d415f4e4f5f4b4147492e696d64",
+          "pointer_offset": 2959844
+        }
+      },
+      "source_en_record": {
+        "index": 172,
+        "item_id": 143,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2961720,
+        "name": {
+          "offset": 3567200,
+          "text": "Car Key ",
+          "raw_hex": "436172204b657920",
+          "pointer_offset": 2961736
+        },
+        "description": {
+          "offset": 3570048,
+          "text": "David [PIL, 2]'s car key.",
+          "raw_hex": "4461766964205b50494c2c20325d277320636172206b65792e",
+          "pointer_offset": 2961740
+        },
+        "model": {
+          "offset": 3570080,
+          "text": "item_0143_KURUMA_NO_KAGI.imd",
+          "raw_hex": "6974656d5f303134335f4b5552554d415f4e4f5f4b4147492e696d64",
+          "pointer_offset": 2961764
+        }
+      },
+      "jp_record_hex": "670c670c0100ffff8f00000003000000a0484600a05246000000803f00000000010000000000147200000000c0524600000000000000803f0000803fffffffff0000000074af480000000000",
+      "us_record_hex": "670c670c0100ffff8f00000003000000e05d4600006946000000803f0000000001000000000014720000000020694600000000000000803f0000803fffffffff00000000f4c3480000000000",
+      "target_en": {
+        "name": "Car Key",
+        "description": "The key to the car [PIL,2] Satoshi used regularly."
+      },
+      "reason": {
+        "name": "Exact PIL2 preserved, Satoshi project reading; current partial fixed-name order confirmed by root. No new parked-location clause copied from distinct207.",
+        "description": "Exact PIL2 preserved, Satoshi project reading; current partial fixed-name order confirmed by root. No new parked-location clause copied from distinct207."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0144",
+      "item_id": 144,
+      "jp_record": {
+        "index": 173,
+        "item_id": 144,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2959876,
+        "name": {
+          "offset": 3564384,
+          "text": "六角レンチ",
+          "raw_hex": "985a8a70838c83938360",
+          "pointer_offset": 2959892
+        },
+        "description": {
+          "offset": 3564400,
+          "text": "車など大型機械に付いた\nボルトの取り外しに使う道具",
+          "raw_hex": "8ed482c882c791e58c5e8b408a4282c9957482a282bd0a837b838b836782cc8ee682e88a4f82b582c98e6782a493b98bef",
+          "pointer_offset": 2959896
+        },
+        "model": {
+          "offset": 3564464,
+          "text": "item_0144_ROKKAKU_RENCHI.imd",
+          "raw_hex": "6974656d5f303134345f524f4b4b414b555f52454e4348492e696d64",
+          "pointer_offset": 2959920
+        }
+      },
+      "source_en_record": {
+        "index": 173,
+        "item_id": 144,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2961796,
+        "name": {
+          "offset": 3570112,
+          "text": "Hex Key Wrench ",
+          "raw_hex": "486578204b6579205772656e636820",
+          "pointer_offset": 2961812
+        },
+        "description": {
+          "offset": 3570128,
+          "text": "A tool for removing bolts from\ncars and large machinery. ",
+          "raw_hex": "4120746f6f6c20666f722072656d6f76696e6720626f6c74732066726f6d0a6361727320616e64206c61726765206d616368696e6572792e20",
+          "pointer_offset": 2961816
+        },
+        "model": {
+          "offset": 3570192,
+          "text": "item_0144_ROKKAKU_RENCHI.imd",
+          "raw_hex": "6974656d5f303134345f524f4b4b414b555f52454e4348492e696d64",
+          "pointer_offset": 2961840
+        }
+      },
+      "jp_record_hex": "680c680c0100ffff9000000003000000e0524600f0524600000040400100000000000000000014720100000030534600030000000000803f0000803fffffffff0000000078af480000000000",
+      "us_record_hex": "680c680c0100ffff90000000030000004069460050694600000040400100000000000000000014720100000090694600030000000000803f0000803fffffffff00000000f8c3480000000000",
+      "target_en": {
+        "name": "Hex Key Wrench",
+        "description": "A tool for removing bolts from\ncars and large machinery."
+      },
+      "reason": {
+        "name": "US matches hex key and removal of bolts from cars/large machinery; retained.",
+        "description": "US matches hex key and removal of bolts from cars/large machinery; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0146",
+      "item_id": 146,
+      "jp_record": {
+        "index": 174,
+        "item_id": 146,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2959952,
+        "name": {
+          "offset": 3564496,
+          "text": "タバコ",
+          "raw_hex": "835e836f8352",
+          "pointer_offset": 2959968
+        },
+        "description": {
+          "offset": 3564512,
+          "text": "タバコの喫煙は\nあなたにとって肺癌の原因の１つとなります",
+          "raw_hex": "835e836f835282cc8b69898c82cd0a82a082c882bd82c982c682c182c494788ae082cc8cb488f682cc825082c282c682c882e882dc82b7",
+          "pointer_offset": 2959972
+        },
+        "model": {
+          "offset": 3564576,
+          "text": "item_0146_TABAKO.imd",
+          "raw_hex": "6974656d5f303134365f544142414b4f2e696d64",
+          "pointer_offset": 2959996
+        }
+      },
+      "source_en_record": {
+        "index": 174,
+        "item_id": 146,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2961872,
+        "name": {
+          "offset": 3570224,
+          "text": "Cigarette ",
+          "raw_hex": "43696761726574746520",
+          "pointer_offset": 2961888
+        },
+        "description": {
+          "offset": 3570240,
+          "text": "Smoking cigarettes is the leading\ncause of lung cancer.",
+          "raw_hex": "536d6f6b696e67206369676172657474657320697320746865206c656164696e670a6361757365206f66206c756e672063616e6365722e",
+          "pointer_offset": 2961892
+        },
+        "model": {
+          "offset": 3570304,
+          "text": "item_0146_TABAKO.imd",
+          "raw_hex": "6974656d5f303134365f544142414b4f2e696d64",
+          "pointer_offset": 2961916
+        }
+      },
+      "jp_record_hex": "690c690c0100ffff920000000300000050534600605346000000803f00000100010000000100147203000000a0534600000000000000803f0000803fffffffff000000007caf480000000000",
+      "us_record_hex": "690c690c0100ffff9200000003000000b0694600c06946000000803f00000100010000000100147203000000006a4600000000000000803f0000803fffffffff00000000fcc3480000000000",
+      "target_en": {
+        "name": "Cigarette",
+        "description": "Smoking cigarettes is one of the causes of lung cancer."
+      },
+      "reason": {
+        "name": "JP one cause, not US leading cause; preserve original warning as game text.",
+        "description": "JP one cause, not US leading cause; preserve original warning as game text."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0147",
+      "item_id": 147,
+      "jp_record": {
+        "index": 175,
+        "item_id": 147,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2960028,
+        "name": {
+          "offset": 3564600,
+          "text": "壊れた携帯電話",
+          "raw_hex": "89f382ea82bd8c6791d193649862",
+          "pointer_offset": 2960044
+        },
+        "description": {
+          "offset": 3564624,
+          "text": "特に使い道が無くなった携帯電話",
+          "raw_hex": "93c182c98e6782a293b982aa96b382ad82c882c182bd8c6791d193649862",
+          "pointer_offset": 2960048
+        },
+        "model": {
+          "offset": 3564656,
+          "text": "item_0147_KEITAIDENWA_BROKEN.imd",
+          "raw_hex": "6974656d5f303134375f4b454954414944454e57415f42524f4b454e2e696d64",
+          "pointer_offset": 2960072
+        }
+      },
+      "source_en_record": {
+        "index": 175,
+        "item_id": 147,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2961948,
+        "name": {
+          "offset": 3570328,
+          "text": "Broken Phone",
+          "raw_hex": "42726f6b656e2050686f6e65",
+          "pointer_offset": 2961964
+        },
+        "description": {
+          "offset": 3570352,
+          "text": "A cell phone that can no longer be used.",
+          "raw_hex": "412063656c6c2070686f6e6520746861742063616e206e6f206c6f6e67657220626520757365642e",
+          "pointer_offset": 2961968
+        },
+        "model": {
+          "offset": 3570400,
+          "text": "item_0147_KEITAIDENWA_BROKEN.imd",
+          "raw_hex": "6974656d5f303134375f4b454954414944454e57415f42524f4b454e2e696d64",
+          "pointer_offset": 2961992
+        }
+      },
+      "jp_record_hex": "6a0c6a0c0100ffff9300000003000000b8534600d05346000000803f00000100020000000000147204000000f0534600000000000000803f0000803fffffffff0000000080af480000000000",
+      "us_record_hex": "6a0c6a0c0100ffff9300000003000000186a4600306a46000000803f00000100020000000000147204000000606a4600000000000000803f0000803fffffffff0000000000c4480000000000",
+      "target_en": {
+        "name": "Broken Phone",
+        "description": "A cell phone with no particular use left."
+      },
+      "reason": {
+        "name": "JP no particular remaining use, not necessarily a broader technical claim about all possible operation.",
+        "description": "JP no particular remaining use, not necessarily a broader technical claim about all possible operation."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0148",
+      "item_id": 148,
+      "jp_record": {
+        "index": 176,
+        "item_id": 148,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2960104,
+        "name": {
+          "offset": 3564696,
+          "text": "携帯電話",
+          "raw_hex": "8c6791d193649862",
+          "pointer_offset": 2960120
+        },
+        "description": {
+          "offset": 3564720,
+          "text": "多機能を備えた最新式の携帯電話",
+          "raw_hex": "91bd8b40945c82f094f582a682bd8dc590568eae82cc8c6791d193649862",
+          "pointer_offset": 2960124
+        },
+        "model": {
+          "offset": 3564752,
+          "text": "item_0148_KEITAIDENWA.imd",
+          "raw_hex": "6974656d5f303134385f4b454954414944454e57412e696d64",
+          "pointer_offset": 2960148
+        }
+      },
+      "source_en_record": {
+        "index": 176,
+        "item_id": 148,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2962024,
+        "name": {
+          "offset": 3570440,
+          "text": "Cell Phone ",
+          "raw_hex": "43656c6c2050686f6e6520",
+          "pointer_offset": 2962040
+        },
+        "description": {
+          "offset": 3570464,
+          "text": "The latest model mobile phone that\noffers numerous functions. ",
+          "raw_hex": "546865206c6174657374206d6f64656c206d6f62696c652070686f6e6520746861740a6f6666657273206e756d65726f75732066756e6374696f6e732e20",
+          "pointer_offset": 2962044
+        },
+        "model": {
+          "offset": 3570528,
+          "text": "item_0148_KEITAIDENWA.imd",
+          "raw_hex": "6974656d5f303134385f4b454954414944454e57412e696d64",
+          "pointer_offset": 2962068
+        }
+      },
+      "jp_record_hex": "6b0c6b0c0100ffff940000000300000018544600305446000000803f0000000001000000000014720500000050544600000000000000803f0000803fffffffff0000000084af480000000000",
+      "us_record_hex": "6b0c6b0c0100ffff9400000003000000886a4600a06a46000000803f00000000010000000000147205000000e06a4600000000000000803f0000803fffffffff0000000004c4480000000000",
+      "target_en": {
+        "name": "Cell Phone",
+        "description": "The latest model mobile phone that\noffers numerous functions."
+      },
+      "reason": {
+        "name": "US latest model/multiple functions match JP; retained.",
+        "description": "US latest model/multiple functions match JP; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0149",
+      "item_id": 149,
+      "jp_record": {
+        "index": 177,
+        "item_id": 149,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2960180,
+        "name": {
+          "offset": 3564784,
+          "text": "チョコチョコスティック",
+          "raw_hex": "8360838783528360838783528358836583428362834e",
+          "pointer_offset": 2960196
+        },
+        "description": {
+          "offset": 3564816,
+          "text": "細長いクラッカーを\nチョコレートでコーティングしたお菓子",
+          "raw_hex": "8dd792b782a2834e83898362834a815b82f00a836083878352838c815b836782c58352815b836583428393834f82b582bd82a889d98e71",
+          "pointer_offset": 2960200
+        },
+        "model": {
+          "offset": 3564880,
+          "text": "item_0149_KERIKO_PAKKY.imd",
+          "raw_hex": "6974656d5f303134395f4b4552494b4f5f50414b4b592e696d64",
+          "pointer_offset": 2960224
+        }
+      },
+      "source_en_record": {
+        "index": 177,
+        "item_id": 149,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2962100,
+        "name": {
+          "offset": 3570560,
+          "text": "Pocky",
+          "raw_hex": "506f636b79",
+          "pointer_offset": 2962116
+        },
+        "description": {
+          "offset": 3570576,
+          "text": "A snack made of a thin strip of cracker coated with chocolate. ",
+          "raw_hex": "4120736e61636b206d616465206f662061207468696e207374726970206f6620637261636b657220636f6174656420776974682063686f636f6c6174652e20",
+          "pointer_offset": 2962120
+        },
+        "model": {
+          "offset": 3570640,
+          "text": "item_0149_KERIKO_PAKKY.imd",
+          "raw_hex": "6974656d5f303134395f4b4552494b4f5f50414b4b592e696d64",
+          "pointer_offset": 2962144
+        }
+      },
+      "jp_record_hex": "6c0c6c0c0100ffff950000000300000070544600905446000000803f00000100010000000100147206000000d0544600000000000000803f0000803fffffffff0000000088af480000000000",
+      "us_record_hex": "6c0c6c0c0100ffff9500000003000000006b4600106b46000000803f00000100010000000100147206000000506b4600000000000000803f0000803fffffffff0000000008c4480000000000",
+      "target_en": {
+        "name": "Choco-Choco Stick",
+        "description": "A snack made of long, thin crackers coated with chocolate."
+      },
+      "reason": {
+        "name": "Original fictional Choco-Choco name, not US real-world Pocky; long/thin/chocolate-coated cracker snack preserved. Project product-name rendering.",
+        "description": "Original fictional Choco-Choco name, not US real-world Pocky; long/thin/chocolate-coated cracker snack preserved. Project product-name rendering."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0150",
+      "item_id": 150,
+      "jp_record": {
+        "index": 178,
+        "item_id": 150,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2960256,
+        "name": {
+          "offset": 3564912,
+          "text": "アヒルの折畳み傘",
+          "raw_hex": "83418371838b82cc90dc8ff482dd8e50",
+          "pointer_offset": 2960272
+        },
+        "description": {
+          "offset": 3564944,
+          "text": "取っ手のフックのデザインがかわいい\n携帯に便利な傘",
+          "raw_hex": "8ee682c18ee882cc83748362834e82cc836683558343839382aa82a982ed82a282a20a8c6791d182c995d6979882c88e50",
+          "pointer_offset": 2960276
+        },
+        "model": {
+          "offset": 3565008,
+          "text": "item_0150_AHIRU_KASA.imd",
+          "raw_hex": "6974656d5f303135305f41484952555f4b4153412e696d64",
+          "pointer_offset": 2960300
+        }
+      },
+      "source_en_record": {
+        "index": 178,
+        "item_id": 150,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2962176,
+        "name": {
+          "offset": 3570672,
+          "text": "Duck-type foldable umbrella ",
+          "raw_hex": "4475636b2d7479706520666f6c6461626c6520756d6272656c6c6120",
+          "pointer_offset": 2962192
+        },
+        "description": {
+          "offset": 3570704,
+          "text": "A convenient umbrella to carry. The handle has a pretty hook. ",
+          "raw_hex": "4120636f6e76656e69656e7420756d6272656c6c6120746f2063617272792e205468652068616e646c652068617320612070726574747920686f6f6b2e20",
+          "pointer_offset": 2962196
+        },
+        "model": {
+          "offset": 3570768,
+          "text": "item_0150_AHIRU_KASA.imd",
+          "raw_hex": "6974656d5f303135305f41484952555f4b4153412e696d64",
+          "pointer_offset": 2962220
+        }
+      },
+      "jp_record_hex": "6d0c6d0c0100ffff9600000003000000f0544600105546000000803f0000000001000000000015720000000050554600000000000000803f0000803fffffffff000000008caf480000000000",
+      "us_record_hex": "6d0c6d0c0100ffff9600000003000000706b4600906b46000000803f00000000010000000000157200000000d06b4600000000000000803f0000803fffffffff000000000cc4480000000000",
+      "target_en": {
+        "name": "Duck Folding Umbrella",
+        "description": "An easy-to-carry umbrella with a cute hook-shaped handle."
+      },
+      "reason": {
+        "name": "Restore duck/folding form in name and portability/cute hooked handle in description.",
+        "description": "Restore duck/folding form in name and portability/cute hooked handle in description."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0163",
+      "item_id": 163,
+      "jp_record": {
+        "index": 187,
+        "item_id": 163,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2960940,
+        "name": {
+          "offset": 3565776,
+          "text": "校旗",
+          "raw_hex": "8d5a8af8",
+          "pointer_offset": 2960956
+        },
+        "description": {
+          "offset": 3565792,
+          "text": "富坂商業高校の学章が\n大きくプリントされた旗",
+          "raw_hex": "95788de28fa48bc68d828d5a82cc8a778fcd82aa0a91e582ab82ad8376838a8393836782b382ea82bd8af8",
+          "pointer_offset": 2960960
+        },
+        "model": {
+          "offset": 3565840,
+          "text": "item_0163_KOUKI.imd",
+          "raw_hex": "6974656d5f303136335f4b4f554b492e696d64",
+          "pointer_offset": 2960984
+        }
+      },
+      "source_en_record": {
+        "index": 187,
+        "item_id": 163,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2962860,
+        "name": {
+          "offset": 3571664,
+          "text": "School Flag ",
+          "raw_hex": "5363686f6f6c20466c616720",
+          "pointer_offset": 2962876
+        },
+        "description": {
+          "offset": 3571680,
+          "text": "A flag with the school emblem of\nDel Ray High School. ",
+          "raw_hex": "4120666c6167207769746820746865207363686f6f6c20656d626c656d206f660a44656c205261792048696768205363686f6f6c2e20",
+          "pointer_offset": 2962880
+        },
+        "model": {
+          "offset": 3571744,
+          "text": "item_0163_KOUKI.imd",
+          "raw_hex": "6974656d5f303136335f4b4f554b492e696d64",
+          "pointer_offset": 2962904
+        }
+      },
+      "jp_record_hex": "760c760c0100ffffa3000000030000005058460060584600000040400100000001000000000016720200000090584600000000000000803f0000803fffffffff00000000b0af480000000000",
+      "us_record_hex": "760c760c0100ffffa300000003000000506f4600606f46000000404001000000010000000000167202000000a06f4600000000000000803f0000803fffffffff0000000030c4480000000000",
+      "target_en": {
+        "name": "School Flag",
+        "description": "A flag with the emblem of Tomisaka Commercial High School printed large on it."
+      },
+      "reason": {
+        "name": "Restore full Tomisaka Commercial High School name and large printed emblem, consistent current S18 authorities.",
+        "description": "Restore full Tomisaka Commercial High School name and large printed emblem, consistent current S18 authorities."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0190",
+      "item_id": 190,
+      "jp_record": {
+        "index": 192,
+        "item_id": 190,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2961320,
+        "name": {
+          "offset": 3566240,
+          "text": "寄集めのオール",
+          "raw_hex": "8af18f5782df82cc8349815b838b",
+          "pointer_offset": 2961336
+        },
+        "description": {
+          "offset": 3566256,
+          "text": "いくつかの道具を組み立てて作り上げた\nボートの推進力を生み出すオール",
+          "raw_hex": "82a282ad82c282a982cc93b98bef82f0916782dd97a782c482c48dec82e88fe382b082bd0a837b815b836782cc9084906997cd82f090b682dd8f6f82b78349815b838b",
+          "pointer_offset": 2961340
+        },
+        "model": {
+          "offset": 3566336,
+          "text": "item_0190_YOSEATUME_OAR.imd",
+          "raw_hex": "6974656d5f303139305f594f53454154554d455f4f41522e696d64",
+          "pointer_offset": 2961364
+        }
+      },
+      "source_en_record": {
+        "index": 192,
+        "item_id": 190,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2963240,
+        "name": {
+          "offset": 3572176,
+          "text": "Assembled Oar",
+          "raw_hex": "417373656d626c6564204f6172",
+          "pointer_offset": 2963256
+        },
+        "description": {
+          "offset": 3572192,
+          "text": "An oar made by assembling several items.",
+          "raw_hex": "416e206f6172206d61646520627920617373656d626c696e67207365766572616c206974656d732e",
+          "pointer_offset": 2963260
+        },
+        "model": {
+          "offset": 3572240,
+          "text": "item_0190_YOSEATUME_OAR.imd",
+          "raw_hex": "6974656d5f303139305f594f53454154554d455f4f41522e696d64",
+          "pointer_offset": 2963284
+        }
+      },
+      "jp_record_hex": "7c0c7c0c0100ffffbe00000003000000205a4600305a46000000803f010000000100000000001a7202000000805a4600010000000000803f0000803fffffffff00000000c4af480000000000",
+      "us_record_hex": "7c0c7c0c0100ffffbe0000000300000050714600607146000000803f010000000100000000001a720200000090714600010000000000803f0000803fffffffff0000000044c4480000000000",
+      "target_en": {
+        "name": "Assembled Oar",
+        "description": "An oar assembled from several tools to propel a boat."
+      },
+      "reason": {
+        "name": "Restore several tools and propelling a boat, not merely generic assembled items.",
+        "description": "Restore several tools and propelling a boat, not merely generic assembled items."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0193",
+      "item_id": 193,
+      "jp_record": {
+        "index": 194,
+        "item_id": 193,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2961472,
+        "name": {
+          "offset": 3566472,
+          "text": "ダンボールの壁",
+          "raw_hex": "835f8393837b815b838b82cc95c7",
+          "pointer_offset": 2961488
+        },
+        "description": {
+          "offset": 3566496,
+          "text": "ダンボールを再利用して組み立てた\n風除けに使える大きな壁",
+          "raw_hex": "835f8393837b815b838b82f08dc49798977082b582c4916782dd97a782c482bd0a95978f9c82af82c98e6782a682e991e582ab82c895c7",
+          "pointer_offset": 2961492
+        },
+        "model": {
+          "offset": 3566560,
+          "text": "item_0193_DANBORU_NO_KABE.imd",
+          "raw_hex": "6974656d5f303139335f44414e424f52555f4e4f5f4b4142452e696d64",
+          "pointer_offset": 2961516
+        }
+      },
+      "source_en_record": {
+        "index": 194,
+        "item_id": 193,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2963392,
+        "name": {
+          "offset": 3572392,
+          "text": "Cardboard Wall",
+          "raw_hex": "43617264626f6172642057616c6c",
+          "pointer_offset": 2963408
+        },
+        "description": {
+          "offset": 3572416,
+          "text": "A large wall designed to block wind. \nIt was assembled from used cardboard.",
+          "raw_hex": "41206c617267652077616c6c2064657369676e656420746f20626c6f636b2077696e642e200a49742077617320617373656d626c65642066726f6d20757365642063617264626f6172642e",
+          "pointer_offset": 2963412
+        },
+        "model": {
+          "offset": 3572496,
+          "text": "item_0193_DANBORU_NO_KABE.imd",
+          "raw_hex": "6974656d5f303139335f44414e424f52555f4e4f5f4b4142452e696d64",
+          "pointer_offset": 2963436
+        }
+      },
+      "jp_record_hex": "7e0c7e0c0100ffffc100000003000000085b4600205b46000000803f010001000200000001001c7202000000605b4600000000000000803f0000803fffffffff00000000ccaf480000000000",
+      "us_record_hex": "7e0c7e0c0100ffffc10000000300000028724600407246000000803f010001000200000001001c720200000090724600000000000000803f0000803fffffffff000000004cc4480000000000",
+      "target_en": {
+        "name": "Cardboard Wall",
+        "description": "A large wall designed to block wind.\nIt was assembled from used cardboard."
+      },
+      "reason": {
+        "name": "US exactly preserves reused cardboard and large windbreak wall; retained.",
+        "description": "US exactly preserves reused cardboard and large windbreak wall; retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0194",
+      "item_id": 194,
+      "jp_record": {
+        "index": 195,
+        "item_id": 194,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2961548,
+        "name": {
+          "offset": 3566592,
+          "text": "欠けたサファイア",
+          "raw_hex": "8c8782af82bd83548374834083438341",
+          "pointer_offset": 2961564
+        },
+        "description": {
+          "offset": 3566624,
+          "text": "欠けてさえいなければそれなりに…",
+          "raw_hex": "8c8782af82c482b382a682a282c882af82ea82ce82bb82ea82c882e882c98163",
+          "pointer_offset": 2961568
+        },
+        "model": {
+          "offset": 3566672,
+          "text": "item_0194_JEWEL_C.imd",
+          "raw_hex": "6974656d5f303139345f4a4557454c5f432e696d64",
+          "pointer_offset": 2961592
+        }
+      },
+      "source_en_record": {
+        "index": 195,
+        "item_id": 194,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2963468,
+        "name": {
+          "offset": 3572528,
+          "text": "Flawed Sapphire",
+          "raw_hex": "466c61776564205361707068697265",
+          "pointer_offset": 2963484
+        },
+        "description": {
+          "offset": 3572544,
+          "text": "A pretty gem that would be very\nvaluable if not chipped...",
+          "raw_hex": "41207072657474792067656d207468617420776f756c6420626520766572790a76616c7561626c65206966206e6f7420636869707065642e2e2e",
+          "pointer_offset": 2963488
+        },
+        "model": {
+          "offset": 3572608,
+          "text": "item_0194_JEWEL_C.imd",
+          "raw_hex": "6974656d5f303139345f4a4557454c5f432e696d64",
+          "pointer_offset": 2963512
+        }
+      },
+      "jp_record_hex": "7f0c7f0c0100ffffc200000003000000805b4600a05b460000000000000000000000000000001b7200000000d05b4600030000000000003f0000003fffffffff00000000d0af480000000000",
+      "us_record_hex": "7f0c7f0c0100ffffc200000003000000b0724600c072460000000000000000000000000000001b720000000000734600030000000000003f0000003fffffffff0000000050c4480000000000",
+      "target_en": {
+        "name": "Chipped Sapphire",
+        "description": "If only it weren't chipped, it would be worth something..."
+      },
+      "reason": {
+        "name": "Chipped rather than vague flawed; preserve conditional incomplete appraisal without US very-valuable embellishment.",
+        "description": "Chipped rather than vague flawed; preserve conditional incomplete appraisal without US very-valuable embellishment."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0197",
+      "item_id": 197,
+      "jp_record": {
+        "index": 198,
+        "item_id": 197,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2961776,
+        "name": {
+          "offset": 3566904,
+          "text": "真紅のルビー",
+          "raw_hex": "905e8d6782cc838b8372815b",
+          "pointer_offset": 2961792
+        },
+        "description": {
+          "offset": 3566928,
+          "text": "別名　辛苦のルビー\nどす黒い赤色",
+          "raw_hex": "95ca96bc814090688bea82cc838b8372815b0a82c782b78d9582a290d49046",
+          "pointer_offset": 2961796
+        },
+        "model": {
+          "offset": 3566960,
+          "text": "item_0197_JEWEL_D.imd",
+          "raw_hex": "6974656d5f303139375f4a4557454c5f442e696d64",
+          "pointer_offset": 2961820
+        }
+      },
+      "source_en_record": {
+        "index": 198,
+        "item_id": 197,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2963696,
+        "name": {
+          "offset": 3572872,
+          "text": "Crimson Ruby",
+          "raw_hex": "4372696d736f6e2052756279",
+          "pointer_offset": 2963712
+        },
+        "description": {
+          "offset": 3572896,
+          "text": "A gem known as the \"Ruby of Pain\"\nbecause of its dark red coloring. ",
+          "raw_hex": "412067656d206b6e6f776e20617320746865202252756279206f66205061696e220a62656361757365206f6620697473206461726b2072656420636f6c6f72696e672e20",
+          "pointer_offset": 2963716
+        },
+        "model": {
+          "offset": 3572976,
+          "text": "item_0197_JEWEL_D.imd",
+          "raw_hex": "6974656d5f303139375f4a4557454c5f442e696d64",
+          "pointer_offset": 2963740
+        }
+      },
+      "jp_record_hex": "820c820c0100ffffc500000003000000b85c4600d05c460000000000000000000000000000001c7205000000f05c4600030000000000003f0000003fffffffff00000000dcaf480000000000",
+      "us_record_hex": "820c820c0100ffffc500000003000000087446002074460000000000000000000000000000001c720500000070744600030000000000003f0000003fffffffff000000005cc4480000000000",
+      "target_en": {
+        "name": "Crimson Ruby",
+        "description": "Also known as the \"Ruby of Pain.\"\nIts color is a dark, blackish red."
+      },
+      "reason": {
+        "name": "US Ruby of Pain usable for辛苦 nickname; remove invented because causal link, preserve separate dark-blackish red statement.",
+        "description": "US Ruby of Pain usable for辛苦 nickname; remove invented because causal link, preserve separate dark-blackish red statement."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0198",
+      "item_id": 198,
+      "jp_record": {
+        "index": 199,
+        "item_id": 198,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2961852,
+        "name": {
+          "offset": 3566984,
+          "text": "大きなダイヤ",
+          "raw_hex": "91e582ab82c8835f83438384",
+          "pointer_offset": 2961868
+        },
+        "description": {
+          "offset": 3567008,
+          "text": "永遠に結ばれんとする強い意志が宿る",
+          "raw_hex": "8969899382c98c8b82ce82ea82f182c682b782e98bad82a288d38e7582aa8f6882e9",
+          "pointer_offset": 2961872
+        },
+        "model": {
+          "offset": 3567056,
+          "text": "item_0198_JEWEL_E.imd",
+          "raw_hex": "6974656d5f303139385f4a4557454c5f452e696d64",
+          "pointer_offset": 2961896
+        }
+      },
+      "source_en_record": {
+        "index": 199,
+        "item_id": 198,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2963772,
+        "name": {
+          "offset": 3573000,
+          "text": "Large Diamond",
+          "raw_hex": "4c61726765204469616d6f6e64",
+          "pointer_offset": 2963788
+        },
+        "description": {
+          "offset": 3573024,
+          "text": "A large diamond that customarily\nrepresents a couple's everlasting love.",
+          "raw_hex": "41206c61726765206469616d6f6e64207468617420637573746f6d6172696c790a726570726573656e7473206120636f75706c65277320657665726c617374696e67206c6f76652e",
+          "pointer_offset": 2963792
+        },
+        "model": {
+          "offset": 3573104,
+          "text": "item_0198_JEWEL_E.imd",
+          "raw_hex": "6974656d5f303139385f4a4557454c5f452e696d64",
+          "pointer_offset": 2963816
+        }
+      },
+      "jp_record_hex": "830c830c0100ffffc600000003000000085d4600205d460000000000000000000000000000001c7206000000505d4600030000000000003f0000003fffffffff00000000e0af480000000000",
+      "us_record_hex": "830c830c0100ffffc60000000300000088744600a074460000000000000000000000000000001c7206000000f0744600030000000000003f0000003fffffffff0000000060c4480000000000",
+      "target_en": {
+        "name": "Large Diamond",
+        "description": "It is imbued with a strong will to be joined together forever."
+      },
+      "reason": {
+        "name": "JP strong intent/resolve dwelling in gem, not generalized custom/couple-love assertion in US.",
+        "description": "JP strong intent/resolve dwelling in gem, not generalized custom/couple-love assertion in US."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    }
+  ]
+}

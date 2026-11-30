@@ -1,0 +1,76 @@
+{
+  "status": "2095_22_item_names_code_and_resource_preflight_accepted_runtime_unverified",
+  "reviewer": "independent C",
+  "scope": "Stable2095 snapshot:6S01+16S02 item names only; prior2073 preserved. Historical2079 initial snapshot superseded by explicit root2095scope.",
+  "checks_reference": "item_names_2095_preflight.json",
+  "source_and_layout_checks": {
+    "old_frozen_entries_unchanged": 2073,
+    "S01_new_names": 6,
+    "S02_new_names": 16,
+    "total_new_names": 22,
+    "active_entries": 2095
+  },
+  "guard_R03": {
+    "status": "closed",
+    "method": "Independent original two-unit cross-profile repro now rejects mismatched B hash with Layout group evidence does not approve. Global map hash comparison is independent of member assigned profile."
+  },
+  "pixel_postcheck": {
+    "formula": "step_i=max(floor(stepX/2),ceil(metric_i*quad/24)); end=sum(step_i excluding last)+quad",
+    "actual": "All22 current laid targets exact hashed, fresh source resolved, one-row plain ASCII. Quad15 step15 budget133.",
+    "minimum_actual_margin_px": 10,
+    "independent_boundary_checks": [
+      {
+        "glyph": "i",
+        "count": 15,
+        "right_px": 127,
+        "accepted": true
+      },
+      {
+        "glyph": "i",
+        "count": 16,
+        "right_px": 135,
+        "accepted": false
+      },
+      {
+        "glyph": "W",
+        "count": 8,
+        "right_px": 127,
+        "accepted": true
+      },
+      {
+        "glyph": "W",
+        "count": 9,
+        "right_px": 143,
+        "accepted": false
+      }
+    ]
+  },
+  "tests": "27 catalog/resolver tests passed independently at current code. Full227 earlier root tests not claimed repeated by reviewer.",
+  "preflight": {
+    "API": "build_chapter1.prepare(spec)",
+    "writes": false,
+    "bank_bytes": 79928,
+    "ELF_SHA256": "88fad833afbe34cb92703dc93438c1b5781684aa8577ee2da28dc175e293002a"
+  },
+  "snapshot_sha256": {
+    "C:/Users/Endiny/workspace/zzt2/translation/recipes/en_current.json": "94ed4f2b1f87f83a8e934a52fb6d04a59c4eae03df55df94535c82ff0f6d0226",
+    "C:/Users/Endiny/workspace/zzt2/translation/layout/en_profiles.json": "c5e99de270795e403e75261d54193354e7f0a7a28076893dd4a11216334f64b4",
+    "C:/Users/Endiny/workspace/zzt2/translation/bindings/en_catalog.json": "0d0dcd4588e25a282c719c16f7e8e9c40f1c2a54be14d716163261d085ba6cb9",
+    "C:/Users/Endiny/workspace/zzt2/translation/bindings/en_frozen_layouts.json": "8b6df9e1e6b2dd96c9058a2a4e26a30ac312983ea9c5d25700c4323525127454",
+    "scripts/en_catalog.py": "4df5d9a62057783344bf3c5e532bd4f91b7e8baf93ef966a0e597c4914170f54",
+    "scripts/build_chapter1.py": "16b30ee79198e798422cee31c53165f7ff913de9f5d1d90a75173aaf57f9368c",
+    "translation/catalogs/en/segments/S01/items.po": "e06472b347d54586dd78409440dd23a17cb1dea20ae41375cb8178d5e37e1ad7",
+    "translation/catalogs/en/segments/S02/items.po": "65cf2843a39dedc594c062d99736a281566fe93ad68c2042491e5795a53116d7"
+  },
+  "snapshot_unchanged_after_check": true,
+  "old_baseline": "All2073 instructions still exact frozen allowlist hashes, profile hashes unchanged, original normalized PO text unchanged. New22 instructions explicitly profile mode.",
+  "layout_limit": "Acceptance limited to compiler/static133px list case evidence; actual runtime and other panels pending. Names share catalog pointers across consumers, so no claim all inventory/crafting/give windows fit.",
+  "scene_menu_status": "Previous choice12918 profile/prompt hold unchanged by this receipt. New all-style message not independently reviewed here.",
+  "code_changed": false,
+  "PO_changed": false,
+  "profile_changed_by_reviewer": false,
+  "recipe_changed_by_reviewer": false,
+  "ISO_written_by_reviewer": false,
+  "runtime_verified": false,
+  "next": "Root owns ISO build and full byte/readback validation. User fresh launch/playtest remains required; retain item descriptions/docs/remaining scene as explicit pending scope."
+}

@@ -1,0 +1,443 @@
+{
+  "scope": "Independent source/code/arithmetic review of all8 original template proposal and exact2options12918. No target/profile/ISO changes.",
+  "status": "conditional_arithmetic_pass_source_load_identity_hold",
+  "reviewer": "independent C",
+  "integration_allowed": false,
+  "definitions": [
+    {
+      "style": 0,
+      "source": "extracted/jp/disc/SLPS_256.06",
+      "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+      "config_VA": 4065456,
+      "template_VA": 4066400,
+      "quad": [
+        24,
+        24
+      ],
+      "step": [
+        24,
+        26
+      ],
+      "rawguards_verified": true
+    },
+    {
+      "style": 1,
+      "source": "extracted/jp/disc/SLPS_256.06",
+      "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+      "config_VA": 4066144,
+      "template_VA": 4067392,
+      "quad": [
+        24,
+        24
+      ],
+      "step": [
+        24,
+        24
+      ],
+      "rawguards_verified": true
+    },
+    {
+      "style": 2,
+      "source": "extracted/jp/disc/SLPS_256.06",
+      "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+      "config_VA": 4066144,
+      "template_VA": 4067392,
+      "quad": [
+        24,
+        24
+      ],
+      "step": [
+        24,
+        24
+      ],
+      "rawguards_verified": true
+    },
+    {
+      "style": 3,
+      "source": "extracted/jp/disc/SLPS_256.06",
+      "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+      "config_VA": 4066880,
+      "template_VA": 4067392,
+      "quad": [
+        24,
+        24
+      ],
+      "step": [
+        24,
+        24
+      ],
+      "rawguards_verified": true
+    },
+    {
+      "style": 4,
+      "source": "extracted/jp/disc/SLPS_256.06",
+      "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+      "config_VA": 4068016,
+      "template_VA": 4068272,
+      "quad": [
+        24,
+        24
+      ],
+      "step": [
+        24,
+        32
+      ],
+      "rawguards_verified": true
+    },
+    {
+      "style": 5,
+      "source": "extracted/jp/disc/SLPS_256.06",
+      "source_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+      "config_VA": 4067136,
+      "template_VA": 4067392,
+      "quad": [
+        24,
+        24
+      ],
+      "step": [
+        24,
+        24
+      ],
+      "rawguards_verified": true
+    },
+    {
+      "style": 6,
+      "source": "extracted/jp/archives/ROOT/OVERLAY/DISC/GAMERESULT.BIN",
+      "source_sha256": "d39996ee13db8a67cc0f6cbc7c569ead9d4521cca529c5cda30b10be3d63c651",
+      "config_VA": 7638112,
+      "template_VA": 7638512,
+      "quad": [
+        22,
+        22
+      ],
+      "step": [
+        22,
+        22
+      ],
+      "rawguards_verified": true
+    },
+    {
+      "style": 7,
+      "source": "extracted/jp/archives/ROOT/OVERLAY/DISC/CMPSMENU.BIN",
+      "source_sha256": "1e27fdb407799eb1d656e61a3f06fa6c0c1f3cad53f8192065e2074a607f9570",
+      "config_VA": 7576080,
+      "template_VA": 7576336,
+      "quad": [
+        20,
+        20
+      ],
+      "step": [
+        20,
+        30
+      ],
+      "rawguards_verified": true
+    }
+  ],
+  "conditional_geometry": [
+    {
+      "style": 0,
+      "quad": 24,
+      "stepX": 24,
+      "stepY": 26,
+      "viewport_px": 432,
+      "max_end_px": 429,
+      "margin_px": 3,
+      "source_rows": 2,
+      "EN_rows": 2,
+      "arithmetic_pass": true,
+      "configuration_loaded_in_S01_proven": true,
+      "resident_config_only_not_actual_style_claim": true,
+      "options": [
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+          "native_measure": 9,
+          "native_end": 228,
+          "scaled_end": 240
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+          "native_measure": 18,
+          "native_end": 408,
+          "scaled_end": 429
+        }
+      ]
+    },
+    {
+      "style": 1,
+      "quad": 24,
+      "stepX": 24,
+      "stepY": 24,
+      "viewport_px": 432,
+      "max_end_px": 429,
+      "margin_px": 3,
+      "source_rows": 2,
+      "EN_rows": 2,
+      "arithmetic_pass": true,
+      "configuration_loaded_in_S01_proven": true,
+      "resident_config_only_not_actual_style_claim": true,
+      "options": [
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+          "native_measure": 9,
+          "native_end": 228,
+          "scaled_end": 240
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+          "native_measure": 18,
+          "native_end": 408,
+          "scaled_end": 429
+        }
+      ]
+    },
+    {
+      "style": 2,
+      "quad": 24,
+      "stepX": 24,
+      "stepY": 24,
+      "viewport_px": 432,
+      "max_end_px": 429,
+      "margin_px": 3,
+      "source_rows": 2,
+      "EN_rows": 2,
+      "arithmetic_pass": true,
+      "configuration_loaded_in_S01_proven": true,
+      "resident_config_only_not_actual_style_claim": true,
+      "options": [
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+          "native_measure": 9,
+          "native_end": 228,
+          "scaled_end": 240
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+          "native_measure": 18,
+          "native_end": 408,
+          "scaled_end": 429
+        }
+      ]
+    },
+    {
+      "style": 3,
+      "quad": 24,
+      "stepX": 24,
+      "stepY": 24,
+      "viewport_px": 432,
+      "max_end_px": 429,
+      "margin_px": 3,
+      "source_rows": 2,
+      "EN_rows": 2,
+      "arithmetic_pass": true,
+      "configuration_loaded_in_S01_proven": true,
+      "resident_config_only_not_actual_style_claim": true,
+      "options": [
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+          "native_measure": 9,
+          "native_end": 228,
+          "scaled_end": 240
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+          "native_measure": 18,
+          "native_end": 408,
+          "scaled_end": 429
+        }
+      ]
+    },
+    {
+      "style": 4,
+      "quad": 24,
+      "stepX": 24,
+      "stepY": 32,
+      "viewport_px": 432,
+      "max_end_px": 429,
+      "margin_px": 3,
+      "source_rows": 2,
+      "EN_rows": 2,
+      "arithmetic_pass": true,
+      "configuration_loaded_in_S01_proven": true,
+      "resident_config_only_not_actual_style_claim": true,
+      "options": [
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+          "native_measure": 9,
+          "native_end": 228,
+          "scaled_end": 240
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+          "native_measure": 18,
+          "native_end": 408,
+          "scaled_end": 429
+        }
+      ]
+    },
+    {
+      "style": 5,
+      "quad": 24,
+      "stepX": 24,
+      "stepY": 24,
+      "viewport_px": 432,
+      "max_end_px": 429,
+      "margin_px": 3,
+      "source_rows": 2,
+      "EN_rows": 2,
+      "arithmetic_pass": true,
+      "configuration_loaded_in_S01_proven": true,
+      "resident_config_only_not_actual_style_claim": true,
+      "options": [
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+          "native_measure": 9,
+          "native_end": 228,
+          "scaled_end": 240
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+          "native_measure": 18,
+          "native_end": 408,
+          "scaled_end": 429
+        }
+      ]
+    },
+    {
+      "style": 6,
+      "quad": 22,
+      "stepX": 22,
+      "stepY": 22,
+      "viewport_px": 396,
+      "max_end_px": 395,
+      "margin_px": 1,
+      "source_rows": 2,
+      "EN_rows": 2,
+      "arithmetic_pass": true,
+      "configuration_loaded_in_S01_proven": false,
+      "resident_config_only_not_actual_style_claim": false,
+      "options": [
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+          "native_measure": 9,
+          "native_end": 209,
+          "scaled_end": 221
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+          "native_measure": 18,
+          "native_end": 374,
+          "scaled_end": 395
+        }
+      ]
+    },
+    {
+      "style": 7,
+      "quad": 20,
+      "stepX": 20,
+      "stepY": 30,
+      "viewport_px": 360,
+      "max_end_px": 360,
+      "margin_px": 0,
+      "source_rows": 2,
+      "EN_rows": 2,
+      "arithmetic_pass": true,
+      "configuration_loaded_in_S01_proven": false,
+      "resident_config_only_not_actual_style_claim": false,
+      "options": [
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+          "native_measure": 9,
+          "native_end": 190,
+          "scaled_end": 201
+        },
+        {
+          "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+          "native_measure": 18,
+          "native_end": 340,
+          "scaled_end": 360
+        }
+      ]
+    }
+  ],
+  "exact_current_PO_targets": [
+    {
+      "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+      "laid_UTF8_SHA256": "d317936bca29e64744ac664e628743386e9e7334c7716564b8602843c5a11d24",
+      "JP": "藤宮さんの言うことはもっともだ",
+      "EN": "Fujimiya is right."
+    },
+    {
+      "unit": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+      "laid_UTF8_SHA256": "ba414fddd7ebf065621adf1d7f946d50808611484e3984ab26f8cc76488aab25",
+      "JP": "余計なことを言いやがって…",
+      "EN": "You just had to run your mouth..."
+    }
+  ],
+  "direct_menu_consumer_closure": {
+    "source_menus": 11,
+    "shared_occurrences": {
+      "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0": [
+        76056
+      ],
+      "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0": [
+        76056
+      ]
+    },
+    "scope": "Listed direct S01 menu consumers only; not claim every possible indirect runtime reference."
+  },
+  "findings": [
+    {
+      "id": "CHOICE12918-ALL8-R01",
+      "type": "source_loaded_overlay_identity",
+      "status": "hold_unresolved",
+      "detail_ru": "Style6 config/template по таблице ELF находятся в VA748C60/748DF0. Автор подставляет байты GAMERESULT.BIN с loadbase743B80, но фактически проверяемый M1_02_00.BIN имеет тот же loadbase и покрывает эти адреса. Его байты config+44 не являются [1,25,30,22,22,22,...]. Таким образом all8 original templates не равны all8 допустимым фактическим конфигурациям при загруженном S01. Требуется доказательство невозможности выбора6/7 в этомcase либо происхождения и сохранения копии настоящей конфигурации; число style0..7 само по себе не доказывает содержимое overlay-памяти.",
+      "style6_author_source": "extracted/jp/archives/ROOT/OVERLAY/DISC/GAMERESULT.BIN",
+      "S01_source": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_02_00.BIN",
+      "shared_load_base": 7617408,
+      "config_VA": 7638112,
+      "template_VA": 7638512,
+      "S01_VA_range": [
+        7617408,
+        8093440
+      ],
+      "GAMERESULT_config_first7": [
+        1,
+        25,
+        30,
+        22,
+        22,
+        22,
+        22
+      ],
+      "S01_same_VA_first7": [
+        604307749,
+        201662812,
+        0,
+        272629779,
+        0,
+        604242212,
+        201592916
+      ],
+      "GAMERESULT_config_guard_SHA256": "22820cd8169f98d82a9d36126acb03763421662c107a86ec23777a6c85d8d1d0",
+      "S01_same_VA_config_SHA256": "4f14b104e6f6c10d33b8bd2efd180a161986106ea32e4eebd293599d45eca0e9",
+      "does_not_claim_actual_style6_selected": true
+    }
+  ],
+  "prompt_status": "MES494 remains separate hold; this does not constitute full EN menu.",
+  "author_script_assessment": "Deterministically chooses source file from style<6/==6/==7, not an independently established loaded overlay identity. Source hashes/raw guards and arithmetic are valid for chosen files. No trace that those bytes occupy the runtime config VA during case12918. Does not address all stale/corrupt memory states; no need to claim such states occur.",
+  "input_SHA256": {
+    "translation\\reviews\\S01-integration-layout\\all_native_styles_evidence.json": "9c5d1c44ff4b9071995c3bb2ee87053cbbb8390f5f58fb2e6a702a3c1c738ff7",
+    "translation\\reviews\\S01-integration-layout\\probe_all_native_styles.py": "47c54820237cc725c4d1559664f0dbdc6281c1e51e99b99157b55c0cfb686052",
+    "translation\\reviews\\S01-integration-layout\\all_choice_groups_screening.json": "1ff7d5561b577cf584858b60f5d38162875e1dae2e1db6b0e82e6c8865dcb24f",
+    "translation\\reviews\\S01-integration-layout\\choice_12918_profile_evidence.json": "aa0f18809aa4338070e803d9b931409cbd5bb72fb2444119b304f7439ebb27ec",
+    "scripts/imenu_spacing_patch.py": "b679b306e95c482541d86eacfc8d36d67b8d24622986de3c785df760f9555982",
+    "SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "M1_02_00.BIN": "52fdffef8bf3a8769d727fc2f1731a8b459d09862ef35c8caf67aa3877749215"
+  },
+  "minimum_conditional_margin_px": 0,
+  "runtime_verified": false,
+  "profile_assigned": false,
+  "recipe_changed": false,
+  "ISO_written": false,
+  "next": "Root keeps options on hold until source mode / overlay identity gap is independently resolved. Other item-name integration can continue."
+}

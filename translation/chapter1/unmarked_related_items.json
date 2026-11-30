@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "scope": "New item0088/title/readable guide and separate scene stepladder evidence discovered during unmarked/NPC translation; no invented inventory ID.",
+  "source_catalog": "analysis/items/global_catalog.json",
+  "source_command": "catalog_items.check_manual(export_catalog(), Path(...))",
+  "items": [
+    {
+      "key": "ITEM_0088",
+      "item_id": 88,
+      "global_table_index": 250,
+      "category": 11,
+      "model": "ITEM_0088_MAP_BURARI_TOMISAKA.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2965728,
+      "jp": {
+        "name": "ぶらりートミサカ",
+        "description": "ぶらりートミサカ"
+      },
+      "source_en": {
+        "name": "Del Ray Guide",
+        "description": "Del Ray visitors' guide."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2967648,
+      "fields": {
+        "name": {
+          "offset": 3570976,
+          "pointer_offset": 2965744,
+          "source_en_offset": 3577616,
+          "source_en_pointer_offset": 2967664
+        },
+        "description": {
+          "offset": 3570976,
+          "pointer_offset": 2965748,
+          "source_en_offset": 3577632,
+          "source_en_pointer_offset": 2967668
+        }
+      },
+      "target_en": {
+        "name": "Tomisaka Stroll",
+        "description": "Tomisaka Stroll"
+      },
+      "reason": "ぶらり передаёт непринуждённую прогулку/путешествие; A Stroll Around Tomisaka — естественный английский перевод заголовка без добавления достопримечательностей, оценок или рекламного слогана. Модель BURARI_TOMISAKA подтверждает связь с исходным названием, но не требует оставлять японское слово Burari в английском тексте. Описание в JP повторяет название и сохраняется таким же.",
+      "availability_status": "dialogue_related_candidate",
+      "evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 973888,
+          "jp": "[C,11]ぶらりートミサカ[C,15]を受け取った",
+          "kind": "textual_receipt_not_spawn_proof",
+          "runtime_verified": false
+        }
+      ],
+      "meaning_status": "meaning_checked",
+      "field_meaning_status": {
+        "name": "meaning_checked",
+        "description": "meaning_checked"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "title_status": "project_title_translation",
+      "proposed_translated_title": {
+        "target_en": "Tomisaka Stroll",
+        "status": "selected_project_title_after_independent_review",
+        "reason": "ぶらり conveys a casual stroll or outing; Tomisaka is the city. This renders the sense of the title without adding attractions, recommendations or invented claims. The elongated mark in the JP title is a title styling choice; an official English title is not established."
+      },
+      "independent_review": "unmarked_escape_ascent_title_meaning_and_sources_2026-11-27"
+    }
+  ],
+  "documents": [
+    {
+      "key": "ITEM_0088:read",
+      "item_id": 88,
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "offset": 3536912,
+      "pointer_offsets": [
+        2937108
+      ],
+      "jp": "ぶらりートミサカ\n\n特集：\n韮沢で迎えるクリスマス！",
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_offset": 3538832,
+      "source_en_pointer_offsets": [
+        2939028
+      ],
+      "source_en": "Del Ray Guidebook\n\nEditor's Pick: \nCelebrate Christmas in Downtown Geo!",
+      "target_en": "Tomisaka Stroll\n\nFeature:\nCelebrate Christmas in Nirasawa!",
+      "reason": "Сохранён весь краткий JP-документ: название, 特集 и Рождество в 韮沢. US Editor's Pick заменено на Feature; Downtown Geo заменено исходным топонимом Nirasawa. US Celebrate Christmas соответствует функции заголовка 迎えるクリスマス и переиспользовано. Независимая проверка: заголовок переведён A Stroll Around Tomisaka; остальное сохранено после чтения JP и US.",
+      "pairing_status": "same_document_subject_and_structure_meaning_checked",
+      "record_offset": 2937104,
+      "source_en_record_offset": 2939024,
+      "record_metadata_hex": "ffff0001000000000000000000000000000000000000000000000000",
+      "meaning_status": "meaning_checked_name_proposed",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "name_reading_status": "Nirasawa remains proposed; the title is a project English translation, not an asserted official English title.",
+      "title_status": "project_title_translation",
+      "independent_review": "unmarked_escape_ascent_full_short_document_review_2026-11-27"
+    }
+  ],
+  "inventory_ui": [],
+  "world_props": [
+    {
+      "key": "WORLD_PROP:M1_01_00:KYATATSU",
+      "original_ja": "脚立",
+      "target_en": "Stepladder",
+      "global_item_id": null,
+      "global_identity_status": "no_global_item_definition_identified_by_name_or_exact_model_search",
+      "reason": "Глобальный набор392предметов не дал определения脚立 по JP-имени, US-stepladder и модели kyatatu/kyatatsu. Сценические ресурсы обозначают отдельный объект; инвентарныйID не выводится из имени файла и не заменяется ID152縄バシゴ.",
+      "availability_status": "dialogue_and_scene_resource_presence_not_spawn_proof",
+      "dialogue_evidence": {
+        "file": "AREA01.BIN",
+        "id": "MES_NPC102_A01_023_VTALK",
+        "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+        "offset": 107056,
+        "pointer_offsets": [
+          78692
+        ],
+        "jp": "[C,11]脚立[C,15]がなかったか？",
+        "jp_raw_hex": "5b432c31315d8b7297a75b432c31355d82aa82c882a982c182bd82a98148",
+        "source_text": "[C,11]脚立[C,15]がなかったか？"
+      },
+      "resource_evidence": [
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 923760,
+          "expected_ascii": "a1_1_locker_kyatatu_fusagi_msh.IMD",
+          "kind": "scene_resource_name_not_inventory_identity"
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 923808,
+          "expected_ascii": "kyatatu_fusagi_a1_1_msh.IMD",
+          "kind": "scene_resource_name_not_inventory_identity"
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 926928,
+          "expected_ascii": "a1_1_kyatatu_move.IMD",
+          "kind": "scene_resource_name_not_inventory_identity"
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 926960,
+          "expected_ascii": "a1_1_kyatatu_2_msh.IMD",
+          "kind": "scene_resource_name_not_inventory_identity"
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 926992,
+          "expected_ascii": "a1_1_kyatatu.IMD",
+          "kind": "scene_resource_name_not_inventory_identity"
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 950816,
+          "expected_ascii": "Motpack_01_01_00_KYATATSU_NOBORI_PL01",
+          "kind": "scene_resource_name_not_inventory_identity"
+        },
+        {
+          "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_01_00.BIN",
+          "offset": 952736,
+          "expected_ascii": "Motpack_01_01_00_KYATATSU_PL01",
+          "kind": "scene_resource_name_not_inventory_identity"
+        }
+      ],
+      "related_translated_record": "M1_01_00.BIN:record@0x000A3D60",
+      "related_translation_source": "translation/chapter1/unmarked_banquet.json",
+      "similar_but_distinct_global_item": {
+        "key": "ITEM_0152",
+        "jp": "縄バシゴ",
+        "reason": "Rope ladder; different JP name and model, already catalogued. It is not evidence that the stepladder is item152."
+      },
+      "meaning_status": "draft",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    }
+  ],
+  "open_questions": [
+    "No inventory ID is established for the stepladder. Scene-resource presence and NPC mention do not prove its spawn conditions."
+  ]
+}

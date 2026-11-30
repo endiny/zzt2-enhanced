@@ -1,0 +1,75 @@
+{
+  "stage": "document_ID_correction_pending_independent_review",
+  "renamed_documents": [
+    {
+      "source": "translation/segments/S08/items.json",
+      "old_key": "ITEM_0066:read",
+      "new_key": "ITEM_0168:read",
+      "record_offset": 2937392,
+      "JP_and_EN_bodies_unchanged": true
+    },
+    {
+      "source": "translation/segments/S12/items.json",
+      "old_key": "ITEM_0145:read",
+      "new_key": "ITEM_0264:read",
+      "record_offset": 2937520,
+      "JP_and_EN_bodies_unchanged": true
+    }
+  ],
+  "new_item_fields": [
+    {
+      "source": "translation/segments/S08/items.json",
+      "key": "ITEM_0168:name",
+      "jp": "メッセージカード",
+      "source_en": "Message Card ",
+      "target_en": "Message Card"
+    },
+    {
+      "source": "translation/segments/S08/items.json",
+      "key": "ITEM_0168:description",
+      "jp": "メッセージカード",
+      "source_en": "A message card. ",
+      "target_en": "A message card."
+    },
+    {
+      "source": "translation/segments/S12/items.json",
+      "key": "ITEM_0264:name",
+      "jp": "[PIL,2]兄の手紙",
+      "source_en": "David's Letter",
+      "target_en": "Letter from [PIL,2]'s Older Brother"
+    },
+    {
+      "source": "translation/segments/S12/items.json",
+      "key": "ITEM_0264:description",
+      "jp": "[PIL,2]聡からの手紙",
+      "source_en": "A letter from David [PIL,2].",
+      "target_en": "A letter from [PIL,2] Satoshi."
+    }
+  ],
+  "new_literal_read": {
+    "source": "translation/segments/S07/items.json",
+    "key": "ITEM_0145:read",
+    "record_offset": 2937936,
+    "JP_target_identical": true
+  },
+  "manifest_changes": [
+    {
+      "segment": "S10",
+      "doc_alias": "ITEM_0066:read->ITEM_0168:read",
+      "new_external_item": "ITEM_0168"
+    },
+    {
+      "segment": "S14",
+      "doc_alias": "ITEM_0066:read->ITEM_0168:read",
+      "new_external_item": "ITEM_0168"
+    },
+    {
+      "segment": "S12",
+      "new_external_document": "ITEM_0145:read@S07"
+    },
+    {
+      "segment": "S23",
+      "new_external_document": "ITEM_0145:read@S07"
+    }
+  ]
+}

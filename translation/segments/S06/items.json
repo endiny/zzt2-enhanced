@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "segment": "S06",
+  "scope": "Four model candidates,eightfields; availability unconfirmed.",
+  "items": [
+    {
+      "key": "ITEM_0559",
+      "item_id": 559,
+      "global_table_index": 98,
+      "category": 1,
+      "model": "item_0559_shoes_f_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2954176,
+      "jp": {
+        "name": "猟師のブーツ",
+        "description": "けものの皮で作られた\n暖かい男性用のブーツ"
+      },
+      "source_en": {
+        "name": "Hunting Boots",
+        "description": "A warm, sturdy pair of men's boots\nthat are made of thick leather."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2956096,
+      "fields": {
+        "name": {
+          "offset": 3557232,
+          "pointer_offset": 2954192,
+          "source_en_offset": 3561984,
+          "source_en_pointer_offset": 2956112,
+          "jp_raw_hex": "97c28e7482cc8375815b8363",
+          "source_en_raw_hex": "48756e74696e6720426f6f7473"
+        },
+        "description": {
+          "offset": 3557248,
+          "pointer_offset": 2954196,
+          "source_en_offset": 3562000,
+          "source_en_pointer_offset": 2956116,
+          "jp_raw_hex": "82af82e082cc82cc94e782c58dec82e782ea82bd0a926782a982a2926a90ab977082cc8375815b8363",
+          "source_en_raw_hex": "41207761726d2c207374757264792070616972206f66206d656e277320626f6f74730a7468617420617265206d616465206f6620746869636b206c6561746865722e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0559",
+        "item_id": 559,
+        "jp": {
+          "index": 98,
+          "item_id": 559,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2954176,
+          "name": {
+            "offset": 3557232,
+            "text": "猟師のブーツ",
+            "raw_hex": "97c28e7482cc8375815b8363",
+            "pointer_offset": 2954192
+          },
+          "description": {
+            "offset": 3557248,
+            "text": "けものの皮で作られた\n暖かい男性用のブーツ",
+            "raw_hex": "82af82e082cc82cc94e782c58dec82e782ea82bd0a926782a982a2926a90ab977082cc8375815b8363",
+            "pointer_offset": 2954196
+          },
+          "model": {
+            "offset": 3557296,
+            "text": "item_0559_shoes_f_pl01_map.imd",
+            "raw_hex": "6974656d5f303535395f73686f65735f665f706c30315f6d61702e696d64",
+            "pointer_offset": 2954220
+          }
+        },
+        "source_en": {
+          "index": 98,
+          "item_id": 559,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2956096,
+          "name": {
+            "offset": 3561984,
+            "text": "Hunting Boots",
+            "raw_hex": "48756e74696e6720426f6f7473",
+            "pointer_offset": 2956112
+          },
+          "description": {
+            "offset": 3562000,
+            "text": "A warm, sturdy pair of men's boots\nthat are made of thick leather.",
+            "raw_hex": "41207761726d2c207374757264792070616972206f66206d656e277320626f6f74730a7468617420617265206d616465206f6620746869636b206c6561746865722e",
+            "pointer_offset": 2956116
+          },
+          "model": {
+            "offset": 3562080,
+            "text": "item_0559_shoes_f_pl01_map.imd",
+            "raw_hex": "6974656d5f303535395f73686f65735f665f706c30315f6d61702e696d64",
+            "pointer_offset": 2956140
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Hunting Boots",
+        "description": "Warm men's boots\nmade from animal hide."
+      },
+      "reason": "Сохранён animal hide поJP; US sturdy/thick не добавлены.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_06_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Model resource is not grant/use proof.",
+        "Confirm actual list/equipment/description width and buffer.",
+        "Link circus reward dialogue and soup transport to actual item/interaction IDs."
+      ]
+    },
+    {
+      "key": "ITEM_0554",
+      "item_id": 554,
+      "global_table_index": 123,
+      "category": 1,
+      "model": "item_0554_other_m_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2956076,
+      "jp": {
+        "name": "スキー手袋",
+        "description": "スキーヤーが身につける\n指先を寒さから守る厚手のグローブ"
+      },
+      "source_en": {
+        "name": "Ski Gloves",
+        "description": "A pair of thick gloves that are worn by\nskiers to protect fingers from cold."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2957996,
+      "fields": {
+        "name": {
+          "offset": 3559616,
+          "pointer_offset": 2956092,
+          "source_en_offset": 3564656,
+          "source_en_pointer_offset": 2958012,
+          "jp_raw_hex": "8358834c815b8ee891dc",
+          "source_en_raw_hex": "536b6920476c6f766573"
+        },
+        "description": {
+          "offset": 3559632,
+          "pointer_offset": 2956096,
+          "source_en_offset": 3564672,
+          "source_en_pointer_offset": 2958016,
+          "jp_raw_hex": "8358834c815b8384815b82aa906782c982c282af82e90a8e7790e682f08aa682b382a982e78ee782e98cfa8ee882cc834f838d815b8375",
+          "source_en_raw_hex": "412070616972206f6620746869636b20676c6f76657320746861742061726520776f726e2062790a736b6965727320746f2070726f746563742066696e676572732066726f6d20636f6c642e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0554",
+        "item_id": 554,
+        "jp": {
+          "index": 123,
+          "item_id": 554,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2956076,
+          "name": {
+            "offset": 3559616,
+            "text": "スキー手袋",
+            "raw_hex": "8358834c815b8ee891dc",
+            "pointer_offset": 2956092
+          },
+          "description": {
+            "offset": 3559632,
+            "text": "スキーヤーが身につける\n指先を寒さから守る厚手のグローブ",
+            "raw_hex": "8358834c815b8384815b82aa906782c982c282af82e90a8e7790e682f08aa682b382a982e78ee782e98cfa8ee882cc834f838d815b8375",
+            "pointer_offset": 2956096
+          },
+          "model": {
+            "offset": 3559696,
+            "text": "item_0554_other_m_pl01_map.imd",
+            "raw_hex": "6974656d5f303535345f6f746865725f6d5f706c30315f6d61702e696d64",
+            "pointer_offset": 2956120
+          }
+        },
+        "source_en": {
+          "index": 123,
+          "item_id": 554,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2957996,
+          "name": {
+            "offset": 3564656,
+            "text": "Ski Gloves",
+            "raw_hex": "536b6920476c6f766573",
+            "pointer_offset": 2958012
+          },
+          "description": {
+            "offset": 3564672,
+            "text": "A pair of thick gloves that are worn by\nskiers to protect fingers from cold.",
+            "raw_hex": "412070616972206f6620746869636b20676c6f76657320746861742061726520776f726e2062790a736b6965727320746f2070726f746563742066696e676572732066726f6d20636f6c642e",
+            "pointer_offset": 2958016
+          },
+          "model": {
+            "offset": 3564752,
+            "text": "item_0554_other_m_pl01_map.imd",
+            "raw_hex": "6974656d5f303535345f6f746865725f6d5f706c30315f6d61702e696d64",
+            "pointer_offset": 2958040
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Ski Gloves",
+        "description": "A pair of thick gloves worn by skiers\nto protect fingers from the cold."
+      },
+      "reason": "Хороший US сохранён; добавлен необходимый английский артикль.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_06_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Model resource is not grant/use proof.",
+        "Confirm actual list/equipment/description width and buffer.",
+        "Link circus reward dialogue and soup transport to actual item/interaction IDs."
+      ]
+    },
+    {
+      "key": "ITEM_0413",
+      "item_id": 413,
+      "global_table_index": 298,
+      "category": 14,
+      "model": "ITEM_0413_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969376,
+      "jp": {
+        "name": "ピエロコンパス",
+        "description": "峰岡サーカスの入場記念にもらえるコンパス\nピエロはサーカス一の人気者だった…"
+      },
+      "source_en": {
+        "name": "Clown Compass",
+        "description": "A compass handed out as a gift to \nvarious visitors of the Del Ray Circus.\n"
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971296,
+      "fields": {
+        "name": {
+          "offset": 3575448,
+          "pointer_offset": 2969392,
+          "source_en_offset": 3582616,
+          "source_en_pointer_offset": 2971312,
+          "jp_raw_hex": "83738347838d8352839383708358",
+          "source_en_raw_hex": "436c6f776e20436f6d70617373"
+        },
+        "description": {
+          "offset": 3575472,
+          "pointer_offset": 2969396,
+          "source_en_offset": 3582640,
+          "source_en_pointer_offset": 2971316,
+          "jp_raw_hex": "95f489aa8354815b834a835882cc93fc8fea8b4c944f82c982e082e782a682e983528393837083580a83738347838d82cd8354815b834a835888ea82cc906c8b438ed282be82c182bd8163",
+          "source_en_raw_hex": "4120636f6d706173732068616e646564206f75742061732061206769667420746f200a766172696f75732076697369746f7273206f66207468652044656c20526179204369726375732e0a"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0413",
+        "item_id": 413,
+        "jp": {
+          "index": 298,
+          "item_id": 413,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2969376,
+          "name": {
+            "offset": 3575448,
+            "text": "ピエロコンパス",
+            "raw_hex": "83738347838d8352839383708358",
+            "pointer_offset": 2969392
+          },
+          "description": {
+            "offset": 3575472,
+            "text": "峰岡サーカスの入場記念にもらえるコンパス\nピエロはサーカス一の人気者だった…",
+            "raw_hex": "95f489aa8354815b834a835882cc93fc8fea8b4c944f82c982e082e782a682e983528393837083580a83738347838d82cd8354815b834a835888ea82cc906c8b438ed282be82c182bd8163",
+            "pointer_offset": 2969396
+          },
+          "model": {
+            "offset": 3575552,
+            "text": "ITEM_0413_COMPASS.imd",
+            "raw_hex": "4954454d5f303431335f434f4d504153532e696d64",
+            "pointer_offset": 2969420
+          }
+        },
+        "source_en": {
+          "index": 298,
+          "item_id": 413,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2971296,
+          "name": {
+            "offset": 3582616,
+            "text": "Clown Compass",
+            "raw_hex": "436c6f776e20436f6d70617373",
+            "pointer_offset": 2971312
+          },
+          "description": {
+            "offset": 3582640,
+            "text": "A compass handed out as a gift to \nvarious visitors of the Del Ray Circus.\n",
+            "raw_hex": "4120636f6d706173732068616e646564206f75742061732061206769667420746f200a766172696f75732076697369746f7273206f66207468652044656c20526179204369726375732e0a",
+            "pointer_offset": 2971316
+          },
+          "model": {
+            "offset": 3582720,
+            "text": "ITEM_0413_COMPASS.imd",
+            "raw_hex": "4954454d5f303431335f434f4d504153532e696d64",
+            "pointer_offset": 2971340
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Clown Compass",
+        "description": "A compass given as an admission souvenir at Mineoka Circus.\nThe clown was the most popular act in the circus..."
+      },
+      "reason": "Восстановлены 峰岡/входной сувенир/популярность. Mineoka — рабочее чтение, не официальное написание; US Del Ray не использовано.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_06_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Model resource is not grant/use proof.",
+        "Confirm actual list/equipment/description width and buffer.",
+        "Link circus reward dialogue and soup transport to actual item/interaction IDs."
+      ]
+    },
+    {
+      "key": "ITEM_0414",
+      "item_id": 414,
+      "global_table_index": 299,
+      "category": 14,
+      "model": "ITEM_0414_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969452,
+      "jp": {
+        "name": "ＬＯＶＥコンパス",
+        "description": "互いを想うあたたかな気持ちが、\nコンパスになった…"
+      },
+      "source_en": {
+        "name": "Heart Compass",
+        "description": "A compass designed to express the love \nand commitment shared among couples."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971372,
+      "fields": {
+        "name": {
+          "offset": 3575584,
+          "pointer_offset": 2969468,
+          "source_en_offset": 3582744,
+          "source_en_pointer_offset": 2971388,
+          "jp_raw_hex": "826b826e827582648352839383708358",
+          "source_en_raw_hex": "486561727420436f6d70617373"
+        },
+        "description": {
+          "offset": 3575616,
+          "pointer_offset": 2969472,
+          "source_en_offset": 3582768,
+          "source_en_pointer_offset": 2971392,
+          "jp_raw_hex": "8cdd82a282f0917a82a482a082bd82bd82a982c88b438e9d82bf82aa81410a835283938370835882c982c882c182bd8163",
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f206578707265737320746865206c6f7665200a616e6420636f6d6d69746d656e742073686172656420616d6f6e6720636f75706c65732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0414",
+        "item_id": 414,
+        "jp": {
+          "index": 299,
+          "item_id": 414,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2969452,
+          "name": {
+            "offset": 3575584,
+            "text": "ＬＯＶＥコンパス",
+            "raw_hex": "826b826e827582648352839383708358",
+            "pointer_offset": 2969468
+          },
+          "description": {
+            "offset": 3575616,
+            "text": "互いを想うあたたかな気持ちが、\nコンパスになった…",
+            "raw_hex": "8cdd82a282f0917a82a482a082bd82bd82a982c88b438e9d82bf82aa81410a835283938370835882c982c882c182bd8163",
+            "pointer_offset": 2969472
+          },
+          "model": {
+            "offset": 3575680,
+            "text": "ITEM_0414_COMPASS.imd",
+            "raw_hex": "4954454d5f303431345f434f4d504153532e696d64",
+            "pointer_offset": 2969496
+          }
+        },
+        "source_en": {
+          "index": 299,
+          "item_id": 414,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2971372,
+          "name": {
+            "offset": 3582744,
+            "text": "Heart Compass",
+            "raw_hex": "486561727420436f6d70617373",
+            "pointer_offset": 2971388
+          },
+          "description": {
+            "offset": 3582768,
+            "text": "A compass designed to express the love \nand commitment shared among couples.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f206578707265737320746865206c6f7665200a616e6420636f6d6d69746d656e742073686172656420616d6f6e6720636f75706c65732e",
+            "pointer_offset": 2971392
+          },
+          "model": {
+            "offset": 3582848,
+            "text": "ITEM_0414_COMPASS.imd",
+            "raw_hex": "4954454d5f303431345f434f4d504153532e696d64",
+            "pointer_offset": 2971416
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "LOVE Compass",
+        "description": "Warm feelings for one another\nhave become a compass..."
+      },
+      "reason": "Восстановлены название LOVE и образ превращения чувств; US добавляет commitment/couples, которых JP не уточняет.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_06_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Model resource is not grant/use proof.",
+        "Confirm actual list/equipment/description width and buffer.",
+        "Link circus reward dialogue and soup transport to actual item/interaction IDs."
+      ]
+    },
+    {
+      "key": "ITEM_0538",
+      "item_id": 538,
+      "global_table_index": 33,
+      "category": 1,
+      "model": "item_0538_cap_H_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2949236,
+      "jp": {
+        "name": "海賊帽",
+        "description": "雄大な海を連想させる幅の広い帽子"
+      },
+      "source_en": {
+        "name": "Pirate Hat",
+        "description": "A wide brimmed hat that is reminiscent\nof something worn by a pirate captain."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2951156,
+      "fields": {
+        "name": {
+          "offset": 3550528,
+          "pointer_offset": 2949252,
+          "source_en_offset": 3555312,
+          "source_en_pointer_offset": 2951172
+        },
+        "description": {
+          "offset": 3550544,
+          "pointer_offset": 2949256,
+          "source_en_offset": 3555328,
+          "source_en_pointer_offset": 2951176
+        }
+      },
+      "target_en": {
+        "name": "Pirate Hat",
+        "description": "A broad-brimmed hat that evokes the vast sea."
+      },
+      "reason": "После MES499 код вызывает1C9F00 сa0=538. Это запрос предмета Pirate Hat, несмотря на реплику про шапку клоуна. ИмяJP海賊帽 сохранено, USpirate captain в описании отсутствует вJP; восстановлено雄大な海. Не переименовывать определение под реплику.",
+      "model_status": "absent_code_bound_candidate",
+      "source_mes_keys": [
+        "MES_01_06_00_499_EVE"
+      ],
+      "item_binding_questions": [
+        "Действительное получение и результат вызова в игре ещё не проверены;1C9F00 запускает очередь208260."
+      ],
+      "script_binding": {
+        "file": "M1_06_00.BIN",
+        "code_offset": 42472,
+        "code_hex": "7900053c0300042440b4a524e864060c2d300000b463060c00000000e863060c00000000c027070c1a020424",
+        "call_offset": 42508,
+        "call_target_va": 1875712
+      },
+      "availability_status": "source_bound_item_request_not_runtime_available",
+      "meaning_status": "draft",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    }
+  ],
+  "documents": [],
+  "document_status": "No assigned document definitions/read text in queue; runtime completeness not proven."
+}

@@ -1,0 +1,166 @@
+{
+  "status": "independent_final_recheck_passed",
+  "DEL_finding": "closed",
+  "codec_fullwidth_allowlist": "11 proven pause letters",
+  "current_PO_changes": 10,
+  "reviewed_records": [
+    {
+      "key": "chapter1/unmarked_banquet::M1_01_00.BIN:record@0x0009E8E0",
+      "JP": "[C,5]ワゴンの前でアクションボタン（[C,4]○[C,5]ボタン）\nを押すとワゴンを持つことができます",
+      "current_PO_EN": "[C,5]Stand in front of the cart and\npress [C,4]○[C,5] to grab it.",
+      "compiled_EN": "[C,5]Stand in front of the cart and press [C,4]○[C,5]\nto grab it.",
+      "file": "M1_01_00.BIN",
+      "id": "M1_01_00.BIN:record@0x0009E8E0",
+      "pointer_offsets": [
+        649444
+      ],
+      "actual_ISO_target_and_pointer_match": true
+    },
+    {
+      "key": "segments/G02-B/messages::SLPS_256.06:record@0x002DC760",
+      "JP": "富坂市民災害センター",
+      "current_PO_EN": "Disaster Center",
+      "compiled_EN": "Disaster Center",
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x002DC760",
+      "pointer_offsets": [
+        3000164
+      ],
+      "actual_ISO_target_and_pointer_match": true
+    },
+    {
+      "key": "segments/G02-B/messages::SLPS_256.06:record@0x002DC780",
+      "JP": "富坂市民災害センター１Ｆ",
+      "current_PO_EN": "Disaster Center 1F",
+      "compiled_EN": "Disaster Center 1F",
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x002DC780",
+      "pointer_offsets": [
+        3000196
+      ],
+      "actual_ISO_target_and_pointer_match": true
+    },
+    {
+      "key": "segments/G02-B/messages::SLPS_256.06:record@0x002DC7A0",
+      "JP": "富坂市民災害センター２Ｆ",
+      "current_PO_EN": "Disaster Center 2F",
+      "compiled_EN": "Disaster Center 2F",
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x002DC7A0",
+      "pointer_offsets": [
+        3000228
+      ],
+      "actual_ISO_target_and_pointer_match": true
+    },
+    {
+      "key": "segments/G03-A/messages::SLPS_256.06:record@0x002DA880",
+      "JP": "ＰＡＵＳＥ",
+      "current_PO_EN": "ＰＡＵＳＥ",
+      "compiled_EN": "ＰＡＵＳＥ",
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x002DA880",
+      "pointer_offsets": [
+        2992260
+      ],
+      "actual_ISO_target_and_pointer_match": true
+    },
+    {
+      "key": "segments/G03-A/messages::SLPS_256.06:record@0x002DA8A0",
+      "JP": "ＣＯＮＴＩＮＵＥ",
+      "current_PO_EN": "ＣＯＮＴＩＮＵＥ",
+      "compiled_EN": "ＣＯＮＴＩＮＵＥ",
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x002DA8A0",
+      "pointer_offsets": [
+        2992292
+      ],
+      "actual_ISO_target_and_pointer_match": true
+    },
+    {
+      "key": "segments/G03-A/messages::SLPS_256.06:record@0x002DA8C0",
+      "JP": "ＥＸＩＴ",
+      "current_PO_EN": "ＥＸＩＴ",
+      "compiled_EN": "ＥＸＩＴ",
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x002DA8C0",
+      "pointer_offsets": [
+        2992324
+      ],
+      "actual_ISO_target_and_pointer_match": true
+    },
+    {
+      "key": "segments/G03-W/messages::SLPS_256.06:record@0x00306750",
+      "JP": "食材を持っていないので\n食事できません",
+      "current_PO_EN": "Can't eat: no ingredients.",
+      "compiled_EN": "Can't eat: no ingredients.",
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00306750",
+      "pointer_offsets": [
+        3172180
+      ],
+      "actual_ISO_target_and_pointer_match": true
+    },
+    {
+      "key": "segments/G03-W/messages::SLPS_256.06:record@0x00306770",
+      "JP": "調理器具を持っていないので\n食事できません",
+      "current_PO_EN": "Can't eat: no cookware.",
+      "compiled_EN": "Can't eat: no cookware.",
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00306770",
+      "pointer_offsets": [
+        3172212
+      ],
+      "actual_ISO_target_and_pointer_match": true
+    },
+    {
+      "key": "segments/G03-W/messages::SLPS_256.06:record@0x00306790",
+      "JP": "食材と調理器具を持っていないため\n食事できません",
+      "current_PO_EN": "Can't eat: no ingredients\nor cookware.",
+      "compiled_EN": "Can't eat: no ingredients\nor cookware.",
+      "file": "SLPS_256.06",
+      "id": "SLPS_256.06:record@0x00306790",
+      "pointer_offsets": [
+        3172244
+      ],
+      "actual_ISO_target_and_pointer_match": true
+    }
+  ],
+  "Examine_whitespace_only": [
+    {
+      "key": "segments/T01/scene::MES_01_99_00_015_EVE",
+      "compiled_EN": "Face something that interests you and\npress [C,4]○[C,15] to \"Examine\" it.",
+      "PO_unchanged": true
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_005_VTALK",
+      "compiled_EN": "Face something that interests you and\npress [C,4]○[C,15] to \"Examine\" it.",
+      "PO_unchanged": true
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x00014D50",
+      "compiled_EN": "Face something that interests you and\npress [C,4]○[C,15] to \"Examine\" it.",
+      "PO_unchanged": true
+    }
+  ],
+  "native_circle_preserved": true,
+  "map_short_labels_user_authorized": true,
+  "normal_map_font_no_extra_builder_font_hook": true,
+  "compile_entries": 9510,
+  "bank_bytes": 352984,
+  "actual_ISO_modified_targets_read": 10,
+  "reported_ISO_sha256": "19f9bfe68a1e33ad31a49e4508183d3e15cd6bd847e9b0600553f0428aae8f6b",
+  "whole_ISO_sha256_independently_rehashed_here": false,
+  "runtime_verified": false,
+  "ISO_written": false,
+  "limits": [
+    "Only ten changed targets read from actual ISO; parent performs full9510readback and whole-file SHA.",
+    "No claim runtime fit/timing; image assets were checked in prior independent byte review.",
+    "Map short-name choice explicitly authorized by user; not presented as full literal JP place-name translation."
+  ],
+  "inputs": {
+    "translation/recipes/en_current.json": "747b809bb48da23e3a54ca05abf19bb1d54acf9aab3de50bbf1fd2d6753db7d1",
+    "scripts/en_text_codec.py": "e496669205fa4dd51c875cc3c519b02bf27f430db23f70ad1761ede99a16a602",
+    "scripts/build_chapter1.py": "02012af5bb03958895210ec52c72377be3403aa10bb978a2f6eaa64a3edf26df",
+    "scripts/prepare_map_graphics_probe.py": "73031692e519f2e8c895ce05675f5c6fbf8fa136820dc4853f076e199f33c96b"
+  }
+}

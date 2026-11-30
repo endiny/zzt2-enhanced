@@ -1,0 +1,251 @@
+{
+  "rows": [
+    {
+      "segment": "S01",
+      "key": "ITEM_0128:read",
+      "expected_record": "0x3cc110",
+      "actual_action": 11915,
+      "actual_record": "0x3cc110",
+      "association_offset": "0x38c128",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0116",
+          "action": 11914,
+          "association_offset": "0x38c120"
+        },
+        {
+          "item": "ITEM_0128",
+          "action": 11915,
+          "association_offset": "0x38c128"
+        }
+      ]
+    },
+    {
+      "segment": "S01",
+      "key": "ITEM_0109:read",
+      "expected_record": "0x3cc150",
+      "actual_action": 11912,
+      "actual_record": "0x3cc150",
+      "association_offset": "0x38c110",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0109",
+          "action": 11912,
+          "association_offset": "0x38c110"
+        }
+      ]
+    },
+    {
+      "segment": "S08",
+      "key": "ITEM_0076:read",
+      "expected_record": "0x3cc170",
+      "actual_action": 11902,
+      "actual_record": "0x3cc170",
+      "association_offset": "0x38c0c0",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0076",
+          "action": 11902,
+          "association_offset": "0x38c0c0"
+        }
+      ]
+    },
+    {
+      "segment": "S08",
+      "key": "ITEM_0066:read",
+      "expected_record": "0x3cc1b0",
+      "actual_action": 4294967295,
+      "actual_record": "0x188",
+      "association_offset": "0x38c23c",
+      "direct_matches": false,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0168",
+          "action": 11918,
+          "association_offset": "0x38c140"
+        }
+      ]
+    },
+    {
+      "segment": "S08",
+      "key": "ITEM_0338:read",
+      "expected_record": "0x3cc1d0",
+      "actual_action": 11925,
+      "actual_record": "0x3cc1d0",
+      "association_offset": "0x38c178",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0338",
+          "action": 11925,
+          "association_offset": "0x38c178"
+        }
+      ]
+    },
+    {
+      "segment": "S08",
+      "key": "ITEM_0339:read",
+      "expected_record": "0x3cc1f0",
+      "actual_action": 11926,
+      "actual_record": "0x3cc1f0",
+      "association_offset": "0x38c180",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0339",
+          "action": 11926,
+          "association_offset": "0x38c180"
+        }
+      ]
+    },
+    {
+      "segment": "S12",
+      "key": "ITEM_0229:read",
+      "expected_record": "0x3cc210",
+      "actual_action": 11927,
+      "actual_record": "0x3cc210",
+      "association_offset": "0x38c188",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0229",
+          "action": 11927,
+          "association_offset": "0x38c188"
+        }
+      ]
+    },
+    {
+      "segment": "S12",
+      "key": "ITEM_0145:read",
+      "expected_record": "0x3cc230",
+      "actual_action": 11934,
+      "actual_record": "0x3cc3d0",
+      "association_offset": "0x38c1c0",
+      "direct_matches": false,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0264",
+          "action": 11932,
+          "association_offset": "0x38c1b0"
+        }
+      ]
+    },
+    {
+      "segment": "S18",
+      "key": "ITEM_0259:read",
+      "expected_record": "0x3cc2b0",
+      "actual_action": 11931,
+      "actual_record": "0x3cc2b0",
+      "association_offset": "0x38c1a8",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0259",
+          "action": 11931,
+          "association_offset": "0x38c1a8"
+        }
+      ]
+    },
+    {
+      "segment": "S18",
+      "key": "ITEM_0257:read",
+      "expected_record": "0x3cc2d0",
+      "actual_action": 11929,
+      "actual_record": "0x3cc2d0",
+      "association_offset": "0x38c198",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0257",
+          "action": 11929,
+          "association_offset": "0x38c198"
+        }
+      ]
+    },
+    {
+      "segment": "S18",
+      "key": "ITEM_0256:read",
+      "expected_record": "0x3cc2f0",
+      "actual_action": 11928,
+      "actual_record": "0x3cc2f0",
+      "association_offset": "0x38c190",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0256",
+          "action": 11928,
+          "association_offset": "0x38c190"
+        }
+      ]
+    },
+    {
+      "segment": "S18",
+      "key": "ITEM_0258:read",
+      "expected_record": "0x3cc310",
+      "actual_action": 11930,
+      "actual_record": "0x3cc310",
+      "association_offset": "0x38c1a0",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0258",
+          "action": 11930,
+          "association_offset": "0x38c1a0"
+        }
+      ]
+    },
+    {
+      "segment": "S21",
+      "key": "ITEM_0240:read",
+      "expected_record": "0x3cc370",
+      "actual_action": 11937,
+      "actual_record": "0x3cc370",
+      "association_offset": "0x38c1d8",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0240",
+          "action": 11937,
+          "association_offset": "0x38c1d8"
+        }
+      ]
+    },
+    {
+      "segment": "S23",
+      "key": "ITEM_0274:read",
+      "expected_record": "0x3cc390",
+      "actual_action": 11938,
+      "actual_record": "0x3cc390",
+      "association_offset": "0x38c1e0",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0274",
+          "action": 11938,
+          "association_offset": "0x38c1e0"
+        }
+      ]
+    },
+    {
+      "segment": "S23",
+      "key": "ITEM_0275:read",
+      "expected_record": "0x3cc3b0",
+      "actual_action": 11939,
+      "actual_record": "0x3cc3b0",
+      "association_offset": "0x38c1e8",
+      "direct_matches": true,
+      "other_direct_links": [
+        {
+          "item": "ITEM_0275",
+          "action": 11939,
+          "association_offset": "0x38c1e8"
+        }
+      ]
+    }
+  ],
+  "interpretation": "Direct definition association only; special actions or script-granted documents not traced.",
+  "runtime_verified": false
+}

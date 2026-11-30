@@ -1,0 +1,40 @@
+{
+  "segment": "U02",
+  "reviewer": "independent C",
+  "status": "all8targets_reviewed_no_required_target_changes",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "U02-C01",
+      "status": "layout_alignment_pending",
+      "key": "CMPSMENU.BIN:record@0x00003710",
+      "reason_ru": "Исходныеfullwidthspaces/？？？ иEN??? не имеют доказанно одинаковой ширины. Meaningslot сохранён, отсутствиеENотступа не принимается за layoutfix. Нужны реальныеfont/profile/highlight/coordinates."
+    },
+    {
+      "id": "U02-C02",
+      "status": "dynamic_window_pending",
+      "keys": [
+        "CMPSMENU.BIN:record@0x00003790",
+        "CMPSMENU.BIN:record@0x000037B0"
+      ],
+      "reason_ru": "V0 остаётсядинамическим. Максимальнаястрока/байтовыйбуфер/пиксельнаяширина/переносы/числопоказовнеисследованы. Новаядельтаshortitemnames неприменяетавтоматическийapprovalкэтимокнам."
+    },
+    {
+      "id": "U02-C03",
+      "status": "scope_runtime_pending",
+      "reason_ru": "Восемьknownstructuralrecords не доказываютпереводграфическихнадписейкарты/компасаилипрочихформатов.16назначенныхфайловбезтакихстрокнеобъявляютсятекстовопустыми. Бинарныйsliceподтверждает2optionsстатически, не выполненныйruntime."
+    },
+    {
+      "id": "U02-C04",
+      "status": "source_pointer_shape_preserved",
+      "key": "ATLAS.BIN:record@0x000082F0",
+      "reason_ru": "Источникпомеченsource_cstring_boundary=false. ExactоригинальныйpointerиJP/USstringbytesпроверены, флагнепереписан; это не повод выдумыватьновуюграницустроикиилирепакатьданныебезисследования."
+    }
+  ],
+  "editorial_decisions": [
+    "Seven matching US targets retained.",
+    "One JP cause restored precisely without new unlock/acquisition procedure.",
+    "Equip/Cancel read together; Cancel valid in this context despite otherやめておくrecords usingLeaveit.",
+    "AllJP/US source metadata retained separately; commands/dynamicV0 unchanged."
+  ]
+}

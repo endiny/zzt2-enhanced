@@ -1,0 +1,40 @@
+{
+  "segment": "S16",
+  "mes": 82,
+  "unmarked": 171,
+  "resolved_choice_calls": 12,
+  "unresolved_choice_calls": [
+    {
+      "file": "M3_09_00.BIN",
+      "call_offset": 15824,
+      "target_va": 1912576,
+      "block_start": 15796,
+      "code_hex": "2d2000022d2840003e00063c60b0c6243e00073c80b0e7242d400000c04b070c00000000",
+      "argument_values": [
+        4042848,
+        4042880,
+        0,
+        null,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "reason": "Argument is not a supported text record"
+    }
+  ],
+  "items": 5,
+  "documents": 0,
+  "inventory_ui": 0,
+  "global_dependencies": 2,
+  "source_hashes_and_bindings_checked": true,
+  "commands_checked": true,
+  "encoding_blockers": [],
+  "encoding_ready": true,
+  "external_items": 38,
+  "external_documents": 1,
+  "dependency_snapshot_conflicts": [],
+  "meaning_review_is_manual": true,
+  "build_checked": false,
+  "runtime_verified": false,
+  "iso_written": false
+}

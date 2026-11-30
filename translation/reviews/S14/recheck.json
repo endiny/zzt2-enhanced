@@ -1,0 +1,112 @@
+{
+  "segment": "S14",
+  "reviewer": "/root/reviewer",
+  "status": "all5targets_independently_verified",
+  "checks": [
+    {
+      "key": "M3_05_00.BIN:MES_03_05_00_112_EVE",
+      "jp": "う～ん　どうも、いないみたいなのよねえ…\nでも、どうしても入らないといけないのよ",
+      "target_en": "Hmm... I don't think so...\nBut I absolutely have to get in.",
+      "status": "resolved_verified",
+      "reason_ru": "Ответ на 中に、知り合いはいないんですか？ касается знакомых внутри, не отсутствия любых людей в здании. There does not seem to be anyone может создать факт пустого здания. Короткий ответ I do not think so сохраняет привязку к предыдущему вопросу/неуверенность, не добавляет раннего разоблачения обмана."
+    },
+    {
+      "key": "M3_05_00.BIN:MES_03_05_00_193_EVE",
+      "jp": "俺は[PIL,3][PIF,3]",
+      "target_en": "I'm [PIL,3] [PIF,3].",
+      "status": "resolved_verified",
+      "reason_ru": "JP не требует пробела между фамилией и именем, английские латинские поля требуют разделителя, иначе получится TsugeAkira. Добавление буквального пробела сохраняет обе динамические команды и порядок PIL→PIF; это не константная подмена имени. S13 уже использует такой разделитель между теми же полями. Фактический runtime всё ещё требует проверки."
+    },
+    {
+      "key": "M3_05_00.BIN:record@0x0003B410",
+      "jp": "俺は[PIL,3][PIF,3]",
+      "target_en": "I'm [PIL,3] [PIF,3].",
+      "status": "resolved_verified",
+      "reason_ru": "JP не требует пробела между фамилией и именем, английские латинские поля требуют разделителя, иначе получится TsugeAkira. Добавление буквального пробела сохраняет обе динамические команды и порядок PIL→PIF; это не константная подмена имени. S13 уже использует такой разделитель между теми же полями. Фактический runtime всё ещё требует проверки."
+    },
+    {
+      "key": "M3_05_00.BIN:MES_03_05_00_180_EVE",
+      "jp": "街がこんなになった今なら…\nううん　今こそ…",
+      "target_en": "Now that the city's like this...\nNo... now, of all times...",
+      "status": "resolved_verified",
+      "reason_ru": "ううん 今こそ — самоисправление с выделением времени/момента. Precisely because it is like this формулирует причинное объяснение вместо точного now. Предлагаемый фрагмент читать вместе с181 This is my chance to get that evidence; прежние мотивы cover story/fame не добавляются."
+    },
+    {
+      "key": "M3_05_00.BIN:record@0x0003A6D0",
+      "jp": "巻き込まれた男まで冒涜する\n記事にはするなというだけだ",
+      "target_en": "I'm just saying, don't write an article\nthat dishonors even the man who got caught up in this.",
+      "status": "resolved_verified",
+      "reason_ru": "Desecrate обычно применяется к святыням/могилам/телам и здесь создаёт тяжёлую буквальность. Dishonor сохраняет резкость 冒涜, even возвращает まで; не смягчать до упоминания/простого неудобства и не добавлять доказанный факт смерти через memory."
+    }
+  ],
+  "all266_JP_unchanged": true,
+  "only5journaled_targets_changed": true,
+  "dynamic_name_change": "Only literal ASCII space added between original PIL3/PIF3; no constant substitution, command order unchanged.",
+  "connected_context": [
+    "111–113 acquaintances question/answer",
+    "178–182 rumor/evidence/time opportunity",
+    "192–195 and224 introduction/surname/formality",
+    "3A6D0 blunt warning retained"
+  ],
+  "source_check": {
+    "segment": "S14",
+    "mes": 80,
+    "unmarked": 133,
+    "resolved_choice_calls": 8,
+    "unresolved_choice_calls": [],
+    "items": 0,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 26,
+    "external_documents": 1,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "final_source_sha256": {
+    "translation/segments/S14/author_source_check.json": "4108b401bd63e18554205ee54c6860f0424c9eb71f0a9ecaa76fe53f3edc0956",
+    "translation/segments/S14/choice-extension-evidence.json": "5b13dfc15e93fcf229c032bc450d9f12a21c51ccea5498ae8e8099cd5ad9b0e2",
+    "translation/segments/S14/context.md": "50cb488c6ff45b1d79e255101445776482c08b41d91ed03ef85c5cc386d10830",
+    "translation/segments/S14/coordinator_edits.json": "27c794ace36f9b4ae4ea071b3099b4313d87ca3d8d9e774c291f5d58c8f4ec80",
+    "translation/segments/S14/exact-jp-reuse.json": "313f620d140b344c3e4d4aa8466aa1b4b021467a8ef500cce227bf233619c54d",
+    "translation/segments/S14/item-scope-evidence.json": "77da443b47174be1cff2157407d73db469a3e9d2031dae12f9083289371fcde8",
+    "translation/segments/S14/item-targets.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "translation/segments/S14/items.json": "3988b74f51c9517315b9942407466985bd38ac29ee3629ff0e1dc96268b21839",
+    "translation/segments/S14/manifest.json": "6cd0398d420691fc1fade2be2418d7536a8c08217f486a55effced76bc20533d",
+    "translation/segments/S14/mes-targets.tsv": "ea121ec16a7e94883fd26e27b6d6e937b25f3a10de68e792c11007f5f92f2fee",
+    "translation/segments/S14/prepare_draft.py": "232c20bd7db95f9a7f4b6c69ab2252137bf5d771135807bc2f32493d8794d125",
+    "translation/segments/S14/scene-card.md": "50cb488c6ff45b1d79e255101445776482c08b41d91ed03ef85c5cc386d10830",
+    "translation/segments/S14/scene.json": "b5431f93ca207371c53baa671081b37258180c35dd0a6f75c53d60a74f720ed3",
+    "translation/segments/S14/source-hashes.json": "a6a36bcbe71706159308d683e4c3725347d57a420110a6877566a01ac2ad9d4d",
+    "translation/segments/S14/timing_status.json": "7f55874895f533c80dee7b8362a557b3a1dc00b4383000a37aa09293f3a0cdf5",
+    "translation/segments/S14/unmarked-targets.tsv": "ee6cfa5f1f699b4a27729a9a282200d7c2cc3aa1abb957e98f6101342b53b014",
+    "translation/segments/S14/unmarked.json": "8e9dd31cf970b845340e6a60ac8b9233bb5f793e222a27b2f6ce998454a69a65",
+    "translation/segments/S08/items.json": "7bb4fb9f3d514ce110294803f94a62fb21ccdc4af037ffc11e6e69d50d2685de",
+    "translation/segments/S13/items.json": "ff1a016a7aa71385142abafd8fad1585329c012b6cc3e5af30cf1370da08217c",
+    "translation/segments/S10/items.json": "249c73d11e3fbb2d9d8b026a63b0d3608a0228060eda5d06f4b1967f8dcff892",
+    "translation/segments/S04/items.json": "2f5576a41d63ec0ce86a6ce4c175934ad2938e7c9121a6a52845bc30b61eb3eb",
+    "translation/segments/S06/items.json": "42f2563cf646e457020fbd5196c6973798eb360826039eb627cda8eac5cb4a03",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_05_00.BIN": "1c8a8eedc7b0c1957e2d9352e352c7df6897a342207f396308868e36f001ddfe",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_05_00.BIN": "0468ba4d46c00c8459523d699dd3aedbc8da1d86eed68304f368ab40a0e22919"
+  },
+  "canonical_JP_target_sha256": "379190c554c7d21e83ddc4f394a5e749b0310d44197b5bef23c3ac2b7fe431cb",
+  "pending_context": [
+    "C01 hisboss119",
+    "C02source34290選択",
+    "C03speaker3A610",
+    "C04runtime/read_dispatch"
+  ],
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

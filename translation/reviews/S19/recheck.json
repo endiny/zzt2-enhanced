@@ -1,0 +1,100 @@
+{
+  "segment": "S19",
+  "reviewer": "/root/reviewer",
+  "status": "both_edited_targets_and_metadata_independently_verified",
+  "checks": [
+    {
+      "key": "M4_03_00.BIN:record@0x00045610",
+      "jp": "この辺で罵るのをやめる",
+      "target_en": "Stop insulting her at this point.",
+      "status": "resolved_verified",
+      "reason_ru": "この辺で обозначает момент прекращения продолжающегося разговора, не географическое here. At this point естественнее связывает вариант с текущей последовательностью оскорблений; смысл остановки и её объект сохранены."
+    },
+    {
+      "key": "M4_03_00.BIN:record@0x00045650",
+      "jp": "ぼちぼち罵るのをやめる",
+      "target_en": "Maybe it's time to stop insulting her.",
+      "status": "resolved_verified",
+      "reason_ru": "ぼちぼち здесь мягкое пора/пожалуй уже заканчивать. Soon звучит как обещание прекратить позднее, хотя вариант меню — прекращение текущих оскорблений. Maybe it is time сохраняет неторопливый оттенок и близость к другим нарочитым stop-вариантам, не добавляет жалости/прощения."
+    }
+  ],
+  "all233JP_unchanged": true,
+  "only2journaled_targets_changed": true,
+  "metadata_recheck": {
+    "stack_call": "0x114B8",
+    "stack_options": 9,
+    "option_range": "44B70–44C70",
+    "separate_binary_calls": 10,
+    "stop_range": "455D0–456F0",
+    "context_and_card_reworded": true
+  },
+  "source_check": {
+    "segment": "S19",
+    "mes": 133,
+    "unmarked": 86,
+    "resolved_choice_calls": 19,
+    "unresolved_choice_calls": [
+      {
+        "file": "M4_03_00.BIN",
+        "call_offset": 70840,
+        "target_va": 1912576,
+        "block_start": 70732,
+        "code_hex": "2d3040007900073cb087e7240000a7ff7900083cd08708250800a8ff7900023cf08742241000a2ff1800a0ff2d2020022d28c0007900063cf086c6247900073c1087e7247900023c308742242d4040007900023c508742242d48400079000a3c70874a2579000b3c90876b25c04b070c00000000",
+        "argument_values": [
+          7898864,
+          7898896,
+          7898928,
+          7898960,
+          7898992,
+          7899024
+        ],
+        "runtime_verified": false,
+        "reason": "No zero terminator within six register arguments; stack args not analysed"
+      }
+    ],
+    "items": 3,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 4,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "final_source_sha256": {
+    "translation/segments/S19/author_source_check.json": "38cfeff11806b9f71ef3cd2c95c2da665b8d207d09b85fddeb22843f034c8339",
+    "translation/segments/S19/choice-extension-evidence.json": "45819b93d5dd7e9a9dba71ba2c647cf41e65718800a6f98b54fcc3b3e14113f2",
+    "translation/segments/S19/context.md": "e4a48c3497d05e2ebc7f1a749ff016cf12b6aba2b0e8b0fcf194269181340bc0",
+    "translation/segments/S19/coordinator_edits.json": "ad8817a7c81e9101f9ab6ada8c441ce50398c38eeafcaa09bcba703364386455",
+    "translation/segments/S19/item-scope-evidence.json": "289a46f9981d1dc9fd374b8c8610489435cda523816a360b0fa4df747fb76252",
+    "translation/segments/S19/item-targets.tsv": "303b2a06fae1f7ae041284e8a4117fc58b31b134352df244493a20fda146d763",
+    "translation/segments/S19/items.json": "0c0bb71c58556e4c990c2e39d33de4716c6f159a91b91d467f458afe0066636e",
+    "translation/segments/S19/manifest.json": "3d31c6da7207c0b7892c97bf9173130415626bbb9c39d99c8c47938f244f91eb",
+    "translation/segments/S19/mes-targets.tsv": "3f52c390d4e214c02d059a4f6f55dd7db27994f63586c92bbcfac003a81e2b80",
+    "translation/segments/S19/prepare_draft.py": "10c949534f1976743ec924f06107f1817d3e02a824ad7bd83b4e883914a4ccd2",
+    "translation/segments/S19/scene-card.md": "e4a48c3497d05e2ebc7f1a749ff016cf12b6aba2b0e8b0fcf194269181340bc0",
+    "translation/segments/S19/scene.json": "0fd36c34557c51f90fb32400b2a6765f1bb6751edf675d8261ae2049b8c3122c",
+    "translation/segments/S19/source-hashes.json": "2d31e01a60738fe641cc6f570bac9302f8c83ee63c39172ee8facefd88dace29",
+    "translation/segments/S19/timing_status.json": "bfab7d8eef2d0b4770f8700c8a528f1981726ecabf8755af3fde417468c62860",
+    "translation/segments/S19/unmarked-targets.tsv": "06bca4c96320dd7173335be140f801e385f10b90cbbeca39f315763e1a35d0f8",
+    "translation/segments/S19/unmarked.json": "82a0ceeefa0c9e8a6579469b9be9c780995c350e5e85acd9f4f6fbe180c0a99a",
+    "translation/segments/S18/items.json": "bbf7b0e2890ce49a032121fe16d5c27035f47280a4ade8583201f806d8493507",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M4_03_00.BIN": "662ffab4c596633514e53d448f4f4ce87630becf8c308f5af1c4c1ffe79adb04",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M4_03_00.BIN": "d8c78b569ed8e5404c40e548b0f4cdd226cfba959aff19c3f7aef91a5c39b968"
+  },
+  "canonical_JP_target_sha256": "874b35d26e4c3c2c41018fb75565f50d2e65ec0f954b33c5eaf94f3189951e2b",
+  "context_questions_retained": true,
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

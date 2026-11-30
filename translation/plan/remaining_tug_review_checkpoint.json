@@ -1,0 +1,383 @@
+{
+  "date": "2026-11-29",
+  "stage": "manual_JP_US_EN_source_review_checkpoint_with_explicit_layout_runtime_exceptions",
+  "scope": "All assigned remaining T/U/G except X01; known structural scope, not all visible game text.",
+  "original_queue_fields": 1772,
+  "reviewed_new_target_fields": 1769,
+  "previously_prepared_TITLE_profile": 1,
+  "preserved_original_payload_candidates": [
+    {
+      "key": "SLPS_256.06:record@0x0034EFE8",
+      "record_offset": 3469288,
+      "offset": 332004,
+      "pointer_offsets": [
+        3469292
+      ],
+      "jp": "ﾄ",
+      "jp_raw_hex": "c4",
+      "record_flags": 20971522,
+      "original_record_hex": "0200400164001500000000000000000002004001640010000400000000000000",
+      "classification": "nontext_candidate_visibility_unresolved",
+      "reason": "One/two-byte nonprose-like source fragments in structural scan; preserve exact original bytes without inventing English or claiming nonvisibility. Requires classification before modifying/integrating.",
+      "segment": "G03-G",
+      "file": "SLPS_256.06"
+    },
+    {
+      "key": "SLPS_256.06:record@0x00354A08",
+      "record_offset": 3492360,
+      "offset": 4324,
+      "pointer_offsets": [
+        3492364
+      ],
+      "jp": "(ﾄ",
+      "jp_raw_hex": "28c4",
+      "record_flags": 20971522,
+      "original_record_hex": "020040016400100000000000000000000200400164000d000300000000000000",
+      "classification": "nontext_candidate_visibility_unresolved",
+      "reason": "One/two-byte nonprose-like source fragments in structural scan; preserve exact original bytes without inventing English or claiming nonvisibility. Requires classification before modifying/integrating.",
+      "segment": "G03-G",
+      "file": "SLPS_256.06"
+    }
+  ],
+  "manual_reviews": [
+    {
+      "segment": "T01",
+      "local_target_fields": 356,
+      "reviewer": "independent C",
+      "receipts": [
+        "translation/reviews/T01/final_receipt.json",
+        "translation/reviews/T01-english/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/T01/final_receipt.json": "ca0b377bebfe1e37f8f30a50462ed38f0af788083e47b80afb8de8408acec913",
+        "translation/reviews/T01-english/final_receipt.json": "9136b8f40e3608bb818639ec1c2881cb981864711ca2064d68a64dd32126d547"
+      },
+      "acceptance": "translation/segments/T01/acceptance.json",
+      "acceptance_sha256": "2e47a19001311c3ac79a09c3b9b632dd16508f3699449c2816101d3f356d7196"
+    },
+    {
+      "segment": "U01",
+      "local_target_fields": 134,
+      "reviewer": "independent C",
+      "receipts": [
+        "translation/reviews/U01/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/U01/final_receipt.json": "6b159f5cfe953bdc4bb312c10f55050f31fb2910623eb437d8f8c2294f4102b0"
+      },
+      "acceptance": "translation/segments/U01/acceptance.json",
+      "acceptance_sha256": "8dbdf055b9b0ab92fdb1c7000c197d123873d95f2c59140e0477d21e69d92089"
+    },
+    {
+      "segment": "U02",
+      "local_target_fields": 8,
+      "reviewer": "independent C",
+      "receipts": [
+        "translation/reviews/U02/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/U02/final_receipt.json": "e5c34c7f82fd521e8cb266931f665f9d2bf91a24872552aef038d54def470761"
+      },
+      "acceptance": "translation/segments/U02/acceptance.json",
+      "acceptance_sha256": "db3a618235360b4d7b60ad693669cede6e1ceec1daa22df84635e818bb57ef0f"
+    },
+    {
+      "segment": "U03",
+      "local_target_fields": 214,
+      "reviewer": "independent C",
+      "receipts": [
+        "translation/reviews/U03/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/U03/final_receipt.json": "2e7e36167c6d0142b96ab0a0b36199f8ceeeb9e0125483d5eb7761e5b996e687"
+      },
+      "acceptance": "translation/segments/U03/acceptance.json",
+      "acceptance_sha256": "09c416853ad52a09113daf98132bf73a3d400484879d068faea48320eb03f8a5"
+    },
+    {
+      "segment": "G01",
+      "local_target_fields": 10,
+      "reviewer": "/root/author_u independent",
+      "receipts": [
+        "translation/reviews/G01/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G01/final_receipt.json": "916ca98c9c35c4c041447c085aff4184e52dfc8d1e4ca195fcd1e95f4bd2ebe6"
+      },
+      "acceptance": "translation/segments/G01/acceptance.json",
+      "acceptance_sha256": "d7106216f7d88d5400b2036bffbf2e80612247b77eac8d8d9401dda89ffe68cc"
+    },
+    {
+      "segment": "G02-A",
+      "local_target_fields": 27,
+      "reviewer": "/root/author_u independent",
+      "receipts": [
+        "translation/reviews/G02-A/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G02-A/final_receipt.json": "1f1d94b6e29b2d61925d009484ea6c9ffa0340c21836d2a4c6a27c203954945e"
+      },
+      "acceptance": "translation/segments/G02-A/acceptance.json",
+      "acceptance_sha256": "2ad70aaea4cf29ff56e5c22f5cc231a84f16e1b387c03a60ed5a29bc44ce3b15"
+    },
+    {
+      "segment": "G02-B",
+      "local_target_fields": 95,
+      "reviewer": "/root/author_u independent",
+      "receipts": [
+        "translation/reviews/G02-B/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G02-B/final_receipt.json": "f6070205391646004e90eb8b57871544745ebdffb0e54f96a481d6d93757329a"
+      },
+      "acceptance": "translation/segments/G02-B/acceptance.json",
+      "acceptance_sha256": "9d39f1f25d5f31dc612a0ddf56d0f4c5fa034d27dfc4ab4ef2d2fe31c916131c"
+    },
+    {
+      "segment": "G03-A",
+      "local_target_fields": 55,
+      "reviewer": "/root/author_t01 independent of root author",
+      "receipts": [
+        "translation/reviews/G03-A/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G03-A/final_receipt.json": "c21e5d695acf434c64dbe1516bf54c4c104c86d6f37929da589a121ee58bd64a"
+      },
+      "acceptance": "translation/segments/G03-A/acceptance.json",
+      "acceptance_sha256": "7d3f45c605bb81fd65c456a576420b24d07f874f8897dd35d570e8eb32c19324"
+    },
+    {
+      "segment": "G03-B",
+      "local_target_fields": 25,
+      "reviewer": "/root/author_t01 independent of root author",
+      "receipts": [
+        "translation/reviews/G03-B/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G03-B/final_receipt.json": "a2007e4d856b4d0a7327c4f7202c99602433f442c35c32fdf21766c116b7ee6e"
+      },
+      "acceptance": "translation/segments/G03-B/acceptance.json",
+      "acceptance_sha256": "83ee8f3346c6205a905254160a1e3bf0c896dc4bd2b0047350eba02aab5d7e87"
+    },
+    {
+      "segment": "G03-C",
+      "local_target_fields": 54,
+      "reviewer": "/root/author_t01 independent of root author",
+      "receipts": [
+        "translation/reviews/G03-C/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G03-C/final_receipt.json": "d7d30d1f88195cfd4055ff87039a4fe24755063e557f4e03e49034c2e803b090"
+      },
+      "acceptance": "translation/segments/G03-C/acceptance.json",
+      "acceptance_sha256": "86fbee692ad265441e2ff3d63cce9659fadd87eff12c22c9fe205d97084e6ea5"
+    },
+    {
+      "segment": "G03-D",
+      "local_target_fields": 46,
+      "reviewer": "/root/author_t01 independent of root author",
+      "receipts": [
+        "translation/reviews/G03-D/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G03-D/final_receipt.json": "2081263cdb5c464d4ed6a7cfcf52988033d43701eb06e8ef3fbd49e94349f23f"
+      },
+      "acceptance": "translation/segments/G03-D/acceptance.json",
+      "acceptance_sha256": "8d332c5a1a8b1c04c9ae5de7f1b508551530434136da6ba94fa85367bc9e253b"
+    },
+    {
+      "segment": "G03-E",
+      "local_target_fields": 70,
+      "reviewer": "/root/author_t01 independent of root author",
+      "receipts": [
+        "translation/reviews/G03-E/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G03-E/final_receipt.json": "1964aaaac23a689575b3786e3967b47aec894a7677ab6f440452a8dfa6790e86"
+      },
+      "acceptance": "translation/segments/G03-E/acceptance.json",
+      "acceptance_sha256": "6619a160f1c7359992ca209da7165a8ccca02f621a3d9be571198d4edd3dc7b1"
+    },
+    {
+      "segment": "G03-F",
+      "local_target_fields": 60,
+      "reviewer": "/root/author_t01 independent of root author",
+      "receipts": [
+        "translation/reviews/G03-F/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G03-F/final_receipt.json": "808982a1b313c803237dc96b431372e8db14e2aa9f6ae2edd47cb04b95d27177"
+      },
+      "acceptance": "translation/segments/G03-F/acceptance.json",
+      "acceptance_sha256": "fd400d64c460488d3468574fd5a509db39c2718e7d2dc74ba77cbde399341750"
+    },
+    {
+      "segment": "G03-G",
+      "local_target_fields": 71,
+      "reviewer": "/root/author_t01 independent of root author",
+      "receipts": [
+        "translation/reviews/G03-G/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G03-G/final_receipt.json": "6feac57c093f280f4b6e5aa818e13c952a7866c93f71b3bc5763c0eef075e5fa"
+      },
+      "acceptance": "translation/segments/G03-G/acceptance.json",
+      "acceptance_sha256": "302c7b283b70d005a05b17f5f24b8cba5b35646a4e729de15b83e131ffc3abd8"
+    },
+    {
+      "segment": "G04-A",
+      "local_target_fields": 80,
+      "reviewer": "/root/author_u independent",
+      "receipts": [
+        "translation/reviews/G04-A/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G04-A/final_receipt.json": "39ef76e021464a309af42475f6147184777fcd28be508e1169ae1100a907f38d"
+      },
+      "acceptance": "translation/segments/G04-A/acceptance.json",
+      "acceptance_sha256": "7f2c7b925d36b48a51a8f8a0a4b4749ac95a70eb3644256413d5528c50471454"
+    },
+    {
+      "segment": "G04-B",
+      "local_target_fields": 80,
+      "reviewer": "/root/author_u independent",
+      "receipts": [
+        "translation/reviews/G04-B/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G04-B/final_receipt.json": "2162ab2c512a3845590d6e981be6444a558c9456af923681bed5144f26c0df35"
+      },
+      "acceptance": "translation/segments/G04-B/acceptance.json",
+      "acceptance_sha256": "09a83e0e61e86022bdcf8c3372c9d0a105870109333d0c853c498c515de315ff"
+    },
+    {
+      "segment": "G04-C",
+      "local_target_fields": 80,
+      "reviewer": "/root/author_u independent",
+      "receipts": [
+        "translation/reviews/G04-C/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G04-C/final_receipt.json": "ecf9910557def0219010cf2d45b473f513214d2af5a00e2821e1bd7da9b00303"
+      },
+      "acceptance": "translation/segments/G04-C/acceptance.json",
+      "acceptance_sha256": "2ea6e971ec015fab936190545dfd3ae2d639618e3eb6676a60e6b64f45fd0096"
+    },
+    {
+      "segment": "G04-D",
+      "local_target_fields": 64,
+      "reviewer": "/root/author_u independent",
+      "receipts": [
+        "translation/reviews/G04-D/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G04-D/final_receipt.json": "4f66fa034a1f212ef44cbd6254162324c94e0629e391cad523699de4be142015"
+      },
+      "acceptance": "translation/segments/G04-D/acceptance.json",
+      "acceptance_sha256": "9163f5e6e16d94738571fa5acd9a4b34f2bcddf7ac73109d090aa5dcc08364f9"
+    },
+    {
+      "segment": "G05-C",
+      "local_target_fields": 36,
+      "reviewer": "independent C",
+      "receipts": [
+        "translation/reviews/G05-C/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G05-C/final_receipt.json": "35b80fad5e019c9c5a2d875a06e60949e036273ddf5e1c801cd056f658194f6c"
+      },
+      "acceptance": "translation/segments/G05-C/acceptance.json",
+      "acceptance_sha256": "bc760b8ece9a909b663889aa5166c5906fc508542c567110800e3d44df979b69"
+    },
+    {
+      "segment": "G05-D",
+      "local_target_fields": 51,
+      "reviewer": "independent C",
+      "receipts": [
+        "translation/reviews/G05-D/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G05-D/final_receipt.json": "c9421b159516fb5f55c30060e819bfe769e568336288be7a050b91feb64cc6dd"
+      },
+      "acceptance": "translation/segments/G05-D/acceptance.json",
+      "acceptance_sha256": "1772ca778364191befec556bd32e19150f7f68bc4e43cd40c8408a06905ef354"
+    },
+    {
+      "segment": "G05-E",
+      "local_target_fields": 60,
+      "reviewer": "independent C",
+      "receipts": [
+        "translation/reviews/G05-E/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G05-E/final_receipt.json": "a40309b76cf959d0aabd6bb589da79c351d397f4d3f6f915a2db15a21d6b827c"
+      },
+      "acceptance": "translation/segments/G05-E/acceptance.json",
+      "acceptance_sha256": "df0b776c94fb605cb5f9dc4dcdce7e6082a1b500887c32d6308cadbc88653f80"
+    },
+    {
+      "segment": "G05-F",
+      "local_target_fields": 42,
+      "reviewer": "independent C",
+      "receipts": [
+        "translation/reviews/G05-F/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G05-F/final_receipt.json": "0ac9cc273b91e7a44079128c29c26b89b61c21d3e8faa1f923599db576ad4812"
+      },
+      "acceptance": "translation/segments/G05-F/acceptance.json",
+      "acceptance_sha256": "8b601c90980525731bd4c233625b145d0e485149b76a31523de713972f046c5b"
+    },
+    {
+      "segment": "G05-G",
+      "local_target_fields": 45,
+      "reviewer": "independent C",
+      "receipts": [
+        "translation/reviews/G05-G/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G05-G/final_receipt.json": "401ccf3d3b1122cfdf956fb2b01bf0aa1a3841bb8b9d9b7098e4bb6ae5efa7a6"
+      },
+      "acceptance": "translation/segments/G05-G/acceptance.json",
+      "acceptance_sha256": "2a6ca0481ac3fbdf5e1115f105c106f4d9136912156cabc246a275d5b929d133"
+    },
+    {
+      "segment": "G05-H",
+      "local_target_fields": 6,
+      "reviewer": "independent C",
+      "receipts": [
+        "translation/reviews/G05-H/final_receipt.json"
+      ],
+      "receipt_sha256": {
+        "translation/reviews/G05-H/final_receipt.json": "61c4334d6b3fc971318f37982ded44b24a63963688d93d76ff6d7f9aaea7ce9f"
+      },
+      "acceptance": "translation/segments/G05-H/acceptance.json",
+      "acceptance_sha256": "5f0dad8ff8b623caf12bfc584ed661587db6cb2955473ef0060eabaa5deaee97"
+    }
+  ],
+  "pending_target_findings": 0,
+  "source_audit": "translation/plan/remaining_tug_source_checkpoint.json",
+  "source_audit_sha256": "5f46cf807d1f3aad7c7b288763d3836971945897af25c31fbece7adb72571bf3",
+  "combined_candidate_entries": 7446,
+  "combined_unique_pointer_fields": 7443,
+  "pointer_conflicts": [],
+  "tests": {
+    "command": "python -m unittest discover -s tests",
+    "passed": 173
+  },
+  "preexisting_item_name_shortening": {
+    "source": "translation/ui/item_name_shortening_changes.json",
+    "status": "Separate authorized preexisting delta; old receipts historical for changed fields, not independently reapproved here."
+  },
+  "historical_aggregate_note": "G03-G/overall_receipt.json predates3G03-A terminology edits; use current individual receipts captured here.",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "iso_written": false,
+  "continuation": [
+    "No ordinary unprepared target in the frozen T/U/G assignment; two original nonprose candidates need classification before modification.",
+    "X01 intentionally excluded; graphic text separate.",
+    "Actual windows/fonts/rows/buffers, timed-news sync, dynamic composition, item availability/use/read consumers remain pending.",
+    "Retained source symbols and preexisting document-capacity blockers need resolution before integration."
+  ]
+}

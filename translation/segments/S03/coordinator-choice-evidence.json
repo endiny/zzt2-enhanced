@@ -1,0 +1,99 @@
+{
+  "segment": "S03",
+  "extended_resolved": [
+    {
+      "file": "M1_05_00.BIN",
+      "call_offset": 28276,
+      "options": [
+        {
+          "record_offset": 184976,
+          "pointer_offset": 184980,
+          "text_offset": 256928,
+          "jp": "どうして泣いてるの？",
+          "raw_hex": "82c782a482b582c48b8382a282c482e982cc8148",
+          "mes_id": null,
+          "file": "M1_05_00.BIN",
+          "key": "M1_05_00.BIN:record@0x0002D290"
+        },
+        {
+          "record_offset": 185008,
+          "pointer_offset": 185012,
+          "text_offset": 256960,
+          "jp": "また君と会えてよかった…",
+          "raw_hex": "82dc82bd8c4e82c689ef82a682c482e682a982c182bd8163",
+          "mes_id": null,
+          "file": "M1_05_00.BIN",
+          "key": "M1_05_00.BIN:record@0x0002D2B0"
+        },
+        {
+          "record_offset": 185040,
+          "pointer_offset": 185044,
+          "text_offset": 256992,
+          "jp": "君と関わると命がいくつあっても足りないよ…",
+          "raw_hex": "8c4e82c68ad682ed82e982c696bd82aa82a282ad82c282a082c182c482e091ab82e882c882a282e68163",
+          "mes_id": null,
+          "file": "M1_05_00.BIN",
+          "key": "M1_05_00.BIN:record@0x0002D2D0"
+        },
+        {
+          "record_offset": 185072,
+          "pointer_offset": 185076,
+          "text_offset": 257040,
+          "jp": "泣きたいのはこっちの方だよ…",
+          "raw_hex": "8b8382ab82bd82a282cc82cd82b182c182bf82cc95fb82be82e68163",
+          "mes_id": null,
+          "file": "M1_05_00.BIN",
+          "key": "M1_05_00.BIN:record@0x0002D2F0"
+        },
+        {
+          "record_offset": 185104,
+          "pointer_offset": 185108,
+          "text_offset": 257072,
+          "jp": "どうして、あんなところにいたの？",
+          "raw_hex": "82c782a482b582c4814182a082f182c882c682b182eb82c982a282bd82cc8148",
+          "mes_id": null,
+          "file": "M1_05_00.BIN",
+          "key": "M1_05_00.BIN:record@0x0002D310"
+        },
+        {
+          "record_offset": 185136,
+          "pointer_offset": 185140,
+          "text_offset": 257120,
+          "jp": "なにも言わず、じっと見つめる",
+          "raw_hex": "82c882c982e08cbe82ed82b8814182b682c182c68ca982c282df82e9",
+          "mes_id": null,
+          "file": "M1_05_00.BIN",
+          "key": "M1_05_00.BIN:record@0x0002D330"
+        },
+        {
+          "record_offset": 185168,
+          "pointer_offset": 185172,
+          "text_offset": 257152,
+          "jp": "ここぞとばかりに抱きしめる",
+          "raw_hex": "82b182b182bc82c682ce82a982e882c995f882ab82b582df82e9",
+          "mes_id": null,
+          "file": "M1_05_00.BIN",
+          "key": "M1_05_00.BIN:record@0x0002D350"
+        }
+      ],
+      "option_count": 7,
+      "stack_slots_including_terminator": 2,
+      "argument_values": [
+        7802384,
+        7802416,
+        7802448,
+        7802480,
+        7802512,
+        7802544,
+        7802576,
+        0
+      ],
+      "proof": "Original constant slice, bounded stack SD slots and checked varargs callee; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "code_hex": "7700033cd00e63240000a3ff0800a0ff2d2000022d2840007700063c100ec6247700073c300ee7247700083c500e08257700093c700e292577000a3c900e4a2577000b3cb00e6b25c04b070c00000000",
+      "runtime_verified": false
+    }
+  ],
+  "unresolved": [],
+  "runtime_verified": false,
+  "iso_written": false
+}

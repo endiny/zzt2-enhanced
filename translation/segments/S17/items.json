@@ -1,0 +1,119 @@
+{
+  "segment": "S17",
+  "status": "draft",
+  "items": [
+    {
+      "key": "ITEM_0441",
+      "item_id": 441,
+      "global_table_index": 326,
+      "category": 14,
+      "model": "ITEM_0441_COMPASS.imd",
+      "record_offset": 2971504,
+      "jp": {
+        "name": "激写ガール　コンパス",
+        "description": "悲劇のカメラマン・デビッドゴールドマンを\n裏方として支えた女性のコンパス"
+      },
+      "source_en": {
+        "name": "Assistant Compass",
+        "description": "A compass crafted after the assistant \nfor David Goldman."
+      },
+      "target_en": {
+        "name": "Photo Girl Cmp.",
+        "description": "A compass featuring the woman who supported the ill-fated photographer David Goldman behind the scenes."
+      },
+      "fields": {
+        "name": {
+          "offset": 3579168,
+          "pointer_offset": 2971520,
+          "jp_raw_hex": "8c838eca834b815b838b81408352839383708358",
+          "source_en_offset": 3586176,
+          "source_en_pointer_offset": 2973440,
+          "source_en_raw_hex": "417373697374616e7420436f6d70617373"
+        },
+        "description": {
+          "offset": 3579200,
+          "pointer_offset": 2971524,
+          "jp_raw_hex": "94df8c8082cc834a83818389837d8393814583668372836283688353815b838b8368837d839382f00a97a095fb82c682b582c48e7882a682bd8f9790ab82cc8352839383708358",
+          "source_en_offset": 3586208,
+          "source_en_pointer_offset": 2973444,
+          "source_en_raw_hex": "4120636f6d7061737320637261667465642061667465722074686520617373697374616e74200a666f7220446176696420476f6c646d616e2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0441",
+        "item_id": 441,
+        "jp": {
+          "index": 326,
+          "item_id": 441,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971504,
+          "name": {
+            "offset": 3579168,
+            "text": "激写ガール　コンパス",
+            "raw_hex": "8c838eca834b815b838b81408352839383708358",
+            "pointer_offset": 2971520
+          },
+          "description": {
+            "offset": 3579200,
+            "text": "悲劇のカメラマン・デビッドゴールドマンを\n裏方として支えた女性のコンパス",
+            "raw_hex": "94df8c8082cc834a83818389837d8393814583668372836283688353815b838b8368837d839382f00a97a095fb82c682b582c48e7882a682bd8f9790ab82cc8352839383708358",
+            "pointer_offset": 2971524
+          },
+          "model": {
+            "offset": 3579280,
+            "text": "ITEM_0441_COMPASS.imd",
+            "raw_hex": "4954454d5f303434315f434f4d504153532e696d64",
+            "pointer_offset": 2971548
+          }
+        },
+        "source_en": {
+          "index": 326,
+          "item_id": 441,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973424,
+          "name": {
+            "offset": 3586176,
+            "text": "Assistant Compass",
+            "raw_hex": "417373697374616e7420436f6d70617373",
+            "pointer_offset": 2973440
+          },
+          "description": {
+            "offset": 3586208,
+            "text": "A compass crafted after the assistant \nfor David Goldman.",
+            "raw_hex": "4120636f6d7061737320637261667465642061667465722074686520617373697374616e74200a666f7220446176696420476f6c646d616e2e",
+            "pointer_offset": 2973444
+          },
+          "model": {
+            "offset": 3586272,
+            "text": "ITEM_0441_COMPASS.imd",
+            "raw_hex": "4954454d5f303434315f434f4d504153532e696d64",
+            "pointer_offset": 2973468
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_15_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    }
+  ],
+  "documents": [],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0025",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    }
+  ],
+  "runtime_verified": false
+}

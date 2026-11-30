@@ -1,0 +1,17 @@
+{
+  "segment": "S06",
+  "jp_mes": "MES_01_06_00_499_EVE",
+  "source_sha256": "0f44748a2c5e9fcbf1c51864e940ff54dcd27b49ef78911c6e1c9baa4987d527",
+  "binding": {
+    "file": "M1_06_00.BIN",
+    "code_offset": 42472,
+    "code_hex": "7900053c0300042440b4a524e864060c2d300000b463060c00000000e863060c00000000c027070c1a020424",
+    "call_offset": 42508,
+    "call_target_va": 1875712
+  },
+  "item_id": 538,
+  "item_jp_name": "海賊帽",
+  "interpretation": "Static request after dialogue:1C9F00 receives538, forwards a0 to208260;208260 calls lookup1C0820, which indexes the ID table initialized at1C2E10. Full grant/runtime result not executed.",
+  "remaining": "Clown wording does not change canonical item name; soup interaction remains unresolved.",
+  "runtime_verified": false
+}

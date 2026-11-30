@@ -1,0 +1,54 @@
+{
+  "segment": "G01",
+  "entries": [
+    {
+      "key": "IMENU_READ.BIN:record@0x00001C00",
+      "file": "IMENU_READ.BIN",
+      "source_file": "IMENU_READ.BIN",
+      "record_offset": 7168,
+      "offset": 10880,
+      "pointer_offsets": [
+        7172
+      ],
+      "jp": "ＰＡＧＥ",
+      "jp_raw_hex": "826f826082668264",
+      "record_flags": 16842751,
+      "target_en": "PAGE",
+      "source_en": "PAGE",
+      "source_en_offset": 10880,
+      "source_en_pointer_offsets": [
+        7172
+      ],
+      "source_en_raw_hex": "50414745",
+      "source_en_pair_status": "Full two-label viewer group JP/US read and exact original pointers verified.",
+      "pairing_basis": "Semantically matched complete viewer-label group.",
+      "status": "draft",
+      "jp_record_hex": "ffff0001008a73000000000000000000ffffffff000000000000000000000000"
+    },
+    {
+      "key": "IMENU_READ.BIN:record@0x00001C20",
+      "file": "IMENU_READ.BIN",
+      "source_file": "IMENU_READ.BIN",
+      "record_offset": 7200,
+      "offset": 10896,
+      "pointer_offsets": [
+        7204
+      ],
+      "jp": "／",
+      "jp_raw_hex": "815e",
+      "record_flags": 16842751,
+      "target_en": "/",
+      "source_en": "/",
+      "source_en_offset": 10888,
+      "source_en_pointer_offsets": [
+        7204
+      ],
+      "source_en_raw_hex": "2f",
+      "source_en_pair_status": "Full two-label viewer group JP/US read and exact original pointers verified.",
+      "pairing_basis": "Semantically matched complete viewer-label group.",
+      "status": "draft",
+      "jp_record_hex": "ffff0001108a73000000000000000000ffffffff000000000000000000000000"
+    }
+  ],
+  "choice_groups": []
+}

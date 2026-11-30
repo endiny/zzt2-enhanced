@@ -1,0 +1,20 @@
+{
+  "segment": "S06",
+  "questions": [
+    {
+      "key": "MES_01_06_00_499_EVE",
+      "jp": "じゃあ、これをあげるよ\nうちのピエロの帽子だ",
+      "status": "static_request_item538_confirmed_runtime_result_pending",
+      "evidence": "Dialogue names a clown hat, but global catalog has no item explicitly named ピエロ帽. Do not invent a hat definition or equate to Compass413 just by neighboring resource.",
+      "next_step": "Independent verification of new fields/evidence, then actual grant/runtime result.",
+      "coordinator_evidence": "reward-item-evidence.json; call74E18C/delay2404021A ->1C9F00->208260->lookup1C0820"
+    },
+    {
+      "key": "MES_01_06_00_463_EVE",
+      "jp": "テントの裏のトレーラーに\nスープがあるはずです",
+      "status": "soup_transport_interaction_unresolved",
+      "evidence": "Dialogue requires hot soup and later tracks spilled quantity; queue has no soup item definition. Existing CupSoup131 is not established as this object.",
+      "next_step": "Trace soup interact/quantity and delivery; bind UI/notifications and item ID if applicable."
+    }
+  ]
+}

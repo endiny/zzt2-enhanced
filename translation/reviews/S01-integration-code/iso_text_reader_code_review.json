@@ -1,0 +1,25 @@
+{
+  "status": "readback_reader_review_passed_with_scope_limits",
+  "reviewer": "independent C",
+  "script_SHA256": "fb3732ab3ff685ebefba0ed84fad0e6e04b216cd7c5191dd4c68b90d09ddd572",
+  "independent_synthetic_tests": [
+    "ELF_and_overlay_pointer_positive_passed",
+    "changed_target_rejected_after_matching_new_ISO_SHA",
+    "missing_NUL_rejected_after_matching_new_ISO_SHA",
+    "outside_bank_pointer_rejected",
+    "outside_member_pointer_rejected"
+  ],
+  "source_code_assessment": [
+    "Spec canonical SHA/entry count checked against report; ISO actual SHA/size checked before per-pointer reads.",
+    "ISO disc directory parsed for ELF andROOT.DAT origins. Every compiled pointer is checked within declared source member size, bank VA relative bounds, and exact ASCII target+NUL.",
+    "All entries and executable_entries iterated, not only new names. Duplicate pointers counted with unique pointer summary; conflicting compiled expectations fail target check.",
+    "Reader itself writes only requested JSON in CLI; verify reads ISO. No ISO mutation path."
+  ],
+  "limits": [
+    "ROOT archive member offsets/sizes are taken from trusted original manifest, not freshly parsed ROOT archive FAT; bank VA/file mapping taken from build report, not independently reconstructed from ELF PT_LOAD. These are accepted build prerequisites, not runtime proof.",
+    "Directory/member count semantics and layout/timing/visual display are outside this string readback scope. Synthetic tests isolate mapping logic with mocked ISO directory; they are not a second full actual ISO read by reviewer."
+  ],
+  "actual_root_run_report": "translation/reviews/en_bulk_item_names_iso_readback.json",
+  "runtime_verified": false,
+  "ISO_written_by_reviewer": false
+}

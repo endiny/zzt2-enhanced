@@ -1,0 +1,45 @@
+{
+  "status": "independent_final_recheck_passed",
+  "runtime_verified": false,
+  "ISO_written": false,
+  "review_scope": [
+    "root mixedcodec integration",
+    "3pause labels",
+    "3Eating messages JP-first",
+    "U WARM asset selection and root builder toggle"
+  ],
+  "excluded_approval": [
+    "self-authored prior glyphnative research",
+    "MAP label edits",
+    "in-game fit/timing/GS output"
+  ],
+  "focused_tests_passed": 42,
+  "text_changes_checked": 6,
+  "entries_prepared": 9510,
+  "bank_bytes": 352984,
+  "finding": {
+    "severity": "minor_for_current_payloads",
+    "code": "CODEC_DEL127_ACCEPTED",
+    "current_PO_contains_DEL": false,
+    "followup": "Reject127 in encode_text and add focused negative test; recheck branch.",
+    "status": "closed_by_root_and_independently_rechecked"
+  },
+  "files": {
+    "candidate_12506.png": "4b41712bd7ab1f8cb802d70d514175af007a86f5083eec78b604de91273cfbd8",
+    "candidate_12507.png": "ce1542d7d0fa8073be6bf650faf09e590db6d25dde93642b6b67ace07362a803",
+    "check_fixes.py": "d38996ca32504a74846e7cb22dcef47d6eebee30d29052718b090a1890861414",
+    "evidence.json": "5d59552804d467920154047dab7d078d9f99c092d9d8641d4f5f267007a3bb2d",
+    "findings.md": "30b6dcb5c66fd41dfec3e204c45e715704160ba35a57c71b8b1c1375ada92423",
+    "JP_12506.png": "d03581f8fdbd4717dec81d79172acb5cb6559e88c0e2b7de084f239b5c8b091e",
+    "JP_12507.png": "ea1e0679a6762c0fa43e0556d1d890128a8b140d6179a5b407fef26440622ff9",
+    "US_12506.png": "4b41712bd7ab1f8cb802d70d514175af007a86f5083eec78b604de91273cfbd8",
+    "US_12507.png": "ce1542d7d0fa8073be6bf650faf09e590db6d25dde93642b6b67ace07362a803",
+    "final_recheck.py": "1f1e6037e0d607bc3d1ba120ec191f358b855b5c0e3107af07731e7893906d37",
+    "final_recheck.json": "f69f9e6615ad7fc666a88b7a8e6acc3d92edadf4bd4dbafcc446af9b26fcc5c1"
+  },
+  "final_recheck": "final_recheck.json",
+  "current_PO_changes_checked": 10,
+  "actual_ISO_changed_targets_read": 10,
+  "reported_ISO_sha256": "19f9bfe68a1e33ad31a49e4508183d3e15cd6bd847e9b0600553f0428aae8f6b",
+  "history_note": "Earlier evidence.json records pre-DEL-fix review; final_recheck supersedes the finding and verifies ten current changed targets. Full9510readback/wholeISO SHA are parent checks."
+}

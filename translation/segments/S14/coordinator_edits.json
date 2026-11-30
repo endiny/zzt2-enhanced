@@ -1,0 +1,41 @@
+{
+  "segment": "S14",
+  "scope": "All connected EN/JP read by author; independent findings accepted five targets, context questions kept.",
+  "changes": [
+    {
+      "key": "M3_05_00.BIN:MES_03_05_00_112_EVE",
+      "jp": "う～ん　どうも、いないみたいなのよねえ…\nでも、どうしても入らないといけないのよ",
+      "before": "Hmm... There doesn't seem to be anyone...\nBut I absolutely have to get in.",
+      "after": "Hmm... I don't think so...\nBut I absolutely have to get in.",
+      "reason_ru": "Ответ на 中に、知り合いはいないんですか？ касается знакомых внутри, не отсутствия любых людей в здании. There does not seem to be anyone может создать факт пустого здания. Короткий ответ I do not think so сохраняет привязку к предыдущему вопросу/неуверенность, не добавляет раннего разоблачения обмана."
+    },
+    {
+      "key": "M3_05_00.BIN:MES_03_05_00_193_EVE",
+      "jp": "俺は[PIL,3][PIF,3]",
+      "before": "I'm [PIL,3][PIF,3].",
+      "after": "I'm [PIL,3] [PIF,3].",
+      "reason_ru": "JP не требует пробела между фамилией и именем, английские латинские поля требуют разделителя, иначе получится TsugeAkira. Добавление буквального пробела сохраняет обе динамические команды и порядок PIL→PIF; это не константная подмена имени. S13 уже использует такой разделитель между теми же полями. Фактический runtime всё ещё требует проверки."
+    },
+    {
+      "key": "M3_05_00.BIN:record@0x0003B410",
+      "jp": "俺は[PIL,3][PIF,3]",
+      "before": "I'm [PIL,3][PIF,3].",
+      "after": "I'm [PIL,3] [PIF,3].",
+      "reason_ru": "JP не требует пробела между фамилией и именем, английские латинские поля требуют разделителя, иначе получится TsugeAkira. Добавление буквального пробела сохраняет обе динамические команды и порядок PIL→PIF; это не константная подмена имени. S13 уже использует такой разделитель между теми же полями. Фактический runtime всё ещё требует проверки."
+    },
+    {
+      "key": "M3_05_00.BIN:MES_03_05_00_180_EVE",
+      "jp": "街がこんなになった今なら…\nううん　今こそ…",
+      "before": "Now that the city's like this...\nNo, precisely because it's like this...",
+      "after": "Now that the city's like this...\nNo... now, of all times...",
+      "reason_ru": "ううん 今こそ — самоисправление с выделением времени/момента. Precisely because it is like this формулирует причинное объяснение вместо точного now. Предлагаемый фрагмент читать вместе с181 This is my chance to get that evidence; прежние мотивы cover story/fame не добавляются."
+    },
+    {
+      "key": "M3_05_00.BIN:record@0x0003A6D0",
+      "jp": "巻き込まれた男まで冒涜する\n記事にはするなというだけだ",
+      "before": "I'm just saying, don't write an article\nthat also desecrates the man who got caught up in this.",
+      "after": "I'm just saying, don't write an article\nthat dishonors even the man who got caught up in this.",
+      "reason_ru": "Desecrate обычно применяется к святыням/могилам/телам и здесь создаёт тяжёлую буквальность. Dishonor сохраняет резкость 冒涜, even возвращает まで; не смягчать до упоминания/простого неудобства и не добавлять доказанный факт смерти через memory."
+    }
+  ]
+}

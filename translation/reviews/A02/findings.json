@@ -1,0 +1,40 @@
+{
+  "segment": "A02",
+  "reviewer": "independent C",
+  "status": "full_review_completed_no_target_edits_audio_and_title_runtime_pending",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "A02-C01",
+      "status": "proposed_project_titles_not_official",
+      "keys": [
+        "RADIO.BIN:MES_03_00_00_117_SKILL",
+        "RADIO.BIN:MES_03_00_00_119_SKILL",
+        "RADIO.BIN:MES_03_00_00_122_SKILL",
+        "RADIO.BIN:MES_03_00_00_124_SKILL"
+      ],
+      "reason_ru": "Radio DE Wide и All-Round Radio Address — рабочие переводы/передачи названий; не доказанные официальные латинские бренды. Контекст здесь содержит только title, не передачу или полную реплику ведущего."
+    },
+    {
+      "id": "A02-C02",
+      "status": "runtime_pending",
+      "reason_ru": "Текстовые MES не содержат полной радиопередачи. Аудио не расшифровано/не переведено этой рецензией; тип запуска, интервалы, окна, буферы и audio sync неизвестны. Отсутствие новых displays не доказывает синхронизацию."
+    }
+  ],
+  "editorial_decisions": [
+    {
+      "scope": "16exactJP disaster titles100–115",
+      "decision_ru": "Все16отдельныхMES прочитаны, их полныеID сохранены. Нет новой подводки This is an update... изUS, потому чтоJPтольконазвание."
+    },
+    {
+      "scope": "2stationunmarkedrecords",
+      "decision_ru": "JP1850/1870 соответствуютUS17D0/17F0 по полной паре названий и окружающему scope. Все original records/bytes/pointers проверены, равное смещение не применялось. USопечаткаEmergancy исправлена, корректноеVarietyStation сохранено."
+    }
+  ],
+  "runtime_questions": [
+    "No extra scenes/displays/pages authorized.",
+    "Full audio/broadcast scope outside title records.",
+    "No models/items/documents in local scope.",
+    "No game/build/ISO verification."
+  ]
+}

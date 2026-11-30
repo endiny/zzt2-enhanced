@@ -1,0 +1,63 @@
+{
+  "segment": "S06",
+  "reviewer": "/root/author_s02",
+  "date": "2026-11-28",
+  "coverage": "Additional two fields only; previous292 already reviewed.",
+  "entries": [
+    {
+      "key": "ITEM_0538.name",
+      "jp": "海賊帽",
+      "target_en": "Pirate Hat",
+      "source_en": "Pirate Hat",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "result": "accepted",
+      "reason_ru": "Имя海賊帽=Pirate Hat; описание возвращает広い/雄大な海, без добавленного US pirate captain. Реплика о шапке клоуна не меняет каноническое имя."
+    },
+    {
+      "key": "ITEM_0538.description",
+      "jp": "雄大な海を連想させる幅の広い帽子",
+      "target_en": "A broad-brimmed hat that evokes the vast sea.",
+      "source_en": "A wide brimmed hat that is reminiscent\nof something worn by a pirate captain.",
+      "manual_jp_review": "completed",
+      "manual_english_read": "completed",
+      "result": "accepted",
+      "reason_ru": "Имя海賊帽=Pirate Hat; описание возвращает広い/雄大な海, без добавленного US pirate captain. Реплика о шапке клоуна не меняет каноническое имя."
+    }
+  ],
+  "static_request_ID": 538,
+  "static_request_verified": true,
+  "evidence_chain": [
+    "Prior dialogue recordVA0x78B440 maps to MES499.",
+    "CallVA0x74E18C JAL1C9F00 with ADDIU a0,zero,538 in delay slot.",
+    "1C9F00 forwards unchanged a0 to208260;208260 preserves it in s4 and calls1C0820 with thatID.",
+    "1C0820 indexes0x6165C0 by ID*4;1C2E10 initializes pointers by definition ID."
+  ],
+  "raw_instruction_guards": {
+    "0x1c9f14": "0xc082098",
+    "0x208270": "0x80a02d",
+    "0x208350": "0xc070208",
+    "0x208354": "0x280202d",
+    "0x1c085c": "0x3c020061",
+    "0x1c0860": "0x101880",
+    "0x1c0864": "0x244265c0",
+    "0x1c0868": "0x431021",
+    "0x1c0870": "0x8c420000",
+    "0x1c2e14": "0x3c050061",
+    "0x1c2e1c": "0x24a565c0",
+    "0x1c2e3c": "0x41880",
+    "0x1c2e4c": "0xac680000"
+  },
+  "source_hashes": {
+    "translation/segments/S06/items.json": "42f2563cf646e457020fbd5196c6973798eb360826039eb627cda8eac5cb4a03",
+    "translation/segments/S06/manifest.json": "b27b233096d39fe8c6b57035a696c6f4e5af4ee476d6218f47c249978d440385",
+    "translation/segments/S06/reward-item-evidence.json": "bcdb09a7b9e9601831c7e9b66cf83ef0b87109ed71b8c721022ef49b6668bae3",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "meaning_accepted": true,
+  "item_binding_status": "static_request538confirmed_runtime_result_pending",
+  "runtime_verified": false,
+  "layout_checked": false,
+  "iso_written": false
+}

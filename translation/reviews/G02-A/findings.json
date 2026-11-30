@@ -1,0 +1,31 @@
+{
+  "segment": "G02-A",
+  "reviewer": "/root/author_u",
+  "status": "resolved_verified",
+  "findings": [
+    {
+      "id": "G02-A-R01",
+      "severity": "minor",
+      "category": "instruction_state_precision",
+      "key": "SLPS_256.06:record@0x002DC3A0",
+      "jp": "[C,5]エアベッドから降りると\n畳まれた状態で持ち運びできます。[C,15]",
+      "source_en": "[C,5]Air Mattress can be deflated to carry.[C,15]",
+      "target_en": "[C,5]After getting off the air mattress,\nyou can fold it up and carry it.[C,15]",
+      "proposed_en": "[C,5]After getting off the air mattress,\nyou can carry it folded up.[C,15]",
+      "reason_ru": "JP описывает перенос в сложенном состоянии после схода с матраса. Текущий can fold it up and carry it допускает отдельную ручную операцию складывания; folded up сохраняет исходное состояние без неподтверждённого дополнительного действия.",
+      "status": "resolved_verified"
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "G02-A-C01",
+      "status": "actual_layout_timing_and_consumers_pending",
+      "reason_ru": "Ширина/буферы/динамика/фактическая пагинация и consumers не проверены. LF и отсутствие page commands не доказывают количество показов; unknown не разрешает дополнительные показы."
+    },
+    {
+      "id": "G02-A-C02",
+      "status": "source_glyph_or_layout_semantics_not_enabled",
+      "reason_ru": "Исходный ○ сохранён вG02-A. Принятие исходников не означает поддержку glyph в bank/font. PAPCO fullwidth spacing и длинные geographic labels требуют фактического профиля."
+    }
+  ]
+}

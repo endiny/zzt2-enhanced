@@ -1,0 +1,193 @@
+{
+  "date": "2026-11-28",
+  "scope": "English surface reading of 950 scene MES plus 27 baseline MES, followed by JP/US/context review of selected candidates; not an independent full semantic audit.",
+  "mes_read": 977,
+  "changed_mes": [
+    {
+      "source": "translation/scenes/banquet_escape.json",
+      "file": "M1_01_01.BIN",
+      "id": "MES_01_01_01_623_EVE",
+      "jp": "いきなり揺れたんだから仕方ないよ\n気にしないで",
+      "source_en": "Don't worry about it. \nIt wasn't your fault.",
+      "previous_target_en": "It shook all of a sudden, so it couldn't be helped. Don't worry about it.",
+      "target_en": "Everything shook so suddenly. You couldn't help it. Don't worry about it.",
+      "reason": "仕方ない передано как утешение You couldn't help it; убраны безличные кальки It shook / it couldn't be helped. Внезапная тряска сохранена."
+    },
+    {
+      "source": "translation/scenes/banquet_escape.json",
+      "file": "M1_01_01.BIN",
+      "id": "MES_01_01_01_522_EVE",
+      "jp": "僕は人として当然の事をしただけだよ",
+      "source_en": "I did what I had to do.",
+      "previous_target_en": "I only did what anyone should do.",
+      "target_en": "I just did what anyone should.",
+      "reason": "人として当然の事: естественная скромная/самодовольная формула о нормальном поступке; без добавленного спасения или мотива."
+    },
+    {
+      "source": "translation/scenes/banquet_escape.json",
+      "file": "M1_01_01.BIN",
+      "id": "MES_01_01_01_564_EVE",
+      "jp": "よし！　それじゃ 女性や高齢者の方から\n順に上がる事にしましょう",
+      "source_en": "Okay!\nWomen and the elderly go first. ",
+      "previous_target_en": "All right! Let's climb up in order, with women and older people going first.",
+      "target_en": "All right! Let's go up one by one, women and older people first.",
+      "reason": "順に上がる — подниматься по очереди; сохранены женщины и пожилые, без тяжеловесного climb up in order with ... going first."
+    },
+    {
+      "source": "translation/scenes/banquet_look.json",
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_236_LOOK",
+      "jp": "田辺知事のやることには　夢がありますよね",
+      "source_en": "I think Mayor Goldstein is a visionary\nand indisputably a futurist.",
+      "previous_target_en": "There's a sense of possibility in everything Governor Tanabe does.",
+      "target_en": "There's real vision behind everything Governor Tanabe does.",
+      "reason": "夢があります — воодушевляющий масштаб/замысел, естественное vision; не добавлены US futurist и indisputably."
+    },
+    {
+      "source": "translation/scenes/banquet_look.json",
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_516_LOOK",
+      "jp": "ああ　早く嫁と子供にも\nおいしいご飯食べさせてやりたいなあ",
+      "source_en": "...I just want to go home and \nspend time with my family.",
+      "previous_target_en": "Yeah. I can't wait to give my wife and kids a good meal, too.",
+      "target_en": "Yeah. I can't wait to treat my wife and kids to a good meal, too.",
+      "reason": "おいしいご飯食べさせてやりたい: естественное treat ... to a good meal. Не утверждается, что он готовит сам или ведёт семью в ресторан."
+    },
+    {
+      "source": "translation/scenes/banquet_remaining_eve.json",
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_672_EVE",
+      "jp": "どっちが大人なのかわからないわね",
+      "source_en": "I don't know which one is the adult.",
+      "previous_target_en": "I don't know which one is the adult.",
+      "target_en": "It's hard to tell who's the grown-up here.",
+      "reason": "どっちが大人: разговорное замечание о том, кто из двоих взрослый; не добавлено обращение you при неизвестном адресате."
+    },
+    {
+      "source": "translation/scenes/banquet_remaining_eve.json",
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_780_EVE",
+      "jp": "さすが[PIL,1]さんです\n私も見習わなきゃ",
+      "source_en": "You're a good person, [PIF,1].\nI'm glad to have a friend like you.",
+      "previous_target_en": "That's impressive, [PIL,1]. I should learn from you.",
+      "target_en": "That's impressive, [PIL,1]. I should follow your example.",
+      "reason": "見習わなきゃ — следовать примеру; сохранены похвала и точная JP-команда, без US friend."
+    },
+    {
+      "source": "translation/scenes/banquet_remaining_eve.json",
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_827_EVE",
+      "jp": "さすがです\n私も見習わなきゃ",
+      "source_en": "You're a good person.\nI'm glad I met you.",
+      "previous_target_en": "That's impressive. I should learn from you.",
+      "target_en": "That's impressive. I should follow your example.",
+      "reason": "Вариант780 без имени: то же follow your example для 見習う."
+    },
+    {
+      "source": "translation/scenes/underground_ascent.json",
+      "file": "M1_01_05.BIN",
+      "id": "MES_01_01_05_350_EVE",
+      "jp": "そんなことしたら、\nあの女の人に恨まれるよ！",
+      "source_en": "What if she found out that I told him \nand decides to come after me?",
+      "previous_target_en": "She'd resent me if I did that!",
+      "target_en": "She'd hold it against me if I did that!",
+      "reason": "恨まれる: естественное hold it against me; не добавлены преследование, месть или действие US come after me."
+    },
+    {
+      "source": "translation/scenes/underground_ascent.json",
+      "file": "M1_01_05.BIN",
+      "id": "MES_01_01_05_378_EVE",
+      "jp": "何？　あんたに用はないのよ！",
+      "source_en": "What!? \nLeave me ALONE!",
+      "previous_target_en": "What? I don't need anything from you!",
+      "target_en": "What? I don't want to talk to you!",
+      "reason": "あんたに用はない: отказ от общения, не заявление об отсутствии нужных товаров/услуг от собеседника. Сохранён резкий тон."
+    },
+    {
+      "source": "translation/dialogue/intro_probe.json",
+      "file": "M1_00_00.BIN",
+      "id": "MES_01_00_00_006_EVE",
+      "jp": "では　今計画の立案当時は市長として",
+      "source_en": "I'm pleased to present the Mayor and\nmastermind behind the Geo City project.",
+      "previous_target_en": "Now, as mayor when this project was\nfirst planned,",
+      "target_en": "Now, when this project was first\nplanned, Governor Tanabe was mayor.",
+      "reason": "006–008 сверены как единое представление. Имя перенесено вперёд внутри той же связной фразы для ясного подлежащего; прежняя конструкция Now, as mayor... обрывалась."
+    },
+    {
+      "source": "translation/dialogue/intro_probe.json",
+      "file": "M1_00_00.BIN",
+      "id": "MES_01_00_00_007_EVE",
+      "jp": "そして現在は知事として\n多大な尽力を注いでこられた",
+      "source_en": "A man who makes the impossible, possible\nand the impractical, practical.",
+      "previous_target_en": "and now as governor, he has devoted\ntremendous effort to it.",
+      "target_en": "He has devoted tremendous effort to it,\nboth then and now as governor.",
+      "reason": "Сохранены значительные усилия в обеих должностях; устранено сочетание висящего as mayor с новым самостоятельным he has."
+    },
+    {
+      "source": "translation/dialogue/intro_probe.json",
+      "file": "M1_00_00.BIN",
+      "id": "MES_01_00_00_008_EVE",
+      "jp": "まさに富坂市の英雄と呼ぶにふさわしい\n田辺知事に乾杯の音頭を取って頂きます",
+      "source_en": "He has truly earned his nickname \n\"Hero of Del Ray.\"",
+      "previous_target_en": "Truly a hero of Tomisaka, Governor\nTanabe will lead us in a toast.",
+      "target_en": "A true hero of Tomisaka, he will now\nlead us in a toast.",
+      "reason": "Продолжение006–007: he теперь явно Governor Tanabe; герой города и приглашение к тосту сохранены."
+    }
+  ],
+  "changed_unmarked_choices": [
+    {
+      "source": "translation/chapter1/unmarked_ascent.json",
+      "key": "M1_01_05.BIN:record@0x0003FC50",
+      "jp": "そんなことしたら、あの女の人に恨まれるよ！",
+      "previous_target_en": "She'd resent me if I did that!",
+      "target_en": "She'd hold it against me if I did that!",
+      "reason": "恨まれる: естественное hold it against me; не добавлены преследование, месть или действие US come after me."
+    },
+    {
+      "source": "translation/chapter1/unmarked_escape.json",
+      "key": "M1_01_01.BIN:record@0x000867D0",
+      "jp": "人として当然の事をしただけ",
+      "previous_target_en": "I only did what anyone should do.",
+      "target_en": "I just did what anyone should.",
+      "reason": "人として当然の事: естественная скромная/самодовольная формула о нормальном поступке; без добавленного спасения или мотива."
+    },
+    {
+      "source": "translation/chapter1/unmarked_escape.json",
+      "key": "M1_01_01.BIN:record@0x00086170",
+      "jp": "いきなり、揺れたから仕方がないか",
+      "previous_target_en": "It shook so suddenly. I guess it couldn't be helped.",
+      "target_en": "Everything shook so suddenly. I guess it couldn't be helped.",
+      "reason": "Убрано неопределённое It shook; сохранены внезапная тряска и оттенок неохотного признания 仕方がないか. Не подставлен новый субъект вины."
+    }
+  ],
+  "open_questions": [
+    {
+      "file": "M1_01_00.BIN",
+      "id": "MES_01_01_00_414_EVE",
+      "current_target_en": "No good... There's a current leak...",
+      "issue": "Technical wording pending runtime context. JP says leakage current without naming an object; do not invent electrified water, a short circuit or wires."
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "ids": [
+        "MES_01_01_00_520_LOOK",
+        "MES_01_01_00_883_EVE"
+      ],
+      "issue": "Determine the delivery context of お疲れ様 before changing the greeting/acknowledgment."
+    },
+    {
+      "file": "M1_01_05.BIN",
+      "ids": [
+        "MES_01_01_05_319_EVE",
+        "MES_01_01_05_321_EVE",
+        "MES_01_01_05_323_EVE",
+        "MES_01_01_05_328_EVE",
+        "MES_01_01_05_331_EVE",
+        "MES_01_01_05_389_EVE"
+      ],
+      "issue": "Review literal stand-on phrasing against the human step/platform animation. The idiom give me a boost may hide the standing-on mechanic; current JP-aligned wording retained."
+    }
+  ],
+  "runtime_verified": false,
+  "iso_written": false
+}

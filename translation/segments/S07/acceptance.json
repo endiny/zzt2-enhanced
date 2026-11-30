@@ -1,0 +1,35 @@
+{
+  "segment": "S07",
+  "coordinator": "/root",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+  "english_editorial_review": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+  "consistency_status": "checked_known_shared_records_and_terms_questions_preserved",
+  "source_validation": "passed_separately",
+  "review_sources": [
+    "translation/reviews/S07/coverage.json",
+    "translation/reviews/S07/recheck.json",
+    "translation/reviews/S07/name_consistency_recheck.json",
+    "translation/reviews/document-binding-correction/final_receipt.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/S07/scene.json": "1c6f03a9e29eb69638bbfab94aa22397e160d697f78882b9ac6b1caa28a3e930",
+    "translation/segments/S07/unmarked.json": "b2c02e2f8fe5922578bb65c81af8cadb80518cbfb73d7785c00ea510f1757959",
+    "translation/segments/S07/items.json": "619dfa28b7d02573a8ce99c0ab42082bd5c40a3503ef3f96d6bb145d0883157d"
+  },
+  "layout_status": "pending_actual_profiles_wrapping_dynamic_width_buffers",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "This ledger records manual reviews already performed; hashes/source-check do not assign semantic approval. Author draft flags remain historical; context questions in review files are not closed by this ledger.",
+  "timing_status": "unknown_intervals_block_layout_acceptance",
+  "timing_source": "translation/segments/S07/timing_status.json",
+  "supplemental_name_consistency_status": "one_field_independently_verified",
+  "open_checks_source": [
+    "translation/segments/S07/scene-card.md",
+    "translation/reviews/S07/"
+  ],
+  "supplemental_binding_correction_status": "independently_verified_new_fields_literal_IDs_and_refs",
+  "current_manifest_sha256": "254059d7467cec366e3fb8906fc6487d652799ee612904d49f2b9eac73093ebe",
+  "historical_document_key_aliases_source": "translation/plan/document_binding_correction_journal.json"
+}

@@ -1,0 +1,32 @@
+{
+  "segment": "G03-G",
+  "status": "full_manual_review_no_required_target_findings",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "G03-G-C01",
+      "status": "consumer_width_buffers_timing_pending",
+      "reason_ru": "ПолныеJP/US/ENпрочитаны вручную. Фактическийrenderer/width/пагинация/подстановки/буферы/timing неизвестны, sourcepass этого не закрывает."
+    },
+    {
+      "id": "G03-G-C02",
+      "status": "suffix_and_caption_composition_pending",
+      "keys": [
+        "SLPS_256.06:record@0x00355330",
+        "SLPS_256.06:record@0x00355370",
+        "SLPS_256.06:record@0x00355390"
+      ],
+      "reason_ru": "Epilogue possessive suffix и colon+Save/Overwrite сохраняют смысл record без выдуманного префикса. Полный prompt зависит от строки/имени/slot, добавляемого consumer; его естественность/грамматика на экране не объявляются проверенными."
+    },
+    {
+      "id": "G03-G-C03",
+      "status": "literal_nonprose_candidate_classification_pending",
+      "reason_ru": "Два исходных структурных кандидатаﾄ/(ﾄ не переводятся догадкой и не объявляются невидимыми. Exact original bytes/flags/offsets сохранены; до классификации не интегрировать как EN targets."
+    },
+    {
+      "id": "G03-G-C04",
+      "status": "actual_inventory_consumer_pending",
+      "reason_ru": "Текст outfit/collector help проверен, но реальный порядок применения двух комплектов и доступность inventories между protagonists не тестировались; source description не подтверждает game behavior."
+    }
+  ]
+}

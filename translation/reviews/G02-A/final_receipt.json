@@ -1,0 +1,70 @@
+{
+  "segment": "G02-A",
+  "reviewer": "/root/author_u independent",
+  "status": "all27_JP_US_EN_accepted_one_edit_rechecked",
+  "reviewed_keys": [
+    "SLPS_256.06:record@0x002DC080",
+    "SLPS_256.06:record@0x002DC0A0",
+    "SLPS_256.06:record@0x002DC0C0",
+    "SLPS_256.06:record@0x002DC120",
+    "SLPS_256.06:record@0x002DC140",
+    "SLPS_256.06:record@0x002DC160",
+    "SLPS_256.06:record@0x002DC180",
+    "SLPS_256.06:record@0x002DC1A0",
+    "SLPS_256.06:record@0x002DC1C0",
+    "SLPS_256.06:record@0x002DC1E0",
+    "SLPS_256.06:record@0x002DC200",
+    "SLPS_256.06:record@0x002DC220",
+    "SLPS_256.06:record@0x002DC240",
+    "SLPS_256.06:record@0x002DC260",
+    "SLPS_256.06:record@0x002DC280",
+    "SLPS_256.06:record@0x002DC2A0",
+    "SLPS_256.06:record@0x002DC2C0",
+    "SLPS_256.06:record@0x002DC2E0",
+    "SLPS_256.06:record@0x002DC300",
+    "SLPS_256.06:record@0x002DC320",
+    "SLPS_256.06:record@0x002DC340",
+    "SLPS_256.06:record@0x002DC360",
+    "SLPS_256.06:record@0x002DC380",
+    "SLPS_256.06:record@0x002DC3A0",
+    "SLPS_256.06:record@0x002DC3C0",
+    "SLPS_256.06:record@0x002DC3E0",
+    "SLPS_256.06:record@0x002DC400"
+  ],
+  "pending_target_findings": 0,
+  "canonical_sha256": {
+    "translation/segments/G02-A/messages.json": "e74e5994a0d7be64be0e86cbec5ad4d8f0c77ea58d35217edfa7a897f06b234e",
+    "translation/segments/G02-A/manifest.json": "084cbe1de071a91d30f9825265649fdc7e9324840ec7d1510ec001815dc22c65"
+  },
+  "coverage": "coverage.json",
+  "findings": "findings.json",
+  "recheck": "recheck.json",
+  "source_check": {
+    "segment": "G02-A",
+    "local_entries": 27,
+    "external_authorities": 0,
+    "pointer_fields": 27,
+    "source_bindings_checked": true,
+    "encoding_blockers": [
+      {
+        "key": "SLPS_256.06:record@0x002DC300",
+        "kind": "encoding_layout",
+        "glyphs": [
+          "○"
+        ],
+        "reason": "Source glyph retained; bank encoding and window metrics not enabled."
+      }
+    ],
+    "original_records_preserved_without_new_target": [],
+    "meaning_review": "manual_separate",
+    "actual_window_layout": "pending",
+    "dynamic_expansion_buffers": "pending",
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "ISO_changed": false
+}

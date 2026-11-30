@@ -1,0 +1,84 @@
+{
+  "segment": "S21",
+  "reviewer": "independent C",
+  "status": "accepted_three_changes_verified",
+  "checked_keys": [
+    {
+      "key": "M5_03_00.BIN:MES_05_03_00_138_EVE",
+      "jp": "何をぼーっとしてるんだ！",
+      "before": "What are you just standing there for!?",
+      "after": "Why are you spacing out!?",
+      "reason_ru": "ぼーっとしてる — растерянно/рассеянно замереть или витать в мыслях, не физически standing. Соседняя139говорит, что девушка не может освободиться из обломков, поэтому standing there добавляет неподтверждённую позу. Сохраняется злой упрёк/вопрос безUSwhatwereyouthinking и без оправдания/помощи."
+    },
+    {
+      "key": "M5_03_00.BIN:record@0x00042100",
+      "jp": "何をぼーっとしてるんだ！",
+      "before": "What are you just standing there for!?",
+      "after": "Why are you spacing out!?",
+      "reason_ru": "ぼーっとしてる — растерянно/рассеянно замереть или витать в мыслях, не физически standing. Соседняя139говорит, что девушка не может освободиться из обломков, поэтому standing there добавляет неподтверждённую позу. Сохраняется злой упрёк/вопрос безUSwhatwereyouthinking и без оправдания/помощи."
+    },
+    {
+      "key": "ITEM_0444:description",
+      "jp": "勤勉の象徴・二宮尊徳のコンパス　農村の\n建て直しや、飢饉への対応などで活躍した",
+      "before": "A compass of Ninomiya Sontoku, a symbol of diligence who helped rebuild rural communities and respond to famines.",
+      "after": "A compass featuring Ninomiya Sontoku, a symbol of diligence who helped rebuild rural communities and respond to famines.",
+      "reason_ru": "A compass of a person — тяжёлая буквальная связь. Featuring естественно называет изображённого/представленного персонажа без добавления владения, нового вида статуи или намерения почтить память. Имя/勤勉/農村建て直し/飢饉対応 сохранены, как редакторское решениеS17для441."
+    }
+  ],
+  "scope": "All 423 baseline JP unchanged; only these 3 targets changed. Connected MES137–140 and matching option reread JP/EN; description444 reread fully. Original coverage remains historical baseline.",
+  "total_keys": 423,
+  "target_differences": [
+    "M5_03_00.BIN:MES_05_03_00_138_EVE",
+    "M5_03_00.BIN:record@0x00042100",
+    "ITEM_0444:description"
+  ],
+  "final_source_sha256": {
+    "translation/chapter1/resource_item_candidates.json": "7f2e0a2383cb6c0a3fe467a0417737b38db1f35bf50adc2bce1ee361e0a86569",
+    "translation/segments/S01/items.json": "9720ed1bc77923e5aedf9926049daa3b58c69faf959f2efcc3e471e4911b9253",
+    "translation/segments/S02/items.json": "98f9150848fa3be90acae228c10949ccd153856a7d725acd19d599901470e22c",
+    "translation/segments/S04/items.json": "2f5576a41d63ec0ce86a6ce4c175934ad2938e7c9121a6a52845bc30b61eb3eb",
+    "translation/segments/S10/items.json": "249c73d11e3fbb2d9d8b026a63b0d3608a0228060eda5d06f4b1967f8dcff892",
+    "translation/segments/S18/items.json": "bbf7b0e2890ce49a032121fe16d5c27035f47280a4ade8583201f806d8493507",
+    "translation/segments/S19/items.json": "0c0bb71c58556e4c990c2e39d33de4716c6f159a91b91d467f458afe0066636e",
+    "translation/segments/S20/items.json": "30990b92bc890e58a52876cee6f06046b31c1e7951c2095462fb6a6222cac86b",
+    "translation\\segments\\S21\\author_source_check.json": "eb2f0f48278b51efecad918ec725980856e00c2aef5257592fe7e6e5f5abf817",
+    "translation\\segments\\S21\\choice-extension-evidence.json": "22f196e60e913967fbf216c5e344968eaed4ceaa5c5499e84ac3915e4622de4c",
+    "translation\\segments\\S21\\coordinator_edits.json": "fcbfe8fe86d17e747713f7689d47f4c1762d20401ddfa3ca665031897227d11b",
+    "translation\\segments\\S21\\document-buffer-evidence.json": "a543fd574d41d88387435d9b4f034c094d5114408e4a408812580fdcac0cb70b",
+    "translation\\segments\\S21\\exact-jp-reuse.json": "301b78151c3eb01d8006e8e7175dcf832fe814231932afd1807fece61835fce4",
+    "translation\\segments\\S21\\item-link-evidence.json": "5d51d626e63927e5b6b5d892007728155015242ee3f89cb3685502e39fd19a66",
+    "translation\\segments\\S21\\item-scope-evidence.json": "a9866d10c87a8b5cd0ab46c40bb6f22ec67b003142e995c4e27a7527d9a5aa2e",
+    "translation\\segments\\S21\\items.json": "84ceb4e2d64326198304275731d3b3357c15a5aa362939d7c101bb39634bafdf",
+    "translation\\segments\\S21\\manifest.json": "6cf53186e754c9abd7f9b7a3755db432c47358571a6448bc0476478fd2604778",
+    "translation\\segments\\S21\\scene.json": "2c915a79fb700b240eb639793fd6434218c43484f05c8567c17bf95ce6caa96e",
+    "translation\\segments\\S21\\source-hashes.json": "ab3813ccb9409a3dea836208ba0d9e1afdc2d9d223bf208e2b0cb951ca3fb2c0",
+    "translation\\segments\\S21\\timing_status.json": "a402deb73b621f7f8d88f1225676e37934ccd8b05bedd03c6a27e6c32b6341d8",
+    "translation\\segments\\S21\\unmarked.json": "c6f2898a92654aa66dcdfcbbd8be9414145861f4705c3d8a088756b727496b48"
+  },
+  "source_check": {
+    "segment": "S21",
+    "mes": 136,
+    "unmarked": 204,
+    "resolved_choice_calls": 14,
+    "unresolved_choice_calls": [],
+    "items": 3,
+    "documents": 1,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 37,
+    "external_documents": 2,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "runtime_verified": false,
+  "continuation": "Full independent S22 review."
+}

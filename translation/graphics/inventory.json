@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "linked_text_queue": "X01 (отдельный графический реестр; статусы S01–S23 не меняются)",
+  "runtime_verified": false,
+  "screenshot": {
+    "path": "assets/graphics/references/map-screen.png",
+    "sha256": "7364b4ad8fa7ac58d5730795fa2b92d31a01e3bf6e0a0667dcffb8886656e63f"
+  },
+  "screen_elements": [
+    {
+      "id": "map-overview",
+      "visible": "全体図",
+      "classification": "texture/image",
+      "evidence": "map-12522"
+    },
+    {
+      "id": "map-district",
+      "visible": "韮沢区",
+      "classification": "texture/image",
+      "evidence": "map-12523; верхняя строка атласа"
+    },
+    {
+      "id": "map-location",
+      "visible": "パーティー会場　付近",
+      "classification": "string-rendered",
+      "evidence": "ELF file0x37D250; pointer0x334F04; recordVA0x438D60; drawVA0x28E328"
+    },
+    {
+      "id": "map-date",
+      "visible": "12／月／24／日",
+      "classification": "string-rendered",
+      "evidence": "ELF file0x37D050; tableVA0x436540; drawVA0x28E140/178/1D0/208"
+    },
+    {
+      "id": "map-time",
+      "visible": "14:06",
+      "classification": "string-rendered",
+      "evidence": "VA0x28FE60 строит строку по времени state; printVA0x28E25C"
+    },
+    {
+      "id": "map-current",
+      "visible": "現在",
+      "classification": "string-rendered",
+      "evidence": "pointerVA0x435584 -> stringVA0x47D3F8; strcatVA0x28E254; printVA0x28E25C"
+    },
+    {
+      "id": "map-info",
+      "visible": "現地情報",
+      "classification": "texture/image",
+      "evidence": "map-12524; верх карточки"
+    },
+    {
+      "id": "map-damage",
+      "visible": "被害／",
+      "classification": "texture/image",
+      "evidence": "map-12524; первая строка карточки"
+    },
+    {
+      "id": "map-weather",
+      "visible": "天気／",
+      "classification": "texture/image",
+      "evidence": "map-12524; вторая строка карточки"
+    },
+    {
+      "id": "map-rain",
+      "visible": "雨",
+      "classification": "texture/image",
+      "evidence": "map-12535; пятая строка атласа"
+    },
+    {
+      "id": "map-select",
+      "visible": "SELECT",
+      "classification": "texture/image",
+      "evidence": "map-12555; нижний самостоятельный блок"
+    },
+    {
+      "id": "map-exit",
+      "visible": "EXIT",
+      "classification": "texture/image",
+      "evidence": "map-12555; нижний самостоятельный блок"
+    },
+    {
+      "id": "map-name",
+      "visible": "Shinohara",
+      "classification": "string-rendered",
+      "evidence": "surname getterVA0x1EC860 calledVA0x28E4E8; printVA0x28E504; current-build getter override docs/names.md"
+    }
+  ],
+  "screen_composites": [
+    {
+      "id": "map-screen",
+      "classification": "mixed",
+      "note": "Картинки, строки и динамические маркеры; активный GLOBAL/INFO не определён по этому кадру."
+    }
+  ],
+  "assets": [
+    {
+      "id": "map-12521",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/GLOBAL.DAT",
+        "TTBL/INFO.DAT"
+      ],
+      "member": "TEX/12521.TM2",
+      "jp_labels": "災害情報",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "map-12522",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/GLOBAL.DAT",
+        "TTBL/INFO.DAT"
+      ],
+      "member": "TEX/12522.TM2",
+      "jp_labels": "全体図",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "map-12523",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/GLOBAL.DAT",
+        "TTBL/INFO.DAT"
+      ],
+      "member": "TEX/12523.TM2",
+      "jp_labels": "韮沢区／港区／羽代区／中央区／蓮野区／稲穂区／梅川区／伏山区／柿沼区",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "map-12524",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/GLOBAL.DAT",
+        "TTBL/INFO.DAT"
+      ],
+      "member": "TEX/12524.TM2",
+      "jp_labels": "現地情報／被害／天気",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "map-12535",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/GLOBAL.DAT",
+        "TTBL/INFO.DAT"
+      ],
+      "member": "TEX/12535.TM2",
+      "jp_labels": "土砂／暴風／津波／曇／雨／雷雨／吹雪",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "map-12554",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/GLOBAL.DAT",
+        "TTBL/INFO.DAT"
+      ],
+      "member": "TEX/12554.TM2",
+      "jp_labels": "TMNニュース速報",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "map-12555",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/GLOBAL.DAT",
+        "TTBL/INFO.DAT"
+      ],
+      "member": "TEX/12555.TM2",
+      "jp_labels": "SELECT／EXIT",
+      "status": "already_english",
+      "runtime_verified": false,
+      "note": "Оба самостоятельных блока EXIT и SELECT/EXIT; перевод не нужен."
+    },
+    {
+      "id": "map-12578",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/GLOBAL.DAT",
+        "TTBL/INFO.DAT"
+      ],
+      "member": "TEX/12578.TM2",
+      "jp_labels": "浸水／雪",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "map-photo-12573",
+      "classification": "texture/image",
+      "sources": [
+        "TEX/12573.TM2"
+      ],
+      "member": "12573.TM2",
+      "jp_labels": "写真（文字なし）",
+      "status": "no_translation_needed",
+      "runtime_verified": false,
+      "note": "Фотография с пользовательского кадра; текст подписи хранится отдельно."
+    },
+    {
+      "id": "detail-29402",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/DETAIL.DAT"
+      ],
+      "member": "TEX/29402.TM2",
+      "jp_labels": "被害情報／天気情報",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": " Имеющийся US/Undub также содержит JP; нужен собственный EN-asset."
+    },
+    {
+      "id": "detail-29408",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/DETAIL.DAT"
+      ],
+      "member": "TEX/29408.TM2",
+      "jp_labels": "水没地域／インフルエンザ感染状況; иконки",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": " Имеющийся US/Undub также содержит JP; нужен собственный EN-asset."
+    },
+    {
+      "id": "detail-29417",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/DETAIL.DAT"
+      ],
+      "member": "TEX/29417.TM2",
+      "jp_labels": "UP/DOWN FLOOR／TIME／MODE／SELECT",
+      "status": "already_english",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "detail-29418",
+      "classification": "texture/image",
+      "sources": [
+        "TTBL/DETAIL.DAT"
+      ],
+      "member": "TEX/29418.TM2",
+      "jp_labels": "DETAIL／EXIT／CHARACTER／MOVE／ROUTE ON/OFF",
+      "status": "already_english",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "navi-29408",
+      "classification": "texture/image",
+      "sources": [
+        "NAVI/NAVI.DAT"
+      ],
+      "member": "TEX/29408.TM2",
+      "jp_labels": "水没地域／インフルエンザ感染状況; иконки",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": " Имеющийся US/Undub также содержит JP; нужен собственный EN-asset."
+    },
+    {
+      "id": "navi-29506",
+      "classification": "texture/image",
+      "sources": [
+        "NAVI/NAVI.DAT"
+      ],
+      "member": "TEX/29506.TM2",
+      "jp_labels": "目的地を選択してください",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "navi-29507",
+      "classification": "texture/image",
+      "sources": [
+        "NAVI/NAVI.DAT"
+      ],
+      "member": "TEX/29507.TM2",
+      "jp_labels": "SELECT／OK／CANCEL",
+      "status": "already_english",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "atlas-13104",
+      "classification": "texture/image",
+      "sources": [
+        "ATLAS/ATL0.DAT",
+        "ATLAS/ATL1.DAT",
+        "ATLAS/ATL2.DAT",
+        "ATLAS/ATL3.DAT",
+        "ATLAS/ATL4.DAT",
+        "ATLAS/ATL5.DAT"
+      ],
+      "member": "TEX/13104.TM2",
+      "jp_labels": "暖",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": " Имеющийся US/Undub также содержит JP; нужен собственный EN-asset."
+    },
+    {
+      "id": "atlas-13308",
+      "classification": "texture/image",
+      "sources": [
+        "ATLAS/ATL0.DAT",
+        "ATLAS/ATL1.DAT",
+        "ATLAS/ATL2.DAT",
+        "ATLAS/ATL3.DAT",
+        "ATLAS/ATL4.DAT",
+        "ATLAS/ATL5.DAT"
+      ],
+      "member": "TEX/13308.TM2",
+      "jp_labels": "SELECT／OK／CANCEL/EXIT／ZOOM／POINT SELECT／MAP SELECT／HIDE／HELP",
+      "status": "already_english",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "bt-29616",
+      "classification": "texture/image",
+      "sources": [
+        "IMENU/IMENU_PL01.DAT",
+        "IMENU/IMENU_PL02.DAT",
+        "IMENU/IMENU_PL03.DAT",
+        "IMENU/IMENU_PL04.DAT",
+        "IMENU/IMENU_PL05.DAT",
+        "IMENU/IMENU_PL06.DAT",
+        "IMENU/IMR_1.DAT",
+        "IMENU/IMR_2.DAT",
+        "IMENU/IMR_3.DAT",
+        "IMENU/IMR_4.DAT",
+        "IMENU/IMR_5.DAT",
+        "IMENU/IMR_6.DAT"
+      ],
+      "member": "TEX/29616.TM2",
+      "jp_labels": "TP",
+      "status": "needs_custom_bt",
+      "runtime_verified": false,
+      "note": "US также TP; 12 отдельных вхождений, пакет132 их не меняет. Проверить остальные HUD отдельно."
+    },
+    {
+      "id": "imr-headings-29620",
+      "classification": "texture/image",
+      "sources": [
+        "IMENU/IMR_1.DAT",
+        "IMENU/IMR_2.DAT",
+        "IMENU/IMR_3.DAT",
+        "IMENU/IMR_4.DAT",
+        "IMENU/IMR_5.DAT",
+        "IMENU/IMR_6.DAT"
+      ],
+      "member": "TEX/29620.TM2",
+      "jp_labels": "完成品／材料／解体品／TEXT／ITEM／装備品",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": "Самостоятельные IMR не входят в текущий пакет132, несмотря на те же IDs."
+    },
+    {
+      "id": "imr-headings-29621",
+      "classification": "texture/image",
+      "sources": [
+        "IMENU/IMR_1.DAT",
+        "IMENU/IMR_2.DAT",
+        "IMENU/IMR_3.DAT",
+        "IMENU/IMR_4.DAT",
+        "IMENU/IMR_5.DAT",
+        "IMENU/IMR_6.DAT"
+      ],
+      "member": "TEX/29621.TM2",
+      "jp_labels": "読む／地図／人物相関図／ルート詳細／全体図",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": "Самостоятельные IMR не входят в текущий пакет132, несмотря на те же IDs."
+    },
+    {
+      "id": "imenu-covered-29620",
+      "classification": "texture/image",
+      "sources": [
+        "IMENU/IMENU_PL01.DAT",
+        "IMENU/IMENU_PL02.DAT",
+        "IMENU/IMENU_PL03.DAT",
+        "IMENU/IMENU_PL04.DAT",
+        "IMENU/IMENU_PL05.DAT",
+        "IMENU/IMENU_PL06.DAT"
+      ],
+      "member": "TEX/29620.TM2",
+      "jp_labels": "完成品／材料／解体品／TEXT／ITEM／装備品",
+      "status": "integrated_runtime_pending",
+      "runtime_verified": false,
+      "note": "Equipment/Material уже покрыты расширенным пакетом132; не считать новым долгом."
+    },
+    {
+      "id": "option-29800",
+      "classification": "texture/image",
+      "sources": [
+        "OPTION/OPTION.DAT"
+      ],
+      "member": "TEX/29800.TM2",
+      "jp_labels": "明るさ確認 и три строки инструкции",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "option-29801",
+      "classification": "texture/image",
+      "sources": [
+        "OPTION/OPTION.DAT"
+      ],
+      "member": "TEX/29801.TM2",
+      "jp_labels": "振動機能／サウンド／画面位置調整／操作方法／初期設定に戻す／画面の色・明るさ; ON/OFF/MONO/STEREO/OPTION/SELECT/OK/EXIT",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": ""
+    },
+    {
+      "id": "result-29850",
+      "classification": "texture/image",
+      "sources": [
+        "GAMERESULT/GAMERESULT.DAT"
+      ],
+      "member": "TEX/29850.TM2",
+      "jp_labels": "富坂市役所／生存証明／生還／生存者名／エンドパターン／プレイ時間／行き倒れ回数／あたたまり回数／走破距離／宝石",
+      "status": "needs_en_graphic",
+      "runtime_verified": false,
+      "note": "Содержимое бланка — картинка; динамические значения этим не классифицированы."
+    },
+    {
+      "id": "prototype-12613",
+      "classification": "texture/image",
+      "sources": [
+        "TEX/12613.TM2",
+        "TEX/12614.TM2"
+      ],
+      "member": "12613.TM2",
+      "jp_labels": "ITEM MENU; японские меню и 荷物／体力／空腹",
+      "status": "usage_unknown",
+      "runtime_verified": false,
+      "note": "Ресурс с надписями существует; фактическое использование/достижимость в JP не доказаны. Не считать обязательным патчем."
+    },
+    {
+      "id": "prototype-12614",
+      "classification": "texture/image",
+      "sources": [
+        "TEX/12613.TM2",
+        "TEX/12614.TM2"
+      ],
+      "member": "12614.TM2",
+      "jp_labels": "使う／捨てる／回収／置く／組立て／解体／読む／マップ／人物相関図／設定",
+      "status": "usage_unknown",
+      "runtime_verified": false,
+      "note": "Ресурс с надписями существует; фактическое использование/достижимость в JP не доказаны. Не считать обязательным патчем."
+    }
+  ],
+  "known_integrated_package": {
+    "manifest": "translation/ui/inventory_buttons.json",
+    "payloads": 132,
+    "atlases_per_character": 22,
+    "characters": 6,
+    "status": "integrated_runtime_pending"
+  }
+}

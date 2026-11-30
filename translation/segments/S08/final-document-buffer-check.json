@@ -1,0 +1,94 @@
+{
+  "segment": "S08",
+  "target_source": "translation/segments/S08/items.json",
+  "target_sha256": "d839cd3aa7946512ff028d2a2510d1d4e9d8e7a5c8b86bd4dbf9849778a33b62",
+  "method": "Original JP MIPS paging code with candidate text injected into isolated runner memory.",
+  "input_stage": "full_unwrapped_author_or_editorial_text",
+  "buffer_capacity": 419,
+  "documents": [
+    {
+      "key": "ITEM_0076:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 36,
+          "exceeds_419": false,
+          "logical_lines": 1
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    },
+    {
+      "key": "ITEM_0168:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 158,
+          "exceeds_419": false,
+          "logical_lines": 11
+        },
+        {
+          "page": 1,
+          "bytes_with_nul": 63,
+          "exceeds_419": false,
+          "logical_lines": 4
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": true,
+      "actual_window_width_and_wrapping_pending": true
+    },
+    {
+      "key": "ITEM_0338:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 797,
+          "exceeds_419": true,
+          "logical_lines": 11
+        },
+        {
+          "page": 1,
+          "bytes_with_nul": 624,
+          "exceeds_419": true,
+          "logical_lines": 11
+        },
+        {
+          "page": 2,
+          "bytes_with_nul": 610,
+          "exceeds_419": true,
+          "logical_lines": 5
+        }
+      ],
+      "raw_buffer_blocker": true,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    },
+    {
+      "key": "ITEM_0339:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 251,
+          "exceeds_419": false,
+          "logical_lines": 11
+        },
+        {
+          "page": 1,
+          "bytes_with_nul": 694,
+          "exceeds_419": true,
+          "logical_lines": 7
+        }
+      ],
+      "raw_buffer_blocker": true,
+      "dynamic_expansion_budget_pending": true,
+      "actual_window_width_and_wrapping_pending": true
+    }
+  ],
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "iso_written": false
+}

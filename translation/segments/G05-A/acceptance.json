@@ -1,0 +1,22 @@
+{
+  "segment": "G05-A",
+  "parent": "G05",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_39_fields_no_required_findings",
+  "english_editorial_review": "coordinator_read_all_39_targets_against_JP_and_US_field_roles",
+  "review_sources": [
+    "translation/reviews/G05-A/coverage.json",
+    "translation/reviews/G05-A/final_receipt.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/G05-A/names.json": "b8e2cb674bcc2bcb74f13ecf97a6e5008cdca4dad655e5281b90d856f31c2f19"
+  },
+  "current_manifest_sha256": "18963d06786fe5a0798a788930f2a5b99a71f98b01ec82f8dbde12465cd87718",
+  "source_validation": "passed_separately",
+  "layout_status": "pending_actual_Give_and_other_consumers_and_dynamic_buffers",
+  "timing_status": "manual_candidate_unverified",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Draft flags record authoring history; stage approval is this manual ledger and exact independent receipt, not a checker."
+}

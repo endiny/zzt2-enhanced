@@ -1,0 +1,100 @@
+{
+  "segment": "S16",
+  "reviewer": "/root/reviewer",
+  "status": "full_review_and_changed_targets_recheck_completed",
+  "findings": [
+    {
+      "id": "S16-R01",
+      "category": "editorial",
+      "severity": "minor",
+      "keys": [
+        "M3_11_00.BIN:MES_03_11_00_120_EVE"
+      ],
+      "jp": [
+        "眼球認証にパスしないと解除されない\nだからあんたは待っているしかないぞ"
+      ],
+      "current_en": [
+        "It won't deactivate without passing an eye scan.\nSo all you can do is wait."
+      ],
+      "source_en": [
+        "It will only be deactivated by a retinal\nscan. So you can't leave without me."
+      ],
+      "proposed_en": [
+        "It can only be deactivated with a successful eye scan.\nSo all you can do is wait."
+      ],
+      "reason_ru": "После119 The security system... фраза It will not deactivate without passing an eye scan грамматически подвешивает passing к системе. Successful eye scan естественно передаёт условие 認証にパス, не назначает нового субъекта I/you и не уточняет retina/iris сверх眼球. Ограничение ожиданием остаётся, US cannot leave without me не добавляется.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "It can only be deactivated with a successful eye scan.\nSo all you can do is wait."
+      ]
+    },
+    {
+      "id": "S16-R02",
+      "category": "meaning_nuance_editorial",
+      "severity": "minor",
+      "keys": [
+        "M3_11_00.BIN:MES_03_11_00_143_EVE"
+      ],
+      "jp": [
+        "ああ、友人の形見を取り戻したよ"
+      ],
+      "current_en": [
+        "Yes. I got back a keepsake of my friend."
+      ],
+      "source_en": [
+        "Yes...\nI took back the stuff my friend left."
+      ],
+      "proposed_en": [
+        "Yes. I got back a keepsake of my late friend."
+      ],
+      "reason_ru": "Современное 形見 обозначает вещь на память об умершем. Просто keepsake of my friend по-английски допускает живого друга; late делает раскрытие ясным там, где оно появляется вJP. Это уточнение оттенка, не заявление, будто слово keepsake неверно. Раннее M3_07/147 остаётся neutral left behind; имя/тип вещи/причина смерти не добавляются.",
+      "status": "resolved_verified",
+      "accepted_en": [
+        "Yes. I got back a keepsake of my late friend."
+      ]
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "S16-C01",
+      "keys": [
+        "M3_09_00.BIN:record@0x00022A20"
+      ],
+      "jp": "厨房へ食材を搬入するエレベーターか",
+      "status": "context_pending",
+      "reason_ru": "Up не в этой строке; другой персонажный осмотр23060называет2floor/up. Возможный общий объект остаётся без script proof, как соответствующий вопросS11. Не повторятьаппрувпростымсовпадениемJP."
+    },
+    {
+      "id": "S16-C02",
+      "keys": [
+        "ITEM_0162:name",
+        "ITEM_0162:description",
+        "M3_11_00.BIN:record@0x00017900"
+      ],
+      "status": "binding_pending",
+      "reason_ru": "Filledjerrycan162 текстуально подходит к gasoline/refill. Модель162отсутствует, exactswap/grant/usecode не установлен. 42модели+этот textualcandidate не равны43подтверждённым выдачам. Пустой161и заполненный162раздельны."
+    },
+    {
+      "id": "S16-C03",
+      "keys": [
+        "M3_09_00.BIN:MES_03_09_00_059_EVE",
+        "M3_09_00.BIN:record@0x00027180"
+      ],
+      "status": "role_editorial_context",
+      "reason_ru": "寿司屋の大将 может обозначать хозяина/главного повара магазина. Sushi chef допустим рабочий разговорныйэквивалент, но owner/главенство не доказаныотдельнымсценарием. Seeстилизует江戸でい; не объявлятьUS tuna breath основанием."
+    },
+    {
+      "id": "S16-C04",
+      "keys": [
+        "ITEM_0440:description"
+      ],
+      "status": "project_romanization",
+      "reason_ru": "ShogoOkazaki — proposedчтение岡崎章吾; профессиональность/популярность/моментjumpтрюка сохранены. Не officialлатиница."
+    },
+    {
+      "id": "S16-C05",
+      "status": "runtime_source_pending",
+      "reason_ru": "Новыйконтекст98повторов сразными голосами не доказывает их исполнениевM3ветке. Brochure229read-dispatchS16неподтверждён. Реальныеwindows/buffers/dynamicnames/timingunknown; дополнительныхпоказовнет."
+    }
+  ]
+}

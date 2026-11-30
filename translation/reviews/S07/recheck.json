@@ -1,0 +1,84 @@
+{
+  "segment": "S07",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "manual_jp_recheck": "completed_all4changed_targets_plus_metadata",
+  "baseline_review": "translation/reviews/S07/coverage.json",
+  "source_jp_unchanged": true,
+  "no_other_target_changes": true,
+  "entries": [
+    {
+      "key": "ITEM_0416:description",
+      "jp": "富坂市のシンボルタワー\n「メディアタワー」のコンパス",
+      "target_en": "A compass featuring Media Tower, the landmark tower of Tomisaka.",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "ITEM_0463:description",
+      "jp": "茹でても、刺身でも美味しい冬の味覚、\nタラバガニ型のコンパス",
+      "target_en": "A compass shaped like a king crab, a winter delicacy that's delicious both boiled and as sashimi.",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_09_00.BIN:record@0x00037E60",
+      "jp": "気にしていられない！　とにかく急ごう！",
+      "target_en": "There's no time to worry about that! We have to hurry!",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_09_00_035_EVE",
+      "jp": "凶悪なウイルスだ…　だが、このディスクを\n公開できれば、ぼうやは世界の救世主だ",
+      "target_en": "It's a vicious virus... But if you can make what's on this disc public, son, you'll be the savior of the world.",
+      "result": "accepted_after_manual_JP_recheck"
+    }
+  ],
+  "metadata_checked": {
+    "current_counts": "7localitems/14fields/5externaldeps appended explicitly; author9/18history retained",
+    "MES028_reason": "JP опускает субъект 行けん. そちら и metadataID22 (отец) согласуются с чтением I cannot get over there, но положение/движение не подтверждены; script_direction_subject_pending. US не принят автоматически; JP субъект не объявляется доказанным.",
+    "reason_status": "accepted_context_question_remains"
+  },
+  "final_source_hashes": {
+    "translation/segments/S07/author-source-check.json": "5ba7d465684cb333674406079aace29c2b332222647660e15a654f8b5351048a",
+    "translation/segments/S07/choice-evidence.json": "140394b7b0644fabbe9669041ba7370c9c15c457857ef4b7625178d013248a4d",
+    "translation/segments/S07/coordinator_edits.json": "807a4efe28379963e11b049f43a5e01a2efb4be6100bde3d6ac86d33f6de4558",
+    "translation/segments/S07/items.json": "44d3b9ce4c8265afee316acf68702feaf5af2614f59000599b9a7a856ca61cf6",
+    "translation/segments/S07/manifest.json": "0a69d3e26fa1357bfd6750ddadf6f559eb33d175732a4f5b2abefddf403e0fab",
+    "translation/segments/S07/scene.json": "1c6f03a9e29eb69638bbfab94aa22397e160d697f78882b9ac6b1caa28a3e930",
+    "translation/segments/S07/source-hashes.json": "cff63bef11cab727352abe49fcb9860ab1d125efab8f5f8223115038b6e8d9a0",
+    "translation/segments/S07/unmarked.json": "b2c02e2f8fe5922578bb65c81af8cadb80518cbfb73d7785c00ea510f1757959"
+  },
+  "context_hashes": {
+    "translation/segments/S07/context.md": "49b7cc479adfbf4ac452be622043a081c43863a1d28f2b5c2c4b75893982cbd3",
+    "translation/segments/S07/author-notes.md": "3e0df6e72df0759cc56d04d4cc7d636562c933aade860eb646ebce06967b38f9"
+  },
+  "reviewed_jp_target_sha256": "23960d643acbbd1344e9c07b09806ad98d9bc8d34abb71959d1e23fd7a8ea779",
+  "source_validation": {
+    "segment": "S07",
+    "mes": 60,
+    "unmarked": 20,
+    "resolved_choice_calls": 0,
+    "unresolved_choice_calls": [],
+    "items": 7,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 5,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "remaining_questions": [
+    "MES028 subject/direction",
+    "ITEM0145 exact grantID textual_candidate",
+    "proposed romanizations and menu/script boundaries"
+  ],
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_checked": false
+}

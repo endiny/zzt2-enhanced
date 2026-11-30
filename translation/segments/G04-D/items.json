@@ -1,0 +1,2207 @@
+{
+  "segment": "G04-D",
+  "parent": "G04",
+  "items": [
+    {
+      "key": "ITEM_0167",
+      "item_id": 167,
+      "jp_record": {
+        "index": 351,
+        "item_id": 167,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2973404,
+        "name": {
+          "offset": 3562376,
+          "text": "バール",
+          "raw_hex": "836f815b838b",
+          "pointer_offset": 2973420
+        },
+        "description": {
+          "offset": 3582192,
+          "text": "テコの原理を利用して\n物を押し上げたりこじ開けたりする道具",
+          "raw_hex": "8365835282cc8cb4979d82f09798977082b582c40a95a882f0899f82b58fe382b082bd82e882b182b68a4a82af82bd82e882b782e993b98bef",
+          "pointer_offset": 2973424
+        },
+        "model": {
+          "offset": 3573568,
+          "text": "ITEM_0999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f303939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2973448
+        }
+      },
+      "source_en_record": {
+        "index": 351,
+        "item_id": 167,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2975324,
+        "name": {
+          "offset": 3567912,
+          "text": "Crowbar",
+          "raw_hex": "43726f77626172",
+          "pointer_offset": 2975340
+        },
+        "description": {
+          "offset": 3567920,
+          "text": "A tool used for pulling nails, but can\nalso be used to open broken doors, etc.",
+          "raw_hex": "4120746f6f6c207573656420666f722070756c6c696e67206e61696c732c206275742063616e0a616c736f206265207573656420746f206f70656e2062726f6b656e20646f6f72732c206574632e",
+          "pointer_offset": 2975344
+        },
+        "model": {
+          "offset": 3580688,
+          "text": "ITEM_0999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f303939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2975368
+        }
+      },
+      "jp_record_hex": "220d220d0100ffffa70000000f000000084b46007098460000004040010000000000000000001a7204000000c0764600000000000000803f0000803fffffffff0000000084b1480000000000",
+      "us_record_hex": "220d220d0100ffffa70000000f000000a8604600b060460000004040010000000000000000001a720400000090924600000000000000803f0000803fffffffff0000000004c6480000000000",
+      "target_en": {
+        "name": "Crowbar",
+        "description": "A tool that uses leverage to lift objects or pry them open."
+      },
+      "reason": {
+        "name": "Restore leverage/lifting/prying purpose; US adds nails and broken doors absent from JP.",
+        "description": "Restore leverage/lifting/prying purpose; US adds nails and broken doors absent from JP."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0065",
+      "item_id": 65,
+      "jp_record": {
+        "index": 355,
+        "item_id": 65,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2973708,
+        "name": {
+          "offset": 3582496,
+          "text": "厨房の電話機",
+          "raw_hex": "907e965b82cc936498628b40",
+          "pointer_offset": 2973724
+        },
+        "description": {
+          "offset": 3582512,
+          "text": "なし",
+          "raw_hex": "82c882b5",
+          "pointer_offset": 2973728
+        },
+        "model": {
+          "offset": 3582528,
+          "text": "ITEM_0065_KITCHEN_TEL.imd",
+          "raw_hex": "4954454d5f303036355f4b49544348454e5f54454c2e696d64",
+          "pointer_offset": 2973752
+        }
+      },
+      "source_en_record": {
+        "index": 355,
+        "item_id": 65,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2975628,
+        "name": {
+          "offset": 3589296,
+          "text": "Kitchen Phone",
+          "raw_hex": "4b69746368656e2050686f6e65",
+          "pointer_offset": 2975644
+        },
+        "description": {
+          "offset": 3589312,
+          "text": "A phone. ",
+          "raw_hex": "412070686f6e652e20",
+          "pointer_offset": 2975648
+        },
+        "model": {
+          "offset": 3589328,
+          "text": "ITEM_0065_KITCHEN_TEL.imd",
+          "raw_hex": "4954454d5f303036355f4b49544348454e5f54454c2e696d64",
+          "pointer_offset": 2975672
+        }
+      },
+      "jp_record_hex": "260d260d0100ffff410000000f000000a0994600b099460000000000000001000100000000003a3100000000c0994600000000000000803f0000803f1c00ffff0000000094b1480000000000",
+      "us_record_hex": "260d260d0100ffff410000000f00000030b4460040b4460000000000000001000100000000003a310000000050b44600000000000000803f0000803f1c00ffff0000000014c6480000000000",
+      "target_en": {
+        "name": "Kitchen Phone",
+        "description": "None"
+      },
+      "reason": {
+        "name": "JP description literallyなし; preserve None as diagnostic text, not empty string or invented phone function.",
+        "description": "JP description literallyなし; preserve None as diagnostic text, not empty string or invented phone function."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "literal_diagnostic_or_placeholder_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0997",
+      "item_id": 997,
+      "jp_record": {
+        "index": 356,
+        "item_id": 997,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2973784,
+        "name": {
+          "offset": 3582560,
+          "text": "点火アイテム",
+          "raw_hex": "935f89ce8341834383658380",
+          "pointer_offset": 2973800
+        },
+        "description": {
+          "offset": 3582560,
+          "text": "点火アイテム",
+          "raw_hex": "935f89ce8341834383658380",
+          "pointer_offset": 2973804
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2973828
+        }
+      },
+      "source_en_record": {
+        "index": 356,
+        "item_id": 997,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2975704,
+        "name": {
+          "offset": 3589360,
+          "text": "Igniter",
+          "raw_hex": "49676e69746572",
+          "pointer_offset": 2975720
+        },
+        "description": {
+          "offset": 3589376,
+          "text": "An ignition item. ",
+          "raw_hex": "416e2069676e6974696f6e206974656d2e20",
+          "pointer_offset": 2975724
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2975748
+        }
+      },
+      "jp_record_hex": "270d270d0100ffffe50300000f000000e0994600e09946000000803f00000100010000000000117204000000e0674600000000000000803f0000803fffffffff0000000098b1480000000000",
+      "us_record_hex": "270d270d0100ffffe50300000f00000070b4460080b446000000803f0000010001000000000011720400000030804600000000000000803f0000803fffffffff0000000018c6480000000000",
+      "target_en": {
+        "name": "Ignition Item",
+        "description": "An ignition item."
+      },
+      "reason": {
+        "name": "Preserve generic ignition-item marker. Definition does not establish a concrete obtainable tool.",
+        "description": "Preserve generic ignition-item marker. Definition does not establish a concrete obtainable tool."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "literal_diagnostic_or_placeholder_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0112",
+      "item_id": 112,
+      "jp_record": {
+        "index": 358,
+        "item_id": 112,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2973936,
+        "name": {
+          "offset": 3582672,
+          "text": "炊き出しの食事",
+          "raw_hex": "908682ab8f6f82b582cc90488e96",
+          "pointer_offset": 2973952
+        },
+        "description": {
+          "offset": 3582672,
+          "text": "炊き出しの食事",
+          "raw_hex": "908682ab8f6f82b582cc90488e96",
+          "pointer_offset": 2973956
+        },
+        "model": {
+          "offset": 3582688,
+          "text": "ITEM_0112_TAKIDASI_OBON.imd",
+          "raw_hex": "4954454d5f303131325f54414b49444153495f4f424f4e2e696d64",
+          "pointer_offset": 2973980
+        }
+      },
+      "source_en_record": {
+        "index": 358,
+        "item_id": 112,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2975856,
+        "name": {
+          "offset": 3589440,
+          "text": "Food",
+          "raw_hex": "466f6f64",
+          "pointer_offset": 2975872
+        },
+        "description": {
+          "offset": 3589456,
+          "text": "A plate of food.",
+          "raw_hex": "4120706c617465206f6620666f6f642e",
+          "pointer_offset": 2975876
+        },
+        "model": {
+          "offset": 3589488,
+          "text": "ITEM_0112_TAKIDASI_OBON.imd",
+          "raw_hex": "4954454d5f303131325f54414b49444153495f4f424f4e2e696d64",
+          "pointer_offset": 2975900
+        }
+      },
+      "jp_record_hex": "290d290d0100ffff700000000f000000509a4600509a46000000000000000000010000000000197206000000609a460003000000cdcc4c3f0000803f1100070001000000a0b1480000000000",
+      "us_record_hex": "290d290d0100ffff700000000f000000c0b44600d0b446000000000000000000010000000000197206000000f0b4460003000000cdcc4c3f0000803f110007000100000020c6480000000000",
+      "target_en": {
+        "name": "Relief Kitchen Meal",
+        "description": "A meal from a relief kitchen."
+      },
+      "reason": {
+        "name": "Restore relief-kitchen origin rather than generic US Food/plate.",
+        "description": "Restore relief-kitchen origin rather than generic US Food/plate."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0136",
+      "item_id": 136,
+      "jp_record": {
+        "index": 359,
+        "item_id": 136,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2974012,
+        "name": {
+          "offset": 3582720,
+          "text": "コスメセット",
+          "raw_hex": "835283588381835a83628367",
+          "pointer_offset": 2974028
+        },
+        "description": {
+          "offset": 3582736,
+          "text": "身だしなみを整える化粧道具",
+          "raw_hex": "906782be82b582c882dd82f090ae82a682e989bb8fcf93b98bef",
+          "pointer_offset": 2974032
+        },
+        "model": {
+          "offset": 3582768,
+          "text": "ITEM_0136_COSMETIC_SET.imd",
+          "raw_hex": "4954454d5f303133365f434f534d455449435f5345542e696d64",
+          "pointer_offset": 2974056
+        }
+      },
+      "source_en_record": {
+        "index": 359,
+        "item_id": 136,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2975932,
+        "name": {
+          "offset": 3589520,
+          "text": "Cosmetics",
+          "raw_hex": "436f736d6574696373",
+          "pointer_offset": 2975948
+        },
+        "description": {
+          "offset": 3589536,
+          "text": "A cosmetics set. ",
+          "raw_hex": "4120636f736d6574696373207365742e20",
+          "pointer_offset": 2975952
+        },
+        "model": {
+          "offset": 3589568,
+          "text": "ITEM_0136_COSMETIC_SET.imd",
+          "raw_hex": "4954454d5f303133365f434f534d455449435f5345542e696d64",
+          "pointer_offset": 2975976
+        }
+      },
+      "jp_record_hex": "2a0d2b0d0100ffff880000000f000000809a4600909a46000000803f000000000100000000002d7203000000b09a460003000000cdcc4c3fcdcc4c3fffffffff00000000a4b1480000000000",
+      "us_record_hex": "2a0d2b0d0100ffff880000000f00000010b5460020b546000000803f000000000100000000002d720300000040b5460003000000cdcc4c3fcdcc4c3fffffffff0000000024c6480000000000",
+      "target_en": {
+        "name": "Cosmetics Set",
+        "description": "Makeup tools for keeping your appearance neat."
+      },
+      "reason": {
+        "name": "Restore set and grooming-appearance purpose.",
+        "description": "Restore set and grooming-appearance purpose."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0215",
+      "item_id": 215,
+      "jp_record": {
+        "index": 364,
+        "item_id": 215,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2974392,
+        "name": {
+          "offset": 3583104,
+          "text": "オヤジのグラス",
+          "raw_hex": "83498384835782cc834f83898358",
+          "pointer_offset": 2974408
+        },
+        "description": {
+          "offset": 3583120,
+          "text": "酔っぱらいが持っているグラス",
+          "raw_hex": "908c82c182cf82e782a282aa8e9d82c182c482a282e9834f83898358",
+          "pointer_offset": 2974412
+        },
+        "model": {
+          "offset": 3583152,
+          "text": "ITEM_0215_OAYAJI_GLASS.IMD",
+          "raw_hex": "4954454d5f303231355f4f4159414a495f474c4153532e494d44",
+          "pointer_offset": 2974436
+        }
+      },
+      "source_en_record": {
+        "index": 364,
+        "item_id": 215,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2976312,
+        "name": {
+          "offset": 3589904,
+          "text": "Glass",
+          "raw_hex": "476c617373",
+          "pointer_offset": 2976328
+        },
+        "description": {
+          "offset": 3589920,
+          "text": "A drinking glass.",
+          "raw_hex": "41206472696e6b696e6720676c6173732e",
+          "pointer_offset": 2976332
+        },
+        "model": {
+          "offset": 3589952,
+          "text": "ITEM_0215_OAYAJI_GLASS.IMD",
+          "raw_hex": "4954454d5f303231355f4f4159414a495f474c4153532e494d44",
+          "pointer_offset": 2976356
+        }
+      },
+      "jp_record_hex": "320d330d0100ffffd70000000f000000009c4600109c460000000000000001000100000000003a3100000000309c4600000000000000803f0000803f1c00ffff010000004ce2480000000000",
+      "us_record_hex": "320d330d0100ffffd70000000f00000090b64600a0b6460000000000000001000100000000003a3100000000c0b64600000000000000803f0000803f1c00ffff01000000ccf6480000000000",
+      "target_en": {
+        "name": "Old Guy's Glass",
+        "description": "A glass held by a drunk man."
+      },
+      "reason": {
+        "name": "Restore colloquial older-man role in name and drunk-holder association; no unsupported proper name.",
+        "description": "Restore colloquial older-man role in name and drunk-holder association; no unsupported proper name."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0216",
+      "item_id": 216,
+      "jp_record": {
+        "index": 365,
+        "item_id": 216,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2974468,
+        "name": {
+          "offset": 3583184,
+          "text": "マグカップ　アタッチ用",
+          "raw_hex": "837d834f834a8362837681408341835e836283609770",
+          "pointer_offset": 2974484
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2974488
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2974512
+        }
+      },
+      "source_en_record": {
+        "index": 365,
+        "item_id": 216,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2976388,
+        "name": {
+          "offset": 3589984,
+          "text": "Mug cap (attachment)",
+          "raw_hex": "4d75672063617020286174746163686d656e7429",
+          "pointer_offset": 2976404
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2976408
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2976432
+        }
+      },
+      "jp_record_hex": "340d350d0100ffffd80000000f000000509c4600709c460000000000000001000100000000003a3106000000e0674600000000000000803f0000803fffffffff0000000050e2480000000000",
+      "us_record_hex": "340d350d0100ffffd80000000f000000e0b6460000b7460000000000000001000100000000003a310600000030804600000000000000803f0000803fffffffff00000000d0f6480000000000",
+      "target_en": {
+        "name": "Mug (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "JPマグカップ is mug, not US cap typo. Source attachment suffix/purpose retained.",
+        "description": "JPマグカップ is mug, not US cap typo. Source attachment suffix/purpose retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0217",
+      "item_id": 217,
+      "jp_record": {
+        "index": 366,
+        "item_id": 217,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2974544,
+        "name": {
+          "offset": 3583248,
+          "text": "毛布　アタッチ用",
+          "raw_hex": "96d1957a81408341835e836283609770",
+          "pointer_offset": 2974560
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2974564
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2974588
+        }
+      },
+      "source_en_record": {
+        "index": 366,
+        "item_id": 217,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2976464,
+        "name": {
+          "offset": 3590048,
+          "text": "Blanket (attachment)",
+          "raw_hex": "426c616e6b657420286174746163686d656e7429",
+          "pointer_offset": 2976480
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2976484
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2976508
+        }
+      },
+      "jp_record_hex": "360d360d0100ffffd90000000f000000909c4600709c460000000000000001000100000000003a3106000000e0674600000000000000803f0000803fffffffff0000000054e2480000000000",
+      "us_record_hex": "360d360d0100ffffd90000000f00000020b7460000b7460000000000000001000100000000003a310600000030804600000000000000803f0000803fffffffff00000000d4f6480000000000",
+      "target_en": {
+        "name": "Blanket (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "Source blanket/attachment matches US; retained with casing/padding normalization.",
+        "description": "Source blanket/attachment matches US; retained with casing/padding normalization."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0218",
+      "item_id": 218,
+      "jp_record": {
+        "index": 367,
+        "item_id": 218,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2974620,
+        "name": {
+          "offset": 3565504,
+          "text": "オール",
+          "raw_hex": "8349815b838b",
+          "pointer_offset": 2974636
+        },
+        "description": {
+          "offset": 3583280,
+          "text": "手漕ぎボートに使うオール",
+          "raw_hex": "8ee8918682ac837b815b836782c98e6782a48349815b838b",
+          "pointer_offset": 2974640
+        },
+        "model": {
+          "offset": 3583312,
+          "text": "ITEM_0218_OURU.IMD",
+          "raw_hex": "4954454d5f303231385f4f5552552e494d44",
+          "pointer_offset": 2974664
+        }
+      },
+      "source_en_record": {
+        "index": 367,
+        "item_id": 218,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2976540,
+        "name": {
+          "offset": 3571344,
+          "text": "Oar",
+          "raw_hex": "4f6172",
+          "pointer_offset": 2976556
+        },
+        "description": {
+          "offset": 3571360,
+          "text": "A long pole with a broad blade at one\nend used for rowing or steering a boat.",
+          "raw_hex": "41206c6f6e6720706f6c65207769746820612062726f616420626c616465206174206f6e650a656e64207573656420666f7220726f77696e67206f72207374656572696e67206120626f61742e",
+          "pointer_offset": 2976560
+        },
+        "model": {
+          "offset": 3590080,
+          "text": "ITEM_0218_OURU.IMD",
+          "raw_hex": "4954454d5f303231385f4f5552552e494d44",
+          "pointer_offset": 2976584
+        }
+      },
+      "jp_record_hex": "370d370d0100ffffda0000000f00000040574600b09c460000000040000001000100000000003a3100000000d09c4600000000000000803f0000803f1c00ffff0100000058e2480000000000",
+      "us_record_hex": "370d370d0100ffffda0000000f000000106e4600206e460000000040000001000100000000003a310000000040b74600000000000000803f0000803f1c00ffff01000000d8f6480000000000",
+      "target_en": {
+        "name": "Oar",
+        "description": "An oar used for a rowboat."
+      },
+      "reason": {
+        "name": "JP only rowboat oar; no added US pole shape/broad blade/steering-specific description.",
+        "description": "JP only rowboat oar; no added US pole shape/broad blade/steering-specific description."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0219",
+      "item_id": 219,
+      "jp_record": {
+        "index": 368,
+        "item_id": 219,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2974696,
+        "name": {
+          "offset": 3583344,
+          "text": "青山のナイフ　アタッチ用",
+          "raw_hex": "90c28e5282cc83698343837481408341835e836283609770",
+          "pointer_offset": 2974712
+        },
+        "description": {
+          "offset": 3583376,
+          "text": "キャラタッチ用ITEM",
+          "raw_hex": "834c83838389835e8362836097704954454d",
+          "pointer_offset": 2974716
+        },
+        "model": {
+          "offset": 3583408,
+          "text": "ITEM_0219_AOYAMA_NO_KNIFE.imd",
+          "raw_hex": "4954454d5f303231395f414f59414d415f4e4f5f4b4e4946452e696d64",
+          "pointer_offset": 2974740
+        }
+      },
+      "source_en_record": {
+        "index": 368,
+        "item_id": 219,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2976616,
+        "name": {
+          "offset": 3590104,
+          "text": "Aidan's Knife",
+          "raw_hex": "416964616e2773204b6e696665",
+          "pointer_offset": 2976632
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2976636
+        },
+        "model": {
+          "offset": 3590128,
+          "text": "ITEM_0219_AOYAMA_NO_KNIFE.imd",
+          "raw_hex": "4954454d5f303231395f414f59414d415f4e4f5f4b4e4946452e696d64",
+          "pointer_offset": 2976660
+        }
+      },
+      "jp_record_hex": "380d390d0100ffffdb0000000f000000f09c4600109d460000000000000001000100000000003a3100000000309d4600000000000000803f0000803f1c00ffff000000005ce2480000000000",
+      "us_record_hex": "380d390d0100ffffdb0000000f00000058b7460000b7460000000000000001000100000000003a310000000070b74600000000000000803f0000803f1c00ffff00000000dcf6480000000000",
+      "target_en": {
+        "name": "Aoyama's Knife (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "Original Aoyama from glossary, not US Aidan; source attachment suffix retained.",
+        "description": "Original Aoyama from glossary, not US Aidan; source attachment suffix retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0220",
+      "item_id": 220,
+      "jp_record": {
+        "index": 369,
+        "item_id": 220,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2974772,
+        "name": {
+          "offset": 3583440,
+          "text": "ハツカ　アタッチ用",
+          "raw_hex": "836e8363834a81408341835e836283609770",
+          "pointer_offset": 2974788
+        },
+        "description": {
+          "offset": 3583472,
+          "text": "NPC198アタッチ用",
+          "raw_hex": "4e50433139388341835e836283609770",
+          "pointer_offset": 2974792
+        },
+        "model": {
+          "offset": 3583504,
+          "text": "ITEM_0220_HIKACYU_NPC198.imd",
+          "raw_hex": "4954454d5f303232305f48494b414359555f4e50433139382e696d64",
+          "pointer_offset": 2974816
+        }
+      },
+      "source_en_record": {
+        "index": 369,
+        "item_id": 220,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2976692,
+        "name": {
+          "offset": 3590160,
+          "text": "HikaChu (attachment)",
+          "raw_hex": "48696b6143687520286174746163686d656e7429",
+          "pointer_offset": 2976708
+        },
+        "description": {
+          "offset": 3590192,
+          "text": "For NPC198 attachment. ",
+          "raw_hex": "466f72204e5043313938206174746163686d656e742e20",
+          "pointer_offset": 2976712
+        },
+        "model": {
+          "offset": 3590224,
+          "text": "ITEM_0220_HIKACYU_NPC198.imd",
+          "raw_hex": "4954454d5f303232305f48494b414359555f4e50433139382e696d64",
+          "pointer_offset": 2976736
+        }
+      },
+      "jp_record_hex": "3a0d3a0d0100ffffdc0000000f000000509d4600709d460000000000000001000100000000003a3100000000909d4600000000000000803f0000803f1100ffff0000000060e2480000000000",
+      "us_record_hex": "3a0d3a0d0100ffffdc0000000f00000090b74600b0b7460000000000000001000100000000003a3100000000d0b74600000000000000803f0000803f1100ffff00000000e0f6480000000000",
+      "target_en": {
+        "name": "Hatsuka (Attachment)",
+        "description": "For attachment to NPC198."
+      },
+      "reason": {
+        "name": "Originalハツカ transliterated Hatsuka as project proposal, not US HikaChu. NPC198 literal kept; no new identity/species claim.",
+        "description": "Originalハツカ transliterated Hatsuka as project proposal, not US HikaChu. NPC198 literal kept; no new identity/species claim."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0124",
+      "item_id": 124,
+      "jp_record": {
+        "index": 370,
+        "item_id": 124,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2974848,
+        "name": {
+          "offset": 3583536,
+          "text": "秋元の無線機",
+          "raw_hex": "8f488cb382cc96b390fc8b40",
+          "pointer_offset": 2974864
+        },
+        "description": {
+          "offset": 3583552,
+          "text": "仮　秋元の無線機",
+          "raw_hex": "89bc81408f488cb382cc96b390fc8b40",
+          "pointer_offset": 2974868
+        },
+        "model": {
+          "offset": 3583584,
+          "text": "ITEM_0124_MUSENKI.imd",
+          "raw_hex": "4954454d5f303132345f4d5553454e4b492e696d64",
+          "pointer_offset": 2974892
+        }
+      },
+      "source_en_record": {
+        "index": 370,
+        "item_id": 124,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2976768,
+        "name": {
+          "offset": 3590256,
+          "text": "Trapp's radio",
+          "raw_hex": "5472617070277320726164696f",
+          "pointer_offset": 2976784
+        },
+        "description": {
+          "offset": 3590272,
+          "text": "Tentative. A radio of Trapp.",
+          "raw_hex": "54656e7461746976652e204120726164696f206f662054726170702e",
+          "pointer_offset": 2976788
+        },
+        "model": {
+          "offset": 3590304,
+          "text": "ITEM_0124_MUSENKI.imd",
+          "raw_hex": "4954454d5f303132345f4d5553454e4b492e696d64",
+          "pointer_offset": 2976812
+        }
+      },
+      "jp_record_hex": "3b0d3b0d0100ffff7c0000000f000000b09d4600c09d460000000000000001000100000000003a3100000000e09d4600000000000000803f0000803f1100ffff00000000b0b1480000000000",
+      "us_record_hex": "3b0d3b0d0100ffff7c0000000f000000f0b7460000b8460000000000000001000100000000003a310000000020b84600000000000000803f0000803f1100ffff0000000030c6480000000000",
+      "target_en": {
+        "name": "Akimoto's Radio",
+        "description": "Tentative: Akimoto's radio."
+      },
+      "reason": {
+        "name": "Original秋元 rendered Akimoto, consistent reading of glossary秋本 but original kanji left intact; Tentative marker retained.",
+        "description": "Original秋元 rendered Akimoto, consistent reading of glossary秋本 but original kanji left intact; Tentative marker retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "literal_diagnostic_or_placeholder_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0227",
+      "item_id": 227,
+      "jp_record": {
+        "index": 371,
+        "item_id": 227,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2974924,
+        "name": {
+          "offset": 3583616,
+          "text": "仮　藤宮の母の写真",
+          "raw_hex": "89bc814093a18b7b82cc95ea82cc8eca905e",
+          "pointer_offset": 2974940
+        },
+        "description": {
+          "offset": 3583616,
+          "text": "仮　藤宮の母の写真",
+          "raw_hex": "89bc814093a18b7b82cc95ea82cc8eca905e",
+          "pointer_offset": 2974944
+        },
+        "model": {
+          "offset": 3583648,
+          "text": "ITEM_0227_PHOTO_HAHA_NPC01.imd",
+          "raw_hex": "4954454d5f303232375f50484f544f5f484148415f4e504330312e696d64",
+          "pointer_offset": 2974968
+        }
+      },
+      "source_en_record": {
+        "index": 371,
+        "item_id": 227,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2976844,
+        "name": {
+          "offset": 3590336,
+          "text": "Tentative: Photo of McMurrough's mother ",
+          "raw_hex": "54656e7461746976653a2050686f746f206f66204d634d7572726f7567682773206d6f7468657220",
+          "pointer_offset": 2976860
+        },
+        "description": {
+          "offset": 3590384,
+          "text": "Tentative. A photograph of McMurrough's \nmother. ",
+          "raw_hex": "54656e7461746976652e20412070686f746f6772617068206f66204d634d7572726f7567682773200a6d6f746865722e20",
+          "pointer_offset": 2976864
+        },
+        "model": {
+          "offset": 3590448,
+          "text": "ITEM_0227_PHOTO_HAHA_NPC01.imd",
+          "raw_hex": "4954454d5f303232375f50484f544f5f484148415f4e504330312e696d64",
+          "pointer_offset": 2976888
+        }
+      },
+      "jp_record_hex": "3c0d3c0d0100ffffe30000000f000000009e4600009e460000000000000001000100000000003a3100000000209e4600000000000000803f0000803f1c00ffff00000000b4b1480000000000",
+      "us_record_hex": "3c0d3c0d0100ffffe30000000f00000040b8460070b8460000000000000001000100000000003a3100000000b0b84600000000000000803f0000803f1c00ffff0000000034c6480000000000",
+      "target_en": {
+        "name": "Tentative: Photo of Fujimiya's Mother",
+        "description": "Tentative: A photo of Fujimiya's mother."
+      },
+      "reason": {
+        "name": "Source仮 explicitly retained in both fields, surname-only Fujimiya and mother relation not expanded to a given name.",
+        "description": "Source仮 explicitly retained in both fields, surname-only Fujimiya and mother relation not expanded to a given name."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "literal_diagnostic_or_placeholder_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0231",
+      "item_id": 231,
+      "jp_record": {
+        "index": 372,
+        "item_id": 231,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975000,
+        "name": {
+          "offset": 3583680,
+          "text": "田辺の拳銃",
+          "raw_hex": "936395d382cc8c9d8f65",
+          "pointer_offset": 2975016
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2975020
+        },
+        "model": {
+          "offset": 3583696,
+          "text": "ITEM_0231_TANABE_GUN.imd",
+          "raw_hex": "4954454d5f303233315f54414e4142455f47554e2e696d64",
+          "pointer_offset": 2975044
+        }
+      },
+      "source_en_record": {
+        "index": 372,
+        "item_id": 231,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2976920,
+        "name": {
+          "offset": 3590480,
+          "text": "Goldstein's Gun",
+          "raw_hex": "476f6c64737465696e27732047756e",
+          "pointer_offset": 2976936
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2976940
+        },
+        "model": {
+          "offset": 3590496,
+          "text": "ITEM_0231_TANABE_GUN.imd",
+          "raw_hex": "4954454d5f303233315f54414e4142455f47554e2e696d64",
+          "pointer_offset": 2976964
+        }
+      },
+      "jp_record_hex": "3d0d3d0d0100ffffe70000000f000000409e4600709c460000000000000001000100000000003a3100000000509e4600000000000000803f0000803f1c00ffff0000000064e2480000000000",
+      "us_record_hex": "3d0d3d0d0100ffffe70000000f000000d0b8460000b7460000000000000001000100000000003a3100000000e0b84600000000000000803f0000803f1c00ffff00000000e4f6480000000000",
+      "target_en": {
+        "name": "Tanabe's Handgun",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "Original Tanabe name, explicit handgun. Attachment descriptor is literal, not gameplay acquisition claim.",
+        "description": "Original Tanabe name, explicit handgun. Attachment descriptor is literal, not gameplay acquisition claim."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0248",
+      "item_id": 248,
+      "jp_record": {
+        "index": 373,
+        "item_id": 248,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975076,
+        "name": {
+          "offset": 3565504,
+          "text": "オール",
+          "raw_hex": "8349815b838b",
+          "pointer_offset": 2975092
+        },
+        "description": {
+          "offset": 3583280,
+          "text": "手漕ぎボートに使うオール",
+          "raw_hex": "8ee8918682ac837b815b836782c98e6782a48349815b838b",
+          "pointer_offset": 2975096
+        },
+        "model": {
+          "offset": 3583312,
+          "text": "ITEM_0218_OURU.IMD",
+          "raw_hex": "4954454d5f303231385f4f5552552e494d44",
+          "pointer_offset": 2975120
+        }
+      },
+      "source_en_record": {
+        "index": 373,
+        "item_id": 248,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2976996,
+        "name": {
+          "offset": 3571344,
+          "text": "Oar",
+          "raw_hex": "4f6172",
+          "pointer_offset": 2977012
+        },
+        "description": {
+          "offset": 3571360,
+          "text": "A long pole with a broad blade at one\nend used for rowing or steering a boat.",
+          "raw_hex": "41206c6f6e6720706f6c65207769746820612062726f616420626c616465206174206f6e650a656e64207573656420666f7220726f77696e67206f72207374656572696e67206120626f61742e",
+          "pointer_offset": 2977016
+        },
+        "model": {
+          "offset": 3590080,
+          "text": "ITEM_0218_OURU.IMD",
+          "raw_hex": "4954454d5f303231385f4f5552552e494d44",
+          "pointer_offset": 2977040
+        }
+      },
+      "jp_record_hex": "3e0d3e0d0100fffff80000000f00000040574600b09c460000000040000001000100000000003a3100000000d09c4600000000000000803f0000803f1100ffff0100000068e2480000000000",
+      "us_record_hex": "3e0d3e0d0100fffff80000000f000000106e4600206e460000000040000001000100000000003a310000000040b74600000000000000803f0000803f1100ffff01000000e8f6480000000000",
+      "target_en": {
+        "name": "Oar",
+        "description": "An oar used for a rowboat."
+      },
+      "reason": {
+        "name": "Same JP description as218; same EN. Remove unmentioned US blade/pole/steering detail.",
+        "description": "Same JP description as218; same EN. Remove unmentioned US blade/pole/steering detail."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    },
+    {
+      "key": "ITEM_0213",
+      "item_id": 213,
+      "jp_record": {
+        "index": 374,
+        "item_id": 213,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975152,
+        "name": {
+          "offset": 3583728,
+          "text": "銃",
+          "raw_hex": "8f65",
+          "pointer_offset": 2975168
+        },
+        "description": {
+          "offset": 3583736,
+          "text": "仮　銃",
+          "raw_hex": "89bc81408f65",
+          "pointer_offset": 2975172
+        },
+        "model": {
+          "offset": 3583744,
+          "text": "ITEM_0213_GUN.imd",
+          "raw_hex": "4954454d5f303231335f47554e2e696d64",
+          "pointer_offset": 2975196
+        }
+      },
+      "source_en_record": {
+        "index": 374,
+        "item_id": 213,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977072,
+        "name": {
+          "offset": 3590528,
+          "text": "Gun ",
+          "raw_hex": "47756e20",
+          "pointer_offset": 2977088
+        },
+        "description": {
+          "offset": 3590536,
+          "text": "A gun.",
+          "raw_hex": "412067756e2e",
+          "pointer_offset": 2977092
+        },
+        "model": {
+          "offset": 3590544,
+          "text": "ITEM_0213_GUN.imd",
+          "raw_hex": "4954454d5f303231335f47554e2e696d64",
+          "pointer_offset": 2977116
+        }
+      },
+      "jp_record_hex": "3f0d400d0100ffffd50000000f000000709e4600789e460000000000000001000100000000002c7206000000809e4600030000009a99193f9a99193f1c00ffff01000000b8b1480000000000",
+      "us_record_hex": "3f0d400d0100ffffd50000000f00000000b9460008b9460000000000000001000100000000002c720600000010b94600030000009a99193f9a99193f1c00ffff0100000038c6480000000000",
+      "target_en": {
+        "name": "Gun",
+        "description": "Tentative: Gun."
+      },
+      "reason": {
+        "name": "Original description has仮 and must remain Tentative; US drops it.",
+        "description": "Original description has仮 and must remain Tentative; US drops it."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "literal_diagnostic_or_placeholder_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0252",
+      "item_id": 252,
+      "jp_record": {
+        "index": 375,
+        "item_id": 252,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975228,
+        "name": {
+          "offset": 3583776,
+          "text": "グラビア雑誌　アタッチ用",
+          "raw_hex": "834f8389837283418e478e8f81408341835e836283609770",
+          "pointer_offset": 2975244
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2975248
+        },
+        "model": {
+          "offset": 3583808,
+          "text": "ITEM_0252_GURABIA_ZASSI.imd",
+          "raw_hex": "4954454d5f303235325f475552414249415f5a415353492e696d64",
+          "pointer_offset": 2975272
+        }
+      },
+      "source_en_record": {
+        "index": 375,
+        "item_id": 252,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977148,
+        "name": {
+          "offset": 3590576,
+          "text": "Gossip Magazine (attachment) ",
+          "raw_hex": "476f73736970204d6167617a696e6520286174746163686d656e742920",
+          "pointer_offset": 2977164
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2977168
+        },
+        "model": {
+          "offset": 3590608,
+          "text": "ITEM_0252_GURABIA_ZASSI.imd",
+          "raw_hex": "4954454d5f303235325f475552414249415f5a415353492e696d64",
+          "pointer_offset": 2977192
+        }
+      },
+      "jp_record_hex": "410d420d0100fffffc0000000f000000a09e4600709c460000000000000001000100000000003a3100000000c09e4600000000000000803f0000803f1c00ffff000000006ce2480000000000",
+      "us_record_hex": "410d420d0100fffffc0000000f00000030b9460000b7460000000000000001000100000000003a310000000050b94600000000000000803f0000803f1c00ffff00000000ecf6480000000000",
+      "target_en": {
+        "name": "Pinup Magazine (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "JPグラビア is pinup/photo-model magazine, not US gossip genre; original attachment label preserved.",
+        "description": "JPグラビア is pinup/photo-model magazine, not US gossip genre; original attachment label preserved."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0261",
+      "item_id": 261,
+      "jp_record": {
+        "index": 376,
+        "item_id": 261,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975304,
+        "name": {
+          "offset": 3583840,
+          "text": "紙メモ　アタッチ用",
+          "raw_hex": "8e868381838281408341835e836283609770",
+          "pointer_offset": 2975320
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2975324
+        },
+        "model": {
+          "offset": 3583872,
+          "text": "ITEM_0169_SIHEN.IMD",
+          "raw_hex": "4954454d5f303136395f534948454e2e494d44",
+          "pointer_offset": 2975348
+        }
+      },
+      "source_en_record": {
+        "index": 376,
+        "item_id": 261,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977224,
+        "name": {
+          "offset": 3590640,
+          "text": "Note (attachment)",
+          "raw_hex": "4e6f746520286174746163686d656e7429",
+          "pointer_offset": 2977240
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2977244
+        },
+        "model": {
+          "offset": 3590672,
+          "text": "ITEM_0169_SIHEN.IMD",
+          "raw_hex": "4954454d5f303136395f534948454e2e494d44",
+          "pointer_offset": 2977268
+        }
+      },
+      "jp_record_hex": "430d430d0100ffff050100000f000000e09e4600709c460000000000000001000100000000003a3100000000009f4600000000000000803f0000803f1100ffff0100000070e2480000000000",
+      "us_record_hex": "430d430d0100ffff050100000f00000070b9460000b7460000000000000001000100000000003a310000000090b94600000000000000803f0000803f1100ffff01000000f0f6480000000000",
+      "target_en": {
+        "name": "Note (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "US note/attachment corresponds to JP; retained with case normalization.",
+        "description": "US note/attachment corresponds to JP; retained with case normalization."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0260",
+      "item_id": 260,
+      "jp_record": {
+        "index": 377,
+        "item_id": 260,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975380,
+        "name": {
+          "offset": 3583904,
+          "text": "青山のメガネ　アタッチ用",
+          "raw_hex": "90c28e5282cc8381834b836c81408341835e836283609770",
+          "pointer_offset": 2975396
+        },
+        "description": {
+          "offset": 3583936,
+          "text": "キャラアタッチ用　ITEM",
+          "raw_hex": "834c838383898341835e83628360977081404954454d",
+          "pointer_offset": 2975400
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2975424
+        }
+      },
+      "source_en_record": {
+        "index": 377,
+        "item_id": 260,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977300,
+        "name": {
+          "offset": 3590704,
+          "text": "Aidan's Glasses",
+          "raw_hex": "416964616e277320476c6173736573",
+          "pointer_offset": 2977316
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2977320
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2977344
+        }
+      },
+      "jp_record_hex": "440d450d0100ffff040100000f000000209f4600409f46000000803f000001000100000000003a3106000000e0674600000000000000803f0000803fffffffff0000000074e2480000000000",
+      "us_record_hex": "440d450d0100ffff040100000f000000b0b9460000b746000000803f000001000100000000003a310600000030804600000000000000803f0000803fffffffff00000000f4f6480000000000",
+      "target_en": {
+        "name": "Aoyama's Glasses (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "Original Aoyama and attachment suffix, not localized Aidan; exact attachment description retained.",
+        "description": "Original Aoyama and attachment suffix, not localized Aidan; exact attachment description retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0263",
+      "item_id": 263,
+      "jp_record": {
+        "index": 378,
+        "item_id": 263,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975456,
+        "name": {
+          "offset": 3583968,
+          "text": "佐伯兄の手紙　アタッチ用",
+          "raw_hex": "8db2948c8c5a82cc8ee88e8681408341835e836283609770",
+          "pointer_offset": 2975472
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2975476
+        },
+        "model": {
+          "offset": 3571760,
+          "text": "item_0168_MESSAGE_CARD.imd",
+          "raw_hex": "6974656d5f303136385f4d4553534147455f434152442e696d64",
+          "pointer_offset": 2975500
+        }
+      },
+      "source_en_record": {
+        "index": 378,
+        "item_id": 263,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977376,
+        "name": {
+          "offset": 3590720,
+          "text": "Letter of Brazil's brother (attachment)",
+          "raw_hex": "4c6574746572206f66204272617a696c27732062726f7468657220286174746163686d656e7429",
+          "pointer_offset": 2977392
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2977396
+        },
+        "model": {
+          "offset": 3578544,
+          "text": "item_0168_MESSAGE_CARD.imd",
+          "raw_hex": "6974656d5f303136385f4d4553534147455f434152442e696d64",
+          "pointer_offset": 2977420
+        }
+      },
+      "jp_record_hex": "460d460d0100ffff070100000f000000609f4600709c460000000000000001000100000000003a3100000000b06f4600000000000000803f0000803f1100ffff0100000078e2480000000000",
+      "us_record_hex": "460d460d0100ffff070100000f000000c0b9460000b7460000000000000001000100000000003a3100000000308a4600000000000000803f0000803f1100ffff01000000f8f6480000000000",
+      "target_en": {
+        "name": "Saeki's Older Brother's Letter (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "Source older-brother distinction preserved; no added Satoshi/PIL or assumed ownership/read link to other item IDs.",
+        "description": "Source older-brother distinction preserved; no added Satoshi/PIL or assumed ownership/read link to other item IDs."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0265",
+      "item_id": 265,
+      "jp_record": {
+        "index": 379,
+        "item_id": 265,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975532,
+        "name": {
+          "offset": 3584000,
+          "text": "息子の写真　アタッチ用",
+          "raw_hex": "91a78e7182cc8eca905e81408341835e836283609770",
+          "pointer_offset": 2975548
+        },
+        "description": {
+          "offset": 3584032,
+          "text": "キャラアタッチ用",
+          "raw_hex": "834c838383898341835e836283609770",
+          "pointer_offset": 2975552
+        },
+        "model": {
+          "offset": 3584064,
+          "text": "ITEM_0265_PHOTO_NPC102_EVENT.imd",
+          "raw_hex": "4954454d5f303236355f50484f544f5f4e50433130325f4556454e542e696d64",
+          "pointer_offset": 2975576
+        }
+      },
+      "source_en_record": {
+        "index": 379,
+        "item_id": 265,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977452,
+        "name": {
+          "offset": 3590768,
+          "text": "Son's photo (attachment) ",
+          "raw_hex": "536f6e27732070686f746f20286174746163686d656e742920",
+          "pointer_offset": 2977468
+        },
+        "description": {
+          "offset": 3590800,
+          "text": "For character attachment. ",
+          "raw_hex": "466f7220636861726163746572206174746163686d656e742e20",
+          "pointer_offset": 2977472
+        },
+        "model": {
+          "offset": 3590832,
+          "text": "ITEM_0265_PHOTO_NPC102_EVENT.imd",
+          "raw_hex": "4954454d5f303236355f50484f544f5f4e50433130325f4556454e542e696d64",
+          "pointer_offset": 2977496
+        }
+      },
+      "jp_record_hex": "470d480d0100ffff090100000f000000809f4600a09f460000000000000001000100000000003a3100000000c09f4600000000000000803f0000803f1c00ffff000000007ce2480000000000",
+      "us_record_hex": "470d480d0100ffff090100000f000000f0b9460010ba460000000000000001000100000000003a310000000030ba4600000000000000803f0000803f1c00ffff00000000fcf6480000000000",
+      "target_en": {
+        "name": "Son's Photo (Attachment)",
+        "description": "For character attachment."
+      },
+      "reason": {
+        "name": "Source son/photo and attachment label preserved, no invented father/son name or actor.",
+        "description": "Source son/photo and attachment label preserved, no invented father/son name or actor."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0235",
+      "item_id": 235,
+      "jp_record": {
+        "index": 381,
+        "item_id": 235,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975684,
+        "name": {
+          "offset": 3584224,
+          "text": "タバコ　アタッチ用",
+          "raw_hex": "835e836f835281408341835e836283609770",
+          "pointer_offset": 2975700
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2975704
+        },
+        "model": {
+          "offset": 3584256,
+          "text": "ITEM_0235_PL03_TABAKO.imd",
+          "raw_hex": "4954454d5f303233355f504c30335f544142414b4f2e696d64",
+          "pointer_offset": 2975728
+        }
+      },
+      "source_en_record": {
+        "index": 381,
+        "item_id": 235,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977604,
+        "name": {
+          "offset": 3591008,
+          "text": "Cigarette (attachment)",
+          "raw_hex": "43696761726574746520286174746163686d656e7429",
+          "pointer_offset": 2977620
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2977624
+        },
+        "model": {
+          "offset": 3591040,
+          "text": "ITEM_0235_PL03_TABAKO.imd",
+          "raw_hex": "4954454d5f303233355f504c30335f544142414b4f2e696d64",
+          "pointer_offset": 2977648
+        }
+      },
+      "jp_record_hex": "4a0d4b0d0100ffffeb0000000f00000060a04600709c460000000000000001000100000000003a310000000080a04600000000000000803f0000803f1c00ffff0000000080e2480000000000",
+      "us_record_hex": "4a0d4b0d0100ffffeb0000000f000000e0ba460000b7460000000000000001000100000000003a310000000000bb4600000000000000803f0000803f1c00ffff0000000000f7480000000000",
+      "target_en": {
+        "name": "Cigarette (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "US matches cigarette/attachment; retained with case normalization.",
+        "description": "US matches cigarette/attachment; retained with case normalization."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0266",
+      "item_id": 266,
+      "jp_record": {
+        "index": 382,
+        "item_id": 266,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975760,
+        "name": {
+          "offset": 3584288,
+          "text": "機密書類　アタッチ用",
+          "raw_hex": "8b4096a78f9197de81408341835e836283609770",
+          "pointer_offset": 2975776
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2975780
+        },
+        "model": {
+          "offset": 3584320,
+          "text": "ITEM_0266_KIMITU_SIRYOU.imd",
+          "raw_hex": "4954454d5f303236365f4b494d4954555f534952594f552e696d64",
+          "pointer_offset": 2975804
+        }
+      },
+      "source_en_record": {
+        "index": 382,
+        "item_id": 266,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977680,
+        "name": {
+          "offset": 3591072,
+          "text": "Confidential document (attachment) ",
+          "raw_hex": "436f6e666964656e7469616c20646f63756d656e7420286174746163686d656e742920",
+          "pointer_offset": 2977696
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2977700
+        },
+        "model": {
+          "offset": 3591120,
+          "text": "ITEM_0266_KIMITU_SIRYOU.imd",
+          "raw_hex": "4954454d5f303236365f4b494d4954555f534952594f552e696d64",
+          "pointer_offset": 2977724
+        }
+      },
+      "jp_record_hex": "4c0d4c0d0100ffff0a0100000f000000a0a04600709c46000000000000000100010000000100177201000000c0a04600010000000000803f0000803f1c00ffff0100000084e2480000000000",
+      "us_record_hex": "4c0d4c0d0100ffff0a0100000f00000020bb460000b74600000000000000010001000000010017720100000050bb4600010000000000803f0000803f1c00ffff0100000004f7480000000000",
+      "target_en": {
+        "name": "Confidential Document (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "US confidential document/attachment matches JP; retained with case normalization.",
+        "description": "US confidential document/attachment matches JP; retained with case normalization."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0236",
+      "item_id": 236,
+      "jp_record": {
+        "index": 383,
+        "item_id": 236,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975836,
+        "name": {
+          "offset": 3584352,
+          "text": "コーヒー牛乳 アタッチ用",
+          "raw_hex": "8352815b8371815b8b8d93fb208341835e836283609770",
+          "pointer_offset": 2975852
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2975856
+        },
+        "model": {
+          "offset": 3584384,
+          "text": "ITEM_0236_COFFEE_MILK.imd",
+          "raw_hex": "4954454d5f303233365f434f464645455f4d494c4b2e696d64",
+          "pointer_offset": 2975880
+        }
+      },
+      "source_en_record": {
+        "index": 383,
+        "item_id": 236,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977756,
+        "name": {
+          "offset": 3591152,
+          "text": "Coffee milk (attachment) ",
+          "raw_hex": "436f66666565206d696c6b20286174746163686d656e742920",
+          "pointer_offset": 2977772
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2977776
+        },
+        "model": {
+          "offset": 3591184,
+          "text": "ITEM_0236_COFFEE_MILK.imd",
+          "raw_hex": "4954454d5f303233365f434f464645455f4d494c4b2e696d64",
+          "pointer_offset": 2977800
+        }
+      },
+      "jp_record_hex": "4d0d4e0d0100ffffec0000000f000000e0a04600709c460000000000000001000100000000003a310000000000a14600000000000000803f0000803f1c00ffff0100000088e2480000000000",
+      "us_record_hex": "4d0d4e0d0100ffffec0000000f00000070bb460000b7460000000000000001000100000000003a310000000090bb4600000000000000803f0000803f1c00ffff0100000008f7480000000000",
+      "target_en": {
+        "name": "Coffee Milk (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "US coffee milk/attachment matches JP; retained with case normalization.",
+        "description": "US coffee milk/attachment matches JP; retained with case normalization."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0268",
+      "item_id": 268,
+      "jp_record": {
+        "index": 384,
+        "item_id": 268,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975912,
+        "name": {
+          "offset": 3584416,
+          "text": "佐伯兄の手紙　速水アタッチ用",
+          "raw_hex": "8db2948c8c5a82cc8ee88e86814091ac90858341835e836283609770",
+          "pointer_offset": 2975928
+        },
+        "description": {
+          "offset": 3584448,
+          "text": "PL05用キャラアタッチ用ITEM",
+          "raw_hex": "504c30359770834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2975932
+        },
+        "model": {
+          "offset": 3584480,
+          "text": "ITEM_0268_ANI_NO_TEGAMI.imd",
+          "raw_hex": "4954454d5f303236385f414e495f4e4f5f544547414d492e696d64",
+          "pointer_offset": 2975956
+        }
+      },
+      "source_en_record": {
+        "index": 384,
+        "item_id": 268,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977832,
+        "name": {
+          "offset": 3591216,
+          "text": "Letter of Brazil's brother (Ivan's attachment)",
+          "raw_hex": "4c6574746572206f66204272617a696c27732062726f7468657220284976616e2773206174746163686d656e7429",
+          "pointer_offset": 2977848
+        },
+        "description": {
+          "offset": 3591264,
+          "text": "A character attachment item for PL05.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d20666f7220504c30352e",
+          "pointer_offset": 2977852
+        },
+        "model": {
+          "offset": 3591312,
+          "text": "ITEM_0268_ANI_NO_TEGAMI.imd",
+          "raw_hex": "4954454d5f303236385f414e495f4e4f5f544547414d492e696d64",
+          "pointer_offset": 2977876
+        }
+      },
+      "jp_record_hex": "4f0d500d0100ffff0c0100000f00000020a1460040a1460000000000000001000100000000003a310000000060a14600000000000000803f0000803f1c00ffff010000008ce2480000000000",
+      "us_record_hex": "4f0d500d0100ffff0c0100000f000000b0bb4600e0bb460000000000000001000100000000003a310000000010bc4600000000000000803f0000803f1c00ffff010000000cf7480000000000",
+      "target_en": {
+        "name": "Saeki's Older Brother's Letter (Hayami Attachment)",
+        "description": "A character attachment item for PL05."
+      },
+      "reason": {
+        "name": "Source older brother, static Saeki, Hayami-attachment specificity and PL05 literal retained; no inferred runtime NPC availability.",
+        "description": "Source older brother, static Saeki, Hayami-attachment specificity and PL05 literal retained; no inferred runtime NPC availability."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0269",
+      "item_id": 269,
+      "jp_record": {
+        "index": 385,
+        "item_id": 269,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2975988,
+        "name": {
+          "offset": 3584512,
+          "text": "佐伯兄の手紙　成瀬アタッチ用",
+          "raw_hex": "8db2948c8c5a82cc8ee88e86814090ac90a38341835e836283609770",
+          "pointer_offset": 2976004
+        },
+        "description": {
+          "offset": 3584544,
+          "text": "NPC06用キャラアタッチ用ITEM",
+          "raw_hex": "4e504330369770834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2976008
+        },
+        "model": {
+          "offset": 3584576,
+          "text": "ITEM_0269_ANI_NO_TEGAMI.imd",
+          "raw_hex": "4954454d5f303236395f414e495f4e4f5f544547414d492e696d64",
+          "pointer_offset": 2976032
+        }
+      },
+      "source_en_record": {
+        "index": 385,
+        "item_id": 269,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977908,
+        "name": {
+          "offset": 3591344,
+          "text": "Letter of Brazil's brother (Young's attachment)",
+          "raw_hex": "4c6574746572206f66204272617a696c27732062726f746865722028596f756e672773206174746163686d656e7429",
+          "pointer_offset": 2977924
+        },
+        "description": {
+          "offset": 3591392,
+          "text": "A character attachment item for NPC06.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d20666f72204e504330362e",
+          "pointer_offset": 2977928
+        },
+        "model": {
+          "offset": 3591440,
+          "text": "ITEM_0269_ANI_NO_TEGAMI.imd",
+          "raw_hex": "4954454d5f303236395f414e495f4e4f5f544547414d492e696d64",
+          "pointer_offset": 2977952
+        }
+      },
+      "jp_record_hex": "510d520d0100ffff0d0100000f00000080a14600a0a1460000000000000001000100000000003a3100000000c0a14600000000000000803f0000803f1c00ffff0100000090e2480000000000",
+      "us_record_hex": "510d520d0100ffff0d0100000f00000030bc460060bc460000000000000001000100000000003a310000000090bc4600000000000000803f0000803f1c00ffff0100000010f7480000000000",
+      "target_en": {
+        "name": "Saeki's Older Brother's Letter (Naruse Attachment)",
+        "description": "A character attachment item for NPC06."
+      },
+      "reason": {
+        "name": "Source older brother, static Saeki, Naruse-attachment specificity and NPC06 literal retained.",
+        "description": "Source older brother, static Saeki, Naruse-attachment specificity and NPC06 literal retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0237",
+      "item_id": 237,
+      "jp_record": {
+        "index": 386,
+        "item_id": 237,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2976064,
+        "name": {
+          "offset": 3584608,
+          "text": "速水の社員証",
+          "raw_hex": "91ac908582cc8ed088f58fd8",
+          "pointer_offset": 2976080
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2976084
+        },
+        "model": {
+          "offset": 3584624,
+          "text": "ITEM_0237_HAYAMI_SYAINSYOU.imd",
+          "raw_hex": "4954454d5f303233375f484159414d495f535941494e53594f552e696d64",
+          "pointer_offset": 2976108
+        }
+      },
+      "source_en_record": {
+        "index": 386,
+        "item_id": 237,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2977984,
+        "name": {
+          "offset": 3591472,
+          "text": "Ivan Employee ID ",
+          "raw_hex": "4976616e20456d706c6f79656520494420",
+          "pointer_offset": 2978000
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2978004
+        },
+        "model": {
+          "offset": 3591504,
+          "text": "ITEM_0237_HAYAMI_SYAINSYOU.imd",
+          "raw_hex": "4954454d5f303233375f484159414d495f535941494e53594f552e696d64",
+          "pointer_offset": 2978028
+        }
+      },
+      "jp_record_hex": "530d540d0100ffffed0000000f000000e0a14600709c460000000000000001000100000000003a3100000000f0a14600010000009a99193f9a99193f1c00ffff0100000094e2480000000000",
+      "us_record_hex": "530d540d0100ffffed0000000f000000b0bc460000b7460000000000000001000100000000003a3100000000d0bc4600010000009a99193f9a99193f1c00ffff0100000014f7480000000000",
+      "target_en": {
+        "name": "Hayami's Employee ID",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "Original Hayami name, no US Ivan; source attachment descriptor retained though name lacks explicit suffix.",
+        "description": "Original Hayami name, no US Ivan; source attachment descriptor retained though name lacks explicit suffix."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0273",
+      "item_id": 273,
+      "jp_record": {
+        "index": 387,
+        "item_id": 273,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2976140,
+        "name": {
+          "offset": 3584656,
+          "text": "データディスク　アタッチ用",
+          "raw_hex": "8366815b835e836683428358834e81408341835e836283609770",
+          "pointer_offset": 2976156
+        },
+        "description": {
+          "offset": 3584688,
+          "text": "PL01用キャラアタッチ用ITEM",
+          "raw_hex": "504c30319770834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2976160
+        },
+        "model": {
+          "offset": 3584720,
+          "text": "item_0273_DATA_DISK_ATTACH.imd",
+          "raw_hex": "6974656d5f303237335f444154415f4449534b5f4154544143482e696d64",
+          "pointer_offset": 2976184
+        }
+      },
+      "source_en_record": {
+        "index": 387,
+        "item_id": 273,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2978060,
+        "name": {
+          "offset": 3591536,
+          "text": "Data disk (attachment) ",
+          "raw_hex": "44617461206469736b20286174746163686d656e742920",
+          "pointer_offset": 2978076
+        },
+        "description": {
+          "offset": 3591568,
+          "text": "A character attachment item for PL01.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d20666f7220504c30312e",
+          "pointer_offset": 2978080
+        },
+        "model": {
+          "offset": 3591616,
+          "text": "item_0273_DATA_DISK_ATTACH.imd",
+          "raw_hex": "6974656d5f303237335f444154415f4449534b5f4154544143482e696d64",
+          "pointer_offset": 2978104
+        }
+      },
+      "jp_record_hex": "550d560d0100ffff110100000f00000010a2460030a2460000000000000001000100000000003a310000000050a24600000000000000803f0000803f1c00ffff0100000098e2480000000000",
+      "us_record_hex": "550d560d0100ffff110100000f000000f0bc460010bd460000000000000001000100000000003a310000000040bd4600000000000000803f0000803f1c00ffff0100000018f7480000000000",
+      "target_en": {
+        "name": "Data Disc (Attachment)",
+        "description": "A character attachment item for PL01."
+      },
+      "reason": {
+        "name": "Source data disc/attachment and exact PL01 preserved.",
+        "description": "Source data disc/attachment and exact PL01 preserved."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0250",
+      "item_id": 250,
+      "jp_record": {
+        "index": 388,
+        "item_id": 250,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2976216,
+        "name": {
+          "offset": 3584752,
+          "text": "スプーンアタッチ用",
+          "raw_hex": "83588376815b83938341835e836283609770",
+          "pointer_offset": 2976232
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2976236
+        },
+        "model": {
+          "offset": 3584784,
+          "text": "ITEM_0250_SPOON.IMD",
+          "raw_hex": "4954454d5f303235305f53504f4f4e2e494d44",
+          "pointer_offset": 2976260
+        }
+      },
+      "source_en_record": {
+        "index": 388,
+        "item_id": 250,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2978136,
+        "name": {
+          "offset": 3591648,
+          "text": "Spoon (attachment)",
+          "raw_hex": "53706f6f6e20286174746163686d656e7429",
+          "pointer_offset": 2978152
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2978156
+        },
+        "model": {
+          "offset": 3591680,
+          "text": "ITEM_0250_SPOON.IMD",
+          "raw_hex": "4954454d5f303235305f53504f4f4e2e494d44",
+          "pointer_offset": 2978180
+        }
+      },
+      "jp_record_hex": "570d580d0100fffffa0000000f00000070a24600709c460000000000000001000100000000003a310000000090a24600030000000000803f0000803fffffffff000000009ce2480000000000",
+      "us_record_hex": "570d580d0100fffffa0000000f00000060bd460000b7460000000000000001000100000000003a310000000080bd4600030000000000803f0000803fffffffff000000001cf7480000000000",
+      "target_en": {
+        "name": "Spoon (Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "US spoon/attachment matches JP; retained with case normalization.",
+        "description": "US spoon/attachment matches JP; retained with case normalization."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0270",
+      "item_id": 270,
+      "jp_record": {
+        "index": 389,
+        "item_id": 270,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2976292,
+        "name": {
+          "offset": 3584816,
+          "text": "毛布キャラアタッチ用",
+          "raw_hex": "96d1957a834c838383898341835e836283609770",
+          "pointer_offset": 2976308
+        },
+        "description": {
+          "offset": 3583216,
+          "text": "キャラアタッチ用ITEM",
+          "raw_hex": "834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2976312
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2976336
+        }
+      },
+      "source_en_record": {
+        "index": 389,
+        "item_id": 270,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2978212,
+        "name": {
+          "offset": 3591712,
+          "text": "Blanket (character attachment) ",
+          "raw_hex": "426c616e6b65742028636861726163746572206174746163686d656e742920",
+          "pointer_offset": 2978228
+        },
+        "description": {
+          "offset": 3590016,
+          "text": "A character attachment item.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d2e",
+          "pointer_offset": 2978232
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2978256
+        }
+      },
+      "jp_record_hex": "590d590d0100ffff0e0100000f000000b0a24600709c460000000000000001000100000000003a3106000000e0674600000000000000803f0000803fffffffff00000000a0e2480000000000",
+      "us_record_hex": "590d590d0100ffff0e0100000f000000a0bd460000b7460000000000000001000100000000003a310600000030804600000000000000803f0000803fffffffff0000000020f7480000000000",
+      "target_en": {
+        "name": "Blanket (Character Attachment)",
+        "description": "A character attachment item."
+      },
+      "reason": {
+        "name": "US blanket/character attachment matches JP; retained with case normalization.",
+        "description": "US blanket/character attachment matches JP; retained with case normalization."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0279",
+      "item_id": 279,
+      "jp_record": {
+        "index": 390,
+        "item_id": 279,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2976368,
+        "name": {
+          "offset": 3584656,
+          "text": "データディスク　アタッチ用",
+          "raw_hex": "8366815b835e836683428358834e81408341835e836283609770",
+          "pointer_offset": 2976384
+        },
+        "description": {
+          "offset": 3584848,
+          "text": "PL06用キャラアタッチ用ITEM",
+          "raw_hex": "504c30369770834c838383898341835e8362836097704954454d",
+          "pointer_offset": 2976388
+        },
+        "model": {
+          "offset": 3584880,
+          "text": "item_0279_DATA_DISK_PL06.imd",
+          "raw_hex": "6974656d5f303237395f444154415f4449534b5f504c30362e696d64",
+          "pointer_offset": 2976412
+        }
+      },
+      "source_en_record": {
+        "index": 390,
+        "item_id": 279,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2978288,
+        "name": {
+          "offset": 3591536,
+          "text": "Data disk (attachment) ",
+          "raw_hex": "44617461206469736b20286174746163686d656e742920",
+          "pointer_offset": 2978304
+        },
+        "description": {
+          "offset": 3591744,
+          "text": "A character attachment item for PL06.",
+          "raw_hex": "4120636861726163746572206174746163686d656e74206974656d20666f7220504c30362e",
+          "pointer_offset": 2978308
+        },
+        "model": {
+          "offset": 3591792,
+          "text": "item_0279_DATA_DISK_PL06.imd",
+          "raw_hex": "6974656d5f303237395f444154415f4449534b5f504c30362e696d64",
+          "pointer_offset": 2978332
+        }
+      },
+      "jp_record_hex": "5a0d5a0d0100ffff170100000f00000010a24600d0a2460000000000000001000100000000003a3100000000f0a24600000000000000803f0000803f1100ffff00000000a4e2480000000000",
+      "us_record_hex": "5a0d5a0d0100ffff170100000f000000f0bc4600c0bd460000000000000001000100000000003a3100000000f0bd4600000000000000803f0000803f1100ffff0000000024f7480000000000",
+      "target_en": {
+        "name": "Data Disc (Attachment)",
+        "description": "A character attachment item for PL06."
+      },
+      "reason": {
+        "name": "Source data disc/attachment and exact PL06 preserved; no merge with separate273 definition.",
+        "description": "Source data disc/attachment and exact PL06 preserved; no merge with separate273 definition."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion",
+      "classification_status": "character_attachment_definition_runtime_visibility_unknown"
+    },
+    {
+      "key": "ITEM_0141",
+      "item_id": 141,
+      "jp_record": {
+        "index": 391,
+        "item_id": 141,
+        "category": 15,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2976444,
+        "name": {
+          "offset": 3584912,
+          "text": "食事",
+          "raw_hex": "90488e96",
+          "pointer_offset": 2976460
+        },
+        "description": {
+          "offset": 3584912,
+          "text": "食事",
+          "raw_hex": "90488e96",
+          "pointer_offset": 2976464
+        },
+        "model": {
+          "offset": 3584928,
+          "text": "item_0141_SYOKUJI.imd",
+          "raw_hex": "6974656d5f303134315f53594f4b554a492e696d64",
+          "pointer_offset": 2976488
+        }
+      },
+      "source_en_record": {
+        "index": 391,
+        "item_id": 141,
+        "category": 15,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2978364,
+        "name": {
+          "offset": 3591824,
+          "text": "Ration",
+          "raw_hex": "526174696f6e",
+          "pointer_offset": 2978380
+        },
+        "description": {
+          "offset": 3591832,
+          "text": "A meal.",
+          "raw_hex": "41206d65616c2e",
+          "pointer_offset": 2978384
+        },
+        "model": {
+          "offset": 3591840,
+          "text": "item_0141_SYOKUJI.imd",
+          "raw_hex": "6974656d5f303134315f53594f4b554a492e696d64",
+          "pointer_offset": 2978408
+        }
+      },
+      "jp_record_hex": "5b0d5b0d0100ffff8d0000000f00000010a3460010a34600000040400100000001000000000012720500000020a34600000000000000803f0000803f1100070001000000a8e2480000000000",
+      "us_record_hex": "5b0d5b0d0100ffff8d0000000f00000010be460018be4600000040400100000001000000000012720500000020be4600000000000000803f0000803f110007000100000028f7480000000000",
+      "target_en": {
+        "name": "Meal",
+        "description": "A meal."
+      },
+      "reason": {
+        "name": "JP generic meal, not necessarily ration; good US description retained.",
+        "description": "JP generic meal, not necessarily ration; good US description retained."
+      },
+      "status": "draft",
+      "model_status": "global_definition_scene_binding_pending",
+      "runtime_verified": false,
+      "layout_status": "pending_actual_item_panels_and_dynamic_expansion"
+    }
+  ]
+}

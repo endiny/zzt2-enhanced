@@ -1,0 +1,118 @@
+{
+  "segment": "S08",
+  "scene_sources": [
+    "translation/segments/S08/scene_apartment.json",
+    "translation/segments/S08/scene_detention.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S08/unmarked.json"
+  ],
+  "item_source": "translation/segments/S08/items.json",
+  "status": "draft_author_complete_independent_review_pending",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "source_sha256": {
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_01_00.BIN": "070efc3803531aa98d6db66d64a4139773906ebc64ff00a53de4ce536beec400",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_02_00.BIN": "4bcb484c94f43e7b23bcea15c3833282a03d36608d0b6a73ff181de9d145448d",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_01_00.BIN": "8d0cfdd3a4172509633b0bc32b721eb92136dbedc1722908b4eb525af0297d58",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_02_00.BIN": "32b49d83805375b02738a99a54305f4334ce97a82cce6961cc742fc2e01f5491",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "required_item_keys": [
+    "ITEM_0543",
+    "ITEM_0604",
+    "ITEM_0614",
+    "ITEM_0626",
+    "ITEM_0208",
+    "ITEM_0337",
+    "ITEM_0069",
+    "ITEM_0076",
+    "ITEM_0338",
+    "ITEM_0339",
+    "ITEM_0417",
+    "ITEM_0418",
+    "ITEM_0423",
+    "ITEM_0432",
+    "ITEM_0066",
+    "ITEM_0168"
+  ],
+  "required_document_keys": [
+    "ITEM_0076:read",
+    "ITEM_0168:read",
+    "ITEM_0338:read",
+    "ITEM_0339:read"
+  ],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0041",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0054",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0055",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0056",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0057",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0176",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0179",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0249",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0630",
+      "source": "translation/segments/S05/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    }
+  ],
+  "counts": {
+    "mes": 112,
+    "unmarked": 94,
+    "item_candidates": 16,
+    "item_fields": 32,
+    "documents": 4
+  },
+  "open_checks": [
+    "Independent complete JP review and separate English editorial pass.",
+    "Elder-brother direct address Brother is faithful but may require natural English contextual editing without adding a name.",
+    "Item grant/use/read dispatch and document page parsing/419byte buffer.",
+    "All actual window profiles, dynamic names, speaker/branch execution.",
+    "Proposed Satoshi/Umekawa/Chuo/Gen-san/Genzo Tamura/Michinori Yamamoto spellings and rank terminology need glossary review.",
+    "External ISO2067 defaults_only_v1 is separate work and does not integrate S08."
+  ]
+}

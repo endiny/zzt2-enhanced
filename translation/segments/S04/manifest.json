@@ -1,0 +1,85 @@
+{
+  "segment": "S04",
+  "scene_sources": [
+    "translation/segments/S04/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S04/unmarked.json"
+  ],
+  "item_source": "translation/segments/S04/items.json",
+  "status": "draft_author_complete_independent_review_pending",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "source_sha256": {
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M1_05_01.BIN": "de07da31a70ccc9a8e32b9c137434211f8411e4aed065c42936b88d8f20ae595",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M1_05_01.BIN": "a6dac1aad56d72fd0daec82c86f5cbdde2e06f281ab2c34abba79f7bf538c924",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "required_item_keys": [
+    "ITEM_0053",
+    "ITEM_0180",
+    "ITEM_0181",
+    "ITEM_0182",
+    "ITEM_0504",
+    "ITEM_0549",
+    "ITEM_0600",
+    "ITEM_0607",
+    "ITEM_0608",
+    "ITEM_0609",
+    "ITEM_0619",
+    "ITEM_0625",
+    "ITEM_0634",
+    "ITEM_0635",
+    "ITEM_0535",
+    "ITEM_0132",
+    "ITEM_0249",
+    "ITEM_0411",
+    "ITEM_0438",
+    "ITEM_0454",
+    "ITEM_0455",
+    "ITEM_0456"
+  ],
+  "required_document_keys": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0503",
+      "source": "translation/segments/S01/items.json"
+    },
+    {
+      "key": "ITEM_0514",
+      "source": "translation/segments/S02/items.json"
+    },
+    {
+      "key": "ITEM_0134",
+      "source": "translation/segments/S02/items.json"
+    }
+  ],
+  "counts": {
+    "mes": 148,
+    "unmarked": 139,
+    "item_candidates": 22,
+    "item_fields": 44,
+    "documents": 0
+  },
+  "global_dependency_source": "translation/segments/S04/global_dependencies.json",
+  "required_global_keys": [
+    "SLPS_256.06:record@0x00344510",
+    "SLPS_256.06:record@0x00344530",
+    "SLPS_256.06:record@0x00344550",
+    "SLPS_256.06:record@0x00344570",
+    "SLPS_256.06:record@0x00344590",
+    "SLPS_256.06:record@0x003445B0",
+    "SLPS_256.06:record@0x003445D0",
+    "SLPS_256.06:record@0x003445F0",
+    "SLPS_256.06:record@0x00344610"
+  ],
+  "open_checks": [
+    "Independent JP review and English editorial pass.",
+    "All item grant/use IDs and related global notifications.",
+    "Actual window profiles and PL/PIL/PIF width; ISO2067 defaults_only_v1 is external work, custom-name editor remains future work.",
+    "M1_05_01/S21 execution/speaker bindings differ despite shared IDs.",
+    "Food selection/use/cooking paths and shutter tool need game-code binding."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "segment": "G04-C",
+  "reviewer": "/root/author_u",
+  "status": "resolved_verified",
+  "findings": [
+    {
+      "id": "G04-C-R01",
+      "severity": "minor",
+      "category": "literal_NPC_label_precision_context",
+      "changes": [
+        {
+          "key": "ITEM_0246.name",
+          "jp": "宝石女の雨傘",
+          "source_en": "Phillis' Umbrella",
+          "before": "Bejeweled Woman's Umbrella",
+          "proposed_en": "Jewelry Woman's Umbrella"
+        },
+        {
+          "key": "ITEM_0246.description",
+          "jp": "宝石女専用",
+          "source_en": "An umbrella belonging to Phllis.",
+          "before": "For the bejeweled woman's exclusive use.",
+          "proposed_en": "For the jewelry woman's exclusive use."
+        }
+      ],
+      "reason_ru": "JP宝石女 — условное обозначение персонажа «женщина с драгоценностями/драгоценная женщина». Bejeweled прямо утверждает украшенность тела драгоценностями, чего голые строки не устанавливают. Без отдельного подтверждения actor/визуального контекста безопаснее оставить нейтральный jewelry woman label. Это контекстная точность, не доказанная грубая ошибка; root может сохранить текущее при подтверждённой интерпретации, явно записав основание.",
+      "status": "resolved_verified"
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "G04-C-C01",
+      "status": "original_definition_read_title_mismatch_preserved",
+      "reason_ru": "ITEM110weeklymagazeen directreadheaderGuidelines3, ITEM94similarlynamednotthesamelink. Names/IDsnotrewrittenbytheme; G01recordsfullanomaly."
+    },
+    {
+      "id": "G04-C-C02",
+      "status": "literal_states_placeholders_preserved",
+      "reason_ru": "Placed/White/HALF/FULL/NULL/??? иисходныеemptydescs16/17/999сохранены, runtimevisibilityunknown."
+    },
+    {
+      "id": "G04-C-C03",
+      "status": "project_names_not_official",
+      "reason_ru": "Magazeen/Oyoyo/Gussun/Geo/DisasterMaster — projectdecisions; noofficialENclaim."
+    },
+    {
+      "id": "G04-C-C04",
+      "status": "global_definitions_and_actual_profiles_pending",
+      "reason_ru": "Нетдоказательстваscenegrants/readavailability; actualwidths/dynamicPILnames/buffers/layoutpending."
+    }
+  ]
+}

@@ -1,0 +1,3265 @@
+{
+  "segment": "S15",
+  "reviewer": "/root/reviewer independent C",
+  "author": "/root",
+  "date": "2026-11-28",
+  "status": "full_manual_review_completed_minor_editorial_edits_pending",
+  "counts": {
+    "MES": 52,
+    "unmarked": 68,
+    "local_items": 4,
+    "local_item_fields": 8,
+    "external_items": 7,
+    "external_fields": 14,
+    "local_documents": 0,
+    "external_documents": 0,
+    "total_keys": 142,
+    "menus": 11
+  },
+  "procedure": "Full52MES68unmarked JP context read before target comparison; every EN/US and all22itemfields compared withJP, all11menu groups/reactions read; connected English editorial pass. Validation separate.",
+  "entries": [
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_000_EVE",
+      "category": "MES",
+      "jp": "着いたわね…　新富製薬…\n相変わらず立派な建物ねえ",
+      "target_en": "Here we are... Shintomi Pharmaceuticals...\nAn impressive building as ever.",
+      "source_en": "Here we are! I had no idea that \nNorCal Pharmaceutical was this big.",
+      "jp_record": {
+        "id": "MES_03_06_00_000_EVE",
+        "text": "着いたわね…　新富製薬…\n相変わらず立派な建物ねえ",
+        "text_offset": 238576,
+        "text_bytes": 49,
+        "raw_hex": "928582a282bd82ed82cb816381409056957890bb96f281630a918a95cf82ed82e782b897a7946882c88c9a95a882cb82a6",
+        "id_offset": 238640,
+        "id_pointer_offset": 212472,
+        "text_pointer_offset": 212468,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_000_EVE",
+        "text": "Here we are! I had no idea that \nNorCal Pharmaceutical was this big.",
+        "text_offset": 238448,
+        "text_bytes": 68,
+        "raw_hex": "486572652077652061726521204920686164206e6f20696465612074686174200a4e6f7243616c20506861726d61636575746963616c207761732074686973206269672e",
+        "id_offset": 238528,
+        "id_pointer_offset": 212344,
+        "text_pointer_offset": 212340,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_008_EVE",
+      "category": "MES",
+      "jp": "この建物に行ってくれる？\nはい　地図",
+      "target_en": "Can you take me to this building?\nHere, a map.",
+      "source_en": "Can you take me to this building?\nHere's a map.",
+      "jp_record": {
+        "id": "MES_03_06_00_008_EVE",
+        "text": "この建物に行ってくれる？\nはい　地図",
+        "text_offset": 238672,
+        "text_bytes": 35,
+        "raw_hex": "82b182cc8c9a95a882c98d7382c182c482ad82ea82e981480a82cd82a28140926e907d",
+        "id_offset": 238720,
+        "id_pointer_offset": 212504,
+        "text_pointer_offset": 212500,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_008_EVE",
+        "text": "Can you take me to this building?\nHere's a map.",
+        "text_offset": 238560,
+        "text_bytes": 47,
+        "raw_hex": "43616e20796f752074616b65206d6520746f2074686973206275696c64696e673f0a4865726527732061206d61702e",
+        "id_offset": 238608,
+        "id_pointer_offset": 212376,
+        "text_pointer_offset": 212372,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_009_EVE",
+      "category": "MES",
+      "jp": "その「新薬研究棟」よ",
+      "target_en": "That one, the New Drug Research Building.",
+      "source_en": "That should be the \"R&D Department.\"",
+      "jp_record": {
+        "id": "MES_03_06_00_009_EVE",
+        "text": "その「新薬研究棟」よ",
+        "text_offset": 238752,
+        "text_bytes": 20,
+        "raw_hex": "82bb82cc8175905696f28ca48b86938f817682e6",
+        "id_offset": 238784,
+        "id_pointer_offset": 212536,
+        "text_pointer_offset": 212532,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_009_EVE",
+        "text": "That should be the \"R&D Department.\"",
+        "text_offset": 238640,
+        "text_bytes": 36,
+        "raw_hex": "546861742073686f756c64206265207468652022522644204465706172746d656e742e22",
+        "id_offset": 238688,
+        "id_pointer_offset": 212408,
+        "text_pointer_offset": 212404,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_012_EVE",
+      "category": "MES",
+      "jp": "新薬研究棟…",
+      "target_en": "The New Drug Research Building...",
+      "source_en": "This is it...",
+      "jp_record": {
+        "id": "MES_03_06_00_012_EVE",
+        "text": "新薬研究棟…",
+        "text_offset": 238808,
+        "text_bytes": 12,
+        "raw_hex": "905696f28ca48b86938f8163",
+        "id_offset": 238832,
+        "id_pointer_offset": 212568,
+        "text_pointer_offset": 212564,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_012_EVE",
+        "text": "This is it...",
+        "text_offset": 238712,
+        "text_bytes": 13,
+        "raw_hex": "546869732069732069742e2e2e",
+        "id_offset": 238736,
+        "id_pointer_offset": 212440,
+        "text_pointer_offset": 212436,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_013_EVE",
+      "category": "MES",
+      "jp": "結構被害が出てるみたいね　大丈夫かな…？",
+      "target_en": "There seems to be quite a lot of damage.\nI wonder if it's safe...?",
+      "source_en": "There's sufficient flooding around this \narea, too. I hope it's safe.",
+      "jp_record": {
+        "id": "MES_03_06_00_013_EVE",
+        "text": "結構被害が出てるみたいね　大丈夫かな…？",
+        "text_offset": 238864,
+        "text_bytes": 40,
+        "raw_hex": "8c8b8d5c94ed8a5182aa8f6f82c482e982dd82bd82a282cb814091e58fe4957682a982c881638148",
+        "id_offset": 238912,
+        "id_pointer_offset": 212600,
+        "text_pointer_offset": 212596,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_013_EVE",
+        "text": "There's sufficient flooding around this \narea, too. I hope it's safe.",
+        "text_offset": 238768,
+        "text_bytes": 69,
+        "raw_hex": "546865726527732073756666696369656e7420666c6f6f64696e672061726f756e642074686973200a617265612c20746f6f2e204920686f7065206974277320736166652e",
+        "id_offset": 238848,
+        "id_pointer_offset": 212472,
+        "text_pointer_offset": 212468,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_054_EVE",
+      "category": "MES",
+      "jp": "それでは無断で拝借してきた社員証で…",
+      "target_en": "Now, with this employee ID\nI borrowed without asking...",
+      "source_en": "I borrowed this employee ID card.",
+      "jp_record": {
+        "id": "MES_03_06_00_054_EVE",
+        "text": "それでは無断で拝借してきた社員証で…",
+        "text_offset": 238944,
+        "text_bytes": 36,
+        "raw_hex": "82bb82ea82c582cd96b3926682c594718ed882b582c482ab82bd8ed088f58fd882c58163",
+        "id_offset": 238992,
+        "id_pointer_offset": 212632,
+        "text_pointer_offset": 212628,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_054_EVE",
+        "text": "I borrowed this employee ID card.",
+        "text_offset": 238880,
+        "text_bytes": 33,
+        "raw_hex": "4920626f72726f776564207468697320656d706c6f79656520494420636172642e",
+        "id_offset": 238928,
+        "id_pointer_offset": 212504,
+        "text_pointer_offset": 212500,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_056_EVE",
+      "category": "MES",
+      "jp": "さ、開いたわ！　入りましょう",
+      "target_en": "There, it's open! Let's go in!",
+      "source_en": "All righty!\nLet's go check it out.",
+      "jp_record": {
+        "id": "MES_03_06_00_056_EVE",
+        "text": "さ、開いたわ！　入りましょう",
+        "text_offset": 239024,
+        "text_bytes": 28,
+        "raw_hex": "82b381418a4a82a282bd82ed8149814093fc82e882dc82b582e582a4",
+        "id_offset": 239056,
+        "id_pointer_offset": 212664,
+        "text_pointer_offset": 212660,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_056_EVE",
+        "text": "All righty!\nLet's go check it out.",
+        "text_offset": 238960,
+        "text_bytes": 34,
+        "raw_hex": "416c6c20726967687479210a4c6574277320676f20636865636b206974206f75742e",
+        "id_offset": 239008,
+        "id_pointer_offset": 212536,
+        "text_pointer_offset": 212532,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_057_EVE",
+      "category": "MES",
+      "jp": "俺も！？",
+      "target_en": "Me too!?",
+      "source_en": "Huh, I'm going, too?",
+      "jp_record": {
+        "id": "MES_03_06_00_057_EVE",
+        "text": "俺も！？",
+        "text_offset": 239080,
+        "text_bytes": 8,
+        "raw_hex": "89b482e081498148",
+        "id_offset": 239104,
+        "id_pointer_offset": 212696,
+        "text_pointer_offset": 212692,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_057_EVE",
+        "text": "Huh, I'm going, too?",
+        "text_offset": 239040,
+        "text_bytes": 20,
+        "raw_hex": "4875682c2049276d20676f696e672c20746f6f3f",
+        "id_offset": 239072,
+        "id_pointer_offset": 212568,
+        "text_pointer_offset": 212564,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_058_EVE",
+      "category": "MES",
+      "jp": "ありったけの資料を持ち出すのよ！\nほら、手伝って！",
+      "target_en": "We're taking every document we can get our hands on!\nCome on, help me!",
+      "source_en": "I need to take as many documents \nas possible. I need your help!",
+      "jp_record": {
+        "id": "MES_03_06_00_058_EVE",
+        "text": "ありったけの資料を持ち出すのよ！\nほら、手伝って！",
+        "text_offset": 239136,
+        "text_bytes": 49,
+        "raw_hex": "82a082e882c182bd82af82cc8e9197bf82f08e9d82bf8f6f82b782cc82e681490a82d982e781418ee8936082c182c48149",
+        "id_offset": 239200,
+        "id_pointer_offset": 212728,
+        "text_pointer_offset": 212724,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_058_EVE",
+        "text": "I need to take as many documents \nas possible. I need your help!",
+        "text_offset": 239104,
+        "text_bytes": 64,
+        "raw_hex": "49206e65656420746f2074616b65206173206d616e7920646f63756d656e7473200a617320706f737369626c652e2049206e65656420796f75722068656c7021",
+        "id_offset": 239184,
+        "id_pointer_offset": 212600,
+        "text_pointer_offset": 212596,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_062_EVE",
+      "category": "MES",
+      "jp": "よし、やるか！",
+      "target_en": "All right, let's do this!",
+      "source_en": "All right, let's do this.",
+      "jp_record": {
+        "id": "MES_03_06_00_062_EVE",
+        "text": "よし、やるか！",
+        "text_offset": 239360,
+        "text_bytes": 14,
+        "raw_hex": "82e682b5814182e282e982a98149",
+        "id_offset": 239376,
+        "id_pointer_offset": 212888,
+        "text_pointer_offset": 212884,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_062_EVE",
+        "text": "All right, let's do this.",
+        "text_offset": 239232,
+        "text_bytes": 25,
+        "raw_hex": "416c6c2072696768742c206c6574277320646f20746869732e",
+        "id_offset": 239328,
+        "id_pointer_offset": 212760,
+        "text_pointer_offset": 212756,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_063_EVE",
+      "category": "MES",
+      "jp": "やれやれ…　面倒なことになったな…",
+      "target_en": "Good grief... This has gotten to be a hassle...",
+      "source_en": "What have you gotten me into?",
+      "jp_record": {
+        "id": "MES_03_06_00_063_EVE",
+        "text": "やれやれ…　面倒なことになったな…",
+        "text_offset": 239408,
+        "text_bytes": 34,
+        "raw_hex": "82e282ea82e282ea8163814096ca937c82c882b182c682c982c882c182bd82c88163",
+        "id_offset": 239456,
+        "id_pointer_offset": 212920,
+        "text_pointer_offset": 212916,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_063_EVE",
+        "text": "What have you gotten me into?",
+        "text_offset": 239360,
+        "text_bytes": 29,
+        "raw_hex": "57686174206861766520796f7520676f7474656e206d6520696e746f3f",
+        "id_offset": 239392,
+        "id_pointer_offset": 212792,
+        "text_pointer_offset": 212788,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_064_EVE",
+      "category": "MES",
+      "jp": "この建物、大丈夫かな…",
+      "target_en": "I wonder if this building's safe...",
+      "source_en": "Is it safe inside...?",
+      "jp_record": {
+        "id": "MES_03_06_00_064_EVE",
+        "text": "この建物、大丈夫かな…",
+        "text_offset": 239488,
+        "text_bytes": 22,
+        "raw_hex": "82b182cc8c9a95a8814191e58fe4957682a982c88163",
+        "id_offset": 239520,
+        "id_pointer_offset": 212952,
+        "text_pointer_offset": 212948,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_064_EVE",
+        "text": "Is it safe inside...?",
+        "text_offset": 239296,
+        "text_bytes": 21,
+        "raw_hex": "4973206974207361666520696e736964652e2e2e3f",
+        "id_offset": 239424,
+        "id_pointer_offset": 212824,
+        "text_pointer_offset": 212820,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_065_EVE",
+      "category": "MES",
+      "jp": "ほら！　早く！",
+      "target_en": "Come on! Hurry!",
+      "source_en": "Hey, c'mon! hurry!",
+      "jp_record": {
+        "id": "MES_03_06_00_065_EVE",
+        "text": "ほら！　早く！",
+        "text_offset": 239544,
+        "text_bytes": 14,
+        "raw_hex": "82d982e781498140918182ad8149",
+        "id_offset": 239568,
+        "id_pointer_offset": 212984,
+        "text_pointer_offset": 212980,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_065_EVE",
+        "text": "Hey, c'mon! hurry!",
+        "text_offset": 239456,
+        "text_bytes": 18,
+        "raw_hex": "4865792c2063276d6f6e2120687572727921",
+        "id_offset": 239488,
+        "id_pointer_offset": 212856,
+        "text_pointer_offset": 212852,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_066_EVE",
+      "category": "MES",
+      "jp": "…本当に誰もいないわね…",
+      "target_en": "...There really is no one here...",
+      "source_en": "There's no one here...",
+      "jp_record": {
+        "id": "MES_03_06_00_066_EVE",
+        "text": "…本当に誰もいないわね…",
+        "text_offset": 239600,
+        "text_bytes": 24,
+        "raw_hex": "8163967b939682c9924e82e082a282c882a282ed82cb8163",
+        "id_offset": 239632,
+        "id_pointer_offset": 213016,
+        "text_pointer_offset": 213012,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_066_EVE",
+        "text": "There's no one here...",
+        "text_offset": 239520,
+        "text_bytes": 22,
+        "raw_hex": "54686572652773206e6f206f6e6520686572652e2e2e",
+        "id_offset": 239552,
+        "id_pointer_offset": 212888,
+        "text_pointer_offset": 212884,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_014_EVE",
+      "category": "MES",
+      "jp": "これも一応…\n持っていった方がよさそうね…",
+      "target_en": "I'd better take this too...\nJust in case...",
+      "source_en": "I should probably take this, too.",
+      "jp_record": {
+        "id": "MES_03_06_00_014_EVE",
+        "text": "これも一応…\n持っていった方がよさそうね…",
+        "text_offset": 239712,
+        "text_bytes": 41,
+        "raw_hex": "82b182ea82e088ea899e81630a8e9d82c182c482a282c182bd95fb82aa82e682b382bb82a482cb8163",
+        "id_offset": 239760,
+        "id_pointer_offset": 213080,
+        "text_pointer_offset": 213076,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_014_EVE",
+        "text": "I should probably take this, too.",
+        "text_offset": 239632,
+        "text_bytes": 33,
+        "raw_hex": "492073686f756c642070726f6261626c792074616b6520746869732c20746f6f2e",
+        "id_offset": 239680,
+        "id_pointer_offset": 212952,
+        "text_pointer_offset": 212948,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_067_EVE",
+      "category": "MES",
+      "jp": "はいこれ　車に載せておいて",
+      "target_en": "Here. Put this in the car.",
+      "source_en": "Here, put it in your car.",
+      "jp_record": {
+        "id": "MES_03_06_00_067_EVE",
+        "text": "はいこれ　車に載せておいて",
+        "text_offset": 239792,
+        "text_bytes": 26,
+        "raw_hex": "82cd82a282b182ea81408ed482c98dda82b982c482a882a282c4",
+        "id_offset": 239824,
+        "id_pointer_offset": 213112,
+        "text_pointer_offset": 213108,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_067_EVE",
+        "text": "Here, put it in your car.",
+        "text_offset": 239712,
+        "text_bytes": 25,
+        "raw_hex": "486572652c2070757420697420696e20796f7572206361722e",
+        "id_offset": 239744,
+        "id_pointer_offset": 212984,
+        "text_pointer_offset": 212980,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_015_EVE",
+      "category": "MES",
+      "jp": "これは…！",
+      "target_en": "This is...!",
+      "source_en": "What's this?",
+      "jp_record": {
+        "id": "MES_03_06_00_015_EVE",
+        "text": "これは…！",
+        "text_offset": 239848,
+        "text_bytes": 10,
+        "raw_hex": "82b182ea82cd81638149",
+        "id_offset": 239872,
+        "id_pointer_offset": 213144,
+        "text_pointer_offset": 213140,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_015_EVE",
+        "text": "What's this?",
+        "text_offset": 239768,
+        "text_bytes": 12,
+        "raw_hex": "57686174277320746869733f",
+        "id_offset": 239792,
+        "id_pointer_offset": 213016,
+        "text_pointer_offset": 213012,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_016_EVE",
+      "category": "MES",
+      "jp": "うわ！",
+      "target_en": "Whoa!",
+      "source_en": "Oh no!",
+      "jp_record": {
+        "id": "MES_03_06_00_016_EVE",
+        "text": "うわ！",
+        "text_offset": 239896,
+        "text_bytes": 6,
+        "raw_hex": "82a482ed8149",
+        "id_offset": 239904,
+        "id_pointer_offset": 213176,
+        "text_pointer_offset": 213172,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_016_EVE",
+        "text": "Oh no!",
+        "text_offset": 239816,
+        "text_bytes": 6,
+        "raw_hex": "4f68206e6f21",
+        "id_offset": 239824,
+        "id_pointer_offset": 213048,
+        "text_pointer_offset": 213044,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_068_EVE",
+      "category": "MES",
+      "jp": "あっ　これが例の\nセキュリティシステムね…！？",
+      "target_en": "Oh, this is that security system...!?",
+      "source_en": "This must be the security system.",
+      "jp_record": {
+        "id": "MES_03_06_00_068_EVE",
+        "text": "あっ　これが例の\nセキュリティシステムね…！？",
+        "text_offset": 239936,
+        "text_bytes": 45,
+        "raw_hex": "82a082c1814082b182ea82aa97e182cc0a835a834c8385838a83658342835683588365838082cb816381498148",
+        "id_offset": 239984,
+        "id_pointer_offset": 213208,
+        "text_pointer_offset": 213204,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_068_EVE",
+        "text": "This must be the security system.",
+        "text_offset": 239856,
+        "text_bytes": 33,
+        "raw_hex": "54686973206d757374206265207468652073656375726974792073797374656d2e",
+        "id_offset": 239904,
+        "id_pointer_offset": 213080,
+        "text_pointer_offset": 213076,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_017_EVE",
+      "category": "MES",
+      "jp": "ね、ねえ！　そっちから開かない？",
+      "target_en": "H-hey! Can you open it from that side?",
+      "source_en": "Hey, can you open it from your side?",
+      "jp_record": {
+        "id": "MES_03_06_00_017_EVE",
+        "text": "ね、ねえ！　そっちから開かない？",
+        "text_offset": 240016,
+        "text_bytes": 32,
+        "raw_hex": "82cb814182cb82a68149814082bb82c182bf82a982e78a4a82a982c882a28148",
+        "id_offset": 240064,
+        "id_pointer_offset": 213240,
+        "text_pointer_offset": 213236,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_017_EVE",
+        "text": "Hey, can you open it from your side?",
+        "text_offset": 239936,
+        "text_bytes": 36,
+        "raw_hex": "4865792c2063616e20796f75206f70656e2069742066726f6d20796f757220736964653f",
+        "id_offset": 239984,
+        "id_pointer_offset": 213112,
+        "text_pointer_offset": 213108,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_019_EVE",
+      "category": "MES",
+      "jp": "やっぱりだめか…",
+      "target_en": "No luck after all...",
+      "source_en": "It doesn't open...",
+      "jp_record": {
+        "id": "MES_03_06_00_019_EVE",
+        "text": "やっぱりだめか…",
+        "text_offset": 240096,
+        "text_bytes": 16,
+        "raw_hex": "82e282c182cf82e882be82df82a98163",
+        "id_offset": 240128,
+        "id_pointer_offset": 213272,
+        "text_pointer_offset": 213268,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_019_EVE",
+        "text": "It doesn't open...",
+        "text_offset": 240016,
+        "text_bytes": 18,
+        "raw_hex": "497420646f65736e2774206f70656e2e2e2e",
+        "id_offset": 240048,
+        "id_pointer_offset": 213144,
+        "text_pointer_offset": 213140,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_020_EVE",
+      "category": "MES",
+      "jp": "きゃあっ！　み、水が！",
+      "target_en": "Eek! W-water!",
+      "source_en": "Bugger! Water is coming in!",
+      "jp_record": {
+        "id": "MES_03_06_00_020_EVE",
+        "text": "きゃあっ！　み、水が！",
+        "text_offset": 240160,
+        "text_bytes": 22,
+        "raw_hex": "82ab82e182a082c18149814082dd8141908582aa8149",
+        "id_offset": 240192,
+        "id_pointer_offset": 213304,
+        "text_pointer_offset": 213300,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_020_EVE",
+        "text": "Bugger! Water is coming in!",
+        "text_offset": 240080,
+        "text_bytes": 27,
+        "raw_hex": "4275676765722120576174657220697320636f6d696e6720696e21",
+        "id_offset": 240112,
+        "id_pointer_offset": 213176,
+        "text_pointer_offset": 213172,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_021_EVE",
+      "category": "MES",
+      "jp": "あ、お願い！　マンションで私が話してた\n黒い服の男を覚えてるでしょう！",
+      "target_en": "Please! Remember the man in black\nI was talking to at the apartment building?",
+      "source_en": "Do you remember the man dressed in black\nthat we saw at the apartment building?",
+      "jp_record": {
+        "id": "MES_03_06_00_021_EVE",
+        "text": "あ、お願い！　マンションで私が話してた\n黒い服の男を覚えてるでしょう！",
+        "text_offset": 240224,
+        "text_bytes": 69,
+        "raw_hex": "82a0814182a88ae882a281498140837d839383568387839382c58e8482aa986282b582c482bd0a8d9582a2959e82cc926a82f08a6f82a682c482e982c582b582e582a48149",
+        "id_offset": 240304,
+        "id_pointer_offset": 213336,
+        "text_pointer_offset": 213332,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_021_EVE",
+        "text": "Do you remember the man dressed in black\nthat we saw at the apartment building?",
+        "text_offset": 240144,
+        "text_bytes": 79,
+        "raw_hex": "446f20796f752072656d656d62657220746865206d616e206472657373656420696e20626c61636b0a7468617420776520736177206174207468652061706172746d656e74206275696c64696e673f",
+        "id_offset": 240224,
+        "id_pointer_offset": 213208,
+        "text_pointer_offset": 213204,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_022_EVE",
+      "category": "MES",
+      "jp": "急いで　彼を連れてきて！",
+      "target_en": "Hurry and bring him here!",
+      "source_en": "Please, go find him.",
+      "jp_record": {
+        "id": "MES_03_06_00_022_EVE",
+        "text": "急いで　彼を連れてきて！",
+        "text_offset": 240336,
+        "text_bytes": 24,
+        "raw_hex": "8b7d82a282c5814094de82f0984182ea82c482ab82c48149",
+        "id_offset": 240368,
+        "id_pointer_offset": 213368,
+        "text_pointer_offset": 213364,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_022_EVE",
+        "text": "Please, go find him.",
+        "text_offset": 240256,
+        "text_bytes": 20,
+        "raw_hex": "506c656173652c20676f2066696e642068696d2e",
+        "id_offset": 240288,
+        "id_pointer_offset": 213240,
+        "text_pointer_offset": 213236,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_023_EVE",
+      "category": "MES",
+      "jp": "黒い服の男…？",
+      "target_en": "The man in black...?",
+      "source_en": "The man in the black suit?",
+      "jp_record": {
+        "id": "MES_03_06_00_023_EVE",
+        "text": "黒い服の男…？",
+        "text_offset": 240392,
+        "text_bytes": 14,
+        "raw_hex": "8d9582a2959e82cc926a81638148",
+        "id_offset": 240416,
+        "id_pointer_offset": 213400,
+        "text_pointer_offset": 213396,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_023_EVE",
+        "text": "The man in the black suit?",
+        "text_offset": 240320,
+        "text_bytes": 26,
+        "raw_hex": "546865206d616e20696e2074686520626c61636b20737569743f",
+        "id_offset": 240352,
+        "id_pointer_offset": 213272,
+        "text_pointer_offset": 213268,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_024_EVE",
+      "category": "MES",
+      "jp": "ここの社員の根岸よ！\n彼ならここを開けられるはずよ！！",
+      "target_en": "Negishi! He works here!\nHe should be able to open this!!",
+      "source_en": "Jaden Bradford! He's an employee here.\nHe can unlock the security system.",
+      "jp_record": {
+        "id": "MES_03_06_00_024_EVE",
+        "text": "ここの社員の根岸よ！\n彼ならここを開けられるはずよ！！",
+        "text_offset": 240448,
+        "text_bytes": 53,
+        "raw_hex": "82b182b182cc8ed088f582cc8daa8add82e681490a94de82c882e782b182b182f08a4a82af82e782ea82e982cd82b882e681498149",
+        "id_offset": 240512,
+        "id_pointer_offset": 213432,
+        "text_pointer_offset": 213428,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16842762,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_024_EVE",
+        "text": "Jaden Bradford! He's an employee here.\nHe can unlock the security system.",
+        "text_offset": 240384,
+        "text_bytes": 73,
+        "raw_hex": "4a6164656e2042726164666f726421204865277320616e20656d706c6f79656520686572652e0a48652063616e20756e6c6f636b207468652073656375726974792073797374656d2e",
+        "id_offset": 240464,
+        "id_pointer_offset": 213304,
+        "text_pointer_offset": 213300,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16842762,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_029_EVE",
+      "category": "MES",
+      "jp": "よし、待っていろ！\n根岸を連れてくる！",
+      "target_en": "All right, wait here!\nI'll bring Negishi!",
+      "source_en": "Okay, wait for me here.\nI'll come back with Jaden!",
+      "jp_record": {
+        "id": "MES_03_06_00_029_EVE",
+        "text": "よし、待っていろ！\n根岸を連れてくる！",
+        "text_offset": 240688,
+        "text_bytes": 37,
+        "raw_hex": "82e682b5814191d282c182c482a282eb81490a8daa8add82f0984182ea82c482ad82e98149",
+        "id_offset": 240736,
+        "id_pointer_offset": 213560,
+        "text_pointer_offset": 213556,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_029_EVE",
+        "text": "Okay, wait for me here.\nI'll come back with Jaden!",
+        "text_offset": 240592,
+        "text_bytes": 50,
+        "raw_hex": "4f6b61792c207761697420666f72206d6520686572652e0a49276c6c20636f6d65206261636b2077697468204a6164656e21",
+        "id_offset": 240656,
+        "id_pointer_offset": 213432,
+        "text_pointer_offset": 213428,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_030_EVE",
+      "category": "MES",
+      "jp": "お願いね！",
+      "target_en": "I'm counting on you!",
+      "source_en": "Uh, it's not like I can go anywhere.",
+      "jp_record": {
+        "id": "MES_03_06_00_030_EVE",
+        "text": "お願いね！",
+        "text_offset": 240760,
+        "text_bytes": 10,
+        "raw_hex": "82a88ae882a282cb8149",
+        "id_offset": 240784,
+        "id_pointer_offset": 213592,
+        "text_pointer_offset": 213588,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_030_EVE",
+        "text": "Uh, it's not like I can go anywhere.",
+        "text_offset": 240688,
+        "text_bytes": 36,
+        "raw_hex": "55682c2069742773206e6f74206c696b6520492063616e20676f20616e7977686572652e",
+        "id_offset": 240736,
+        "id_pointer_offset": 213464,
+        "text_pointer_offset": 213460,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_032_EVE",
+      "category": "MES",
+      "jp": "やれやれ　分かったよ\n根岸って男を連れてくればいいんだな？",
+      "target_en": "Good grief, all right.\nI just need to bring this Negishi here, right?",
+      "source_en": "Okay, all I need to do is bring \nJaden here, right?",
+      "jp_record": {
+        "id": "MES_03_06_00_032_EVE",
+        "text": "やれやれ　分かったよ\n根岸って男を連れてくればいいんだな？",
+        "text_offset": 240816,
+        "text_bytes": 57,
+        "raw_hex": "82e282ea82e282ea814095aa82a982c182bd82e60a8daa8add82c182c4926a82f0984182ea82c482ad82ea82ce82a282a282f182be82c88148",
+        "id_offset": 240880,
+        "id_pointer_offset": 213624,
+        "text_pointer_offset": 213620,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_032_EVE",
+        "text": "Okay, all I need to do is bring \nJaden here, right?",
+        "text_offset": 240768,
+        "text_bytes": 51,
+        "raw_hex": "4f6b61792c20616c6c2049206e65656420746f20646f206973206272696e67200a4a6164656e20686572652c2072696768743f",
+        "id_offset": 240832,
+        "id_pointer_offset": 213496,
+        "text_pointer_offset": 213492,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_033_EVE",
+      "category": "MES",
+      "jp": "そう、お願いね！",
+      "target_en": "Yes, please!",
+      "source_en": "Yes, please hurry!",
+      "jp_record": {
+        "id": "MES_03_06_00_033_EVE",
+        "text": "そう、お願いね！",
+        "text_offset": 240912,
+        "text_bytes": 16,
+        "raw_hex": "82bb82a4814182a88ae882a282cb8149",
+        "id_offset": 240944,
+        "id_pointer_offset": 213656,
+        "text_pointer_offset": 213652,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_033_EVE",
+        "text": "Yes, please hurry!",
+        "text_offset": 240864,
+        "text_bytes": 18,
+        "raw_hex": "5965732c20706c6561736520687572727921",
+        "id_offset": 240896,
+        "id_pointer_offset": 213528,
+        "text_pointer_offset": 213524,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_034_EVE",
+      "category": "MES",
+      "jp": "そうだなあ　チップをはずんでくれるなら、\n連れてくるよ",
+      "target_en": "Well... If you give me a generous tip,\nI'll bring him.",
+      "source_en": "Well, I'll do it, but it'll cost you.",
+      "jp_record": {
+        "id": "MES_03_06_00_034_EVE",
+        "text": "そうだなあ　チップをはずんでくれるなら、\n連れてくるよ",
+        "text_offset": 240976,
+        "text_bytes": 53,
+        "raw_hex": "82bb82a482be82c882a0814083608362837682f082cd82b882f182c582ad82ea82e982c882e781410a984182ea82c482ad82e982e6",
+        "id_offset": 241040,
+        "id_pointer_offset": 213688,
+        "text_pointer_offset": 213684,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_034_EVE",
+        "text": "Well, I'll do it, but it'll cost you.",
+        "text_offset": 240928,
+        "text_bytes": 37,
+        "raw_hex": "57656c6c2c2049276c6c20646f2069742c20627574206974276c6c20636f737420796f752e",
+        "id_offset": 240976,
+        "id_pointer_offset": 213560,
+        "text_pointer_offset": 213556,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_035_EVE",
+      "category": "MES",
+      "jp": "ちゃんと払うから！　さっさと連れてきて！",
+      "target_en": "I'll pay you properly! Just hurry and bring him!",
+      "source_en": "I'll pay whatever you want, \nplease hurry and find him!",
+      "jp_record": {
+        "id": "MES_03_06_00_035_EVE",
+        "text": "ちゃんと払うから！　さっさと連れてきて！",
+        "text_offset": 241072,
+        "text_bytes": 40,
+        "raw_hex": "82bf82e182f182c695a582a482a982e78149814082b382c182b382c6984182ea82c482ab82c48149",
+        "id_offset": 241120,
+        "id_pointer_offset": 213720,
+        "text_pointer_offset": 213716,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_035_EVE",
+        "text": "I'll pay whatever you want, \nplease hurry and find him!",
+        "text_offset": 241008,
+        "text_bytes": 55,
+        "raw_hex": "49276c6c2070617920776861746576657220796f752077616e742c200a706c6561736520687572727920616e642066696e642068696d21",
+        "id_offset": 241072,
+        "id_pointer_offset": 213592,
+        "text_pointer_offset": 213588,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_036_EVE",
+      "category": "MES",
+      "jp": "じゃあ…",
+      "target_en": "Well, then...",
+      "source_en": "Okay! I'll do it...",
+      "jp_record": {
+        "id": "MES_03_06_00_036_EVE",
+        "text": "じゃあ…",
+        "text_offset": 241144,
+        "text_bytes": 8,
+        "raw_hex": "82b682e182a08163",
+        "id_offset": 241168,
+        "id_pointer_offset": 213752,
+        "text_pointer_offset": 213748,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16842754,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_036_EVE",
+        "text": "Okay! I'll do it...",
+        "text_offset": 241104,
+        "text_bytes": 19,
+        "raw_hex": "4f6b6179212049276c6c20646f2069742e2e2e",
+        "id_offset": 241136,
+        "id_pointer_offset": 213624,
+        "text_pointer_offset": 213620,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16842754,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_040_EVE",
+      "category": "MES",
+      "jp": "運賃を２倍払うなら\n根岸って男を連れてきてやってもいいぜ？",
+      "target_en": "If you pay double the fare,\nI might bring this Negishi here for you.",
+      "source_en": "I'll bring Jaden Bradford if you pay \nme double what you owe me.",
+      "jp_record": {
+        "id": "MES_03_06_00_040_EVE",
+        "text": "運賃を２倍払うなら\n根岸って男を連れてきてやってもいいぜ？",
+        "text_offset": 241296,
+        "text_bytes": 57,
+        "raw_hex": "895e92c082f08251947b95a582a482c882e70a8daa8add82c182c4926a82f0984182ea82c482ab82c482e282c182c482e082a282a282ba8148",
+        "id_offset": 241360,
+        "id_pointer_offset": 213880,
+        "text_pointer_offset": 213876,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_040_EVE",
+        "text": "I'll bring Jaden Bradford if you pay \nme double what you owe me.",
+        "text_offset": 241264,
+        "text_bytes": 64,
+        "raw_hex": "49276c6c206272696e67204a6164656e2042726164666f726420696620796f7520706179200a6d6520646f75626c65207768617420796f75206f7765206d652e",
+        "id_offset": 241344,
+        "id_pointer_offset": 213752,
+        "text_pointer_offset": 213748,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_041_EVE",
+      "category": "MES",
+      "jp": "ガソリン１年分くれるなら\n根岸って男を連れてきてやってもいいぜ？",
+      "target_en": "If you give me a year's worth of gas,\nI might bring this Negishi here for you.",
+      "source_en": "I'll bring Jaden Bradford if you pay \nmy gas for a year.",
+      "jp_record": {
+        "id": "MES_03_06_00_041_EVE",
+        "text": "ガソリン１年分くれるなら\n根岸って男を連れてきてやってもいいぜ？",
+        "text_offset": 241392,
+        "text_bytes": 63,
+        "raw_hex": "834b835c838a83938250944e95aa82ad82ea82e982c882e70a8daa8add82c182c4926a82f0984182ea82c482ab82c482e282c182c482e082a282a282ba8148",
+        "id_offset": 241456,
+        "id_pointer_offset": 213912,
+        "text_pointer_offset": 213908,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_041_EVE",
+        "text": "I'll bring Jaden Bradford if you pay \nmy gas for a year.",
+        "text_offset": 241376,
+        "text_bytes": 56,
+        "raw_hex": "49276c6c206272696e67204a6164656e2042726164666f726420696620796f7520706179200a6d792067617320666f72206120796561722e",
+        "id_offset": 241440,
+        "id_pointer_offset": 213784,
+        "text_pointer_offset": 213780,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_070_EVE",
+      "category": "MES",
+      "jp": "デートしてくれるなら\n根岸って男を連れてきてやってもいいぜ？",
+      "target_en": "If you go on a date with me,\nI might bring this Negishi here for you.",
+      "source_en": "I'll bring Jaden Bradford if you'd \ngo out on a date with me.",
+      "jp_record": {
+        "id": "MES_03_06_00_070_EVE",
+        "text": "デートしてくれるなら\n根岸って男を連れてきてやってもいいぜ？",
+        "text_offset": 241488,
+        "text_bytes": 59,
+        "raw_hex": "8366815b836782b582c482ad82ea82e982c882e70a8daa8add82c182c4926a82f0984182ea82c482ab82c482e282c182c482e082a282a282ba8148",
+        "id_offset": 241552,
+        "id_pointer_offset": 213944,
+        "text_pointer_offset": 213940,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_070_EVE",
+        "text": "I'll bring Jaden Bradford if you'd \ngo out on a date with me.",
+        "text_offset": 241472,
+        "text_bytes": 61,
+        "raw_hex": "49276c6c206272696e67204a6164656e2042726164666f726420696620796f752764200a676f206f7574206f6e206120646174652077697468206d652e",
+        "id_offset": 241536,
+        "id_pointer_offset": 213816,
+        "text_pointer_offset": 213812,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:MES_03_06_00_071_EVE",
+      "category": "MES",
+      "jp": "分かったわよ！　何でもするから\nお願い！",
+      "target_en": "All right! I'll do anything,\nso please!",
+      "source_en": "Okay! Whatever you want!\nJust get back!",
+      "jp_record": {
+        "id": "MES_03_06_00_071_EVE",
+        "text": "分かったわよ！　何でもするから\nお願い！",
+        "text_offset": 241584,
+        "text_bytes": 39,
+        "raw_hex": "95aa82a982c182bd82ed82e68149814089bd82c582e082b782e982a982e70a82a88ae882a28149",
+        "id_offset": 241632,
+        "id_pointer_offset": 213976,
+        "text_pointer_offset": 213972,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_00_071_EVE",
+        "text": "Okay! Whatever you want!\nJust get back!",
+        "text_offset": 241568,
+        "text_bytes": 39,
+        "raw_hex": "4f6b61792120576861746576657220796f752077616e74210a4a75737420676574206261636b21",
+        "id_offset": 241616,
+        "id_pointer_offset": 213848,
+        "text_pointer_offset": 213844,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_00.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_032_EVE",
+      "category": "MES",
+      "jp": "待ってろ　今開けてやる",
+      "target_en": "Hold on. I'll open it right now.",
+      "source_en": "Hold on. \nI'll open it right now.",
+      "jp_record": {
+        "id": "MES_03_06_01_032_EVE",
+        "text": "待ってろ　今開けてやる",
+        "text_offset": 159056,
+        "text_bytes": 22,
+        "raw_hex": "91d282c182c482eb81408da18a4a82af82c482e282e9",
+        "id_offset": 159088,
+        "id_pointer_offset": 136760,
+        "text_pointer_offset": 136756,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_032_EVE",
+        "text": "Hold on. \nI'll open it right now.",
+        "text_offset": 159056,
+        "text_bytes": 33,
+        "raw_hex": "486f6c64206f6e2e200a49276c6c206f70656e206974207269676874206e6f772e",
+        "id_offset": 159104,
+        "id_pointer_offset": 136760,
+        "text_pointer_offset": 136756,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_023_EVE",
+      "category": "MES",
+      "jp": "…？　開かない？",
+      "target_en": "...Huh? It won't open?",
+      "source_en": "Huh? \nIt doesn't open. ",
+      "jp_record": {
+        "id": "MES_03_06_01_023_EVE",
+        "text": "…？　開かない？",
+        "text_offset": 159120,
+        "text_bytes": 16,
+        "raw_hex": "8163814881408a4a82a982c882a28148",
+        "id_offset": 159152,
+        "id_pointer_offset": 136792,
+        "text_pointer_offset": 136788,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_023_EVE",
+        "text": "Huh? \nIt doesn't open. ",
+        "text_offset": 159136,
+        "text_bytes": 23,
+        "raw_hex": "4875683f200a497420646f65736e2774206f70656e2e20",
+        "id_offset": 159168,
+        "id_pointer_offset": 136792,
+        "text_pointer_offset": 136788,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_033_EVE",
+      "category": "MES",
+      "jp": "水圧…\n水圧でドアが開かなくなっているようだ…",
+      "target_en": "The water pressure...\nIt looks like the water pressure's keeping the door shut...",
+      "source_en": "Too much water pressure \nagainst the door.",
+      "jp_record": {
+        "id": "MES_03_06_01_033_EVE",
+        "text": "水圧…\n水圧でドアが開かなくなっているようだ…",
+        "text_offset": 159184,
+        "text_bytes": 45,
+        "raw_hex": "908588b381630a908588b382c58368834182aa8a4a82a982c882ad82c882c182c482a282e982e682a482be8163",
+        "id_offset": 159232,
+        "id_pointer_offset": 136824,
+        "text_pointer_offset": 136820,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_033_EVE",
+        "text": "Too much water pressure \nagainst the door.",
+        "text_offset": 159200,
+        "text_bytes": 42,
+        "raw_hex": "546f6f206d756368207761746572207072657373757265200a616761696e73742074686520646f6f722e",
+        "id_offset": 159248,
+        "id_pointer_offset": 136824,
+        "text_pointer_offset": 136820,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_034_EVE",
+      "category": "MES",
+      "jp": "まずいな…　このままじゃあ…",
+      "target_en": "This is bad... At this rate...",
+      "source_en": "This isn't good... \nWe have to do something...",
+      "jp_record": {
+        "id": "MES_03_06_01_034_EVE",
+        "text": "まずいな…　このままじゃあ…",
+        "text_offset": 159264,
+        "text_bytes": 28,
+        "raw_hex": "82dc82b882a282c88163814082b182cc82dc82dc82b682e182a08163",
+        "id_offset": 159296,
+        "id_pointer_offset": 136856,
+        "text_pointer_offset": 136852,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16842761,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_034_EVE",
+        "text": "This isn't good... \nWe have to do something...",
+        "text_offset": 159280,
+        "text_bytes": 46,
+        "raw_hex": "546869732069736e277420676f6f642e2e2e200a5765206861766520746f20646f20736f6d657468696e672e2e2e",
+        "id_offset": 159328,
+        "id_pointer_offset": 136856,
+        "text_pointer_offset": 136852,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16842761,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_038_EVE",
+      "category": "MES",
+      "jp": "ドアを壊せないのか？",
+      "target_en": "Can't we break the door?",
+      "source_en": "Can we break the door? ",
+      "jp_record": {
+        "id": "MES_03_06_01_038_EVE",
+        "text": "ドアを壊せないのか？",
+        "text_offset": 159328,
+        "text_bytes": 20,
+        "raw_hex": "8368834182f089f382b982c882a282cc82a98148",
+        "id_offset": 159424,
+        "id_pointer_offset": 136984,
+        "text_pointer_offset": 136980,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_038_EVE",
+        "text": "Can we break the door? ",
+        "text_offset": 159360,
+        "text_bytes": 23,
+        "raw_hex": "43616e20776520627265616b2074686520646f6f723f20",
+        "id_offset": 159456,
+        "id_pointer_offset": 136984,
+        "text_pointer_offset": 136980,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_039_EVE",
+      "category": "MES",
+      "jp": "無理だな　ちょっとやそっとで\n壊れるようなつくりになっていない",
+      "target_en": "No. It's not built\nto break that easily.",
+      "source_en": "It's not possible. This door is designed\nto withstand significant impact.",
+      "jp_record": {
+        "id": "MES_03_06_01_039_EVE",
+        "text": "無理だな　ちょっとやそっとで\n壊れるようなつくりになっていない",
+        "text_offset": 159456,
+        "text_bytes": 61,
+        "raw_hex": "96b3979d82be82c8814082bf82e582c182c682e282bb82c182c682c50a89f382ea82e982e682a482c882c282ad82e882c982c882c182c482a282c882a2",
+        "id_offset": 159520,
+        "id_pointer_offset": 137016,
+        "text_pointer_offset": 137012,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_039_EVE",
+        "text": "It's not possible. This door is designed\nto withstand significant impact.",
+        "text_offset": 159488,
+        "text_bytes": 73,
+        "raw_hex": "49742773206e6f7420706f737369626c652e205468697320646f6f722069732064657369676e65640a746f20776974687374616e64207369676e69666963616e7420696d706163742e",
+        "id_offset": 159568,
+        "id_pointer_offset": 137016,
+        "text_pointer_offset": 137012,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_041_EVE",
+      "category": "MES",
+      "jp": "水を抜けないのか？",
+      "target_en": "Can't we drain the water?",
+      "source_en": "Can we drain the water? ",
+      "jp_record": {
+        "id": "MES_03_06_01_041_EVE",
+        "text": "水を抜けないのか？",
+        "text_offset": 159360,
+        "text_bytes": 18,
+        "raw_hex": "908582f094b282af82c882a282cc82a98148",
+        "id_offset": 159552,
+        "id_pointer_offset": 137048,
+        "text_pointer_offset": 137044,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_041_EVE",
+        "text": "Can we drain the water? ",
+        "text_offset": 159392,
+        "text_bytes": 24,
+        "raw_hex": "43616e20776520647261696e207468652077617465723f20",
+        "id_offset": 159600,
+        "id_pointer_offset": 137048,
+        "text_pointer_offset": 137044,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_040_EVE",
+      "category": "MES",
+      "jp": "そうか…！　確かに水を抜けば、\n水圧が下がるから　ドアは開くはずだな…！",
+      "target_en": "Of course...! If we drain the water,\nthe pressure will drop and the door should open...!",
+      "source_en": "Absolutely! If we drain the water, the \npressure decreases and the door opens. ",
+      "jp_record": {
+        "id": "MES_03_06_01_040_EVE",
+        "text": "そうか…！　確かに水を抜けば、\n水圧が下がるから　ドアは開くはずだな…！",
+        "text_offset": 159584,
+        "text_bytes": 71,
+        "raw_hex": "82bb82a482a98163814981408a6d82a982c9908582f094b282af82ce81410a908588b382aa89ba82aa82e982a982e781408368834182cd8a4a82ad82cd82b882be82c881638149",
+        "id_offset": 159664,
+        "id_pointer_offset": 137080,
+        "text_pointer_offset": 137076,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_040_EVE",
+        "text": "Absolutely! If we drain the water, the \npressure decreases and the door opens. ",
+        "text_offset": 159632,
+        "text_bytes": 79,
+        "raw_hex": "4162736f6c7574656c792120496620776520647261696e207468652077617465722c20746865200a70726573737572652064656372656173657320616e642074686520646f6f72206f70656e732e20",
+        "id_offset": 159712,
+        "id_pointer_offset": 137080,
+        "text_pointer_offset": 137076,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_042_EVE",
+      "category": "MES",
+      "jp": "よし、ダクトを操作して水を出そう",
+      "target_en": "All right, let's operate the duct and drain the water.",
+      "source_en": "All right. Let's operate the duct and \ndrain the water. ",
+      "jp_record": {
+        "id": "MES_03_06_01_042_EVE",
+        "text": "よし、ダクトを操作して水を出そう",
+        "text_offset": 159696,
+        "text_bytes": 32,
+        "raw_hex": "82e682b58141835f834e836782f091808dec82b582c4908582f08f6f82bb82a4",
+        "id_offset": 159744,
+        "id_pointer_offset": 137112,
+        "text_pointer_offset": 137108,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_042_EVE",
+        "text": "All right. Let's operate the duct and \ndrain the water. ",
+        "text_offset": 159744,
+        "text_bytes": 56,
+        "raw_hex": "416c6c2072696768742e204c65742773206f70657261746520746865206475637420616e64200a647261696e207468652077617465722e20",
+        "id_offset": 159808,
+        "id_pointer_offset": 137112,
+        "text_pointer_offset": 137108,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_044_EVE",
+      "category": "MES",
+      "jp": "窓を割れないのか？",
+      "target_en": "Can't we break the window?",
+      "source_en": "Can we break the window? ",
+      "jp_record": {
+        "id": "MES_03_06_01_044_EVE",
+        "text": "窓を割れないのか？",
+        "text_offset": 159392,
+        "text_bytes": 18,
+        "raw_hex": "918b82f08a8482ea82c882a282cc82a98148",
+        "id_offset": 159776,
+        "id_pointer_offset": 137144,
+        "text_pointer_offset": 137140,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_044_EVE",
+        "text": "Can we break the window? ",
+        "text_offset": 159424,
+        "text_bytes": 25,
+        "raw_hex": "43616e20776520627265616b207468652077696e646f773f20",
+        "id_offset": 159840,
+        "id_pointer_offset": 137144,
+        "text_pointer_offset": 137140,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777218,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_045_EVE",
+      "category": "MES",
+      "jp": "この窓は超硬質ガラスでできている\nやるだけ無駄だろうな",
+      "target_en": "This window is made of super-hard glass.\nWe'd probably just be wasting our time.",
+      "source_en": "No, I don't think so.  The window is \nmade of high resistant glass.",
+      "jp_record": {
+        "id": "MES_03_06_01_045_EVE",
+        "text": "この窓は超硬質ガラスでできている\nやるだけ無駄だろうな",
+        "text_offset": 159808,
+        "text_bytes": 53,
+        "raw_hex": "82b182cc918b82cd92b48d648ebf834b8389835882c582c582ab82c482a282e90a82e282e982be82af96b391ca82be82eb82a482c8",
+        "id_offset": 159872,
+        "id_pointer_offset": 137176,
+        "text_pointer_offset": 137172,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_045_EVE",
+        "text": "No, I don't think so.  The window is \nmade of high resistant glass.",
+        "text_offset": 159872,
+        "text_bytes": 67,
+        "raw_hex": "4e6f2c204920646f6e2774207468696e6b20736f2e20205468652077696e646f77206973200a6d616465206f66206869676820726573697374616e7420676c6173732e",
+        "id_offset": 159952,
+        "id_pointer_offset": 137176,
+        "text_pointer_offset": 137172,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_001_EVE",
+      "category": "MES",
+      "jp": "た　助かったわ…\nなんで　もっと早く来てくれないのよ！",
+      "target_en": "I-I'm saved...\nWhy didn't you come sooner?!",
+      "source_en": "Thank God... \nWhat took you guys so long? ",
+      "jp_record": {
+        "id": "MES_03_06_01_001_EVE",
+        "text": "た　助かったわ…\nなんで　もっと早く来てくれないのよ！",
+        "text_offset": 159904,
+        "text_bytes": 53,
+        "raw_hex": "82bd81408f9582a982c182bd82ed81630a82c882f182c5814082e082c182c6918182ad978882c482ad82ea82c882a282cc82e68149",
+        "id_offset": 159968,
+        "id_pointer_offset": 137208,
+        "text_pointer_offset": 137204,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_001_EVE",
+        "text": "Thank God... \nWhat took you guys so long? ",
+        "text_offset": 159984,
+        "text_bytes": 42,
+        "raw_hex": "5468616e6b20476f642e2e2e200a5768617420746f6f6b20796f75206775797320736f206c6f6e673f20",
+        "id_offset": 160032,
+        "id_pointer_offset": 137208,
+        "text_pointer_offset": 137204,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_002_EVE",
+      "category": "MES",
+      "jp": "…ありがとう",
+      "target_en": "...Thank you.",
+      "source_en": "Well... thank you. ",
+      "jp_record": {
+        "id": "MES_03_06_01_002_EVE",
+        "text": "…ありがとう",
+        "text_offset": 159992,
+        "text_bytes": 12,
+        "raw_hex": "816382a082e882aa82c682a4",
+        "id_offset": 160016,
+        "id_pointer_offset": 137240,
+        "text_pointer_offset": 137236,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_002_EVE",
+        "text": "Well... thank you. ",
+        "text_offset": 160064,
+        "text_bytes": 19,
+        "raw_hex": "57656c6c2e2e2e207468616e6b20796f752e20",
+        "id_offset": 160096,
+        "id_pointer_offset": 137240,
+        "text_pointer_offset": 137236,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777226,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_003_EVE",
+      "category": "MES",
+      "jp": "ゆっくりしてられない\n行くぞ",
+      "target_en": "We can't take our time.\nLet's go.",
+      "source_en": "We have to get out of here now. \nLet's go.",
+      "jp_record": {
+        "id": "MES_03_06_01_003_EVE",
+        "text": "ゆっくりしてられない\n行くぞ",
+        "text_offset": 160048,
+        "text_bytes": 27,
+        "raw_hex": "82e482c182ad82e882b582c482e782ea82c882a20a8d7382ad82bc",
+        "id_offset": 160080,
+        "id_pointer_offset": 137272,
+        "text_pointer_offset": 137268,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_003_EVE",
+        "text": "We have to get out of here now. \nLet's go.",
+        "text_offset": 160128,
+        "text_bytes": 42,
+        "raw_hex": "5765206861766520746f20676574206f7574206f662068657265206e6f772e200a4c6574277320676f2e",
+        "id_offset": 160176,
+        "id_pointer_offset": 137272,
+        "text_pointer_offset": 137268,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16777225,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:MES_03_06_01_051_EVE",
+      "category": "MES",
+      "jp": "…",
+      "target_en": "...",
+      "source_en": "Huh...",
+      "jp_record": {
+        "id": "MES_03_06_01_051_EVE",
+        "text": "…",
+        "text_offset": 160656,
+        "text_bytes": 2,
+        "raw_hex": "8163",
+        "id_offset": 160672,
+        "id_pointer_offset": 137880,
+        "text_pointer_offset": 137876,
+        "load_base": 7617408,
+        "metadata_before_pointer": 16842751,
+        "file": "M3_06_01.BIN"
+      },
+      "source_en_record": {
+        "id": "MES_03_06_01_051_EVE",
+        "text": "Huh...",
+        "text_offset": 160832,
+        "text_bytes": 6,
+        "raw_hex": "4875682e2e2e",
+        "id_offset": 160848,
+        "id_pointer_offset": 137880,
+        "text_pointer_offset": 137876,
+        "load_base": 7625984,
+        "metadata_before_pointer": 16842751,
+        "file": "M3_06_01.BIN"
+      },
+      "review": "FullJPcontext_before_EN_US_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00033F10",
+      "category": "unmarked",
+      "jp": "…",
+      "target_en": "...",
+      "source_en": null,
+      "offset": 239224,
+      "record_offset": 212752,
+      "pointer_offsets": [
+        212756
+      ],
+      "jp_raw_hex": "8163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00033F30",
+      "category": "unmarked",
+      "jp": "よし、やるか！　と乗り気で駆け出す",
+      "target_en": "Run off eagerly, saying, \"All right, let's do this!\"",
+      "source_en": null,
+      "offset": 239232,
+      "record_offset": 212784,
+      "pointer_offsets": [
+        212788
+      ],
+      "jp_raw_hex": "82e682b5814182e282e982a98149814082c68fe682e88b4382c58bec82af8f6f82b7",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00033F50",
+      "category": "unmarked",
+      "jp": "やれやれ、とイヤイヤ駆け出す",
+      "target_en": "Run off reluctantly, muttering, \"Good grief...\"",
+      "source_en": null,
+      "offset": 239280,
+      "record_offset": 212816,
+      "pointer_offsets": [
+        212820
+      ],
+      "jp_raw_hex": "82e282ea82e282ea814182c683438384834383848bec82af8f6f82b7",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00033F70",
+      "category": "unmarked",
+      "jp": "この建物、大丈夫かな…　と怯えつつ駆け出す",
+      "target_en": "Run off nervously, saying, \"I wonder if this building's safe...\"",
+      "source_en": null,
+      "offset": 239312,
+      "record_offset": 212848,
+      "pointer_offsets": [
+        212852
+      ],
+      "jp_raw_hex": "82b182cc8c9a95a8814191e58fe4957682a982c88163814082c68baf82a682c282c28bec82af8f6f82b7",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034030",
+      "category": "unmarked",
+      "jp": "機密の研究室…\nどこにあるのかしらね…",
+      "target_en": "The secret laboratory...\nI wonder where it is...",
+      "source_en": null,
+      "offset": 239664,
+      "record_offset": 213040,
+      "pointer_offsets": [
+        213044
+      ],
+      "jp_raw_hex": "8b4096a782cc8ca48b868eba81630a82c782b182c982a082e982cc82a982b582e782cb8163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000341D0",
+      "category": "unmarked",
+      "jp": "よし、待っていろ！　根岸を連れてくる！",
+      "target_en": "All right, wait here! I'll bring Negishi!",
+      "source_en": null,
+      "offset": 240544,
+      "record_offset": 213456,
+      "pointer_offsets": [
+        213460
+      ],
+      "jp_raw_hex": "82e682b5814191d282c182c482a282eb814981408daa8add82f0984182ea82c482ad82e98149",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000341F0",
+      "category": "unmarked",
+      "jp": "やれやれ分かったよ　連れてくればいいんだろう？",
+      "target_en": "Good grief, all right. I just have to bring him here, right?",
+      "source_en": null,
+      "offset": 240592,
+      "record_offset": 213488,
+      "pointer_offsets": [
+        213492
+      ],
+      "jp_raw_hex": "82e282ea82e282ea95aa82a982c182bd82e68140984182ea82c482ad82ea82ce82a282a282f182be82eb82a48148",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034210",
+      "category": "unmarked",
+      "jp": "チップをはずんでくれるなら、連れてくるよ",
+      "target_en": "If you give me a generous tip, I'll bring him.",
+      "source_en": null,
+      "offset": 240640,
+      "record_offset": 213520,
+      "pointer_offsets": [
+        213524
+      ],
+      "jp_raw_hex": "83608362837682f082cd82b882f182c582ad82ea82e982c882e78141984182ea82c482ad82e982e6",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034310",
+      "category": "unmarked",
+      "jp": "運賃を２倍払うなら",
+      "target_en": "If you pay double the fare.",
+      "source_en": null,
+      "offset": 241200,
+      "record_offset": 213776,
+      "pointer_offsets": [
+        213780
+      ],
+      "jp_raw_hex": "895e92c082f08251947b95a582a482c882e7",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034330",
+      "category": "unmarked",
+      "jp": "ガソリン１年分くれるなら",
+      "target_en": "If you give me a year's worth of gas.",
+      "source_en": null,
+      "offset": 241232,
+      "record_offset": 213808,
+      "pointer_offsets": [
+        213812
+      ],
+      "jp_raw_hex": "834b835c838a83938250944e95aa82ad82ea82e982c882e7",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034350",
+      "category": "unmarked",
+      "jp": "デートしてくれるなら",
+      "target_en": "If you go on a date with me.",
+      "source_en": null,
+      "offset": 241264,
+      "record_offset": 213840,
+      "pointer_offsets": [
+        213844
+      ],
+      "jp_raw_hex": "8366815b836782b582c482ad82ea82e982c882e7",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000343F0",
+      "category": "unmarked",
+      "jp": "シャッターを開けますか",
+      "target_en": "Open the shutter?",
+      "source_en": null,
+      "offset": 241664,
+      "record_offset": 214000,
+      "pointer_offsets": [
+        214004
+      ],
+      "jp_raw_hex": "835683838362835e815b82f08a4a82af82dc82b782a9",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034410",
+      "category": "unmarked",
+      "jp": "開ける",
+      "target_en": "Open it.",
+      "source_en": null,
+      "offset": 241688,
+      "record_offset": 214032,
+      "pointer_offsets": [
+        214036
+      ],
+      "jp_raw_hex": "8a4a82af82e9",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034430",
+      "category": "unmarked",
+      "jp": "開けない",
+      "target_en": "Don't open it.",
+      "source_en": null,
+      "offset": 241696,
+      "record_offset": 214064,
+      "pointer_offsets": [
+        214068
+      ],
+      "jp_raw_hex": "8a4a82af82c882a2",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034450",
+      "category": "unmarked",
+      "jp": "シャッターだ\n…こちらから開けることはできないようだ",
+      "target_en": "A shutter.\n...It doesn't look like I can open it from this side.",
+      "source_en": null,
+      "offset": 241712,
+      "record_offset": 214096,
+      "pointer_offsets": [
+        214100
+      ],
+      "jp_raw_hex": "835683838362835e815b82be0a816382b182bf82e782a982e78a4a82af82e982b182c682cd82c582ab82c882a282e682a482be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034470",
+      "category": "unmarked",
+      "jp": "シャッターだ",
+      "target_en": "A shutter.",
+      "source_en": null,
+      "offset": 241768,
+      "record_offset": 214128,
+      "pointer_offsets": [
+        214132
+      ],
+      "jp_raw_hex": "835683838362835e815b82be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034490",
+      "category": "unmarked",
+      "jp": "たのんだわよ",
+      "target_en": "I'm counting on you.",
+      "source_en": null,
+      "offset": 241784,
+      "record_offset": 214160,
+      "pointer_offsets": [
+        214164
+      ],
+      "jp_raw_hex": "82bd82cc82f182be82ed82e6",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000344B0",
+      "category": "unmarked",
+      "jp": "ん？　どうかしたの？",
+      "target_en": "Hm? Is something wrong?",
+      "source_en": null,
+      "offset": 241808,
+      "record_offset": 214192,
+      "pointer_offsets": [
+        214196
+      ],
+      "jp_raw_hex": "82f18148814082c782a482a982b582bd82cc8148",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000344D0",
+      "category": "unmarked",
+      "jp": "さっきの社員証を貸してくれ",
+      "target_en": "Lend me that employee ID from earlier.",
+      "source_en": null,
+      "offset": 241840,
+      "record_offset": 214224,
+      "pointer_offsets": [
+        214228
+      ],
+      "jp_raw_hex": "82b382c182ab82cc8ed088f58fd882f091dd82b582c482ad82ea",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000344F0",
+      "category": "unmarked",
+      "jp": "何でもない",
+      "target_en": "Nothing.",
+      "source_en": null,
+      "offset": 241872,
+      "record_offset": 214256,
+      "pointer_offsets": [
+        214260
+      ],
+      "jp_raw_hex": "89bd82c582e082c882a2",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034510",
+      "category": "unmarked",
+      "jp": "暗くて怖いな",
+      "target_en": "It's dark and scary.",
+      "source_en": null,
+      "offset": 241888,
+      "record_offset": 214288,
+      "pointer_offsets": [
+        214292
+      ],
+      "jp_raw_hex": "88c382ad82c4957c82a282c8",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034530",
+      "category": "unmarked",
+      "jp": "ええ　いいわよ",
+      "target_en": "Sure, go ahead.",
+      "source_en": null,
+      "offset": 241904,
+      "record_offset": 214320,
+      "pointer_offsets": [
+        214324
+      ],
+      "jp_raw_hex": "82a682a6814082a282a282ed82e6",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034550",
+      "category": "unmarked",
+      "jp": "そう",
+      "target_en": "I see.",
+      "source_en": null,
+      "offset": 241920,
+      "record_offset": 214352,
+      "pointer_offsets": [
+        214356
+      ],
+      "jp_raw_hex": "82bb82a4",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034570",
+      "category": "unmarked",
+      "jp": "しっかりしてよ　もう！",
+      "target_en": "Pull yourself together, will you!",
+      "source_en": null,
+      "offset": 241936,
+      "record_offset": 214384,
+      "pointer_offsets": [
+        214388
+      ],
+      "jp_raw_hex": "82b582c182a982e882b582c482e6814082e082a48149",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034590",
+      "category": "unmarked",
+      "jp": "修理工場だ",
+      "target_en": "A repair shop.",
+      "source_en": null,
+      "offset": 241960,
+      "record_offset": 214416,
+      "pointer_offsets": [
+        214420
+      ],
+      "jp_raw_hex": "8f43979d8d488fea82be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000345B0",
+      "category": "unmarked",
+      "jp": "タクシーを修理する",
+      "target_en": "Repair the taxi.",
+      "source_en": null,
+      "offset": 241984,
+      "record_offset": 214448,
+      "pointer_offsets": [
+        214452
+      ],
+      "jp_raw_hex": "835e834e8356815b82f08f43979d82b782e9",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000345D0",
+      "category": "unmarked",
+      "jp": "何もしない",
+      "target_en": "Do nothing.",
+      "source_en": null,
+      "offset": 242008,
+      "record_offset": 214480,
+      "pointer_offsets": [
+        214484
+      ],
+      "jp_raw_hex": "89bd82e082b582c882a2",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000345F0",
+      "category": "unmarked",
+      "jp": "カードリーダー式の扉だ",
+      "target_en": "A door with a card reader.",
+      "source_en": null,
+      "offset": 242032,
+      "record_offset": 214512,
+      "pointer_offsets": [
+        214516
+      ],
+      "jp_raw_hex": "834a815b8368838a815b835f815b8eae82cc94e082be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034610",
+      "category": "unmarked",
+      "jp": "カードキーがないと入れそうにない",
+      "target_en": "It doesn't look like I can get in without a keycard.",
+      "source_en": null,
+      "offset": 242064,
+      "record_offset": 214544,
+      "pointer_offsets": [
+        214548
+      ],
+      "jp_raw_hex": "834a815b8368834c815b82aa82c882a282c693fc82ea82bb82a482c982c882a2",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034630",
+      "category": "unmarked",
+      "jp": "良かったわ　さぁ　行きましょう",
+      "target_en": "Good. Come on, let's go.",
+      "source_en": null,
+      "offset": 242112,
+      "record_offset": 214576,
+      "pointer_offsets": [
+        214580
+      ],
+      "jp_raw_hex": "97c782a982c182bd82ed814082b3829f81408d7382ab82dc82b582e582a4",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034650",
+      "category": "unmarked",
+      "jp": "扉が開いた",
+      "target_en": "The door opened.",
+      "source_en": null,
+      "offset": 242144,
+      "record_offset": 214608,
+      "pointer_offsets": [
+        214612
+      ],
+      "jp_raw_hex": "94e082aa8a4a82a282bd",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034670",
+      "category": "unmarked",
+      "jp": "まだ　上にあがる訳にはいかないな",
+      "target_en": "I can't go up yet.",
+      "source_en": null,
+      "offset": 242160,
+      "record_offset": 214640,
+      "pointer_offsets": [
+        214644
+      ],
+      "jp_raw_hex": "82dc82be81408fe382c982a082aa82e996f382c982cd82a282a982c882a282c8",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034690",
+      "category": "unmarked",
+      "jp": "…反応しない\nこれじゃないみたいだ…",
+      "target_en": "...No response.\nThis doesn't seem to be the right one...",
+      "source_en": null,
+      "offset": 242208,
+      "record_offset": 214672,
+      "pointer_offsets": [
+        214676
+      ],
+      "jp_raw_hex": "816394bd899e82b582c882a20a82b182ea82b682e182c882a282dd82bd82a282be8163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000346B0",
+      "category": "unmarked",
+      "jp": "水道だ",
+      "target_en": "A water tap.",
+      "source_en": null,
+      "offset": 242248,
+      "record_offset": 214704,
+      "pointer_offsets": [
+        214708
+      ],
+      "jp_raw_hex": "908593b982be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000346D0",
+      "category": "unmarked",
+      "jp": "何かの計器だ",
+      "target_en": "Some kind of gauge.",
+      "source_en": null,
+      "offset": 242256,
+      "record_offset": 214736,
+      "pointer_offsets": [
+        214740
+      ],
+      "jp_raw_hex": "89bd82a982cc8c768aed82be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000346F0",
+      "category": "unmarked",
+      "jp": "大きなタンクだな…",
+      "target_en": "A big tank...",
+      "source_en": null,
+      "offset": 242272,
+      "record_offset": 214768,
+      "pointer_offsets": [
+        214772
+      ],
+      "jp_raw_hex": "91e582ab82c8835e8393834e82be82c88163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034710",
+      "category": "unmarked",
+      "jp": "何かの機器だが、詳しくはわからないな",
+      "target_en": "Some kind of equipment. I don't know much about it.",
+      "source_en": null,
+      "offset": 242304,
+      "record_offset": 214800,
+      "pointer_offsets": [
+        214804
+      ],
+      "jp_raw_hex": "89bd82a982cc8b408aed82be82aa81418fda82b582ad82cd82ed82a982e782c882a282c8",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034730",
+      "category": "unmarked",
+      "jp": "動いている様子はないな",
+      "target_en": "It doesn't look like it's running.",
+      "source_en": null,
+      "offset": 242352,
+      "record_offset": 214832,
+      "pointer_offsets": [
+        214836
+      ],
+      "jp_raw_hex": "93ae82a282c482a282e9976c8e7182cd82c882a282c8",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034750",
+      "category": "unmarked",
+      "jp": "ボタンを押しても反応がない\n作動していないようだ",
+      "target_en": "Nothing happens when I press the button.\nIt doesn't seem to be working.",
+      "source_en": null,
+      "offset": 242384,
+      "record_offset": 214864,
+      "pointer_offsets": [
+        214868
+      ],
+      "jp_raw_hex": "837b835e839382f0899f82b582c482e094bd899e82aa82c882a20a8dec93ae82b582c482a282c882a282e682a482be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034770",
+      "category": "unmarked",
+      "jp": "降りている場合じゃない\n早くあの男を捜さないと…",
+      "target_en": "This is no time to go down.\nI need to find that man quickly...",
+      "source_en": null,
+      "offset": 242432,
+      "record_offset": 214896,
+      "pointer_offsets": [
+        214900
+      ],
+      "jp_raw_hex": "8d7e82e882c482a282e98fea8d8782b682e182c882a20a918182ad82a082cc926a82f0917b82b382c882a282c68163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x00034790",
+      "category": "unmarked",
+      "jp": "…ついていかないと\n運賃を払ってくれなさそうだな…",
+      "target_en": "...If I don't go with her,\nit doesn't look like she'll pay the fare...",
+      "source_en": null,
+      "offset": 242480,
+      "record_offset": 214928,
+      "pointer_offsets": [
+        214932
+      ],
+      "jp_raw_hex": "816382c282a282c482a282a982c882a282c60a895e92c082f095a582c182c482ad82ea82c882b382bb82a482be82c88163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000347B0",
+      "category": "unmarked",
+      "jp": "頑丈に閉ざされていて、\n力づくでは開きそうにない",
+      "target_en": "It's shut tight.\nIt doesn't look like I can force it open.",
+      "source_en": null,
+      "offset": 242544,
+      "record_offset": 214960,
+      "pointer_offsets": [
+        214964
+      ],
+      "jp_raw_hex": "8ae68fe482c995c282b482b382ea82c482a282c481410a97cd82c382ad82c582cd8a4a82ab82bb82a482c982c882a2",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000347D0",
+      "category": "unmarked",
+      "jp": "早くあの男を捜しに行かないと",
+      "target_en": "I need to hurry and look for that man.",
+      "source_en": null,
+      "offset": 242592,
+      "record_offset": 214992,
+      "pointer_offsets": [
+        214996
+      ],
+      "jp_raw_hex": "918182ad82a082cc926a82f0917b82b582c98d7382a982c882a282c6",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_00.BIN:record@0x000347F0",
+      "category": "unmarked",
+      "jp": "…タクシーをおいていけないな",
+      "target_en": "...I can't leave my taxi behind.",
+      "source_en": null,
+      "offset": 242624,
+      "record_offset": 215024,
+      "pointer_offsets": [
+        215028
+      ],
+      "jp_raw_hex": "8163835e834e8356815b82f082a882a282c482a282af82c882a282c8",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x000216B0",
+      "category": "unmarked",
+      "jp": "ドアを壊せないのか？",
+      "target_en": "Can't we break the door?",
+      "source_en": null,
+      "offset": 159328,
+      "record_offset": 136880,
+      "pointer_offsets": [
+        136884
+      ],
+      "jp_raw_hex": "8368834182f089f382b982c882a282cc82a98148",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x000216D0",
+      "category": "unmarked",
+      "jp": "水を抜けないのか？",
+      "target_en": "Can't we drain the water?",
+      "source_en": null,
+      "offset": 159360,
+      "record_offset": 136912,
+      "pointer_offsets": [
+        136916
+      ],
+      "jp_raw_hex": "908582f094b282af82c882a282cc82a98148",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x000216F0",
+      "category": "unmarked",
+      "jp": "窓を割れないのか？",
+      "target_en": "Can't we break the window?",
+      "source_en": null,
+      "offset": 159392,
+      "record_offset": 136944,
+      "pointer_offsets": [
+        136948
+      ],
+      "jp_raw_hex": "918b82f08a8482ea82c882a282cc82a98148",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021850",
+      "category": "unmarked",
+      "jp": "故障しているようだ",
+      "target_en": "It seems to be broken.",
+      "source_en": null,
+      "offset": 160112,
+      "record_offset": 137296,
+      "pointer_offsets": [
+        137300
+      ],
+      "jp_raw_hex": "8ccc8fe182b582c482a282e982e682a482be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021870",
+      "category": "unmarked",
+      "jp": "新薬研究棟と書いてある",
+      "target_en": "It says \"New Drug Research Building.\"",
+      "source_en": null,
+      "offset": 160144,
+      "record_offset": 137328,
+      "pointer_offsets": [
+        137332
+      ],
+      "jp_raw_hex": "905696f28ca48b86938f82c68f9182a282c482a082e9",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021890",
+      "category": "unmarked",
+      "jp": "何かのパネルだ",
+      "target_en": "Some kind of panel.",
+      "source_en": null,
+      "offset": 160168,
+      "record_offset": 137360,
+      "pointer_offsets": [
+        137364
+      ],
+      "jp_raw_hex": "89bd82a982cc8370836c838b82be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x000218B0",
+      "category": "unmarked",
+      "jp": "シャッターを開けますか",
+      "target_en": "Open the shutter?",
+      "source_en": null,
+      "offset": 160192,
+      "record_offset": 137392,
+      "pointer_offsets": [
+        137396
+      ],
+      "jp_raw_hex": "835683838362835e815b82f08a4a82af82dc82b782a9",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x000218D0",
+      "category": "unmarked",
+      "jp": "開ける",
+      "target_en": "Open it.",
+      "source_en": null,
+      "offset": 160216,
+      "record_offset": 137424,
+      "pointer_offsets": [
+        137428
+      ],
+      "jp_raw_hex": "8a4a82af82e9",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x000218F0",
+      "category": "unmarked",
+      "jp": "開けない",
+      "target_en": "Don't open it.",
+      "source_en": null,
+      "offset": 160224,
+      "record_offset": 137456,
+      "pointer_offsets": [
+        137460
+      ],
+      "jp_raw_hex": "8a4a82af82c882a2",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021910",
+      "category": "unmarked",
+      "jp": "シャッターだ\n…こちらから開けることはできないようだ",
+      "target_en": "A shutter.\n...It doesn't look like I can open it from this side.",
+      "source_en": null,
+      "offset": 160240,
+      "record_offset": 137488,
+      "pointer_offsets": [
+        137492
+      ],
+      "jp_raw_hex": "835683838362835e815b82be0a816382b182bf82e782a982e78a4a82af82e982b182c682cd82c582ab82c882a282e682a482be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021930",
+      "category": "unmarked",
+      "jp": "シャッターだ",
+      "target_en": "A shutter.",
+      "source_en": null,
+      "offset": 160296,
+      "record_offset": 137520,
+      "pointer_offsets": [
+        137524
+      ],
+      "jp_raw_hex": "835683838362835e815b82be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021950",
+      "category": "unmarked",
+      "jp": "これは…",
+      "target_en": "This is...",
+      "source_en": null,
+      "offset": 160312,
+      "record_offset": 137552,
+      "pointer_offsets": [
+        137556
+      ],
+      "jp_raw_hex": "82b182ea82cd8163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021970",
+      "category": "unmarked",
+      "jp": "排気ダクトの操作パネルだ！",
+      "target_en": "The exhaust duct control panel!",
+      "source_en": null,
+      "offset": 160336,
+      "record_offset": 137584,
+      "pointer_offsets": [
+        137588
+      ],
+      "jp_raw_hex": "94728b43835f834e836782cc91808dec8370836c838b82be8149",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021990",
+      "category": "unmarked",
+      "jp": "いや…　違うな…",
+      "target_en": "No... That's not it...",
+      "source_en": null,
+      "offset": 160368,
+      "record_offset": 137616,
+      "pointer_offsets": [
+        137620
+      ],
+      "jp_raw_hex": "82a282e28163814088e182a482c88163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x000219B0",
+      "category": "unmarked",
+      "jp": "どうやら、これが\n排気ダクトの操作パネルだな",
+      "target_en": "It looks like this is\nthe exhaust duct control panel.",
+      "source_en": null,
+      "offset": 160400,
+      "record_offset": 137648,
+      "pointer_offsets": [
+        137652
+      ],
+      "jp_raw_hex": "82c782a482e282e7814182b182ea82aa0a94728b43835f834e836782cc91808dec8370836c838b82be82c8",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x000219D0",
+      "category": "unmarked",
+      "jp": "操作してみる",
+      "target_en": "Try operating it.",
+      "source_en": null,
+      "offset": 160448,
+      "record_offset": 137680,
+      "pointer_offsets": [
+        137684
+      ],
+      "jp_raw_hex": "91808dec82b582c482dd82e9",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x000219F0",
+      "category": "unmarked",
+      "jp": "何もしない",
+      "target_en": "Do nothing.",
+      "source_en": null,
+      "offset": 160464,
+      "record_offset": 137712,
+      "pointer_offsets": [
+        137716
+      ],
+      "jp_raw_hex": "89bd82e082b582c882a2",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021A10",
+      "category": "unmarked",
+      "jp": "おい　本多を放っておいていいのか？",
+      "target_en": "Hey, are you just going to leave Honda?",
+      "source_en": null,
+      "offset": 160480,
+      "record_offset": 137744,
+      "pointer_offsets": [
+        137748
+      ],
+      "jp_raw_hex": "82a882a28140967b91bd82f095fa82c182c482a882a282c482a282a282cc82a98148",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021A30",
+      "category": "unmarked",
+      "jp": "どこかに排気ダクトがあったはずだ\nそれを操作すれば…",
+      "target_en": "There should be an exhaust duct somewhere.\nIf we operate it...",
+      "source_en": null,
+      "offset": 160528,
+      "record_offset": 137776,
+      "pointer_offsets": [
+        137780
+      ],
+      "jp_raw_hex": "82c782b182a982c994728b43835f834e836782aa82a082c182bd82cd82b882be0a82bb82ea82f091808dec82b782ea82ce8163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021A50",
+      "category": "unmarked",
+      "jp": "…うまくいったな",
+      "target_en": "...That worked.",
+      "source_en": null,
+      "offset": 160592,
+      "record_offset": 137808,
+      "pointer_offsets": [
+        137812
+      ],
+      "jp_raw_hex": "816382a482dc82ad82a282c182bd82c8",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021A70",
+      "category": "unmarked",
+      "jp": "よし　本多を助けてやるか",
+      "target_en": "All right, let's rescue Honda.",
+      "source_en": null,
+      "offset": 160624,
+      "record_offset": 137840,
+      "pointer_offsets": [
+        137844
+      ],
+      "jp_raw_hex": "82e682b58140967b91bd82f08f9582af82c482e282e982a9",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021AB0",
+      "category": "unmarked",
+      "jp": "…うろついている場合じゃないな…",
+      "target_en": "...This is no time to be wandering around...",
+      "source_en": null,
+      "offset": 160704,
+      "record_offset": 137904,
+      "pointer_offsets": [
+        137908
+      ],
+      "jp_raw_hex": "816382a482eb82c282a282c482a282e98fea8d8782b682e182c882a282c88163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021AD0",
+      "category": "unmarked",
+      "jp": "なにかの操作パネルのようだ",
+      "target_en": "It looks like some kind of control panel.",
+      "source_en": null,
+      "offset": 160752,
+      "record_offset": 137936,
+      "pointer_offsets": [
+        137940
+      ],
+      "jp_raw_hex": "82c882c982a982cc91808dec8370836c838b82cc82e682a482be",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "M3_06_01.BIN:record@0x00021AF0",
+      "category": "unmarked",
+      "jp": "乗り込んでる場合じゃないな…",
+      "target_en": "This is no time to be getting in...",
+      "source_en": null,
+      "offset": 160784,
+      "record_offset": 137968,
+      "pointer_offsets": [
+        137972
+      ],
+      "jp_raw_hex": "8fe682e88d9e82f182c582e98fea8d8782b682e182c882a282c88163",
+      "review": "JP_context_then_EN_completed"
+    },
+    {
+      "key": "ITEM_0253:name",
+      "category": "local_item_field",
+      "jp": "新富カードキー",
+      "target_en": "Shintomi Keycard",
+      "source_en": "NorCal Keycard",
+      "source_record": {
+        "offset": 3567800,
+        "pointer_offset": 2962628,
+        "jp_raw_hex": "90569578834a815b8368834c815b",
+        "source_en_offset": 3573912,
+        "source_en_pointer_offset": 2964548,
+        "source_en_raw_hex": "4e6f7243616c204b657963617264"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0253:description",
+      "category": "local_item_field",
+      "jp": "新富製薬でつかえるカードキー",
+      "target_en": "A keycard that can be used at Shintomi Pharmaceuticals.",
+      "source_en": "A keycard for NorCal Pharmaceutical.",
+      "source_record": {
+        "offset": 3567824,
+        "pointer_offset": 2962632,
+        "jp_raw_hex": "9056957890bb96f282c582c282a982a682e9834a815b8368834c815b",
+        "source_en_offset": 3573936,
+        "source_en_pointer_offset": 2964552,
+        "source_en_raw_hex": "41206b65796361726420666f72204e6f7243616c20506861726d61636575746963616c2e"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0434:name",
+      "category": "local_item_field",
+      "jp": "新富製薬記念コンパス",
+      "target_en": "Shintomi Anniversary Compass",
+      "source_en": "NorCal Compass",
+      "source_record": {
+        "offset": 3578192,
+        "pointer_offset": 2970988,
+        "jp_raw_hex": "9056957890bb96f28b4c944f8352839383708358",
+        "source_en_offset": 3585240,
+        "source_en_pointer_offset": 2972908,
+        "source_en_raw_hex": "4e6f7243616c20436f6d70617373"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0434:description",
+      "category": "local_item_field",
+      "jp": "新富製薬の創業１０周年を祝うパーティーで\n参加者に配られた社屋型のコンパス",
+      "target_en": "A compass shaped like the company building, handed out to guests at the party celebrating Shintomi Pharmaceuticals' tenth anniversary.",
+      "source_en": "The tenth anniversary compass designed\nafter NorCal Pharmaceutical. ",
+      "source_record": {
+        "offset": 3578224,
+        "pointer_offset": 2970992,
+        "jp_raw_hex": "9056957890bb96f282cc916e8bc68250824f8efc944e82f08f6a82a48370815b83658342815b82c50a8e5189c18ed282c9947a82e782ea82bd8ed089ae8c5e82cc8352839383708358",
+        "source_en_offset": 3585264,
+        "source_en_pointer_offset": 2972912,
+        "source_en_raw_hex": "5468652074656e746820616e6e697665727361727920636f6d706173732064657369676e65640a6166746572204e6f7243616c20506861726d61636575746963616c2e20"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0435:name",
+      "category": "local_item_field",
+      "jp": "バナナコンパス",
+      "target_en": "Banana Compass",
+      "source_en": "Banana Compass",
+      "source_record": {
+        "offset": 3578328,
+        "pointer_offset": 2971064,
+        "jp_raw_hex": "836f836983698352839383708358",
+        "source_en_offset": 3585368,
+        "source_en_pointer_offset": 2972984,
+        "source_en_raw_hex": "42616e616e6120436f6d70617373"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0435:description",
+      "category": "local_item_field",
+      "jp": "バナナの置物　なぜか方位磁石のように\n北を向く不思議な置物",
+      "target_en": "A mysterious banana ornament that points north like a compass, for some reason.",
+      "source_en": "A compass designed after a monkey's \nfavorite food.",
+      "source_record": {
+        "offset": 3578352,
+        "pointer_offset": 2971068,
+        "jp_raw_hex": "836f8369836982cc927595a8814082c882ba82a995fb88ca8ea590ce82cc82e682a482c90a966b82f08cfc82ad95738e768b6382c8927595a8",
+        "source_en_offset": 3585392,
+        "source_en_pointer_offset": 2972988,
+        "source_en_raw_hex": "4120636f6d706173732064657369676e65642061667465722061206d6f6e6b65792773200a6661766f7269746520666f6f642e"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0436:name",
+      "category": "local_item_field",
+      "jp": "バニーガールコンパス",
+      "target_en": "Bunny Girl Compass",
+      "source_en": "Hostess Compass",
+      "source_record": {
+        "offset": 3578448,
+        "pointer_offset": 2971140,
+        "jp_raw_hex": "836f836a815b834b815b838b8352839383708358",
+        "source_en_offset": 3585488,
+        "source_en_pointer_offset": 2973060,
+        "source_en_raw_hex": "486f737465737320436f6d70617373"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0436:description",
+      "category": "local_item_field",
+      "jp": "富坂市の有名クラブ、「アフロディーテ」の\n人気バニーガール「えみり」クンをモデルに\nしたハイグレードなコンパス",
+      "target_en": "A high-grade compass modeled on Emiri, a popular bunny girl at Aphrodite, a famous club in Tomisaka.",
+      "source_en": "A compass resembling \"Emily.\" A hostess\nat Del Ray's famous club \"Aphrodite.\"",
+      "source_record": {
+        "offset": 3578480,
+        "pointer_offset": 2971144,
+        "jp_raw_hex": "95788de28e7382cc974c96bc834e838983758141817583418374838d83668342815b8365817682cc0a906c8b43836f836a815b834b815b838b817582a682dd82e88176834e839382f083828366838b82c90a82b582bd836e8343834f838c815b836882c88352839383708358",
+        "source_en_offset": 3585504,
+        "source_en_pointer_offset": 2973064,
+        "source_en_raw_hex": "4120636f6d7061737320726573656d626c696e672022456d696c792e22204120686f73746573730a61742044656c2052617927732066616d6f757320636c75622022417068726f646974652e22"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    }
+  ],
+  "external_entries": [
+    {
+      "key": "ITEM_0004:name",
+      "category": "external_item_field",
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "jp": "救急セット",
+      "target_en": "First Aid Kit",
+      "source_en": "First Aid Kit",
+      "source_record": {
+        "offset": 3547256,
+        "pointer_offset": 2946896,
+        "source_en_offset": 3551848,
+        "source_en_pointer_offset": 2948816
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0004:description",
+      "category": "external_item_field",
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "jp": "ＴＰを完全回復する\nさまざまな応急処置ができる医療セット",
+      "target_en": "A medical kit for various first-aid treatments. Fully restores BT.",
+      "source_en": "A handy kit that fully restores BT.\nIt's a real lifesaver.",
+      "source_record": {
+        "offset": 3547280,
+        "pointer_offset": 2946900,
+        "source_en_offset": 3551872,
+        "source_en_pointer_offset": 2948820
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0131:name",
+      "category": "external_item_field",
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "jp": "カップスープ",
+      "target_en": "Cup Soup",
+      "source_en": "Tomato Soup",
+      "source_record": {
+        "offset": 3548136,
+        "pointer_offset": 2947580,
+        "source_en_offset": 3552808,
+        "source_en_pointer_offset": 2949500
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0131:description",
+      "category": "external_item_field",
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "jp": "しばらくの間ＴＰが回復し続ける\n調理が必要なトマト風味のスープ",
+      "target_en": "Tomato-flavored soup. Restores BT continuously for a while. Requires cooking.",
+      "source_en": "A creamy, tomato-flavored soup.\nRecovers BT over time. Requires cooking.",
+      "source_record": {
+        "offset": 3548160,
+        "pointer_offset": 2947584,
+        "source_en_offset": 3552832,
+        "source_en_pointer_offset": 2949504
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0600:name",
+      "category": "external_item_field",
+      "authority": "translation/segments/S04/items.json",
+      "jp": "赤いコート",
+      "target_en": "Red Coat",
+      "source_en": "Wool Coat",
+      "source_record": {
+        "offset": 3552368,
+        "pointer_offset": 2950696,
+        "source_en_offset": 3557360,
+        "source_en_pointer_offset": 2952616,
+        "jp_raw_hex": "90d482a28352815b8367",
+        "source_en_raw_hex": "576f6f6c20436f6174"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0600:description",
+      "category": "external_item_field",
+      "authority": "translation/segments/S04/items.json",
+      "jp": "ウール１００％で\n軽くて暖かい女性用の上着",
+      "target_en": "A light, warm women's coat\nmade of 100% wool.",
+      "source_en": "A light, warm, women's jacket\nmade of 100% wool.",
+      "source_record": {
+        "offset": 3552384,
+        "pointer_offset": 2950700,
+        "source_en_offset": 3557376,
+        "source_en_pointer_offset": 2952620,
+        "jp_raw_hex": "8345815b838b8250824f824f819382c50a8c7982ad82c4926782a982a28f9790ab977082cc8fe39285",
+        "source_en_raw_hex": "41206c696768742c207761726d2c20776f6d656e2773206a61636b65740a6d616465206f66203130302520776f6f6c2e"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0510:name",
+      "category": "external_item_field",
+      "authority": "translation/segments/S07/items.json",
+      "jp": "ゴム手袋",
+      "target_en": "Rubber Gloves",
+      "source_en": "Rubber Gloves",
+      "source_record": {
+        "offset": 3558480,
+        "pointer_offset": 2955180,
+        "source_en_offset": 3563408,
+        "source_en_pointer_offset": 2957100
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0510:description",
+      "category": "external_item_field",
+      "authority": "translation/segments/S07/items.json",
+      "jp": "手先をぬらさないゴム製の手袋",
+      "target_en": "A pair of rubber gloves for\nkeeping your fingers dry.",
+      "source_en": "A pair of rubber gloves for\nkeeping your fingers dry.",
+      "source_record": {
+        "offset": 3558496,
+        "pointer_offset": 2955184,
+        "source_en_offset": 3563424,
+        "source_en_pointer_offset": 2957104
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0534:name",
+      "category": "external_item_field",
+      "authority": "translation/segments/S02/items.json",
+      "jp": "ビニールズボン",
+      "target_en": "Wading Pants",
+      "source_en": "Wading Pants",
+      "source_record": {
+        "offset": 3560152,
+        "pointer_offset": 2956472,
+        "source_en_offset": 3565320,
+        "source_en_pointer_offset": 2958392
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0534:description",
+      "category": "external_item_field",
+      "authority": "translation/segments/S02/items.json",
+      "jp": "腰から下を防水するビニール製のズボン",
+      "target_en": "Plastic pants that keep you dry from the waist down.",
+      "source_en": "A pair of plastic, waterproof pants.",
+      "source_record": {
+        "offset": 3560176,
+        "pointer_offset": 2956476,
+        "source_en_offset": 3565344,
+        "source_en_pointer_offset": 2958396
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0015:name",
+      "category": "external_item_field",
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "jp": "富坂市指定ゴミ袋",
+      "target_en": "Tomisaka-Approved Trash Bag",
+      "source_en": "Garbage Bag",
+      "source_record": {
+        "offset": 3568256,
+        "pointer_offset": 2963008,
+        "source_en_offset": 3574432,
+        "source_en_pointer_offset": 2964928
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0015:description",
+      "category": "external_item_field",
+      "authority": "translation/chapter1/resource_item_candidates.json",
+      "jp": "ビニールでできた白色のゴミ袋",
+      "target_en": "A white plastic garbage bag.",
+      "source_en": "A white, plastic garbage bag.",
+      "source_record": {
+        "offset": 3568288,
+        "pointer_offset": 2963012,
+        "source_en_offset": 3574448,
+        "source_en_pointer_offset": 2964932
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0025:name",
+      "category": "external_item_field",
+      "authority": "translation/segments/S13/items.json",
+      "jp": "懐中電灯",
+      "target_en": "Flashlight",
+      "source_en": "Flashlight ",
+      "source_record": {
+        "offset": 3568640,
+        "pointer_offset": 2963388,
+        "jp_raw_hex": "89f9928693649394",
+        "source_en_offset": 3574848,
+        "source_en_pointer_offset": 2965308,
+        "source_en_raw_hex": "466c6173686c6967687420"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    },
+    {
+      "key": "ITEM_0025:description",
+      "category": "external_item_field",
+      "authority": "translation/segments/S13/items.json",
+      "jp": "水に浸かると壊れてしまう小さな電灯",
+      "target_en": "A small flashlight. It will break if submerged in water.",
+      "source_en": "A small flashlight that will stop\nworking if it gets wet.",
+      "source_record": {
+        "offset": 3568656,
+        "pointer_offset": 2963392,
+        "jp_raw_hex": "908582c9905a82a982e982c689f382ea82c482b582dc82a48fac82b382c893649394",
+        "source_en_offset": 3574864,
+        "source_en_pointer_offset": 2965312,
+        "source_en_raw_hex": "4120736d616c6c20666c6173686c6967687420746861742077696c6c2073746f700a776f726b696e672069662069742067657473207765742e"
+      },
+      "review": "JP_EN_US_completed",
+      "grant_proven": false
+    }
+  ],
+  "source_hashes": {
+    "translation/segments/S15/author_source_check.json": "a5ce8af1a7a294eb17955fbb0d63aaa18ea10d84f7770741d47b678d18d8a4f1",
+    "translation/segments/S15/choice-extension-evidence.json": "e1059b0be5890d733e8fa125d9cf9fcd0d5e3ddb9d22ac69d662af1e04eed64e",
+    "translation/segments/S15/context.md": "30c0acfe364b2f8790044621ce5f0459efbc8a93f3273c1bb25442e44d2f8130",
+    "translation/segments/S15/item-scope-evidence.json": "0b30f816e366781085cb63bf6a86a04994af0292f3bb0b1e426685b02f6d29d0",
+    "translation/segments/S15/item-targets.tsv": "422df79f9b30e51aa4d47b6db71062552914474bceba60594122a4f92f19ab63",
+    "translation/segments/S15/items.json": "b735b97dba1cd15b0be7103b649c15135f2939dc8bd7d7c225c2823a82fecfbd",
+    "translation/segments/S15/manifest.json": "e4b0dd4b8cc9ebf5742857dc8f340a2a186cfd8dcdae5694a6389a4b1dc6c14b",
+    "translation/segments/S15/mes-targets.tsv": "46a044cc883d32f4cdc87e46fd1cfae880351edad6ed0d67ee90cfa1d2c48c14",
+    "translation/segments/S15/prepare_draft.py": "2809087fff920348ec7042973bcb31b2c30b19c6b525431b22fc7d3fcbddf896",
+    "translation/segments/S15/scene-card.md": "30c0acfe364b2f8790044621ce5f0459efbc8a93f3273c1bb25442e44d2f8130",
+    "translation/segments/S15/scene.json": "52f59d6dc132635ef6a9f371ec6833a56bfb06d1d6399084dfc2f559ecf29515",
+    "translation/segments/S15/source-hashes.json": "7a0bc3541805003a10b34f717ca9977052ab5cf9ea6435eba6a684df2daf01c9",
+    "translation/segments/S15/timing_status.json": "1e63b041cbd20e9f2d4315fcbacc675ed0540176507b86601937f4cbcb0fafcb",
+    "translation/segments/S15/unmarked-targets.tsv": "2d850806088c374f4f85a076f9442b8fd6370a74ad422868a73caa504c71d7c1",
+    "translation/segments/S15/unmarked.json": "c2f069d48758e722d36d29b301b356bfcf5ad8f41636cc2c1cb63027218e20a5",
+    "translation/chapter1/resource_item_candidates.json": "7f2e0a2383cb6c0a3fe467a0417737b38db1f35bf50adc2bce1ee361e0a86569",
+    "translation/segments/S13/items.json": "ff1a016a7aa71385142abafd8fad1585329c012b6cc3e5af30cf1370da08217c",
+    "translation/segments/S07/items.json": "44d3b9ce4c8265afee316acf68702feaf5af2614f59000599b9a7a856ca61cf6",
+    "translation/segments/S04/items.json": "2f5576a41d63ec0ce86a6ce4c175934ad2938e7c9121a6a52845bc30b61eb3eb",
+    "translation/segments/S02/items.json": "a753a522ab8ae2ed798ad2eb4271a312c16be42ad8d7384a7f2afc7fa9017a18",
+    "analysis/segmentation/segments/S15.json": "3af87268243c0b2721d00115f835ec9401be35e2c840b727f343f5c3842aa4b3",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_06_00.BIN": "7b9f3212413c7e993ec8fa7ad3d0a150a4d95df6309f3c56e816703ef14da535",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_06_01.BIN": "bbd7c89140a38851a2a8dfc214faa7beb4c5f9a206015194414d0e0fda309e63",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_06_00.BIN": "30bd6ed4f52cd09b41bbb535b4ed58efb05c42eccbafecf326156a6d5126a67e",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_06_01.BIN": "2fa12cca19e84f9ee85721f6918abbe1c78eba532d8f6dd684bafeb05f64f7fe",
+    "translation/glossary/chapter1_terms.json": "7983a55d93b1662c49826bab7d26eddedef0a9bc332571ff7b6b3c5cb00882cf",
+    "translation/glossary/names.csv": "555f487704e6fef68ad7b5c246b20be4c5fbd544310b363f0de529d730e9dcba",
+    "translation/glossary/places.csv": "660c5c05083853bbcfab53d3aa59c7def7a630828a97771dcd57bd6385ac3568"
+  },
+  "choice_groups": [
+    {
+      "file": "M3_06_00.BIN",
+      "call_offset": 15176,
+      "option_keys": [
+        "M3_06_00.BIN:record@0x000345B0",
+        "M3_06_00.BIN:record@0x000345D0"
+      ]
+    },
+    {
+      "file": "M3_06_00.BIN",
+      "call_offset": 27104,
+      "option_keys": [
+        "M3_06_00.BIN:record@0x000341D0",
+        "M3_06_00.BIN:record@0x000341F0",
+        "M3_06_00.BIN:record@0x00034210"
+      ]
+    },
+    {
+      "file": "M3_06_00.BIN",
+      "call_offset": 27900,
+      "option_keys": [
+        "M3_06_00.BIN:record@0x00034310",
+        "M3_06_00.BIN:record@0x00034330",
+        "M3_06_00.BIN:record@0x00034350"
+      ]
+    },
+    {
+      "file": "M3_06_00.BIN",
+      "call_offset": 44836,
+      "option_keys": [
+        "M3_06_00.BIN:record@0x00033F30",
+        "M3_06_00.BIN:record@0x00033F50",
+        "M3_06_00.BIN:record@0x00033F70"
+      ]
+    },
+    {
+      "file": "M3_06_00.BIN",
+      "call_offset": 55004,
+      "option_keys": [
+        "M3_06_00.BIN:record@0x00034410",
+        "M3_06_00.BIN:record@0x00034430"
+      ]
+    },
+    {
+      "file": "M3_06_00.BIN",
+      "call_offset": 55820,
+      "option_keys": [
+        "M3_06_00.BIN:record@0x00034410",
+        "M3_06_00.BIN:record@0x00034430"
+      ]
+    },
+    {
+      "file": "M3_06_01.BIN",
+      "call_offset": 26288,
+      "option_keys": [
+        "M3_06_01.BIN:record@0x00021970",
+        "M3_06_01.BIN:record@0x00021990"
+      ]
+    },
+    {
+      "file": "M3_06_01.BIN",
+      "call_offset": 26524,
+      "option_keys": [
+        "M3_06_01.BIN:record@0x000219D0",
+        "M3_06_01.BIN:record@0x000219F0"
+      ]
+    },
+    {
+      "file": "M3_06_01.BIN",
+      "call_offset": 27760,
+      "option_keys": [
+        "M3_06_01.BIN:record@0x000216B0",
+        "M3_06_01.BIN:record@0x000216D0",
+        "M3_06_01.BIN:record@0x000216F0"
+      ]
+    },
+    {
+      "file": "M3_06_01.BIN",
+      "call_offset": 42908,
+      "option_keys": [
+        "M3_06_01.BIN:record@0x000218D0",
+        "M3_06_01.BIN:record@0x000218F0"
+      ]
+    },
+    {
+      "file": "M3_06_01.BIN",
+      "call_offset": 43740,
+      "option_keys": [
+        "M3_06_01.BIN:record@0x000218D0",
+        "M3_06_01.BIN:record@0x000218F0"
+      ]
+    }
+  ],
+  "source_check": {
+    "segment": "S15",
+    "mes": 52,
+    "unmarked": 68,
+    "resolved_choice_calls": 11,
+    "unresolved_choice_calls": [],
+    "items": 4,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 7,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "continuation": "Coordinator decisions on3minor editorial findings7keys; independentJP recheck/finalSHA. S16 only after separate assignment."
+}

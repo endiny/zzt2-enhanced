@@ -1,0 +1,122 @@
+{
+  "segment": "S10",
+  "scene_sources": [
+    "translation/segments/S10/scene_bridge.json",
+    "translation/segments/S10/scene_apartment.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S10/unmarked.json"
+  ],
+  "item_source": "translation/segments/S10/items.json",
+  "status": "draft_author_complete_independent_review_pending",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "source_sha256": {
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_05_00.BIN": "084df93d5ffe822708e74c4de2ee1a58a4007dc8032bdecfde4cf2e5a5b2a6e9",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_06_00.BIN": "7f2868f75eb36af49eeb7af25be0950d622fddc3ac74fd3aaf3b6c8625e53a1e",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_05_00.BIN": "e76bae9bc088d8e450412854533b918f2162507538a875c237534b0905df1b15",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_06_00.BIN": "c40b09ca3a3df5093d91f61801a982b691b6496d9ce05b2a673627016ff1a875",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "required_item_keys": [
+    "ITEM_0174",
+    "ITEM_0187",
+    "ITEM_0501",
+    "ITEM_0541",
+    "ITEM_0505",
+    "ITEM_0521",
+    "ITEM_0616",
+    "ITEM_0623",
+    "ITEM_0515",
+    "ITEM_0100",
+    "ITEM_0183",
+    "ITEM_0196",
+    "ITEM_0188",
+    "ITEM_0424",
+    "ITEM_0425",
+    "ITEM_0426",
+    "ITEM_0427",
+    "ITEM_0433"
+  ],
+  "required_document_keys": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0176",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0534",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0180",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0181",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0182",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0634",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0554",
+      "source": "translation/segments/S06/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0066",
+      "source": "translation/segments/S08/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0168",
+      "source": "translation/segments/S08/items.json",
+      "availability_status": "static_document_dependency",
+      "binding_status": "no_scene_grant_or_dispatch_claim"
+    }
+  ],
+  "external_document_dependencies": [
+    {
+      "key": "ITEM_0168:read",
+      "source": "translation/segments/S08/items.json",
+      "binding_status": "corrected_static_document_definition_ID_scene_dispatch_unconfirmed"
+    }
+  ],
+  "counts": {
+    "mes": 166,
+    "unmarked": 126,
+    "item_candidates": 18,
+    "item_fields": 36,
+    "documents": 0
+  },
+  "open_checks": [
+    "Independent JP review and separate English editorial pass.",
+    "Actual item grants/use, fence/pliers, tire/car, stove/cooking and inventory notifications.",
+    "Exact window profiles, dynamic names and riddle/song-title display.",
+    "Fuku pun renders original wordplay explicitly; confirm tone and layout without cutting sense.",
+    "Shintomi Pharmaceuticals proposed with S09; new item/song-title terms need glossary acceptance.",
+    "External ISO2067 defaults_only_v1 does not integrate S10 or prove new runtime behavior."
+  ]
+}

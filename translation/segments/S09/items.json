@@ -1,0 +1,614 @@
+{
+  "schema_version": 1,
+  "segment": "S09",
+  "items": [
+    {
+      "key": "ITEM_0539",
+      "item_id": 539,
+      "global_table_index": 34,
+      "category": 1,
+      "model": "item_0539_cap_i_pl01_map.imd",
+      "model_source_files": [
+        "M2_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2949312,
+      "jp": {
+        "name": "野球帽",
+        "description": "人気野球チームのロゴが入った帽子"
+      },
+      "source_en": {
+        "name": "Baseball Cap",
+        "description": "A cap with a baseball team's logo. "
+      },
+      "jp_record": {
+        "index": 34,
+        "item_id": 539,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2949312,
+        "name": {
+          "offset": 3550624,
+          "text": "野球帽",
+          "raw_hex": "96ec8b859658",
+          "pointer_offset": 2949328
+        },
+        "description": {
+          "offset": 3550640,
+          "text": "人気野球チームのロゴが入った帽子",
+          "raw_hex": "906c8b4396ec8b858360815b838082cc838d835382aa93fc82c182bd96588e71",
+          "pointer_offset": 2949332
+        },
+        "model": {
+          "offset": 3550688,
+          "text": "item_0539_cap_i_pl01_map.imd",
+          "raw_hex": "6974656d5f303533395f6361705f695f706c30315f6d61702e696d64",
+          "pointer_offset": 2949356
+        }
+      },
+      "source_en_record": {
+        "index": 34,
+        "item_id": 539,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2951232,
+        "name": {
+          "offset": 3555440,
+          "text": "Baseball Cap",
+          "raw_hex": "4261736562616c6c20436170",
+          "pointer_offset": 2951248
+        },
+        "description": {
+          "offset": 3555456,
+          "text": "A cap with a baseball team's logo. ",
+          "raw_hex": "412063617020776974682061206261736562616c6c207465616d2773206c6f676f2e20",
+          "pointer_offset": 2951252
+        },
+        "model": {
+          "offset": 3555504,
+          "text": "item_0539_cap_i_pl01_map.imd",
+          "raw_hex": "6974656d5f303533395f6361705f695f706c30315f6d61702e696d64",
+          "pointer_offset": 2951276
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2951232,
+      "fields": {
+        "name": {
+          "offset": 3550624,
+          "pointer_offset": 2949328,
+          "source_en_offset": 3555440,
+          "source_en_pointer_offset": 2951248
+        },
+        "description": {
+          "offset": 3550640,
+          "pointer_offset": 2949332,
+          "source_en_offset": 3555456,
+          "source_en_pointer_offset": 2951252
+        }
+      },
+      "target_en": {
+        "name": "Baseball Cap",
+        "description": "A cap with a popular baseball team's logo."
+      },
+      "reason": "US опускает人気; восстановлено, удачное имя сохранено.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0629",
+      "item_id": 629,
+      "global_table_index": 103,
+      "category": 1,
+      "model": "item_0629_shoes_c_pl02_map.imd",
+      "model_source_files": [
+        "M2_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2954556,
+      "jp": {
+        "name": "おくつ",
+        "description": "気品に満ちたデザインが施された\n疲れにくいオーダーメイドの靴"
+      },
+      "source_en": {
+        "name": "Flat Loafers",
+        "description": "A classy pair of custom-made shoes\nwith an emphasis on comfort. "
+      },
+      "jp_record": {
+        "index": 103,
+        "item_id": 629,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2954556,
+        "name": {
+          "offset": 3557744,
+          "text": "おくつ",
+          "raw_hex": "82a882ad82c2",
+          "pointer_offset": 2954572
+        },
+        "description": {
+          "offset": 3557760,
+          "text": "気品に満ちたデザインが施された\n疲れにくいオーダーメイドの靴",
+          "raw_hex": "8b43956982c9969e82bf82bd836683558343839382aa8e7b82b382ea82bd0a94e682ea82c982ad82a28349815b835f815b83818343836882cc8c43",
+          "pointer_offset": 2954576
+        },
+        "model": {
+          "offset": 3557824,
+          "text": "item_0629_shoes_c_pl02_map.imd",
+          "raw_hex": "6974656d5f303632395f73686f65735f635f706c30325f6d61702e696d64",
+          "pointer_offset": 2954600
+        }
+      },
+      "source_en_record": {
+        "index": 103,
+        "item_id": 629,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2956476,
+        "name": {
+          "offset": 3562528,
+          "text": "Flat Loafers",
+          "raw_hex": "466c6174204c6f6166657273",
+          "pointer_offset": 2956492
+        },
+        "description": {
+          "offset": 3562544,
+          "text": "A classy pair of custom-made shoes\nwith an emphasis on comfort. ",
+          "raw_hex": "4120636c617373792070616972206f6620637573746f6d2d6d6164652073686f65730a7769746820616e20656d706861736973206f6e20636f6d666f72742e20",
+          "pointer_offset": 2956496
+        },
+        "model": {
+          "offset": 3562624,
+          "text": "item_0629_shoes_c_pl02_map.imd",
+          "raw_hex": "6974656d5f303632395f73686f65735f635f706c30325f6d61702e696d64",
+          "pointer_offset": 2956520
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2956476,
+      "fields": {
+        "name": {
+          "offset": 3557744,
+          "pointer_offset": 2954572,
+          "source_en_offset": 3562528,
+          "source_en_pointer_offset": 2956492
+        },
+        "description": {
+          "offset": 3557760,
+          "pointer_offset": 2954576,
+          "source_en_offset": 3562544,
+          "source_en_pointer_offset": 2956496
+        }
+      },
+      "target_en": {
+        "name": "Shoes",
+        "description": "Elegant custom-made shoes that keep your feet from tiring easily."
+      },
+      "reason": "JPおくつ не подтверждает форму US Flat Loafers; описание сохраняет элегантность, индивидуальное изготовление и отсутствие быстрой усталости.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0421",
+      "item_id": 421,
+      "global_table_index": 306,
+      "category": 14,
+      "model": "ITEM_0421_COMPASS.imd",
+      "model_source_files": [
+        "M2_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969984,
+      "jp": {
+        "name": "サンタのくつコンパス",
+        "description": "お菓子のプレゼントがたくさん入った\nサンタクロースの靴型コンパス"
+      },
+      "source_en": {
+        "name": "Stocking Compass",
+        "description": "A compass designed to capture a \nfavorite holiday tradition."
+      },
+      "jp_record": {
+        "index": 306,
+        "item_id": 421,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2969984,
+        "name": {
+          "offset": 3576496,
+          "text": "サンタのくつコンパス",
+          "raw_hex": "83548393835e82cc82ad82c28352839383708358",
+          "pointer_offset": 2970000
+        },
+        "description": {
+          "offset": 3576528,
+          "text": "お菓子のプレゼントがたくさん入った\nサンタクロースの靴型コンパス",
+          "raw_hex": "82a889d98e7182cc8376838c835b8393836782aa82bd82ad82b382f193fc82c182bd0a83548393835e834e838d815b835882cc8c438c5e8352839383708358",
+          "pointer_offset": 2970004
+        },
+        "model": {
+          "offset": 3576592,
+          "text": "ITEM_0421_COMPASS.imd",
+          "raw_hex": "4954454d5f303432315f434f4d504153532e696d64",
+          "pointer_offset": 2970028
+        }
+      },
+      "source_en_record": {
+        "index": 306,
+        "item_id": 421,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2971904,
+        "name": {
+          "offset": 3583632,
+          "text": "Stocking Compass",
+          "raw_hex": "53746f636b696e6720436f6d70617373",
+          "pointer_offset": 2971920
+        },
+        "description": {
+          "offset": 3583664,
+          "text": "A compass designed to capture a \nfavorite holiday tradition.",
+          "raw_hex": "4120636f6d706173732064657369676e656420746f20636170747572652061200a6661766f7269746520686f6c6964617920747261646974696f6e2e",
+          "pointer_offset": 2971924
+        },
+        "model": {
+          "offset": 3583728,
+          "text": "ITEM_0421_COMPASS.imd",
+          "raw_hex": "4954454d5f303432315f434f4d504153532e696d64",
+          "pointer_offset": 2971948
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971904,
+      "fields": {
+        "name": {
+          "offset": 3576496,
+          "pointer_offset": 2970000,
+          "source_en_offset": 3583632,
+          "source_en_pointer_offset": 2971920
+        },
+        "description": {
+          "offset": 3576528,
+          "pointer_offset": 2970004,
+          "source_en_offset": 3583664,
+          "source_en_pointer_offset": 2971924
+        }
+      },
+      "target_en": {
+        "name": "Santa's Boot Cmp.",
+        "description": "A compass shaped like Santa Claus's boot, filled with lots of candy gifts."
+      },
+      "reason": "JP именно靴, не US stocking; восстановлены форма и подарочные сладости.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0422",
+      "item_id": 422,
+      "global_table_index": 307,
+      "category": 14,
+      "model": "ITEM_0422_COMPASS.imd",
+      "model_source_files": [
+        "M2_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2970060,
+      "jp": {
+        "name": "クリスマスケーキコンパス",
+        "description": "新鮮な無農薬イチゴをふんだんに使った\nクリスマスショートケーキ型コンパス"
+      },
+      "source_en": {
+        "name": "Fruitcake Compass",
+        "description": "A compass designed to resemble a tasty \ntreat enjoyed during the holiday season."
+      },
+      "jp_record": {
+        "index": 307,
+        "item_id": 422,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2970060,
+        "name": {
+          "offset": 3576624,
+          "text": "クリスマスケーキコンパス",
+          "raw_hex": "834e838a8358837d83588350815b834c8352839383708358",
+          "pointer_offset": 2970076
+        },
+        "description": {
+          "offset": 3576656,
+          "text": "新鮮な無農薬イチゴをふんだんに使った\nクリスマスショートケーキ型コンパス",
+          "raw_hex": "9056914e82c896b3945f96f283438360835382f082d382f182be82f182c98e6782c182bd0a834e838a8358837d835883568387815b83678350815b834c8c5e8352839383708358",
+          "pointer_offset": 2970080
+        },
+        "model": {
+          "offset": 3576736,
+          "text": "ITEM_0422_COMPASS.imd",
+          "raw_hex": "4954454d5f303432325f434f4d504153532e696d64",
+          "pointer_offset": 2970104
+        }
+      },
+      "source_en_record": {
+        "index": 307,
+        "item_id": 422,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2971980,
+        "name": {
+          "offset": 3583760,
+          "text": "Fruitcake Compass",
+          "raw_hex": "467275697463616b6520436f6d70617373",
+          "pointer_offset": 2971996
+        },
+        "description": {
+          "offset": 3583792,
+          "text": "A compass designed to resemble a tasty \ntreat enjoyed during the holiday season.",
+          "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c652061207461737479200a747265617420656e6a6f79656420647572696e672074686520686f6c6964617920736561736f6e2e",
+          "pointer_offset": 2972000
+        },
+        "model": {
+          "offset": 3583888,
+          "text": "ITEM_0422_COMPASS.imd",
+          "raw_hex": "4954454d5f303432325f434f4d504153532e696d64",
+          "pointer_offset": 2972024
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971980,
+      "fields": {
+        "name": {
+          "offset": 3576624,
+          "pointer_offset": 2970076,
+          "source_en_offset": 3583760,
+          "source_en_pointer_offset": 2971996
+        },
+        "description": {
+          "offset": 3576656,
+          "pointer_offset": 2970080,
+          "source_en_offset": 3583792,
+          "source_en_pointer_offset": 2972000
+        }
+      },
+      "target_en": {
+        "name": "Xmas Cake Compass",
+        "description": "A compass shaped like a Christmas shortcake made with plenty of fresh, pesticide-free strawberries."
+      },
+      "reason": "US fruitcake/holiday treat меняет тип; восстановлены Christmas shortcake, свежие ягоды, отсутствие пестицидов и щедрое количество.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_meaning_status": "checked_against_JP",
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    }
+  ],
+  "documents": [],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0137",
+      "source": "translation/chapter1/items_catalog.json",
+      "target_en": {
+        "name": "Backpack",
+        "description": "A Columbia backpack that makes it easy to carry even heavy items."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0139",
+      "source": "translation/chapter1/items_catalog.json",
+      "target_en": {
+        "name": "Whistle",
+        "description": "A Columbia whistle whose clear tone carries a long way."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0015",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Trash Bag",
+        "description": "A white plastic garbage bag."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0037",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "100-Yen Lighter",
+        "description": "A lighter that can light your surroundings or start fires."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Disposable Warmer",
+        "description": "A convenient disposable warmer that prevents BT from decreasing for a while."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0063",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Adhesive Tape",
+        "description": "Strong adhesive tape for joining things together."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0092",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Rope",
+        "description": "When fastened to a sturdy object, it allows you to climb up and down safely."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0119",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Garbage Can",
+        "description": "Items can be stored inside."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0122",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Yellow Umbrella",
+        "description": "A brightly colored umbrella that keeps the rain off."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0131",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Cup Soup",
+        "description": "Tomato-flavored soup. Restores BT continuously for a while. Requires cooking."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0189",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Gas Canister",
+        "description": "Supplies fuel for lighting a portable stove when fitted to it."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0195",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Cheap Pearl",
+        "description": "Hurled in the Nirasawa Geo Section. Almost worthless."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0404",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Backpack Compass",
+        "description": "A compass modeled after a Columbia backpack with the rich character only the real thing can have."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0405",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Xmas Tree Compass",
+        "description": "A tree-shaped compass quietly left by the bedside on Christmas night."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0419",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Blokus Compass",
+        "description": "A compass shaped like a piece from Blokus, a board game from France."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0420",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Fig Compass",
+        "description": "A compass shaped like a fig, a local specialty of Tomisaka City. Tomisaka figs are small but very sweet."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0511",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Pom-Pom Gloves",
+        "description": "Gloves with a cute decorative accent."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0512",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Black Sunglasses",
+        "description": "A pair of expensive-looking sunglasses with UV-protective lenses."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0528",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Sneakers",
+        "description": "Stylish casual men's shoes."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0533",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Raincoat",
+        "description": "A raincoat that protects against wind and rain to keep you dry."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0536",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Top Hat",
+        "description": "An unusual hat worn by people of high status."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0605",
+      "source": "translation/segments/S02/items.json",
+      "target_en": {
+        "name": "Fur Cape",
+        "description": "A cute women's cape made with generous amounts of fur."
+      },
+      "availability_status": "model_candidate_in_S09_no_pickup_proof"
+    }
+  ],
+  "scope": "Four new model candidates and22external definitions, including S02FurCape. Model presence is not grant proof.",
+  "open_questions": [
+    "Pocket warmer theft/gift and general notifications require exact-ID/context binding.",
+    "Shutter handle interaction, cash register and storage/common UI remain dependencies to trace.",
+    "No readable document among assigned models; other document dispatch is not excluded."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "segment": "S04",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "previous_recheck": "translation/reviews/S04/recheck.json",
+  "manual_jp_recheck": "completed_one_grammar_change",
+  "entries": [
+    {
+      "key": "M1_05_01.BIN:record@0x00035CE0",
+      "jp": "好きな食べ物って何だったのだろう…",
+      "target_en": "What foods did I use to like...?",
+      "result": "accepted_did_requires_base_form_use_to_not_used_to_JPpast_recollection_preserved"
+    }
+  ],
+  "source_jp_unchanged": true,
+  "no_unreviewed_target_changes": true,
+  "actual_target_changes_from_original_review": 16,
+  "final_source_hashes": {
+    "translation/segments/S04/acceptance.json": "abd4b9071f7172d0271bec4d7fc1bc46c4401662e8fe1e52722751e09baef1c1",
+    "translation/segments/S04/author_source_check.json": "9a8e4092728684fcd57d255e53cd2aa6e2b733e6f1f55295d6d9e227813f3122",
+    "translation/segments/S04/choice_audit.json": "ef525c449e45af60dbb6e1ce74a3e064e5344dfb3e535cc1016020fd36ef58d3",
+    "translation/segments/S04/coordinator-choice-evidence.json": "8448c0140eff77516904842eb698c785c8457916f2736e4ac0e76c2e83260d45",
+    "translation/segments/S04/coordinator_edits.json": "8c5fc80ba78de886fffc77570e3e87ff5c196fba1ccb73b286d6404616cf985f",
+    "translation/segments/S04/global_dependencies.json": "cb80f1086dd0de7f4c7d344bb97b66de798ff17238a1292c6961c3700504c9d8",
+    "translation/segments/S04/items.json": "2f5576a41d63ec0ce86a6ce4c175934ad2938e7c9121a6a52845bc30b61eb3eb",
+    "translation/segments/S04/manifest.json": "3d1038d517e6be7d72592ee81eb2a9cfb27aaeabfaf5d6caaf8b8f2468d47ef5",
+    "translation/segments/S04/scene.json": "9de5c35bf369461f01f585be4e5302a195617d6748ff70e7ed90b3b91e04ce30",
+    "translation/segments/S04/shared_context.json": "af538ca7ff674945fcdf3ec1644559f708c41929333fc8328499104279799510",
+    "translation/segments/S04/unmarked.json": "51b9d97e2add0640b7cf50d2742583bca37c70e6ac733d3b4f75270179f4dc90"
+  },
+  "reviewed_jp_target_sha256": "147ee9c33276b20066733f990273c322ccbffc97b8671be4d21bba2aa5cba394",
+  "source_validation": {
+    "segment": "S04",
+    "mes": 148,
+    "unmarked": 139,
+    "resolved_choice_calls": 14,
+    "unresolved_choice_calls": [
+      {
+        "file": "M1_05_01.BIN",
+        "call_offset": 41000,
+        "target_va": 1912576,
+        "block_start": 40972,
+        "code_hex": "2d2040022d2840004400063cf034c6244400073c1035e7242d400000c04b070c00000000",
+        "argument_values": [
+          4470000,
+          4470032,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "M1_05_01.BIN",
+        "call_offset": 41304,
+        "target_va": 1912576,
+        "block_start": 41276,
+        "code_hex": "2d2040022d2840004400063c9035c6244400073c1035e7242d400000c04b070c00000000",
+        "argument_values": [
+          4470160,
+          4470032,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      }
+    ],
+    "items": 22,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 9,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 3,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_checked": false
+}

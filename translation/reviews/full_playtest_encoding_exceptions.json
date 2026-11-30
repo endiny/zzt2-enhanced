@@ -1,0 +1,1304 @@
+{
+  "unique_pointer_fields": 35,
+  "source_rows": [
+    {
+      "key": "segments/G02-A/messages::SLPS_256.06:record@0x002DC300",
+      "file": "SLPS_256.06",
+      "local_id": "SLPS_256.06:record@0x002DC300",
+      "catalog": "segments/G02-A/messages.po",
+      "source": "translation/segments/G02-A/messages.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 3598704,
+      "pointer_offsets": [
+        2999044
+      ],
+      "original_JP": "[C,5]パンクしたタイヤを交換する場合は\n他の車のそばで○ボタンを押します[C,15]",
+      "current_PO_EN": "[C,5]To replace a flat tire, press the ○ button\nnext to another vehicle.[C,15]",
+      "current_PO_sha256": "3667e6f022ce7c49c01c31852b3ce461a2db7d9c7572151d380071cfdc3768ff",
+      "JP_commands": [
+        "[C,5]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,5]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/S02/unmarked::M1_04_00.BIN:record@0x000311C0",
+      "file": "M1_04_00.BIN",
+      "local_id": "M1_04_00.BIN:record@0x000311C0",
+      "catalog": "segments/S02/unmarked.po",
+      "source": "translation/segments/S02/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 218752,
+      "pointer_offsets": [
+        201156
+      ],
+      "original_JP": "『←　トイレは西側へ』",
+      "current_PO_EN": "\"← Restrooms to the west\"",
+      "current_PO_sha256": "3acf415b66e7aa455e755b6701ae4a8318e5a8c4d3771a54176c0dd841991105",
+      "JP_commands": [],
+      "EN_commands": [],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/S02/unmarked::M1_04_00.BIN:record@0x000311E0",
+      "file": "M1_04_00.BIN",
+      "local_id": "M1_04_00.BIN:record@0x000311E0",
+      "catalog": "segments/S02/unmarked.po",
+      "source": "translation/segments/S02/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 218784,
+      "pointer_offsets": [
+        201188
+      ],
+      "original_JP": "『→　お食事コーナー』",
+      "current_PO_EN": "\"→ Dining Area\"",
+      "current_PO_sha256": "f617783a5754decdffcf06bbeba2c4752d0dc59f8e17f82c109cb194915065ca",
+      "JP_commands": [],
+      "EN_commands": [],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_240_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_240_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_240_EVE"
+      },
+      "original_text_offset": 604640,
+      "pointer_offsets": [
+        431876
+      ],
+      "original_JP": "[C,2]×[C,15]ボタンを押した状態で\n[C,14]左スティック[C,15]を傾けてください",
+      "current_PO_EN": "Hold down [C,2]×[C,15]\nand tilt the [C,14]left analog stick[C,15].",
+      "current_PO_sha256": "49f256e2421938a5b3b58bb8a936ce71817383febc661806c4c284ef0f5ce409",
+      "JP_commands": [
+        "[C,2]",
+        "[C,15]",
+        "[C,14]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,2]",
+        "[C,15]",
+        "[C,14]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_015_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_015_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_015_EVE"
+      },
+      "original_text_offset": 604784,
+      "pointer_offsets": [
+        431940
+      ],
+      "original_JP": "気になるものに向かって[C,4]○[C,15]ボタンを押すと\n「調べる」ことができます",
+      "current_PO_EN": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+      "current_PO_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_016_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_016_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_016_EVE"
+      },
+      "original_text_offset": 604896,
+      "pointer_offsets": [
+        431972
+      ],
+      "original_JP": "人に話しかけるときも、\nその人に向かって[C,4]○[C,15]ボタンを押してください",
+      "current_PO_EN": "To talk to someone, face them\nand press [C,4]○[C,15].",
+      "current_PO_sha256": "294a42aaae8c8000688d404d7a3d888c194f19904c231ed1bd56c598114c6fa6",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_022_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_022_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_022_EVE"
+      },
+      "original_text_offset": 605440,
+      "pointer_offsets": [
+        432196
+      ],
+      "original_JP": "[C,8]△[C,15]ボタンを押すと「主観視点」になります",
+      "current_PO_EN": "Press [C,8]△[C,15] to enter \"First-Person View.\"",
+      "current_PO_sha256": "2d83723e4ea246b035dc4ae70d6969abf0b1bd620dae7d9c946c2883d9cd596c",
+      "JP_commands": [
+        "[C,8]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,8]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_023_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_023_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_023_EVE"
+      },
+      "original_text_offset": 605536,
+      "pointer_offsets": [
+        432228
+      ],
+      "original_JP": "[C,8]△[C,15]ボタンを押したまま[C,14]左スティック[C,15]を\n動かすと辺りを見回すことができます",
+      "current_PO_EN": "Hold down [C,8]△[C,15] and move the [C,14]left analog stick[C,15]\nto look around.",
+      "current_PO_sha256": "e56ba58d9d648cc2e1a8f9e12fea2ffdcfd25c5c12426e843b4ec3711bb20cf9",
+      "JP_commands": [
+        "[C,8]",
+        "[C,15]",
+        "[C,14]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,8]",
+        "[C,15]",
+        "[C,14]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_027_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_027_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_027_EVE"
+      },
+      "original_text_offset": 605840,
+      "pointer_offsets": [
+        432324
+      ],
+      "original_JP": "ドアに向かって[C,4]○[C,15]ボタンを押すと\nドアを開けることができますよ",
+      "current_PO_EN": "Face a door and press [C,4]○[C,15]\nto open it.",
+      "current_PO_sha256": "223357960380848f8e71bee4935abeac54471549cbb5fea1e5f1f2b1610058a9",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_040_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_040_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_040_EVE"
+      },
+      "original_text_offset": 606832,
+      "pointer_offsets": [
+        432740
+      ],
+      "original_JP": "アイテムに向かって[C,4]○[C,15]ボタンを押すと\nアイテムを取ることができます",
+      "current_PO_EN": "Face an item and press [C,4]○[C,15]\nto pick it up.",
+      "current_PO_sha256": "6050d5b01dfe6f8e324a2a3555a078b483505e7f094ed0772f5ecbf1b6ba64ba",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_042_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_042_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_042_EVE"
+      },
+      "original_text_offset": 607120,
+      "pointer_offsets": [
+        432868
+      ],
+      "original_JP": "[C,7]□[C,15]ボタンで、アイテムメニューを開きます",
+      "current_PO_EN": "Press [C,7]□[C,15] to open the item menu.",
+      "current_PO_sha256": "ffa4aca9da95c9179def6e89c66e32a6e83082b4b2f8710c73619fac683678de",
+      "JP_commands": [
+        "[C,7]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,7]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_043_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_043_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_043_EVE"
+      },
+      "original_text_offset": 607216,
+      "pointer_offsets": [
+        432900
+      ],
+      "original_JP": "アイテムメニュー画面から「使う」→\n「使い捨てカイロ」を選択してください",
+      "current_PO_EN": "From the item menu, select \"Use\" →\n\"Disposable Warmer.\"",
+      "current_PO_sha256": "9984120f80f2e556cf88a10c4ea49fffc5dbe23a611387214b8fdc4f0f275315",
+      "JP_commands": [],
+      "EN_commands": [],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_047_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_047_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_047_EVE"
+      },
+      "original_text_offset": 608576,
+      "pointer_offsets": [
+        433508
+      ],
+      "original_JP": "イスに向かって[C,4]○[C,15]ボタンを押したまま\n[C,14]左スティック[C,15]で動かすことができます",
+      "current_PO_EN": "Face the chair, hold down [C,4]○[C,15],\nand use the [C,14]left analog stick[C,15] to move it.",
+      "current_PO_sha256": "9c2bf90c83470b7401ac9938a5b2786131ee01cc569292aa63d993cf784c05a7",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]",
+        "[C,14]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]",
+        "[C,14]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_068_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_068_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_068_EVE"
+      },
+      "original_text_offset": 610112,
+      "pointer_offsets": [
+        434212
+      ],
+      "original_JP": "はしごに向かって[C,4]○[C,15]ボタンを押すと\nはしごにつかまります",
+      "current_PO_EN": "Face the ladder and press [C,4]○[C,15]\nto grab it.",
+      "current_PO_sha256": "6a1b0cfe6eb92e10003e47c0510eaa75db6dd675d1be623be147e5855326c531",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_01_99_00_066_EVE",
+      "file": "M1_99_00.BIN",
+      "local_id": "MES_01_99_00_066_EVE",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_01_99_00_066_EVE"
+      },
+      "original_text_offset": 610688,
+      "pointer_offsets": [
+        434468
+      ],
+      "original_JP": "ぶら下がった状態で[C,2]×[C,15]ボタンを押すと\n手を離して「降りる」ことができます",
+      "current_PO_EN": "While hanging, press [C,2]×[C,15]\nto let go and \"Drop Down.\"",
+      "current_PO_sha256": "f8d43a25216e0e81d74c4f62c789f16d6e29fab435e7c2396cea5a3980b4f914",
+      "JP_commands": [
+        "[C,2]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,2]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_084_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_084_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_084_VTALK"
+      },
+      "original_text_offset": 126240,
+      "pointer_offsets": [
+        96116
+      ],
+      "original_JP": "[C,2]×[C,15]ボタンを押した状態で\n[C,14]左スティック[C,15]を傾けてください",
+      "current_PO_EN": "Hold down [C,2]×[C,15]\nand tilt the [C,14]left analog stick[C,15].",
+      "current_PO_sha256": "49f256e2421938a5b3b58bb8a936ce71817383febc661806c4c284ef0f5ce409",
+      "JP_commands": [
+        "[C,2]",
+        "[C,15]",
+        "[C,14]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,2]",
+        "[C,15]",
+        "[C,14]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_005_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_005_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_005_VTALK"
+      },
+      "original_text_offset": 126640,
+      "pointer_offsets": [
+        96244
+      ],
+      "original_JP": "気になるものに向かって[C,4]○[C,15]ボタンを押すと\n「調べる」ことができます",
+      "current_PO_EN": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+      "current_PO_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_006_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_006_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_006_VTALK"
+      },
+      "original_text_offset": 126752,
+      "pointer_offsets": [
+        96276
+      ],
+      "original_JP": "人に話しかけるときも、\nその人に向かって[C,4]○[C,15]ボタンを押してください",
+      "current_PO_EN": "To talk to someone, face them\nand press [C,4]○[C,15].",
+      "current_PO_sha256": "294a42aaae8c8000688d404d7a3d888c194f19904c231ed1bd56c598114c6fa6",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_015_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_015_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_015_VTALK"
+      },
+      "original_text_offset": 127072,
+      "pointer_offsets": [
+        96404
+      ],
+      "original_JP": "アイテムに向かって[C,4]○[C,15]ボタンを押すと\nアイテムを取ることができます",
+      "current_PO_EN": "Face an item and press [C,4]○[C,15]\nto pick it up.",
+      "current_PO_sha256": "6050d5b01dfe6f8e324a2a3555a078b483505e7f094ed0772f5ecbf1b6ba64ba",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_018_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_018_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_018_VTALK"
+      },
+      "original_text_offset": 127248,
+      "pointer_offsets": [
+        96468
+      ],
+      "original_JP": "[C,7]□[C,15]ボタンで、アイテムメニューを開きます",
+      "current_PO_EN": "Press [C,7]□[C,15] to open the item menu.",
+      "current_PO_sha256": "ffa4aca9da95c9179def6e89c66e32a6e83082b4b2f8710c73619fac683678de",
+      "JP_commands": [
+        "[C,7]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,7]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_019_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_019_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_019_VTALK"
+      },
+      "original_text_offset": 127344,
+      "pointer_offsets": [
+        96500
+      ],
+      "original_JP": "アイテムメニュー画面から「使う」→\n「使い捨てカイロ」を選択してください",
+      "current_PO_EN": "From the item menu, select \"Use\" →\n\"Disposable Warmer.\"",
+      "current_PO_sha256": "9984120f80f2e556cf88a10c4ea49fffc5dbe23a611387214b8fdc4f0f275315",
+      "JP_commands": [],
+      "EN_commands": [],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_032_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_032_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_032_VTALK"
+      },
+      "original_text_offset": 128192,
+      "pointer_offsets": [
+        96820
+      ],
+      "original_JP": "イスに向かって[C,4]○[C,15]ボタンを押したまま\n左スティックで動かすことができます",
+      "current_PO_EN": "Face the chair, hold down [C,4]○[C,15],\nand use the left analog stick to move it.",
+      "current_PO_sha256": "7b2b1820c49efa08dfae03ef2ba0a93d08e0e63f61929fccb7687cd94ba3b93b",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_048_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_048_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_048_VTALK"
+      },
+      "original_text_offset": 129184,
+      "pointer_offsets": [
+        97172
+      ],
+      "original_JP": "はしごに向かって[C,4]○[C,15]ボタンを押すと\nはしごにつかまります",
+      "current_PO_EN": "Face the ladder and press [C,4]○[C,15]\nto grab it.",
+      "current_PO_sha256": "6a1b0cfe6eb92e10003e47c0510eaa75db6dd675d1be623be147e5855326c531",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_057_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_057_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_057_VTALK"
+      },
+      "original_text_offset": 129760,
+      "pointer_offsets": [
+        97396
+      ],
+      "original_JP": "ぶら下がった状態で[C,2]×[C,15]ボタンを押すと\n手を離して「降りる」ことができます",
+      "current_PO_EN": "While hanging, press [C,2]×[C,15]\nto let go and \"Drop Down.\"",
+      "current_PO_sha256": "f8d43a25216e0e81d74c4f62c789f16d6e29fab435e7c2396cea5a3980b4f914",
+      "JP_commands": [
+        "[C,2]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,2]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/scene::MES_NPC157_A01_068_VTALK",
+      "file": "AREA01.BIN",
+      "local_id": "MES_NPC157_A01_068_VTALK",
+      "catalog": "segments/T01/scene.po",
+      "source": "translation/segments/T01/scene.json",
+      "selector": {
+        "kind": "mes_id",
+        "id": "MES_NPC157_A01_068_VTALK"
+      },
+      "original_text_offset": 130560,
+      "pointer_offsets": [
+        97652
+      ],
+      "original_JP": "ドアに向かって[C,4]○[C,15]ボタンを押すと\nドアを開けることができますよ",
+      "current_PO_EN": "Face a door and press [C,4]○[C,15]\nto open it.",
+      "current_PO_sha256": "223357960380848f8e71bee4935abeac54471549cbb5fea1e5f1f2b1610058a9",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x00014D50",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014D50",
+      "catalog": "segments/T01/unmarked.po",
+      "source": "translation/segments/T01/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 118960,
+      "pointer_offsets": [
+        85332
+      ],
+      "original_JP": "気になるものに向かって[C,4]○[C,15]ボタンを押すと\n「調べる」ことができます",
+      "current_PO_EN": "Face something that interests you and press\n[C,4]○[C,15] to \"Examine\" it.",
+      "current_PO_sha256": "3acbef7c14058e6772b1b37d8fe44f9c36397d26e9c659d0f38ddc14fcf2a8b6",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x00014D70",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014D70",
+      "catalog": "segments/T01/unmarked.po",
+      "source": "translation/segments/T01/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 119040,
+      "pointer_offsets": [
+        85364
+      ],
+      "original_JP": "人に話しかけるときも、\nその人に向かって[C,4]○[C,15]ボタンを押してください",
+      "current_PO_EN": "To talk to someone, face them\nand press [C,4]○[C,15].",
+      "current_PO_sha256": "294a42aaae8c8000688d404d7a3d888c194f19904c231ed1bd56c598114c6fa6",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x00014D90",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014D90",
+      "catalog": "segments/T01/unmarked.po",
+      "source": "translation/segments/T01/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 119120,
+      "pointer_offsets": [
+        85396
+      ],
+      "original_JP": "[C,8]△[C,15]ボタンを押すと「主観視点」になります",
+      "current_PO_EN": "Press [C,8]△[C,15] to enter \"First-Person View.\"",
+      "current_PO_sha256": "2d83723e4ea246b035dc4ae70d6969abf0b1bd620dae7d9c946c2883d9cd596c",
+      "JP_commands": [
+        "[C,8]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,8]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x00014DB0",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014DB0",
+      "catalog": "segments/T01/unmarked.po",
+      "source": "translation/segments/T01/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 119184,
+      "pointer_offsets": [
+        85428
+      ],
+      "original_JP": "[C,8]△[C,15]ボタンを押したまま[C,3]左スティック[C,15]を\n動かすと辺りを見回すことができます",
+      "current_PO_EN": "Hold down [C,8]△[C,15] and move the [C,3]left analog stick[C,15]\nto look around.",
+      "current_PO_sha256": "9f4a7bf1d84e18d1cdec4a927361c133feedbc67a476ab772992a2c071c1d9e0",
+      "JP_commands": [
+        "[C,8]",
+        "[C,15]",
+        "[C,3]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,8]",
+        "[C,15]",
+        "[C,3]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x00014E30",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014E30",
+      "catalog": "segments/T01/unmarked.po",
+      "source": "translation/segments/T01/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 119456,
+      "pointer_offsets": [
+        85556
+      ],
+      "original_JP": "アイテムに向かって[C,4]○[C,15]ボタンを押すと\nアイテムを取ることができます",
+      "current_PO_EN": "Face an item and press [C,4]○[C,15]\nto pick it up.",
+      "current_PO_sha256": "6050d5b01dfe6f8e324a2a3555a078b483505e7f094ed0772f5ecbf1b6ba64ba",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x00014E50",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014E50",
+      "catalog": "segments/T01/unmarked.po",
+      "source": "translation/segments/T01/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 119536,
+      "pointer_offsets": [
+        85588
+      ],
+      "original_JP": "「アイテムメニュー」画面で\n「アイテム」→「使う」と選択すると",
+      "current_PO_EN": "On the \"Item Menu\" screen,\nselect \"Item\" → \"Use\"",
+      "current_PO_sha256": "94aa010d36074c0c4f4fff87cdd524b22de51aef064608b44ebf045e3bb1d9e7",
+      "JP_commands": [],
+      "EN_commands": [],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x00014F90",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00014F90",
+      "catalog": "segments/T01/unmarked.po",
+      "source": "translation/segments/T01/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 120096,
+      "pointer_offsets": [
+        85908
+      ],
+      "original_JP": "イスに向かって[C,4]○[C,15]ボタンを押したまま\n[C,3]左スティック[C,15]で動かすことができます",
+      "current_PO_EN": "Face the chair, hold down [C,4]○[C,15],\nand use the [C,3]left analog stick[C,15] to move it.",
+      "current_PO_sha256": "d1026d1fe89a4b7240fb5c400a8bd839757a69a7f5fdc0053e38e2a998b42cc1",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]",
+        "[C,3]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]",
+        "[C,3]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x00015070",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x00015070",
+      "catalog": "segments/T01/unmarked.po",
+      "source": "translation/segments/T01/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 120544,
+      "pointer_offsets": [
+        86132
+      ],
+      "original_JP": "はしごに向かって[C,4]○[C,15]ボタンを押すと\nはしごにつかまります",
+      "current_PO_EN": "Face the ladder and press [C,4]○[C,15]\nto grab it.",
+      "current_PO_sha256": "6a1b0cfe6eb92e10003e47c0510eaa75db6dd675d1be623be147e5855326c531",
+      "JP_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,4]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x000150B0",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x000150B0",
+      "catalog": "segments/T01/unmarked.po",
+      "source": "translation/segments/T01/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 120688,
+      "pointer_offsets": [
+        86196
+      ],
+      "original_JP": "[C,2]×[C,15]ボタンを押しながら[C,3]左スティック[C,15]を\n動かすと「歩く」ことができます",
+      "current_PO_EN": "Hold down [C,2]×[C,15] and move the [C,3]left analog stick[C,15]\nto \"Walk.\"",
+      "current_PO_sha256": "93733ad470382a5ba8d7347c75ef0e7decb80058c8e4cefe80d1d35c9345f7d1",
+      "JP_commands": [
+        "[C,2]",
+        "[C,15]",
+        "[C,3]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,2]",
+        "[C,15]",
+        "[C,3]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    },
+    {
+      "key": "segments/T01/unmarked::AREA01.BIN:record@0x000150F0",
+      "file": "AREA01.BIN",
+      "local_id": "AREA01.BIN:record@0x000150F0",
+      "catalog": "segments/T01/unmarked.po",
+      "source": "translation/segments/T01/unmarked.json",
+      "selector": {
+        "kind": "jp_pointer_occurrences",
+        "occurrences": [
+          0
+        ],
+        "source_version_locked": true
+      },
+      "original_text_offset": 120848,
+      "pointer_offsets": [
+        86260
+      ],
+      "original_JP": "[C,2]×[C,15]ボタンを押すと、手を離して\n下に降りることができます",
+      "current_PO_EN": "Press [C,2]×[C,15] to let go\nand drop down.",
+      "current_PO_sha256": "1cc1b5137a1fa3083380a480252dcd0d2da679a9fc3084da256e515de4531bc4",
+      "JP_commands": [
+        "[C,2]",
+        "[C,15]"
+      ],
+      "EN_commands": [
+        "[C,2]",
+        "[C,15]"
+      ],
+      "flags": [],
+      "active_key": false,
+      "blocking_reasons": [
+        "non_ascii"
+      ],
+      "profile": null,
+      "runtime_verified": false,
+      "conflicting_pointer_offsets": [],
+      "selected_for_addition": false,
+      "pointer_coverage_after_proposal": false
+    }
+  ],
+  "policy": "Original JP preserved; no substitution of circle/arrows/button symbols",
+  "runtime_verified": false
+}

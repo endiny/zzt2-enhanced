@@ -1,0 +1,256 @@
+{
+  "segment": "U02",
+  "status": "draft",
+  "entries": [
+    {
+      "key": "ATLAS.BIN:record@0x000082F0",
+      "file": "ATLAS.BIN",
+      "source_file": "ATLAS.BIN",
+      "record_offset": 33520,
+      "offset": 33904,
+      "pointer_offsets": [
+        33524
+      ],
+      "jp": "荷物を置いてきた場所だ",
+      "jp_raw_hex": "89d795a882f0927582a282c482ab82bd8fea8f8a82be",
+      "record_flags": 16842751,
+      "classification_status": "structural_record_candidate_not_runtime_proof",
+      "source_cstring_boundary": false,
+      "jp_record_hex": "ffff0001f0e67100000000000000000000000000000000000000000000000000",
+      "source_en": "This is where I left my stuff.",
+      "source_en_pair_status": "author_read_complete_JP_then_US_group_content_and_table_structure_not_offset_only",
+      "target_en": "This is where I left my stuff.",
+      "meaning_status": "draft",
+      "reason": "JP-first comparison of complete UI group; retain correct US meaning. No fit or runtime approval.",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "source_en_offset": 33904,
+      "source_en_pointer_offsets": [
+        33524
+      ],
+      "source_en_raw_hex": "546869732069732077686572652049206c656674206d792073747566662e",
+      "source_en_record_offset": 33520,
+      "source_en_record_hex": "ffff0001700e72000000000000000000ffffffff000000000000000000000000"
+    },
+    {
+      "key": "CMPSMENU.BIN:record@0x00003710",
+      "file": "CMPSMENU.BIN",
+      "source_file": "CMPSMENU.BIN",
+      "record_offset": 14096,
+      "offset": 15920,
+      "pointer_offsets": [
+        14100
+      ],
+      "jp": "　　　　？？？",
+      "jp_raw_hex": "8140814081408140814881488148",
+      "record_flags": 16842751,
+      "classification_status": "structural_record_candidate_not_runtime_proof",
+      "source_cstring_boundary": true,
+      "jp_record_hex": "ffff0001b09d73000000000000000000ffffffff000000000000000000000000",
+      "source_en": "???",
+      "source_en_pair_status": "author_read_complete_JP_then_US_group_content_and_table_structure_not_offset_only",
+      "target_en": "???",
+      "meaning_status": "draft",
+      "reason": "US ??? retained; original fullwidth alignment spaces are not assumed to map to ASCII space width. Real compass row alignment pending.",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "source_en_offset": 15920,
+      "source_en_pointer_offsets": [
+        14100
+      ],
+      "source_en_raw_hex": "3f3f3f",
+      "source_en_record_offset": 14096,
+      "source_en_record_hex": "ffff000130c473000000000000000000ffffffff000000000000000000000000"
+    },
+    {
+      "key": "CMPSMENU.BIN:record@0x00003730",
+      "file": "CMPSMENU.BIN",
+      "source_file": "CMPSMENU.BIN",
+      "record_offset": 14128,
+      "offset": 15936,
+      "pointer_offsets": [
+        14132
+      ],
+      "jp": "まだ手に入れていません",
+      "jp_raw_hex": "82dc82be8ee882c993fc82ea82c482a282dc82b982f1",
+      "record_flags": 16842751,
+      "classification_status": "structural_record_candidate_not_runtime_proof",
+      "source_cstring_boundary": true,
+      "jp_record_hex": "ffff0001c09d73000000000000000000ffffffff000000000000000000000000",
+      "source_en": "The compass has not yet been obtained.",
+      "source_en_pair_status": "author_read_complete_JP_then_US_group_content_and_table_structure_not_offset_only",
+      "target_en": "The compass has not yet been obtained.",
+      "meaning_status": "draft",
+      "reason": "JP-first comparison of complete UI group; retain correct US meaning. No fit or runtime approval.",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "source_en_offset": 15936,
+      "source_en_pointer_offsets": [
+        14132
+      ],
+      "source_en_raw_hex": "54686520636f6d7061737320686173206e6f7420796574206265656e206f627461696e65642e",
+      "source_en_record_offset": 14128,
+      "source_en_record_hex": "ffff000140c473000000000000000000ffffffff000000000000000000000000"
+    },
+    {
+      "key": "CMPSMENU.BIN:record@0x00003750",
+      "file": "CMPSMENU.BIN",
+      "source_file": "CMPSMENU.BIN",
+      "record_offset": 14160,
+      "offset": 15960,
+      "pointer_offsets": [
+        14164
+      ],
+      "jp": "装備する",
+      "jp_raw_hex": "919594f582b782e9",
+      "record_flags": 16973823,
+      "classification_status": "structural_record_candidate_not_runtime_proof",
+      "source_cstring_boundary": true,
+      "jp_record_hex": "ffff0201d89d73000000000000000000ffffffff000000000000000000000000",
+      "source_en": "Equip this compass",
+      "source_en_pair_status": "author_read_complete_JP_then_US_group_content_and_table_structure_not_offset_only",
+      "target_en": "Equip this compass",
+      "meaning_status": "draft",
+      "reason": "JP-first comparison of complete UI group; retain correct US meaning. No fit or runtime approval.",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "source_en_offset": 15984,
+      "source_en_pointer_offsets": [
+        14164
+      ],
+      "source_en_raw_hex": "4571756970207468697320636f6d70617373",
+      "source_en_record_offset": 14160,
+      "source_en_record_hex": "ffff020170c473000000000000000000ffffffff000000000000000000000000"
+    },
+    {
+      "key": "CMPSMENU.BIN:record@0x00003770",
+      "file": "CMPSMENU.BIN",
+      "source_file": "CMPSMENU.BIN",
+      "record_offset": 14192,
+      "offset": 15976,
+      "pointer_offsets": [
+        14196
+      ],
+      "jp": "やめておく",
+      "jp_raw_hex": "82e282df82c482a882ad",
+      "record_flags": 16973823,
+      "classification_status": "structural_record_candidate_not_runtime_proof",
+      "source_cstring_boundary": true,
+      "jp_record_hex": "ffff0201e89d73000000000000000000ffffffff000000000000000000000000",
+      "source_en": "Cancel",
+      "source_en_pair_status": "author_read_complete_JP_then_US_group_content_and_table_structure_not_offset_only",
+      "target_en": "Cancel",
+      "meaning_status": "draft",
+      "reason": "JP-first comparison of complete UI group; retain correct US meaning. No fit or runtime approval.",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "source_en_offset": 16008,
+      "source_en_pointer_offsets": [
+        14196
+      ],
+      "source_en_raw_hex": "43616e63656c",
+      "source_en_record_offset": 14192,
+      "source_en_record_hex": "ffff020188c473000000000000000000ffffffff000000000000000000000000"
+    },
+    {
+      "key": "CMPSMENU.BIN:record@0x00003790",
+      "file": "CMPSMENU.BIN",
+      "source_file": "CMPSMENU.BIN",
+      "record_offset": 14224,
+      "offset": 16000,
+      "pointer_offsets": [
+        14228
+      ],
+      "jp": "[V0]\nを装備しました",
+      "jp_raw_hex": "5b56305d0a82f0919594f582b582dc82b582bd",
+      "record_flags": 16842751,
+      "classification_status": "structural_record_candidate_not_runtime_proof",
+      "source_cstring_boundary": true,
+      "jp_record_hex": "ffff0001009e73000000000000000000ffffffff000000000000000000000000",
+      "source_en": "[V0] equipped.",
+      "source_en_pair_status": "author_read_complete_JP_then_US_group_content_and_table_structure_not_offset_only",
+      "target_en": "[V0] equipped.",
+      "meaning_status": "draft",
+      "reason": "JP-first comparison of complete UI group; retain correct US meaning. No fit or runtime approval.",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "source_en_offset": 16016,
+      "source_en_pointer_offsets": [
+        14228
+      ],
+      "source_en_raw_hex": "5b56305d2065717569707065642e",
+      "source_en_record_offset": 14224,
+      "source_en_record_hex": "ffff000190c473000000000000000000ffffffff000000000000000000000000"
+    },
+    {
+      "key": "CMPSMENU.BIN:record@0x000037B0",
+      "file": "CMPSMENU.BIN",
+      "source_file": "CMPSMENU.BIN",
+      "record_offset": 14256,
+      "offset": 16032,
+      "pointer_offsets": [
+        14260
+      ],
+      "jp": "[V0]\nはすでに装備しています",
+      "jp_raw_hex": "5b56305d0a82cd82b782c582c9919594f582b582c482a282dc82b7",
+      "record_flags": 16842751,
+      "classification_status": "structural_record_candidate_not_runtime_proof",
+      "source_cstring_boundary": true,
+      "jp_record_hex": "ffff0001209e73000000000000000000ffffffff000000000000000000000000",
+      "source_en": "[V0] is already equipped.",
+      "source_en_pair_status": "author_read_complete_JP_then_US_group_content_and_table_structure_not_offset_only",
+      "target_en": "[V0] is already equipped.",
+      "meaning_status": "draft",
+      "reason": "JP-first comparison of complete UI group; retain correct US meaning. No fit or runtime approval.",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "source_en_offset": 16032,
+      "source_en_pointer_offsets": [
+        14260
+      ],
+      "source_en_raw_hex": "5b56305d20697320616c72656164792065717569707065642e",
+      "source_en_record_offset": 14256,
+      "source_en_record_hex": "ffff0001a0c473000000000000000000ffffffff000000000000000000000000"
+    },
+    {
+      "key": "CMPSMENU.BIN:record@0x000037D0",
+      "file": "CMPSMENU.BIN",
+      "source_file": "CMPSMENU.BIN",
+      "record_offset": 14288,
+      "offset": 16064,
+      "pointer_offsets": [
+        14292
+      ],
+      "jp": "取得していないので\n装備できません",
+      "jp_raw_hex": "8ee693be82b582c482a282c882a282cc82c50a919594f582c582ab82dc82b982f1",
+      "record_flags": 16842751,
+      "classification_status": "structural_record_candidate_not_runtime_proof",
+      "source_cstring_boundary": true,
+      "jp_record_hex": "ffff0001409e73000000000000000000ffffffff000000000000000000000000",
+      "source_en": "This compass is not available.",
+      "source_en_pair_status": "author_read_complete_JP_then_US_group_content_and_table_structure_not_offset_only",
+      "target_en": "You can't equip this compass\nbecause you haven't obtained it.",
+      "meaning_status": "draft",
+      "reason": "US only says unavailable. Restore JP cause (not obtained) and consequence (cannot equip); full meaning retained, actual notice width pending.",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "source_en_offset": 16064,
+      "source_en_pointer_offsets": [
+        14292
+      ],
+      "source_en_raw_hex": "5468697320636f6d70617373206973206e6f7420617661696c61626c652e",
+      "source_en_record_offset": 14288,
+      "source_en_record_hex": "ffff0001c0c473000000000000000000ffffffff000000000000000000000000"
+    }
+  ],
+  "choice_groups": [
+    {
+      "file": "CMPSMENU.BIN",
+      "call_offset": 10688,
+      "option_keys": [
+        "CMPSMENU.BIN:record@0x00003750",
+        "CMPSMENU.BIN:record@0x00003770"
+      ]
+    }
+  ]
+}

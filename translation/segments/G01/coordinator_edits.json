@@ -1,0 +1,35 @@
+{
+  "findings": [
+    "G01-R01",
+    "Coordinator_cross_T01_G04_title_consistency"
+  ],
+  "changes": [
+    {
+      "key": "ITEM_0096:read",
+      "jp": "　　２０１０年１２月２４日\n　　　富坂市民災害センター\n　　　　　ガイド　里中あい\n\n\n\n\n\n\n\n拝啓\n\n歳末ご多忙のおり、\nますますご繁栄の事と\nお喜び申し上げます。\n\n先日は富坂市民災害センターへ\nお越しくださり、\n誠にありがとうございます。\n\nつきましては\n“災害の達人”の称号獲得の\n記念品をお送りいたしました。\nお納めいただければ\n幸いに存じます。\n\nそれでは\n時節柄、お身体ご自愛下さい。\n\n　　　　　　　　　　　かしこ",
+      "before": "December 24, 2010\nTomisaka Civic Disaster Center\nGuide: Ai Satonaka\n\n\n\n\n\n\n\nDear Sir or Madam,\n\nAt this busy time at the end of the year,\nI am delighted at your continued prosperity.\n\nThank you very much for your recent visit\nto the Tomisaka Civic Disaster Center.\n\nWe have sent you a commemorative gift\nto mark your achievement of the title\n\"Master of Survival.\"\nWe hope you will accept it.\n\nPlease take good care of yourself\nat this time of year.\n\nYours sincerely,",
+      "after": "December 24, 2010\nTomisaka Civic Disaster Center\nGuide: Ai Satonaka\n\n\n\n\n\n\n\nDear Sir or Madam,\n\nAt this busy time at the end of the year,\nI am delighted at your continued prosperity.\n\nThank you very much for your recent visit\nto the Tomisaka Civic Disaster Center.\n\nWe have sent you a commemorative gift\nto mark your achievement of the title\n\"Disaster Master.\"\nWe hope you will accept it.\n\nPlease take good care of yourself\nat this time of year.\n\nYours sincerely,"
+    },
+    {
+      "key": "ITEM_0093:read",
+      "jp": "【ジオくんの心得　その２】\n\n仮メッセージです",
+      "before": "Geo's Tips 2\n\nThis is a placeholder message.",
+      "after": "Geo's Guidelines 2\n\nThis is a placeholder message."
+    },
+    {
+      "key": "ITEM_0110:read",
+      "jp": "【ジオくんの心得　その３】\n\n仮メッセージです",
+      "before": "Geo's Tips 3\n\nThis is a placeholder message.",
+      "after": "Geo's Guidelines 3\n\nThis is a placeholder message."
+    },
+    {
+      "key": "ITEM_0233:read",
+      "jp": "【施設のご案内】\n新富製薬富坂本社敷地内には、本社棟、\n植物プラント、新薬研究棟の三つの建物\nがあります。\n\n本社棟では、新たな製品の企画・開発や、\n営業・販促・流通・品質管理などの業務\nを行っています。\n\n植物プラントでは、世界各国の薬草を\n栽培・研究しています。\n\n新薬研究棟では、未だ特効薬が無いと\n言われている、難病を治す薬の研究を\n行っています。\n\nなお、当社敷地内では全面的に禁煙と\nなっております。\nご協力よろしくお願いします。",
+      "before": "Facility Guide\nThe Tomisaka headquarters grounds of Shintomi\nPharmaceuticals contain three buildings:\nthe Headquarters Building, the Plant Cultivation\nFacility, and the New Drug Research Building.\n\nThe Headquarters Building handles the planning\nand development of new products, as well as\nsales, sales promotion, distribution,\nquality control, and other operations.\n\nThe Plant Cultivation Facility grows and studies\nmedicinal herbs from countries around the world.\n\nThe New Drug Research Building researches\nmedicines to cure difficult diseases\nsaid to have no effective remedy yet.\n\nSmoking is prohibited throughout our grounds.\nThank you for your cooperation.",
+      "after": "Facility Guide\nThe Tomisaka headquarters grounds of Shintomi\nPharmaceuticals contain three buildings:\nthe Headquarters Building, the Plant Cultivation\nFacility, and the New Drug Research Building.\n\nThe Headquarters Building handles the planning\nand development of new products, as well as\nsales, sales promotion, distribution,\nquality control, and other operations.\n\nThe Plant Cultivation Facility grows and studies\nmedicinal herbs from countries around the world.\n\nThe New Drug Research Building researches\nmedicines to cure intractable diseases\nsaid to have no effective remedy yet.\n\nSmoking is prohibited throughout our grounds.\nThank you for your cooperation."
+    }
+  ],
+  "before_file_sha256": "a5557442632bb1bc2fe751283c1c0f0d2b83e7b3964276c3b3843016fe23984f",
+  "after_file_sha256": "35e355580e7fc013001457cacc74d6f435b44c58231f052c72c11ea5ba3b142e",
+  "independent_recheck": "pending"
+}

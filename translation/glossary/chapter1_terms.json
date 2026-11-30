@@ -1,0 +1,420 @@
+{
+  "scope": "Working terminology shared by chapter-one translation sources; proposed readings are not official verification.",
+  "entries": [
+    {
+      "jp": "富坂市",
+      "target_en": "Tomisaka",
+      "status": "proposed_reading",
+      "note": "Use Tomisaka or Tomisaka City as grammar requires. Del Ray belongs to US localization."
+    },
+    {
+      "jp": "ジオシティ",
+      "target_en": "Geo City",
+      "status": "project_spelling_from_katakana"
+    },
+    {
+      "jp": "ジオフロンティア計画",
+      "target_en": "Geo Frontier Project",
+      "status": "project_spelling_from_katakana"
+    },
+    {
+      "jp": "メディアタワー",
+      "target_en": "Media Tower",
+      "status": "project_spelling_from_katakana"
+    },
+    {
+      "jp": "ジオセクション",
+      "target_en": "Geo Section",
+      "status": "project_spelling_from_katakana",
+      "note": "US Geo District is a localized term."
+    },
+    {
+      "jp": "韮沢ジオセクション",
+      "target_en": "Nirasawa Geo Section",
+      "status": "proposed_reading",
+      "note": "Do not substitute US Downtown Geo."
+    },
+    {
+      "jp": "週刊報都",
+      "target_en": "Weekly Hoto",
+      "status": "proposed_reading",
+      "note": "Honda names the magazine in MES_01_01_00_010_EVE. Hoto reading is not independently confirmed."
+    },
+    {
+      "jp": "吹き抜け",
+      "target_en": "atrium",
+      "status": "meaning_checked_for_banquet_context",
+      "note": "US alternates lobby/staircase; do not copy those as separate places without scene evidence."
+    },
+    {
+      "jp": "料理長",
+      "target_en": "head chef",
+      "status": "meaning_checked"
+    },
+    {
+      "jp": "チーフ",
+      "target_en": "chief",
+      "status": "role_requires_context",
+      "note": "May refer to the head waiter in banquet staff scenes; do not invent a personal name."
+    },
+    {
+      "jp": "ウエイトレスの服",
+      "target_en": "waitress uniform",
+      "status": "meaning_checked",
+      "note": "Keep distinct from the player's waiter uniform."
+    },
+    {
+      "jp": "水差し",
+      "target_en": "pitcher",
+      "status": "meaning_checked"
+    },
+    {
+      "jp": "コロンビア",
+      "target_en": "Columbia",
+      "status": "latin_brand_in_JP_assets",
+      "note": "Retain JP branded descriptions. Definition/resource presence does not prove how the bonus is unlocked."
+    },
+    {
+      "jp": "ＴＰ",
+      "target_en": "BT",
+      "status": "user_approved_english_localization",
+      "note": "User explicitly requested BT on 2026-11-27. Replaces the earlier TP policy for EN. JP source remains unchanged. TP interface graphics require a separate pending asset change; this does not authorize broad texture translation.",
+      "expanded_en": "Body Temperature"
+    },
+    {
+      "jp": "椿ケアセンター",
+      "target_en": "Tsubaki Care Center",
+      "status": "proposed_reading",
+      "note": "M1_01_05 MES284. Do not replace the unnamed patient with the US character name."
+    },
+    {
+      "jp": "韮沢警察署",
+      "target_en": "Nirasawa Police Station",
+      "status": "proposed_reading",
+      "note": "Do not add a detective name or rank absent in the Japanese dialogue.",
+      "aliases": [
+        "韮沢署"
+      ]
+    },
+    {
+      "jp": "奥富山水",
+      "target_en": "Okutomi Water",
+      "status": "project_name_user_approved",
+      "evidence": "Original JP M1_01_00.BIN 0xE8BC0: Motpack_01_01_00_WANT_OKUTOMI_WATER_LIP_NPC02; aligned pointer 0x92400.",
+      "note": "User accepted 2026-11-27. Internal OKUTOMI_WATER supports this English name, but does not establish the full spoken reading of every kanji."
+    },
+    {
+      "jp": "出来心",
+      "target_en": "Steal",
+      "status": "aligned_with_reused_US_inventory_button",
+      "note": "2026-11-29: EN button asset29632/33 says Steal. Keep the quoted skill name consistent in inventory messages. This supersedes the project proposal Temptation; does not rewrite the original JP euphemism or introduce Pickpocket as its name.",
+      "previous_target_en": "Temptation"
+    },
+    {
+      "jp": "富坂市民公園",
+      "target_en": "Tomisaka Civic Park",
+      "status": "project_translation",
+      "note": "S05MES066/067 and S06records479C0/47B20 refer to the same named park. Coordinator decision2026-11-28; not a claim of official English branding."
+    },
+    {
+      "jp": "西インターチェンジ",
+      "target_en": "West Interchange",
+      "status": "project_translation",
+      "note": "S01/S02 named destination; capitalize consistently. Full 富坂東インターチェンジ is Tomisaka East Interchange."
+    },
+    {
+      "jp": "東インターチェンジ",
+      "target_en": "East Interchange",
+      "status": "project_translation",
+      "note": "S02 evacuation destination; abbreviated dialogue form of the named interchange."
+    },
+    {
+      "jp": "ジオライナー",
+      "target_en": "Geo Liner",
+      "status": "project_spelling_from_katakana",
+      "note": "ITEM0406 in S01; no official Latin branding independently confirmed."
+    },
+    {
+      "jp": "トロットビークル",
+      "target_en": "Trot Vehicle",
+      "status": "project_spelling_from_katakana",
+      "note": "ITEM0407 compass in S02. US Steambot is not copied as proof of an official term."
+    },
+    {
+      "jp": "新富製薬",
+      "target_en": "Shintomi Pharmaceuticals",
+      "status": "project_spelling_supported_by_internal_ascii",
+      "note": "S09/S10. Global item253 model ITEM0253_SHINTOMISEIYAKU_CARD_KEY.imd supports Shintomi root. Not an official English branding claim."
+    },
+    {
+      "jp": "警部補",
+      "target_en": "Assistant Police Inspector",
+      "status": "project_rank_equivalent_for_formal_game_document",
+      "note": "S08report339. NPA2024table previous column supports full wording; does not establish official English usage in fictional2010. Do not automatically modernize to Inspector."
+    },
+    {
+      "jp": "警視",
+      "target_en": "Superintendent",
+      "status": "rank_equivalent_checked_against_NPA_primary_table",
+      "note": "S08report339. Rank distinct from station chief position. Primary source in reviews/S08/findings.json."
+    },
+    {
+      "jp": "お兄ちゃん",
+      "target_en": "Big bro",
+      "status": "context_specific_real_sibling_vocative",
+      "note": "S08Yuko calls her actual older brother affectionately. Referent remains my brother; never globally replace unrelated child-to-stranger addresses or insert Satoshi before JP disclosure."
+    },
+    {
+      "jp": "レジデンス市ノ谷",
+      "target_en": "Residence Ichinotani",
+      "status": "proposed_reading",
+      "note": "S13/S14/S20; one location across resources, no official Latin spelling claim."
+    },
+    {
+      "jp": "梅川区",
+      "target_en": "Umekawa Ward",
+      "status": "proposed_reading",
+      "note": "S13–S23 source location; preserve ward distinction."
+    },
+    {
+      "jp": "中央区",
+      "target_en": "Chuo Ward",
+      "status": "project_translation",
+      "note": "S13/S17/S22; ward not generic district."
+    },
+    {
+      "jp": "蓮野区",
+      "target_en": "Hasuno Ward",
+      "status": "proposed_reading",
+      "note": "S13 mistaken destination; not proof location is correct for the passenger."
+    },
+    {
+      "jp": "羽代区",
+      "target_en": "Haneshiro Ward",
+      "status": "proposed_reading",
+      "note": "S14; project reading related to existing Haneshiro root, not official verification."
+    },
+    {
+      "jp": "報都出版",
+      "target_en": "Hoto Publishing",
+      "status": "proposed_reading",
+      "note": "S17; publisher distinct from Weekly Hoto magazine/Hoto Newspaper."
+    },
+    {
+      "jp": "首都島",
+      "target_en": "Capital Island",
+      "status": "project_translation_US_supported",
+      "note": "S18/S23; retained correct US location equivalent, not new official naming claim."
+    },
+    {
+      "jp": "新薬研究棟",
+      "target_en": "New Drug Research Building",
+      "status": "project_translation",
+      "note": "S15 full building designation, not narrower US R&D Department."
+    },
+    {
+      "jp": "記憶を思い出す",
+      "target_en": "Recover Memories",
+      "status": "project_UI_translation",
+      "note": "S20 special ability; U04 reconstruction labels need actual renderer/ordering checks."
+    },
+    {
+      "jp": "解き明かす",
+      "target_en": "Deduce",
+      "status": "project_UI_translation",
+      "note": "S23 ability heading; U04 inference UI depends on it."
+    },
+    {
+      "jp": "アポロン",
+      "target_en": "Apollon",
+      "status": "project_spelling_from_katakana",
+      "note": "Consistent S20–S23/U04 working spelling; roles/identity are not added before source reveal."
+    },
+    {
+      "jp": "エキドナ",
+      "target_en": "Echidna",
+      "status": "project_spelling_from_katakana_US_supported",
+      "note": "S20–S23/U04 preserve source fictional terminology."
+    },
+    {
+      "jp": "ウミネコ海岸",
+      "target_en": "Umineko Beach",
+      "status": "project_spelling_from_katakana",
+      "note": "S22 item description; not an official English place-name claim."
+    },
+    {
+      "jp": "ジャージ服 / ジャージズボン",
+      "target_en": "Tracksuit Top / Workout Pants",
+      "status": "project_clothing_consistency_reviewed",
+      "note": "S02 male0518/0525 and S10 female0616/0623; gender prefixes follow actual item descriptions, no fabric claim."
+    },
+    {
+      "jp": "宴会・パーティーの客",
+      "target_en": "guest",
+      "status": "contextual_role_term_independently_reviewed_G05_A",
+      "note": "For banquet attendees 客 is guest; do not globally replace customer in shops or client contexts. Preserve male/female and other distinctions only in their original table fields.",
+      "review": "translation/reviews/G05-A/findings.json#G05-A-C03"
+    },
+    {
+      "jp": "主任ウェイター / 主任ウェイトレス",
+      "target_en": "Waiter in Charge / Waitress in Charge",
+      "status": "contextual_role_term_independently_reviewed_G05_B",
+      "note": "Responsible role; no age, experience or exact hierarchy relative to chief/head waiter inferred. Keep descriptions only in their original fields.",
+      "review": "translation/reviews/G05-B/recheck.json"
+    },
+    {
+      "jp": "富坂市民災害センター",
+      "target_en": "Tomisaka Civic Disaster Center",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "災害の達人",
+      "target_en": "Disaster Master",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "ジオくんの心得",
+      "target_en": "Geo's Guidelines",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "ジオくん",
+      "target_en": "Geo",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "羽代川",
+      "target_en": "Haneshiro River",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "奥富ダム",
+      "target_en": "Okutomi Dam",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "富坂商業高等学校",
+      "target_en": "Tomisaka Commercial High School",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "泉ニュータウン",
+      "target_en": "Izumi New Town",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "韮沢駅",
+      "target_en": "Nirasawa Station",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "中央ジオセクション２",
+      "target_en": "Central Geo Section 2",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "柿沼S.A.",
+      "target_en": "Kakinuma Service Area",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "押根峠",
+      "target_en": "Oshine Pass",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "伏山区",
+      "target_en": "Fushiyama Ward",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "稲穂区",
+      "target_en": "Inaho Ward",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "港区",
+      "target_en": "Minato Ward",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "柿沼区",
+      "target_en": "Kakinuma Ward",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "シークタイム",
+      "target_en": "Seek Time",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "回収おじさん",
+      "target_en": "Item Collector",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "調べる・話す",
+      "target_en": "Examine and Talk",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "ぶら下がる・降りる",
+      "target_en": "Hang and Drop Down",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "よじ登る",
+      "target_en": "Climb Up",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    },
+    {
+      "jp": "[PIL,2]聡",
+      "target_en": "[PIL,2] Satoshi",
+      "status": "project_term_reviewed_in_remaining_TUG_wave",
+      "note": "Project rendering, not an official English name claim. Context/disclosure and exact dynamic commands still apply; no automatic global replacement.",
+      "review": "translation/plan/remaining_tug_review_checkpoint.json"
+    }
+  ]
+}

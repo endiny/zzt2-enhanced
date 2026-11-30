@@ -1,0 +1,31 @@
+{
+  "segment": "S04",
+  "coordinator": "/root",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+  "english_editorial_review": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+  "consistency_status": "checked_known_shared_records_and_terms_questions_preserved",
+  "source_validation": "passed_separately",
+  "review_sources": [
+    "translation/reviews/S04/coverage.json",
+    "translation/reviews/S04/recheck.json",
+    "translation/reviews/S04/grammar_recheck.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/S04/scene.json": "9de5c35bf369461f01f585be4e5302a195617d6748ff70e7ed90b3b91e04ce30",
+    "translation/segments/S04/unmarked.json": "51b9d97e2add0640b7cf50d2742583bca37c70e6ac733d3b4f75270179f4dc90",
+    "translation/segments/S04/items.json": "2f5576a41d63ec0ce86a6ce4c175934ad2938e7c9121a6a52845bc30b61eb3eb",
+    "translation/segments/S04/global_dependencies.json": "cb80f1086dd0de7f4c7d344bb97b66de798ff17238a1292c6961c3700504c9d8"
+  },
+  "layout_status": "pending_actual_profiles_wrapping_dynamic_width_buffers",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "This ledger records manual reviews already performed; hashes/source-check do not assign semantic approval. Author draft flags remain historical; context questions in review files are not closed by this ledger.",
+  "timing_status": "unknown_intervals_block_layout_acceptance",
+  "timing_source": "translation/segments/S04/timing_status.json",
+  "open_checks_source": [
+    "translation/segments/S04/scene-card.md",
+    "translation/reviews/S04/"
+  ]
+}

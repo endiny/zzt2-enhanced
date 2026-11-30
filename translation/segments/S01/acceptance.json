@@ -1,0 +1,30 @@
+{
+  "segment": "S01",
+  "coordinator": "/root",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+  "english_editorial_review": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+  "consistency_status": "checked_known_shared_records_and_terms_questions_preserved",
+  "source_validation": "passed_separately",
+  "review_sources": [
+    "translation/reviews/S01/coverage.json",
+    "translation/reviews/S01/recheck.json",
+    "translation/reviews/S01/consistency_recheck.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/S01/scene.json": "4ce4423e1df57c6d32af4e8e998de9c3666e0ebdbaa4061e468e46bacc8dbf6c",
+    "translation/segments/S01/unmarked.json": "5825cc8b430fa3cbed20b793d850d21a8a0037d4c8cbdd6c9da696cdb63fe54d",
+    "translation/segments/S01/items.json": "9720ed1bc77923e5aedf9926049daa3b58c69faf959f2efcc3e471e4911b9253"
+  },
+  "layout_status": "pending_actual_profiles_wrapping_dynamic_width_buffers",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "This ledger records manual reviews already performed; hashes/source-check do not assign semantic approval. Author draft flags remain historical; context questions in review files are not closed by this ledger.",
+  "timing_status": "unknown_intervals_block_layout_acceptance",
+  "timing_source": "translation/segments/S01/timing_status.json",
+  "open_checks_source": [
+    "translation/segments/S01/scene-card.md",
+    "translation/reviews/S01/"
+  ]
+}

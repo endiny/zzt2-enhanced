@@ -1,0 +1,118 @@
+{
+  "status": "accepted_for_explicitly_authorized_wide_playtest_not_runtime_fit",
+  "reviewer": "independent C",
+  "authorization": "User explicitly allowed all prepared PO with unknownlayout and visualwidth failures, and requested best-effort distance calculations. This supersedes earlier strict inclusion holds on unknown layout; it does not promote old source/style evidence to runtimeproof.",
+  "counts": {
+    "old_strict_unchanged": 2275,
+    "new_experimental": 7200,
+    "unique_pointers": 9475,
+    "overlays": 59,
+    "new_IMENU": 0,
+    "new_documents": 26
+  },
+  "source_scope": {
+    "PO_units": 9596,
+    "PO_unique_pointer_fields": 9510,
+    "selected_pointer_fields": 9475,
+    "covered_PO_units": 9561,
+    "unselected_original_nonASCII_pointer_fields": 35,
+    "untranslated_nonprose_records_preserved": 2,
+    "X01": "not represented by prepared PO, not invented"
+  },
+  "code_review": {
+    "optin": "playtest_unverified requires recipe allow_unverified_layout is True. Non-True values independently rejected. Frozen or assigned strict profile rejects replacement. Existing strict/frozen and approvedtarget/postgeometry guards still run.",
+    "content": "All7200 additions retain normalized fullPO target and exact JP/POcommand order. Fresh exactfile/selector and lockedsourceSHA resolution, fuzzy/ASCII/NUL/control guards remain.9475unique pointers checked.",
+    "layout": "Pixelwords preserves word order and sourceLF paragraphs; single-line item/character labels retained. Snapshots pin normalizedPO and exact laid parserapproved SHA. Widths/dynamic reserves are explicit estimates, no text shortening or global font shrinking.",
+    "generator": "Baseline2275 recipe retained separately; generator compiles that baseline, checks3canonicaldecision hashes, then constructs same9475. New baseline/3hash lines reviewed after initial source-preflight snapshot; candidate output remains identical.",
+    "builder": "Temporary IMENUrelaxation was removed; original384px/tworow check restored. Candidate contains0newIMENU so no known strict guard bypass needed.",
+    "padding": "142new anchorrows padded only by ASCII spaces; normalizedtext and commands intact. All324final groups and sharedconsumer closure independently recomputed,0paddingregressions. No claim actualstyle path was proven.",
+    "findings": "No blocking findings for current9475candidate. Greedy padding is local perchange; current finalclosure report covers every sharedconsumer. Future changes need repeat globalreport."
+  },
+  "known_buffers": {
+    "documents": {
+      "new": 26,
+      "old": 7,
+      "documents": 33,
+      "pages": 102,
+      "max_page_bytes_with_NUL": 344
+    },
+    "document_method": "Original JP native208B80/208840 executed in isolated MIPS model on exactly compiled strings. Canary32 after419 checked everypage; fullcopiedcontent normalized against inputminus<p>.",
+    "document_limits": "No nativefont/viewport/read dispatch/PCreader navigation/game runtime proved. Dynamic name expansion is later than this copy and not a proven buffer capacity here.",
+    "MCMENU": {
+      "units": 140,
+      "max_literal_LF_fragment_bytes": 33,
+      "limit_payload": 255,
+      "dynamic_tag_expansion_is_separate_native_semantics": true
+    },
+    "choice_options": {
+      "max_in_324_resolved_groups": 5,
+      "native_capacity": 15
+    },
+    "grid_planes": "Existing2100byte planes and originalclipping/config/choicecolor guards not changed. Estimatedrowoverflow is a playtest diagnostic, not falsely marked actualgridconfiguration.",
+    "name_state": "defaults_only_v1/canonical8byte+NUL protection of9byte saved slots preserved through existing prepare engine guards. Generalformatter+F8 and otherconsumer capacities not invented."
+  },
+  "layout_diagnostics": {
+    "new_entries_with_estimated_pixel_overflow": 156,
+    "new_entries_exceeding_estimated_rows": 149,
+    "choice_summary": {
+      "groups": 324,
+      "estimated_pass": 267,
+      "estimated_fail": 55,
+      "unassessed": 2,
+      "padding_actions": 142,
+      "unique_padded_units": 142,
+      "max_options": 5,
+      "padding_regressions": []
+    },
+    "user_authorized_diagnostics_not_inclusion_blockers": true
+  },
+  "tests": {
+    "catalog_resolver": "32passed independently before and after current9475activation",
+    "independent_guard_cases": "10passed in experimental_guard_checks.json",
+    "fixture_regression": "Afteractivation one test inherited optinTrue; root explicitly removed flag in negativefixture; repeated32tests pass. Not a candidate source failure.",
+    "full_suite": "Root runs232 separately; not claimed repeated by reviewer."
+  },
+  "preflight": {
+    "bank_bytes": 351800,
+    "ELF_SHA256": "fb479f16db10f0817d4e541b4cfa7f18bb8630a332def3b4ebd24c79788f563b"
+  },
+  "old2275_preservation": "All old2275 currentcompiled entries again equal separately compiled en_before_full_playtest baseline; no oldentrychanged.",
+  "actual_ISO_receipt_consistency": {
+    "root_did_actual_ISO_readback": true,
+    "reviewer_repeated_full_ISO_read": false,
+    "all9475reporttargets_match_current_spec": true,
+    "ISO_SHA256": "021d4fedc9a21be327e55f7f580114055d0506722062ef861f0c929c53fdcdcf",
+    "ISO_bytes": 2315741184,
+    "root_readback_source": "translation/reviews/full_playtest_iso_readback.json"
+  },
+  "evidence": [
+    "9475_source_preflight.json",
+    "9475_native_document_buffers.json",
+    "9475_choice_closure.json",
+    "9475_scope_accounting.json",
+    "experimental_guard_checks.json",
+    "inactive_alias_decisions.json"
+  ],
+  "input_SHA256": {
+    "scripts/en_catalog.py": "20012e06f34f63fcd63a0b73511beed73695143bb82fa511a0daf7fa41104a9c",
+    "scripts/playtest_layout.py": "7dd585a03687ae52e8deb3ffbb46ed0873164155d4e84eaf5e1b1d1898e7fd32",
+    "scripts/prepare_en_playtest.py": "f580a159bd51a72df2e73d52eff413fe1aba144b82bb493492516308a7a44a65",
+    "scripts/build_chapter1.py": "16b30ee79198e798422cee31c53165f7ff913de9f5d1d90a75173aaf57f9368c",
+    "tests/test_en_catalog.py": "4be1b6e66ea42d0cef366d318731c19cfb11346a34d7f21447c3eed41f57c870",
+    "translation/recipes/en_before_full_playtest.json": "cdc4371f1619626584a9df1606beecdb93a7575f3b2f14cd3831a176e444e38a",
+    "translation/recipes/en_full_playtest.json": "1c02054ff49ff169d704c4394dd8ba3bb1efabdf7e70743c3afdef0c6641d9ed",
+    "translation/recipes/en_current.json": "1c02054ff49ff169d704c4394dd8ba3bb1efabdf7e70743c3afdef0c6641d9ed",
+    "translation/bindings/en_catalog.json": "d5b5e674235cdaac6719976011b69eaa60551cfeae4b7c4d558c4f264ea36b84",
+    "translation/bindings/en_frozen_layouts.json": "8b6df9e1e6b2dd96c9058a2a4e26a30ac312983ea9c5d25700c4323525127454",
+    "translation/layout/en_profiles.json": "0de0803879c26a2b6c2ff03909b9c7cb454f9ff0438a7e966ace5ebbf29bf6ad",
+    "translation/reviews/full-playtest-documents/document_layout_candidates.json": "d67e873fc2d09c390903b9402dd0c30d2ac56b1949ed33ec1a7c309cd8b548c6",
+    "translation/reviews/full_playtest_iso_readback.json": "71c4db033c9a509acab86527d6026fff6394d019b14372fd968c220292e946da"
+  },
+  "code_changed_by_reviewer": false,
+  "PO_changed_by_reviewer": false,
+  "profiles_changed_by_reviewer": false,
+  "recipes_changed_by_reviewer": false,
+  "ISO_written_by_reviewer": false,
+  "runtime_verified": false,
+  "next": "Fresh game run/targeted screenshots and playtest corrections for real widths/rows/timing/dynamic content. Keep9475 exactsource/laid hashes and explicit exceptions. Do not call this finished release or fullgame runtimecoverage."
+}

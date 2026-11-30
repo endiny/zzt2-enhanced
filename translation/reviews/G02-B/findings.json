@@ -1,0 +1,18 @@
+{
+  "segment": "G02-B",
+  "reviewer": "/root/author_u",
+  "status": "full_scope_no_required_target_findings",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "G02-B-C01",
+      "status": "actual_layout_timing_and_consumers_pending",
+      "reason_ru": "Ширина/буферы/динамика/фактическая пагинация и consumers не проверены. LF и отсутствие page commands не доказывают количество показов; unknown не разрешает дополнительные показы."
+    },
+    {
+      "id": "G02-B-C02",
+      "status": "source_glyph_or_layout_semantics_not_enabled",
+      "reason_ru": "Исходный ○ сохранён вG02-A. Принятие исходников не означает поддержку glyph в bank/font. PAPCO fullwidth spacing и длинные geographic labels требуют фактического профиля."
+    }
+  ]
+}

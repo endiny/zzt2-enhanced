@@ -1,0 +1,120 @@
+{
+  "items": {
+    "ITEM_0168": {
+      "jp": {
+        "index": 260,
+        "item_id": 168,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2966488,
+        "name": {
+          "offset": 3571728,
+          "text": "メッセージカード",
+          "raw_hex": "83818362835a815b8357834a815b8368",
+          "pointer_offset": 2966504
+        },
+        "description": {
+          "offset": 3571728,
+          "text": "メッセージカード",
+          "raw_hex": "83818362835a815b8357834a815b8368",
+          "pointer_offset": 2966508
+        },
+        "model": {
+          "offset": 3571760,
+          "text": "item_0168_MESSAGE_CARD.imd",
+          "raw_hex": "6974656d5f303136385f4d4553534147455f434152442e696d64",
+          "pointer_offset": 2966532
+        }
+      },
+      "source_en": {
+        "index": 260,
+        "item_id": 168,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2968408,
+        "name": {
+          "offset": 3578496,
+          "text": "Message Card ",
+          "raw_hex": "4d657373616765204361726420",
+          "pointer_offset": 2968424
+        },
+        "description": {
+          "offset": 3578512,
+          "text": "A message card. ",
+          "raw_hex": "41206d65737361676520636172642e20",
+          "pointer_offset": 2968428
+        },
+        "model": {
+          "offset": 3578544,
+          "text": "item_0168_MESSAGE_CARD.imd",
+          "raw_hex": "6974656d5f303136385f4d4553534147455f434152442e696d64",
+          "pointer_offset": 2968452
+        }
+      }
+    },
+    "ITEM_0264": {
+      "jp": {
+        "index": 274,
+        "item_id": 264,
+        "category": 11,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2967552,
+        "name": {
+          "offset": 3572752,
+          "text": "[PIL,2]兄の手紙",
+          "raw_hex": "5b50494c2c325d8c5a82cc8ee88e86",
+          "pointer_offset": 2967568
+        },
+        "description": {
+          "offset": 3572768,
+          "text": "[PIL,2]聡からの手紙",
+          "raw_hex": "5b50494c2c325d918f82a982e782cc8ee88e86",
+          "pointer_offset": 2967572
+        },
+        "model": {
+          "offset": 3569760,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2967596
+        }
+      },
+      "source_en": {
+        "index": 274,
+        "item_id": 264,
+        "category": 11,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2969472,
+        "name": {
+          "offset": 3579840,
+          "text": "David's Letter",
+          "raw_hex": "44617669642773204c6574746572",
+          "pointer_offset": 2969488
+        },
+        "description": {
+          "offset": 3579856,
+          "text": "A letter from David [PIL,2].",
+          "raw_hex": "41206c65747465722066726f6d204461766964205b50494c2c325d2e",
+          "pointer_offset": 2969492
+        },
+        "model": {
+          "offset": 3575984,
+          "text": "ITEM_9999_UNKNOWN.imd",
+          "raw_hex": "4954454d5f393939395f554e4b4e4f574e2e696d64",
+          "pointer_offset": 2969516
+        }
+      }
+    }
+  },
+  "jp_first_read_complete": true,
+  "EN_targets_reviewed": false,
+  "raw_read145": {
+    "record_offset": 2937936,
+    "record_va": 3982288,
+    "raw_record_hex": "ffff0001900d4600000000000000000000000000000000000000000000000000",
+    "text": "01000001 10011001 \n10101011 01010011 \n10100101 11010001 \n01001001 10101101 \n11001101 00010001 \n01000011 10010001 \n11101001 00001001 \n01001101 10010001 ",
+    "raw_hex": "3031303030303031203130303131303031200a3130313031303131203031303130303131200a3130313030313031203131303130303031200a3031303031303031203130313031313031200a3131303031313031203030303130303031200a3031303030303131203130303130303031200a3131313031303031203030303031303031200a303130303131303120313030313030303120",
+    "bytes_without_NUL": 151,
+    "literal_preservation_required": true
+  },
+  "approval": false
+}

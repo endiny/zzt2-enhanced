@@ -1,0 +1,23 @@
+{
+  "date_local": "2026-11-28",
+  "language": "ru",
+  "iso": "build/ZZT2_JP_Russian_Probe.iso",
+  "iso_sha256": "7ab4719407c83995326ee69bacb0b1cfb579d4f76da4dc8ae033aeeb18bb3774",
+  "iso_bytes": 2316525568,
+  "elf_sha256": "fdc7114acabc68e20007e84378a846b432cc0c19c26ec1615c5c49a3b5dbb5a8",
+  "entries": 1910,
+  "held_with_original_jp": 79,
+  "test_command": "python -X utf8 -m unittest discover -s tests/ru -q",
+  "tests_passed": 61,
+  "file_check": "Full byte comparison against original ISO plus exact patch list; ISO9660 and all embedded RU resources read back",
+  "instruction_checks": [
+    "All 131 addressed choice widths and row counts",
+    "Native subtitle page wait, clear and resume",
+    "PIL runtime-name getter, display-time mapping and source canaries",
+    "All seven document page count/copy paths and 419-byte buffer canary",
+    "Every translated pointer and original JP string preserved",
+    "Original font prefix and accepted engine patch integration"
+  ],
+  "runtime_verified": false,
+  "limitations": "New package has not been launched in PCSX2; previous accepted font probe is separate evidence. Full Russian name input/save migration is not implemented."
+}

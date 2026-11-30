@@ -1,0 +1,30 @@
+{
+  "status": "exact_layout_guard_accepted_code_scope_only",
+  "reviewer": "independent C",
+  "tests": "25 catalog/resolver tests passed",
+  "independent_checks": [
+    "exact_wrapped_LF_hash_accepts",
+    "missing_key_rejected",
+    "wrong_unit_key_rejected",
+    "raw_text_hash_instead_of_laid_rejected"
+  ],
+  "baseline": {
+    "entries": 2073,
+    "exact_build_spec_equal": true,
+    "frozen_snapshot_unchanged": true
+  },
+  "reasoning": "Guard executes after frozen restoration/profile wrapping and before appending either entries section. Presence of map requires exact unit key and SHA256 of UTF8 laid text including LF, not normalized text. Missing key/changed output fails closed. No-map baseline unchanged.",
+  "SHA256": {
+    "scripts/en_catalog.py": "0085a9240b2142515b4915e2e4c125bfe6346582c0ad93f955d44622e26c1d82",
+    "tests/test_en_catalog.py": "cc28897ef266bdec22ce5db6db8759bfe32003efe2411b489ee6d700c806baf5",
+    "translation/bindings/en_frozen_layouts.json": "8b6df9e1e6b2dd96c9058a2a4e26a30ac312983ea9c5d25700c4323525127454",
+    "translation/recipes/en_current.json": "92ea1904294e04f8e6a3a4e94b108eff4bb74de0e499a7a0ec9b587e3191b348",
+    "translation/layout/en_profiles.json": "088e8d11604d20960f6b746bfc8d34c06001d04c93aa5c8f8dd32465dde9664d"
+  },
+  "prior_code_receipt": "final_receipt.json",
+  "code_changed": false,
+  "PO_changed": false,
+  "ISO_written": false,
+  "layout_runtime_approved": false,
+  "next": "Independently assess specific case evidence before assigning approved profile. This guard alone proves no native window or prompt fit."
+}

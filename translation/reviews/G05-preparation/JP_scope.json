@@ -1,0 +1,5629 @@
+{
+  "scope": "G05remaining_afterAandB",
+  "mode": "JP_context_preparation_only_not_translation_or_ENreview",
+  "reviewer": "independent C",
+  "date": "2026-11-29",
+  "character_ids": [
+    17,
+    18,
+    49,
+    50,
+    51,
+    52,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    90,
+    91,
+    92,
+    93,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    123,
+    124,
+    126,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    176,
+    177,
+    178
+  ],
+  "counts": {
+    "records": 80,
+    "fields": 240,
+    "NPC_marker_fields": 33
+  },
+  "entries": [
+    {
+      "key": "CHAR_017.display",
+      "character_id": 17,
+      "field": "display",
+      "jp": "男子生徒",
+      "source_record": {
+        "id": 17,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174516,
+        "flags": 15,
+        "display": "男子生徒",
+        "surname": "辛そうな男子生徒",
+        "given": "辛そうな男子生徒",
+        "string_offsets": [
+          3609760,
+          3609776,
+          3609776
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_017.surname",
+      "character_id": 17,
+      "field": "surname",
+      "jp": "辛そうな男子生徒",
+      "source_record": {
+        "id": 17,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174516,
+        "flags": 15,
+        "display": "男子生徒",
+        "surname": "辛そうな男子生徒",
+        "given": "辛そうな男子生徒",
+        "string_offsets": [
+          3609760,
+          3609776,
+          3609776
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_017.given",
+      "character_id": 17,
+      "field": "given",
+      "jp": "辛そうな男子生徒",
+      "source_record": {
+        "id": 17,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174516,
+        "flags": 15,
+        "display": "男子生徒",
+        "surname": "辛そうな男子生徒",
+        "given": "辛そうな男子生徒",
+        "string_offsets": [
+          3609760,
+          3609776,
+          3609776
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_018.display",
+      "character_id": 18,
+      "field": "display",
+      "jp": "男子生徒",
+      "source_record": {
+        "id": 18,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174536,
+        "flags": 65551,
+        "display": "男子生徒",
+        "surname": "くたびれた男子生徒",
+        "given": "くたびれた男子生徒",
+        "string_offsets": [
+          3609760,
+          3609808,
+          3609808
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_018.surname",
+      "character_id": 18,
+      "field": "surname",
+      "jp": "くたびれた男子生徒",
+      "source_record": {
+        "id": 18,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174536,
+        "flags": 65551,
+        "display": "男子生徒",
+        "surname": "くたびれた男子生徒",
+        "given": "くたびれた男子生徒",
+        "string_offsets": [
+          3609760,
+          3609808,
+          3609808
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_018.given",
+      "character_id": 18,
+      "field": "given",
+      "jp": "くたびれた男子生徒",
+      "source_record": {
+        "id": 18,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174536,
+        "flags": 65551,
+        "display": "男子生徒",
+        "surname": "くたびれた男子生徒",
+        "given": "くたびれた男子生徒",
+        "string_offsets": [
+          3609760,
+          3609808,
+          3609808
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_049.display",
+      "character_id": 49,
+      "field": "display",
+      "jp": "警備員",
+      "source_record": {
+        "id": 49,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174916,
+        "flags": 65551,
+        "display": "警備員",
+        "surname": "警備員",
+        "given": "警備員",
+        "string_offsets": [
+          3610136,
+          3610136,
+          3610136
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_049.surname",
+      "character_id": 49,
+      "field": "surname",
+      "jp": "警備員",
+      "source_record": {
+        "id": 49,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174916,
+        "flags": 65551,
+        "display": "警備員",
+        "surname": "警備員",
+        "given": "警備員",
+        "string_offsets": [
+          3610136,
+          3610136,
+          3610136
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_049.given",
+      "character_id": 49,
+      "field": "given",
+      "jp": "警備員",
+      "source_record": {
+        "id": 49,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174916,
+        "flags": 65551,
+        "display": "警備員",
+        "surname": "警備員",
+        "given": "警備員",
+        "string_offsets": [
+          3610136,
+          3610136,
+          3610136
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_050.display",
+      "character_id": 50,
+      "field": "display",
+      "jp": "おばちゃん",
+      "source_record": {
+        "id": 50,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174936,
+        "flags": 65551,
+        "display": "おばちゃん",
+        "surname": "避難おばちゃん",
+        "given": "避難おばちゃん",
+        "string_offsets": [
+          3610144,
+          3610160,
+          3610160
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_050.surname",
+      "character_id": 50,
+      "field": "surname",
+      "jp": "避難おばちゃん",
+      "source_record": {
+        "id": 50,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174936,
+        "flags": 65551,
+        "display": "おばちゃん",
+        "surname": "避難おばちゃん",
+        "given": "避難おばちゃん",
+        "string_offsets": [
+          3610144,
+          3610160,
+          3610160
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_050.given",
+      "character_id": 50,
+      "field": "given",
+      "jp": "避難おばちゃん",
+      "source_record": {
+        "id": 50,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174936,
+        "flags": 65551,
+        "display": "おばちゃん",
+        "surname": "避難おばちゃん",
+        "given": "避難おばちゃん",
+        "string_offsets": [
+          3610144,
+          3610160,
+          3610160
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_051.display",
+      "character_id": 51,
+      "field": "display",
+      "jp": "NPC116",
+      "source_record": {
+        "id": 51,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174956,
+        "flags": 65551,
+        "display": "NPC116",
+        "surname": "NPC116",
+        "given": "NPC116",
+        "string_offsets": [
+          3610176,
+          3610176,
+          3610176
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_051.surname",
+      "character_id": 51,
+      "field": "surname",
+      "jp": "NPC116",
+      "source_record": {
+        "id": 51,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174956,
+        "flags": 65551,
+        "display": "NPC116",
+        "surname": "NPC116",
+        "given": "NPC116",
+        "string_offsets": [
+          3610176,
+          3610176,
+          3610176
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_051.given",
+      "character_id": 51,
+      "field": "given",
+      "jp": "NPC116",
+      "source_record": {
+        "id": 51,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174956,
+        "flags": 65551,
+        "display": "NPC116",
+        "surname": "NPC116",
+        "given": "NPC116",
+        "string_offsets": [
+          3610176,
+          3610176,
+          3610176
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_052.display",
+      "character_id": 52,
+      "field": "display",
+      "jp": "NPC117",
+      "source_record": {
+        "id": 52,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174976,
+        "flags": 65551,
+        "display": "NPC117",
+        "surname": "NPC117",
+        "given": "NPC117",
+        "string_offsets": [
+          3610184,
+          3610184,
+          3610184
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_052.surname",
+      "character_id": 52,
+      "field": "surname",
+      "jp": "NPC117",
+      "source_record": {
+        "id": 52,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174976,
+        "flags": 65551,
+        "display": "NPC117",
+        "surname": "NPC117",
+        "given": "NPC117",
+        "string_offsets": [
+          3610184,
+          3610184,
+          3610184
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_052.given",
+      "character_id": 52,
+      "field": "given",
+      "jp": "NPC117",
+      "source_record": {
+        "id": 52,
+        "executable": "SLPS_256.06",
+        "table_offset": 3174976,
+        "flags": 65551,
+        "display": "NPC117",
+        "surname": "NPC117",
+        "given": "NPC117",
+        "string_offsets": [
+          3610184,
+          3610184,
+          3610184
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_054.display",
+      "character_id": 54,
+      "field": "display",
+      "jp": "警察官",
+      "source_record": {
+        "id": 54,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175016,
+        "flags": 15,
+        "display": "警察官",
+        "surname": "避難誘導中の警察官",
+        "given": "警察官",
+        "string_offsets": [
+          3610216,
+          3610224,
+          3610216
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_054.surname",
+      "character_id": 54,
+      "field": "surname",
+      "jp": "避難誘導中の警察官",
+      "source_record": {
+        "id": 54,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175016,
+        "flags": 15,
+        "display": "警察官",
+        "surname": "避難誘導中の警察官",
+        "given": "警察官",
+        "string_offsets": [
+          3610216,
+          3610224,
+          3610216
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_054.given",
+      "character_id": 54,
+      "field": "given",
+      "jp": "警察官",
+      "source_record": {
+        "id": 54,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175016,
+        "flags": 15,
+        "display": "警察官",
+        "surname": "避難誘導中の警察官",
+        "given": "警察官",
+        "string_offsets": [
+          3610216,
+          3610224,
+          3610216
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_055.display",
+      "character_id": 55,
+      "field": "display",
+      "jp": "看守",
+      "source_record": {
+        "id": 55,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175036,
+        "flags": 65551,
+        "display": "看守",
+        "surname": "看守",
+        "given": "看守",
+        "string_offsets": [
+          3610248,
+          3610248,
+          3610248
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_055.surname",
+      "character_id": 55,
+      "field": "surname",
+      "jp": "看守",
+      "source_record": {
+        "id": 55,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175036,
+        "flags": 65551,
+        "display": "看守",
+        "surname": "看守",
+        "given": "看守",
+        "string_offsets": [
+          3610248,
+          3610248,
+          3610248
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_055.given",
+      "character_id": 55,
+      "field": "given",
+      "jp": "看守",
+      "source_record": {
+        "id": 55,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175036,
+        "flags": 65551,
+        "display": "看守",
+        "surname": "看守",
+        "given": "看守",
+        "string_offsets": [
+          3610248,
+          3610248,
+          3610248
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_056.display",
+      "character_id": 56,
+      "field": "display",
+      "jp": "警察官",
+      "source_record": {
+        "id": 56,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175056,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "巡回中の警察官",
+        "given": "警察官",
+        "string_offsets": [
+          3610216,
+          3610256,
+          3610216
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_056.surname",
+      "character_id": 56,
+      "field": "surname",
+      "jp": "巡回中の警察官",
+      "source_record": {
+        "id": 56,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175056,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "巡回中の警察官",
+        "given": "警察官",
+        "string_offsets": [
+          3610216,
+          3610256,
+          3610216
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_056.given",
+      "character_id": 56,
+      "field": "given",
+      "jp": "警察官",
+      "source_record": {
+        "id": 56,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175056,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "巡回中の警察官",
+        "given": "警察官",
+        "string_offsets": [
+          3610216,
+          3610256,
+          3610216
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_057.display",
+      "character_id": 57,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 57,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175076,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "パーティー男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610272,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_057.surname",
+      "character_id": 57,
+      "field": "surname",
+      "jp": "パーティー男性客",
+      "source_record": {
+        "id": 57,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175076,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "パーティー男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610272,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_057.given",
+      "character_id": 57,
+      "field": "given",
+      "jp": "男性客",
+      "source_record": {
+        "id": 57,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175076,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "パーティー男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610272,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_058.display",
+      "character_id": 58,
+      "field": "display",
+      "jp": "女性",
+      "source_record": {
+        "id": 58,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175096,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "パーティー女性客",
+        "given": "女性客",
+        "string_offsets": [
+          3609640,
+          3610304,
+          3610328
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_058.surname",
+      "character_id": 58,
+      "field": "surname",
+      "jp": "パーティー女性客",
+      "source_record": {
+        "id": 58,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175096,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "パーティー女性客",
+        "given": "女性客",
+        "string_offsets": [
+          3609640,
+          3610304,
+          3610328
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_058.given",
+      "character_id": 58,
+      "field": "given",
+      "jp": "女性客",
+      "source_record": {
+        "id": 58,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175096,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "パーティー女性客",
+        "given": "女性客",
+        "string_offsets": [
+          3609640,
+          3610304,
+          3610328
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_059.display",
+      "character_id": 59,
+      "field": "display",
+      "jp": "シェフ",
+      "source_record": {
+        "id": 59,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175116,
+        "flags": 65551,
+        "display": "シェフ",
+        "surname": "シェフ",
+        "given": "シェフ",
+        "string_offsets": [
+          3610336,
+          3610336,
+          3610336
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_059.surname",
+      "character_id": 59,
+      "field": "surname",
+      "jp": "シェフ",
+      "source_record": {
+        "id": 59,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175116,
+        "flags": 65551,
+        "display": "シェフ",
+        "surname": "シェフ",
+        "given": "シェフ",
+        "string_offsets": [
+          3610336,
+          3610336,
+          3610336
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_059.given",
+      "character_id": 59,
+      "field": "given",
+      "jp": "シェフ",
+      "source_record": {
+        "id": 59,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175116,
+        "flags": 65551,
+        "display": "シェフ",
+        "surname": "シェフ",
+        "given": "シェフ",
+        "string_offsets": [
+          3610336,
+          3610336,
+          3610336
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_060.display",
+      "character_id": 60,
+      "field": "display",
+      "jp": "ジオくん",
+      "source_record": {
+        "id": 60,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175136,
+        "flags": 65551,
+        "display": "ジオくん",
+        "surname": "ジオくん",
+        "given": "ジオくん",
+        "string_offsets": [
+          3610344,
+          3610344,
+          3610344
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_060.surname",
+      "character_id": 60,
+      "field": "surname",
+      "jp": "ジオくん",
+      "source_record": {
+        "id": 60,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175136,
+        "flags": 65551,
+        "display": "ジオくん",
+        "surname": "ジオくん",
+        "given": "ジオくん",
+        "string_offsets": [
+          3610344,
+          3610344,
+          3610344
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_060.given",
+      "character_id": 60,
+      "field": "given",
+      "jp": "ジオくん",
+      "source_record": {
+        "id": 60,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175136,
+        "flags": 65551,
+        "display": "ジオくん",
+        "surname": "ジオくん",
+        "given": "ジオくん",
+        "string_offsets": [
+          3610344,
+          3610344,
+          3610344
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_061.display",
+      "character_id": 61,
+      "field": "display",
+      "jp": "清掃員",
+      "source_record": {
+        "id": 61,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175156,
+        "flags": 65551,
+        "display": "清掃員",
+        "surname": "掃除のおばちゃん",
+        "given": "掃除のおばちゃん",
+        "string_offsets": [
+          3610360,
+          3610368,
+          3610368
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_061.surname",
+      "character_id": 61,
+      "field": "surname",
+      "jp": "掃除のおばちゃん",
+      "source_record": {
+        "id": 61,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175156,
+        "flags": 65551,
+        "display": "清掃員",
+        "surname": "掃除のおばちゃん",
+        "given": "掃除のおばちゃん",
+        "string_offsets": [
+          3610360,
+          3610368,
+          3610368
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_061.given",
+      "character_id": 61,
+      "field": "given",
+      "jp": "掃除のおばちゃん",
+      "source_record": {
+        "id": 61,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175156,
+        "flags": 65551,
+        "display": "清掃員",
+        "surname": "掃除のおばちゃん",
+        "given": "掃除のおばちゃん",
+        "string_offsets": [
+          3610360,
+          3610368,
+          3610368
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_064.display",
+      "character_id": 64,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 64,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175216,
+        "flags": 15,
+        "display": "男性",
+        "surname": "身勝手な男性客",
+        "given": "男性客２",
+        "string_offsets": [
+          3609536,
+          3610424,
+          3610440
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_064.surname",
+      "character_id": 64,
+      "field": "surname",
+      "jp": "身勝手な男性客",
+      "source_record": {
+        "id": 64,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175216,
+        "flags": 15,
+        "display": "男性",
+        "surname": "身勝手な男性客",
+        "given": "男性客２",
+        "string_offsets": [
+          3609536,
+          3610424,
+          3610440
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_064.given",
+      "character_id": 64,
+      "field": "given",
+      "jp": "男性客２",
+      "source_record": {
+        "id": 64,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175216,
+        "flags": 15,
+        "display": "男性",
+        "surname": "身勝手な男性客",
+        "given": "男性客２",
+        "string_offsets": [
+          3609536,
+          3610424,
+          3610440
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_065.display",
+      "character_id": 65,
+      "field": "display",
+      "jp": "女性",
+      "source_record": {
+        "id": 65,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175236,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "女性",
+        "given": "女性",
+        "string_offsets": [
+          3609640,
+          3609640,
+          3609640
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_065.surname",
+      "character_id": 65,
+      "field": "surname",
+      "jp": "女性",
+      "source_record": {
+        "id": 65,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175236,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "女性",
+        "given": "女性",
+        "string_offsets": [
+          3609640,
+          3609640,
+          3609640
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_065.given",
+      "character_id": 65,
+      "field": "given",
+      "jp": "女性",
+      "source_record": {
+        "id": 65,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175236,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "女性",
+        "given": "女性",
+        "string_offsets": [
+          3609640,
+          3609640,
+          3609640
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_066.display",
+      "character_id": 66,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 66,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175256,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性",
+        "given": "男性",
+        "string_offsets": [
+          3609536,
+          3609536,
+          3609536
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_066.surname",
+      "character_id": 66,
+      "field": "surname",
+      "jp": "男性",
+      "source_record": {
+        "id": 66,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175256,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性",
+        "given": "男性",
+        "string_offsets": [
+          3609536,
+          3609536,
+          3609536
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_066.given",
+      "character_id": 66,
+      "field": "given",
+      "jp": "男性",
+      "source_record": {
+        "id": 66,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175256,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性",
+        "given": "男性",
+        "string_offsets": [
+          3609536,
+          3609536,
+          3609536
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_067.display",
+      "character_id": 67,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 67,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175276,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性",
+        "given": "男性",
+        "string_offsets": [
+          3609536,
+          3609536,
+          3609536
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_067.surname",
+      "character_id": 67,
+      "field": "surname",
+      "jp": "男性",
+      "source_record": {
+        "id": 67,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175276,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性",
+        "given": "男性",
+        "string_offsets": [
+          3609536,
+          3609536,
+          3609536
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_067.given",
+      "character_id": 67,
+      "field": "given",
+      "jp": "男性",
+      "source_record": {
+        "id": 67,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175276,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性",
+        "given": "男性",
+        "string_offsets": [
+          3609536,
+          3609536,
+          3609536
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_068.display",
+      "character_id": 68,
+      "field": "display",
+      "jp": "市民",
+      "source_record": {
+        "id": 68,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175296,
+        "flags": 65551,
+        "display": "市民",
+        "surname": "市民",
+        "given": "市民",
+        "string_offsets": [
+          3610456,
+          3610456,
+          3610456
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_068.surname",
+      "character_id": 68,
+      "field": "surname",
+      "jp": "市民",
+      "source_record": {
+        "id": 68,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175296,
+        "flags": 65551,
+        "display": "市民",
+        "surname": "市民",
+        "given": "市民",
+        "string_offsets": [
+          3610456,
+          3610456,
+          3610456
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_068.given",
+      "character_id": 68,
+      "field": "given",
+      "jp": "市民",
+      "source_record": {
+        "id": 68,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175296,
+        "flags": 65551,
+        "display": "市民",
+        "surname": "市民",
+        "given": "市民",
+        "string_offsets": [
+          3610456,
+          3610456,
+          3610456
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_069.display",
+      "character_id": 69,
+      "field": "display",
+      "jp": "市民",
+      "source_record": {
+        "id": 69,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175316,
+        "flags": 65551,
+        "display": "市民",
+        "surname": "市民",
+        "given": "市民",
+        "string_offsets": [
+          3610456,
+          3610456,
+          3610456
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_069.surname",
+      "character_id": 69,
+      "field": "surname",
+      "jp": "市民",
+      "source_record": {
+        "id": 69,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175316,
+        "flags": 65551,
+        "display": "市民",
+        "surname": "市民",
+        "given": "市民",
+        "string_offsets": [
+          3610456,
+          3610456,
+          3610456
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_069.given",
+      "character_id": 69,
+      "field": "given",
+      "jp": "市民",
+      "source_record": {
+        "id": 69,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175316,
+        "flags": 65551,
+        "display": "市民",
+        "surname": "市民",
+        "given": "市民",
+        "string_offsets": [
+          3610456,
+          3610456,
+          3610456
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_070.display",
+      "character_id": 70,
+      "field": "display",
+      "jp": "駅長",
+      "source_record": {
+        "id": 70,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175336,
+        "flags": 65551,
+        "display": "駅長",
+        "surname": "駅長",
+        "given": "NPC135",
+        "string_offsets": [
+          3610464,
+          3610464,
+          3610472
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_070.surname",
+      "character_id": 70,
+      "field": "surname",
+      "jp": "駅長",
+      "source_record": {
+        "id": 70,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175336,
+        "flags": 65551,
+        "display": "駅長",
+        "surname": "駅長",
+        "given": "NPC135",
+        "string_offsets": [
+          3610464,
+          3610464,
+          3610472
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_070.given",
+      "character_id": 70,
+      "field": "given",
+      "jp": "NPC135",
+      "source_record": {
+        "id": 70,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175336,
+        "flags": 65551,
+        "display": "駅長",
+        "surname": "駅長",
+        "given": "NPC135",
+        "string_offsets": [
+          3610464,
+          3610464,
+          3610472
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_071.display",
+      "character_id": 71,
+      "field": "display",
+      "jp": "救助隊員",
+      "source_record": {
+        "id": 71,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175356,
+        "flags": 65551,
+        "display": "救助隊員",
+        "surname": "気さくな救助隊員",
+        "given": "気さくな救助隊員",
+        "string_offsets": [
+          3610480,
+          3610496,
+          3610496
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_071.surname",
+      "character_id": 71,
+      "field": "surname",
+      "jp": "気さくな救助隊員",
+      "source_record": {
+        "id": 71,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175356,
+        "flags": 65551,
+        "display": "救助隊員",
+        "surname": "気さくな救助隊員",
+        "given": "気さくな救助隊員",
+        "string_offsets": [
+          3610480,
+          3610496,
+          3610496
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_071.given",
+      "character_id": 71,
+      "field": "given",
+      "jp": "気さくな救助隊員",
+      "source_record": {
+        "id": 71,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175356,
+        "flags": 65551,
+        "display": "救助隊員",
+        "surname": "気さくな救助隊員",
+        "given": "気さくな救助隊員",
+        "string_offsets": [
+          3610480,
+          3610496,
+          3610496
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_072.display",
+      "character_id": 72,
+      "field": "display",
+      "jp": "救助隊員",
+      "source_record": {
+        "id": 72,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175376,
+        "flags": 65551,
+        "display": "救助隊員",
+        "surname": "落ち着いた救助隊員",
+        "given": "落ち着いた救助隊員",
+        "string_offsets": [
+          3610480,
+          3610528,
+          3610528
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_072.surname",
+      "character_id": 72,
+      "field": "surname",
+      "jp": "落ち着いた救助隊員",
+      "source_record": {
+        "id": 72,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175376,
+        "flags": 65551,
+        "display": "救助隊員",
+        "surname": "落ち着いた救助隊員",
+        "given": "落ち着いた救助隊員",
+        "string_offsets": [
+          3610480,
+          3610528,
+          3610528
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_072.given",
+      "character_id": 72,
+      "field": "given",
+      "jp": "落ち着いた救助隊員",
+      "source_record": {
+        "id": 72,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175376,
+        "flags": 65551,
+        "display": "救助隊員",
+        "surname": "落ち着いた救助隊員",
+        "given": "落ち着いた救助隊員",
+        "string_offsets": [
+          3610480,
+          3610528,
+          3610528
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_073.display",
+      "character_id": 73,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 73,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175396,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "藤宮家執事",
+        "given": "藤宮家執事",
+        "string_offsets": [
+          3609536,
+          3610552,
+          3610552
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_073.surname",
+      "character_id": 73,
+      "field": "surname",
+      "jp": "藤宮家執事",
+      "source_record": {
+        "id": 73,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175396,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "藤宮家執事",
+        "given": "藤宮家執事",
+        "string_offsets": [
+          3609536,
+          3610552,
+          3610552
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_073.given",
+      "character_id": 73,
+      "field": "given",
+      "jp": "藤宮家執事",
+      "source_record": {
+        "id": 73,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175396,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "藤宮家執事",
+        "given": "藤宮家執事",
+        "string_offsets": [
+          3609536,
+          3610552,
+          3610552
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_074.display",
+      "character_id": 74,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 74,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175416,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "藤宮家車番",
+        "given": "藤宮家車番",
+        "string_offsets": [
+          3609536,
+          3610568,
+          3610568
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_074.surname",
+      "character_id": 74,
+      "field": "surname",
+      "jp": "藤宮家車番",
+      "source_record": {
+        "id": 74,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175416,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "藤宮家車番",
+        "given": "藤宮家車番",
+        "string_offsets": [
+          3609536,
+          3610568,
+          3610568
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_074.given",
+      "character_id": 74,
+      "field": "given",
+      "jp": "藤宮家車番",
+      "source_record": {
+        "id": 74,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175416,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "藤宮家車番",
+        "given": "藤宮家車番",
+        "string_offsets": [
+          3609536,
+          3610568,
+          3610568
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_075.display",
+      "character_id": 75,
+      "field": "display",
+      "jp": "男女のグループ",
+      "source_record": {
+        "id": 75,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175436,
+        "flags": 65551,
+        "display": "男女のグループ",
+        "surname": "男女のグループ",
+        "given": "男女のグループ",
+        "string_offsets": [
+          3610584,
+          3610584,
+          3610584
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_075.surname",
+      "character_id": 75,
+      "field": "surname",
+      "jp": "男女のグループ",
+      "source_record": {
+        "id": 75,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175436,
+        "flags": 65551,
+        "display": "男女のグループ",
+        "surname": "男女のグループ",
+        "given": "男女のグループ",
+        "string_offsets": [
+          3610584,
+          3610584,
+          3610584
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_075.given",
+      "character_id": 75,
+      "field": "given",
+      "jp": "男女のグループ",
+      "source_record": {
+        "id": 75,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175436,
+        "flags": 65551,
+        "display": "男女のグループ",
+        "surname": "男女のグループ",
+        "given": "男女のグループ",
+        "string_offsets": [
+          3610584,
+          3610584,
+          3610584
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_076.display",
+      "character_id": 76,
+      "field": "display",
+      "jp": "男女のグループ",
+      "source_record": {
+        "id": 76,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175456,
+        "flags": 65551,
+        "display": "男女のグループ",
+        "surname": "男女のグループ",
+        "given": "男女のグループ",
+        "string_offsets": [
+          3610584,
+          3610584,
+          3610584
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_076.surname",
+      "character_id": 76,
+      "field": "surname",
+      "jp": "男女のグループ",
+      "source_record": {
+        "id": 76,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175456,
+        "flags": 65551,
+        "display": "男女のグループ",
+        "surname": "男女のグループ",
+        "given": "男女のグループ",
+        "string_offsets": [
+          3610584,
+          3610584,
+          3610584
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_076.given",
+      "character_id": 76,
+      "field": "given",
+      "jp": "男女のグループ",
+      "source_record": {
+        "id": 76,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175456,
+        "flags": 65551,
+        "display": "男女のグループ",
+        "surname": "男女のグループ",
+        "given": "男女のグループ",
+        "string_offsets": [
+          3610584,
+          3610584,
+          3610584
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_077.display",
+      "character_id": 77,
+      "field": "display",
+      "jp": "男女のグループ",
+      "source_record": {
+        "id": 77,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175476,
+        "flags": 65551,
+        "display": "男女のグループ",
+        "surname": "男女のグループ",
+        "given": "男女のグループ",
+        "string_offsets": [
+          3610584,
+          3610584,
+          3610584
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_077.surname",
+      "character_id": 77,
+      "field": "surname",
+      "jp": "男女のグループ",
+      "source_record": {
+        "id": 77,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175476,
+        "flags": 65551,
+        "display": "男女のグループ",
+        "surname": "男女のグループ",
+        "given": "男女のグループ",
+        "string_offsets": [
+          3610584,
+          3610584,
+          3610584
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_077.given",
+      "character_id": 77,
+      "field": "given",
+      "jp": "男女のグループ",
+      "source_record": {
+        "id": 77,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175476,
+        "flags": 65551,
+        "display": "男女のグループ",
+        "surname": "男女のグループ",
+        "given": "男女のグループ",
+        "string_offsets": [
+          3610584,
+          3610584,
+          3610584
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_078.display",
+      "character_id": 78,
+      "field": "display",
+      "jp": "取材陣",
+      "source_record": {
+        "id": 78,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175496,
+        "flags": 65551,
+        "display": "取材陣",
+        "surname": "忙しそうな取材陣",
+        "given": "忙しそうな取材陣",
+        "string_offsets": [
+          3610600,
+          3610608,
+          3610608
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_078.surname",
+      "character_id": 78,
+      "field": "surname",
+      "jp": "忙しそうな取材陣",
+      "source_record": {
+        "id": 78,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175496,
+        "flags": 65551,
+        "display": "取材陣",
+        "surname": "忙しそうな取材陣",
+        "given": "忙しそうな取材陣",
+        "string_offsets": [
+          3610600,
+          3610608,
+          3610608
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_078.given",
+      "character_id": 78,
+      "field": "given",
+      "jp": "忙しそうな取材陣",
+      "source_record": {
+        "id": 78,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175496,
+        "flags": 65551,
+        "display": "取材陣",
+        "surname": "忙しそうな取材陣",
+        "given": "忙しそうな取材陣",
+        "string_offsets": [
+          3610600,
+          3610608,
+          3610608
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_079.display",
+      "character_id": 79,
+      "field": "display",
+      "jp": "取材陣",
+      "source_record": {
+        "id": 79,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175516,
+        "flags": 65551,
+        "display": "取材陣",
+        "surname": "３人１組客Ｅ",
+        "given": "３人１組客Ｅ",
+        "string_offsets": [
+          3610600,
+          3610632,
+          3610632
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_079.surname",
+      "character_id": 79,
+      "field": "surname",
+      "jp": "３人１組客Ｅ",
+      "source_record": {
+        "id": 79,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175516,
+        "flags": 65551,
+        "display": "取材陣",
+        "surname": "３人１組客Ｅ",
+        "given": "３人１組客Ｅ",
+        "string_offsets": [
+          3610600,
+          3610632,
+          3610632
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_079.given",
+      "character_id": 79,
+      "field": "given",
+      "jp": "３人１組客Ｅ",
+      "source_record": {
+        "id": 79,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175516,
+        "flags": 65551,
+        "display": "取材陣",
+        "surname": "３人１組客Ｅ",
+        "given": "３人１組客Ｅ",
+        "string_offsets": [
+          3610600,
+          3610632,
+          3610632
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_080.display",
+      "character_id": 80,
+      "field": "display",
+      "jp": "キャスター",
+      "source_record": {
+        "id": 80,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175536,
+        "flags": 65551,
+        "display": "キャスター",
+        "surname": "キャスター",
+        "given": "キャスター",
+        "string_offsets": [
+          3610648,
+          3610648,
+          3610648
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_080.surname",
+      "character_id": 80,
+      "field": "surname",
+      "jp": "キャスター",
+      "source_record": {
+        "id": 80,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175536,
+        "flags": 65551,
+        "display": "キャスター",
+        "surname": "キャスター",
+        "given": "キャスター",
+        "string_offsets": [
+          3610648,
+          3610648,
+          3610648
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_080.given",
+      "character_id": 80,
+      "field": "given",
+      "jp": "キャスター",
+      "source_record": {
+        "id": 80,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175536,
+        "flags": 65551,
+        "display": "キャスター",
+        "surname": "キャスター",
+        "given": "キャスター",
+        "string_offsets": [
+          3610648,
+          3610648,
+          3610648
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_090.display",
+      "character_id": 90,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 90,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175556,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "物知りそうな男性",
+        "given": "物知りそうな男性",
+        "string_offsets": [
+          3609536,
+          3610672,
+          3610672
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_090.surname",
+      "character_id": 90,
+      "field": "surname",
+      "jp": "物知りそうな男性",
+      "source_record": {
+        "id": 90,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175556,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "物知りそうな男性",
+        "given": "物知りそうな男性",
+        "string_offsets": [
+          3609536,
+          3610672,
+          3610672
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_090.given",
+      "character_id": 90,
+      "field": "given",
+      "jp": "物知りそうな男性",
+      "source_record": {
+        "id": 90,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175556,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "物知りそうな男性",
+        "given": "物知りそうな男性",
+        "string_offsets": [
+          3609536,
+          3610672,
+          3610672
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_091.display",
+      "character_id": 91,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 91,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175576,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "疲れた様子の男性",
+        "given": "疲れた様子の男性",
+        "string_offsets": [
+          3609536,
+          3610704,
+          3610704
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_091.surname",
+      "character_id": 91,
+      "field": "surname",
+      "jp": "疲れた様子の男性",
+      "source_record": {
+        "id": 91,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175576,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "疲れた様子の男性",
+        "given": "疲れた様子の男性",
+        "string_offsets": [
+          3609536,
+          3610704,
+          3610704
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_091.given",
+      "character_id": 91,
+      "field": "given",
+      "jp": "疲れた様子の男性",
+      "source_record": {
+        "id": 91,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175576,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "疲れた様子の男性",
+        "given": "疲れた様子の男性",
+        "string_offsets": [
+          3609536,
+          3610704,
+          3610704
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_092.display",
+      "character_id": 92,
+      "field": "display",
+      "jp": "女性",
+      "source_record": {
+        "id": 92,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175596,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "ガイドのおねえさん",
+        "given": "ガイドさん",
+        "string_offsets": [
+          3609640,
+          3610736,
+          3610760
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_092.surname",
+      "character_id": 92,
+      "field": "surname",
+      "jp": "ガイドのおねえさん",
+      "source_record": {
+        "id": 92,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175596,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "ガイドのおねえさん",
+        "given": "ガイドさん",
+        "string_offsets": [
+          3609640,
+          3610736,
+          3610760
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_092.given",
+      "character_id": 92,
+      "field": "given",
+      "jp": "ガイドさん",
+      "source_record": {
+        "id": 92,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175596,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "ガイドのおねえさん",
+        "given": "ガイドさん",
+        "string_offsets": [
+          3609640,
+          3610736,
+          3610760
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_093.display",
+      "character_id": 93,
+      "field": "display",
+      "jp": "教官ジオくん",
+      "source_record": {
+        "id": 93,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175616,
+        "flags": 65551,
+        "display": "教官ジオくん",
+        "surname": "教官ジオくん",
+        "given": "教官ジオくん",
+        "string_offsets": [
+          3610776,
+          3610776,
+          3610776
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_093.surname",
+      "character_id": 93,
+      "field": "surname",
+      "jp": "教官ジオくん",
+      "source_record": {
+        "id": 93,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175616,
+        "flags": 65551,
+        "display": "教官ジオくん",
+        "surname": "教官ジオくん",
+        "given": "教官ジオくん",
+        "string_offsets": [
+          3610776,
+          3610776,
+          3610776
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_093.given",
+      "character_id": 93,
+      "field": "given",
+      "jp": "教官ジオくん",
+      "source_record": {
+        "id": 93,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175616,
+        "flags": 65551,
+        "display": "教官ジオくん",
+        "surname": "教官ジオくん",
+        "given": "教官ジオくん",
+        "string_offsets": [
+          3610776,
+          3610776,
+          3610776
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_095.display",
+      "character_id": 95,
+      "field": "display",
+      "jp": "救助隊員",
+      "source_record": {
+        "id": 95,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175636,
+        "flags": 65551,
+        "display": "救助隊員",
+        "surname": "勇気のある救助隊員",
+        "given": "勇気のある救助隊員",
+        "string_offsets": [
+          3610480,
+          3610800,
+          3610800
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_095.surname",
+      "character_id": 95,
+      "field": "surname",
+      "jp": "勇気のある救助隊員",
+      "source_record": {
+        "id": 95,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175636,
+        "flags": 65551,
+        "display": "救助隊員",
+        "surname": "勇気のある救助隊員",
+        "given": "勇気のある救助隊員",
+        "string_offsets": [
+          3610480,
+          3610800,
+          3610800
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_095.given",
+      "character_id": 95,
+      "field": "given",
+      "jp": "勇気のある救助隊員",
+      "source_record": {
+        "id": 95,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175636,
+        "flags": 65551,
+        "display": "救助隊員",
+        "surname": "勇気のある救助隊員",
+        "given": "勇気のある救助隊員",
+        "string_offsets": [
+          3610480,
+          3610800,
+          3610800
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_096.display",
+      "character_id": 96,
+      "field": "display",
+      "jp": "病人",
+      "source_record": {
+        "id": 96,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175656,
+        "flags": 65551,
+        "display": "病人",
+        "surname": "うなされている病人",
+        "given": "ＮＰＣ１６１",
+        "string_offsets": [
+          3610824,
+          3610832,
+          3610856
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_096.surname",
+      "character_id": 96,
+      "field": "surname",
+      "jp": "うなされている病人",
+      "source_record": {
+        "id": 96,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175656,
+        "flags": 65551,
+        "display": "病人",
+        "surname": "うなされている病人",
+        "given": "ＮＰＣ１６１",
+        "string_offsets": [
+          3610824,
+          3610832,
+          3610856
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_096.given",
+      "character_id": 96,
+      "field": "given",
+      "jp": "ＮＰＣ１６１",
+      "source_record": {
+        "id": 96,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175656,
+        "flags": 65551,
+        "display": "病人",
+        "surname": "うなされている病人",
+        "given": "ＮＰＣ１６１",
+        "string_offsets": [
+          3610824,
+          3610832,
+          3610856
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_097.display",
+      "character_id": 97,
+      "field": "display",
+      "jp": "病人",
+      "source_record": {
+        "id": 97,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175676,
+        "flags": 65551,
+        "display": "病人",
+        "surname": "苦しそうな病人",
+        "given": "ＮＰＣ１６２",
+        "string_offsets": [
+          3610824,
+          3610872,
+          3610888
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_097.surname",
+      "character_id": 97,
+      "field": "surname",
+      "jp": "苦しそうな病人",
+      "source_record": {
+        "id": 97,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175676,
+        "flags": 65551,
+        "display": "病人",
+        "surname": "苦しそうな病人",
+        "given": "ＮＰＣ１６２",
+        "string_offsets": [
+          3610824,
+          3610872,
+          3610888
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_097.given",
+      "character_id": 97,
+      "field": "given",
+      "jp": "ＮＰＣ１６２",
+      "source_record": {
+        "id": 97,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175676,
+        "flags": 65551,
+        "display": "病人",
+        "surname": "苦しそうな病人",
+        "given": "ＮＰＣ１６２",
+        "string_offsets": [
+          3610824,
+          3610872,
+          3610888
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_098.display",
+      "character_id": 98,
+      "field": "display",
+      "jp": "避難民",
+      "source_record": {
+        "id": 98,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175696,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "寒そうな避難民",
+        "given": "ＮＰＣ１６３",
+        "string_offsets": [
+          3610904,
+          3610912,
+          3610928
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_098.surname",
+      "character_id": 98,
+      "field": "surname",
+      "jp": "寒そうな避難民",
+      "source_record": {
+        "id": 98,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175696,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "寒そうな避難民",
+        "given": "ＮＰＣ１６３",
+        "string_offsets": [
+          3610904,
+          3610912,
+          3610928
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_098.given",
+      "character_id": 98,
+      "field": "given",
+      "jp": "ＮＰＣ１６３",
+      "source_record": {
+        "id": 98,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175696,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "寒そうな避難民",
+        "given": "ＮＰＣ１６３",
+        "string_offsets": [
+          3610904,
+          3610912,
+          3610928
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_099.display",
+      "character_id": 99,
+      "field": "display",
+      "jp": "避難民",
+      "source_record": {
+        "id": 99,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175716,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "せっかちな避難民",
+        "given": "ＮＰＣ１６４",
+        "string_offsets": [
+          3610904,
+          3610944,
+          3610968
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_099.surname",
+      "character_id": 99,
+      "field": "surname",
+      "jp": "せっかちな避難民",
+      "source_record": {
+        "id": 99,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175716,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "せっかちな避難民",
+        "given": "ＮＰＣ１６４",
+        "string_offsets": [
+          3610904,
+          3610944,
+          3610968
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_099.given",
+      "character_id": 99,
+      "field": "given",
+      "jp": "ＮＰＣ１６４",
+      "source_record": {
+        "id": 99,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175716,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "せっかちな避難民",
+        "given": "ＮＰＣ１６４",
+        "string_offsets": [
+          3610904,
+          3610944,
+          3610968
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_100.display",
+      "character_id": 100,
+      "field": "display",
+      "jp": "避難民",
+      "source_record": {
+        "id": 100,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175736,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "気の強い避難民",
+        "given": "ＮＰＣ１６５",
+        "string_offsets": [
+          3610904,
+          3610984,
+          3611000
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_100.surname",
+      "character_id": 100,
+      "field": "surname",
+      "jp": "気の強い避難民",
+      "source_record": {
+        "id": 100,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175736,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "気の強い避難民",
+        "given": "ＮＰＣ１６５",
+        "string_offsets": [
+          3610904,
+          3610984,
+          3611000
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_100.given",
+      "character_id": 100,
+      "field": "given",
+      "jp": "ＮＰＣ１６５",
+      "source_record": {
+        "id": 100,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175736,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "気の強い避難民",
+        "given": "ＮＰＣ１６５",
+        "string_offsets": [
+          3610904,
+          3610984,
+          3611000
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_101.display",
+      "character_id": 101,
+      "field": "display",
+      "jp": "病人",
+      "source_record": {
+        "id": 101,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175756,
+        "flags": 65551,
+        "display": "病人",
+        "surname": "疲れた様子の病人",
+        "given": "ＮＰＣ１６６",
+        "string_offsets": [
+          3610824,
+          3611024,
+          3611048
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_101.surname",
+      "character_id": 101,
+      "field": "surname",
+      "jp": "疲れた様子の病人",
+      "source_record": {
+        "id": 101,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175756,
+        "flags": 65551,
+        "display": "病人",
+        "surname": "疲れた様子の病人",
+        "given": "ＮＰＣ１６６",
+        "string_offsets": [
+          3610824,
+          3611024,
+          3611048
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_101.given",
+      "character_id": 101,
+      "field": "given",
+      "jp": "ＮＰＣ１６６",
+      "source_record": {
+        "id": 101,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175756,
+        "flags": 65551,
+        "display": "病人",
+        "surname": "疲れた様子の病人",
+        "given": "ＮＰＣ１６６",
+        "string_offsets": [
+          3610824,
+          3611024,
+          3611048
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_102.display",
+      "character_id": 102,
+      "field": "display",
+      "jp": "看護士",
+      "source_record": {
+        "id": 102,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175776,
+        "flags": 65551,
+        "display": "看護士",
+        "surname": "看護士",
+        "given": "ＮＰＣ１６７",
+        "string_offsets": [
+          3611064,
+          3611064,
+          3611072
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_102.surname",
+      "character_id": 102,
+      "field": "surname",
+      "jp": "看護士",
+      "source_record": {
+        "id": 102,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175776,
+        "flags": 65551,
+        "display": "看護士",
+        "surname": "看護士",
+        "given": "ＮＰＣ１６７",
+        "string_offsets": [
+          3611064,
+          3611064,
+          3611072
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_102.given",
+      "character_id": 102,
+      "field": "given",
+      "jp": "ＮＰＣ１６７",
+      "source_record": {
+        "id": 102,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175776,
+        "flags": 65551,
+        "display": "看護士",
+        "surname": "看護士",
+        "given": "ＮＰＣ１６７",
+        "string_offsets": [
+          3611064,
+          3611064,
+          3611072
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_103.display",
+      "character_id": 103,
+      "field": "display",
+      "jp": "避難民",
+      "source_record": {
+        "id": 103,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175796,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "疲れた様子の避難民",
+        "given": "ＮＰＣ１６８",
+        "string_offsets": [
+          3610904,
+          3611088,
+          3611112
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_103.surname",
+      "character_id": 103,
+      "field": "surname",
+      "jp": "疲れた様子の避難民",
+      "source_record": {
+        "id": 103,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175796,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "疲れた様子の避難民",
+        "given": "ＮＰＣ１６８",
+        "string_offsets": [
+          3610904,
+          3611088,
+          3611112
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_103.given",
+      "character_id": 103,
+      "field": "given",
+      "jp": "ＮＰＣ１６８",
+      "source_record": {
+        "id": 103,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175796,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "疲れた様子の避難民",
+        "given": "ＮＰＣ１６８",
+        "string_offsets": [
+          3610904,
+          3611088,
+          3611112
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_104.display",
+      "character_id": 104,
+      "field": "display",
+      "jp": "サーカス団員",
+      "source_record": {
+        "id": 104,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175816,
+        "flags": 65551,
+        "display": "サーカス団員",
+        "surname": "サーカス団員",
+        "given": "ＮＰＣ１６９",
+        "string_offsets": [
+          3611128,
+          3611128,
+          3611144
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_104.surname",
+      "character_id": 104,
+      "field": "surname",
+      "jp": "サーカス団員",
+      "source_record": {
+        "id": 104,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175816,
+        "flags": 65551,
+        "display": "サーカス団員",
+        "surname": "サーカス団員",
+        "given": "ＮＰＣ１６９",
+        "string_offsets": [
+          3611128,
+          3611128,
+          3611144
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_104.given",
+      "character_id": 104,
+      "field": "given",
+      "jp": "ＮＰＣ１６９",
+      "source_record": {
+        "id": 104,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175816,
+        "flags": 65551,
+        "display": "サーカス団員",
+        "surname": "サーカス団員",
+        "given": "ＮＰＣ１６９",
+        "string_offsets": [
+          3611128,
+          3611128,
+          3611144
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_105.display",
+      "character_id": 105,
+      "field": "display",
+      "jp": "救急病人",
+      "source_record": {
+        "id": 105,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175836,
+        "flags": 65551,
+        "display": "救急病人",
+        "surname": "手当てが必要な救急病人",
+        "given": "ＮＰＣ１７０",
+        "string_offsets": [
+          3611160,
+          3611184,
+          3611208
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_105.surname",
+      "character_id": 105,
+      "field": "surname",
+      "jp": "手当てが必要な救急病人",
+      "source_record": {
+        "id": 105,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175836,
+        "flags": 65551,
+        "display": "救急病人",
+        "surname": "手当てが必要な救急病人",
+        "given": "ＮＰＣ１７０",
+        "string_offsets": [
+          3611160,
+          3611184,
+          3611208
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_105.given",
+      "character_id": 105,
+      "field": "given",
+      "jp": "ＮＰＣ１７０",
+      "source_record": {
+        "id": 105,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175836,
+        "flags": 65551,
+        "display": "救急病人",
+        "surname": "手当てが必要な救急病人",
+        "given": "ＮＰＣ１７０",
+        "string_offsets": [
+          3611160,
+          3611184,
+          3611208
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_106.display",
+      "character_id": 106,
+      "field": "display",
+      "jp": "避難民",
+      "source_record": {
+        "id": 106,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175856,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "気丈な避難民",
+        "given": "ＮＰＣ１７１",
+        "string_offsets": [
+          3610904,
+          3611224,
+          3611240
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_106.surname",
+      "character_id": 106,
+      "field": "surname",
+      "jp": "気丈な避難民",
+      "source_record": {
+        "id": 106,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175856,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "気丈な避難民",
+        "given": "ＮＰＣ１７１",
+        "string_offsets": [
+          3610904,
+          3611224,
+          3611240
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_106.given",
+      "character_id": 106,
+      "field": "given",
+      "jp": "ＮＰＣ１７１",
+      "source_record": {
+        "id": 106,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175856,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "気丈な避難民",
+        "given": "ＮＰＣ１７１",
+        "string_offsets": [
+          3610904,
+          3611224,
+          3611240
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_107.display",
+      "character_id": 107,
+      "field": "display",
+      "jp": "避難民",
+      "source_record": {
+        "id": 107,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175876,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "投げやりな避難民",
+        "given": "ＮＰＣ１７２",
+        "string_offsets": [
+          3610904,
+          3611264,
+          3611288
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_107.surname",
+      "character_id": 107,
+      "field": "surname",
+      "jp": "投げやりな避難民",
+      "source_record": {
+        "id": 107,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175876,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "投げやりな避難民",
+        "given": "ＮＰＣ１７２",
+        "string_offsets": [
+          3610904,
+          3611264,
+          3611288
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_107.given",
+      "character_id": 107,
+      "field": "given",
+      "jp": "ＮＰＣ１７２",
+      "source_record": {
+        "id": 107,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175876,
+        "flags": 65551,
+        "display": "避難民",
+        "surname": "投げやりな避難民",
+        "given": "ＮＰＣ１７２",
+        "string_offsets": [
+          3610904,
+          3611264,
+          3611288
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_108.display",
+      "character_id": 108,
+      "field": "display",
+      "jp": "警察官",
+      "source_record": {
+        "id": 108,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175896,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "厳しそうな警察官",
+        "given": "ＮＰＣ１７３",
+        "string_offsets": [
+          3610216,
+          3611312,
+          3611336
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_108.surname",
+      "character_id": 108,
+      "field": "surname",
+      "jp": "厳しそうな警察官",
+      "source_record": {
+        "id": 108,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175896,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "厳しそうな警察官",
+        "given": "ＮＰＣ１７３",
+        "string_offsets": [
+          3610216,
+          3611312,
+          3611336
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_108.given",
+      "character_id": 108,
+      "field": "given",
+      "jp": "ＮＰＣ１７３",
+      "source_record": {
+        "id": 108,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175896,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "厳しそうな警察官",
+        "given": "ＮＰＣ１７３",
+        "string_offsets": [
+          3610216,
+          3611312,
+          3611336
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_109.display",
+      "character_id": 109,
+      "field": "display",
+      "jp": "警察官",
+      "source_record": {
+        "id": 109,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175916,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "人の良さそうな警察官",
+        "given": "ＮＰＣ１７４",
+        "string_offsets": [
+          3610216,
+          3611360,
+          3611384
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_109.surname",
+      "character_id": 109,
+      "field": "surname",
+      "jp": "人の良さそうな警察官",
+      "source_record": {
+        "id": 109,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175916,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "人の良さそうな警察官",
+        "given": "ＮＰＣ１７４",
+        "string_offsets": [
+          3610216,
+          3611360,
+          3611384
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_109.given",
+      "character_id": 109,
+      "field": "given",
+      "jp": "ＮＰＣ１７４",
+      "source_record": {
+        "id": 109,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175916,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "人の良さそうな警察官",
+        "given": "ＮＰＣ１７４",
+        "string_offsets": [
+          3610216,
+          3611360,
+          3611384
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_110.display",
+      "character_id": 110,
+      "field": "display",
+      "jp": "警察官",
+      "source_record": {
+        "id": 110,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175936,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "目つきの悪い警察官",
+        "given": "ＮＰＣ１７５",
+        "string_offsets": [
+          3610216,
+          3611408,
+          3611432
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_110.surname",
+      "character_id": 110,
+      "field": "surname",
+      "jp": "目つきの悪い警察官",
+      "source_record": {
+        "id": 110,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175936,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "目つきの悪い警察官",
+        "given": "ＮＰＣ１７５",
+        "string_offsets": [
+          3610216,
+          3611408,
+          3611432
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_110.given",
+      "character_id": 110,
+      "field": "given",
+      "jp": "ＮＰＣ１７５",
+      "source_record": {
+        "id": 110,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175936,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "目つきの悪い警察官",
+        "given": "ＮＰＣ１７５",
+        "string_offsets": [
+          3610216,
+          3611408,
+          3611432
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_111.display",
+      "character_id": 111,
+      "field": "display",
+      "jp": "おばさん",
+      "source_record": {
+        "id": 111,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175956,
+        "flags": 65551,
+        "display": "おばさん",
+        "surname": "疲れきったおばさん",
+        "given": "ＮＰＣ１７６",
+        "string_offsets": [
+          3611448,
+          3611472,
+          3611496
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_111.surname",
+      "character_id": 111,
+      "field": "surname",
+      "jp": "疲れきったおばさん",
+      "source_record": {
+        "id": 111,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175956,
+        "flags": 65551,
+        "display": "おばさん",
+        "surname": "疲れきったおばさん",
+        "given": "ＮＰＣ１７６",
+        "string_offsets": [
+          3611448,
+          3611472,
+          3611496
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_111.given",
+      "character_id": 111,
+      "field": "given",
+      "jp": "ＮＰＣ１７６",
+      "source_record": {
+        "id": 111,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175956,
+        "flags": 65551,
+        "display": "おばさん",
+        "surname": "疲れきったおばさん",
+        "given": "ＮＰＣ１７６",
+        "string_offsets": [
+          3611448,
+          3611472,
+          3611496
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_112.display",
+      "character_id": 112,
+      "field": "display",
+      "jp": "おばあさん",
+      "source_record": {
+        "id": 112,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175976,
+        "flags": 65551,
+        "display": "おばあさん",
+        "surname": "肝の太いおばあさん",
+        "given": "ＮＰＣ１７７",
+        "string_offsets": [
+          3611512,
+          3611536,
+          3611560
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_112.surname",
+      "character_id": 112,
+      "field": "surname",
+      "jp": "肝の太いおばあさん",
+      "source_record": {
+        "id": 112,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175976,
+        "flags": 65551,
+        "display": "おばあさん",
+        "surname": "肝の太いおばあさん",
+        "given": "ＮＰＣ１７７",
+        "string_offsets": [
+          3611512,
+          3611536,
+          3611560
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_112.given",
+      "character_id": 112,
+      "field": "given",
+      "jp": "ＮＰＣ１７７",
+      "source_record": {
+        "id": 112,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175976,
+        "flags": 65551,
+        "display": "おばあさん",
+        "surname": "肝の太いおばあさん",
+        "given": "ＮＰＣ１７７",
+        "string_offsets": [
+          3611512,
+          3611536,
+          3611560
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_113.display",
+      "character_id": 113,
+      "field": "display",
+      "jp": "じいさん",
+      "source_record": {
+        "id": 113,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175996,
+        "flags": 65551,
+        "display": "じいさん",
+        "surname": "耐え忍ぶじいさん",
+        "given": "ＮＰＣ１７８",
+        "string_offsets": [
+          3611576,
+          3611600,
+          3611624
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_113.surname",
+      "character_id": 113,
+      "field": "surname",
+      "jp": "耐え忍ぶじいさん",
+      "source_record": {
+        "id": 113,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175996,
+        "flags": 65551,
+        "display": "じいさん",
+        "surname": "耐え忍ぶじいさん",
+        "given": "ＮＰＣ１７８",
+        "string_offsets": [
+          3611576,
+          3611600,
+          3611624
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_113.given",
+      "character_id": 113,
+      "field": "given",
+      "jp": "ＮＰＣ１７８",
+      "source_record": {
+        "id": 113,
+        "executable": "SLPS_256.06",
+        "table_offset": 3175996,
+        "flags": 65551,
+        "display": "じいさん",
+        "surname": "耐え忍ぶじいさん",
+        "given": "ＮＰＣ１７８",
+        "string_offsets": [
+          3611576,
+          3611600,
+          3611624
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_114.display",
+      "character_id": 114,
+      "field": "display",
+      "jp": "サーカス団長",
+      "source_record": {
+        "id": 114,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176016,
+        "flags": 65551,
+        "display": "サーカス団長",
+        "surname": "サーカス団長",
+        "given": "ＮＰＣ１７９",
+        "string_offsets": [
+          3611640,
+          3611640,
+          3611656
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_114.surname",
+      "character_id": 114,
+      "field": "surname",
+      "jp": "サーカス団長",
+      "source_record": {
+        "id": 114,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176016,
+        "flags": 65551,
+        "display": "サーカス団長",
+        "surname": "サーカス団長",
+        "given": "ＮＰＣ１７９",
+        "string_offsets": [
+          3611640,
+          3611640,
+          3611656
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_114.given",
+      "character_id": 114,
+      "field": "given",
+      "jp": "ＮＰＣ１７９",
+      "source_record": {
+        "id": 114,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176016,
+        "flags": 65551,
+        "display": "サーカス団長",
+        "surname": "サーカス団長",
+        "given": "ＮＰＣ１７９",
+        "string_offsets": [
+          3611640,
+          3611640,
+          3611656
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_115.display",
+      "character_id": 115,
+      "field": "display",
+      "jp": "女子大生",
+      "source_record": {
+        "id": 115,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176036,
+        "flags": 65551,
+        "display": "女子大生",
+        "surname": "楽観的な女子大生",
+        "given": "ＮＰＣ１８０",
+        "string_offsets": [
+          3611672,
+          3611696,
+          3611720
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_115.surname",
+      "character_id": 115,
+      "field": "surname",
+      "jp": "楽観的な女子大生",
+      "source_record": {
+        "id": 115,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176036,
+        "flags": 65551,
+        "display": "女子大生",
+        "surname": "楽観的な女子大生",
+        "given": "ＮＰＣ１８０",
+        "string_offsets": [
+          3611672,
+          3611696,
+          3611720
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_115.given",
+      "character_id": 115,
+      "field": "given",
+      "jp": "ＮＰＣ１８０",
+      "source_record": {
+        "id": 115,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176036,
+        "flags": 65551,
+        "display": "女子大生",
+        "surname": "楽観的な女子大生",
+        "given": "ＮＰＣ１８０",
+        "string_offsets": [
+          3611672,
+          3611696,
+          3611720
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_116.display",
+      "character_id": 116,
+      "field": "display",
+      "jp": "女子大生",
+      "source_record": {
+        "id": 116,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176056,
+        "flags": 65551,
+        "display": "女子大生",
+        "surname": "独善的な女子大生",
+        "given": "ＮＰＣ１８１",
+        "string_offsets": [
+          3611672,
+          3611744,
+          3611768
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_116.surname",
+      "character_id": 116,
+      "field": "surname",
+      "jp": "独善的な女子大生",
+      "source_record": {
+        "id": 116,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176056,
+        "flags": 65551,
+        "display": "女子大生",
+        "surname": "独善的な女子大生",
+        "given": "ＮＰＣ１８１",
+        "string_offsets": [
+          3611672,
+          3611744,
+          3611768
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_116.given",
+      "character_id": 116,
+      "field": "given",
+      "jp": "ＮＰＣ１８１",
+      "source_record": {
+        "id": 116,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176056,
+        "flags": 65551,
+        "display": "女子大生",
+        "surname": "独善的な女子大生",
+        "given": "ＮＰＣ１８１",
+        "string_offsets": [
+          3611672,
+          3611744,
+          3611768
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_117.display",
+      "character_id": 117,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 117,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176076,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "気性の荒い男性",
+        "given": "ＮＰＣ１８２",
+        "string_offsets": [
+          3609536,
+          3611784,
+          3611800
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_117.surname",
+      "character_id": 117,
+      "field": "surname",
+      "jp": "気性の荒い男性",
+      "source_record": {
+        "id": 117,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176076,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "気性の荒い男性",
+        "given": "ＮＰＣ１８２",
+        "string_offsets": [
+          3609536,
+          3611784,
+          3611800
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_117.given",
+      "character_id": 117,
+      "field": "given",
+      "jp": "ＮＰＣ１８２",
+      "source_record": {
+        "id": 117,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176076,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "気性の荒い男性",
+        "given": "ＮＰＣ１８２",
+        "string_offsets": [
+          3609536,
+          3611784,
+          3611800
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_118.display",
+      "character_id": 118,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 118,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176096,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "体調の悪そうな男性",
+        "given": "ＮＰＣ１８３",
+        "string_offsets": [
+          3609536,
+          3611824,
+          3611848
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_118.surname",
+      "character_id": 118,
+      "field": "surname",
+      "jp": "体調の悪そうな男性",
+      "source_record": {
+        "id": 118,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176096,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "体調の悪そうな男性",
+        "given": "ＮＰＣ１８３",
+        "string_offsets": [
+          3609536,
+          3611824,
+          3611848
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_118.given",
+      "character_id": 118,
+      "field": "given",
+      "jp": "ＮＰＣ１８３",
+      "source_record": {
+        "id": 118,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176096,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "体調の悪そうな男性",
+        "given": "ＮＰＣ１８３",
+        "string_offsets": [
+          3609536,
+          3611824,
+          3611848
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_119.display",
+      "character_id": 119,
+      "field": "display",
+      "jp": "父親",
+      "source_record": {
+        "id": 119,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176116,
+        "flags": 65551,
+        "display": "父親",
+        "surname": "必死な顔つきの父親",
+        "given": "ＮＰＣ１８４",
+        "string_offsets": [
+          3611864,
+          3611872,
+          3611896
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_119.surname",
+      "character_id": 119,
+      "field": "surname",
+      "jp": "必死な顔つきの父親",
+      "source_record": {
+        "id": 119,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176116,
+        "flags": 65551,
+        "display": "父親",
+        "surname": "必死な顔つきの父親",
+        "given": "ＮＰＣ１８４",
+        "string_offsets": [
+          3611864,
+          3611872,
+          3611896
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_119.given",
+      "character_id": 119,
+      "field": "given",
+      "jp": "ＮＰＣ１８４",
+      "source_record": {
+        "id": 119,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176116,
+        "flags": 65551,
+        "display": "父親",
+        "surname": "必死な顔つきの父親",
+        "given": "ＮＰＣ１８４",
+        "string_offsets": [
+          3611864,
+          3611872,
+          3611896
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_120.display",
+      "character_id": 120,
+      "field": "display",
+      "jp": "母親",
+      "source_record": {
+        "id": 120,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176136,
+        "flags": 65551,
+        "display": "母親",
+        "surname": "心配そうな母親",
+        "given": "ＮＰＣ１８５",
+        "string_offsets": [
+          3611912,
+          3611920,
+          3611936
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_120.surname",
+      "character_id": 120,
+      "field": "surname",
+      "jp": "心配そうな母親",
+      "source_record": {
+        "id": 120,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176136,
+        "flags": 65551,
+        "display": "母親",
+        "surname": "心配そうな母親",
+        "given": "ＮＰＣ１８５",
+        "string_offsets": [
+          3611912,
+          3611920,
+          3611936
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_120.given",
+      "character_id": 120,
+      "field": "given",
+      "jp": "ＮＰＣ１８５",
+      "source_record": {
+        "id": 120,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176136,
+        "flags": 65551,
+        "display": "母親",
+        "surname": "心配そうな母親",
+        "given": "ＮＰＣ１８５",
+        "string_offsets": [
+          3611912,
+          3611920,
+          3611936
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_121.display",
+      "character_id": 121,
+      "field": "display",
+      "jp": "子供",
+      "source_record": {
+        "id": 121,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176156,
+        "flags": 65551,
+        "display": "子供",
+        "surname": "力なく横になる子供",
+        "given": "ＮＰＣ１８６",
+        "string_offsets": [
+          3610408,
+          3611952,
+          3611976
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_121.surname",
+      "character_id": 121,
+      "field": "surname",
+      "jp": "力なく横になる子供",
+      "source_record": {
+        "id": 121,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176156,
+        "flags": 65551,
+        "display": "子供",
+        "surname": "力なく横になる子供",
+        "given": "ＮＰＣ１８６",
+        "string_offsets": [
+          3610408,
+          3611952,
+          3611976
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_121.given",
+      "character_id": 121,
+      "field": "given",
+      "jp": "ＮＰＣ１８６",
+      "source_record": {
+        "id": 121,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176156,
+        "flags": 65551,
+        "display": "子供",
+        "surname": "力なく横になる子供",
+        "given": "ＮＰＣ１８６",
+        "string_offsets": [
+          3610408,
+          3611952,
+          3611976
+        ]
+      },
+      "classification": "NPC_marker_requires_preservation_and_runtime_classification",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_123.display",
+      "character_id": 123,
+      "field": "display",
+      "jp": "コンビニ店員",
+      "source_record": {
+        "id": 123,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176196,
+        "flags": 65551,
+        "display": "コンビニ店員",
+        "surname": "心配性なコンビニ店員",
+        "given": "コンビニ店員A",
+        "string_offsets": [
+          3612008,
+          3612032,
+          3612056
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_123.surname",
+      "character_id": 123,
+      "field": "surname",
+      "jp": "心配性なコンビニ店員",
+      "source_record": {
+        "id": 123,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176196,
+        "flags": 65551,
+        "display": "コンビニ店員",
+        "surname": "心配性なコンビニ店員",
+        "given": "コンビニ店員A",
+        "string_offsets": [
+          3612008,
+          3612032,
+          3612056
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_123.given",
+      "character_id": 123,
+      "field": "given",
+      "jp": "コンビニ店員A",
+      "source_record": {
+        "id": 123,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176196,
+        "flags": 65551,
+        "display": "コンビニ店員",
+        "surname": "心配性なコンビニ店員",
+        "given": "コンビニ店員A",
+        "string_offsets": [
+          3612008,
+          3612032,
+          3612056
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_124.display",
+      "character_id": 124,
+      "field": "display",
+      "jp": "コンビニ店員",
+      "source_record": {
+        "id": 124,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176216,
+        "flags": 65551,
+        "display": "コンビニ店員",
+        "surname": "お節介なコンビニ店員",
+        "given": "コンビニ店員B",
+        "string_offsets": [
+          3612008,
+          3612080,
+          3612104
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_124.surname",
+      "character_id": 124,
+      "field": "surname",
+      "jp": "お節介なコンビニ店員",
+      "source_record": {
+        "id": 124,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176216,
+        "flags": 65551,
+        "display": "コンビニ店員",
+        "surname": "お節介なコンビニ店員",
+        "given": "コンビニ店員B",
+        "string_offsets": [
+          3612008,
+          3612080,
+          3612104
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_124.given",
+      "character_id": 124,
+      "field": "given",
+      "jp": "コンビニ店員B",
+      "source_record": {
+        "id": 124,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176216,
+        "flags": 65551,
+        "display": "コンビニ店員",
+        "surname": "お節介なコンビニ店員",
+        "given": "コンビニ店員B",
+        "string_offsets": [
+          3612008,
+          3612080,
+          3612104
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_126.display",
+      "character_id": 126,
+      "field": "display",
+      "jp": "男性教師",
+      "source_record": {
+        "id": 126,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176256,
+        "flags": 15,
+        "display": "男性教師",
+        "surname": "男性教師",
+        "given": "男性教師",
+        "string_offsets": [
+          3612136,
+          3612136,
+          3612136
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_126.surname",
+      "character_id": 126,
+      "field": "surname",
+      "jp": "男性教師",
+      "source_record": {
+        "id": 126,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176256,
+        "flags": 15,
+        "display": "男性教師",
+        "surname": "男性教師",
+        "given": "男性教師",
+        "string_offsets": [
+          3612136,
+          3612136,
+          3612136
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_126.given",
+      "character_id": 126,
+      "field": "given",
+      "jp": "男性教師",
+      "source_record": {
+        "id": 126,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176256,
+        "flags": 15,
+        "display": "男性教師",
+        "surname": "男性教師",
+        "given": "男性教師",
+        "string_offsets": [
+          3612136,
+          3612136,
+          3612136
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_143.display",
+      "character_id": 143,
+      "field": "display",
+      "jp": "迷子",
+      "source_record": {
+        "id": 143,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176536,
+        "flags": 65551,
+        "display": "迷子",
+        "surname": "泣き叫ぶ迷子",
+        "given": "泣き叫ぶ迷子",
+        "string_offsets": [
+          3612456,
+          3612464,
+          3612464
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_143.surname",
+      "character_id": 143,
+      "field": "surname",
+      "jp": "泣き叫ぶ迷子",
+      "source_record": {
+        "id": 143,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176536,
+        "flags": 65551,
+        "display": "迷子",
+        "surname": "泣き叫ぶ迷子",
+        "given": "泣き叫ぶ迷子",
+        "string_offsets": [
+          3612456,
+          3612464,
+          3612464
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_143.given",
+      "character_id": 143,
+      "field": "given",
+      "jp": "泣き叫ぶ迷子",
+      "source_record": {
+        "id": 143,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176536,
+        "flags": 65551,
+        "display": "迷子",
+        "surname": "泣き叫ぶ迷子",
+        "given": "泣き叫ぶ迷子",
+        "string_offsets": [
+          3612456,
+          3612464,
+          3612464
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_144.display",
+      "character_id": 144,
+      "field": "display",
+      "jp": "警察官",
+      "source_record": {
+        "id": 144,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176556,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "守衛の警察官",
+        "given": "守衛の警察官",
+        "string_offsets": [
+          3610216,
+          3612480,
+          3612480
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_144.surname",
+      "character_id": 144,
+      "field": "surname",
+      "jp": "守衛の警察官",
+      "source_record": {
+        "id": 144,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176556,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "守衛の警察官",
+        "given": "守衛の警察官",
+        "string_offsets": [
+          3610216,
+          3612480,
+          3612480
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_144.given",
+      "character_id": 144,
+      "field": "given",
+      "jp": "守衛の警察官",
+      "source_record": {
+        "id": 144,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176556,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "守衛の警察官",
+        "given": "守衛の警察官",
+        "string_offsets": [
+          3610216,
+          3612480,
+          3612480
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_145.display",
+      "character_id": 145,
+      "field": "display",
+      "jp": "警察官",
+      "source_record": {
+        "id": 145,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176576,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "陽気な警察官",
+        "given": "陽気な警察官",
+        "string_offsets": [
+          3610216,
+          3612496,
+          3612496
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_145.surname",
+      "character_id": 145,
+      "field": "surname",
+      "jp": "陽気な警察官",
+      "source_record": {
+        "id": 145,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176576,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "陽気な警察官",
+        "given": "陽気な警察官",
+        "string_offsets": [
+          3610216,
+          3612496,
+          3612496
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_145.given",
+      "character_id": 145,
+      "field": "given",
+      "jp": "陽気な警察官",
+      "source_record": {
+        "id": 145,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176576,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "陽気な警察官",
+        "given": "陽気な警察官",
+        "string_offsets": [
+          3610216,
+          3612496,
+          3612496
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_146.display",
+      "character_id": 146,
+      "field": "display",
+      "jp": "警察官",
+      "source_record": {
+        "id": 146,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176596,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "内気な警察官",
+        "given": "内気な警察官",
+        "string_offsets": [
+          3610216,
+          3612512,
+          3612512
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_146.surname",
+      "character_id": 146,
+      "field": "surname",
+      "jp": "内気な警察官",
+      "source_record": {
+        "id": 146,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176596,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "内気な警察官",
+        "given": "内気な警察官",
+        "string_offsets": [
+          3610216,
+          3612512,
+          3612512
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_146.given",
+      "character_id": 146,
+      "field": "given",
+      "jp": "内気な警察官",
+      "source_record": {
+        "id": 146,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176596,
+        "flags": 65551,
+        "display": "警察官",
+        "surname": "内気な警察官",
+        "given": "内気な警察官",
+        "string_offsets": [
+          3610216,
+          3612512,
+          3612512
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_147.display",
+      "character_id": 147,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 147,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176616,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "田辺の側近",
+        "given": "田辺の側近",
+        "string_offsets": [
+          3609536,
+          3612528,
+          3612528
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_147.surname",
+      "character_id": 147,
+      "field": "surname",
+      "jp": "田辺の側近",
+      "source_record": {
+        "id": 147,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176616,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "田辺の側近",
+        "given": "田辺の側近",
+        "string_offsets": [
+          3609536,
+          3612528,
+          3612528
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_147.given",
+      "character_id": 147,
+      "field": "given",
+      "jp": "田辺の側近",
+      "source_record": {
+        "id": 147,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176616,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "田辺の側近",
+        "given": "田辺の側近",
+        "string_offsets": [
+          3609536,
+          3612528,
+          3612528
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_148.display",
+      "character_id": 148,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 148,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176636,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "田辺の右腕",
+        "given": "田辺の右腕",
+        "string_offsets": [
+          3609536,
+          3612544,
+          3612544
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_148.surname",
+      "character_id": 148,
+      "field": "surname",
+      "jp": "田辺の右腕",
+      "source_record": {
+        "id": 148,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176636,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "田辺の右腕",
+        "given": "田辺の右腕",
+        "string_offsets": [
+          3609536,
+          3612544,
+          3612544
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_148.given",
+      "character_id": 148,
+      "field": "given",
+      "jp": "田辺の右腕",
+      "source_record": {
+        "id": 148,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176636,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "田辺の右腕",
+        "given": "田辺の右腕",
+        "string_offsets": [
+          3609536,
+          3612544,
+          3612544
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_168.display",
+      "character_id": 168,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 168,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176656,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_168.surname",
+      "character_id": 168,
+      "field": "surname",
+      "jp": "男性客",
+      "source_record": {
+        "id": 168,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176656,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_168.given",
+      "character_id": 168,
+      "field": "given",
+      "jp": "男性客",
+      "source_record": {
+        "id": 168,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176656,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_169.display",
+      "character_id": 169,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 169,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176676,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_169.surname",
+      "character_id": 169,
+      "field": "surname",
+      "jp": "男性客",
+      "source_record": {
+        "id": 169,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176676,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_169.given",
+      "character_id": 169,
+      "field": "given",
+      "jp": "男性客",
+      "source_record": {
+        "id": 169,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176676,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_170.display",
+      "character_id": 170,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 170,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176696,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_170.surname",
+      "character_id": 170,
+      "field": "surname",
+      "jp": "男性客",
+      "source_record": {
+        "id": 170,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176696,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_170.given",
+      "character_id": 170,
+      "field": "given",
+      "jp": "男性客",
+      "source_record": {
+        "id": 170,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176696,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_171.display",
+      "character_id": 171,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 171,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176716,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_171.surname",
+      "character_id": 171,
+      "field": "surname",
+      "jp": "男性客",
+      "source_record": {
+        "id": 171,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176716,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_171.given",
+      "character_id": 171,
+      "field": "given",
+      "jp": "男性客",
+      "source_record": {
+        "id": 171,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176716,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_172.display",
+      "character_id": 172,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 172,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176736,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_172.surname",
+      "character_id": 172,
+      "field": "surname",
+      "jp": "男性客",
+      "source_record": {
+        "id": 172,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176736,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_172.given",
+      "character_id": 172,
+      "field": "given",
+      "jp": "男性客",
+      "source_record": {
+        "id": 172,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176736,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_173.display",
+      "character_id": 173,
+      "field": "display",
+      "jp": "男性",
+      "source_record": {
+        "id": 173,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176756,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_173.surname",
+      "character_id": 173,
+      "field": "surname",
+      "jp": "男性客",
+      "source_record": {
+        "id": 173,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176756,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_173.given",
+      "character_id": 173,
+      "field": "given",
+      "jp": "男性客",
+      "source_record": {
+        "id": 173,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176756,
+        "flags": 65551,
+        "display": "男性",
+        "surname": "男性客",
+        "given": "男性客",
+        "string_offsets": [
+          3609536,
+          3610296,
+          3610296
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_176.display",
+      "character_id": 176,
+      "field": "display",
+      "jp": "女性",
+      "source_record": {
+        "id": 176,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176776,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "女性客",
+        "given": "女性客",
+        "string_offsets": [
+          3609640,
+          3610328,
+          3610328
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_176.surname",
+      "character_id": 176,
+      "field": "surname",
+      "jp": "女性客",
+      "source_record": {
+        "id": 176,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176776,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "女性客",
+        "given": "女性客",
+        "string_offsets": [
+          3609640,
+          3610328,
+          3610328
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_176.given",
+      "character_id": 176,
+      "field": "given",
+      "jp": "女性客",
+      "source_record": {
+        "id": 176,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176776,
+        "flags": 65551,
+        "display": "女性",
+        "surname": "女性客",
+        "given": "女性客",
+        "string_offsets": [
+          3609640,
+          3610328,
+          3610328
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_177.display",
+      "character_id": 177,
+      "field": "display",
+      "jp": "酔っ払い",
+      "source_record": {
+        "id": 177,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176796,
+        "flags": 65551,
+        "display": "酔っ払い",
+        "surname": "酔っ払い",
+        "given": "酔っ払い",
+        "string_offsets": [
+          3612560,
+          3612560,
+          3612560
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_177.surname",
+      "character_id": 177,
+      "field": "surname",
+      "jp": "酔っ払い",
+      "source_record": {
+        "id": 177,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176796,
+        "flags": 65551,
+        "display": "酔っ払い",
+        "surname": "酔っ払い",
+        "given": "酔っ払い",
+        "string_offsets": [
+          3612560,
+          3612560,
+          3612560
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_177.given",
+      "character_id": 177,
+      "field": "given",
+      "jp": "酔っ払い",
+      "source_record": {
+        "id": 177,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176796,
+        "flags": 65551,
+        "display": "酔っ払い",
+        "surname": "酔っ払い",
+        "given": "酔っ払い",
+        "string_offsets": [
+          3612560,
+          3612560,
+          3612560
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_178.display",
+      "character_id": 178,
+      "field": "display",
+      "jp": "電話の相手",
+      "source_record": {
+        "id": 178,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176816,
+        "flags": 65551,
+        "display": "電話の相手",
+        "surname": "藤宮の父",
+        "given": "藤宮の父",
+        "string_offsets": [
+          3612576,
+          3612592,
+          3612592
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_178.surname",
+      "character_id": 178,
+      "field": "surname",
+      "jp": "藤宮の父",
+      "source_record": {
+        "id": 178,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176816,
+        "flags": 65551,
+        "display": "電話の相手",
+        "surname": "藤宮の父",
+        "given": "藤宮の父",
+        "string_offsets": [
+          3612576,
+          3612592,
+          3612592
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    },
+    {
+      "key": "CHAR_178.given",
+      "character_id": 178,
+      "field": "given",
+      "jp": "藤宮の父",
+      "source_record": {
+        "id": 178,
+        "executable": "SLPS_256.06",
+        "table_offset": 3176816,
+        "flags": 65551,
+        "display": "電話の相手",
+        "surname": "藤宮の父",
+        "given": "藤宮の父",
+        "string_offsets": [
+          3612576,
+          3612592,
+          3612592
+        ]
+      },
+      "classification": "descriptive_role_source",
+      "EN_target_read": false,
+      "approval": false
+    }
+  ],
+  "original_JP_ELF_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "source_queue_sha256": "e4fe4ef738a1c31e3c51a444c1db1ca557eaf235f37a27b60d4ab3003cdd6488",
+  "review_notes": [
+    "Field granularity must remain exact: detailed surname not promoted into generic display/given, NPC marker not silently replaced by sibling field.",
+    "Preserve distinct mood/personality/apparent condition; 苦しそう/疲れた様子/心配そう do not prove diagnosis, imminent death or unseen cause.",
+    "独善的 is self-righteous; 投げやり is apathetic/resigned; 肝の太い concerns boldness, not physical size. These are JP reading notes, not approved new target strings.",
+    "Limp/lying child not automatically dead or unconscious.",
+    "Context-specific 客: banquet guest decision not blanket customer replacement elsewhere.",
+    "Descriptions naming family/employer appear only in original detail fields; generic display still generic.",
+    "看護士 spelling/sex requires context rather than adding gender or modernizing unrelated original.",
+    "Current58shortened item names are authorized separate delta; do not revert or label independently rereviewed from old receipts."
+  ],
+  "approval": false,
+  "continuation": "Wait U02stable then full independentJP/US/EN review. Later G05drafts reviewed in bounded originalprefix waves; refresh original metadata and targetSHA at actual review."
+}

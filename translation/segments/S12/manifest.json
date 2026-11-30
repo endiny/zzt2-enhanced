@@ -1,0 +1,66 @@
+{
+  "segment": "S12",
+  "scene_sources": [
+    "translation/segments/S12/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S12/unmarked.json"
+  ],
+  "item_source": "translation/segments/S12/items.json",
+  "status": "draft_author_complete_independent_review_pending",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "source_sha256": {
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M2_08_00.BIN": "ea12bc467fa55f2e3ee9ff597e0e2b5468e84a33a4dcd8f0b83429393736defb",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M2_08_00.BIN": "ed102b9606fcb5335edd6b58a25cbc25a5828a546a2873b2ff307d920879b564",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "required_item_keys": [
+    "ITEM_0551",
+    "ITEM_0229",
+    "ITEM_0428",
+    "ITEM_0264"
+  ],
+  "required_document_keys": [
+    "ITEM_0229:read",
+    "ITEM_0264:read"
+  ],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0504",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    },
+    {
+      "key": "ITEM_0145",
+      "source": "translation/segments/S07/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_unconfirmed"
+    }
+  ],
+  "counts": {
+    "mes": 102,
+    "unmarked": 56,
+    "item_candidates": 4,
+    "item_fields": 8,
+    "documents": 2
+  },
+  "open_checks": [
+    "Independent complete JP-first review and separate English editorial pass.",
+    "Item pickup/use/read dispatch and the actual disc/letter relation.",
+    "Document wrapping/native page parser/419byte buffer and actual windows.",
+    "All actual branch/speaker execution and dynamic names.",
+    "Diabolical research preserves JP metaphor without positing a literal supernatural agent; context needs reviewer.",
+    "ISO2067 defaults_only_v1 is separate work; S12 not integrated or runtime-verified."
+  ],
+  "external_document_dependencies": [
+    {
+      "key": "ITEM_0145:read",
+      "source": "translation/segments/S07/items.json",
+      "binding_status": "direct_definition_data_payload_scene_access_pending"
+    }
+  ]
+}

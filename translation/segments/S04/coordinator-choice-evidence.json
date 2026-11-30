@@ -1,0 +1,86 @@
+{
+  "segment": "S04",
+  "extended_resolved": [
+    {
+      "file": "M1_05_01.BIN",
+      "call_offset": 41000,
+      "options": [
+        {
+          "record_offset": 3425648,
+          "pointer_offset": 3425652,
+          "text_offset": 3686640,
+          "jp": "追加する",
+          "raw_hex": "92c789c182b782e9",
+          "mes_id": null,
+          "file": "SLPS_256.06",
+          "key": "SLPS_256.06:record@0x00344570"
+        },
+        {
+          "record_offset": 3425680,
+          "pointer_offset": 3425684,
+          "text_offset": 3686656,
+          "jp": "やめておく",
+          "raw_hex": "82e282df82c482a882ad",
+          "mes_id": null,
+          "file": "SLPS_256.06",
+          "key": "SLPS_256.06:record@0x00344590"
+        }
+      ],
+      "option_count": 2,
+      "stack_slots_including_terminator": 0,
+      "argument_values": [
+        4470000,
+        4470032,
+        0,
+        null,
+        null,
+        null
+      ],
+      "proof": "Original constant register slice and terminator; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "code_hex": "2d2040022d2840004400063cf034c6244400073c1035e7242d400000c04b070c00000000",
+      "runtime_verified": false
+    },
+    {
+      "file": "M1_05_01.BIN",
+      "call_offset": 41304,
+      "options": [
+        {
+          "record_offset": 3425808,
+          "pointer_offset": 3425812,
+          "text_offset": 3686776,
+          "jp": "料理する",
+          "raw_hex": "97bf979d82b782e9",
+          "mes_id": null,
+          "file": "SLPS_256.06",
+          "key": "SLPS_256.06:record@0x00344610"
+        },
+        {
+          "record_offset": 3425680,
+          "pointer_offset": 3425684,
+          "text_offset": 3686656,
+          "jp": "やめておく",
+          "raw_hex": "82e282df82c482a882ad",
+          "mes_id": null,
+          "file": "SLPS_256.06",
+          "key": "SLPS_256.06:record@0x00344590"
+        }
+      ],
+      "option_count": 2,
+      "stack_slots_including_terminator": 0,
+      "argument_values": [
+        4470160,
+        4470032,
+        0,
+        null,
+        null,
+        null
+      ],
+      "proof": "Original constant register slice and terminator; record pointers resolved against each indicated overlay or ELF source file by exact bytes.",
+      "code_hex": "2d2040022d2840004400063c9035c6244400073c1035e7242d400000c04b070c00000000",
+      "runtime_verified": false
+    }
+  ],
+  "unresolved": [],
+  "runtime_verified": false,
+  "iso_written": false
+}

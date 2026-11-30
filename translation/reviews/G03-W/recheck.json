@@ -1,0 +1,61 @@
+{
+  "segment": "G03-W",
+  "reviewer": "independent C",
+  "date": "2026-11-29",
+  "status": "accepted_one_key_rechecked_no_collateral_changes",
+  "change": {
+    "finding": "G03-W-R01",
+    "key": "SLPS_256.06:record@0x003065D0",
+    "jp": "あ、これ大好きなんです\nごちそうそうさまでした",
+    "source_en": "This is my favorite.\nThank you so much!",
+    "before": "Oh, this is my favorite.\nThank you for the meal.",
+    "after": "Oh, I love this.\nThank you for the meal.",
+    "reason_ru": "Принята точность независимого рецензента: 大好き выражает сильную симпатию, не требует ранжирования favorite.",
+    "before_file_sha256": "ff29b5b6c7638e51b1863ccfda36d386ca706a3e8dda8090c0fc8b14530930ba",
+    "after_file_sha256": "900d1d8273dcaa32d84cb36705bc3de6647df6d88c319b60cd19f633be34c3fa",
+    "independent_recheck": "pending"
+  },
+  "checked_neighbor_keys": [
+    "SLPS_256.06:record@0x003065B0",
+    "SLPS_256.06:record@0x003065D0",
+    "SLPS_256.06:record@0x003065F0"
+  ],
+  "manual_verdict": "JP 大好き and gratitude reread against changed EN and both adjacent reactions. Natural I love this preserves strong liking without extra ranking; interjection, meal thanks, source typo and other manners handled consistently. No new inference/subject/command.",
+  "new_JP_and_US_42_unchanged": true,
+  "other41new_targets_and_all_non_target_row_metadata_unchanged": true,
+  "external9targets_and_full_authority_SHA_unchanged": true,
+  "manifest_SHA_unchanged": true,
+  "target_changes": [
+    "SLPS_256.06:record@0x003065D0"
+  ],
+  "source_check": {
+    "segment": "G03-W",
+    "local_entries": 42,
+    "external_authorities": 9,
+    "pointer_fields": 51,
+    "source_bindings_checked": true,
+    "encoding_blockers": [],
+    "meaning_review": "manual_separate",
+    "actual_window_layout": "pending",
+    "dynamic_expansion_buffers": "pending",
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "tests": {
+    "command": "python -B -m unittest discover -s tests -p test_global_segment_sources.py",
+    "result": "6passed after editorial change"
+  },
+  "final_canonical_sha256": {
+    "translation/segments/G03-W/messages.json": "900d1d8273dcaa32d84cb36705bc3de6647df6d88c319b60cd19f633be34c3fa",
+    "translation/segments/G03-W/manifest.json": "f88d770366609be7375b4bb461eafe3efc4ba728e5254eac76f7b8103eff527c"
+  },
+  "external_authority_sha256": {
+    "translation/segments/S04/global_dependencies.json": "cb80f1086dd0de7f4c7d344bb97b66de798ff17238a1292c6961c3700504c9d8"
+  },
+  "journal_sha256": "ce0e74df59044a84e72dc66bf7782b72358d9cad66060cba3d71e2b4737497f6",
+  "author_notes_sha256": "08c3004678a02a3dc73852671051c046046efd2c6593796da344d937987f6c21",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

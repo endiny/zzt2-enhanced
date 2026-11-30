@@ -1,0 +1,464 @@
+{
+  "segment": "S15",
+  "status": "draft",
+  "items": [
+    {
+      "key": "ITEM_0253",
+      "item_id": 253,
+      "global_table_index": 209,
+      "category": 3,
+      "model": "ITEM_0253_SHINTOMISEIYAKU_CARD_KEY.imd",
+      "record_offset": 2962612,
+      "jp": {
+        "name": "新富カードキー",
+        "description": "新富製薬でつかえるカードキー"
+      },
+      "source_en": {
+        "name": "NorCal Keycard",
+        "description": "A keycard for NorCal Pharmaceutical."
+      },
+      "target_en": {
+        "name": "Shintomi Keycard",
+        "description": "A keycard that can be used at Shintomi Pharmaceuticals."
+      },
+      "fields": {
+        "name": {
+          "offset": 3567800,
+          "pointer_offset": 2962628,
+          "jp_raw_hex": "90569578834a815b8368834c815b",
+          "source_en_offset": 3573912,
+          "source_en_pointer_offset": 2964548,
+          "source_en_raw_hex": "4e6f7243616c204b657963617264"
+        },
+        "description": {
+          "offset": 3567824,
+          "pointer_offset": 2962632,
+          "jp_raw_hex": "9056957890bb96f282c582c282a982a682e9834a815b8368834c815b",
+          "source_en_offset": 3573936,
+          "source_en_pointer_offset": 2964552,
+          "source_en_raw_hex": "41206b65796361726420666f72204e6f7243616c20506861726d61636575746963616c2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0253",
+        "item_id": 253,
+        "jp": {
+          "index": 209,
+          "item_id": 253,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2962612,
+          "name": {
+            "offset": 3567800,
+            "text": "新富カードキー",
+            "raw_hex": "90569578834a815b8368834c815b",
+            "pointer_offset": 2962628
+          },
+          "description": {
+            "offset": 3567824,
+            "text": "新富製薬でつかえるカードキー",
+            "raw_hex": "9056957890bb96f282c582c282a982a682e9834a815b8368834c815b",
+            "pointer_offset": 2962632
+          },
+          "model": {
+            "offset": 3567856,
+            "text": "ITEM_0253_SHINTOMISEIYAKU_CARD_KEY.imd",
+            "raw_hex": "4954454d5f303235335f5348494e544f4d4953454959414b555f434152445f4b45592e696d64",
+            "pointer_offset": 2962656
+          }
+        },
+        "source_en": {
+          "index": 209,
+          "item_id": 253,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2964532,
+          "name": {
+            "offset": 3573912,
+            "text": "NorCal Keycard",
+            "raw_hex": "4e6f7243616c204b657963617264",
+            "pointer_offset": 2964548
+          },
+          "description": {
+            "offset": 3573936,
+            "text": "A keycard for NorCal Pharmaceutical.",
+            "raw_hex": "41206b65796361726420666f72204e6f7243616c20506861726d61636575746963616c2e",
+            "pointer_offset": 2964552
+          },
+          "model": {
+            "offset": 3573984,
+            "text": "ITEM_0253_SHINTOMISEIYAKU_CARD_KEY.imd",
+            "raw_hex": "4954454d5f303235335f5348494e544f4d4953454959414b555f434152445f4b45592e696d64",
+            "pointer_offset": 2964576
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_06_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0434",
+      "item_id": 434,
+      "global_table_index": 319,
+      "category": 14,
+      "model": "ITEM_0434_COMPASS.imd",
+      "record_offset": 2970972,
+      "jp": {
+        "name": "新富製薬記念コンパス",
+        "description": "新富製薬の創業１０周年を祝うパーティーで\n参加者に配られた社屋型のコンパス"
+      },
+      "source_en": {
+        "name": "NorCal Compass",
+        "description": "The tenth anniversary compass designed\nafter NorCal Pharmaceutical. "
+      },
+      "target_en": {
+        "name": "Shintomi Anniversary Cmp.",
+        "description": "A compass shaped like the company building, handed out to guests at the party celebrating Shintomi Pharmaceuticals' tenth anniversary."
+      },
+      "fields": {
+        "name": {
+          "offset": 3578192,
+          "pointer_offset": 2970988,
+          "jp_raw_hex": "9056957890bb96f28b4c944f8352839383708358",
+          "source_en_offset": 3585240,
+          "source_en_pointer_offset": 2972908,
+          "source_en_raw_hex": "4e6f7243616c20436f6d70617373"
+        },
+        "description": {
+          "offset": 3578224,
+          "pointer_offset": 2970992,
+          "jp_raw_hex": "9056957890bb96f282cc916e8bc68250824f8efc944e82f08f6a82a48370815b83658342815b82c50a8e5189c18ed282c9947a82e782ea82bd8ed089ae8c5e82cc8352839383708358",
+          "source_en_offset": 3585264,
+          "source_en_pointer_offset": 2972912,
+          "source_en_raw_hex": "5468652074656e746820616e6e697665727361727920636f6d706173732064657369676e65640a6166746572204e6f7243616c20506861726d61636575746963616c2e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0434",
+        "item_id": 434,
+        "jp": {
+          "index": 319,
+          "item_id": 434,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2970972,
+          "name": {
+            "offset": 3578192,
+            "text": "新富製薬記念コンパス",
+            "raw_hex": "9056957890bb96f28b4c944f8352839383708358",
+            "pointer_offset": 2970988
+          },
+          "description": {
+            "offset": 3578224,
+            "text": "新富製薬の創業１０周年を祝うパーティーで\n参加者に配られた社屋型のコンパス",
+            "raw_hex": "9056957890bb96f282cc916e8bc68250824f8efc944e82f08f6a82a48370815b83658342815b82c50a8e5189c18ed282c9947a82e782ea82bd8ed089ae8c5e82cc8352839383708358",
+            "pointer_offset": 2970992
+          },
+          "model": {
+            "offset": 3578304,
+            "text": "ITEM_0434_COMPASS.imd",
+            "raw_hex": "4954454d5f303433345f434f4d504153532e696d64",
+            "pointer_offset": 2971016
+          }
+        },
+        "source_en": {
+          "index": 319,
+          "item_id": 434,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2972892,
+          "name": {
+            "offset": 3585240,
+            "text": "NorCal Compass",
+            "raw_hex": "4e6f7243616c20436f6d70617373",
+            "pointer_offset": 2972908
+          },
+          "description": {
+            "offset": 3585264,
+            "text": "The tenth anniversary compass designed\nafter NorCal Pharmaceutical. ",
+            "raw_hex": "5468652074656e746820616e6e697665727361727920636f6d706173732064657369676e65640a6166746572204e6f7243616c20506861726d61636575746963616c2e20",
+            "pointer_offset": 2972912
+          },
+          "model": {
+            "offset": 3585344,
+            "text": "ITEM_0434_COMPASS.imd",
+            "raw_hex": "4954454d5f303433345f434f4d504153532e696d64",
+            "pointer_offset": 2972936
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_06_00.BIN",
+        "M3_06_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0435",
+      "item_id": 435,
+      "global_table_index": 320,
+      "category": 14,
+      "model": "ITEM_0435_COMPASS.imd",
+      "record_offset": 2971048,
+      "jp": {
+        "name": "バナナコンパス",
+        "description": "バナナの置物　なぜか方位磁石のように\n北を向く不思議な置物"
+      },
+      "source_en": {
+        "name": "Banana Compass",
+        "description": "A compass designed after a monkey's \nfavorite food."
+      },
+      "target_en": {
+        "name": "Banana Compass",
+        "description": "A mysterious banana ornament that points north like a compass, for some reason."
+      },
+      "fields": {
+        "name": {
+          "offset": 3578328,
+          "pointer_offset": 2971064,
+          "jp_raw_hex": "836f836983698352839383708358",
+          "source_en_offset": 3585368,
+          "source_en_pointer_offset": 2972984,
+          "source_en_raw_hex": "42616e616e6120436f6d70617373"
+        },
+        "description": {
+          "offset": 3578352,
+          "pointer_offset": 2971068,
+          "jp_raw_hex": "836f8369836982cc927595a8814082c882ba82a995fb88ca8ea590ce82cc82e682a482c90a966b82f08cfc82ad95738e768b6382c8927595a8",
+          "source_en_offset": 3585392,
+          "source_en_pointer_offset": 2972988,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e65642061667465722061206d6f6e6b65792773200a6661766f7269746520666f6f642e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0435",
+        "item_id": 435,
+        "jp": {
+          "index": 320,
+          "item_id": 435,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971048,
+          "name": {
+            "offset": 3578328,
+            "text": "バナナコンパス",
+            "raw_hex": "836f836983698352839383708358",
+            "pointer_offset": 2971064
+          },
+          "description": {
+            "offset": 3578352,
+            "text": "バナナの置物　なぜか方位磁石のように\n北を向く不思議な置物",
+            "raw_hex": "836f8369836982cc927595a8814082c882ba82a995fb88ca8ea590ce82cc82e682a482c90a966b82f08cfc82ad95738e768b6382c8927595a8",
+            "pointer_offset": 2971068
+          },
+          "model": {
+            "offset": 3578416,
+            "text": "ITEM_0435_COMPASS.imd",
+            "raw_hex": "4954454d5f303433355f434f4d504153532e696d64",
+            "pointer_offset": 2971092
+          }
+        },
+        "source_en": {
+          "index": 320,
+          "item_id": 435,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2972968,
+          "name": {
+            "offset": 3585368,
+            "text": "Banana Compass",
+            "raw_hex": "42616e616e6120436f6d70617373",
+            "pointer_offset": 2972984
+          },
+          "description": {
+            "offset": 3585392,
+            "text": "A compass designed after a monkey's \nfavorite food.",
+            "raw_hex": "4120636f6d706173732064657369676e65642061667465722061206d6f6e6b65792773200a6661766f7269746520666f6f642e",
+            "pointer_offset": 2972988
+          },
+          "model": {
+            "offset": 3585456,
+            "text": "ITEM_0435_COMPASS.imd",
+            "raw_hex": "4954454d5f303433355f434f4d504153532e696d64",
+            "pointer_offset": 2973012
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_06_00.BIN",
+        "M3_06_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0436",
+      "item_id": 436,
+      "global_table_index": 321,
+      "category": 14,
+      "model": "ITEM_0436_COMPASS.imd",
+      "record_offset": 2971124,
+      "jp": {
+        "name": "バニーガールコンパス",
+        "description": "富坂市の有名クラブ、「アフロディーテ」の\n人気バニーガール「えみり」クンをモデルに\nしたハイグレードなコンパス"
+      },
+      "source_en": {
+        "name": "Hostess Compass",
+        "description": "A compass resembling \"Emily.\" A hostess\nat Del Ray's famous club \"Aphrodite.\""
+      },
+      "target_en": {
+        "name": "Bunny Girl Cmp.",
+        "description": "A high-grade compass modeled on Emiri, a popular bunny girl at Aphrodite, a famous club in Tomisaka."
+      },
+      "fields": {
+        "name": {
+          "offset": 3578448,
+          "pointer_offset": 2971140,
+          "jp_raw_hex": "836f836a815b834b815b838b8352839383708358",
+          "source_en_offset": 3585488,
+          "source_en_pointer_offset": 2973060,
+          "source_en_raw_hex": "486f737465737320436f6d70617373"
+        },
+        "description": {
+          "offset": 3578480,
+          "pointer_offset": 2971144,
+          "jp_raw_hex": "95788de28e7382cc974c96bc834e838983758141817583418374838d83668342815b8365817682cc0a906c8b43836f836a815b834b815b838b817582a682dd82e88176834e839382f083828366838b82c90a82b582bd836e8343834f838c815b836882c88352839383708358",
+          "source_en_offset": 3585504,
+          "source_en_pointer_offset": 2973064,
+          "source_en_raw_hex": "4120636f6d7061737320726573656d626c696e672022456d696c792e22204120686f73746573730a61742044656c2052617927732066616d6f757320636c75622022417068726f646974652e22"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0436",
+        "item_id": 436,
+        "jp": {
+          "index": 321,
+          "item_id": 436,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971124,
+          "name": {
+            "offset": 3578448,
+            "text": "バニーガールコンパス",
+            "raw_hex": "836f836a815b834b815b838b8352839383708358",
+            "pointer_offset": 2971140
+          },
+          "description": {
+            "offset": 3578480,
+            "text": "富坂市の有名クラブ、「アフロディーテ」の\n人気バニーガール「えみり」クンをモデルに\nしたハイグレードなコンパス",
+            "raw_hex": "95788de28e7382cc974c96bc834e838983758141817583418374838d83668342815b8365817682cc0a906c8b43836f836a815b834b815b838b817582a682dd82e88176834e839382f083828366838b82c90a82b582bd836e8343834f838c815b836882c88352839383708358",
+            "pointer_offset": 2971144
+          },
+          "model": {
+            "offset": 3578592,
+            "text": "ITEM_0436_COMPASS.imd",
+            "raw_hex": "4954454d5f303433365f434f4d504153532e696d64",
+            "pointer_offset": 2971168
+          }
+        },
+        "source_en": {
+          "index": 321,
+          "item_id": 436,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973044,
+          "name": {
+            "offset": 3585488,
+            "text": "Hostess Compass",
+            "raw_hex": "486f737465737320436f6d70617373",
+            "pointer_offset": 2973060
+          },
+          "description": {
+            "offset": 3585504,
+            "text": "A compass resembling \"Emily.\" A hostess\nat Del Ray's famous club \"Aphrodite.\"",
+            "raw_hex": "4120636f6d7061737320726573656d626c696e672022456d696c792e22204120686f73746573730a61742044656c2052617927732066616d6f757320636c75622022417068726f646974652e22",
+            "pointer_offset": 2973064
+          },
+          "model": {
+            "offset": 3585584,
+            "text": "ITEM_0436_COMPASS.imd",
+            "raw_hex": "4954454d5f303433365f434f4d504153532e696d64",
+            "pointer_offset": 2973088
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_06_00.BIN",
+        "M3_06_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    }
+  ],
+  "documents": [],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0004",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0131",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0600",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0510",
+      "source": "translation/segments/S07/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0534",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0015",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0025",
+      "source": "translation/segments/S13/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    }
+  ],
+  "runtime_verified": false
+}

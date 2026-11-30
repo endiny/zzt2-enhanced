@@ -1,0 +1,1862 @@
+{
+  "segment": "S13",
+  "status": "draft",
+  "items": [
+    {
+      "key": "ITEM_0546",
+      "item_id": 546,
+      "global_table_index": 47,
+      "category": 1,
+      "model": "item_0546_coat_h_pl01_map.imd",
+      "record_offset": 2950300,
+      "jp": {
+        "name": "スカジャン",
+        "description": "背中の竜虎が騒々しい\n特定の人に人気の高い上着"
+      },
+      "source_en": {
+        "name": "Team Jacket",
+        "description": "A zip-up jacket with a tiger and\ndragon print on the back. "
+      },
+      "target_en": {
+        "name": "Souvenir Jacket",
+        "description": "A jacket with a garish dragon and tiger on the back, popular with a certain crowd."
+      },
+      "fields": {
+        "name": {
+          "offset": 3551840,
+          "pointer_offset": 2950316,
+          "jp_raw_hex": "8358834a835783838393",
+          "source_en_offset": 3556768,
+          "source_en_pointer_offset": 2952236,
+          "source_en_raw_hex": "5465616d204a61636b6574"
+        },
+        "description": {
+          "offset": 3551856,
+          "pointer_offset": 2950320,
+          "jp_raw_hex": "9477928682cc97b38cd582aa919b815882b582a20a93c192e882cc906c82c9906c8b4382cc8d8282a28fe39285",
+          "source_en_offset": 3556784,
+          "source_en_pointer_offset": 2952240,
+          "source_en_raw_hex": "41207a69702d7570206a61636b65742077697468206120746967657220616e640a647261676f6e207072696e74206f6e20746865206261636b2e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0546",
+        "item_id": 546,
+        "jp": {
+          "index": 47,
+          "item_id": 546,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2950300,
+          "name": {
+            "offset": 3551840,
+            "text": "スカジャン",
+            "raw_hex": "8358834a835783838393",
+            "pointer_offset": 2950316
+          },
+          "description": {
+            "offset": 3551856,
+            "text": "背中の竜虎が騒々しい\n特定の人に人気の高い上着",
+            "raw_hex": "9477928682cc97b38cd582aa919b815882b582a20a93c192e882cc906c82c9906c8b4382cc8d8282a28fe39285",
+            "pointer_offset": 2950320
+          },
+          "model": {
+            "offset": 3551904,
+            "text": "item_0546_coat_h_pl01_map.imd",
+            "raw_hex": "6974656d5f303534365f636f61745f685f706c30315f6d61702e696d64",
+            "pointer_offset": 2950344
+          }
+        },
+        "source_en": {
+          "index": 47,
+          "item_id": 546,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2952220,
+          "name": {
+            "offset": 3556768,
+            "text": "Team Jacket",
+            "raw_hex": "5465616d204a61636b6574",
+            "pointer_offset": 2952236
+          },
+          "description": {
+            "offset": 3556784,
+            "text": "A zip-up jacket with a tiger and\ndragon print on the back. ",
+            "raw_hex": "41207a69702d7570206a61636b65742077697468206120746967657220616e640a647261676f6e207072696e74206f6e20746865206261636b2e20",
+            "pointer_offset": 2952240
+          },
+          "model": {
+            "offset": 3556848,
+            "text": "item_0546_coat_h_pl01_map.imd",
+            "raw_hex": "6974656d5f303534365f636f61745f685f706c30315f6d61702e696d64",
+            "pointer_offset": 2952264
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_02_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0516",
+      "item_id": 516,
+      "global_table_index": 117,
+      "category": 1,
+      "model": "item_0516_other_g_pl01_map.imd",
+      "record_offset": 2955620,
+      "jp": {
+        "name": "ざますメガネ",
+        "description": "教育熱心な母親が好んで使う\nふちがとがったメガネ"
+      },
+      "source_en": {
+        "name": "Red Glasses",
+        "description": "A pair of glasses sometimes used\nby education-minded mothers."
+      },
+      "target_en": {
+        "name": "Pointed Specs",
+        "description": "Pointed-frame glasses favored by mothers devoted to their children's education."
+      },
+      "fields": {
+        "name": {
+          "offset": 3559088,
+          "pointer_offset": 2955636,
+          "jp_raw_hex": "82b482dc82b78381834b836c",
+          "source_en_offset": 3564032,
+          "source_en_pointer_offset": 2957556,
+          "source_en_raw_hex": "52656420476c6173736573"
+        },
+        "description": {
+          "offset": 3559104,
+          "pointer_offset": 2955640,
+          "jp_raw_hex": "8bb388e7944d905382c895ea906582aa8d4482f182c58e6782a40a82d382bf82aa82c682aa82c182bd8381834b836c",
+          "source_en_offset": 3564048,
+          "source_en_pointer_offset": 2957560,
+          "source_en_raw_hex": "412070616972206f6620676c617373657320736f6d6574696d657320757365640a627920656475636174696f6e2d6d696e646564206d6f74686572732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0516",
+        "item_id": 516,
+        "jp": {
+          "index": 117,
+          "item_id": 516,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2955620,
+          "name": {
+            "offset": 3559088,
+            "text": "ざますメガネ",
+            "raw_hex": "82b482dc82b78381834b836c",
+            "pointer_offset": 2955636
+          },
+          "description": {
+            "offset": 3559104,
+            "text": "教育熱心な母親が好んで使う\nふちがとがったメガネ",
+            "raw_hex": "8bb388e7944d905382c895ea906582aa8d4482f182c58e6782a40a82d382bf82aa82c682aa82c182bd8381834b836c",
+            "pointer_offset": 2955640
+          },
+          "model": {
+            "offset": 3559152,
+            "text": "item_0516_other_g_pl01_map.imd",
+            "raw_hex": "6974656d5f303531365f6f746865725f675f706c30315f6d61702e696d64",
+            "pointer_offset": 2955664
+          }
+        },
+        "source_en": {
+          "index": 117,
+          "item_id": 516,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2957540,
+          "name": {
+            "offset": 3564032,
+            "text": "Red Glasses",
+            "raw_hex": "52656420476c6173736573",
+            "pointer_offset": 2957556
+          },
+          "description": {
+            "offset": 3564048,
+            "text": "A pair of glasses sometimes used\nby education-minded mothers.",
+            "raw_hex": "412070616972206f6620676c617373657320736f6d6574696d657320757365640a627920656475636174696f6e2d6d696e646564206d6f74686572732e",
+            "pointer_offset": 2957560
+          },
+          "model": {
+            "offset": 3564112,
+            "text": "item_0516_other_g_pl01_map.imd",
+            "raw_hex": "6974656d5f303531365f6f746865725f675f706c30315f6d61702e696d64",
+            "pointer_offset": 2957584
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_02_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0552",
+      "item_id": 552,
+      "global_table_index": 121,
+      "category": 1,
+      "model": "item_0552_other_k_pl01_map.imd",
+      "record_offset": 2955924,
+      "jp": {
+        "name": "トンボめがね",
+        "description": "レンズの度が強い近視用めがね"
+      },
+      "source_en": {
+        "name": "Myopia Glasses",
+        "description": "A pair of strong glasses for people\nwho are nearsighted."
+      },
+      "target_en": {
+        "name": "Dragonfly Glasses",
+        "description": "Strong prescription glasses for nearsighted people."
+      },
+      "fields": {
+        "name": {
+          "offset": 3559456,
+          "pointer_offset": 2955940,
+          "jp_raw_hex": "83678393837b82df82aa82cb",
+          "source_en_offset": 3564464,
+          "source_en_pointer_offset": 2957860,
+          "source_en_raw_hex": "4d796f70696120476c6173736573"
+        },
+        "description": {
+          "offset": 3559296,
+          "pointer_offset": 2955944,
+          "jp_raw_hex": "838c8393835982cc937882aa8bad82a28bdf8e8b977082df82aa82cb",
+          "source_en_offset": 3564480,
+          "source_en_pointer_offset": 2957864,
+          "source_en_raw_hex": "412070616972206f66207374726f6e6720676c617373657320666f722070656f706c650a77686f20617265206e656172736967687465642e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0552",
+        "item_id": 552,
+        "jp": {
+          "index": 121,
+          "item_id": 552,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2955924,
+          "name": {
+            "offset": 3559456,
+            "text": "トンボめがね",
+            "raw_hex": "83678393837b82df82aa82cb",
+            "pointer_offset": 2955940
+          },
+          "description": {
+            "offset": 3559296,
+            "text": "レンズの度が強い近視用めがね",
+            "raw_hex": "838c8393835982cc937882aa8bad82a28bdf8e8b977082df82aa82cb",
+            "pointer_offset": 2955944
+          },
+          "model": {
+            "offset": 3559472,
+            "text": "item_0552_other_k_pl01_map.imd",
+            "raw_hex": "6974656d5f303535325f6f746865725f6b5f706c30315f6d61702e696d64",
+            "pointer_offset": 2955968
+          }
+        },
+        "source_en": {
+          "index": 121,
+          "item_id": 552,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2957844,
+          "name": {
+            "offset": 3564464,
+            "text": "Myopia Glasses",
+            "raw_hex": "4d796f70696120476c6173736573",
+            "pointer_offset": 2957860
+          },
+          "description": {
+            "offset": 3564480,
+            "text": "A pair of strong glasses for people\nwho are nearsighted.",
+            "raw_hex": "412070616972206f66207374726f6e6720676c617373657320666f722070656f706c650a77686f20617265206e656172736967687465642e",
+            "pointer_offset": 2957864
+          },
+          "model": {
+            "offset": 3564544,
+            "text": "item_0552_other_k_pl01_map.imd",
+            "raw_hex": "6974656d5f303535325f6f746865725f6b5f706c30315f6d61702e696d64",
+            "pointer_offset": 2957888
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0155",
+      "item_id": 155,
+      "global_table_index": 179,
+      "category": 3,
+      "model": "item_0155_NETUSAMASHEET.imd",
+      "record_offset": 2960332,
+      "jp": {
+        "name": "冷めるシート",
+        "description": "患部の熱を吸収してくれるシート\n主に発熱した時に使われている"
+      },
+      "source_en": {
+        "name": "Icy Patch",
+        "description": "A strip that absorbs heat from inflamed\nareas. Mainly used to bring down fevers."
+      },
+      "target_en": {
+        "name": "Cooling Sheet",
+        "description": "A sheet that absorbs heat from the affected area. Mainly used for fevers."
+      },
+      "fields": {
+        "name": {
+          "offset": 3565040,
+          "pointer_offset": 2960348,
+          "jp_raw_hex": "97e282df82e98356815b8367",
+          "source_en_offset": 3570800,
+          "source_en_pointer_offset": 2962268,
+          "source_en_raw_hex": "496379205061746368"
+        },
+        "description": {
+          "offset": 3565056,
+          "pointer_offset": 2960352,
+          "jp_raw_hex": "8ab3959482cc944d82f08b7a8efb82b582c482ad82ea82e98356815b83670a8ee582c994ad944d82b582bd8e9e82c98e6782ed82ea82c482a282e9",
+          "source_en_offset": 3570816,
+          "source_en_pointer_offset": 2962272,
+          "source_en_raw_hex": "412073747269702074686174206162736f72627320686561742066726f6d20696e666c616d65640a61726561732e204d61696e6c79207573656420746f206272696e6720646f776e206665766572732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0155",
+        "item_id": 155,
+        "jp": {
+          "index": 179,
+          "item_id": 155,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2960332,
+          "name": {
+            "offset": 3565040,
+            "text": "冷めるシート",
+            "raw_hex": "97e282df82e98356815b8367",
+            "pointer_offset": 2960348
+          },
+          "description": {
+            "offset": 3565056,
+            "text": "患部の熱を吸収してくれるシート\n主に発熱した時に使われている",
+            "raw_hex": "8ab3959482cc944d82f08b7a8efb82b582c482ad82ea82e98356815b83670a8ee582c994ad944d82b582bd8e9e82c98e6782ed82ea82c482a282e9",
+            "pointer_offset": 2960352
+          },
+          "model": {
+            "offset": 3565120,
+            "text": "item_0155_NETUSAMASHEET.imd",
+            "raw_hex": "6974656d5f303135355f4e45545553414d4153484545542e696d64",
+            "pointer_offset": 2960376
+          }
+        },
+        "source_en": {
+          "index": 179,
+          "item_id": 155,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2962252,
+          "name": {
+            "offset": 3570800,
+            "text": "Icy Patch",
+            "raw_hex": "496379205061746368",
+            "pointer_offset": 2962268
+          },
+          "description": {
+            "offset": 3570816,
+            "text": "A strip that absorbs heat from inflamed\nareas. Mainly used to bring down fevers.",
+            "raw_hex": "412073747269702074686174206162736f72627320686561742066726f6d20696e666c616d65640a61726561732e204d61696e6c79207573656420746f206272696e6720646f776e206665766572732e",
+            "pointer_offset": 2962272
+          },
+          "model": {
+            "offset": 3570912,
+            "text": "item_0155_NETUSAMASHEET.imd",
+            "raw_hex": "6974656d5f303135355f4e45545553414d4153484545542e696d64",
+            "pointer_offset": 2962296
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0157",
+      "item_id": 157,
+      "global_table_index": 181,
+      "category": 3,
+      "model": "item_0157_FURAIPAN.imd",
+      "record_offset": 2960484,
+      "jp": {
+        "name": "フライパン",
+        "description": "底が深く幅が広い\n調理には欠かせない調理器具"
+      },
+      "source_en": {
+        "name": "Frying Pan ",
+        "description": "A deep, wide frying pan that\nmakes a great cooking utensil. "
+      },
+      "target_en": {
+        "name": "Frying Pan",
+        "description": "A deep, wide pan that's essential for cooking."
+      },
+      "fields": {
+        "name": {
+          "offset": 3565240,
+          "pointer_offset": 2960500,
+          "jp_raw_hex": "83748389834383708393",
+          "source_en_offset": 3571032,
+          "source_en_pointer_offset": 2962420,
+          "source_en_raw_hex": "467279696e672050616e20"
+        },
+        "description": {
+          "offset": 3565264,
+          "pointer_offset": 2960504,
+          "jp_raw_hex": "92ea82aa905b82ad959d82aa8d4c82a20a92b2979d82c982cd8c8782a982b982c882a292b2979d8aed8bef",
+          "source_en_offset": 3571056,
+          "source_en_pointer_offset": 2962424,
+          "source_en_raw_hex": "4120646565702c207769646520667279696e672070616e20746861740a6d616b6573206120677265617420636f6f6b696e67207574656e73696c2e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0157",
+        "item_id": 157,
+        "jp": {
+          "index": 181,
+          "item_id": 157,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2960484,
+          "name": {
+            "offset": 3565240,
+            "text": "フライパン",
+            "raw_hex": "83748389834383708393",
+            "pointer_offset": 2960500
+          },
+          "description": {
+            "offset": 3565264,
+            "text": "底が深く幅が広い\n調理には欠かせない調理器具",
+            "raw_hex": "92ea82aa905b82ad959d82aa8d4c82a20a92b2979d82c982cd8c8782a982b982c882a292b2979d8aed8bef",
+            "pointer_offset": 2960504
+          },
+          "model": {
+            "offset": 3565312,
+            "text": "item_0157_FURAIPAN.imd",
+            "raw_hex": "6974656d5f303135375f465552414950414e2e696d64",
+            "pointer_offset": 2960528
+          }
+        },
+        "source_en": {
+          "index": 181,
+          "item_id": 157,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2962404,
+          "name": {
+            "offset": 3571032,
+            "text": "Frying Pan ",
+            "raw_hex": "467279696e672050616e20",
+            "pointer_offset": 2962420
+          },
+          "description": {
+            "offset": 3571056,
+            "text": "A deep, wide frying pan that\nmakes a great cooking utensil. ",
+            "raw_hex": "4120646565702c207769646520667279696e672070616e20746861740a6d616b6573206120677265617420636f6f6b696e67207574656e73696c2e20",
+            "pointer_offset": 2962424
+          },
+          "model": {
+            "offset": 3571120,
+            "text": "item_0157_FURAIPAN.imd",
+            "raw_hex": "6974656d5f303135375f465552414950414e2e696d64",
+            "pointer_offset": 2962448
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0158",
+      "item_id": 158,
+      "global_table_index": 182,
+      "category": 3,
+      "model": "item_0158_HOUKI.imd",
+      "record_offset": 2960560,
+      "jp": {
+        "name": "ホウキ",
+        "description": "持ち手となる柄が長い掃除用具"
+      },
+      "source_en": {
+        "name": "Broom ",
+        "description": "A cleaning implement with a long handle."
+      },
+      "target_en": {
+        "name": "Broom",
+        "description": "A cleaning tool with a long handle."
+      },
+      "fields": {
+        "name": {
+          "offset": 3565336,
+          "pointer_offset": 2960576,
+          "jp_raw_hex": "837a8345834c",
+          "source_en_offset": 3571144,
+          "source_en_pointer_offset": 2962496,
+          "source_en_raw_hex": "42726f6f6d20"
+        },
+        "description": {
+          "offset": 3565344,
+          "pointer_offset": 2960580,
+          "jp_raw_hex": "8e9d82bf8ee882c682c882e995bf82aa92b782a2917c8f9c97708bef",
+          "source_en_offset": 3571152,
+          "source_en_pointer_offset": 2962500,
+          "source_en_raw_hex": "4120636c65616e696e6720696d706c656d656e7420776974682061206c6f6e672068616e646c652e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0158",
+        "item_id": 158,
+        "jp": {
+          "index": 182,
+          "item_id": 158,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2960560,
+          "name": {
+            "offset": 3565336,
+            "text": "ホウキ",
+            "raw_hex": "837a8345834c",
+            "pointer_offset": 2960576
+          },
+          "description": {
+            "offset": 3565344,
+            "text": "持ち手となる柄が長い掃除用具",
+            "raw_hex": "8e9d82bf8ee882c682c882e995bf82aa92b782a2917c8f9c97708bef",
+            "pointer_offset": 2960580
+          },
+          "model": {
+            "offset": 3565376,
+            "text": "item_0158_HOUKI.imd",
+            "raw_hex": "6974656d5f303135385f484f554b492e696d64",
+            "pointer_offset": 2960604
+          }
+        },
+        "source_en": {
+          "index": 182,
+          "item_id": 158,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2962480,
+          "name": {
+            "offset": 3571144,
+            "text": "Broom ",
+            "raw_hex": "42726f6f6d20",
+            "pointer_offset": 2962496
+          },
+          "description": {
+            "offset": 3571152,
+            "text": "A cleaning implement with a long handle.",
+            "raw_hex": "4120636c65616e696e6720696d706c656d656e7420776974682061206c6f6e672068616e646c652e",
+            "pointer_offset": 2962500
+          },
+          "model": {
+            "offset": 3571200,
+            "text": "item_0158_HOUKI.imd",
+            "raw_hex": "6974656d5f303135385f484f554b492e696d64",
+            "pointer_offset": 2962524
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0159",
+      "item_id": 159,
+      "global_table_index": 183,
+      "category": 3,
+      "model": "item_0159_MONOHOSI_SAO.imd",
+      "record_offset": 2960636,
+      "jp": {
+        "name": "物干し竿",
+        "description": "洗濯には欠かせない\n柄の長い物干し竿"
+      },
+      "source_en": {
+        "name": "Clothespole",
+        "description": "A long pole used for hanging\nwet clothes to dry."
+      },
+      "target_en": {
+        "name": "Clothes Pole",
+        "description": "A long pole essential for hanging laundry out to dry."
+      },
+      "fields": {
+        "name": {
+          "offset": 3565400,
+          "pointer_offset": 2960652,
+          "jp_raw_hex": "95a88ab182b58ac6",
+          "source_en_offset": 3571224,
+          "source_en_pointer_offset": 2962572,
+          "source_en_raw_hex": "436c6f74686573706f6c65"
+        },
+        "description": {
+          "offset": 3565424,
+          "pointer_offset": 2960656,
+          "jp_raw_hex": "90f491f382c982cd8c8782a982b982c882a20a95bf82cc92b782a295a88ab182b58ac6",
+          "source_en_offset": 3571248,
+          "source_en_pointer_offset": 2962576,
+          "source_en_raw_hex": "41206c6f6e6720706f6c65207573656420666f722068616e67696e670a77657420636c6f7468657320746f206472792e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0159",
+        "item_id": 159,
+        "jp": {
+          "index": 183,
+          "item_id": 159,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2960636,
+          "name": {
+            "offset": 3565400,
+            "text": "物干し竿",
+            "raw_hex": "95a88ab182b58ac6",
+            "pointer_offset": 2960652
+          },
+          "description": {
+            "offset": 3565424,
+            "text": "洗濯には欠かせない\n柄の長い物干し竿",
+            "raw_hex": "90f491f382c982cd8c8782a982b982c882a20a95bf82cc92b782a295a88ab182b58ac6",
+            "pointer_offset": 2960656
+          },
+          "model": {
+            "offset": 3565472,
+            "text": "item_0159_MONOHOSI_SAO.imd",
+            "raw_hex": "6974656d5f303135395f4d4f4e4f484f53495f53414f2e696d64",
+            "pointer_offset": 2960680
+          }
+        },
+        "source_en": {
+          "index": 183,
+          "item_id": 159,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2962556,
+          "name": {
+            "offset": 3571224,
+            "text": "Clothespole",
+            "raw_hex": "436c6f74686573706f6c65",
+            "pointer_offset": 2962572
+          },
+          "description": {
+            "offset": 3571248,
+            "text": "A long pole used for hanging\nwet clothes to dry.",
+            "raw_hex": "41206c6f6e6720706f6c65207573656420666f722068616e67696e670a77657420636c6f7468657320746f206472792e",
+            "pointer_offset": 2962576
+          },
+          "model": {
+            "offset": 3571312,
+            "text": "item_0159_MONOHOSI_SAO.imd",
+            "raw_hex": "6974656d5f303135395f4d4f4e4f484f53495f53414f2e696d64",
+            "pointer_offset": 2962600
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0160",
+      "item_id": 160,
+      "global_table_index": 184,
+      "category": 3,
+      "model": "item_0160_OURU.imd",
+      "record_offset": 2960712,
+      "jp": {
+        "name": "オール",
+        "description": "ボートの推進力を生み出す\n先に幅広の水掻きがついた長い棒"
+      },
+      "source_en": {
+        "name": "Oar",
+        "description": "A long pole with a broad blade at one\nend used for rowing or steering a boat."
+      },
+      "target_en": {
+        "name": "Oar",
+        "description": "A long pole with a broad blade at one end, used to propel a boat."
+      },
+      "fields": {
+        "name": {
+          "offset": 3565504,
+          "pointer_offset": 2960728,
+          "jp_raw_hex": "8349815b838b",
+          "source_en_offset": 3571344,
+          "source_en_pointer_offset": 2962648,
+          "source_en_raw_hex": "4f6172"
+        },
+        "description": {
+          "offset": 3565520,
+          "pointer_offset": 2960732,
+          "jp_raw_hex": "837b815b836782cc9084906997cd82f090b682dd8f6f82b70a90e682c9959d8d4c82cc9085917e82ab82aa82c282a282bd92b782a2965f",
+          "source_en_offset": 3571360,
+          "source_en_pointer_offset": 2962652,
+          "source_en_raw_hex": "41206c6f6e6720706f6c65207769746820612062726f616420626c616465206174206f6e650a656e64207573656420666f7220726f77696e67206f72207374656572696e67206120626f61742e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0160",
+        "item_id": 160,
+        "jp": {
+          "index": 184,
+          "item_id": 160,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2960712,
+          "name": {
+            "offset": 3565504,
+            "text": "オール",
+            "raw_hex": "8349815b838b",
+            "pointer_offset": 2960728
+          },
+          "description": {
+            "offset": 3565520,
+            "text": "ボートの推進力を生み出す\n先に幅広の水掻きがついた長い棒",
+            "raw_hex": "837b815b836782cc9084906997cd82f090b682dd8f6f82b70a90e682c9959d8d4c82cc9085917e82ab82aa82c282a282bd92b782a2965f",
+            "pointer_offset": 2960732
+          },
+          "model": {
+            "offset": 3565584,
+            "text": "item_0160_OURU.imd",
+            "raw_hex": "6974656d5f303136305f4f5552552e696d64",
+            "pointer_offset": 2960756
+          }
+        },
+        "source_en": {
+          "index": 184,
+          "item_id": 160,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2962632,
+          "name": {
+            "offset": 3571344,
+            "text": "Oar",
+            "raw_hex": "4f6172",
+            "pointer_offset": 2962648
+          },
+          "description": {
+            "offset": 3571360,
+            "text": "A long pole with a broad blade at one\nend used for rowing or steering a boat.",
+            "raw_hex": "41206c6f6e6720706f6c65207769746820612062726f616420626c616465206174206f6e650a656e64207573656420666f7220726f77696e67206f72207374656572696e67206120626f61742e",
+            "pointer_offset": 2962652
+          },
+          "model": {
+            "offset": 3571440,
+            "text": "item_0160_OURU.imd",
+            "raw_hex": "6974656d5f303136305f4f5552552e696d64",
+            "pointer_offset": 2962676
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0184",
+      "item_id": 184,
+      "global_table_index": 190,
+      "category": 3,
+      "model": "item_0184_NODO_SPRAY.imd",
+      "record_offset": 2961168,
+      "jp": {
+        "name": "さわやかスプレー",
+        "description": "喉荒れに最適な\nさわやかミント味のスプレー"
+      },
+      "source_en": {
+        "name": "Throat Spray",
+        "description": "A refreshing, mint flavored spray\nthat is perfect for sore throats. "
+      },
+      "target_en": {
+        "name": "Throat Spray",
+        "description": "A refreshing mint-flavored spray, ideal for an irritated throat."
+      },
+      "fields": {
+        "name": {
+          "offset": 3566048,
+          "pointer_offset": 2961184,
+          "jp_raw_hex": "82b382ed82e282a983588376838c815b",
+          "source_en_offset": 3571944,
+          "source_en_pointer_offset": 2963104,
+          "source_en_raw_hex": "5468726f6174205370726179"
+        },
+        "description": {
+          "offset": 3566080,
+          "pointer_offset": 2961188,
+          "jp_raw_hex": "8d418d7282ea82c98dc5934b82c80a82b382ed82e282a9837e8393836796a182cc83588376838c815b",
+          "source_en_offset": 3571968,
+          "source_en_pointer_offset": 2963108,
+          "source_en_raw_hex": "412072656672657368696e672c206d696e7420666c61766f7265642073707261790a74686174206973207065726665637420666f7220736f7265207468726f6174732e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0184",
+        "item_id": 184,
+        "jp": {
+          "index": 190,
+          "item_id": 184,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2961168,
+          "name": {
+            "offset": 3566048,
+            "text": "さわやかスプレー",
+            "raw_hex": "82b382ed82e282a983588376838c815b",
+            "pointer_offset": 2961184
+          },
+          "description": {
+            "offset": 3566080,
+            "text": "喉荒れに最適な\nさわやかミント味のスプレー",
+            "raw_hex": "8d418d7282ea82c98dc5934b82c80a82b382ed82e282a9837e8393836796a182cc83588376838c815b",
+            "pointer_offset": 2961188
+          },
+          "model": {
+            "offset": 3566128,
+            "text": "item_0184_NODO_SPRAY.imd",
+            "raw_hex": "6974656d5f303138345f4e4f444f5f53505241592e696d64",
+            "pointer_offset": 2961212
+          }
+        },
+        "source_en": {
+          "index": 190,
+          "item_id": 184,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2963088,
+          "name": {
+            "offset": 3571944,
+            "text": "Throat Spray",
+            "raw_hex": "5468726f6174205370726179",
+            "pointer_offset": 2963104
+          },
+          "description": {
+            "offset": 3571968,
+            "text": "A refreshing, mint flavored spray\nthat is perfect for sore throats. ",
+            "raw_hex": "412072656672657368696e672c206d696e7420666c61766f7265642073707261790a74686174206973207065726665637420666f7220736f7265207468726f6174732e20",
+            "pointer_offset": 2963108
+          },
+          "model": {
+            "offset": 3572048,
+            "text": "item_0184_NODO_SPRAY.imd",
+            "raw_hex": "6974656d5f303138345f4e4f444f5f53505241592e696d64",
+            "pointer_offset": 2963132
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0192",
+      "item_id": 192,
+      "global_table_index": 193,
+      "category": 3,
+      "model": "item_0192_DANBORU.imd",
+      "record_offset": 2961396,
+      "jp": {
+        "name": "ダンボール",
+        "description": "箱としての機能を期待できそうにない\nヨレヨレの大きなダンボール"
+      },
+      "source_en": {
+        "name": "Cardboard Box",
+        "description": "A large, deformed cardboard box that\ndoesn't seem to function as a box. "
+      },
+      "target_en": {
+        "name": "Cardboard Box",
+        "description": "A large, battered cardboard box. Too limp to be much use as a box."
+      },
+      "fields": {
+        "name": {
+          "offset": 3566368,
+          "pointer_offset": 2961412,
+          "jp_raw_hex": "835f8393837b815b838b",
+          "source_en_offset": 3572272,
+          "source_en_pointer_offset": 2963332,
+          "source_en_raw_hex": "43617264626f61726420426f78"
+        },
+        "description": {
+          "offset": 3566384,
+          "pointer_offset": 2961416,
+          "jp_raw_hex": "94a082c682b582c482cc8b40945c82f08afa91d282c582ab82bb82a482c982c882a20a8388838c8388838c82cc91e582ab82c8835f8393837b815b838b",
+          "source_en_offset": 3572288,
+          "source_en_pointer_offset": 2963336,
+          "source_en_raw_hex": "41206c617267652c206465666f726d65642063617264626f61726420626f7820746861740a646f65736e2774207365656d20746f2066756e6374696f6e206173206120626f782e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0192",
+        "item_id": 192,
+        "jp": {
+          "index": 193,
+          "item_id": 192,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2961396,
+          "name": {
+            "offset": 3566368,
+            "text": "ダンボール",
+            "raw_hex": "835f8393837b815b838b",
+            "pointer_offset": 2961412
+          },
+          "description": {
+            "offset": 3566384,
+            "text": "箱としての機能を期待できそうにない\nヨレヨレの大きなダンボール",
+            "raw_hex": "94a082c682b582c482cc8b40945c82f08afa91d282c582ab82bb82a482c982c882a20a8388838c8388838c82cc91e582ab82c8835f8393837b815b838b",
+            "pointer_offset": 2961416
+          },
+          "model": {
+            "offset": 3566448,
+            "text": "item_0192_DANBORU.imd",
+            "raw_hex": "6974656d5f303139325f44414e424f52552e696d64",
+            "pointer_offset": 2961440
+          }
+        },
+        "source_en": {
+          "index": 193,
+          "item_id": 192,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2963316,
+          "name": {
+            "offset": 3572272,
+            "text": "Cardboard Box",
+            "raw_hex": "43617264626f61726420426f78",
+            "pointer_offset": 2963332
+          },
+          "description": {
+            "offset": 3572288,
+            "text": "A large, deformed cardboard box that\ndoesn't seem to function as a box. ",
+            "raw_hex": "41206c617267652c206465666f726d65642063617264626f61726420626f7820746861740a646f65736e2774207365656d20746f2066756e6374696f6e206173206120626f782e20",
+            "pointer_offset": 2963336
+          },
+          "model": {
+            "offset": 3572368,
+            "text": "item_0192_DANBORU.imd",
+            "raw_hex": "6974656d5f303139325f44414e424f52552e696d64",
+            "pointer_offset": 2963360
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0025",
+      "item_id": 25,
+      "global_table_index": 219,
+      "category": 6,
+      "model": "ITEM_0025_KAICYUU_DENTOU_B.imd",
+      "record_offset": 2963372,
+      "jp": {
+        "name": "懐中電灯",
+        "description": "水に浸かると壊れてしまう小さな電灯"
+      },
+      "source_en": {
+        "name": "Flashlight ",
+        "description": "A small flashlight that will stop\nworking if it gets wet."
+      },
+      "target_en": {
+        "name": "Flashlight",
+        "description": "A small flashlight. It will break if submerged in water."
+      },
+      "fields": {
+        "name": {
+          "offset": 3568640,
+          "pointer_offset": 2963388,
+          "jp_raw_hex": "89f9928693649394",
+          "source_en_offset": 3574848,
+          "source_en_pointer_offset": 2965308,
+          "source_en_raw_hex": "466c6173686c6967687420"
+        },
+        "description": {
+          "offset": 3568656,
+          "pointer_offset": 2963392,
+          "jp_raw_hex": "908582c9905a82a982e982c689f382ea82c482b582dc82a48fac82b382c893649394",
+          "source_en_offset": 3574864,
+          "source_en_pointer_offset": 2965312,
+          "source_en_raw_hex": "4120736d616c6c20666c6173686c6967687420746861742077696c6c2073746f700a776f726b696e672069662069742067657473207765742e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0025",
+        "item_id": 25,
+        "jp": {
+          "index": 219,
+          "item_id": 25,
+          "category": 6,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2963372,
+          "name": {
+            "offset": 3568640,
+            "text": "懐中電灯",
+            "raw_hex": "89f9928693649394",
+            "pointer_offset": 2963388
+          },
+          "description": {
+            "offset": 3568656,
+            "text": "水に浸かると壊れてしまう小さな電灯",
+            "raw_hex": "908582c9905a82a982e982c689f382ea82c482b582dc82a48fac82b382c893649394",
+            "pointer_offset": 2963392
+          },
+          "model": {
+            "offset": 3568704,
+            "text": "ITEM_0025_KAICYUU_DENTOU_B.imd",
+            "raw_hex": "4954454d5f303032355f4b4149435955555f44454e544f555f422e696d64",
+            "pointer_offset": 2963416
+          }
+        },
+        "source_en": {
+          "index": 219,
+          "item_id": 25,
+          "category": 6,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2965292,
+          "name": {
+            "offset": 3574848,
+            "text": "Flashlight ",
+            "raw_hex": "466c6173686c6967687420",
+            "pointer_offset": 2965308
+          },
+          "description": {
+            "offset": 3574864,
+            "text": "A small flashlight that will stop\nworking if it gets wet.",
+            "raw_hex": "4120736d616c6c20666c6173686c6967687420746861742077696c6c2073746f700a776f726b696e672069662069742067657473207765742e",
+            "pointer_offset": 2965312
+          },
+          "model": {
+            "offset": 3574928,
+            "text": "ITEM_0025_KAICYUU_DENTOU_B.imd",
+            "raw_hex": "4954454d5f303032355f4b4149435955555f44454e544f555f422e696d64",
+            "pointer_offset": 2965336
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN",
+        "M3_02_00.BIN",
+        "M3_02_01.BIN",
+        "M3_03_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0429",
+      "item_id": 429,
+      "global_table_index": 314,
+      "category": 14,
+      "model": "ITEM_0429_COMPASS.imd",
+      "record_offset": 2970592,
+      "jp": {
+        "name": "銀玉の狼コンパス",
+        "description": "伝説のパチプロ「銀玉の狼」の象徴である\n狼のマークが刻印された銀玉のコンパス"
+      },
+      "source_en": {
+        "name": "Therapy Ball Compass",
+        "description": "A compass designed to resemble a \nChinese therapy ball."
+      },
+      "target_en": {
+        "name": "Silver Ball Wolf Cmp.",
+        "description": "A silver-ball compass engraved with a wolf emblem, the symbol of the legendary pachinko pro known as the Silver Ball Wolf."
+      },
+      "fields": {
+        "name": {
+          "offset": 3577504,
+          "pointer_offset": 2970608,
+          "jp_raw_hex": "8be28bca82cc98548352839383708358",
+          "source_en_offset": 3584624,
+          "source_en_pointer_offset": 2972528,
+          "source_en_raw_hex": "546865726170792042616c6c20436f6d70617373"
+        },
+        "description": {
+          "offset": 3577536,
+          "pointer_offset": 2970612,
+          "jp_raw_hex": "936090e082cc837083608376838d81758be28bca82cc9854817682cc8fdb92a582c582a082e90a985482cc837d815b834e82aa8d8f88f382b382ea82bd8be28bca82cc8352839383708358",
+          "source_en_offset": 3584656,
+          "source_en_pointer_offset": 2972532,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c652061200a4368696e65736520746865726170792062616c6c2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0429",
+        "item_id": 429,
+        "jp": {
+          "index": 314,
+          "item_id": 429,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2970592,
+          "name": {
+            "offset": 3577504,
+            "text": "銀玉の狼コンパス",
+            "raw_hex": "8be28bca82cc98548352839383708358",
+            "pointer_offset": 2970608
+          },
+          "description": {
+            "offset": 3577536,
+            "text": "伝説のパチプロ「銀玉の狼」の象徴である\n狼のマークが刻印された銀玉のコンパス",
+            "raw_hex": "936090e082cc837083608376838d81758be28bca82cc9854817682cc8fdb92a582c582a082e90a985482cc837d815b834e82aa8d8f88f382b382ea82bd8be28bca82cc8352839383708358",
+            "pointer_offset": 2970612
+          },
+          "model": {
+            "offset": 3577616,
+            "text": "ITEM_0429_COMPASS.imd",
+            "raw_hex": "4954454d5f303432395f434f4d504153532e696d64",
+            "pointer_offset": 2970636
+          }
+        },
+        "source_en": {
+          "index": 314,
+          "item_id": 429,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2972512,
+          "name": {
+            "offset": 3584624,
+            "text": "Therapy Ball Compass",
+            "raw_hex": "546865726170792042616c6c20436f6d70617373",
+            "pointer_offset": 2972528
+          },
+          "description": {
+            "offset": 3584656,
+            "text": "A compass designed to resemble a \nChinese therapy ball.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c652061200a4368696e65736520746865726170792062616c6c2e",
+            "pointer_offset": 2972532
+          },
+          "model": {
+            "offset": 3584720,
+            "text": "ITEM_0429_COMPASS.imd",
+            "raw_hex": "4954454d5f303432395f434f4d504153532e696d64",
+            "pointer_offset": 2972556
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0430",
+      "item_id": 430,
+      "global_table_index": 315,
+      "category": 14,
+      "model": "ITEM_0430_COMPASS.imd",
+      "record_offset": 2970668,
+      "jp": {
+        "name": "七面鳥の丸焼きコンパス",
+        "description": "クリスマスのテーブルには欠かせない\n七面鳥の丸焼きの脚部分のコンパス"
+      },
+      "source_en": {
+        "name": "Turkey Leg Compass",
+        "description": "A compass designed after the leg \nportion of a slow-roasted turkey."
+      },
+      "target_en": {
+        "name": "Roast Turkey Cmp.",
+        "description": "A compass shaped like a roast turkey leg, an essential part of the Christmas table."
+      },
+      "fields": {
+        "name": {
+          "offset": 3577648,
+          "pointer_offset": 2970684,
+          "jp_raw_hex": "8eb596ca92b982cc8adb8fc482ab8352839383708358",
+          "source_en_offset": 3584752,
+          "source_en_pointer_offset": 2972604,
+          "source_en_raw_hex": "5475726b6579204c656720436f6d70617373"
+        },
+        "description": {
+          "offset": 3577680,
+          "pointer_offset": 2970688,
+          "jp_raw_hex": "834e838a8358837d835882cc8365815b8375838b82c982cd8c8782a982b982c882a20a8eb596ca92b982cc8adb8fc482ab82cc8b72959495aa82cc8352839383708358",
+          "source_en_offset": 3584784,
+          "source_en_pointer_offset": 2972608,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420616674657220746865206c6567200a706f7274696f6e206f66206120736c6f772d726f6173746564207475726b65792e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0430",
+        "item_id": 430,
+        "jp": {
+          "index": 315,
+          "item_id": 430,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2970668,
+          "name": {
+            "offset": 3577648,
+            "text": "七面鳥の丸焼きコンパス",
+            "raw_hex": "8eb596ca92b982cc8adb8fc482ab8352839383708358",
+            "pointer_offset": 2970684
+          },
+          "description": {
+            "offset": 3577680,
+            "text": "クリスマスのテーブルには欠かせない\n七面鳥の丸焼きの脚部分のコンパス",
+            "raw_hex": "834e838a8358837d835882cc8365815b8375838b82c982cd8c8782a982b982c882a20a8eb596ca92b982cc8adb8fc482ab82cc8b72959495aa82cc8352839383708358",
+            "pointer_offset": 2970688
+          },
+          "model": {
+            "offset": 3577760,
+            "text": "ITEM_0430_COMPASS.imd",
+            "raw_hex": "4954454d5f303433305f434f4d504153532e696d64",
+            "pointer_offset": 2970712
+          }
+        },
+        "source_en": {
+          "index": 315,
+          "item_id": 430,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2972588,
+          "name": {
+            "offset": 3584752,
+            "text": "Turkey Leg Compass",
+            "raw_hex": "5475726b6579204c656720436f6d70617373",
+            "pointer_offset": 2972604
+          },
+          "description": {
+            "offset": 3584784,
+            "text": "A compass designed after the leg \nportion of a slow-roasted turkey.",
+            "raw_hex": "4120636f6d706173732064657369676e656420616674657220746865206c6567200a706f7274696f6e206f66206120736c6f772d726f6173746564207475726b65792e",
+            "pointer_offset": 2972608
+          },
+          "model": {
+            "offset": 3584864,
+            "text": "ITEM_0430_COMPASS.imd",
+            "raw_hex": "4954454d5f303433305f434f4d504153532e696d64",
+            "pointer_offset": 2972632
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0431",
+      "item_id": 431,
+      "global_table_index": 316,
+      "category": 14,
+      "model": "ITEM_0431_COMPASS.imd",
+      "record_offset": 2970744,
+      "jp": {
+        "name": "ラッパのコンパス",
+        "description": "勇ましい音が鳴り響くラッパコンパス\nラッパのコンパスはかっこいいぞ！"
+      },
+      "source_en": {
+        "name": "Trumpet Compass",
+        "description": "A compass designed to resemble\na trumpet."
+      },
+      "target_en": {
+        "name": "Trumpet Compass",
+        "description": "It plays a bold, rousing tune. Trumpet compasses are cool!"
+      },
+      "fields": {
+        "name": {
+          "offset": 3577792,
+          "pointer_offset": 2970760,
+          "jp_raw_hex": "83898362837082cc8352839383708358",
+          "source_en_offset": 3584896,
+          "source_en_pointer_offset": 2972680,
+          "source_en_raw_hex": "5472756d70657420436f6d70617373"
+        },
+        "description": {
+          "offset": 3577824,
+          "pointer_offset": 2970764,
+          "jp_raw_hex": "974582dc82b582a289b982aa96c282e88bbf82ad83898362837083528393837083580a83898362837082cc835283938370835882cd82a982c182b182a282a282bc8149",
+          "source_en_offset": 3584912,
+          "source_en_pointer_offset": 2972684,
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c650a61207472756d7065742e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0431",
+        "item_id": 431,
+        "jp": {
+          "index": 316,
+          "item_id": 431,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2970744,
+          "name": {
+            "offset": 3577792,
+            "text": "ラッパのコンパス",
+            "raw_hex": "83898362837082cc8352839383708358",
+            "pointer_offset": 2970760
+          },
+          "description": {
+            "offset": 3577824,
+            "text": "勇ましい音が鳴り響くラッパコンパス\nラッパのコンパスはかっこいいぞ！",
+            "raw_hex": "974582dc82b582a289b982aa96c282e88bbf82ad83898362837083528393837083580a83898362837082cc835283938370835882cd82a982c182b182a282a282bc8149",
+            "pointer_offset": 2970764
+          },
+          "model": {
+            "offset": 3577904,
+            "text": "ITEM_0431_COMPASS.imd",
+            "raw_hex": "4954454d5f303433315f434f4d504153532e696d64",
+            "pointer_offset": 2970788
+          }
+        },
+        "source_en": {
+          "index": 316,
+          "item_id": 431,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2972664,
+          "name": {
+            "offset": 3584896,
+            "text": "Trumpet Compass",
+            "raw_hex": "5472756d70657420436f6d70617373",
+            "pointer_offset": 2972680
+          },
+          "description": {
+            "offset": 3584912,
+            "text": "A compass designed to resemble\na trumpet.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c650a61207472756d7065742e",
+            "pointer_offset": 2972684
+          },
+          "model": {
+            "offset": 3584960,
+            "text": "ITEM_0431_COMPASS.imd",
+            "raw_hex": "4954454d5f303433315f434f4d504153532e696d64",
+            "pointer_offset": 2972708
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_02_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0450",
+      "item_id": 450,
+      "global_table_index": 335,
+      "category": 14,
+      "model": "ITEM_0450_COMPASS.imd",
+      "record_offset": 2972188,
+      "jp": {
+        "name": "トナカイのコンパス",
+        "description": "方向音痴なサンタさんがいつも持っている\n特製コンパス　鼻の向いている方が北"
+      },
+      "source_en": {
+        "name": "Rudolph's Compass",
+        "description": "A special compass rumored to be \ncrafted and used by Saint Nick."
+      },
+      "target_en": {
+        "name": "Reindeer Compass",
+        "description": "A special compass that Santa, who has a poor sense of direction, always carries. Its nose points north."
+      },
+      "fields": {
+        "name": {
+          "offset": 3580256,
+          "pointer_offset": 2972204,
+          "jp_raw_hex": "83678369834a834382cc8352839383708358",
+          "source_en_offset": 3587216,
+          "source_en_pointer_offset": 2974124,
+          "source_en_raw_hex": "5275646f6c7068277320436f6d70617373"
+        },
+        "description": {
+          "offset": 3580288,
+          "pointer_offset": 2972208,
+          "jp_raw_hex": "95fb8cfc89b9927382c883548393835e82b382f182aa82a282c282e08e9d82c182c482a282e90a93c190bb83528393837083588140954082cc8cfc82a282c482a282e995fb82aa966b",
+          "source_en_offset": 3587248,
+          "source_en_pointer_offset": 2974128,
+          "source_en_raw_hex": "41207370656369616c20636f6d706173732072756d6f72656420746f206265200a6372616674656420616e642075736564206279205361696e74204e69636b2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0450",
+        "item_id": 450,
+        "jp": {
+          "index": 335,
+          "item_id": 450,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972188,
+          "name": {
+            "offset": 3580256,
+            "text": "トナカイのコンパス",
+            "raw_hex": "83678369834a834382cc8352839383708358",
+            "pointer_offset": 2972204
+          },
+          "description": {
+            "offset": 3580288,
+            "text": "方向音痴なサンタさんがいつも持っている\n特製コンパス　鼻の向いている方が北",
+            "raw_hex": "95fb8cfc89b9927382c883548393835e82b382f182aa82a282c282e08e9d82c182c482a282e90a93c190bb83528393837083588140954082cc8cfc82a282c482a282e995fb82aa966b",
+            "pointer_offset": 2972208
+          },
+          "model": {
+            "offset": 3580368,
+            "text": "ITEM_0450_COMPASS.imd",
+            "raw_hex": "4954454d5f303435305f434f4d504153532e696d64",
+            "pointer_offset": 2972232
+          }
+        },
+        "source_en": {
+          "index": 335,
+          "item_id": 450,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974108,
+          "name": {
+            "offset": 3587216,
+            "text": "Rudolph's Compass",
+            "raw_hex": "5275646f6c7068277320436f6d70617373",
+            "pointer_offset": 2974124
+          },
+          "description": {
+            "offset": 3587248,
+            "text": "A special compass rumored to be \ncrafted and used by Saint Nick.",
+            "raw_hex": "41207370656369616c20636f6d706173732072756d6f72656420746f206265200a6372616674656420616e642075736564206279205361696e74204e69636b2e",
+            "pointer_offset": 2974128
+          },
+          "model": {
+            "offset": 3587328,
+            "text": "ITEM_0450_COMPASS.imd",
+            "raw_hex": "4954454d5f303435305f434f4d504153532e696d64",
+            "pointer_offset": 2974152
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0451",
+      "item_id": 451,
+      "global_table_index": 336,
+      "category": 14,
+      "model": "ITEM_0451_COMPASS.imd",
+      "record_offset": 2972264,
+      "jp": {
+        "name": "Ｒ－９Ｄコンパス",
+        "description": "最大射程３８万キロを誇る長射程タイプの\nコンパス　通称は「シューティングスター」"
+      },
+      "source_en": {
+        "name": "R-9D Compass",
+        "description": "A compass created to resemble \nthe R-9D fighter."
+      },
+      "target_en": {
+        "name": "R-9D Compass",
+        "description": "A long-range compass with a maximum firing range of 380,000 km. Nicknamed \"Shooting Star\"."
+      },
+      "fields": {
+        "name": {
+          "offset": 3580400,
+          "pointer_offset": 2972280,
+          "jp_raw_hex": "8271817c825882638352839383708358",
+          "source_en_offset": 3587352,
+          "source_en_pointer_offset": 2974200,
+          "source_en_raw_hex": "522d394420436f6d70617373"
+        },
+        "description": {
+          "offset": 3580432,
+          "pointer_offset": 2972284,
+          "jp_raw_hex": "8dc591e58ecb92f682528257969c834c838d82f08cd682e992b78ecb92f6835e8343837682cc0a8352839383708358814092ca8fcc82cd817583568385815b836583428393834f8358835e815b8176",
+          "source_en_offset": 3587376,
+          "source_en_pointer_offset": 2974204,
+          "source_en_raw_hex": "4120636f6d70617373206372656174656420746f20726573656d626c65200a74686520522d394420666967687465722e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0451",
+        "item_id": 451,
+        "jp": {
+          "index": 336,
+          "item_id": 451,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972264,
+          "name": {
+            "offset": 3580400,
+            "text": "Ｒ－９Ｄコンパス",
+            "raw_hex": "8271817c825882638352839383708358",
+            "pointer_offset": 2972280
+          },
+          "description": {
+            "offset": 3580432,
+            "text": "最大射程３８万キロを誇る長射程タイプの\nコンパス　通称は「シューティングスター」",
+            "raw_hex": "8dc591e58ecb92f682528257969c834c838d82f08cd682e992b78ecb92f6835e8343837682cc0a8352839383708358814092ca8fcc82cd817583568385815b836583428393834f8358835e815b8176",
+            "pointer_offset": 2972284
+          },
+          "model": {
+            "offset": 3580512,
+            "text": "ITEM_0451_COMPASS.imd",
+            "raw_hex": "4954454d5f303435315f434f4d504153532e696d64",
+            "pointer_offset": 2972308
+          }
+        },
+        "source_en": {
+          "index": 336,
+          "item_id": 451,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974184,
+          "name": {
+            "offset": 3587352,
+            "text": "R-9D Compass",
+            "raw_hex": "522d394420436f6d70617373",
+            "pointer_offset": 2974200
+          },
+          "description": {
+            "offset": 3587376,
+            "text": "A compass created to resemble \nthe R-9D fighter.",
+            "raw_hex": "4120636f6d70617373206372656174656420746f20726573656d626c65200a74686520522d394420666967687465722e",
+            "pointer_offset": 2974204
+          },
+          "model": {
+            "offset": 3587440,
+            "text": "ITEM_0451_COMPASS.imd",
+            "raw_hex": "4954454d5f303435315f434f4d504153532e696d64",
+            "pointer_offset": 2974228
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M3_01_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    }
+  ],
+  "documents": [],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0004",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0041",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0053",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0054",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0055",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0056",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0057",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0058",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0174",
+      "source": "translation/segments/S10/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0178",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0503",
+      "source": "translation/segments/S01/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0540",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0506",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0545",
+      "source": "translation/segments/S01/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0558",
+      "source": "translation/segments/S01/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0560",
+      "source": "translation/segments/S01/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0630",
+      "source": "translation/segments/S05/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0514",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0000",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0208",
+      "source": "translation/segments/S08/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0134",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0137",
+      "source": "translation/chapter1/items_catalog.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0063",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0111",
+      "source": "translation/segments/S01/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0015",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0119",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0037",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0249",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0121",
+      "source": "translation/segments/S03/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0109",
+      "source": "translation/segments/S01/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0128",
+      "source": "translation/segments/S01/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0406",
+      "source": "translation/segments/S01/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0418",
+      "source": "translation/segments/S08/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0432",
+      "source": "translation/segments/S08/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0059",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    }
+  ],
+  "runtime_verified": false
+}

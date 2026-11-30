@@ -1,0 +1,30 @@
+{
+  "segment": "G03-B",
+  "parent": "G03",
+  "manual_stage_ledger": true,
+  "manual_review_recording": "Records actual completed independent JP/US review, English editorial and changed-target JP rechecks; never inferred from source checks.",
+  "local_target_fields": 25,
+  "jp_meaning_review": "full_independent_complete_changed_targets_rechecked",
+  "english_editorial_review": "connected_EN_read_separately_from_static_source_checks",
+  "review_sources": [
+    "translation/reviews/G03-B/final_receipt.json"
+  ],
+  "review_receipt_sha256": {
+    "translation/reviews/G03-B/final_receipt.json": "a2007e4d856b4d0a7327c4f7202c99602433f442c35c32fdf21766c116b7ee6e"
+  },
+  "reviewed_target_file_sha256": {
+    "translation/segments/G03-B/messages.json": "3bb67b35edeef5feedbe2a746d8b7d1df1d424ceb275794eddb0e1d2a3559f28"
+  },
+  "current_manifest_sha256": "9c134d75146d654d0ae162dae10330eec2c041f737e4fb2b215ed8f84fbfeee9",
+  "source_context_file_sha256": {
+    "translation/segments/G03-B/messages.json": "3bb67b35edeef5feedbe2a746d8b7d1df1d424ceb275794eddb0e1d2a3559f28",
+    "translation/segments/G03-B/manifest.json": "9c134d75146d654d0ae162dae10330eec2c041f737e4fb2b215ed8f84fbfeee9"
+  },
+  "source_validation": "passed_exact_original_bindings_and_complete_assigned_scope",
+  "timing_status": "pending_actual_intervals_and_consumers",
+  "layout_status": "pending_actual_widths_fonts_rows_buffers_dynamic_expansion_and_page_count",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Pending/draft words in author journals and earlier receipts are history; current manual review chain is listed here. No fit/visibility/runtime approval."
+}

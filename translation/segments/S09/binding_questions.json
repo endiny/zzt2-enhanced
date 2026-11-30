@@ -1,0 +1,30 @@
+{
+  "segment": "S09",
+  "questions": [
+    {
+      "keys": [
+        "M2_04_00.BIN:record@0x0005DCA0",
+        "M2_04_00.BIN:record@0x0005DCC0",
+        "M2_04_00.BIN:record@0x0005DD00"
+      ],
+      "status": "warmer_theft_or_gift_exact_ID_pending",
+      "evidence": "JP names warmer and stolen/missing object reactions. ITEM0051 model is present, but grant/steal ID not traced."
+    },
+    {
+      "keys": [
+        "M2_04_00.BIN:record@0x0005DAE0",
+        "M2_04_00.BIN:record@0x0005DB20"
+      ],
+      "status": "crank_handle_exact_ID_pending",
+      "evidence": "JP names handle/opening machine; no grant/use request binding established."
+    },
+    {
+      "keys": [
+        "M2_04_00.BIN:record@0x0005E560",
+        "M2_04_00.BIN:record@0x0005E580"
+      ],
+      "status": "cash_register_branches_common_notifications_pending",
+      "evidence": "Open vs conscientious refusal is in JP; inventory acquisition/general UI not traced."
+    }
+  ]
+}

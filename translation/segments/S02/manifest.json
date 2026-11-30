@@ -1,0 +1,56 @@
+{
+  "segment": "S02",
+  "scene_sources": [
+    "translation/segments/S02/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S02/unmarked.json"
+  ],
+  "item_source": "translation/segments/S02/items.json",
+  "status": "draft",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false,
+  "source_hashes": "translation/segments/S02/source-hashes.json",
+  "open_checks": [
+    "Независимая JP-рецензия всех записей и редактура координатора.",
+    "Подтвердить pickup/use/read-dispatch по ID; модель не доказывает выдачу.",
+    "Связать реальные окна, ширину/высоту, динамические имена и буферы.",
+    "Два прямых вызова выбора используют ELF records; полный охват общих cooking prompts требует привязки."
+  ],
+  "required_item_keys": [
+    "ITEM_0041",
+    "ITEM_0054",
+    "ITEM_0055",
+    "ITEM_0056",
+    "ITEM_0057",
+    "ITEM_0176",
+    "ITEM_0179",
+    "ITEM_0540",
+    "ITEM_0547",
+    "ITEM_0605",
+    "ITEM_0518",
+    "ITEM_0525",
+    "ITEM_0514",
+    "ITEM_0534",
+    "ITEM_0134",
+    "ITEM_0035",
+    "ITEM_0407",
+    "ITEM_0408",
+    "ITEM_0409"
+  ],
+  "required_document_keys": [],
+  "required_inventory_ui_keys": [
+    "SLPS_256.06:record@0x00344570",
+    "SLPS_256.06:record@0x00344590",
+    "SLPS_256.06:record@0x00344610"
+  ],
+  "external_item_dependencies": [
+    "ITEM_0051",
+    "ITEM_0059",
+    "ITEM_0178",
+    "ITEM_0189",
+    "ITEM_0512"
+  ],
+  "common_source": "translation/segments/S02/common-dependencies.json"
+}

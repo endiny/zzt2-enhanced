@@ -1,0 +1,807 @@
+{
+  "segment": "G03-E",
+  "reviewer": "/root/author_t01 independent of root author",
+  "method": "AllJP first read, then US/EN records and joined report blocks manually compared. Serialization is not an automatic semantic classifier.",
+  "keys": [
+    {
+      "key": "SLPS_256.06:record@0x00335C20",
+      "jp": "洪水に関する緊急情報です。",
+      "source_en": "BREAKING NEWS: Flood alert!",
+      "target_en": "This is an emergency update on the flooding.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335C40",
+      "jp": "羽代川が決壊しました。",
+      "source_en": "The Hudson River is overflowing.",
+      "target_en": "The Haneshiro River has burst its banks.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335C60",
+      "jp": "雨量は依然として増加しており、",
+      "source_en": "Severe rain is expected to cause",
+      "target_en": "Rainfall is still increasing,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335C80",
+      "jp": "市西部が浸水し始めております。",
+      "source_en": "major flooding on west side.",
+      "target_en": "and the western part of the city is beginning to flood.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335CA0",
+      "jp": "韮沢区の浸水が加速しております。",
+      "source_en": "Downtown District being quickly",
+      "target_en": "Flooding in Nirasawa Ward is accelerating.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335CC0",
+      "jp": "至急退避をお願いいたします。",
+      "source_en": "overtaken. Evacuation advised.",
+      "target_en": "Please evacuate immediately.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335CE0",
+      "jp": "現在も雨量はとどまる所を知らず、",
+      "source_en": "FLOOD WATCH: More flooding!",
+      "target_en": "The rain is still showing no sign of stopping,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335D00",
+      "jp": "羽代川の決壊は広がる一方です。",
+      "source_en": "Torrential rainfall causing mass",
+      "target_en": "The breach in the Haneshiro River's banks continues to widen.",
+      "verdict": "correction_requested",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335D20",
+      "jp": "羽代区方面にも",
+      "source_en": "widespread flooding. Hudson",
+      "target_en": "The risk of flooding",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335D40",
+      "jp": "浸水の可能性が高まっております。",
+      "source_en": "District next in line to flood.",
+      "target_en": "is also rising in Haneshiro Ward.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335D60",
+      "jp": "市の浸水による被害は拡大中です。",
+      "source_en": "FLOOD WATCH: Flood spreading!",
+      "target_en": "Damage from flooding in the city continues to spread.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335D80",
+      "jp": "各地での住民の避難が続いており、",
+      "source_en": "Floods expand throughout city.",
+      "target_en": "Residents continue to evacuate from various areas,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335DA0",
+      "jp": "浸水地域も拡大を続けています。",
+      "source_en": "Many areas begin evacuation.",
+      "target_en": "while the flooded areas continue to expand.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335DC0",
+      "jp": "水害情報の続報です。",
+      "source_en": "FLOOD WATCH UPDATE!",
+      "target_en": "Here is an update on the flooding.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335DE0",
+      "jp": "現在、市西部がほぼ水没状態です。",
+      "source_en": "West side of city under water.",
+      "target_en": "The western part of the city is now almost completely submerged.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335E00",
+      "jp": "また地盤のゆるみによる、",
+      "source_en": "Subsidence reported due to rain.",
+      "target_en": "The ground has also loosened,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335E20",
+      "jp": "陥没事故が頻発しております。",
+      "source_en": "Stay calm, officials advise,",
+      "target_en": "causing frequent incidents of subsidence.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335E40",
+      "jp": "市民の方は、十分な注意の上、",
+      "source_en": "but evacuate immediately.",
+      "target_en": "Residents should exercise great caution",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335E60",
+      "jp": "すみやかな避難を行ってください。",
+      "source_en": "For further updates, stay tuned.",
+      "target_en": "and evacuate promptly.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335E80",
+      "jp": "水害情報の続報です。",
+      "source_en": "NEW FLOOD WATCH UPDATE!",
+      "target_en": "Here is an update on the flooding.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335EA0",
+      "jp": "現在、市西部がほぼ水没状態です。",
+      "source_en": "Rains reeking havoc on city.",
+      "target_en": "The western part of the city is now almost completely submerged.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335EC0",
+      "jp": "また雨量による河川の増水で、",
+      "source_en": "West side still under water.",
+      "target_en": "Rainfall has also caused river levels to rise,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335EE0",
+      "jp": "奥富ダムの貯水許容量も",
+      "source_en": "Level of Cascade Dam unsafe.",
+      "target_en": "and Okutomi Dam's permitted storage capacity",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335F00",
+      "jp": "限界を超えつつあるとのことです。",
+      "source_en": "Resident evacuation has begun.",
+      "target_en": "is reportedly being exceeded.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335F20",
+      "jp": "現在、富坂商業高校に、",
+      "source_en": "EVACUATION UPDATE!",
+      "target_en": "Evacuees are currently stranded",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335F40",
+      "jp": "避難民が取り残されております。",
+      "source_en": "Del Ray High School rescue",
+      "target_en": "at Tomisaka Commercial High School.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335F60",
+      "jp": "救援隊が派遣中ですが、",
+      "source_en": "operation is proving difficult.",
+      "target_en": "Rescue teams are being dispatched,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335F80",
+      "jp": "救出は困難を極めている状態です。",
+      "source_en": "Many evacuees still left.",
+      "target_en": "but rescue efforts are proving extremely difficult.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335FA0",
+      "jp": "羽代区の浸水は加速しており、",
+      "source_en": "UPDATE: Hudson District soon",
+      "target_en": "Flooding in Haneshiro Ward is accelerating,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335FC0",
+      "jp": "現在、区内に入ることは",
+      "source_en": "to be overtaken by water.",
+      "target_en": "and it is now extremely dangerous",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00335FE0",
+      "jp": "大変危険な状態となっております。",
+      "source_en": "Entering or remaining in area",
+      "target_en": "to enter the ward.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336000",
+      "jp": "至急退避を行ってください。",
+      "source_en": "is not advised.",
+      "target_en": "Please evacuate immediately.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336020",
+      "jp": "現在、富坂駅の浸水は軽度です。",
+      "source_en": "BREAKING UPDATE!",
+      "target_en": "Flooding at Tomisaka Station is currently minor.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336040",
+      "jp": "しかしこれも短時間で、",
+      "source_en": "Del Ray Station is expected to",
+      "target_en": "However, the station is expected",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336060",
+      "jp": "冠水状態になると見られています。",
+      "source_en": "have heavy flooding. Immediate",
+      "target_en": "to be inundated within a short time.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336080",
+      "jp": "周辺の方は、くれぐれも警戒の上、",
+      "source_en": "evacuation is advised.",
+      "target_en": "People nearby should exercise the utmost caution",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003360A0",
+      "jp": "退避行動にあたってください。",
+      "source_en": "Stay tuned for further updates.",
+      "target_en": "as they evacuate.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003360C0",
+      "jp": "羽代区の浸水状態は加速しており、",
+      "source_en": "REPORT UPDATE: Hudson District.",
+      "target_en": "Flooding in Haneshiro Ward is accelerating,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003360E0",
+      "jp": "現在、区内に入ることは",
+      "source_en": "Health conditions are critical",
+      "target_en": "and it is now extremely dangerous",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336100",
+      "jp": "大変危険な状態となっております。",
+      "source_en": "for evacuees from the newly",
+      "target_en": "to enter the ward.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336120",
+      "jp": "至急退避を行ってください。",
+      "source_en": "affected flood area. Be advised!",
+      "target_en": "Please evacuate immediately.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336140",
+      "jp": "また避難民の健康状態が",
+      "source_en": "If you are in this area, leave",
+      "target_en": "There are also reports that evacuees",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336160",
+      "jp": "極めて悪いとの情報もあります。",
+      "source_en": "as soon as possible.",
+      "target_en": "are in extremely poor health.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336180",
+      "jp": "梅川区で、浸水地域が増加中です。",
+      "source_en": "EVACUATION UPDATE!",
+      "target_en": "The flooded areas of Umekawa Ward are expanding.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003361A0",
+      "jp": "ほぼ全域が水没状態で、",
+      "source_en": "The Union District is largely",
+      "target_en": "Almost the entire ward is submerged,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003361C0",
+      "jp": "車での移動は困難である様子。",
+      "source_en": "under water, making driving",
+      "target_en": "making travel by car difficult.",
+      "verdict": "correction_requested",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003361E0",
+      "jp": "住民の方は救援用ヘリコプターが、",
+      "source_en": "impossible. Rescue helicopters",
+      "target_en": "Rescue helicopters are heading",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336200",
+      "jp": "浸水地域に向かっています。",
+      "source_en": "are in route. Evacuees should",
+      "target_en": "to the flooded areas to help residents.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336220",
+      "jp": "落ち着いて避難を行ってください。",
+      "source_en": "stay calm and follow a rescuer.",
+      "target_en": "Please remain calm as you evacuate.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336240",
+      "jp": "依然として雨量は衰えず、",
+      "source_en": "FLOOD WATCH: Flood spreading!",
+      "target_en": "The rain is still showing no sign of easing,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336260",
+      "jp": "市の浸水地域は広がる一方です。",
+      "source_en": "Large portions of city flooded.",
+      "target_en": "and the city's flooded areas continue to expand.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336280",
+      "jp": "被害は富坂市西部から",
+      "source_en": "West side of city under water.",
+      "target_en": "The damage is spreading from western Tomisaka",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003362A0",
+      "jp": "北部にかけて広がっております。",
+      "source_en": "Water threatening north side.",
+      "target_en": "toward the north.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003362C0",
+      "jp": "至急避難を行ってください。",
+      "source_en": "EVACUATION: North side of city.",
+      "target_en": "Please evacuate immediately.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003362E0",
+      "jp": "蓮野区の住民が退避を完了したため",
+      "source_en": "Update: Hillsdale District",
+      "target_en": "Hasuno Ward's residents have completed their evacuation,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336300",
+      "jp": "ゴーストタウンと化しております。",
+      "source_en": "evacuation has been completed.",
+      "target_en": "leaving it a ghost town.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336320",
+      "jp": "豪雨の影響により",
+      "source_en": "EMERGENCY ALERT!",
+      "target_en": "Due to the torrential rain,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336340",
+      "jp": "海岸線決壊の恐れが出てきました。",
+      "source_en": "Shoreline levees are in danger.",
+      "target_en": "there is now a risk of a breach along the coast.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336360",
+      "jp": "決壊の際は、市内全域が",
+      "source_en": "Massive amounts of water poised",
+      "target_en": "If a breach occurs, the entire city",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336380",
+      "jp": "水没する可能性があります。",
+      "source_en": "to submerge city if levees fail.",
+      "target_en": "could become submerged.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003363A0",
+      "jp": "至急富坂市より退避してください。",
+      "source_en": "Please evacuate Del Ray at once.",
+      "target_en": "Please evacuate Tomisaka immediately.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003363C0",
+      "jp": "中央区でも浸水状態が進行中。",
+      "source_en": "FLOOD WARNING: Central District!",
+      "target_en": "Flooding is also spreading in Chuo Ward.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003363E0",
+      "jp": "オフィス街の一部も水没し、",
+      "source_en": "With parts of Business District",
+      "target_en": "Part of the office district is submerged,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336400",
+      "jp": "危険な地帯となっています。",
+      "source_en": "submerged, buildings are at high",
+      "target_en": "making it a dangerous area.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336420",
+      "jp": "至急退避をお願いいたします。",
+      "source_en": "risk of collapsing. Evacuate!",
+      "target_en": "Please evacuate immediately.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336440",
+      "jp": "市内のほとんどが、",
+      "source_en": "FLOOD WATCH UPDATE!",
+      "target_en": "Most of the city",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336460",
+      "jp": "浸水の影響で停電になっています。",
+      "source_en": "The severe flooding has caused",
+      "target_en": "has lost power due to flooding.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x00336480",
+      "jp": "ライフライン復旧見込みは立たず、",
+      "source_en": "a power outage throughout city.",
+      "target_en": "There is no prospect of restoring essential services,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003364A0",
+      "jp": "救援部隊が増員されていますが、",
+      "source_en": "Additional rescue crews have ",
+      "target_en": "and although rescue teams are being reinforced,",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    },
+    {
+      "key": "SLPS_256.06:record@0x003364C0",
+      "jp": "救出は困難を極めている状態です。",
+      "source_en": "been assigned to help.",
+      "target_en": "rescue efforts remain extremely difficult.",
+      "verdict": "accepted_for_meaning_and_connected_English",
+      "manual_note": "JP read first, then complete JP/US/EN sentence/report block compared: place/time, degree, polarity, warnings, reporting uncertainty and causes retained. US rows may reflow content and are not sentence-level equivalents."
+    }
+  ],
+  "connected_blocks": [
+    {
+      "indices": [
+        0,
+        5
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00335C20",
+        "SLPS_256.06:record@0x00335C40",
+        "SLPS_256.06:record@0x00335C60",
+        "SLPS_256.06:record@0x00335C80",
+        "SLPS_256.06:record@0x00335CA0",
+        "SLPS_256.06:record@0x00335CC0"
+      ],
+      "jp_joined": "洪水に関する緊急情報です。羽代川が決壊しました。雨量は依然として増加しており、市西部が浸水し始めております。韮沢区の浸水が加速しております。至急退避をお願いいたします。",
+      "US_joined": "BREAKING NEWS: Flood alert! The Hudson River is overflowing. Severe rain is expected to cause major flooding on west side. Downtown District being quickly overtaken. Evacuation advised.",
+      "EN_joined": "This is an emergency update on the flooding. The Haneshiro River has burst its banks. Rainfall is still increasing, and the western part of the city is beginning to flood. Flooding in Nirasawa Ward is accelerating. Please evacuate immediately.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        6,
+        9
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00335CE0",
+        "SLPS_256.06:record@0x00335D00",
+        "SLPS_256.06:record@0x00335D20",
+        "SLPS_256.06:record@0x00335D40"
+      ],
+      "jp_joined": "現在も雨量はとどまる所を知らず、羽代川の決壊は広がる一方です。羽代区方面にも浸水の可能性が高まっております。",
+      "US_joined": "FLOOD WATCH: More flooding! Torrential rainfall causing mass widespread flooding. Hudson District next in line to flood.",
+      "EN_joined": "The rain is still showing no sign of stopping, The breach in the Haneshiro River's banks continues to widen. The risk of flooding is also rising in Haneshiro Ward.",
+      "verdict": "two_E_findings_apply_where_listed"
+    },
+    {
+      "indices": [
+        10,
+        12
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00335D60",
+        "SLPS_256.06:record@0x00335D80",
+        "SLPS_256.06:record@0x00335DA0"
+      ],
+      "jp_joined": "市の浸水による被害は拡大中です。各地での住民の避難が続いており、浸水地域も拡大を続けています。",
+      "US_joined": "FLOOD WATCH: Flood spreading! Floods expand throughout city. Many areas begin evacuation.",
+      "EN_joined": "Damage from flooding in the city continues to spread. Residents continue to evacuate from various areas, while the flooded areas continue to expand.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        13,
+        18
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00335DC0",
+        "SLPS_256.06:record@0x00335DE0",
+        "SLPS_256.06:record@0x00335E00",
+        "SLPS_256.06:record@0x00335E20",
+        "SLPS_256.06:record@0x00335E40",
+        "SLPS_256.06:record@0x00335E60"
+      ],
+      "jp_joined": "水害情報の続報です。現在、市西部がほぼ水没状態です。また地盤のゆるみによる、陥没事故が頻発しております。市民の方は、十分な注意の上、すみやかな避難を行ってください。",
+      "US_joined": "FLOOD WATCH UPDATE! West side of city under water. Subsidence reported due to rain. Stay calm, officials advise, but evacuate immediately. For further updates, stay tuned.",
+      "EN_joined": "Here is an update on the flooding. The western part of the city is now almost completely submerged. The ground has also loosened, causing frequent incidents of subsidence. Residents should exercise great caution and evacuate promptly.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        19,
+        23
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00335E80",
+        "SLPS_256.06:record@0x00335EA0",
+        "SLPS_256.06:record@0x00335EC0",
+        "SLPS_256.06:record@0x00335EE0",
+        "SLPS_256.06:record@0x00335F00"
+      ],
+      "jp_joined": "水害情報の続報です。現在、市西部がほぼ水没状態です。また雨量による河川の増水で、奥富ダムの貯水許容量も限界を超えつつあるとのことです。",
+      "US_joined": "NEW FLOOD WATCH UPDATE! Rains reeking havoc on city. West side still under water. Level of Cascade Dam unsafe. Resident evacuation has begun.",
+      "EN_joined": "Here is an update on the flooding. The western part of the city is now almost completely submerged. Rainfall has also caused river levels to rise, and Okutomi Dam's permitted storage capacity is reportedly being exceeded.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        24,
+        27
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00335F20",
+        "SLPS_256.06:record@0x00335F40",
+        "SLPS_256.06:record@0x00335F60",
+        "SLPS_256.06:record@0x00335F80"
+      ],
+      "jp_joined": "現在、富坂商業高校に、避難民が取り残されております。救援隊が派遣中ですが、救出は困難を極めている状態です。",
+      "US_joined": "EVACUATION UPDATE! Del Ray High School rescue operation is proving difficult. Many evacuees still left.",
+      "EN_joined": "Evacuees are currently stranded at Tomisaka Commercial High School. Rescue teams are being dispatched, but rescue efforts are proving extremely difficult.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        28,
+        31
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00335FA0",
+        "SLPS_256.06:record@0x00335FC0",
+        "SLPS_256.06:record@0x00335FE0",
+        "SLPS_256.06:record@0x00336000"
+      ],
+      "jp_joined": "羽代区の浸水は加速しており、現在、区内に入ることは大変危険な状態となっております。至急退避を行ってください。",
+      "US_joined": "UPDATE: Hudson District soon to be overtaken by water. Entering or remaining in area is not advised.",
+      "EN_joined": "Flooding in Haneshiro Ward is accelerating, and it is now extremely dangerous to enter the ward. Please evacuate immediately.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        32,
+        36
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00336020",
+        "SLPS_256.06:record@0x00336040",
+        "SLPS_256.06:record@0x00336060",
+        "SLPS_256.06:record@0x00336080",
+        "SLPS_256.06:record@0x003360A0"
+      ],
+      "jp_joined": "現在、富坂駅の浸水は軽度です。しかしこれも短時間で、冠水状態になると見られています。周辺の方は、くれぐれも警戒の上、退避行動にあたってください。",
+      "US_joined": "BREAKING UPDATE! Del Ray Station is expected to have heavy flooding. Immediate evacuation is advised. Stay tuned for further updates.",
+      "EN_joined": "Flooding at Tomisaka Station is currently minor. However, the station is expected to be inundated within a short time. People nearby should exercise the utmost caution as they evacuate.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        37,
+        42
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x003360C0",
+        "SLPS_256.06:record@0x003360E0",
+        "SLPS_256.06:record@0x00336100",
+        "SLPS_256.06:record@0x00336120",
+        "SLPS_256.06:record@0x00336140",
+        "SLPS_256.06:record@0x00336160"
+      ],
+      "jp_joined": "羽代区の浸水状態は加速しており、現在、区内に入ることは大変危険な状態となっております。至急退避を行ってください。また避難民の健康状態が極めて悪いとの情報もあります。",
+      "US_joined": "REPORT UPDATE: Hudson District. Health conditions are critical for evacuees from the newly affected flood area. Be advised! If you are in this area, leave as soon as possible.",
+      "EN_joined": "Flooding in Haneshiro Ward is accelerating, and it is now extremely dangerous to enter the ward. Please evacuate immediately. There are also reports that evacuees are in extremely poor health.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        43,
+        48
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00336180",
+        "SLPS_256.06:record@0x003361A0",
+        "SLPS_256.06:record@0x003361C0",
+        "SLPS_256.06:record@0x003361E0",
+        "SLPS_256.06:record@0x00336200",
+        "SLPS_256.06:record@0x00336220"
+      ],
+      "jp_joined": "梅川区で、浸水地域が増加中です。ほぼ全域が水没状態で、車での移動は困難である様子。住民の方は救援用ヘリコプターが、浸水地域に向かっています。落ち着いて避難を行ってください。",
+      "US_joined": "EVACUATION UPDATE! The Union District is largely under water, making driving impossible. Rescue helicopters are in route. Evacuees should stay calm and follow a rescuer.",
+      "EN_joined": "The flooded areas of Umekawa Ward are expanding. Almost the entire ward is submerged, making travel by car difficult. Rescue helicopters are heading to the flooded areas to help residents. Please remain calm as you evacuate.",
+      "verdict": "two_E_findings_apply_where_listed"
+    },
+    {
+      "indices": [
+        49,
+        55
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00336240",
+        "SLPS_256.06:record@0x00336260",
+        "SLPS_256.06:record@0x00336280",
+        "SLPS_256.06:record@0x003362A0",
+        "SLPS_256.06:record@0x003362C0",
+        "SLPS_256.06:record@0x003362E0",
+        "SLPS_256.06:record@0x00336300"
+      ],
+      "jp_joined": "依然として雨量は衰えず、市の浸水地域は広がる一方です。被害は富坂市西部から北部にかけて広がっております。至急避難を行ってください。蓮野区の住民が退避を完了したためゴーストタウンと化しております。",
+      "US_joined": "FLOOD WATCH: Flood spreading! Large portions of city flooded. West side of city under water. Water threatening north side. EVACUATION: North side of city. Update: Hillsdale District evacuation has been completed.",
+      "EN_joined": "The rain is still showing no sign of easing, and the city's flooded areas continue to expand. The damage is spreading from western Tomisaka toward the north. Please evacuate immediately. Hasuno Ward's residents have completed their evacuation, leaving it a ghost town.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        56,
+        60
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00336320",
+        "SLPS_256.06:record@0x00336340",
+        "SLPS_256.06:record@0x00336360",
+        "SLPS_256.06:record@0x00336380",
+        "SLPS_256.06:record@0x003363A0"
+      ],
+      "jp_joined": "豪雨の影響により海岸線決壊の恐れが出てきました。決壊の際は、市内全域が水没する可能性があります。至急富坂市より退避してください。",
+      "US_joined": "EMERGENCY ALERT! Shoreline levees are in danger. Massive amounts of water poised to submerge city if levees fail. Please evacuate Del Ray at once.",
+      "EN_joined": "Due to the torrential rain, there is now a risk of a breach along the coast. If a breach occurs, the entire city could become submerged. Please evacuate Tomisaka immediately.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        61,
+        64
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x003363C0",
+        "SLPS_256.06:record@0x003363E0",
+        "SLPS_256.06:record@0x00336400",
+        "SLPS_256.06:record@0x00336420"
+      ],
+      "jp_joined": "中央区でも浸水状態が進行中。オフィス街の一部も水没し、危険な地帯となっています。至急退避をお願いいたします。",
+      "US_joined": "FLOOD WARNING: Central District! With parts of Business District submerged, buildings are at high risk of collapsing. Evacuate!",
+      "EN_joined": "Flooding is also spreading in Chuo Ward. Part of the office district is submerged, making it a dangerous area. Please evacuate immediately.",
+      "verdict": "manual_connected_block_accepted"
+    },
+    {
+      "indices": [
+        65,
+        69
+      ],
+      "keys": [
+        "SLPS_256.06:record@0x00336440",
+        "SLPS_256.06:record@0x00336460",
+        "SLPS_256.06:record@0x00336480",
+        "SLPS_256.06:record@0x003364A0",
+        "SLPS_256.06:record@0x003364C0"
+      ],
+      "jp_joined": "市内のほとんどが、浸水の影響で停電になっています。ライフライン復旧見込みは立たず、救援部隊が増員されていますが、救出は困難を極めている状態です。",
+      "US_joined": "FLOOD WATCH UPDATE! The severe flooding has caused a power outage throughout city. Additional rescue crews have  been assigned to help.",
+      "EN_joined": "Most of the city has lost power due to flooding. There is no prospect of restoring essential services, and although rescue teams are being reinforced, rescue efforts remain extremely difficult.",
+      "verdict": "manual_connected_block_accepted"
+    }
+  ]
+}

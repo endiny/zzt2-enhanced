@@ -1,0 +1,29 @@
+{
+  "segment": "G05-C",
+  "status": "full36field_review_no_target_changes",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "G05-C-C01",
+      "status": "contextual_age_register_not_verified_age",
+      "keys": [
+        "CHAR_050.display",
+        "CHAR_050.surname",
+        "CHAR_050.given",
+        "CHAR_061.surname",
+        "CHAR_061.given"
+      ],
+      "reason_ru": "おばちゃん — фамильярное обозначение взрослой/немолодой женщины, не обязательная родственница. Middle-Aged и Cleaning Lady приняты как контекстные EN-эквиваленты без точного возраста, но actual age/visual identity не установлены. Evacuation label не доказывает текущую фазу игрового движения."
+    },
+    {
+      "id": "G05-C-C02",
+      "status": "literal_visibility_unknown",
+      "reason_ru": "Шесть NPC116/117 полей сохранены буквально и классифицированы. Их видимость и функциональная роль неизвестны; не объявлять их новыми именами и не заменять sibling-полем."
+    },
+    {
+      "id": "G05-C-C03",
+      "status": "consumer_layout_runtime_pending",
+      "reason_ru": "Give consumer, поле, доступность NPC, реальные ширина/буферы/globalaliases/timing не подтверждены. Подготовка этих36полей не отменяет отдельную дельту58короткихitemnames."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "scope": "First chapter playtest preparation; location/protagonist scope must be confirmed separately",
+  "item_source": "translation/chapter1/items_catalog.json",
+  "item_events_source": "translation/chapter1/banquet_item_events.json",
+  "inventory_messages_source": "translation/chapter1/inventory_messages.json",
+  "additional_item_sources": [
+    "translation/chapter1/inventory_additional_help.json",
+    "translation/chapter1/resource_item_candidates.json",
+    "translation/chapter1/unmarked_related_items.json"
+  ],
+  "scene_sources": [
+    "translation/scenes/banquet_start.json",
+    "translation/scenes/reporter_uniform.json",
+    "translation/scenes/banquet_service.json",
+    "translation/scenes/banquet_evacuation.json",
+    "translation/scenes/banquet_tasks.json",
+    "translation/scenes/banquet_look.json",
+    "translation/scenes/banquet_remaining_eve.json",
+    "translation/scenes/banquet_escape.json",
+    "translation/scenes/underground_ascent.json",
+    "translation/scenes/area01_banquet.json"
+  ],
+  "source_scopes": [
+    {
+      "key": "opening_and_banquet",
+      "status": "opening location identified by scene content",
+      "files": [
+        "M1_00_00.BIN",
+        "M1_01_00.BIN"
+      ]
+    },
+    {
+      "key": "nearby_m1_overlays",
+      "status": "same M1_01 prefix; relation to playtest boundaries requires script/scene verification",
+      "files": [
+        "M1_01_01.BIN",
+        "M1_01_05.BIN"
+      ]
+    },
+    {
+      "key": "shared_area_candidates",
+      "status": "AREA01 dialogue includes banquet personnel; not all records proven available in chapter one",
+      "files": [
+        "AREA01.BIN"
+      ]
+    }
+  ],
+  "limitations": [
+    "Prepared source text is not automatically included in an ISO.",
+    "New scene sources are not automatically included in an ISO; engine layout changes are maintained in a separate chat.",
+    "MES does not include all items, documents, UI, choices or unmarked dialogue.",
+    "Source byte order and MES numbering do not prove scene execution order.",
+    "Character and place romanizations marked proposed remain unconfirmed.",
+    "First chapter boundaries must be verified; M1 is not assumed to mean only the first location.",
+    "Meaning checks are separate from line wrapping, storage capacity and runtime checks.",
+    "A separate unmarked-text worklist remains unprocessed; MES coverage does not prove that all dialogue choices or examine text are translated.",
+    "Okutomi Water is the user-approved project brand name supported by original JP animation naming; full phonetic reading of the kanji is not asserted."
+  ],
+  "unmarked_sources": [
+    "translation/chapter1/unmarked_banquet.json",
+    "translation/chapter1/unmarked_escape.json",
+    "translation/chapter1/unmarked_ascent.json",
+    "translation/chapter1/area01_unmarked.json",
+    "translation/chapter1/area01_unmarked_shared.json"
+  ],
+  "area01_scope_source": "translation/chapter1/area01_scope.json",
+  "area01_unmarked_scope_source": "translation/chapter1/area01_unmarked_scope.json"
+}

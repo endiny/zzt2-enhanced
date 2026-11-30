@@ -1,0 +1,20 @@
+{
+  "segment": "S19",
+  "scope": "Author connected EN/JP reread, two editorial option changes; metadata correction9stackoptions vs10distinct binary stop menus.",
+  "changes": [
+    {
+      "key": "M4_03_00.BIN:record@0x00045610",
+      "jp": "この辺で罵るのをやめる",
+      "before": "Stop insulting her here.",
+      "after": "Stop insulting her at this point.",
+      "reason_ru": "この辺で обозначает момент прекращения продолжающегося разговора, не географическое here. At this point естественнее связывает вариант с текущей последовательностью оскорблений; смысл остановки и её объект сохранены."
+    },
+    {
+      "key": "M4_03_00.BIN:record@0x00045650",
+      "jp": "ぼちぼち罵るのをやめる",
+      "before": "Stop insulting her soon.",
+      "after": "Maybe it's time to stop insulting her.",
+      "reason_ru": "ぼちぼち здесь мягкое пора/пожалуй уже заканчивать. Soon звучит как обещание прекратить позднее, хотя вариант меню — прекращение текущих оскорблений. Maybe it is time сохраняет неторопливый оттенок и близость к другим нарочитым stop-вариантам, не добавляет жалости/прощения."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "stage": "author_editorial_before_independent_review",
+  "changes": [
+    {
+      "key": "AREA01.BIN:MES_NPC155_A01_016_VTALK",
+      "jp": "うーん　ちょっと　もたついてたみたいだね",
+      "source_en": "Hmm, you were a little slow.",
+      "before": "Hmm, you were a little slow.",
+      "after": "Hmm, you seem to have taken a little while.",
+      "reason": "Restore tentativeみたい about slow progress."
+    },
+    {
+      "key": "AREA01.BIN:MES_NPC155_A01_023_VTALK",
+      "jp": "大丈夫かい？\n何度か飛び降りてたみたいだけど",
+      "source_en": "Are you alright?\nYou were jumping off several times.",
+      "before": "Are you alright?\nYou were jumping off several times.",
+      "after": "Are you all right?\nIt looked like you jumped down a few times.",
+      "reason": "Restore source tentative appearance and jumping down."
+    },
+    {
+      "key": "AREA01.BIN:MES_NPC157_A01_021_VTALK",
+      "jp": "失礼しました",
+      "source_en": "Excuse me... ",
+      "before": "Excuse me...",
+      "after": "My apologies.",
+      "reason": "失礼しました is apology for what just happened, not prospective excuse me."
+    },
+    {
+      "key": "AREA01.BIN:MES_NPC158_A01_001_VTALK",
+      "jp": "ほらほら　服を乾かさないと！",
+      "source_en": "Come on! \nLet's get your clothes dry!",
+      "before": "Come on! \nLet's get your clothes dry!",
+      "after": "Come on, you need to dry your clothes!",
+      "reason": "JP obligation to dry clothes, no invented shared action in Let us."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_030_EVE",
+      "jp": "だ　大丈夫ですか…？",
+      "source_en": "...Are you all right?",
+      "before": "...Are you all right?",
+      "after": "A-Are you all right...?",
+      "reason": "Restore source stammer and hesitant concern."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_192_EVE",
+      "jp": "失礼しました",
+      "source_en": "Excuse me. ",
+      "before": "Excuse me.",
+      "after": "My apologies.",
+      "reason": "Source past apology; no new event inferred."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_164_EVE",
+      "jp": "よっし　スタンプを押すからね",
+      "source_en": "Well done. \nI'll give you a stamp.",
+      "before": "Well done. \nI'll give you a stamp.",
+      "after": "All right!\nI'll give you a stamp.",
+      "reason": "よっし is an exclamation, no extra performance evaluation required."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_051_EVE",
+      "jp": "ジオくんに叫んでみてください",
+      "source_en": "Shout to get Geo's attention.",
+      "before": "Shout to get Geo's attention.",
+      "after": "Try shouting to Geo.",
+      "reason": "Preserve try instruction, purpose already given by previous record."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_045_EVE",
+      "jp": "こっちこっち　こっちに来てよー！",
+      "source_en": "Please, come over here.",
+      "before": "Please, come over here.",
+      "after": "Over here! Over here!\nCome over here!",
+      "reason": "Restore deliberate repeated calls to draw player toward mascot."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_200_EVE",
+      "jp": "よくここまで来たね",
+      "source_en": "Way to go. ",
+      "before": "Way to go.",
+      "after": "You did well to make it this far.",
+      "reason": "Restore explicit reaching this far rather than generic praise."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_167_EVE",
+      "jp": "それじゃあ　スタンプを押すからね",
+      "source_en": "Here's your stamp. ",
+      "before": "Here's your stamp.",
+      "after": "All right, I'll give you a stamp.",
+      "reason": "Source says stamp action next; no physical stamp handover inferred."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_202_EVE",
+      "jp": "こっちこっち　ここまで来てよー",
+      "source_en": "Come over here.",
+      "before": "Come over here.",
+      "after": "Over here! Come all the way over here!",
+      "reason": "Restore call and reaching speaker location."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_085_EVE",
+      "jp": "物にしがみついて[C,14]左スティック[C,15]を動かすと\n「しがみつき移動」することができます",
+      "source_en": "Move the [C,14]left analog stick[C,15] while \nclinging to \"Move and Cling\".",
+      "before": "Move the [C,14]left analog stick[C,15] while \nclinging to \"Move and Cling\".",
+      "after": "Cling to an object and move the [C,14]left analog stick[C,15]\nto \"Move While Clinging.\"",
+      "reason": "Restore object/action and natural source mode title; exact commands preserved."
+    },
+    {
+      "key": "M1_99_00.BIN:MES_01_99_00_170_EVE",
+      "jp": "その部屋は体験済みですよ",
+      "source_en": "You've already been to that room.",
+      "before": "You've already been to that room.",
+      "after": "You've already completed that room.",
+      "reason": "体験済み means simulation already completed, not merely visited."
+    },
+    {
+      "key": "AREA01.BIN:record@0x00014BE0",
+      "jp": "いい調子だね\nいよいよ２階の部屋に挑戦だね",
+      "source_en": "You're doing well. You can now \nchallenge rooms on the secound floor.",
+      "before": "You're doing well.\nIt's finally time to take on the rooms upstairs.",
+      "after": "You're doing well.\nIt's finally time to take on the second-floor rooms.",
+      "reason": "Keep explicit second-floor designation rather than only upstairs."
+    }
+  ],
+  "note": "Also restored original arrow at record14E50 after sourcechecker caught its omission; current target preserves sourceglyph."
+}

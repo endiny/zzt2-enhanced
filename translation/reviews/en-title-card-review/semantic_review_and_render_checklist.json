@@ -1,0 +1,94 @@
+{
+  "status": "semantic_review_prepared_graphic_candidate_pending",
+  "labels": 3,
+  "existing_project_title": [
+    {
+      "path": "translation\\catalogs\\en\\dialogue\\intro_probe.po",
+      "sha256": "2594436ab9b215c8e1eae1b5e1b004e3788d65d7499c4fc7e016c17a817d2c8a",
+      "key": "dialogue/intro_probe::MCMENU_CARD_34",
+      "jp": "絶体絶命都市２",
+      "en": "Zettai Zetsumei Toshi 2"
+    },
+    {
+      "path": "translation\\catalogs\\en\\dialogue\\intro_probe.po",
+      "sha256": "2594436ab9b215c8e1eae1b5e1b004e3788d65d7499c4fc7e016c17a817d2c8a",
+      "key": "dialogue/intro_probe::MCMENU_CARD_36",
+      "jp": "絶体絶命都市２",
+      "en": "Zettai Zetsumei Toshi 2"
+    },
+    {
+      "path": "translation\\catalogs\\en\\scenes\\memory_card_messages.po",
+      "sha256": "37414282db38c66369c67da1815ecc38ec9a9e0fad407cd45b4aef07a28ecd1a",
+      "key": "scenes/memory_card_messages::TABLE_INDEX_34",
+      "jp": "絶体絶命都市２",
+      "en": "Zettai Zetsumei Toshi 2"
+    },
+    {
+      "path": "translation\\catalogs\\en\\scenes\\memory_card_messages.po",
+      "sha256": "37414282db38c66369c67da1815ecc38ec9a9e0fad407cd45b4aef07a28ecd1a",
+      "key": "scenes/memory_card_messages::TABLE_INDEX_36",
+      "jp": "絶体絶命都市２",
+      "en": "Zettai Zetsumei Toshi 2"
+    }
+  ],
+  "coverage": [
+    {
+      "key": "main_title",
+      "jp": "絶体絶命都市2",
+      "target_en": "Zettai Zetsumei Toshi 2",
+      "verdict": "accepted_project_spelling",
+      "reason": "CurrentPO exact spelling with numeral2. Do not silently replace with USbranding or invented literal Englishtitle."
+    },
+    {
+      "key": "subtitle",
+      "jp": "凍てついた記憶たち",
+      "target_en": "Frozen Memories",
+      "verdict": "accepted_project_translation_not_official_claim",
+      "reason": "凍てついた describes frozen/icebound state; 記憶たち is naturally plural Memories. Cold/fixed-state image retained without added event/person information."
+    },
+    {
+      "key": "profile",
+      "jp": "アルバイト学生（男性22才）",
+      "target_en": "Student with a Part-Time Job (Male, 22)",
+      "verdict": "recommended_pending_native_graphic_verification",
+      "reason": "学生=student, アルバイト=part-timeemployment. Part-Time Student implies reduced studyload. 男性22才 explicitlygives male/22. No waiter/name added without correspondingJP.",
+      "optional_two_line": [
+        "Student / Part-Time Worker",
+        "(Male, 22)"
+      ]
+    }
+  ],
+  "source_limit": "JP strings supplied by user/coordinator; exact native blackcard resource/pixel identification pending A/U. U confirmed TITLEplayerselectPO is a DIFFERENT profile with explicitwaiter/collegeyear; not authority to add those details here.",
+  "render_readback_checklist": {
+    "source": [
+      "Original archive/member/edition SHA and boundaries",
+      "Read complete original nativegraphics/pixels, notOCRalone",
+      "Concrete consumer/sourceUV/destinationrect; matching memberID alone insufficient"
+    ],
+    "candidate": [
+      "All3 exactacceptedEN labels including2, sex/age",
+      "Actualinkbounds inside sourceatlas and destinationpanel",
+      "Native-size legibility/linegap/transparency/CLUT preserved",
+      "Composited preview, not enlargedtextureonly",
+      "No LF/runtimepagination assumed; original displays/cadence not increased"
+    ],
+    "integration": [
+      "Rawbyte/SHAguards for each member/UV/codepatch",
+      "Only intendedbytes/members change; no wholeUSfile replacement",
+      "Source/extracted/RU unchanged",
+      "BuildISOmember image/CLUT/UV exactcandidate readback",
+      "Archiveheader/FAT/lengths valid"
+    ],
+    "playtest": [
+      "Fresh path reachescard; old savestate may cachedata",
+      "No clipping/overlap/missingnumeral/age/sex/JPremnants",
+      "Original fade/cadence/transition observed"
+    ]
+  },
+  "acceptance_limits": [
+    "Only semantics of suppliedJP and exactPOprojecttitle checked",
+    "Nativegraphics/bindings/layout/integration/runtime pending",
+    "FrozenMemories is projecttranslation, notofficialEnglishsubtitle"
+  ],
+  "next_step": "Review A/U exactsource and rootcandidate; independent image/code/readback receipt only after artifacts exist."
+}

@@ -1,0 +1,1624 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "scope": "Remaining English text after user-confirmed banquet/initial-escape packet; no RU edits.",
+  "labels_note": "Рабочие названия по содержанию JP и группам ресурсов. Это очередь перевода, не официальные названия глав и не доказанный порядок исполнения.",
+  "current_packet": "translation/recipes/en_current.json",
+  "segments": [
+    {
+      "id": "S01",
+      "title": "M1: выход к автобусу и спасение",
+      "category": "story",
+      "files": [
+        "M1_02_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S01/manifest.json",
+      "prepared_counts": {
+        "mes": 103,
+        "unmarked": 104,
+        "item_candidates": 8,
+        "item_fields": 16,
+        "documents": 2,
+        "external_items": 0,
+        "external_documents": 0
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S01/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 225,
+        "canonical_recipe_unit_count": 225,
+        "pointer_covered_PO_units": 225,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 103,
+        "dialogue_pointer_covered_units": 103,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S02",
+      "title": "M1: автобус, эвакуация и соседний переход",
+      "category": "story",
+      "files": [
+        "M1_03_00.BIN",
+        "M1_04_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "risk_notes": [
+        "M1_04_00 не содержит MES; найденные стандартные unmarked записи обязательны для классификации."
+      ],
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "stage_ledger": "translation/segments/S02/acceptance.json",
+      "source_manifest": "translation/segments/S02/manifest.json",
+      "prepared_counts": {
+        "mes": 126,
+        "unmarked": 108,
+        "item_candidates": 19,
+        "item_fields": 38,
+        "documents": 0,
+        "external_items": 5,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 278,
+        "canonical_recipe_unit_count": 272,
+        "pointer_covered_PO_units": 278,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 126,
+        "dialogue_pointer_covered_units": 126,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S03",
+      "title": "M1: сцены помощи и встречи M1_05_00",
+      "category": "story",
+      "files": [
+        "M1_05_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "stage_ledger": "translation/segments/S03/acceptance.json",
+      "source_manifest": "translation/segments/S03/manifest.json",
+      "prepared_counts": {
+        "mes": 76,
+        "unmarked": 63,
+        "item_candidates": 6,
+        "item_fields": 12,
+        "documents": 0,
+        "external_items": 3,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 151,
+        "canonical_recipe_unit_count": 151,
+        "pointer_covered_PO_units": 151,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 76,
+        "dialogue_pointer_covered_units": 76,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S04",
+      "title": "M1: разговоры и ветви M1_05_01",
+      "category": "story",
+      "files": [
+        "M1_05_01.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "risk_notes": [
+        "Есть MES-ID из другого сюжетного префикса; учитывать cross-segment links. US может менять PIL/PIF, сохранять JP-команды."
+      ],
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "stage_ledger": "translation/segments/S04/acceptance.json",
+      "source_manifest": "translation/segments/S04/manifest.json",
+      "prepared_counts": {
+        "mes": 148,
+        "unmarked": 139,
+        "item_candidates": 22,
+        "item_fields": 44,
+        "documents": 0,
+        "external_items": 3,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 340,
+        "canonical_recipe_unit_count": 338,
+        "pointer_covered_PO_units": 340,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 148,
+        "dialogue_pointer_covered_units": 148,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S05",
+      "title": "M1: продолжение и маршрут M1_05_02",
+      "category": "story",
+      "files": [
+        "M1_05_02.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "stage_ledger": "translation/segments/S05/acceptance.json",
+      "source_manifest": "translation/segments/S05/manifest.json",
+      "prepared_counts": {
+        "mes": 43,
+        "unmarked": 27,
+        "item_candidates": 5,
+        "item_fields": 10,
+        "documents": 0,
+        "external_items": 8,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 80,
+        "canonical_recipe_unit_count": 80,
+        "pointer_covered_PO_units": 80,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 43,
+        "dialogue_pointer_covered_units": 43,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S06",
+      "title": "M1: спасение и семейные сцены M1_06",
+      "category": "story",
+      "files": [
+        "M1_06_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "stage_ledger": "translation/segments/S06/acceptance.json",
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "source_manifest": "translation/segments/S06/manifest.json",
+      "prepared_counts": {
+        "mes": 213,
+        "unmarked": 71,
+        "item_candidates": 5,
+        "item_fields": 10,
+        "documents": 0,
+        "external_items": 0,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 294,
+        "canonical_recipe_unit_count": 294,
+        "pointer_covered_PO_units": 294,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 213,
+        "dialogue_pointer_covered_units": 213,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S07",
+      "title": "M1: короткие сцены M1_07 и M1_09",
+      "category": "story",
+      "files": [
+        "M1_07_00.BIN",
+        "M1_09_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "stage_ledger": "translation/segments/S07/acceptance.json",
+      "source_manifest": "translation/segments/S07/manifest.json",
+      "prepared_counts": {
+        "mes": 60,
+        "unmarked": 20,
+        "item_candidates": 7,
+        "item_fields": 14,
+        "documents": 1,
+        "external_items": 5,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 95,
+        "canonical_recipe_unit_count": 95,
+        "pointer_covered_PO_units": 95,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 60,
+        "dialogue_pointer_covered_units": 60,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S08",
+      "title": "M2: вступление, арест и начало побега",
+      "category": "story",
+      "files": [
+        "M2_01_00.BIN",
+        "M2_02_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "stage_ledger": "translation/segments/S08/acceptance.json",
+      "source_manifest": "translation/segments/S08/manifest.json",
+      "prepared_counts": {
+        "mes": 112,
+        "unmarked": 94,
+        "item_candidates": 16,
+        "item_fields": 32,
+        "documents": 4,
+        "external_items": 9,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 242,
+        "canonical_recipe_unit_count": 242,
+        "pointer_covered_PO_units": 242,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 112,
+        "dialogue_pointer_covered_units": 112,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S09",
+      "title": "M2: преследование и объяснение событий",
+      "category": "story",
+      "files": [
+        "M2_03_00.BIN",
+        "M2_04_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "stage_ledger": "translation/segments/S09/acceptance.json",
+      "source_manifest": "translation/segments/S09/manifest.json",
+      "prepared_counts": {
+        "mes": 189,
+        "unmarked": 102,
+        "item_candidates": 4,
+        "item_fields": 8,
+        "documents": 0,
+        "external_items": 22,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 299,
+        "canonical_recipe_unit_count": 299,
+        "pointer_covered_PO_units": 299,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 189,
+        "dialogue_pointer_covered_units": 189,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S10",
+      "title": "M2: помощь людям и возвращение к расследованию",
+      "category": "story",
+      "files": [
+        "M2_05_00.BIN",
+        "M2_06_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "stage_ledger": "translation/segments/S10/acceptance.json",
+      "source_manifest": "translation/segments/S10/manifest.json",
+      "prepared_counts": {
+        "mes": 166,
+        "unmarked": 126,
+        "item_candidates": 18,
+        "item_fields": 36,
+        "documents": 0,
+        "external_items": 9,
+        "external_documents": 1
+      },
+      "integration": {
+        "prepared_PO_units": 328,
+        "canonical_recipe_unit_count": 328,
+        "pointer_covered_PO_units": 328,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 166,
+        "dialogue_pointer_covered_units": 166,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S11",
+      "title": "M2: сцены и ветви M2_07",
+      "category": "story",
+      "files": [
+        "M2_07_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "stage_ledger": "translation/segments/S11/acceptance.json",
+      "source_manifest": "translation/segments/S11/manifest.json",
+      "prepared_counts": {
+        "mes": 105,
+        "unmarked": 122,
+        "item_candidates": 0,
+        "item_fields": 0,
+        "documents": 0,
+        "external_items": 31,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 227,
+        "canonical_recipe_unit_count": 227,
+        "pointer_covered_PO_units": 227,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 105,
+        "dialogue_pointer_covered_units": 105,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S12",
+      "title": "M2: сцены и ветви M2_08",
+      "category": "story",
+      "files": [
+        "M2_08_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "wave_log": "docs/en-multiagent-waves.md",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "stage_ledger": "translation/segments/S12/acceptance.json",
+      "source_manifest": "translation/segments/S12/manifest.json",
+      "prepared_counts": {
+        "mes": 102,
+        "unmarked": 56,
+        "item_candidates": 4,
+        "item_fields": 8,
+        "documents": 2,
+        "external_items": 2,
+        "external_documents": 1
+      },
+      "integration": {
+        "prepared_PO_units": 168,
+        "canonical_recipe_unit_count": 168,
+        "pointer_covered_PO_units": 168,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 102,
+        "dialogue_pointer_covered_units": 102,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S13",
+      "title": "M3: первые поездки и пассажиры",
+      "category": "story",
+      "files": [
+        "M3_01_00.BIN",
+        "M3_02_00.BIN",
+        "M3_02_01.BIN",
+        "M3_03_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S13/manifest.json",
+      "prepared_counts": {
+        "mes": 114,
+        "unmarked": 150,
+        "item_candidates": 16,
+        "item_fields": 32,
+        "documents": 0,
+        "external_items": 36,
+        "external_documents": 2
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S13/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 296,
+        "canonical_recipe_unit_count": 296,
+        "pointer_covered_PO_units": 296,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 114,
+        "dialogue_pointer_covered_units": 114,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S14",
+      "title": "M3: пассажирка и поездка M3_05",
+      "category": "story",
+      "files": [
+        "M3_05_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S14/manifest.json",
+      "prepared_counts": {
+        "mes": 80,
+        "unmarked": 133,
+        "item_candidates": 0,
+        "item_fields": 0,
+        "documents": 0,
+        "external_items": 27,
+        "external_documents": 1
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S14/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 213,
+        "canonical_recipe_unit_count": 213,
+        "pointer_covered_PO_units": 213,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 80,
+        "dialogue_pointer_covered_units": 80,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S15",
+      "title": "M3: фармкомпания и связанная сцена",
+      "category": "story",
+      "files": [
+        "M3_06_00.BIN",
+        "M3_06_01.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S15/manifest.json",
+      "prepared_counts": {
+        "mes": 52,
+        "unmarked": 68,
+        "item_candidates": 4,
+        "item_fields": 8,
+        "documents": 0,
+        "external_items": 7,
+        "external_documents": 0
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S15/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 128,
+        "canonical_recipe_unit_count": 128,
+        "pointer_covered_PO_units": 128,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 52,
+        "dialogue_pointer_covered_units": 52,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S16",
+      "title": "M3: поздние поездки и развилки",
+      "category": "story",
+      "files": [
+        "M3_07_00.BIN",
+        "M3_08_00.BIN",
+        "M3_09_00.BIN",
+        "M3_10_00.BIN",
+        "M3_11_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S16/manifest.json",
+      "prepared_counts": {
+        "mes": 82,
+        "unmarked": 171,
+        "item_candidates": 5,
+        "item_fields": 10,
+        "documents": 0,
+        "external_items": 38,
+        "external_documents": 1
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S16/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 265,
+        "canonical_recipe_unit_count": 265,
+        "pointer_covered_PO_units": 265,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 82,
+        "dialogue_pointer_covered_units": 82,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S17",
+      "title": "M3: поездка к издательству",
+      "category": "story",
+      "files": [
+        "M3_15_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S17/manifest.json",
+      "prepared_counts": {
+        "mes": 60,
+        "unmarked": 19,
+        "item_candidates": 1,
+        "item_fields": 2,
+        "documents": 0,
+        "external_items": 1,
+        "external_documents": 0
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S17/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 81,
+        "canonical_recipe_unit_count": 81,
+        "pointer_covered_PO_units": 81,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 60,
+        "dialogue_pointer_covered_units": 60,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S18",
+      "title": "M4: школа, первая часть и общие школьные NPC",
+      "category": "story",
+      "files": [
+        "M4_02_00.BIN",
+        "AREA04.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "risk_notes": [
+        "AREA04 — общий ресурс: классифицировать разговоры перед назначением точной сцене; одинаковый префикс не доказывает порядок показа.",
+        "Пустые JP-реплики не заполнять произвольным US-текстом."
+      ],
+      "source_manifest": "translation/segments/S18/manifest.json",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "prepared_counts": {
+        "mes": 197,
+        "unmarked": 135,
+        "item_candidates": 15,
+        "item_fields": 30,
+        "documents": 4,
+        "external_items": 5,
+        "external_documents": 0
+      },
+      "stage_ledger": "translation/segments/S18/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 366,
+        "canonical_recipe_unit_count": 366,
+        "pointer_covered_PO_units": 366,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 197,
+        "dialogue_pointer_covered_units": 197,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S19",
+      "title": "M4: школа, продолжение и отношения",
+      "category": "story",
+      "files": [
+        "M4_03_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S19/manifest.json",
+      "prepared_counts": {
+        "mes": 133,
+        "unmarked": 86,
+        "item_candidates": 3,
+        "item_fields": 6,
+        "documents": 0,
+        "external_items": 4,
+        "external_documents": 0
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S19/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 225,
+        "canonical_recipe_unit_count": 225,
+        "pointer_covered_PO_units": 225,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 133,
+        "dialogue_pointer_covered_units": 133,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S20",
+      "title": "M5: вступление и путь к квартире",
+      "category": "story",
+      "files": [
+        "M5_01_00.BIN",
+        "M5_02_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S20/manifest.json",
+      "prepared_counts": {
+        "mes": 185,
+        "unmarked": 138,
+        "item_candidates": 7,
+        "item_fields": 14,
+        "documents": 2,
+        "external_items": 35,
+        "external_documents": 0
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S20/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 339,
+        "canonical_recipe_unit_count": 339,
+        "pointer_covered_PO_units": 339,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 185,
+        "dialogue_pointer_covered_units": 185,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S21",
+      "title": "M5: встречи и школа",
+      "category": "story",
+      "files": [
+        "M5_03_00.BIN",
+        "M5_04_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S21/manifest.json",
+      "prepared_counts": {
+        "mes": 136,
+        "unmarked": 204,
+        "item_candidates": 3,
+        "item_fields": 6,
+        "documents": 1,
+        "external_items": 37,
+        "external_documents": 2
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S21/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 347,
+        "canonical_recipe_unit_count": 347,
+        "pointer_covered_PO_units": 347,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 136,
+        "dialogue_pointer_covered_units": 136,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S22",
+      "title": "M5: контейнер, подстанция и поздние сцены",
+      "category": "story",
+      "files": [
+        "M5_06_00.BIN",
+        "M5_07_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S22/manifest.json",
+      "prepared_counts": {
+        "mes": 120,
+        "unmarked": 65,
+        "item_candidates": 6,
+        "item_fields": 12,
+        "documents": 0,
+        "external_items": 9,
+        "external_documents": 0
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S22/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 197,
+        "canonical_recipe_unit_count": 197,
+        "pointer_covered_PO_units": 197,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 120,
+        "dialogue_pointer_covered_units": 120,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "S23",
+      "title": "M6: отдельный короткий сценарный блок",
+      "category": "story",
+      "files": [
+        "M6_01_00.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "deliverables": [
+        "Полные разговоры и реакции на каждый выбор",
+        "Все относящиеся unmarked записи, осмотр и уведомления",
+        "Связанные предметы: имена, описания, получение, использование и чтение",
+        "Проверка JP/US, подстановок, имён и соседних фраз",
+        "Отдельные статусы source review / build / runtime"
+      ],
+      "working_passes": "Ориентир30–60реплик только после определения целых разговоров; байтовый порядок не является сценарием.",
+      "source_manifest": "translation/segments/S23/manifest.json",
+      "prepared_counts": {
+        "mes": 42,
+        "unmarked": 35,
+        "item_candidates": 4,
+        "item_fields": 8,
+        "documents": 2,
+        "external_items": 6,
+        "external_documents": 1
+      },
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "stage_ledger": "translation/segments/S23/acceptance.json",
+      "integration": {
+        "prepared_PO_units": 87,
+        "canonical_recipe_unit_count": 87,
+        "pointer_covered_PO_units": 87,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 42,
+        "dialogue_pointer_covered_units": 42,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "A01",
+      "title": "Общие AREA: классификация и NPC",
+      "category": "shared",
+      "files": [
+        "AREA02.BIN",
+        "AREA03.BIN",
+        "AREA05.BIN",
+        "AREA06.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "source_manifest": "translation/segments/A01/manifest.json",
+      "stage_ledger": "translation/segments/A01/acceptance.json",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "prepared_counts": {
+        "mes": 0,
+        "unmarked": 27,
+        "item_candidates": 0,
+        "item_fields": 0,
+        "documents": 0,
+        "external_items": 0,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 27,
+        "canonical_recipe_unit_count": 27,
+        "pointer_covered_PO_units": 27,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 0,
+        "dialogue_pointer_covered_units": 0,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "A02",
+      "title": "Радио: новости и передачи",
+      "category": "shared",
+      "files": [
+        "RADIO.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "source_manifest": "translation/segments/A02/manifest.json",
+      "stage_ledger": "translation/segments/A02/acceptance.json",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "prepared_counts": {
+        "mes": 25,
+        "unmarked": 2,
+        "item_candidates": 0,
+        "item_fields": 0,
+        "documents": 0,
+        "external_items": 0,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 27,
+        "canonical_recipe_unit_count": 27,
+        "pointer_covered_PO_units": 27,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 25,
+        "dialogue_pointer_covered_units": 25,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "T01",
+      "title": "Обучение и центр моделирования катастроф",
+      "category": "tutorial",
+      "files": [
+        "M1_99_00.BIN",
+        "M1_99_99.BIN",
+        "AREA01.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "stage_ledger": "translation/plan/remaining_tug_review_checkpoint.json",
+      "new_target_fields_this_wave": 356,
+      "remaining_original_queue_after_prepared_pointer_coverage": 0,
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "source_manifest": "translation/segments/T01/manifest.json",
+      "integration": {
+        "prepared_PO_units": 356,
+        "canonical_recipe_unit_count": 324,
+        "pointer_covered_PO_units": 356,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 236,
+        "dialogue_pointer_covered_units": 214,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "U01",
+      "title": "Титул, настройки и оставшаяся карта памяти",
+      "category": "ui",
+      "files": [
+        "TITLE.BIN",
+        "OPTION.BIN",
+        "MCMENU.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "stage_ledger": "translation/plan/remaining_tug_review_checkpoint.json",
+      "new_target_fields_this_wave": 134,
+      "remaining_original_queue_after_prepared_pointer_coverage": 0,
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "source_manifest": "translation/segments/U01/manifest.json",
+      "integration": {
+        "prepared_PO_units": 134,
+        "canonical_recipe_unit_count": 132,
+        "pointer_covered_PO_units": 134,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 0,
+        "dialogue_pointer_covered_units": 0,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "U02",
+      "title": "Карта, компас и навигация",
+      "category": "ui",
+      "files": [
+        "ATLAS.BIN",
+        "CMPSMENU.BIN",
+        "NAVI.BIN",
+        "ATLAS_1.BIN",
+        "ATLAS_2.BIN",
+        "ATLAS_3.BIN",
+        "ATLAS_4.BIN",
+        "ATLAS_5.BIN",
+        "ATLAS_6.BIN",
+        "ATLAS_T1.BIN",
+        "ATLAS_DATA_1.BIN",
+        "ATLAS_DATA_2.BIN",
+        "ATLAS_DATA_3.BIN",
+        "ATLAS_DATA_4.BIN",
+        "ATLAS_DATA_5.BIN",
+        "ATLAS_DATA_6.BIN",
+        "ATLAS_DATA_T1.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "stage_ledger": "translation/plan/remaining_tug_review_checkpoint.json",
+      "new_target_fields_this_wave": 8,
+      "remaining_original_queue_after_prepared_pointer_coverage": 0,
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "source_manifest": "translation/segments/U02/manifest.json",
+      "integration": {
+        "prepared_PO_units": 8,
+        "canonical_recipe_unit_count": 8,
+        "pointer_covered_PO_units": 8,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 0,
+        "dialogue_pointer_covered_units": 0,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "U03",
+      "title": "Связи персонажей",
+      "category": "ui",
+      "files": [
+        "RELATE.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "stage_ledger": "translation/plan/remaining_tug_review_checkpoint.json",
+      "new_target_fields_this_wave": 214,
+      "remaining_original_queue_after_prepared_pointer_coverage": 0,
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "source_manifest": "translation/segments/U03/manifest.json",
+      "integration": {
+        "prepared_PO_units": 214,
+        "canonical_recipe_unit_count": 214,
+        "pointer_covered_PO_units": 214,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 0,
+        "dialogue_pointer_covered_units": 0,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "U04",
+      "title": "Воспоминания и результаты",
+      "category": "ui",
+      "files": [
+        "MEMORIES.BIN",
+        "OMOIDE.BIN",
+        "GAMERESULT.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "source_manifest": "translation/segments/U04/manifest.json",
+      "stage_ledger": "translation/segments/U04/acceptance.json",
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "wave_log": "docs/en-multiagent-waves.md",
+      "prepared_counts": {
+        "mes": 0,
+        "unmarked": 235,
+        "item_candidates": 0,
+        "item_fields": 0,
+        "documents": 0,
+        "external_items": 0,
+        "external_documents": 0
+      },
+      "integration": {
+        "prepared_PO_units": 235,
+        "canonical_recipe_unit_count": 235,
+        "pointer_covered_PO_units": 235,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 0,
+        "dialogue_pointer_covered_units": 0,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "G01",
+      "title": "Документы ELF и их viewer",
+      "category": "global",
+      "files": [
+        "IMENU_READ.BIN",
+        "ITEMREAD.BIN"
+      ],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "elf_record_ranges": [
+        [
+          2937136,
+          2946728
+        ]
+      ],
+      "stage_ledger": "translation/plan/remaining_tug_review_checkpoint.json",
+      "new_target_fields_this_wave": 10,
+      "remaining_original_queue_after_prepared_pointer_coverage": 0,
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "source_manifest": "translation/segments/G01/manifest.json",
+      "integration": {
+        "prepared_PO_units": 10,
+        "canonical_recipe_unit_count": 10,
+        "pointer_covered_PO_units": 10,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 0,
+        "dialogue_pointer_covered_units": 0,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "G02",
+      "title": "Остальные новости и сообщения о районах ELF",
+      "category": "global",
+      "files": [],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "elf_record_ranges": [
+        [
+          2998400,
+          3002368
+        ]
+      ],
+      "stage_ledger": "translation/plan/remaining_tug_review_checkpoint.json",
+      "new_target_fields_this_wave": 122,
+      "remaining_original_queue_after_prepared_pointer_coverage": 0,
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "subsegments": [
+        {
+          "id": "G02-A",
+          "source_manifest": "translation/segments/G02-A/manifest.json",
+          "stage_ledger": "translation/segments/G02-A/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 27
+        },
+        {
+          "id": "G02-B",
+          "source_manifest": "translation/segments/G02-B/manifest.json",
+          "stage_ledger": "translation/segments/G02-B/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 95
+        }
+      ],
+      "integration": {
+        "prepared_PO_units": 122,
+        "canonical_recipe_unit_count": 121,
+        "pointer_covered_PO_units": 122,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 0,
+        "dialogue_pointer_covered_units": 0,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "G03",
+      "title": "Общие ELF-сообщения: классификация и перевод",
+      "category": "global",
+      "files": [],
+      "status": "text_targets_reviewed_two_original_payload_classifications_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "elf_records_remaining_after": [
+        "G01",
+        "G02"
+      ],
+      "subsegments": [
+        {
+          "id": "G03-W",
+          "source_manifest": "translation/segments/G03-W/manifest.json",
+          "stage_ledger": "translation/segments/G03-W/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 42,
+          "external_authorities": 9
+        },
+        {
+          "id": "G03-A",
+          "source_manifest": "translation/segments/G03-A/manifest.json",
+          "stage_ledger": "translation/segments/G03-A/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 55
+        },
+        {
+          "id": "G03-B",
+          "source_manifest": "translation/segments/G03-B/manifest.json",
+          "stage_ledger": "translation/segments/G03-B/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 25
+        },
+        {
+          "id": "G03-C",
+          "source_manifest": "translation/segments/G03-C/manifest.json",
+          "stage_ledger": "translation/segments/G03-C/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 54
+        },
+        {
+          "id": "G03-D",
+          "source_manifest": "translation/segments/G03-D/manifest.json",
+          "stage_ledger": "translation/segments/G03-D/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 46
+        },
+        {
+          "id": "G03-E",
+          "source_manifest": "translation/segments/G03-E/manifest.json",
+          "stage_ledger": "translation/segments/G03-E/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 70
+        },
+        {
+          "id": "G03-F",
+          "source_manifest": "translation/segments/G03-F/manifest.json",
+          "stage_ledger": "translation/segments/G03-F/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 60
+        },
+        {
+          "id": "G03-G",
+          "source_manifest": "translation/segments/G03-G/manifest.json",
+          "stage_ledger": "translation/segments/G03-G/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 71
+        }
+      ],
+      "remaining_original_queue_after_prepared_pointer_coverage": 2,
+      "remaining_queue_note": "Structural candidates outside reviewed source coverage; not a count of visible strings or runtime readiness.",
+      "stage_ledger": "translation/plan/remaining_tug_review_checkpoint.json",
+      "new_target_fields_this_wave": 381,
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "preserved_original_record_keys": [
+        "SLPS_256.06:record@0x0034EFE8",
+        "SLPS_256.06:record@0x00354A08"
+      ],
+      "integration": {
+        "prepared_PO_units": 423,
+        "canonical_recipe_unit_count": 417,
+        "pointer_covered_PO_units": 423,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 0,
+        "dialogue_pointer_covered_units": 0,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "G04",
+      "title": "Оставшиеся определения предметов: разнести по сюжетным этапам",
+      "category": "item_triage",
+      "files": [],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "routing_rule": "Каждый предмет связывается с первым доказанным сюжетным употреблением и переводится вместе с тем сегментом. Остаточный список не означает отложить все предметы до конца игры.",
+      "stage_ledger": "translation/plan/remaining_tug_review_checkpoint.json",
+      "new_target_fields_this_wave": 304,
+      "remaining_original_queue_after_prepared_pointer_coverage": 0,
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "subsegments": [
+        {
+          "id": "G04-A",
+          "source_manifest": "translation/segments/G04-A/manifest.json",
+          "stage_ledger": "translation/segments/G04-A/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 80
+        },
+        {
+          "id": "G04-B",
+          "source_manifest": "translation/segments/G04-B/manifest.json",
+          "stage_ledger": "translation/segments/G04-B/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 80
+        },
+        {
+          "id": "G04-C",
+          "source_manifest": "translation/segments/G04-C/manifest.json",
+          "stage_ledger": "translation/segments/G04-C/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 80
+        },
+        {
+          "id": "G04-D",
+          "source_manifest": "translation/segments/G04-D/manifest.json",
+          "stage_ledger": "translation/segments/G04-D/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 64
+        }
+      ],
+      "integration": {
+        "prepared_PO_units": 304,
+        "canonical_recipe_unit_count": 304,
+        "pointer_covered_PO_units": 304,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 0,
+        "dialogue_pointer_covered_units": 0,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "G05",
+      "title": "Оставшиеся поля имён и отображаемых ролей",
+      "category": "names",
+      "files": [],
+      "status": "independent_jp_editorial_reviewed_context_layout_pending",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "subsegments": [
+        {
+          "id": "G05-A",
+          "source_manifest": "translation/segments/G05-A/manifest.json",
+          "stage_ledger": "translation/segments/G05-A/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 39,
+          "external_authorities": 0
+        },
+        {
+          "id": "G05-B",
+          "source_manifest": "translation/segments/G05-B/manifest.json",
+          "stage_ledger": "translation/segments/G05-B/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 39,
+          "external_authorities": 0
+        },
+        {
+          "id": "G05-C",
+          "source_manifest": "translation/segments/G05-C/manifest.json",
+          "stage_ledger": "translation/segments/G05-C/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 36
+        },
+        {
+          "id": "G05-D",
+          "source_manifest": "translation/segments/G05-D/manifest.json",
+          "stage_ledger": "translation/segments/G05-D/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 51
+        },
+        {
+          "id": "G05-E",
+          "source_manifest": "translation/segments/G05-E/manifest.json",
+          "stage_ledger": "translation/segments/G05-E/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 60
+        },
+        {
+          "id": "G05-F",
+          "source_manifest": "translation/segments/G05-F/manifest.json",
+          "stage_ledger": "translation/segments/G05-F/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 42
+        },
+        {
+          "id": "G05-G",
+          "source_manifest": "translation/segments/G05-G/manifest.json",
+          "stage_ledger": "translation/segments/G05-G/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 45
+        },
+        {
+          "id": "G05-H",
+          "source_manifest": "translation/segments/G05-H/manifest.json",
+          "stage_ledger": "translation/segments/G05-H/acceptance.json",
+          "status": "independent_jp_editorial_reviewed_layout_runtime_pending",
+          "local_fields": 6
+        }
+      ],
+      "remaining_original_queue_after_prepared_pointer_coverage": 0,
+      "remaining_queue_note": "Structural candidates outside reviewed source coverage; not a count of visible strings or runtime readiness.",
+      "stage_ledger": "translation/plan/remaining_tug_review_checkpoint.json",
+      "new_target_fields_this_wave": 240,
+      "build_status": "prepared_PO_integrated_for_experimental_playtest",
+      "runtime_verified": false,
+      "integration": {
+        "prepared_PO_units": 318,
+        "canonical_recipe_unit_count": 318,
+        "pointer_covered_PO_units": 318,
+        "uncovered_PO_units": [],
+        "dialogue_PO_units": 0,
+        "dialogue_pointer_covered_units": 0,
+        "iso_entries_total": 9510,
+        "receipt": "translation/reviews/runtime_fixes_integration.json",
+        "layout_verified": false,
+        "runtime_verified": false
+      }
+    },
+    {
+      "id": "X01",
+      "title": "Другие форматы и строки без стандартного record",
+      "category": "discovery",
+      "files": [],
+      "status": "queued",
+      "context_status": "working_resource_group_not_runtime_boundary",
+      "scope": "Текст в79оверлеях и главномELF, не попавший в известные MES/record/item/name схемы. Не все печатные NUL-строки видимы пользователю; debug/placeholder отделять после проверки. Текстуры и аудио вне текущего text-only этапа.",
+      "build_status": "partial_graphics_WARM_menu_only",
+      "runtime_verified": false
+    }
+  ],
+  "historical_initial_packet": "translation/chapter1/manifest.json",
+  "current_iso_entries": 9510,
+  "current_iso_scope_note": "All9510prepareduniquePOpointerfieldsintegrated,including35nativeglyphfields;aliasesnotextraentries;Warmgraphicsincluded;runtime/layoutpending."
+}

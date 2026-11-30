@@ -1,0 +1,119 @@
+{
+  "segment": "S01",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "baseline_review": "translation/reviews/S01/coverage.json",
+  "manual_jp_recheck": "completed_all10changed_targets_and_ZZ_metadata",
+  "source_jp_unchanged": true,
+  "no_other_target_changes": true,
+  "changed_keys": [
+    "MES_01_02_00_477_EVE",
+    "MES_01_02_00_531_EVE",
+    "MES_01_02_00_546_EVE",
+    "MES_01_02_00_553_EVE",
+    "M1_02_00.BIN:record@0x00051CC0",
+    "M1_02_00.BIN:record@0x00052520",
+    "M1_02_00.BIN:record@0x00052C20",
+    "M1_02_00.BIN:record@0x00052CE0",
+    "M1_02_00.BIN:record@0x00052F20",
+    "M1_02_00.BIN:record@0x00053200"
+  ],
+  "entries": [
+    {
+      "key": "MES_01_02_00_477_EVE",
+      "jp": "なんだと？\n固いこと言わずに、乗せてくれよ！",
+      "target_en": "What?! Don't be such a stickler. Let me on!",
+      "result": "accepted_after_manual_jp_recheck"
+    },
+    {
+      "key": "MES_01_02_00_531_EVE",
+      "jp": "えっ？　そ、そうでしょうか？",
+      "target_en": "What!? D-do you really think so?",
+      "result": "accepted_after_manual_jp_recheck"
+    },
+    {
+      "key": "MES_01_02_00_546_EVE",
+      "jp": "ただいま、殺人犯を追跡中なのです",
+      "target_en": "We're pursuing a murderer right now.",
+      "result": "accepted_after_manual_jp_recheck"
+    },
+    {
+      "key": "MES_01_02_00_553_EVE",
+      "jp": "殺人犯か…　物騒だな…\nとにかく北口に向かおう！",
+      "target_en": "A murderer... That's dangerous... Anyway, let's head to the north entrance!",
+      "result": "accepted_after_manual_jp_recheck"
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00051CC0",
+      "jp": "余計なことを言いやがって…",
+      "target_en": "You just had to run your mouth...",
+      "result": "accepted_after_manual_jp_recheck"
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00052520",
+      "jp": "殺人犯か…　物騒だな…",
+      "target_en": "A murderer... That's dangerous...",
+      "result": "accepted_after_manual_jp_recheck"
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00052C20",
+      "jp": "そ、そう言われてもここからはとても…\n地下におりるのも危険ですし…",
+      "target_en": "I-I don't see how we could help from here... Going underground is dangerous, too...",
+      "result": "accepted_after_manual_jp_recheck"
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00052CE0",
+      "jp": "そ、そう言われましても…",
+      "target_en": "I-I don't know what to tell you...",
+      "result": "accepted_after_manual_jp_recheck"
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00052F20",
+      "jp": "彼女が悲しい顔をしているじゃないか",
+      "target_en": "Look how sad she looks.",
+      "result": "accepted_after_manual_jp_recheck"
+    },
+    {
+      "key": "M1_02_00.BIN:record@0x00053200",
+      "jp": "気がとがめるので開けない",
+      "target_en": "I'd feel guilty, so I won't open it.",
+      "result": "accepted_after_manual_jp_recheck"
+    }
+  ],
+  "metadata_checked": {
+    "key": "ITEM_0109:read:reason",
+    "reason": "Прямой перевод полного JP-документа о лошади губернатора и скачках. Tanabel Mango — рабочая романизация タナベルマンゴー, не подтверждённое официальное написание. S01-R06: удалено обоснование о дате и пассажирах соседнего журнала.",
+    "result": "accepted_removed_wrong_date_and_passengers_reason"
+  },
+  "final_source_hashes": {
+    "translation/segments/S01/coordinator_edits.json": "7cafa3b6d52f31d591db520e702afe98851d564e8cd5da9b10cc48f3d8f5d989",
+    "translation/segments/S01/items.json": "9720ed1bc77923e5aedf9926049daa3b58c69faf959f2efcc3e471e4911b9253",
+    "translation/segments/S01/manifest.json": "9eabef12b3fb77f5833025b8cc0450f2f187cb431de790d655996488d69f037c",
+    "translation/segments/S01/scene.json": "47b76055be4359f96e58db910778919dac0827674b36d4d953198cd3130f362c",
+    "translation/segments/S01/unmarked.json": "5825cc8b430fa3cbed20b793d850d21a8a0037d4c8cbdd6c9da696cdb63fe54d"
+  },
+  "source_validation": {
+    "segment": "S01",
+    "mes": 103,
+    "unmarked": 104,
+    "resolved_choice_calls": 11,
+    "unresolved_choice_calls": [],
+    "items": 8,
+    "documents": 2,
+    "inventory_ui": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "remaining_context_questions": [
+    "MES_01_02_00_374_EVE: omitted object/gender; her awaits script/context evidence"
+  ],
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_checked": false
+}

@@ -1,0 +1,47 @@
+{
+  "segment": "G01",
+  "reviewer": "/root/author_u",
+  "findings": [
+    {
+      "id": "G01-R01",
+      "severity": "minor",
+      "category": "English_medical_term_precision",
+      "key": "ITEM_0233:read",
+      "jp": "【施設のご案内】\n新富製薬富坂本社敷地内には、本社棟、\n植物プラント、新薬研究棟の三つの建物\nがあります。\n\n本社棟では、新たな製品の企画・開発や、\n営業・販促・流通・品質管理などの業務\nを行っています。\n\n植物プラントでは、世界各国の薬草を\n栽培・研究しています。\n\n新薬研究棟では、未だ特効薬が無いと\n言われている、難病を治す薬の研究を\n行っています。\n\nなお、当社敷地内では全面的に禁煙と\nなっております。\nご協力よろしくお願いします。",
+      "source_en": "[[Facility Guide]\nThe headquarters of NorCal \nPharmaceutical consists of three\nbuildings: Management, green \nhouse, and the  R&D facility. \n\nThe management building has \nmultiple functions including: \naccounting, sales, PR, business\ndevelopment, and marketing.\n \nThe green house is used to grow \nand study various herbs and plants.\n\nThe R&D facility is used to conduct \nresearch and develop of new drugs\nto cure diseases. \n\nSmoking is not allowed. \nWe appreciate your cooperation.\n\n~Management",
+      "target_en": "Facility Guide\nThe Tomisaka headquarters grounds of Shintomi\nPharmaceuticals contain three buildings:\nthe Headquarters Building, the Plant Cultivation\nFacility, and the New Drug Research Building.\n\nThe Headquarters Building handles the planning\nand development of new products, as well as\nsales, sales promotion, distribution,\nquality control, and other operations.\n\nThe Plant Cultivation Facility grows and studies\nmedicinal herbs from countries around the world.\n\nThe New Drug Research Building researches\nmedicines to cure difficult diseases\nsaid to have no effective remedy yet.\n\nSmoking is prohibited throughout our grounds.\nThank you for your cooperation.",
+      "proposed_en": "Facility Guide\nThe Tomisaka headquarters grounds of Shintomi\nPharmaceuticals contain three buildings:\nthe Headquarters Building, the Plant Cultivation\nFacility, and the New Drug Research Building.\n\nThe Headquarters Building handles the planning\nand development of new products, as well as\nsales, sales promotion, distribution,\nquality control, and other operations.\n\nThe Plant Cultivation Facility grows and studies\nmedicinal herbs from countries around the world.\n\nThe New Drug Research Building researches\nmedicines to cure intractable diseases\nsaid to have no effective remedy yet.\n\nSmoking is prohibited throughout our grounds.\nThank you for your cooperation.",
+      "reason_ru": "JP難病 в описании медицинских исследований естественно передаётся intractable diseases. Difficult diseases звучит неестественно и слишком обобщённо. Меняется только этот термин; полный смысл cure/no effective remedy и остальные функции/запрет курения сохраняются.",
+      "status": "resolved_verified"
+    }
+  ],
+  "status": "resolved_verified_with_source_link_anomaly_open",
+  "context_questions": [
+    {
+      "id": "G01-C01",
+      "status": "runtime_and_layout_pending",
+      "reason_ru": "8staticitemdefinition links не доказывают получение/выбранный runtime node/read-dispatch. Raw parser capacity не pixel-width/динамика/пагинация/реальные показы."
+    },
+    {
+      "id": "G01-C02",
+      "status": "literal_placeholder_preserved",
+      "reason_ru": "Дваисходныхplaceholderdocs икороткиеtitle-stubs не заполняются выдуманным содержанием; видимость неизвестна."
+    },
+    {
+      "id": "G01-C03",
+      "status": "resolved_project_name_Geo_not_official_claim",
+      "reason_ru": "Ai Satonaka проектное чтение. Geo в G01title и Geo-kun в авторском U03 — допустимые варианты передачи персонажа, единое решение root/glossary желательно; новых target blockers из этого не заявлено."
+    },
+    {
+      "id": "G01-C04",
+      "status": "original_static_definition_vs_read_title_mismatch_preserved",
+      "item_id": 110,
+      "item_name_jp": "週刊マガジーン",
+      "linked_document_key": "ITEM_0110:read",
+      "read_title_jp": "【ジオくんの心得　その３】",
+      "similar_named_different_item_id": 94,
+      "similar_item_name_jp": "ジオくんの心得３",
+      "reason_ru": "Прямые оригинальные definition/association pointers ведут отitem110кэтомуread. Тематически близкое имяitem94неразрешаетподменитьID илиперепривязатьдокумент. Это исходная статическая аномалия, не доказанный runtime баг/доступность."
+    }
+  ]
+}

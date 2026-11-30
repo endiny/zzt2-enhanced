@@ -1,0 +1,1862 @@
+{
+  "card": {
+    "segment": "G03-C",
+    "parent": "G03",
+    "entries": [
+      {
+        "key": "SLPS_256.06:record@0x00334FA0",
+        "record_offset": 3362720,
+        "offset": 3658432,
+        "pointer_offsets": [
+          3362724
+        ],
+        "jp": "洪水に関する緊急情報です。",
+        "jp_raw_hex": "8d5e908582c98ad682b782e98bd98b7d8fee95f182c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000140c247000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "This is an emergency update on the flooding.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "BREAKING NEWS: Flood warning!",
+        "source_en_offset": 3662656,
+        "source_en_pointer_offsets": [
+          3364644
+        ],
+        "source_en_raw_hex": "425245414b494e47204e4557533a20466c6f6f64207761726e696e6721",
+        "source_en_record_offset": 3364640,
+        "source_en_record_hex": "00000001c0d247000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00334FC0",
+        "record_offset": 3362752,
+        "offset": 3658464,
+        "pointer_offsets": [
+          3362756
+        ],
+        "jp": "羽代川が決壊しました。",
+        "jp_raw_hex": "894891e390ec82aa8c8889f382b582dc82b582bd8142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000160c247000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "The Haneshiro River has burst its banks.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "The Hudson River is rising fast.",
+        "source_en_offset": 3662688,
+        "source_en_pointer_offsets": [
+          3364676
+        ],
+        "source_en_raw_hex": "54686520487564736f6e20526976657220697320726973696e6720666173742e",
+        "source_en_record_offset": 3364672,
+        "source_en_record_hex": "00000001e0d247000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00334FE0",
+        "record_offset": 3362784,
+        "offset": 3658496,
+        "pointer_offsets": [
+          3362788
+        ],
+        "jp": "雨量は依然として、増加しており、",
+        "jp_raw_hex": "894a97ca82cd88cb915282c682b582c48141919d89c182b582c482a882e88141",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000180c247000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Rainfall is still increasing,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "More severe rain is expected.",
+        "source_en_offset": 3662736,
+        "source_en_pointer_offsets": [
+          3364708
+        ],
+        "source_en_raw_hex": "4d6f726520736576657265207261696e2069732065787065637465642e",
+        "source_en_record_offset": 3364704,
+        "source_en_record_hex": "0000000110d347000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335000",
+        "record_offset": 3362816,
+        "offset": 3658544,
+        "pointer_offsets": [
+          3362820
+        ],
+        "jp": "市西部が浸水し始めております。",
+        "jp_raw_hex": "8e7390bc959482aa905a908582b58e6e82df82c482a882e882dc82b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001b0c247000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "and the western part of the city is beginning to flood.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Major flooding on west side.",
+        "source_en_offset": 3662768,
+        "source_en_pointer_offsets": [
+          3364740
+        ],
+        "source_en_raw_hex": "4d616a6f7220666c6f6f64696e67206f6e207765737420736964652e",
+        "source_en_record_offset": 3364736,
+        "source_en_record_hex": "0000000130d347000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335020",
+        "record_offset": 3362848,
+        "offset": 3658576,
+        "pointer_offsets": [
+          3362852
+        ],
+        "jp": "次のニュースです。",
+        "jp_raw_hex": "8e9f82cc836a8385815b835882c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001d0c247000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "In other news,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "FUGITIVE ALERT! Murder suspect.",
+        "source_en_offset": 3662800,
+        "source_en_pointer_offsets": [
+          3364772
+        ],
+        "source_en_raw_hex": "465547495449564520414c45525421204d757264657220737573706563742e",
+        "source_en_record_offset": 3364768,
+        "source_en_record_hex": "0000000150d347000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335040",
+        "record_offset": 3362880,
+        "offset": 3658608,
+        "pointer_offsets": [
+          3362884
+        ],
+        "jp": "殺人事件の容疑者が逃亡中。",
+        "jp_raw_hex": "8e45906c8e968c8f82cc97658b5e8ed282aa93a6965392868142",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001f0c247000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "a murder suspect is on the run.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Police warn of escapee at large.",
+        "source_en_offset": 3662832,
+        "source_en_pointer_offsets": [
+          3364804
+        ],
+        "source_en_raw_hex": "506f6c696365207761726e206f662065736361706565206174206c617267652e",
+        "source_en_record_offset": 3364800,
+        "source_en_record_hex": "0000000170d347000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335060",
+        "record_offset": 3362912,
+        "offset": 3658640,
+        "pointer_offsets": [
+          3362916
+        ],
+        "jp": "住民の方は警戒に勤めてください。",
+        "jp_raw_hex": "8f5a96af82cc95fb82cd8c7889fa82c98bce82df82c482ad82be82b382a28142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000110c347000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Residents are asked to remain vigilant.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "If seen, report info to police.",
+        "source_en_offset": 3662880,
+        "source_en_pointer_offsets": [
+          3364836
+        ],
+        "source_en_raw_hex": "4966207365656e2c207265706f727420696e666f20746f20706f6c6963652e",
+        "source_en_record_offset": 3364832,
+        "source_en_record_hex": "00000001a0d347000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335080",
+        "record_offset": 3362944,
+        "offset": 3658688,
+        "pointer_offsets": [
+          3362948
+        ],
+        "jp": "現在も雨量はとどまる所を知らず、",
+        "jp_raw_hex": "8cbb8ddd82e0894a97ca82cd82c682c782dc82e98f8a82f0926d82e782b88141",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000140c347000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "The rain is still showing no sign of stopping,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "FLOOD WATCH: More flooding!",
+        "source_en_offset": 3662912,
+        "source_en_pointer_offsets": [
+          3364868
+        ],
+        "source_en_raw_hex": "464c4f4f442057415443483a204d6f726520666c6f6f64696e6721",
+        "source_en_record_offset": 3364864,
+        "source_en_record_hex": "00000001c0d347000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003350A0",
+        "record_offset": 3362976,
+        "offset": 3658736,
+        "pointer_offsets": [
+          3362980
+        ],
+        "jp": "羽代川の決壊部は広がる一方です。",
+        "jp_raw_hex": "894891e390ec82cc8c8889f3959482cd8d4c82aa82e988ea95fb82c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000170c347000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "and the breach in the Haneshiro River's banks continues to widen.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Heavy rains swell Hudson River.",
+        "source_en_offset": 3662944,
+        "source_en_pointer_offsets": [
+          3364900
+        ],
+        "source_en_raw_hex": "4865617679207261696e73207377656c6c20487564736f6e2052697665722e",
+        "source_en_record_offset": 3364896,
+        "source_en_record_hex": "00000001e0d347000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003350C0",
+        "record_offset": 3363008,
+        "offset": 3658784,
+        "pointer_offsets": [
+          3363012
+        ],
+        "jp": "韮沢駅では事故があった模様です。",
+        "jp_raw_hex": "944291f2897782c582cd8e968ccc82aa82a082c182bd96cd976c82c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001a0c347000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "There appears to have been an accident at Nirasawa Station.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "TRAFFIC ALERT! Downtown Station.",
+        "source_en_offset": 3662976,
+        "source_en_pointer_offsets": [
+          3364932
+        ],
+        "source_en_raw_hex": "5452414646494320414c4552542120446f776e746f776e2053746174696f6e2e",
+        "source_en_record_offset": 3364928,
+        "source_en_record_hex": "0000000100d447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003350E0",
+        "record_offset": 3363040,
+        "offset": 3658832,
+        "pointer_offsets": [
+          3363044
+        ],
+        "jp": "続報が入り次第、お伝えします。",
+        "jp_raw_hex": "91b195f182aa93fc82e88e9f91e6814182a8936082a682b582dc82b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001d0c347000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "We will bring you further information as it becomes available.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Major accident reported.",
+        "source_en_offset": 3663024,
+        "source_en_pointer_offsets": [
+          3364964
+        ],
+        "source_en_raw_hex": "4d616a6f72206163636964656e74207265706f727465642e",
+        "source_en_record_offset": 3364960,
+        "source_en_record_hex": "0000000130d447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335100",
+        "record_offset": 3363072,
+        "offset": 3658864,
+        "pointer_offsets": [
+          3363076
+        ],
+        "jp": "市の浸水による被害は拡大中です。",
+        "jp_raw_hex": "8e7382cc905a908582c982e682e994ed8a5182cd8a6791e5928682c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001f0c347000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Damage from flooding in the city continues to spread.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "FLOOD WATCH: Flood spreading!",
+        "source_en_offset": 3663056,
+        "source_en_pointer_offsets": [
+          3364996
+        ],
+        "source_en_raw_hex": "464c4f4f442057415443483a20466c6f6f6420737072656164696e6721",
+        "source_en_record_offset": 3364992,
+        "source_en_record_hex": "0000000150d447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335120",
+        "record_offset": 3363104,
+        "offset": 3658912,
+        "pointer_offsets": [
+          3363108
+        ],
+        "jp": "韮沢駅から富坂西Ｉ．Ｃ．に向かう",
+        "jp_raw_hex": "944291f2897782a982e795788de290bc826881448262814482c98cfc82a982a4",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000120c447000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Special evacuation buses from Nirasawa Station",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Floods expand throughout city.",
+        "source_en_offset": 3663088,
+        "source_en_pointer_offsets": [
+          3365028
+        ],
+        "source_en_raw_hex": "466c6f6f647320657870616e64207468726f7567686f757420636974792e",
+        "source_en_record_offset": 3365024,
+        "source_en_record_hex": "0000000170d447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335140",
+        "record_offset": 3363136,
+        "offset": 3658960,
+        "pointer_offsets": [
+          3363140
+        ],
+        "jp": "臨時の避難用バスが出ております。",
+        "jp_raw_hex": "97d58e9e82cc94f093ef9770836f835882aa8f6f82c482a882e882dc82b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000150c447000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "are running to Tomisaka West Interchange.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "EVACUATION: Downtown Station!",
+        "source_en_offset": 3663120,
+        "source_en_pointer_offsets": [
+          3365060
+        ],
+        "source_en_raw_hex": "45564143554154494f4e3a20446f776e746f776e2053746174696f6e21",
+        "source_en_record_offset": 3365056,
+        "source_en_record_hex": "0000000190d447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335160",
+        "record_offset": 3363168,
+        "offset": 3659008,
+        "pointer_offsets": [
+          3363172
+        ],
+        "jp": "避難中の方々で韮沢駅近辺の方は、",
+        "jp_raw_hex": "94f093ef928682cc95fb815882c5944291f289778bdf95d382cc95fb82cd8141",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000180c447000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "If you are evacuating and are near Nirasawa Station,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Officials send bus for evacuees.",
+        "source_en_offset": 3663152,
+        "source_en_pointer_offsets": [
+          3365092
+        ],
+        "source_en_raw_hex": "4f6666696369616c732073656e642062757320666f722065766163756565732e",
+        "source_en_record_offset": 3365088,
+        "source_en_record_hex": "00000001b0d447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335180",
+        "record_offset": 3363200,
+        "offset": 3659056,
+        "pointer_offsets": [
+          3363204
+        ],
+        "jp": "こちらのバスを利用してください。",
+        "jp_raw_hex": "82b182bf82e782cc836f835882f09798977082b582c482ad82be82b382a28142",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001b0c447000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "please use these buses.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Bus heading to Del Ray W. Jctn.",
+        "source_en_offset": 3663200,
+        "source_en_pointer_offsets": [
+          3365124
+        ],
+        "source_en_raw_hex": "4275732068656164696e6720746f2044656c2052617920572e204a63746e2e",
+        "source_en_record_offset": 3365120,
+        "source_en_record_hex": "00000001e0d447000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003351A0",
+        "record_offset": 3363232,
+        "offset": 3659104,
+        "pointer_offsets": [
+          3363236
+        ],
+        "jp": "水害情報の続報です。",
+        "jp_raw_hex": "90858a518fee95f182cc91b195f182c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001e0c447000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Here is an update on the flooding.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "FLOOD WATCH UPDATE!",
+        "source_en_offset": 3663232,
+        "source_en_pointer_offsets": [
+          3365156
+        ],
+        "source_en_raw_hex": "464c4f4f442057415443482055504441544521",
+        "source_en_record_offset": 3365152,
+        "source_en_record_hex": "0000000100d547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003351C0",
+        "record_offset": 3363264,
+        "offset": 3659136,
+        "pointer_offsets": [
+          3363268
+        ],
+        "jp": "現在、市西部がほぼ水没状態です。",
+        "jp_raw_hex": "8cbb8ddd81418e7390bc959482aa82d982da908596768ff391d482c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000100c547000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "The western part of the city is now almost completely submerged.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "City's west side under water.",
+        "source_en_offset": 3663264,
+        "source_en_pointer_offsets": [
+          3365188
+        ],
+        "source_en_raw_hex": "4369747927732077657374207369646520756e6465722077617465722e",
+        "source_en_record_offset": 3365184,
+        "source_en_record_hex": "0000000120d547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003351E0",
+        "record_offset": 3363296,
+        "offset": 3659184,
+        "pointer_offsets": [
+          3363300
+        ],
+        "jp": "また地盤のゆるみによる、",
+        "jp_raw_hex": "82dc82bd926e94d582cc82e482e982dd82c982e682e98141",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000130c547000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "The ground has also loosened,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Subsidence reported due to rain.",
+        "source_en_offset": 3663296,
+        "source_en_pointer_offsets": [
+          3365220
+        ],
+        "source_en_raw_hex": "537562736964656e6365207265706f727465642064756520746f207261696e2e",
+        "source_en_record_offset": 3365216,
+        "source_en_record_hex": "0000000140d547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335200",
+        "record_offset": 3363328,
+        "offset": 3659216,
+        "pointer_offsets": [
+          3363332
+        ],
+        "jp": "陥没事故が頻発しております。",
+        "jp_raw_hex": "8ad796768e968ccc82aa957094ad82b582c482a882e882dc82b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000150c547000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "causing frequent incidents of subsidence.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "East of Hudson River flooded.",
+        "source_en_offset": 3663344,
+        "source_en_pointer_offsets": [
+          3365252
+        ],
+        "source_en_raw_hex": "45617374206f6620487564736f6e20526976657220666c6f6f6465642e",
+        "source_en_record_offset": 3365248,
+        "source_en_record_hex": "0000000170d547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335220",
+        "record_offset": 3363360,
+        "offset": 3659248,
+        "pointer_offsets": [
+          3363364
+        ],
+        "jp": "羽代川東でも浸水が始まっており",
+        "jp_raw_hex": "894891e390ec938c82c582e0905a908582aa8e6e82dc82c182c482a882e8",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000170c547000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Flooding has also begun east of the Haneshiro River,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Water threatening East Junction.",
+        "source_en_offset": 3663376,
+        "source_en_pointer_offsets": [
+          3365284
+        ],
+        "source_en_raw_hex": "576174657220746872656174656e696e672045617374204a756e6374696f6e2e",
+        "source_en_record_offset": 3365280,
+        "source_en_record_hex": "0000000190d547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335240",
+        "record_offset": 3363392,
+        "offset": 3659280,
+        "pointer_offsets": [
+          3363396
+        ],
+        "jp": "東Ｉ．Ｃ．付近も警戒が必要です。",
+        "jp_raw_hex": "938c826881448262814495748bdf82e08c7889fa82aa954b977682c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000190c547000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "so caution is needed near the East Interchange.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Stay tuned for more updates.",
+        "source_en_offset": 3663424,
+        "source_en_pointer_offsets": [
+          3365316
+        ],
+        "source_en_raw_hex": "537461792074756e656420666f72206d6f726520757064617465732e",
+        "source_en_record_offset": 3365312,
+        "source_en_record_hex": "00000001c0d547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335260",
+        "record_offset": 3363424,
+        "offset": 3659104,
+        "pointer_offsets": [
+          3363428
+        ],
+        "jp": "水害情報の続報です。",
+        "jp_raw_hex": "90858a518fee95f182cc91b195f182c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001e0c447000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Here is an update on the flooding.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "NEW FLOOD WATCH UPDATE!",
+        "source_en_offset": 3663456,
+        "source_en_pointer_offsets": [
+          3365348
+        ],
+        "source_en_raw_hex": "4e455720464c4f4f442057415443482055504441544521",
+        "source_en_record_offset": 3365344,
+        "source_en_record_hex": "00000001e0d547000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335280",
+        "record_offset": 3363456,
+        "offset": 3659136,
+        "pointer_offsets": [
+          3363460
+        ],
+        "jp": "現在、市西部がほぼ水没状態です。",
+        "jp_raw_hex": "8cbb8ddd81418e7390bc959482aa82d982da908596768ff391d482c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000100c547000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "The western part of the city is now almost completely submerged.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Rains reeking havoc on city.",
+        "source_en_offset": 3663488,
+        "source_en_pointer_offsets": [
+          3365380
+        ],
+        "source_en_raw_hex": "5261696e73207265656b696e67206861766f63206f6e20636974792e",
+        "source_en_record_offset": 3365376,
+        "source_en_record_hex": "0000000100d647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003352A0",
+        "record_offset": 3363488,
+        "offset": 3659328,
+        "pointer_offsets": [
+          3363492
+        ],
+        "jp": "また雨量による河川の増水で、",
+        "jp_raw_hex": "82dc82bd894a97ca82c982e682e989cd90ec82cc919d908582c58141",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001c0c547000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Rainfall has also caused river levels to rise,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "West side still under water.",
+        "source_en_offset": 3663520,
+        "source_en_pointer_offsets": [
+          3365412
+        ],
+        "source_en_raw_hex": "576573742073696465207374696c6c20756e6465722077617465722e",
+        "source_en_record_offset": 3365408,
+        "source_en_record_hex": "0000000120d647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003352C0",
+        "record_offset": 3363520,
+        "offset": 3659360,
+        "pointer_offsets": [
+          3363524
+        ],
+        "jp": "奥富ダムの貯水許容量も",
+        "jp_raw_hex": "899c9578835f838082cc929990858b96976597ca82e0",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001e0c547000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "and Okutomi Dam's permitted storage capacity",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Level of Cascade Dam unsafe.",
+        "source_en_offset": 3663552,
+        "source_en_pointer_offsets": [
+          3365444
+        ],
+        "source_en_raw_hex": "4c6576656c206f6620436173636164652044616d20756e736166652e",
+        "source_en_record_offset": 3365440,
+        "source_en_record_hex": "0000000140d647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003352E0",
+        "record_offset": 3363552,
+        "offset": 3659392,
+        "pointer_offsets": [
+          3363556
+        ],
+        "jp": "限界を超えつつあるとのことです。",
+        "jp_raw_hex": "8cc08a4582f092b482a682c282c282a082e982c682cc82b182c682c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000100c647000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "is reportedly being exceeded.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Residents have begun evacuation.",
+        "source_en_offset": 3663584,
+        "source_en_pointer_offsets": [
+          3365476
+        ],
+        "source_en_raw_hex": "5265736964656e7473206861766520626567756e2065766163756174696f6e2e",
+        "source_en_record_offset": 3365472,
+        "source_en_record_hex": "0000000160d647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335300",
+        "record_offset": 3363584,
+        "offset": 3659440,
+        "pointer_offsets": [
+          3363588
+        ],
+        "jp": "富坂市では浸水していない地域も、",
+        "jp_raw_hex": "95788de28e7382c582cd905a908582b582c482a282c882a2926e88e682e08141",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000130c647000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "In Tomisaka, even areas that have not flooded",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Areas not affected by flooding,",
+        "source_en_offset": 3663632,
+        "source_en_pointer_offsets": [
+          3365508
+        ],
+        "source_en_raw_hex": "4172656173206e6f7420616666656374656420627920666c6f6f64696e672c",
+        "source_en_record_offset": 3365504,
+        "source_en_record_hex": "0000000190d647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335320",
+        "record_offset": 3363616,
+        "offset": 3659488,
+        "pointer_offsets": [
+          3363620
+        ],
+        "jp": "ゴーストタウンの様相を呈している",
+        "jp_raw_hex": "8353815b83588367835e8345839382cc976c918a82f092e682b582c482a282e9",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000160c647000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "have mostly taken on the appearance",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "are being abandoned.",
+        "source_en_offset": 3663664,
+        "source_en_pointer_offsets": [
+          3365540
+        ],
+        "source_en_raw_hex": "617265206265696e67206162616e646f6e65642e",
+        "source_en_record_offset": 3365536,
+        "source_en_record_hex": "00000001b0d647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335340",
+        "record_offset": 3363648,
+        "offset": 3659536,
+        "pointer_offsets": [
+          3363652
+        ],
+        "jp": "地区がほとんどとなっています。",
+        "jp_raw_hex": "926e8be682aa82d982c682f182c782c682c882c182c482a282dc82b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000190c647000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "of ghost towns.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Continued downpour expected.",
+        "source_en_offset": 3663696,
+        "source_en_pointer_offsets": [
+          3365572
+        ],
+        "source_en_raw_hex": "436f6e74696e75656420646f776e706f75722065787065637465642e",
+        "source_en_record_offset": 3365568,
+        "source_en_record_hex": "00000001d0d647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335360",
+        "record_offset": 3363680,
+        "offset": 3659568,
+        "pointer_offsets": [
+          3363684
+        ],
+        "jp": "豪雨の影響により",
+        "jp_raw_hex": "8d8b894a82cc89658bbf82c982e682e8",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001b0c647000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Due to the torrential rain,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "EMERGENCY ALERT!",
+        "source_en_offset": 3663728,
+        "source_en_pointer_offsets": [
+          3365604
+        ],
+        "source_en_raw_hex": "454d455247454e435920414c45525421",
+        "source_en_record_offset": 3365600,
+        "source_en_record_hex": "00000001f0d647000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335380",
+        "record_offset": 3363712,
+        "offset": 3659600,
+        "pointer_offsets": [
+          3363716
+        ],
+        "jp": "海岸線決壊の恐れが出てきました。",
+        "jp_raw_hex": "8a438add90fc8c8889f382cc8bb082ea82aa8f6f82c482ab82dc82b582bd8142",
+        "record_flags": 16777216,
+        "original_record_hex": "00000001d0c647000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "there is now a risk of a breach along the coast.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Shoreline levees are in danger.",
+        "source_en_offset": 3663760,
+        "source_en_pointer_offsets": [
+          3365636
+        ],
+        "source_en_raw_hex": "53686f72656c696e65206c65766565732061726520696e2064616e6765722e",
+        "source_en_record_offset": 3365632,
+        "source_en_record_hex": "0000000110d747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003353A0",
+        "record_offset": 3363744,
+        "offset": 3659648,
+        "pointer_offsets": [
+          3363748
+        ],
+        "jp": "決壊の際は、市内全域が完全に",
+        "jp_raw_hex": "8c8889f382cc8ddb82cd81418e7393e0915388e682aa8aae915382c9",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000100c747000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "If a breach occurs, the whole city could become",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Massive amounts of water poised",
+        "source_en_offset": 3663792,
+        "source_en_pointer_offsets": [
+          3365668
+        ],
+        "source_en_raw_hex": "4d61737369766520616d6f756e7473206f6620776174657220706f69736564",
+        "source_en_record_offset": 3365664,
+        "source_en_record_hex": "0000000130d747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003353C0",
+        "record_offset": 3363776,
+        "offset": 3659680,
+        "pointer_offsets": [
+          3363780
+        ],
+        "jp": "水没する可能性があります。",
+        "jp_raw_hex": "9085967682b782e989c2945c90ab82aa82a082e882dc82b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000120c747000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "completely submerged.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "to submerge city if levees fail.",
+        "source_en_offset": 3663824,
+        "source_en_pointer_offsets": [
+          3365700
+        ],
+        "source_en_raw_hex": "746f207375626d657267652063697479206966206c6576656573206661696c2e",
+        "source_en_record_offset": 3365696,
+        "source_en_record_hex": "0000000150d747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003353E0",
+        "record_offset": 3363808,
+        "offset": 3659712,
+        "pointer_offsets": [
+          3363812
+        ],
+        "jp": "現在、蓮野区にまで",
+        "jp_raw_hex": "8cbb8ddd8141984096ec8be682c982dc82c5",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000140c747000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Flooding now appears to be spreading",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "MOST AT RISK: Hillsdale District",
+        "source_en_offset": 3663872,
+        "source_en_pointer_offsets": [
+          3365732
+        ],
+        "source_en_raw_hex": "4d4f5354204154205249534b3a2048696c6c7364616c65204469737472696374",
+        "source_en_record_offset": 3365728,
+        "source_en_record_hex": "0000000180d747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335400",
+        "record_offset": 3363840,
+        "offset": 3659744,
+        "pointer_offsets": [
+          3363844
+        ],
+        "jp": "浸水は広がっていく模様です。",
+        "jp_raw_hex": "905a908582cd8d4c82aa82c182c482a282ad96cd976c82c582b78142",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000160c747000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "as far as Hasuno Ward.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Advisory: Evacuate area at once!",
+        "source_en_offset": 3663920,
+        "source_en_pointer_offsets": [
+          3365764
+        ],
+        "source_en_raw_hex": "41647669736f72793a2045766163756174652061726561206174206f6e636521",
+        "source_en_record_offset": 3365760,
+        "source_en_record_hex": "00000001b0d747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335420",
+        "record_offset": 3363872,
+        "offset": 3659776,
+        "pointer_offsets": [
+          3363876
+        ],
+        "jp": "富坂市西部、北部に続き、",
+        "jp_raw_hex": "95788de28e7390bc95948141966b959482c991b182ab8141",
+        "record_flags": 16777216,
+        "original_record_hex": "0000000180c747000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Following the western and northern parts of Tomisaka,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "EVACUATION UPDATE!",
+        "source_en_offset": 3663968,
+        "source_en_pointer_offsets": [
+          3365796
+        ],
+        "source_en_raw_hex": "45564143554154494f4e2055504441544521",
+        "source_en_record_offset": 3365792,
+        "source_en_record_hex": "00000001e0d747000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335440",
+        "record_offset": 3363904,
+        "offset": 3659808,
+        "pointer_offsets": [
+          3363908
+        ],
+        "jp": "東部方面もかなりの浸水による",
+        "jp_raw_hex": "938c959495fb96ca82e082a982c882e882cc905a908582c982e682e9",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001a0c747000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "the eastern areas are also suffering",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Flooding has spread, from west",
+        "source_en_offset": 3664000,
+        "source_en_pointer_offsets": [
+          3365828
+        ],
+        "source_en_raw_hex": "466c6f6f64696e6720686173207370726561642c2066726f6d2077657374",
+        "source_en_record_offset": 3365824,
+        "source_en_record_hex": "ffff000100d847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335460",
+        "record_offset": 3363936,
+        "offset": 3659840,
+        "pointer_offsets": [
+          3363940
+        ],
+        "jp": "被害にあっております。",
+        "jp_raw_hex": "94ed8a5182c982a082c182c482a882e882dc82b78142",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001c0c747000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "severe flood damage.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "and north of city, to the east.",
+        "source_en_offset": 3664032,
+        "source_en_pointer_offsets": [
+          3365860
+        ],
+        "source_en_raw_hex": "616e64206e6f727468206f6620636974792c20746f2074686520656173742e",
+        "source_en_record_offset": 3365856,
+        "source_en_record_hex": "ffff000120d847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335480",
+        "record_offset": 3363968,
+        "offset": 3659872,
+        "pointer_offsets": [
+          3363972
+        ],
+        "jp": "市では救援用ヘリコプターの増援を",
+        "jp_raw_hex": "8e7382c582cd8b7e898797708377838a83528376835e815b82cc919d898782f0",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001e0c747000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "The city is bringing in additional rescue helicopters,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "City rescue crews have deployed.",
+        "source_en_offset": 3664064,
+        "source_en_pointer_offsets": [
+          3365892
+        ],
+        "source_en_raw_hex": "43697479207265736375652063726577732068617665206465706c6f7965642e",
+        "source_en_record_offset": 3365888,
+        "source_en_record_hex": "ffff000140d847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003354A0",
+        "record_offset": 3364000,
+        "offset": 3659920,
+        "pointer_offsets": [
+          3364004
+        ],
+        "jp": "行っておりますが、",
+        "jp_raw_hex": "8d7382c182c482a882e882dc82b782aa8141",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000110c847000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "but",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "However, the overwhelming number",
+        "source_en_offset": 3664112,
+        "source_en_pointer_offsets": [
+          3365924
+        ],
+        "source_en_raw_hex": "486f77657665722c20746865206f7665727768656c6d696e67206e756d626572",
+        "source_en_record_offset": 3365920,
+        "source_en_record_hex": "ffff000170d847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003354C0",
+        "record_offset": 3364032,
+        "offset": 3659952,
+        "pointer_offsets": [
+          3364036
+        ],
+        "jp": "避難民の方々が多数にのぼるため、",
+        "jp_raw_hex": "94f093ef96af82cc95fb815882aa91bd909482c982cc82da82e982bd82df8141",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000130c847000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "the large number of evacuees",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "of evacuees exceeds the rescue",
+        "source_en_offset": 3664160,
+        "source_en_pointer_offsets": [
+          3365956
+        ],
+        "source_en_raw_hex": "6f6620657661637565657320657863656564732074686520726573637565",
+        "source_en_record_offset": 3365952,
+        "source_en_record_hex": "ffff0001a0d847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003354E0",
+        "record_offset": 3364064,
+        "offset": 3660000,
+        "pointer_offsets": [
+          3364068
+        ],
+        "jp": "救援も困難を極めている模様です。",
+        "jp_raw_hex": "8b7e898782e08da293ef82f08bc982df82c482a282e996cd976c82c582b78142",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000160c847000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "appears to be making rescue operations extremely difficult.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "crew's capacity.",
+        "source_en_offset": 3664192,
+        "source_en_pointer_offsets": [
+          3365988
+        ],
+        "source_en_raw_hex": "6372657727732063617061636974792e",
+        "source_en_record_offset": 3365984,
+        "source_en_record_hex": "ffff0001c0d847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335500",
+        "record_offset": 3364096,
+        "offset": 3660048,
+        "pointer_offsets": [
+          3364100
+        ],
+        "jp": "富坂市民公園が避難所として、",
+        "jp_raw_hex": "95788de28e7396af8cf6898082aa94f093ef8f8a82c682b582c48141",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000190c847000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Many people are gathering",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Awaiting evacuation, groups have",
+        "source_en_offset": 3664224,
+        "source_en_pointer_offsets": [
+          3366020
+        ],
+        "source_en_raw_hex": "4177616974696e672065766163756174696f6e2c2067726f7570732068617665",
+        "source_en_record_offset": 3366016,
+        "source_en_record_hex": "ffff0001e0d847000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335520",
+        "record_offset": 3364128,
+        "offset": 3660080,
+        "pointer_offsets": [
+          3364132
+        ],
+        "jp": "多くの方々が集まっております。",
+        "jp_raw_hex": "91bd82ad82cc95fb815882aa8f5782dc82c182c482a882e882dc82b78142",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001b0c847000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "at Tomisaka Civic Park, which is serving as an evacuation shelter.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "formed at Del Ray Inner Park.",
+        "source_en_offset": 3664272,
+        "source_en_pointer_offsets": [
+          3366052
+        ],
+        "source_en_raw_hex": "666f726d65642061742044656c2052617920496e6e6572205061726b2e",
+        "source_en_record_offset": 3366048,
+        "source_en_record_hex": "ffff000110d947000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335540",
+        "record_offset": 3364160,
+        "offset": 3660112,
+        "pointer_offsets": [
+          3364164
+        ],
+        "jp": "ダム及び、海岸線の決壊によって、",
+        "jp_raw_hex": "835f83808b7982d181418a438add90fc82cc8c8889f382c982e682c182c48141",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001d0c847000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Breaches at the dam and along the coast",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "BREAKING EMERGENCY ALERT!",
+        "source_en_offset": 3664304,
+        "source_en_pointer_offsets": [
+          3366084
+        ],
+        "source_en_raw_hex": "425245414b494e4720454d455247454e435920414c45525421",
+        "source_en_record_offset": 3366080,
+        "source_en_record_hex": "ffff000130d947000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335560",
+        "record_offset": 3364192,
+        "offset": 3660160,
+        "pointer_offsets": [
+          3364196
+        ],
+        "jp": "富坂市全域が水没状態にあります。",
+        "jp_raw_hex": "95788de28e73915388e682aa908596768ff391d482c982a082e882dc82b78142",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000100c947000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "have left all of Tomisaka submerged.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "The Cascade Dam and shoreline",
+        "source_en_offset": 3664336,
+        "source_en_pointer_offsets": [
+          3366116
+        ],
+        "source_en_raw_hex": "54686520436173636164652044616d20616e642073686f72656c696e65",
+        "source_en_record_offset": 3366112,
+        "source_en_record_hex": "ffff000150d947000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335580",
+        "record_offset": 3364224,
+        "offset": 3660208,
+        "pointer_offsets": [
+          3364228
+        ],
+        "jp": "富坂駅及び、メディアタワーのみ、",
+        "jp_raw_hex": "95788de289778b7982d181418381836683428341835e838f815b82cc82dd8141",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000130c947000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Only Tomisaka Station and Media Tower",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "levees have collapsed, drowning ",
+        "source_en_offset": 3664368,
+        "source_en_pointer_offsets": [
+          3366148
+        ],
+        "source_en_raw_hex": "6c6576656573206861766520636f6c6c61707365642c2064726f776e696e6720",
+        "source_en_record_offset": 3366144,
+        "source_en_record_hex": "ffff000170d947000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003355A0",
+        "record_offset": 3364256,
+        "offset": 3660256,
+        "pointer_offsets": [
+          3364260
+        ],
+        "jp": "浸水をまぬがれている模様ですが",
+        "jp_raw_hex": "905a908582f082dc82ca82aa82ea82c482a282e996cd976c82c582b782aa",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000160c947000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "appear to have escaped flooding,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "the entire city under water.",
+        "source_en_offset": 3664416,
+        "source_en_pointer_offsets": [
+          3366180
+        ],
+        "source_en_raw_hex": "74686520656e74697265206369747920756e6465722077617465722e",
+        "source_en_record_offset": 3366176,
+        "source_en_record_hex": "ffff0001a0d947000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003355C0",
+        "record_offset": 3364288,
+        "offset": 3660288,
+        "pointer_offsets": [
+          3364292
+        ],
+        "jp": "こちらも遠からず冠水する模様。",
+        "jp_raw_hex": "82b182bf82e782e0899382a982e782b88aa5908582b782e996cd976c8142",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000180c947000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "but they too are expected to be inundated before long.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Del Ray Station and the Media",
+        "source_en_offset": 3664448,
+        "source_en_pointer_offsets": [
+          3366212
+        ],
+        "source_en_raw_hex": "44656c205261792053746174696f6e20616e6420746865204d65646961",
+        "source_en_record_offset": 3366208,
+        "source_en_record_hex": "ffff0001c0d947000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x003355E0",
+        "record_offset": 3364320,
+        "offset": 3660320,
+        "pointer_offsets": [
+          3364324
+        ],
+        "jp": "救助用ボート及びヘリコプターが",
+        "jp_raw_hex": "8b7e8f959770837b815b83678b7982d18377838a83528376835e815b82aa",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001a0c947000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Rescue boats and helicopters",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "Tower have survived initial",
+        "source_en_offset": 3664480,
+        "source_en_pointer_offsets": [
+          3366244
+        ],
+        "source_en_raw_hex": "546f776572206861766520737572766976656420696e697469616c",
+        "source_en_record_offset": 3366240,
+        "source_en_record_hex": "ffff0001e0d947000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335600",
+        "record_offset": 3364352,
+        "offset": 3660352,
+        "pointer_offsets": [
+          3364356
+        ],
+        "jp": "避難民の救出に向かっております。",
+        "jp_raw_hex": "94f093ef96af82cc8b7e8f6f82c98cfc82a982c182c482a882e882dc82b78142",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001c0c947000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "are heading out to rescue evacuees.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "surge, but soon to be overtaken.",
+        "source_en_offset": 3664512,
+        "source_en_pointer_offsets": [
+          3366276
+        ],
+        "source_en_raw_hex": "73757267652c2062757420736f6f6e20746f206265206f76657274616b656e2e",
+        "source_en_record_offset": 3366272,
+        "source_en_record_hex": "ffff000100da47000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335620",
+        "record_offset": 3364384,
+        "offset": 3660400,
+        "pointer_offsets": [
+          3364388
+        ],
+        "jp": "避難民の方はあきらめずに、",
+        "jp_raw_hex": "94f093ef96af82cc95fb82cd82a082ab82e782df82b882c98141",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff0001f0c947000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "Evacuees are urged not to give up,",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "We urge residents to not lose",
+        "source_en_offset": 3664560,
+        "source_en_pointer_offsets": [
+          3366308
+        ],
+        "source_en_raw_hex": "57652075726765207265736964656e747320746f206e6f74206c6f7365",
+        "source_en_record_offset": 3366304,
+        "source_en_record_hex": "ffff000130da47000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      },
+      {
+        "key": "SLPS_256.06:record@0x00335640",
+        "record_offset": 3364416,
+        "offset": 3660432,
+        "pointer_offsets": [
+          3364420
+        ],
+        "jp": "退避行動を続けてください。",
+        "jp_raw_hex": "91de94f08d7393ae82f091b182af82c482ad82be82b382a28142",
+        "record_flags": 16842751,
+        "original_record_hex": "ffff000110ca47000000000000000000ffffffff000000000000000000000000",
+        "file": "SLPS_256.06",
+        "target_en": "and to keep making their way to safety.",
+        "status": "draft",
+        "timing": "automatic_or_unknown",
+        "us_decision": "JP_correction_or_complete_connected_English_edit",
+        "reason": "Read complete JP/US context groups: preserve JP meaning, place/number, condition/degree, actor, tense and exact dynamic-command order; neighboring sentence fragments edited jointly. US news reflows content across rows, so no false row-level semantic equality.",
+        "classification": "text_candidate_consumers_pending",
+        "source_en": "hope, crews are still searching.",
+        "source_en_offset": 3664592,
+        "source_en_pointer_offsets": [
+          3366340
+        ],
+        "source_en_raw_hex": "686f70652c20637265777320617265207374696c6c20736561726368696e672e",
+        "source_en_record_offset": 3366336,
+        "source_en_record_hex": "ffff000150da47000000000000000000ffffffff000000000000000000000000",
+        "pairing_basis": "Full JP/US groups manually read by content then exact metadata/pointers checked; late region deltas vary. News correspondence is at connected group level, not semantic equality of each row."
+      }
+    ]
+  },
+  "manifest": {
+    "segment": "G03-C",
+    "parent": "G03",
+    "source": "translation/segments/G03-C/messages.json",
+    "required_keys": [
+      "SLPS_256.06:record@0x00334FA0",
+      "SLPS_256.06:record@0x00334FC0",
+      "SLPS_256.06:record@0x00334FE0",
+      "SLPS_256.06:record@0x00335000",
+      "SLPS_256.06:record@0x00335020",
+      "SLPS_256.06:record@0x00335040",
+      "SLPS_256.06:record@0x00335060",
+      "SLPS_256.06:record@0x00335080",
+      "SLPS_256.06:record@0x003350A0",
+      "SLPS_256.06:record@0x003350C0",
+      "SLPS_256.06:record@0x003350E0",
+      "SLPS_256.06:record@0x00335100",
+      "SLPS_256.06:record@0x00335120",
+      "SLPS_256.06:record@0x00335140",
+      "SLPS_256.06:record@0x00335160",
+      "SLPS_256.06:record@0x00335180",
+      "SLPS_256.06:record@0x003351A0",
+      "SLPS_256.06:record@0x003351C0",
+      "SLPS_256.06:record@0x003351E0",
+      "SLPS_256.06:record@0x00335200",
+      "SLPS_256.06:record@0x00335220",
+      "SLPS_256.06:record@0x00335240",
+      "SLPS_256.06:record@0x00335260",
+      "SLPS_256.06:record@0x00335280",
+      "SLPS_256.06:record@0x003352A0",
+      "SLPS_256.06:record@0x003352C0",
+      "SLPS_256.06:record@0x003352E0",
+      "SLPS_256.06:record@0x00335300",
+      "SLPS_256.06:record@0x00335320",
+      "SLPS_256.06:record@0x00335340",
+      "SLPS_256.06:record@0x00335360",
+      "SLPS_256.06:record@0x00335380",
+      "SLPS_256.06:record@0x003353A0",
+      "SLPS_256.06:record@0x003353C0",
+      "SLPS_256.06:record@0x003353E0",
+      "SLPS_256.06:record@0x00335400",
+      "SLPS_256.06:record@0x00335420",
+      "SLPS_256.06:record@0x00335440",
+      "SLPS_256.06:record@0x00335460",
+      "SLPS_256.06:record@0x00335480",
+      "SLPS_256.06:record@0x003354A0",
+      "SLPS_256.06:record@0x003354C0",
+      "SLPS_256.06:record@0x003354E0",
+      "SLPS_256.06:record@0x00335500",
+      "SLPS_256.06:record@0x00335520",
+      "SLPS_256.06:record@0x00335540",
+      "SLPS_256.06:record@0x00335560",
+      "SLPS_256.06:record@0x00335580",
+      "SLPS_256.06:record@0x003355A0",
+      "SLPS_256.06:record@0x003355C0",
+      "SLPS_256.06:record@0x003355E0",
+      "SLPS_256.06:record@0x00335600",
+      "SLPS_256.06:record@0x00335620",
+      "SLPS_256.06:record@0x00335640"
+    ],
+    "scope_record_ranges": [
+      [
+        3362720,
+        3362720,
+        32
+      ],
+      [
+        3362752,
+        3362752,
+        32
+      ],
+      [
+        3362784,
+        3362784,
+        32
+      ],
+      [
+        3362816,
+        3362816,
+        32
+      ],
+      [
+        3362848,
+        3362848,
+        32
+      ],
+      [
+        3362880,
+        3362880,
+        32
+      ],
+      [
+        3362912,
+        3362912,
+        32
+      ],
+      [
+        3362944,
+        3362944,
+        32
+      ],
+      [
+        3362976,
+        3362976,
+        32
+      ],
+      [
+        3363008,
+        3363008,
+        32
+      ],
+      [
+        3363040,
+        3363040,
+        32
+      ],
+      [
+        3363072,
+        3363072,
+        32
+      ],
+      [
+        3363104,
+        3363104,
+        32
+      ],
+      [
+        3363136,
+        3363136,
+        32
+      ],
+      [
+        3363168,
+        3363168,
+        32
+      ],
+      [
+        3363200,
+        3363200,
+        32
+      ],
+      [
+        3363232,
+        3363232,
+        32
+      ],
+      [
+        3363264,
+        3363264,
+        32
+      ],
+      [
+        3363296,
+        3363296,
+        32
+      ],
+      [
+        3363328,
+        3363328,
+        32
+      ],
+      [
+        3363360,
+        3363360,
+        32
+      ],
+      [
+        3363392,
+        3363392,
+        32
+      ],
+      [
+        3363424,
+        3363424,
+        32
+      ],
+      [
+        3363456,
+        3363456,
+        32
+      ],
+      [
+        3363488,
+        3363488,
+        32
+      ],
+      [
+        3363520,
+        3363520,
+        32
+      ],
+      [
+        3363552,
+        3363552,
+        32
+      ],
+      [
+        3363584,
+        3363584,
+        32
+      ],
+      [
+        3363616,
+        3363616,
+        32
+      ],
+      [
+        3363648,
+        3363648,
+        32
+      ],
+      [
+        3363680,
+        3363680,
+        32
+      ],
+      [
+        3363712,
+        3363712,
+        32
+      ],
+      [
+        3363744,
+        3363744,
+        32
+      ],
+      [
+        3363776,
+        3363776,
+        32
+      ],
+      [
+        3363808,
+        3363808,
+        32
+      ],
+      [
+        3363840,
+        3363840,
+        32
+      ],
+      [
+        3363872,
+        3363872,
+        32
+      ],
+      [
+        3363904,
+        3363904,
+        32
+      ],
+      [
+        3363936,
+        3363936,
+        32
+      ],
+      [
+        3363968,
+        3363968,
+        32
+      ],
+      [
+        3364000,
+        3364000,
+        32
+      ],
+      [
+        3364032,
+        3364032,
+        32
+      ],
+      [
+        3364064,
+        3364064,
+        32
+      ],
+      [
+        3364096,
+        3364096,
+        32
+      ],
+      [
+        3364128,
+        3364128,
+        32
+      ],
+      [
+        3364160,
+        3364160,
+        32
+      ],
+      [
+        3364192,
+        3364192,
+        32
+      ],
+      [
+        3364224,
+        3364224,
+        32
+      ],
+      [
+        3364256,
+        3364256,
+        32
+      ],
+      [
+        3364288,
+        3364288,
+        32
+      ],
+      [
+        3364320,
+        3364320,
+        32
+      ],
+      [
+        3364352,
+        3364352,
+        32
+      ],
+      [
+        3364384,
+        3364384,
+        32
+      ],
+      [
+        3364416,
+        3364416,
+        32
+      ]
+    ],
+    "external_dependencies": [],
+    "preserved_original_records": [],
+    "status": "draft",
+    "build_status": "not_integrated",
+    "runtime_verified": false
+  },
+  "canonical_sha256": {
+    "translation/segments/G03-C/messages.json": "44bc3220b5bacc3971b7eaf8b81c5ab2cb93e4231bf840ffc1f270a9470f284d",
+    "translation/segments/G03-C/manifest.json": "6d8c55823bb6114d4cdc31f091875077db84cc30866f9f4965d18f3020f1cc35"
+  }
+}

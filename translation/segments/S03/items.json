@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "segment": "S03",
+  "scope": "Six model candidates, twelve fields; availability is unconfirmed.",
+  "items": [
+    {
+      "key": "ITEM_0537",
+      "item_id": 537,
+      "global_table_index": 32,
+      "category": 1,
+      "model": "item_0537_cap_g_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2949160,
+      "jp": {
+        "name": "園児帽",
+        "description": "幼稚園児が身につける\n暗い場所でも目立ちやすい帽子"
+      },
+      "source_en": {
+        "name": "Child's Cap",
+        "description": "A glow-in-the-dark cap for children.\nIt's conspicuous, even in dark places."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2951080,
+      "fields": {
+        "name": {
+          "offset": 3550416,
+          "pointer_offset": 2949176,
+          "source_en_offset": 3555184,
+          "source_en_pointer_offset": 2951096,
+          "jp_raw_hex": "89808e999658",
+          "source_en_raw_hex": "4368696c64277320436170"
+        },
+        "description": {
+          "offset": 3550432,
+          "pointer_offset": 2949180,
+          "source_en_offset": 3555200,
+          "source_en_pointer_offset": 2951100,
+          "jp_raw_hex": "9763927489808e9982aa906782c982c282af82e90a88c382a28fea8f8a82c582e096da97a782bf82e282b782a296588e71",
+          "source_en_raw_hex": "4120676c6f772d696e2d7468652d6461726b2063617020666f72206368696c6472656e2e0a4974277320636f6e73706963756f75732c206576656e20696e206461726b20706c616365732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0537",
+        "item_id": 537,
+        "jp": {
+          "index": 32,
+          "item_id": 537,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2949160,
+          "name": {
+            "offset": 3550416,
+            "text": "園児帽",
+            "raw_hex": "89808e999658",
+            "pointer_offset": 2949176
+          },
+          "description": {
+            "offset": 3550432,
+            "text": "幼稚園児が身につける\n暗い場所でも目立ちやすい帽子",
+            "raw_hex": "9763927489808e9982aa906782c982c282af82e90a88c382a28fea8f8a82c582e096da97a782bf82e282b782a296588e71",
+            "pointer_offset": 2949180
+          },
+          "model": {
+            "offset": 3550496,
+            "text": "item_0537_cap_g_pl01_map.imd",
+            "raw_hex": "6974656d5f303533375f6361705f675f706c30315f6d61702e696d64",
+            "pointer_offset": 2949204
+          }
+        },
+        "source_en": {
+          "index": 32,
+          "item_id": 537,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2951080,
+          "name": {
+            "offset": 3555184,
+            "text": "Child's Cap",
+            "raw_hex": "4368696c64277320436170",
+            "pointer_offset": 2951096
+          },
+          "description": {
+            "offset": 3555200,
+            "text": "A glow-in-the-dark cap for children.\nIt's conspicuous, even in dark places.",
+            "raw_hex": "4120676c6f772d696e2d7468652d6461726b2063617020666f72206368696c6472656e2e0a4974277320636f6e73706963756f75732c206576656e20696e206461726b20706c616365732e",
+            "pointer_offset": 2951100
+          },
+          "model": {
+            "offset": 3555280,
+            "text": "item_0537_cap_g_pl01_map.imd",
+            "raw_hex": "6974656d5f303533375f6361705f675f706c30315f6d61702e696d64",
+            "pointer_offset": 2951124
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Preschool Hat",
+        "description": "A hat worn by kindergarten children.\nIt stands out even in dark places."
+      },
+      "reason": "US добавляет glow-in-the-dark; JP утверждает лишь заметность в темноте.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Точная выдача/use ID не подтверждена; ресурс модели не доказывает доступность.",
+        "Фактические окна списка/описания/экипировки не проверены."
+      ]
+    },
+    {
+      "key": "ITEM_0520",
+      "item_id": 520,
+      "global_table_index": 64,
+      "category": 1,
+      "model": "item_0520_outer_d_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2951592,
+      "jp": {
+        "name": "運転手のシャツ",
+        "description": "タクシーの男性運転手が身につける\n清潔なイメージの服"
+      },
+      "source_en": {
+        "name": "Driving Shirt",
+        "description": "A taxi driver's shirt. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2953512,
+      "fields": {
+        "name": {
+          "offset": 3553680,
+          "pointer_offset": 2951608,
+          "source_en_offset": 3558672,
+          "source_en_pointer_offset": 2953528,
+          "jp_raw_hex": "895e935d8ee882cc835683838363",
+          "source_en_raw_hex": "44726976696e67205368697274"
+        },
+        "description": {
+          "offset": 3553696,
+          "pointer_offset": 2951612,
+          "source_en_offset": 3558688,
+          "source_en_pointer_offset": 2953532,
+          "jp_raw_hex": "835e834e8356815b82cc926a90ab895e935d8ee882aa906782c982c282af82e90a90b48c8982c883438381815b835782cc959e",
+          "source_en_raw_hex": "4120746178692064726976657227732073686972742e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0520",
+        "item_id": 520,
+        "jp": {
+          "index": 64,
+          "item_id": 520,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2951592,
+          "name": {
+            "offset": 3553680,
+            "text": "運転手のシャツ",
+            "raw_hex": "895e935d8ee882cc835683838363",
+            "pointer_offset": 2951608
+          },
+          "description": {
+            "offset": 3553696,
+            "text": "タクシーの男性運転手が身につける\n清潔なイメージの服",
+            "raw_hex": "835e834e8356815b82cc926a90ab895e935d8ee882aa906782c982c282af82e90a90b48c8982c883438381815b835782cc959e",
+            "pointer_offset": 2951612
+          },
+          "model": {
+            "offset": 3553760,
+            "text": "item_0520_outer_d_pl01_map.imd",
+            "raw_hex": "6974656d5f303532305f6f757465725f645f706c30315f6d61702e696d64",
+            "pointer_offset": 2951636
+          }
+        },
+        "source_en": {
+          "index": 64,
+          "item_id": 520,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2953512,
+          "name": {
+            "offset": 3558672,
+            "text": "Driving Shirt",
+            "raw_hex": "44726976696e67205368697274",
+            "pointer_offset": 2953528
+          },
+          "description": {
+            "offset": 3558688,
+            "text": "A taxi driver's shirt. ",
+            "raw_hex": "4120746178692064726976657227732073686972742e20",
+            "pointer_offset": 2953532
+          },
+          "model": {
+            "offset": 3558720,
+            "text": "item_0520_outer_d_pl01_map.imd",
+            "raw_hex": "6974656d5f303532305f6f757465725f645f706c30315f6d61702e696d64",
+            "pointer_offset": 2953556
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Driver's Shirt",
+        "description": "A shirt worn by male taxi drivers.\nIt gives a neat, clean impression."
+      },
+      "reason": "Восстановлены 男性 и 清潔なイメージ; US опускает вторую характеристику.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Точная выдача/use ID не подтверждена; ресурс модели не доказывает доступность.",
+        "Фактические окна списка/описания/экипировки не проверены."
+      ]
+    },
+    {
+      "key": "ITEM_0529",
+      "item_id": 529,
+      "global_table_index": 95,
+      "category": 1,
+      "model": "item_0529_shoes_c_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2953948,
+      "jp": {
+        "name": "長靴",
+        "description": "男性用のゴム製長靴\n漏電している場所の行動を可能にする"
+      },
+      "source_en": {
+        "name": "Rubber Boots",
+        "description": "A pair of rubber boots that allow wearer\nto work in high electricity areas."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2955868,
+      "fields": {
+        "name": {
+          "offset": 3556912,
+          "pointer_offset": 2953964,
+          "source_en_offset": 3561664,
+          "source_en_pointer_offset": 2955884,
+          "jp_raw_hex": "92b78c43",
+          "source_en_raw_hex": "52756262657220426f6f7473"
+        },
+        "description": {
+          "offset": 3556928,
+          "pointer_offset": 2953968,
+          "source_en_offset": 3561680,
+          "source_en_pointer_offset": 2955888,
+          "jp_raw_hex": "926a90ab977082cc8353838090bb92b78c430a9852936482b582c482a282e98fea8f8a82cc8d7393ae82f089c2945c82c982b782e9",
+          "source_en_raw_hex": "412070616972206f662072756262657220626f6f7473207468617420616c6c6f77207765617265720a746f20776f726b20696e206869676820656c6563747269636974792061726561732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0529",
+        "item_id": 529,
+        "jp": {
+          "index": 95,
+          "item_id": 529,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2953948,
+          "name": {
+            "offset": 3556912,
+            "text": "長靴",
+            "raw_hex": "92b78c43",
+            "pointer_offset": 2953964
+          },
+          "description": {
+            "offset": 3556928,
+            "text": "男性用のゴム製長靴\n漏電している場所の行動を可能にする",
+            "raw_hex": "926a90ab977082cc8353838090bb92b78c430a9852936482b582c482a282e98fea8f8a82cc8d7393ae82f089c2945c82c982b782e9",
+            "pointer_offset": 2953968
+          },
+          "model": {
+            "offset": 3556992,
+            "text": "item_0529_shoes_c_pl01_map.imd",
+            "raw_hex": "6974656d5f303532395f73686f65735f635f706c30315f6d61702e696d64",
+            "pointer_offset": 2953992
+          }
+        },
+        "source_en": {
+          "index": 95,
+          "item_id": 529,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2955868,
+          "name": {
+            "offset": 3561664,
+            "text": "Rubber Boots",
+            "raw_hex": "52756262657220426f6f7473",
+            "pointer_offset": 2955884
+          },
+          "description": {
+            "offset": 3561680,
+            "text": "A pair of rubber boots that allow wearer\nto work in high electricity areas.",
+            "raw_hex": "412070616972206f662072756262657220626f6f7473207468617420616c6c6f77207765617265720a746f20776f726b20696e206869676820656c6563747269636974792061726561732e",
+            "pointer_offset": 2955888
+          },
+          "model": {
+            "offset": 3561760,
+            "text": "item_0529_shoes_c_pl01_map.imd",
+            "raw_hex": "6974656d5f303532395f73686f65735f635f706c30315f6d61702e696d64",
+            "pointer_offset": 2955912
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Rubber Boots",
+        "description": "Men's rubber boots that let you move\nthrough areas with electrical leakage."
+      },
+      "reason": "Восстановлены 男性用 и 漏電 вместо расплывчатого high electricity areas. Формулировка leakage требует общей редакторской сверки.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Точная выдача/use ID не подтверждена; ресурс модели не доказывает доступность.",
+        "Фактические окна списка/описания/экипировки не проверены."
+      ]
+    },
+    {
+      "key": "ITEM_0209",
+      "item_id": 209,
+      "global_table_index": 135,
+      "category": 2,
+      "model": "item_0209_RUCK_RANDOSERU_PL01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2956988,
+      "jp": {
+        "name": "ランドセル",
+        "description": "丈夫で長持ちが売り文句の\n皮製のランドセル"
+      },
+      "source_en": {
+        "name": "Satchel",
+        "description": "A child's durable, leather backpack."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2958908,
+      "fields": {
+        "name": {
+          "offset": 3560728,
+          "pointer_offset": 2957004,
+          "source_en_offset": 3565992,
+          "source_en_pointer_offset": 2958924,
+          "jp_raw_hex": "838983938368835a838b",
+          "source_en_raw_hex": "5361746368656c"
+        },
+        "description": {
+          "offset": 3560752,
+          "pointer_offset": 2957008,
+          "source_en_offset": 3566000,
+          "source_en_pointer_offset": 2958928,
+          "jp_raw_hex": "8fe4957682c592b78e9d82bf82aa948482e895b68be582cc0a94e790bb82cc838983938368835a838b",
+          "source_en_raw_hex": "41206368696c6427732064757261626c652c206c656174686572206261636b7061636b2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0209",
+        "item_id": 209,
+        "jp": {
+          "index": 135,
+          "item_id": 209,
+          "category": 2,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2956988,
+          "name": {
+            "offset": 3560728,
+            "text": "ランドセル",
+            "raw_hex": "838983938368835a838b",
+            "pointer_offset": 2957004
+          },
+          "description": {
+            "offset": 3560752,
+            "text": "丈夫で長持ちが売り文句の\n皮製のランドセル",
+            "raw_hex": "8fe4957682c592b78e9d82bf82aa948482e895b68be582cc0a94e790bb82cc838983938368835a838b",
+            "pointer_offset": 2957008
+          },
+          "model": {
+            "offset": 3560800,
+            "text": "item_0209_RUCK_RANDOSERU_PL01_map.imd",
+            "raw_hex": "6974656d5f303230395f5255434b5f52414e444f534552555f504c30315f6d61702e696d64",
+            "pointer_offset": 2957032
+          }
+        },
+        "source_en": {
+          "index": 135,
+          "item_id": 209,
+          "category": 2,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2958908,
+          "name": {
+            "offset": 3565992,
+            "text": "Satchel",
+            "raw_hex": "5361746368656c",
+            "pointer_offset": 2958924
+          },
+          "description": {
+            "offset": 3566000,
+            "text": "A child's durable, leather backpack.",
+            "raw_hex": "41206368696c6427732064757261626c652c206c656174686572206261636b7061636b2e",
+            "pointer_offset": 2958928
+          },
+          "model": {
+            "offset": 3566048,
+            "text": "item_0209_RUCK_RANDOSERU_PL01_map.imd",
+            "raw_hex": "6974656d5f303230395f5255434b5f52414e444f534552555f504c30315f6d61702e696d64",
+            "pointer_offset": 2958952
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Satchel",
+        "description": "A leather school satchel\nadvertised as sturdy and long-lasting."
+      },
+      "reason": "Сохранено 売り文句: заявленное достоинство, не безусловный авторский факт.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Точная выдача/use ID не подтверждена; ресурс модели не доказывает доступность.",
+        "Фактические окна списка/описания/экипировки не проверены."
+      ]
+    },
+    {
+      "key": "ITEM_0121",
+      "item_id": 121,
+      "global_table_index": 228,
+      "category": 13,
+      "model": "ITEM_0121_KASA_NORMAL.IMD",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2964056,
+      "jp": {
+        "name": "雨傘",
+        "description": "ベーシックなデザインの雨を防ぐ道具"
+      },
+      "source_en": {
+        "name": "Umbrella ",
+        "description": "A generic-looking umbrella."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2965976,
+      "fields": {
+        "name": {
+          "offset": 3569544,
+          "pointer_offset": 2964072,
+          "source_en_offset": 3575752,
+          "source_en_pointer_offset": 2965992,
+          "jp_raw_hex": "894a8e50",
+          "source_en_raw_hex": "556d6272656c6c6120"
+        },
+        "description": {
+          "offset": 3569552,
+          "pointer_offset": 2964076,
+          "source_en_offset": 3575776,
+          "source_en_pointer_offset": 2965996,
+          "jp_raw_hex": "8378815b83568362834e82c8836683558343839382cc894a82f0966882ae93b98bef",
+          "source_en_raw_hex": "412067656e657269632d6c6f6f6b696e6720756d6272656c6c612e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0121",
+        "item_id": 121,
+        "jp": {
+          "index": 228,
+          "item_id": 121,
+          "category": 13,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2964056,
+          "name": {
+            "offset": 3569544,
+            "text": "雨傘",
+            "raw_hex": "894a8e50",
+            "pointer_offset": 2964072
+          },
+          "description": {
+            "offset": 3569552,
+            "text": "ベーシックなデザインの雨を防ぐ道具",
+            "raw_hex": "8378815b83568362834e82c8836683558343839382cc894a82f0966882ae93b98bef",
+            "pointer_offset": 2964076
+          },
+          "model": {
+            "offset": 3569600,
+            "text": "ITEM_0121_KASA_NORMAL.IMD",
+            "raw_hex": "4954454d5f303132315f4b4153415f4e4f524d414c2e494d44",
+            "pointer_offset": 2964100
+          }
+        },
+        "source_en": {
+          "index": 228,
+          "item_id": 121,
+          "category": 13,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2965976,
+          "name": {
+            "offset": 3575752,
+            "text": "Umbrella ",
+            "raw_hex": "556d6272656c6c6120",
+            "pointer_offset": 2965992
+          },
+          "description": {
+            "offset": 3575776,
+            "text": "A generic-looking umbrella.",
+            "raw_hex": "412067656e657269632d6c6f6f6b696e6720756d6272656c6c612e",
+            "pointer_offset": 2965996
+          },
+          "model": {
+            "offset": 3575808,
+            "text": "ITEM_0121_KASA_NORMAL.IMD",
+            "raw_hex": "4954454d5f303132315f4b4153415f4e4f524d414c2e494d44",
+            "pointer_offset": 2966020
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Umbrella",
+        "description": "A simply designed umbrella that keeps the rain off."
+      },
+      "reason": "Восстановлена функция 雨を防ぐ; US generic-looking передаёт только дизайн. Координатор: редактура по JP после независимой рецензии, без ограничения длины. Для0410 昔から отнесено к традиционному обозначению 雨男, а не биографии конкретного владельца.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Точная выдача/use ID не подтверждена; ресурс модели не доказывает доступность.",
+        "Фактические окна списка/описания/экипировки не проверены."
+      ],
+      "post_review_status": "changed_pending_independent_recheck"
+    },
+    {
+      "key": "ITEM_0410",
+      "item_id": 410,
+      "global_table_index": 295,
+      "category": 14,
+      "model": "ITEM_0410_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969148,
+      "jp": {
+        "name": "雨雲コンパス",
+        "description": "昔から「雨男」と呼ばれる者が引き連れて\nいる不思議なコンパス"
+      },
+      "source_en": {
+        "name": "Cloud Compass",
+        "description": "A compass with a design inspired \nfrom imagination and creativity."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971068,
+      "fields": {
+        "name": {
+          "offset": 3575048,
+          "pointer_offset": 2969164,
+          "source_en_offset": 3582248,
+          "source_en_pointer_offset": 2971084,
+          "jp_raw_hex": "894a895f8352839383708358",
+          "source_en_raw_hex": "436c6f756420436f6d70617373"
+        },
+        "description": {
+          "offset": 3575072,
+          "pointer_offset": 2969168,
+          "source_en_offset": 3582272,
+          "source_en_pointer_offset": 2971088,
+          "jp_raw_hex": "90cc82a982e78175894a926a817682c68cc482ce82ea82e98ed282aa88f882ab984182ea82c40a82a282e995738e768b6382c88352839383708358",
+          "source_en_raw_hex": "4120636f6d70617373207769746820612064657369676e20696e737069726564200a66726f6d20696d6167696e6174696f6e20616e6420637265617469766974792e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0410",
+        "item_id": 410,
+        "jp": {
+          "index": 295,
+          "item_id": 410,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2969148,
+          "name": {
+            "offset": 3575048,
+            "text": "雨雲コンパス",
+            "raw_hex": "894a895f8352839383708358",
+            "pointer_offset": 2969164
+          },
+          "description": {
+            "offset": 3575072,
+            "text": "昔から「雨男」と呼ばれる者が引き連れて\nいる不思議なコンパス",
+            "raw_hex": "90cc82a982e78175894a926a817682c68cc482ce82ea82e98ed282aa88f882ab984182ea82c40a82a282e995738e768b6382c88352839383708358",
+            "pointer_offset": 2969168
+          },
+          "model": {
+            "offset": 3575136,
+            "text": "ITEM_0410_COMPASS.imd",
+            "raw_hex": "4954454d5f303431305f434f4d504153532e696d64",
+            "pointer_offset": 2969192
+          }
+        },
+        "source_en": {
+          "index": 295,
+          "item_id": 410,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2971068,
+          "name": {
+            "offset": 3582248,
+            "text": "Cloud Compass",
+            "raw_hex": "436c6f756420436f6d70617373",
+            "pointer_offset": 2971084
+          },
+          "description": {
+            "offset": 3582272,
+            "text": "A compass with a design inspired \nfrom imagination and creativity.",
+            "raw_hex": "4120636f6d70617373207769746820612064657369676e20696e737069726564200a66726f6d20696d6167696e6174696f6e20616e6420637265617469766974792e",
+            "pointer_offset": 2971088
+          },
+          "model": {
+            "offset": 3582352,
+            "text": "ITEM_0410_COMPASS.imd",
+            "raw_hex": "4954454d5f303431305f434f4d504153532e696d64",
+            "pointer_offset": 2971112
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Rain Cloud Cmp.",
+        "description": "A mysterious compass that accompanies people traditionally known as rain bringers."
+      },
+      "reason": "Восстановлена игра с 雨男; US описание imagination and creativity не соответствует JP. Координатор: редактура по JP после независимой рецензии, без ограничения длины. Для0410 昔から отнесено к традиционному обозначению 雨男, а не биографии конкретного владельца. Повторный JP-комментарий рецензента: accompanies сохраняет 引き連れている без добавленного физического carried.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Точная выдача/use ID не подтверждена; ресурс модели не доказывает доступность.",
+        "Фактические окна списка/описания/экипировки не проверены."
+      ],
+      "post_review_status": "changed_pending_independent_recheck"
+    }
+  ],
+  "documents": [],
+  "document_status": "No assigned document definitions or read text in the segment queue; no claim of exhaustive runtime discovery."
+}

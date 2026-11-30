@@ -1,0 +1,39 @@
+{
+  "segment": "T01",
+  "parent": "T01",
+  "manual_stage_ledger": true,
+  "manual_review_recording": "Records actual completed independent JP/US review, English editorial and changed-target JP rechecks; never inferred from source checks.",
+  "local_target_fields": 356,
+  "jp_meaning_review": "full_independent_complete_changed_targets_rechecked",
+  "english_editorial_review": "connected_EN_read_separately_from_static_source_checks",
+  "review_sources": [
+    "translation/reviews/T01/final_receipt.json",
+    "translation/reviews/T01-english/final_receipt.json"
+  ],
+  "review_receipt_sha256": {
+    "translation/reviews/T01/final_receipt.json": "ca0b377bebfe1e37f8f30a50462ed38f0af788083e47b80afb8de8408acec913",
+    "translation/reviews/T01-english/final_receipt.json": "9136b8f40e3608bb818639ec1c2881cb981864711ca2064d68a64dd32126d547"
+  },
+  "reviewed_target_file_sha256": {
+    "translation/segments/T01/scene.json": "e1a2139af17f86825412fccefc9f1e2ed73c3d975d62d959aa724f75a5914a0e",
+    "translation/segments/T01/unmarked.json": "eda7b4d0a4a599619b223c04153577f27f6a0ef34db1944624a21c29f272a86c"
+  },
+  "current_manifest_sha256": "07b80eadd4bf2fc891894c679f70314226c6e19bd799b6970853670e9c2c21a4",
+  "source_context_file_sha256": {
+    "translation/segments/T01/scene.json": "e1a2139af17f86825412fccefc9f1e2ed73c3d975d62d959aa724f75a5914a0e",
+    "translation/segments/T01/unmarked.json": "eda7b4d0a4a599619b223c04153577f27f6a0ef34db1944624a21c29f272a86c",
+    "translation/segments/T01/manifest.json": "07b80eadd4bf2fc891894c679f70314226c6e19bd799b6970853670e9c2c21a4",
+    "translation/segments/T01/choice-evidence.json": "a6388e37724f25d2155bf11049cc30010397bd59cd85a1b33b0b6a5cac00022d",
+    "translation/scenes/area01_banquet.json": "18a392ac5d55f575b3dff6fd4d5b78ea93d8e2f61c7c8148a00c3f21e122d015",
+    "translation/chapter1/area01_unmarked.json": "210807e6c53a7b1b036074d574b73cbf858f7da7dd5a25497cec0ac81e1bb194",
+    "translation/chapter1/area01_unmarked_shared.json": "9ea0b4d64a9b3cdd26484650830e378ffa9b7afa14407e8a7eb1f9a875c9f07b",
+    "translation/chapter1/resource_item_candidates.json": "aae9198ca19dbeff8a92db4e3cc1a0e71531ab7b443a0129b853a9e118218767"
+  },
+  "source_validation": "passed_exact_original_bindings_and_complete_assigned_scope",
+  "timing_status": "pending_actual_intervals_and_consumers",
+  "layout_status": "pending_actual_widths_fonts_rows_buffers_dynamic_expansion_and_page_count",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Pending/draft words in author journals and earlier receipts are history; current manual review chain is listed here. No fit/visibility/runtime approval."
+}

@@ -1,0 +1,93 @@
+{
+  "segment": "S22",
+  "scene_sources": [
+    "translation/segments/S22/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S22/unmarked.json"
+  ],
+  "item_source": "translation/segments/S22/items.json",
+  "required_item_keys": [
+    "ITEM_0175",
+    "ITEM_0502",
+    "ITEM_0458",
+    "ITEM_0459",
+    "ITEM_0460",
+    "ITEM_0164"
+  ],
+  "required_document_keys": [],
+  "required_inventory_ui_keys": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0004",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0058",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0179",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0547",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0559",
+      "source": "translation/segments/S06/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0551",
+      "source": "translation/segments/S12/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0138",
+      "source": "translation/chapter1/items_catalog.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0189",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    }
+  ],
+  "external_document_dependencies": [],
+  "expected_queue_item_keys": [
+    "ITEM_0175",
+    "ITEM_0179",
+    "ITEM_0458",
+    "ITEM_0459",
+    "ITEM_0460",
+    "ITEM_0502",
+    "ITEM_0547",
+    "ITEM_0551",
+    "ITEM_0559"
+  ],
+  "status": "draft_author_complete_independent_review_pending",
+  "source_hashes": "translation/segments/S22/source-hashes.json",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false
+}

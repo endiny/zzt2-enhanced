@@ -1,0 +1,29 @@
+{
+  "segment": "S21",
+  "coordinator": "/root",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+  "english_editorial_review": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+  "source_validation": "passed_separately",
+  "review_sources": [
+    "translation/reviews/S21/coverage.json",
+    "translation/reviews/S21/findings.json",
+    "translation/reviews/S21/recheck.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/S21/scene.json": "2c915a79fb700b240eb639793fd6434218c43484f05c8567c17bf95ce6caa96e",
+    "translation/segments/S21/unmarked.json": "c6f2898a92654aa66dcdfcbbd8be9414145861f4705c3d8a088756b727496b48",
+    "translation/segments/S21/items.json": "84ceb4e2d64326198304275731d3b3357c15a5aa362939d7c101bb39634bafdf"
+  },
+  "layout_status": "pending_actual_profiles_wrapping_dynamic_width_buffers",
+  "timing_status": "unknown_intervals_block_layout_acceptance",
+  "timing_source": "translation/segments/S21/timing_status.json",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Manual stages only; context questions remain in reviews.",
+  "open_checks_source": [
+    "translation/segments/S21/scene-card.md",
+    "translation/reviews/S21/"
+  ]
+}

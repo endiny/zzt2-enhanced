@@ -1,0 +1,106 @@
+{
+  "segment": "S03",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "baseline_review": "translation/reviews/S03/coverage.json",
+  "manual_jp_recheck": "completed_all7changed_targets",
+  "source_jp_unchanged": true,
+  "no_other_target_changes": true,
+  "entries": [
+    {
+      "key": "MES_01_05_00_291_EVE",
+      "jp": "君と関わると\n命がいくつあっても足りないよ…",
+      "target_en": "With you around, I'd run out of lives no matter how many I had...",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_05_00_297_EVE",
+      "jp": "おねえちゃーん！",
+      "target_en": "Miss!",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "MES_01_05_00_341_EVE",
+      "jp": "お母さんって言っても、\n赤の他人じゃないか",
+      "target_en": "You call her your mother, but she's not even your flesh and blood.",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_05_00.BIN:record@0x0002D2D0",
+      "jp": "君と関わると命がいくつあっても足りないよ…",
+      "target_en": "With you around, I'd run out of lives no matter how many I had...",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "M1_05_00.BIN:record@0x0002DE70",
+      "jp": "ここからロープを伝って進めそうだ",
+      "target_en": "It looks like I can make my way along the rope from here.",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "ITEM_0121:description",
+      "jp": "ベーシックなデザインの雨を防ぐ道具",
+      "target_en": "A simply designed umbrella that keeps the rain off.",
+      "result": "accepted_after_manual_JP_recheck"
+    },
+    {
+      "key": "ITEM_0410:description",
+      "jp": "昔から「雨男」と呼ばれる者が引き連れて\nいる不思議なコンパス",
+      "target_en": "A mysterious compass that accompanies people traditionally known as rain bringers.",
+      "result": "accepted_after_manual_JP_recheck"
+    }
+  ],
+  "final_source_hashes": {
+    "translation/segments/S03/author_source_check.json": "01590115fb5ad64e97d4b9c500a56255d87aace59651f4f252787df3e1cd19a7",
+    "translation/segments/S03/choice-stack-evidence.json": "2fc6d01e7d317213f21b65ac5977d35906807e1ca847468dc380d9113b13a6eb",
+    "translation/segments/S03/choice_audit.json": "3bd3800ee8b0aa2cb19c7b3f26fcfa19cd23018add97150356c8958b384bdc0f",
+    "translation/segments/S03/coordinator_edits.json": "d28862b784810d185b9aee990de95f83967b1fc5626b6f89be8a18413fcd7109",
+    "translation/segments/S03/items.json": "ce3d93baec6261ccbcaca34c1098250ae34fb61f5996aba1c9f18a2b1989c8ea",
+    "translation/segments/S03/manifest.json": "4597fc330c270e9ab1f43a8bf86baed9678fa456becb0524640b517f046bebf6",
+    "translation/segments/S03/scene.json": "2876c75bc8b19a0e40bcda397d02a6a50983fff51e93918492d706fd21eb0d80",
+    "translation/segments/S03/unmarked.json": "2979339778d4483ace263bcf755896627940e649e70cd1e83972f773dc6da526"
+  },
+  "source_validation": {
+    "segment": "S03",
+    "mes": 76,
+    "unmarked": 63,
+    "resolved_choice_calls": 8,
+    "unresolved_choice_calls": [
+      {
+        "file": "M1_05_00.BIN",
+        "call_offset": 28276,
+        "target_va": 1912576,
+        "block_start": 28204,
+        "code_hex": "7700033cd00e63240000a3ff0800a0ff2d2000022d2840007700063c100ec6247700073c300ee7247700083c500e08257700093c700e292577000a3c900e4a2577000b3cb00e6b25c04b070c00000000",
+        "argument_values": [
+          7802384,
+          7802416,
+          7802448,
+          7802480,
+          7802512,
+          7802544
+        ],
+        "runtime_verified": false,
+        "reason": "No zero terminator within six register arguments; stack args not analysed"
+      }
+    ],
+    "items": 6,
+    "documents": 0,
+    "inventory_ui": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "remaining_questions": [
+    "ITEM_0529:description electrical leakage shared editorial pending",
+    "choice0x6E74 remains unresolved by auditor"
+  ],
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_checked": false
+}

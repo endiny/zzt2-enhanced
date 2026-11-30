@@ -1,0 +1,164 @@
+{
+  "segment": "S02",
+  "origin": "S20-C03",
+  "reviewer": "/root/reviewer independent C",
+  "status": "four_shared_clothing_fields_independently_verified",
+  "scope": "Only4changedfields; comparefullmale/femaleJPandcurrentEN, no new fullS02manualreview claimed.",
+  "changes": [
+    {
+      "key": "ITEM_0518:name",
+      "jp": "ジャージ服",
+      "source_en": "Men's Jersey",
+      "before": "Men's Jersey",
+      "after": "Men's Tracksuit Top",
+      "reason_ru": "S20-C03: одинаковые男性/女性ジャージ服 иジャージズボン. Согласованы с принятымиS10ITEM0616/0623; gender/ease/comfort retained; jersey здесь название спортивной одежды, не добавлять тип ткани."
+    },
+    {
+      "key": "ITEM_0518:description",
+      "jp": "動きやすさが心地よい\n男性用のジャージの服",
+      "source_en": "A man's workout jersey.",
+      "before": "A comfortable men's jersey that lets you move easily.",
+      "after": "A men's tracksuit top that is comfortable and easy to move in.",
+      "reason_ru": "S20-C03: одинаковые男性/女性ジャージ服 иジャージズボン. Согласованы с принятымиS10ITEM0616/0623; gender/ease/comfort retained; jersey здесь название спортивной одежды, не добавлять тип ткани."
+    },
+    {
+      "key": "ITEM_0525:name",
+      "jp": "ジャージズボン",
+      "source_en": "Sweat Pants",
+      "before": "Sweat Pants",
+      "after": "Workout Pants",
+      "reason_ru": "S20-C03: одинаковые男性/女性ジャージ服 иジャージズボン. Согласованы с принятымиS10ITEM0616/0623; gender/ease/comfort retained; jersey здесь название спортивной одежды, не добавлять тип ткани."
+    },
+    {
+      "key": "ITEM_0525:description",
+      "jp": "動きやすさが心地よい\n男性用のジャージのズボン",
+      "source_en": "A pair of men's workout pants.",
+      "before": "Comfortable men's jersey pants that let you move easily.",
+      "after": "Men's workout pants that are comfortable and easy to move in.",
+      "reason_ru": "S20-C03: одинаковые男性/女性ジャージ服 иジャージズボン. Согласованы с принятымиS10ITEM0616/0623; gender/ease/comfort retained; jersey здесь название спортивной одежды, не добавлять тип ткани."
+    }
+  ],
+  "female_comparisons": [
+    {
+      "male_key": "ITEM_0518:name",
+      "female_key": "ITEM_0616:name",
+      "maleJP": "ジャージ服",
+      "femaleJP": "ジャージ服",
+      "maleEN": "Men's Tracksuit Top",
+      "femaleEN": "Women's Tracksuit Top",
+      "gender_parallel_verified": true
+    },
+    {
+      "male_key": "ITEM_0518:description",
+      "female_key": "ITEM_0616:description",
+      "maleJP": "動きやすさが心地よい\n男性用のジャージの服",
+      "femaleJP": "動きやすさが心地よい\n女性用のジャージ服",
+      "maleEN": "A men's tracksuit top that is comfortable and easy to move in.",
+      "femaleEN": "A women's tracksuit top\nthat is comfortable and easy to move in.",
+      "gender_parallel_verified": true
+    },
+    {
+      "male_key": "ITEM_0525:name",
+      "female_key": "ITEM_0623:name",
+      "maleJP": "ジャージズボン",
+      "femaleJP": "ジャージズボン",
+      "maleEN": "Workout Pants",
+      "femaleEN": "Workout Pants",
+      "gender_parallel_verified": true
+    },
+    {
+      "male_key": "ITEM_0525:description",
+      "female_key": "ITEM_0623:description",
+      "maleJP": "動きやすさが心地よい\n男性用のジャージのズボン",
+      "femaleJP": "動きやすさが心地よい\n女性用のジャージズボン",
+      "maleEN": "Men's workout pants that are comfortable and easy to move in.",
+      "femaleEN": "Women's workout pants\nthat are comfortable and easy to move in.",
+      "gender_parallel_verified": true
+    }
+  ],
+  "JP_US_preserved": true,
+  "commands_verified": true,
+  "source_check": {
+    "segment": "S02",
+    "mes": 126,
+    "unmarked": 108,
+    "resolved_choice_calls": 12,
+    "unresolved_choice_calls": [
+      {
+        "file": "M1_03_00.BIN",
+        "call_offset": 18992,
+        "target_va": 1912576,
+        "block_start": 18964,
+        "code_hex": "2d2060022d2840004400063cf034c6244400073c1035e7242d400000c04b070c00000000",
+        "argument_values": [
+          4470000,
+          4470032,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      },
+      {
+        "file": "M1_03_00.BIN",
+        "call_offset": 19296,
+        "target_va": 1912576,
+        "block_start": 19268,
+        "code_hex": "2d2060022d2840004400063c9035c6244400073c1035e7242d400000c04b070c00000000",
+        "argument_values": [
+          4470160,
+          4470032,
+          0,
+          null,
+          null,
+          null
+        ],
+        "runtime_verified": false,
+        "reason": "Argument is not a supported text record"
+      }
+    ],
+    "items": 19,
+    "documents": 0,
+    "inventory_ui": 3,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [
+      {
+        "key": "M1_04_00.BIN:record@0x000311C0",
+        "kind": "encoding_layout",
+        "glyphs": [
+          "←"
+        ],
+        "reason": "Source glyph retained; bank encoding and window metrics not enabled."
+      },
+      {
+        "key": "M1_04_00.BIN:record@0x000311E0",
+        "kind": "encoding_layout",
+        "glyphs": [
+          "→"
+        ],
+        "reason": "Source glyph retained; bank encoding and window metrics not enabled."
+      }
+    ],
+    "encoding_ready": false,
+    "external_items": 5,
+    "external_documents": 0,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "final_source_sha256": {
+    "translation/segments/S02/items.json": "98f9150848fa3be90acae228c10949ccd153856a7d725acd19d599901470e22c",
+    "translation/segments/S02/clothing_consistency_edits.json": "5b323d632d8d8135db8110fa93c9ce9ea181776e9ebc56b30b1185030322350d",
+    "translation/segments/S10/items.json": "249c73d11e3fbb2d9d8b026a63b0d3608a0228060eda5d06f4b1967f8dcff892",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12"
+  },
+  "layout_checked": false,
+  "runtime_verified": false
+}

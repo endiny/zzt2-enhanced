@@ -1,0 +1,384 @@
+{
+  "scope": "Additional15IMENUhelp records completing all30; shared UI not asserted to be unique to chapter one",
+  "items": [],
+  "documents": [],
+  "inventory_ui": [
+    {
+      "key": "IMENU_HELP@0x0001E5E4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127728,
+      "pointer_offsets": [
+        124388
+      ],
+      "jp": "同行者と温めあうことで\nお互いのＴＰを分かち合えます",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127616,
+      "source_en_pointer_offsets": [
+        124388
+      ],
+      "source_en": "You can hold someone to warm up.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "Warm up with your companion to share BT.",
+      "reason": "Независимая сверка: естественное reciprocal warming each other up, сохранены同行者, взаимный TP и возможность его разделить; TP не подменено US BT или выдуманной расшифровкой. Редакция 2026-11-27: прежнее решение сохранять TP отменено пользователем; текущий термин BT (Body Temperature).",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked",
+      "layout_review": {
+        "previous_target": "You and your companion can share TP by warming each other up.",
+        "reason": "Указаны companion, обогрев и совместное разделение TP; взаимность выражена share/with, не потеряна. Полный текст укладывается в два ряда при исходных растрах."
+      },
+      "terminology_revision": {
+        "from": "TP",
+        "to": "BT",
+        "expanded_en": "Body Temperature",
+        "basis": "Explicit user preference 2026-11-27; supersedes earlier decision to retain JP TP.",
+        "previous_target_en": "Warm up with your companion to share TP.",
+        "interface_label_status": "TP graphic remains pending interface asset research"
+      }
+    },
+    {
+      "key": "IMENU_HELP@0x0001E604",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127792,
+      "pointer_offsets": [
+        124420
+      ],
+      "jp": "他人の懐から物をいただくいけない行為\n本当の犯罪者になります",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127664,
+      "source_en_pointer_offsets": [
+        124420
+      ],
+      "source_en": "Steal something from someone.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "Pickpocketing is wrong. It makes you a real criminal.",
+      "reason": "Сохраненыспособкражи и прямоеJPпредупреждение; USопускаетморальнуюоценкуипоследствие.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked",
+      "layout_review": {
+        "previous_target": "Stealing from someone else's pockets is wrong. You'll become a real criminal.",
+        "reason": "Pickpocketing полностью выражает кражу из чужих карманов; сохранены осуждение и превращение в настоящего преступника. Полный текст укладывается в два ряда при исходных растрах."
+      }
+    },
+    {
+      "key": "IMENU_HELP@0x0001E624",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127856,
+      "pointer_offsets": [
+        124452
+      ],
+      "jp": "カーラジオを聴くことができます",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127696,
+      "source_en_pointer_offsets": [
+        124452
+      ],
+      "source_en": "Listen to the radio.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "Listen to the car radio.",
+      "reason": "Восстановленоконтекстноограниченноеcar.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E644",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127888,
+      "pointer_offsets": [
+        124484
+      ],
+      "jp": "おもいでを確認できます",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127720,
+      "source_en_pointer_offsets": [
+        124484
+      ],
+      "source_en": "Check memory.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "View memories.",
+      "reason": "おもいで — просмотрвоспоминаний;невыдумываетсяструктураальбома.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E664",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127920,
+      "pointer_offsets": [
+        124516
+      ],
+      "jp": "失った記憶を思い出します",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127744,
+      "source_en_pointer_offsets": [
+        124516
+      ],
+      "source_en": "Recall lost memory.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "Recall lost memories.",
+      "reason": "СохранёнкорректныйUSсправкойграмматическогочисла.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E684",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 127952,
+      "pointer_offsets": [
+        124548
+      ],
+      "jp": "事件の謎を解明します",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127768,
+      "source_en_pointer_offsets": [
+        124548
+      ],
+      "source_en": "Solve mystery.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "Solve the mystery of the incident.",
+      "reason": "Восстановлено事件,невыдумываетсякакоеименнособытие.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E6E4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128080,
+      "pointer_offsets": [
+        124644
+      ],
+      "jp": "主人公の持つ特殊技能を使用します",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127856,
+      "source_en_pointer_offsets": [
+        124644
+      ],
+      "source_en": "Use talent.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "Use your character's special ability.",
+      "reason": "Сохранены主人公 и特殊技能,USслишкомкраткоUseTalent.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E724",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128176,
+      "pointer_offsets": [
+        124708
+      ],
+      "jp": "「上着」のアイテムは\n取得してません",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127904,
+      "source_en_pointer_offsets": [
+        124708
+      ],
+      "source_en": "\"Jacket\" is not available.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "You haven't obtained any \"Outerwear\" items.",
+      "reason": "Сохранёнфактнеполучения,а не временнойнедоступности; категория上着отличаетсяот上半身.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked",
+      "category_label_status": "working_English_text_label_not_verified_against_UI_textures"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E744",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128224,
+      "pointer_offsets": [
+        124740
+      ],
+      "jp": "「上半身」のアイテムは\n取得していません",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127936,
+      "source_en_pointer_offsets": [
+        124740
+      ],
+      "source_en": "No items available for \"upper body.\"",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "You haven't obtained any \"Upper Body\" items.",
+      "reason": "Сохранёнотсутствиеполученныхпредметовэтойкатегории.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked",
+      "category_label_status": "working_English_text_label_not_verified_against_UI_textures"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E764",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128272,
+      "pointer_offsets": [
+        124772
+      ],
+      "jp": "「下半身」のアイテムは\n取得してません。",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 127984,
+      "source_en_pointer_offsets": [
+        124772
+      ],
+      "source_en": "No items available for \"lower body.\"",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "You haven't obtained any \"Lower Body\" items.",
+      "reason": "Сохранёнкатегорийныйсмысл.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked",
+      "category_label_status": "working_English_text_label_not_verified_against_UI_textures"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E784",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128320,
+      "pointer_offsets": [
+        124804
+      ],
+      "jp": "「頭」のアイテムは\n取得していません",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 128032,
+      "source_en_pointer_offsets": [
+        124804
+      ],
+      "source_en": "No items available for \"head.\"",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "You haven't obtained any \"Head\" items.",
+      "reason": "Сохранёнкатегорийныйсмысл.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked",
+      "category_label_status": "working_English_text_label_not_verified_against_UI_textures"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E7A4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128368,
+      "pointer_offsets": [
+        124836
+      ],
+      "jp": "「手」のアイテムは\n取得していません",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 128064,
+      "source_en_pointer_offsets": [
+        124836
+      ],
+      "source_en": "No items available for \"hands.\"",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "You haven't obtained any \"Hands\" items.",
+      "reason": "Сохранёнкатегорийныйсмысл.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked",
+      "category_label_status": "working_English_text_label_not_verified_against_UI_textures"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E7C4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128416,
+      "pointer_offsets": [
+        124868
+      ],
+      "jp": "「足」のアイテムは\n取得していません",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 128096,
+      "source_en_pointer_offsets": [
+        124868
+      ],
+      "source_en": "No \"shoes\" available.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "You haven't obtained any \"Feet\" items.",
+      "reason": "Категория足,неподменяетсясловомshoesеслиописаниеговоритобовсейкатегории.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked",
+      "category_label_status": "working_English_text_label_not_verified_against_UI_textures"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E7E4",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128464,
+      "pointer_offsets": [
+        124900
+      ],
+      "jp": "「その他」のアイテムは\nまだ取得していません",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 128128,
+      "source_en_pointer_offsets": [
+        124900
+      ],
+      "source_en": "No \"other\" items available.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "You haven't obtained any \"Other\" items yet.",
+      "reason": "Сохраненыкатегорияその他 иまだ.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked",
+      "category_label_status": "working_English_text_label_not_verified_against_UI_textures"
+    },
+    {
+      "key": "IMENU_HELP@0x0001E804",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "offset": 128512,
+      "pointer_offsets": [
+        124932
+      ],
+      "jp": "コンパスを変更します",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/IMENU.BIN",
+      "source_en_offset": 128160,
+      "source_en_pointer_offsets": [
+        124932
+      ],
+      "source_en": "Change the compass.",
+      "pairing_basis": "same_help_table_record_and_pointer_field; all seven non-pointer words identical; individual meaning compared",
+      "target_en": "Change the compass.",
+      "reason": "СохранёнкорректныйUS.",
+      "meaning_status": "meaning_checked",
+      "build_status": "not_integrated",
+      "layout_status": "unwrapped_full_meaning",
+      "runtime_verified": false,
+      "consistency_status": "independently_checked"
+    }
+  ],
+  "review": {
+    "date": "2026-11-27",
+    "status": "meaning_checked",
+    "scope": "15 additional IMENU help records; source strings, pointers, seven other record words, meaning and naturalness",
+    "runtime_verified": false,
+    "build_verified": false,
+    "category_labels_status": "working labels; not claimed to match current menu textures"
+  },
+  "terminology_policy": "BT (Body Temperature) replaces JP TP in EN targets by user request 2026-11-27. Historical source text and previous wording remain unchanged."
+}

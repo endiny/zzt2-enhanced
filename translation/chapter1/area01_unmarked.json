@@ -1,0 +1,2600 @@
+{
+  "schema_version": 1,
+  "source_file": "AREA01.BIN",
+  "source_sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+  "source_en_sha256": "c94f85c5ff33ac3b2846f1260b15be66f9d4948b3ed009e6a4e8f3382cd33246",
+  "scope": "43 initial-story candidates:17 distinct option records plus26 dialogue/event records; candidate activation is not runtime proof.",
+  "status": "independently_meaning_checked_activation_unverified",
+  "layout_status": "unwrapped_full_meaning_not_in_build",
+  "runtime_verified": false,
+  "entries": [
+    {
+      "key": "AREA01.BIN:record@0x00012710",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 75536,
+      "offset": 101824,
+      "pointer_offsets": [
+        75540
+      ],
+      "all_shared_pointer_offsets": [
+        75540
+      ],
+      "jp": "ロッカーがぐらついている",
+      "jp_raw_hex": "838d8362834a815b82aa82ae82e782c282a282c482a282e9",
+      "jp_record_hex": "ffff0201c06385000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "source_en": "The locker is wobbling.",
+      "source_en_record_offset": 75536,
+      "source_en_offset": 100176,
+      "source_en_pointer_offsets": [
+        75540
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "The locker is wobbling.",
+      "reason": "Сохранён соответствующий US-вариант.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        9468
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "546865206c6f636b657220697320776f62626c696e672e",
+      "source_en_record_hex": "ffff0201508585000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00012730",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 75568,
+      "offset": 101856,
+      "pointer_offsets": [
+        75572
+      ],
+      "all_shared_pointer_offsets": [
+        75572
+      ],
+      "jp": "何も見つからない",
+      "jp_raw_hex": "89bd82e08ca982c282a982e782c882a2",
+      "jp_record_hex": "ffff0201e06385000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "source_en": "I can't find anything.",
+      "source_en_record_offset": 75568,
+      "source_en_offset": 100208,
+      "source_en_pointer_offsets": [
+        75572
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "I can't find anything.",
+      "reason": "Сохранён соответствующий US-вариант.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        9468
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "492063616e27742066696e6420616e797468696e672e",
+      "source_en_record_hex": "ffff0201708585000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x000129D0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 76240,
+      "offset": 103248,
+      "pointer_offsets": [
+        76244
+      ],
+      "all_shared_pointer_offsets": [
+        76244
+      ],
+      "jp": "[PL]さん　手伝わないんですか？",
+      "jp_raw_hex": "5b504c5d82b382f181408ee8936082ed82c882a282f182c582b782a98148",
+      "jp_record_hex": "06000001506985000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "060000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "[PL], aren't you going to help them?",
+      "source_en_record_offset": 76240,
+      "source_en_offset": 101648,
+      "source_en_pointer_offsets": [
+        76244
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "[PL], aren't you going to help?",
+      "reason": "JP не уточняет them; сохранён вопрос и точная команда PL.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "5b504c5d2c206172656e277420796f7520676f696e6720746f2068656c70207468656d3f",
+      "source_en_record_hex": "06000001108b85000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00012A70",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 76400,
+      "offset": 103600,
+      "pointer_offsets": [
+        76404
+      ],
+      "all_shared_pointer_offsets": [
+        76404
+      ],
+      "jp": "危ないですから気をつけてくださいね",
+      "jp_raw_hex": "8aeb82c882a282c582b782a982e78b4382f082c282af82c482ad82be82b382a282cb",
+      "jp_record_hex": "06000001b06a85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "060000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Be careful! It's dangerous...",
+      "source_en_record_offset": 76400,
+      "source_en_offset": 102000,
+      "source_en_pointer_offsets": [
+        76404
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Be careful! It's dangerous...",
+      "reason": "Сохранён соответствующий US-вариант.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "4265206361726566756c2120497427732064616e6765726f75732e2e2e",
+      "source_en_record_hex": "06000001708c85000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013070",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 77936,
+      "offset": 105712,
+      "pointer_offsets": [
+        77940
+      ],
+      "all_shared_pointer_offsets": [
+        77940
+      ],
+      "jp": "ありがとうございました",
+      "jp_raw_hex": "82a082e882aa82c682a482b282b482a282dc82b582bd",
+      "jp_record_hex": "ffff0001f07285000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Thank you very much.",
+      "source_en_record_offset": 77936,
+      "source_en_offset": 104176,
+      "source_en_pointer_offsets": [
+        77940
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Thank you very much.",
+      "reason": "Сохранён соответствующий US-вариант.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "5468616e6b20796f752076657279206d7563682e",
+      "source_en_record_hex": "ffff0001f09485000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013090",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 77968,
+      "offset": 105744,
+      "pointer_offsets": [
+        77972
+      ],
+      "all_shared_pointer_offsets": [
+        77972
+      ],
+      "jp": "お連れの方によろしくお伝えください",
+      "jp_raw_hex": "82a8984182ea82cc95fb82c982e682eb82b582ad82a8936082a682ad82be82b382a2",
+      "jp_record_hex": "ffff0001107385000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Please thank your friend, too.",
+      "source_en_record_offset": 77968,
+      "source_en_offset": 104208,
+      "source_en_pointer_offsets": [
+        77972
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Please give my regards to your companion.",
+      "reason": "よろしく — передать привет; US меняет это на благодарность другу.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "506c65617365207468616e6b20796f757220667269656e642c20746f6f2e",
+      "source_en_record_hex": "ffff0001109585000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013380",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 78720,
+      "offset": 107120,
+      "pointer_offsets": [
+        78724
+      ],
+      "all_shared_pointer_offsets": [
+        78724
+      ],
+      "jp": "この施設の作業員が、\n避難路の安全性を調べに行っているんだ",
+      "jp_raw_hex": "82b182cc8e7b90dd82cc8dec8bc688f582aa81410a94f093ef984882cc88c0915390ab82f092b282d782c98d7382c182c482a282e982f182be",
+      "jp_record_hex": "25000001707885000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "250000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "A worker for this facility has gone to\ncheck the safety of the escape route.",
+      "source_en_record_offset": 78720,
+      "source_en_offset": 105760,
+      "source_en_pointer_offsets": [
+        78724
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "A worker for this facility has gone to check the safety of the escape route.",
+      "reason": "Сохранён соответствующий US-вариант.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "4120776f726b657220666f72207468697320666163696c6974792068617320676f6e6520746f0a636865636b2074686520736166657479206f66207468652065736361706520726f7574652e",
+      "source_en_record_hex": "25000001209b85000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x000133A0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 78752,
+      "offset": 107184,
+      "pointer_offsets": [
+        78756
+      ],
+      "all_shared_pointer_offsets": [
+        78756
+      ],
+      "jp": "昇降機を動かすカギは彼が持っているんだ\n[PL]　おまえ彼を手助けしてやってくれ",
+      "jp_raw_hex": "8fb88d7e8b4082f093ae82a982b7834a834d82cd94de82aa8e9d82c182c482a282e982f182be0a5b504c5d814082a882dc82a694de82f08ee88f9582af82b582c482e282c182c482ad82ea",
+      "jp_record_hex": "25000001b07885000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "250000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "He has the key to the elevator. \n[PL], why don't you go help him?",
+      "source_en_record_offset": 78752,
+      "source_en_offset": 105840,
+      "source_en_pointer_offsets": [
+        78756
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "He has the key that operates the lift. [PL], go and help him.",
+      "reason": "Восстановлена функция ключа и поручение помочь; лифт не объявляется бытовым elevator, JP-команда сохранена.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "48652068617320746865206b657920746f2074686520656c657661746f722e200a5b504c5d2c2077687920646f6e277420796f7520676f2068656c702068696d3f",
+      "source_en_record_hex": "25000001709b85000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013580",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 79232,
+      "offset": 108336,
+      "pointer_offsets": [
+        79236
+      ],
+      "all_shared_pointer_offsets": [
+        79236
+      ],
+      "jp": "制服のことを聞く",
+      "jp_raw_hex": "90a7959e82cc82b182c682f095b782ad",
+      "jp_record_hex": "ffff0201307d85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Ask about the uniform.",
+      "source_en_record_offset": 79232,
+      "source_en_offset": 107024,
+      "source_en_pointer_offsets": [
+        79236
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Ask about the uniform.",
+      "reason": "Сохранён соответствующий US-вариант; членство меню подтверждено кодом.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        28496
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "41736b2061626f75742074686520756e69666f726d2e",
+      "source_en_record_hex": "ffff020110a085000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x000135A0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 79264,
+      "offset": 108368,
+      "pointer_offsets": [
+        79268
+      ],
+      "all_shared_pointer_offsets": [
+        79268
+      ],
+      "jp": "水漏れのことを聞く",
+      "jp_raw_hex": "9085985282ea82cc82b182c682f095b782ad",
+      "jp_record_hex": "ffff0201507d85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Ask about the water leak.",
+      "source_en_record_offset": 79264,
+      "source_en_offset": 107056,
+      "source_en_pointer_offsets": [
+        79268
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Ask about the water leak.",
+      "reason": "Сохранён соответствующий US-вариант; членство меню подтверждено кодом.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        28192,
+        28496
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "41736b2061626f757420746865207761746572206c65616b2e",
+      "source_en_record_hex": "ffff020130a085000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x000135C0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 79296,
+      "offset": 108400,
+      "pointer_offsets": [
+        79300
+      ],
+      "all_shared_pointer_offsets": [
+        79300
+      ],
+      "jp": "やっぱりいいです",
+      "jp_raw_hex": "82e282c182cf82e882a282a282c582b7",
+      "jp_record_hex": "ffff0201707d85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "ffff02010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Never mind.",
+      "source_en_record_offset": 79296,
+      "source_en_offset": 107088,
+      "source_en_pointer_offsets": [
+        79300
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Never mind.",
+      "reason": "Сохранён соответствующий US-вариант.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        28192,
+        28496
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "4e65766572206d696e642e",
+      "source_en_record_hex": "ffff020150a085000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x000136E0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 79584,
+      "offset": 109088,
+      "pointer_offsets": [
+        79588
+      ],
+      "all_shared_pointer_offsets": [
+        79588
+      ],
+      "jp": "これでなんとか出られれば…",
+      "jp_raw_hex": "82b182ea82c582c882f182c682a98f6f82e782ea82ea82ce8163",
+      "jp_record_hex": "ffff0001208085000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "source_en": "I hope you can get through...",
+      "source_en_record_offset": 79584,
+      "source_en_offset": 107744,
+      "source_en_pointer_offsets": [
+        79588
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "I hope this will be enough to get out...",
+      "reason": "JP надеется выбраться благодаря найденному способу; US необоснованно уточняет you и get through. Независимая редакция: JP не называет того, кто выберется. Явное us убрано, как и неподтверждённое you из US; сохранены надежда и связь сこれで.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "4920686f706520796f752063616e20676574207468726f7567682e2e2e",
+      "source_en_record_hex": "ffff0001e0a285000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013700",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 79616,
+      "offset": 109120,
+      "pointer_offsets": [
+        79620
+      ],
+      "all_shared_pointer_offsets": [
+        79620
+      ],
+      "jp": "こう寒くて暗い所に閉じ込められては…\nどうにかならないものか…",
+      "jp_raw_hex": "82b182a48aa682ad82c488c382a28f8a82c995c282b68d9e82df82e782ea82c482cd81630a82c782a482c982a982c882e782c882a282e082cc82a98163",
+      "jp_record_hex": "ffff0001408085000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "ffff00010000000000000000ffffffff000000000000000000000000",
+      "source_en": "It's so cold in here.\nWhat should we do...?",
+      "source_en_record_offset": 79616,
+      "source_en_offset": 107776,
+      "source_en_pointer_offsets": [
+        79620
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Trapped in a cold, dark place like this... Isn't there anything we can do...?",
+      "reason": "Восстановлены темнота и факт заточения; US оставляет только холод.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "4974277320736f20636f6c6420696e20686572652e0a576861742073686f756c6420776520646f2e2e2e3f",
+      "source_en_record_hex": "ffff000100a385000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013AB0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 80560,
+      "offset": 111184,
+      "pointer_offsets": [
+        80564
+      ],
+      "all_shared_pointer_offsets": [
+        80564
+      ],
+      "jp": "制服のことを聞く",
+      "jp_raw_hex": "90a7959e82cc82b182c682f095b782ad",
+      "jp_record_hex": "27000201508885000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "270002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Ask about the uniform.",
+      "source_en_record_offset": 80496,
+      "source_en_offset": 109728,
+      "source_en_pointer_offsets": [
+        80500
+      ],
+      "source_en_pair_status": "semantic_match_reordered_NPC104_three_option_menu_with_unique_MES023_and026_anchors",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Ask about the uniform.",
+      "reason": "US-пара найдена в переставленном меню NPC104, не по старому совпавшему адресу.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        30700
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "41736b2061626f75742074686520756e69666f726d2e",
+      "source_en_record_hex": "27000201a0aa85000000000000000000ffffffff000000000000000000000000",
+      "rejected_same_position_US_candidate": {
+        "candidate": {
+          "record_offset": 80560,
+          "offset": 109792,
+          "pointer_offsets": [
+            80564
+          ],
+          "text": "Never mind.",
+          "raw_hex": "4e65766572206d696e642e",
+          "record_hex": "27000201e0aa85000000000000000000ffffffff000000000000000000000000",
+          "mes_id": null,
+          "status": "candidate_only_not_semantic_pair"
+        },
+        "rejection": null,
+        "reason": "Reordered NPC104 slot belongs to another topic/MES state."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013AD0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 80592,
+      "offset": 111216,
+      "pointer_offsets": [
+        80596
+      ],
+      "all_shared_pointer_offsets": [
+        80596
+      ],
+      "jp": "水漏れのことを話す",
+      "jp_raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+      "jp_record_hex": "27000201708885000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "270002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Tell him about the water leak.",
+      "source_en_record_offset": 80528,
+      "source_en_offset": 109760,
+      "source_en_pointer_offsets": [
+        80532
+      ],
+      "source_en_pair_status": "semantic_match_reordered_NPC104_three_option_menu_with_unique_MES023_and026_anchors",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Report the water leak.",
+      "reason": "Сохранён смысл сообщения о протечке, без добавления адресата him.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        30700,
+        30784
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "54656c6c2068696d2061626f757420746865207761746572206c65616b2e",
+      "source_en_record_hex": "27000201c0aa85000000000000000000ffffffff000000000000000000000000",
+      "rejected_same_position_US_candidate": {
+        "candidate": {
+          "record_offset": 80592,
+          "offset": 109808,
+          "pointer_offsets": [
+            80596
+          ],
+          "text": "What's wrong...?",
+          "raw_hex": "5768617427732077726f6e672e2e2e3f",
+          "record_hex": "27000001f0aa850010ab850001000000ffffffff000000000000000000000000",
+          "mes_id": "MES_NPC104_A01_026_VTALK",
+          "status": "candidate_only_not_semantic_pair"
+        },
+        "rejection": null,
+        "reason": "Reordered NPC104 slot belongs to another topic/MES state."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013AF0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 80624,
+      "offset": 111240,
+      "pointer_offsets": [
+        80628
+      ],
+      "all_shared_pointer_offsets": [
+        80628
+      ],
+      "jp": "やめておこう",
+      "jp_raw_hex": "82e282df82c482a882b182a4",
+      "jp_record_hex": "27000201888885000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "270002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Never mind.",
+      "source_en_record_offset": 80560,
+      "source_en_offset": 109792,
+      "source_en_pointer_offsets": [
+        80564
+      ],
+      "source_en_pair_status": "semantic_match_reordered_NPC104_three_option_menu_with_unique_MES023_and026_anchors",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Never mind.",
+      "reason": "Подходящий разговорный вариант для отказа от темы; это не действие с предметом Leave it alone.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        30700,
+        30784
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "4e65766572206d696e642e",
+      "source_en_record_hex": "27000201e0aa85000000000000000000ffffffff000000000000000000000000",
+      "rejected_same_position_US_candidate": {
+        "candidate": {
+          "record_offset": 80624,
+          "offset": 109872,
+          "pointer_offsets": [
+            80628
+          ],
+          "text": "...Are you tired?",
+          "raw_hex": "2e2e2e41726520796f752074697265643f",
+          "record_hex": "2700000130ab850050ab850001000000ffffffff000000000000000000000000",
+          "mes_id": "MES_NPC104_A01_027_VTALK",
+          "status": "candidate_only_not_semantic_pair"
+        },
+        "rejection": null,
+        "reason": "Reordered NPC104 slot belongs to another topic/MES state."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013C00",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 80896,
+      "offset": 111744,
+      "pointer_offsets": [
+        80900
+      ],
+      "all_shared_pointer_offsets": [
+        80900
+      ],
+      "jp": "通路のそばに立ってるあの女の人…",
+      "jp_raw_hex": "92ca984882cc82bb82ce82c997a782c182c482e982a082cc8f9782cc906c8163",
+      "jp_record_hex": "28000001808a85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "280000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "That woman standing by the hallway...",
+      "source_en_record_offset": 80896,
+      "source_en_offset": 110432,
+      "source_en_pointer_offsets": [
+        80900
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "That woman standing by the hallway...",
+      "reason": "Сохранён соответствующий US-вариант, даже при отличающихся метаданных оформления.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "5468617420776f6d616e207374616e64696e67206279207468652068616c6c7761792e2e2e",
+      "source_en_record_hex": "ffff000160ad85000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013C20",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 80928,
+      "offset": 111792,
+      "pointer_offsets": [
+        80932
+      ],
+      "all_shared_pointer_offsets": [
+        80932
+      ],
+      "jp": "なんだか俺達をじろじろ見てるような…",
+      "jp_raw_hex": "82c882f182be82a989b4924282f082b682eb82b682eb8ca982c482e982e682a482c88163",
+      "jp_record_hex": "28000001b08a85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "280000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "I think she's staring at us...",
+      "source_en_record_offset": 80928,
+      "source_en_offset": 110480,
+      "source_en_pointer_offsets": [
+        80932
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "I think she's staring at us...",
+      "reason": "Сохранён соответствующий US-вариант, даже при отличающихся метаданных оформления.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "49207468696e6b2073686527732073746172696e672061742075732e2e2e",
+      "source_en_record_hex": "ffff000190ad85000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013D60",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 81248,
+      "offset": 112512,
+      "pointer_offsets": [
+        81252
+      ],
+      "all_shared_pointer_offsets": [
+        81252
+      ],
+      "jp": "制服のことを聞く",
+      "jp_raw_hex": "90a7959e82cc82b182c682f095b782ad",
+      "jp_record_hex": "28000201808d85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "280002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Ask about the uniform.",
+      "source_en_record_offset": 81248,
+      "source_en_offset": 111264,
+      "source_en_pointer_offsets": [
+        81252
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Ask about the uniform.",
+      "reason": "Сохранён соответствующий US-вариант; членство меню подтверждено кодом.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        31956,
+        33756
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "41736b2061626f75742074686520756e69666f726d2e",
+      "source_en_record_hex": "ffff0201a0b085000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013D80",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 81280,
+      "offset": 112544,
+      "pointer_offsets": [
+        81284
+      ],
+      "all_shared_pointer_offsets": [
+        81284
+      ],
+      "jp": "水漏れのことを話す",
+      "jp_raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+      "jp_record_hex": "28000201a08d85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "280002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Tell him about the water leak.",
+      "source_en_record_offset": 81280,
+      "source_en_offset": 111296,
+      "source_en_pointer_offsets": [
+        81284
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Report the water leak.",
+      "reason": "Сохранён смысл сообщения, без добавления адресата him.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        31956,
+        32040,
+        33496,
+        33756
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "54656c6c2068696d2061626f757420746865207761746572206c65616b2e",
+      "source_en_record_hex": "ffff0201c0b085000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00013DA0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 81312,
+      "offset": 112568,
+      "pointer_offsets": [
+        81316
+      ],
+      "all_shared_pointer_offsets": [
+        81316
+      ],
+      "jp": "やめておこう",
+      "jp_raw_hex": "82e282df82c482a882b182a4",
+      "jp_record_hex": "28000201b88d85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "280002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Never mind.",
+      "source_en_record_offset": 81312,
+      "source_en_offset": 111328,
+      "source_en_pointer_offsets": [
+        81316
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Never mind.",
+      "reason": "Сохранён соответствующий US-вариант.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        31956,
+        32040,
+        33496,
+        33756
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "4e65766572206d696e642e",
+      "source_en_record_hex": "ffff0201e0b085000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00014080",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 82048,
+      "offset": 114128,
+      "pointer_offsets": [
+        82052
+      ],
+      "all_shared_pointer_offsets": [
+        82052
+      ],
+      "jp": "制服のことを聞く",
+      "jp_raw_hex": "90a7959e82cc82b182c682f095b782ad",
+      "jp_record_hex": "2c000201d09385000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "2c0002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Ask about the uniform.",
+      "source_en_record_offset": 82048,
+      "source_en_offset": 112752,
+      "source_en_pointer_offsets": [
+        82052
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Ask about the uniform.",
+      "reason": "Сохранён соответствующий US-вариант.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        35152
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "41736b2061626f75742074686520756e69666f726d2e",
+      "source_en_record_hex": "2c00020170b685000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x000140A0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 82080,
+      "offset": 114160,
+      "pointer_offsets": [
+        82084
+      ],
+      "all_shared_pointer_offsets": [
+        82084
+      ],
+      "jp": "水漏れのことを話す",
+      "jp_raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+      "jp_record_hex": "2c000201f09385000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "2c0002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Tell him about the water leakage.",
+      "source_en_record_offset": 82080,
+      "source_en_offset": 112784,
+      "source_en_pointer_offsets": [
+        82084
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Report the water leak.",
+      "reason": "Сохранён смысл сообщения, без добавления адресата him.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        35152,
+        35236
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "54656c6c2068696d2061626f757420746865207761746572206c65616b6167652e",
+      "source_en_record_hex": "2c00020190b685000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x000140C0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 82112,
+      "offset": 114184,
+      "pointer_offsets": [
+        82116
+      ],
+      "all_shared_pointer_offsets": [
+        82116
+      ],
+      "jp": "やめておこう",
+      "jp_raw_hex": "82e282df82c482a882b182a4",
+      "jp_record_hex": "2c000201089485000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "2c0002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Never mind.",
+      "source_en_record_offset": 82112,
+      "source_en_offset": 112824,
+      "source_en_pointer_offsets": [
+        82116
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Never mind.",
+      "reason": "Сохранён соответствующий US-вариант.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        35152,
+        35236
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "4e65766572206d696e642e",
+      "source_en_record_hex": "2c000201b8b685000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00014340",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 82752,
+      "offset": 115584,
+      "pointer_offsets": [
+        82756
+      ],
+      "all_shared_pointer_offsets": [
+        82756
+      ],
+      "jp": "制服のことを聞く",
+      "jp_raw_hex": "90a7959e82cc82b182c682f095b782ad",
+      "jp_record_hex": "2d000201809985000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "2d0002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Ask about a uniform.",
+      "source_en_record_offset": 82752,
+      "source_en_offset": 114320,
+      "source_en_pointer_offsets": [
+        82756
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Ask about the uniform.",
+      "reason": "Сохранён соответствующий US-вариант с определённым упоминанием известной униформы.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        36528,
+        37928
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "41736b2061626f7574206120756e69666f726d2e",
+      "source_en_record_hex": "2d00020190bc85000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00014360",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 82784,
+      "offset": 115616,
+      "pointer_offsets": [
+        82788
+      ],
+      "all_shared_pointer_offsets": [
+        82788
+      ],
+      "jp": "水漏れのことを話す",
+      "jp_raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+      "jp_record_hex": "2d000201a09985000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "2d0002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Talk to her about water leakage.",
+      "source_en_record_offset": 82784,
+      "source_en_offset": 114352,
+      "source_en_pointer_offsets": [
+        82788
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Report the water leak.",
+      "reason": "話す — рассказать о протечке; английский пункт не добавляет пол адресата.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        36528,
+        36612,
+        37928,
+        38012
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "54616c6b20746f206865722061626f7574207761746572206c65616b6167652e",
+      "source_en_record_hex": "2d000201b0bc85000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00014380",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 82816,
+      "offset": 115640,
+      "pointer_offsets": [
+        82820
+      ],
+      "all_shared_pointer_offsets": [
+        82820
+      ],
+      "jp": "やめておこう",
+      "jp_raw_hex": "82e282df82c482a882b182a4",
+      "jp_record_hex": "2d000201b89985000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "2d0002010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Do nothing.",
+      "source_en_record_offset": 82816,
+      "source_en_offset": 114392,
+      "source_en_pointer_offsets": [
+        82820
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Never mind.",
+      "reason": "Разговорное завершение темы, а не неопределённое физическое бездействие.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "choice_option",
+      "choice_call_offsets": [
+        36528,
+        36612,
+        37928,
+        38012
+      ],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "446f206e6f7468696e672e",
+      "source_en_record_hex": "2d000201d8bc85000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x00014460",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 83040,
+      "offset": 116000,
+      "pointer_offsets": [
+        83044
+      ],
+      "all_shared_pointer_offsets": [
+        83044
+      ],
+      "jp": "早く通りな\nここはすぐにふさぐからな",
+      "jp_raw_hex": "918182ad92ca82e882c80a82b182b182cd82b782ae82c982d382b382ae82a982e782c8",
+      "jp_record_hex": "2e000001209b85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "2e0000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Go on ahead.\nI'll take care of things here.",
+      "source_en_record_offset": 83040,
+      "source_en_offset": 114800,
+      "source_en_pointer_offsets": [
+        83044
+      ],
+      "source_en_pair_status": "semantic_match_same_NPC_topic_and_record_role_individually_compared",
+      "pairing_basis": "Individual JP/US subject and role checked; record-address equality alone is insufficient. NPC104 remapped between exact MES-ID anchors.",
+      "target_en": "Hurry through. This will be blocked off soon.",
+      "reason": "Восстановлены срочность прохода и скорое перекрытие, вместо US take care of things.",
+      "questions": [],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_en_raw_hex": "476f206f6e2061686561642e0a49276c6c2074616b652063617265206f66207468696e677320686572652e",
+      "source_en_record_hex": "2e00000170be85000000000000000000ffffffff000000000000000000000000",
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN"
+    },
+    {
+      "key": "AREA01.BIN:record@0x000184A0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99488,
+      "offset": 132944,
+      "pointer_offsets": [
+        99492
+      ],
+      "all_shared_pointer_offsets": [
+        99492
+      ],
+      "jp": "早く料理を持っていってくれよ",
+      "jp_raw_hex": "918182ad97bf979d82f08e9d82c182c482a282c182c482ad82ea82e6",
+      "jp_record_hex": "8800000150dd85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "880000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Bring the food right away.",
+      "source_en_record_offset": 97872,
+      "source_en_offset": 131920,
+      "source_en_pointer_offsets": [
+        97876
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "Hurry and take the food over.",
+      "reason": "Прямой перевод JP; подходящий US-record не установлен. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "4272696e672074686520666f6f6420726967687420617761792e",
+      "source_en_record_hex": "88000001500186000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99488,
+        "actual_us_record_offset": 97872
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x000184C0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99520,
+      "offset": 132976,
+      "pointer_offsets": [
+        99524
+      ],
+      "all_shared_pointer_offsets": [
+        99524
+      ],
+      "jp": "この厨房も無理矢理急がせて設置したそうだから\n水の出が悪いのもどこかで水が漏れてるんじゃ\nないかな",
+      "jp_raw_hex": "82b182cc907e965b82e096b3979d96ee979d8b7d82aa82b982c490dd927582b582bd82bb82a482be82a982e70a908582cc8f6f82aa88ab82a282cc82e082c782b182a982c5908582aa985282ea82c482e982f182b682e10a82c882a282a982c8",
+      "jp_record_hex": "8800000170dd85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "880000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "The kitchen was installed in a rush. I\nbet there are some water leaks.",
+      "source_en_record_offset": 97904,
+      "source_en_offset": 131952,
+      "source_en_pointer_offsets": [
+        97908
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "I hear they were made to rush the installation of this kitchen, too. Maybe a leak somewhere is why the water isn't flowing properly.",
+      "reason": "Сохранены слух об ускоренной установке кухни и предположение о связи течи с плохой подачей воды. Независимая редакция: естественная формулировка вместо rushed into place. Сохранены そう (слышанная информация), вынужденная спешка установки и предположение о причине слабой подачи воды. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "546865206b69746368656e2077617320696e7374616c6c656420696e206120727573682e20490a6265742074686572652061726520736f6d65207761746572206c65616b732e",
+      "source_en_record_hex": "88000001700186000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99520,
+        "actual_us_record_offset": 97904
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x000184E0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99552,
+      "offset": 133088,
+      "pointer_offsets": [
+        99556
+      ],
+      "all_shared_pointer_offsets": [
+        99556
+      ],
+      "jp": "[C,5]倉庫のカギ[C,15]を渡しただろ？\nミネラルウォーターは倉庫の中だ",
+      "jp_raw_hex": "5b432c355d91718cc982cc834a834d5b432c31355d82f0936e82b582bd82be82eb81480a837e836c8389838b83458348815b835e815b82cd91718cc982cc928682be",
+      "jp_record_hex": "88000001e0dd85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "880000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Didn't I give you the [C,5]Warehouse Key[C,15]?\nYou can find water in the warehouse.",
+      "source_en_record_offset": 97936,
+      "source_en_offset": 132032,
+      "source_en_pointer_offsets": [
+        97940
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "Didn't I give you the [C,5]warehouse key[C,15]? The mineral water is in the warehouse.",
+      "reason": "Сохранены переданный ключ, местонахождение воды и исходные цветовые команды. Не добавлено название бренда. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US. После установления реальной US-пары сохранена её подходящая первая фраза с согласованным warehouse; восстановлено явно минеральное качество воды, опущенное в US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "4469646e27742049206769766520796f7520746865205b432c355d57617265686f757365204b65795b432c31355d3f0a596f752063616e2066696e6420776174657220696e207468652077617265686f7573652e",
+      "source_en_record_hex": "88000001c00186000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99552,
+        "actual_us_record_offset": 97936
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x00018500",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99584,
+      "offset": 133168,
+      "pointer_offsets": [
+        99588
+      ],
+      "all_shared_pointer_offsets": [
+        99588
+      ],
+      "jp": "知ってるか？ここから１００メートルも行けば\nまだ床も壁も出来てないんだぞ",
+      "jp_raw_hex": "926d82c182c482e982a9814882b182b182a982e78250824f824f8381815b8367838b82e08d7382af82ce0a82dc82be8fb082e095c782e08f6f978882c482c882a282f182be82bc",
+      "jp_record_hex": "8800000130de85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "880000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Do you know that the construction is not \neven completed above 300 feet from here.",
+      "source_en_record_offset": 97968,
+      "source_en_offset": 132128,
+      "source_en_pointer_offsets": [
+        97972
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "Did you know? Just a hundred meters from here, even the floors and walls aren't finished yet.",
+      "reason": "Сохранены 100 метров и незавершённые полы/стены; это не доказательство точной геометрии мира. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "446f20796f75206b6e6f7720746861742074686520636f6e737472756374696f6e206973206e6f74200a6576656e20636f6d706c657465642061626f76652033303020666565742066726f6d20686572652e",
+      "source_en_record_hex": "88000001200286000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99584,
+        "actual_us_record_offset": 97968
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x00018520",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99616,
+      "offset": 133248,
+      "pointer_offsets": [
+        99620
+      ],
+      "all_shared_pointer_offsets": [
+        99620
+      ],
+      "jp": "設備がちゃんとしていないから\n料理も遅くなってるのに\nきっと「料理人がダメ」っていわれるだろうなぁ",
+      "jp_raw_hex": "90dd94f582aa82bf82e182f182c682b582c482a282c882a282a982e70a97bf979d82e0927882ad82c882c182c482e982cc82c90a82ab82c182c6817597bf979d906c82aa835f8381817682c182c482a282ed82ea82e982be82eb82a482c8829f",
+      "jp_record_hex": "8800000180de85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "880000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "I'm sure we'll be blamed for the delay \nin serving food. It's not our fault...",
+      "source_en_record_offset": 98000,
+      "source_en_offset": 132224,
+      "source_en_pointer_offsets": [
+        98004
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "The food's late because the facilities aren't adequate, but I bet they'll say the cooks are no good.",
+      "reason": "Сохранены связь задержки с оборудованием/помещениями и предположение о несправедливой оценке поваров. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "49276d2073757265207765276c6c20626520626c616d656420666f72207468652064656c6179200a696e2073657276696e6720666f6f642e2049742773206e6f74206f7572206661756c742e2e2e",
+      "source_en_record_hex": "88000001800286000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99616,
+        "actual_us_record_offset": 98000
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x00018540",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99648,
+      "offset": 133360,
+      "pointer_offsets": [
+        99652
+      ],
+      "all_shared_pointer_offsets": [
+        99652
+      ],
+      "jp": "困ったな・・・\n他に地上に上がれそうなところなんて\n知らないぞ",
+      "jp_raw_hex": "8da282c182bd82c88145814581450a91bc82c9926e8fe382c98fe382aa82ea82bb82a482c882c682b182eb82c882f182c40a926d82e782c882a282bc",
+      "jp_record_hex": "88000001f0de85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "880000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "I don't know any other way \nwe can get to the ground level.",
+      "source_en_record_offset": 98032,
+      "source_en_offset": 132304,
+      "source_en_pointer_offsets": [
+        98036
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "That's a problem... I don't know any other way to the surface...",
+      "reason": "Сохранены затруднение и отсутствие знания другого выхода, а не утверждение, что иных путей нет. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "4920646f6e2774206b6e6f7720616e79206f7468657220776179200a77652063616e2067657420746f207468652067726f756e64206c6576656c2e",
+      "source_en_record_hex": "88000001d00286000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99648,
+        "actual_us_record_offset": 98032
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x00018580",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99712,
+      "offset": 133424,
+      "pointer_offsets": [
+        99716
+      ],
+      "all_shared_pointer_offsets": [
+        99716
+      ],
+      "jp": "ん？どうした？\n担当外の場所には出せないぞ",
+      "jp_raw_hex": "82f1814882c782a482b582bd81480a925393968a4f82cc8fea8f8a82c982cd8f6f82b982c882a282bc",
+      "jp_record_hex": "8900000130df85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "890000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Huh? What are you doing? I can't \nlet you go beyond the banquet area.",
+      "source_en_record_offset": 98096,
+      "source_en_offset": 132368,
+      "source_en_pointer_offsets": [
+        98100
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "Hmm? What is it? I can't let you go beyond your assigned area.",
+      "reason": "Сохранено ограничение по назначенному участку; новый мотив запрета не добавляется. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "4875683f20576861742061726520796f7520646f696e673f20492063616e2774200a6c657420796f7520676f206265796f6e64207468652062616e7175657420617265612e",
+      "source_en_record_hex": "89000001100386000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99712,
+        "actual_us_record_offset": 98096
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x000185A0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99744,
+      "offset": 133472,
+      "pointer_offsets": [
+        99748
+      ],
+      "all_shared_pointer_offsets": [
+        99748
+      ],
+      "jp": "なるほど、それじゃあ仕方ない\nお客様に邪魔にならないようにな",
+      "jp_raw_hex": "82c882e982d982c7814182bb82ea82b682e182a08e6495fb82c882a20a82a88b71976c82c98ed7968282c982c882e782c882a282e682a482c982c8",
+      "jp_record_hex": "8900000160df85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "890000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Okay, but don't disturb the guests.",
+      "source_en_record_offset": 98128,
+      "source_en_offset": 132448,
+      "source_en_pointer_offsets": [
+        98132
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "I see. Well, that can't be helped. Just stay out of the guests' way.",
+      "reason": "Сохранены принятие объяснения и условие не мешать гостям. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "4f6b61792c2062757420646f6e2774206469737475726220746865206775657374732e",
+      "source_en_record_hex": "89000001600386000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99744,
+        "actual_us_record_offset": 98128
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x000185C0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99776,
+      "offset": 133536,
+      "pointer_offsets": [
+        99780
+      ],
+      "all_shared_pointer_offsets": [
+        99780
+      ],
+      "jp": "お客様が誤って通るといけないから\nここは誰も通さないように言われている",
+      "jp_raw_hex": "82a88b71976c82aa8ceb82c182c492ca82e982c682a282af82c882a282a982e70a82b182b182cd924e82e092ca82b382c882a282e682a482c98cbe82ed82ea82c482a282e9",
+      "jp_record_hex": "89000001a0df85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "890000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "I can't let anyone go through here.",
+      "source_en_record_offset": 98160,
+      "source_en_offset": 132496,
+      "source_en_pointer_offsets": [
+        98164
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "I've been told not to let anyone through here, so the guests don't come this way by mistake.",
+      "reason": "Сохранены полученное распоряжение и цель — не допустить ошибочного прохода гостей. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "492063616e2774206c657420616e796f6e6520676f207468726f75676820686572652e",
+      "source_en_record_hex": "89000001900386000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99776,
+        "actual_us_record_offset": 98160
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x00018600",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99840,
+      "offset": 133616,
+      "pointer_offsets": [
+        99844
+      ],
+      "all_shared_pointer_offsets": [
+        99844
+      ],
+      "jp": "君たちは警備室に入れないと\n聞かされなかったのか？",
+      "jp_raw_hex": "8c4e82bd82bf82cd8c7894f58eba82c993fc82ea82c882a282c60a95b782a982b382ea82c882a982c182bd82cc82a98148",
+      "jp_record_hex": "8a000001f0df85000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "8a0000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Didn't anyone tell you that you're not \nallowed inside the security office?",
+      "source_en_record_offset": 98224,
+      "source_en_offset": 132544,
+      "source_en_pointer_offsets": [
+        98228
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "Didn't anyone tell you that you're not allowed inside the security room?",
+      "reason": "Сохранён вопрос о запрете входа в помещение охраны; причина запрета не угадывается. Независимая редакция: 警備室 согласовано с security room в основном оверлее; не переименовано новым синонимом без причины. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US. После установления реальной US-пары использована её соответствующая JP естественная рамка. Security room остаётся согласованным проектным термином вместо office.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "4469646e277420616e796f6e652074656c6c20796f75207468617420796f75277265206e6f74200a616c6c6f77656420696e7369646520746865207365637572697479206f66666963653f",
+      "source_en_record_hex": "8a000001c00386000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99840,
+        "actual_us_record_offset": 98224
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x00018660",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99936,
+      "offset": 133680,
+      "pointer_offsets": [
+        99940
+      ],
+      "all_shared_pointer_offsets": [
+        99940
+      ],
+      "jp": "さっきの男が気になるって？\nきみには関係の無いことだ",
+      "jp_raw_hex": "82b382c182ab82cc926a82aa8b4382c982c882e982c182c481480a82ab82dd82c982cd8ad68c5782cc96b382a282b182c682be",
+      "jp_record_hex": "8c00000130e085000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "8c0000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "You want to know who he was?\nIt's none of your business.",
+      "source_en_record_offset": 98320,
+      "source_en_offset": 132624,
+      "source_en_pointer_offsets": [
+        98324
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "You're wondering about that man from earlier? It's none of your business.",
+      "reason": "Личность упомянутого мужчины не раскрывается; сохранено отсутствие отношения к делу. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "596f752077616e7420746f206b6e6f772077686f206865207761733f0a49742773206e6f6e65206f6620796f757220627573696e6573732e",
+      "source_en_record_hex": "8c000001100486000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99936,
+        "actual_us_record_offset": 98320
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x00018680",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 99968,
+      "offset": 133744,
+      "pointer_offsets": [
+        99972
+      ],
+      "all_shared_pointer_offsets": [
+        99972
+      ],
+      "jp": "お客様が避難を開始されるまで\nここを通すことは出来ない",
+      "jp_raw_hex": "82a88b71976c82aa94f093ef82f08a4a8e6e82b382ea82e982dc82c50a82b182b182f092ca82b782b182c682cd8f6f978882c882a2",
+      "jp_record_hex": "8c00000170e085000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "8c0000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "I can't let you pass through until \nthe guests start evacuating.",
+      "source_en_record_offset": 98352,
+      "source_en_offset": 132688,
+      "source_en_pointer_offsets": [
+        98356
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "I can't let you pass through until the guests start evacuating.",
+      "reason": "開始される — начало эвакуации, не завершение выхода всех гостей. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US. Найдена корректная US-формулировка и переиспользована. В ней, как и в JP, условие относится к началу эвакуации, не её завершению.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "492063616e2774206c657420796f752070617373207468726f75676820756e74696c200a746865206775657374732073746172742065766163756174696e672e",
+      "source_en_record_hex": "8c000001500486000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 99968,
+        "actual_us_record_offset": 98352
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x000186E0",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 100064,
+      "offset": 133808,
+      "pointer_offsets": [
+        100068
+      ],
+      "all_shared_pointer_offsets": [
+        100068
+      ],
+      "jp": "厨房ならそこの扉を出て右に行けば分かるよ",
+      "jp_raw_hex": "907e965b82c882e782bb82b182cc94e082f08f6f82c4894582c98d7382af82ce95aa82a982e982e6",
+      "jp_record_hex": "8e000001b0e085000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "8e0000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "To get to the kitchen go through the\ndoor and turn right. ",
+      "source_en_record_offset": 98448,
+      "source_en_offset": 132768,
+      "source_en_pointer_offsets": [
+        98452
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "To get to the kitchen, go through the door and turn right.",
+      "reason": "Сохранены дверь и поворот направо, без нового места назначения. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US. Найдена корректная US-формулировка, сохранена с нормальной пунктуацией; направление направо не менялось.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "546f2067657420746f20746865206b69746368656e20676f207468726f756768207468650a646f6f7220616e64207475726e2072696768742e20",
+      "source_en_record_hex": "8e000001a00486000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 100064,
+        "actual_us_record_offset": 98448
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x00018700",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 100096,
+      "offset": 133856,
+      "pointer_offsets": [
+        100100
+      ],
+      "all_shared_pointer_offsets": [
+        100100
+      ],
+      "jp": "君の担当は吹き抜けにいるお客様を\n会場に誘導することだろう？",
+      "jp_raw_hex": "8c4e82cc9253939682cd908182ab94b282af82c982a282e982a88b71976c82f00a89ef8fea82c9975593b182b782e982b182c682be82eb82a48148",
+      "jp_record_hex": "8e000001e0e085000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "8e0000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "Aren't you in charge of bringing guests\nfrom the stairwell back to the hall?",
+      "source_en_record_offset": 98480,
+      "source_en_offset": 132832,
+      "source_en_pointer_offsets": [
+        98484
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "You're supposed to guide the guests in the atrium to the hall, aren't you?",
+      "reason": "吹き抜け согласовано как atrium; сохранено поручение вернуть гостей в зал. Независимая редакция: убрано back. В этой записи нет戻る, поэтому прежнее нахождение гостей в зале не добавляется из похожих поручений. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "4172656e277420796f7520696e20636861726765206f66206272696e67696e67206775657374730a66726f6d2074686520737461697277656c6c206261636b20746f207468652068616c6c3f",
+      "source_en_record_hex": "8e000001e00486000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 100096,
+        "actual_us_record_offset": 98480
+      }
+    },
+    {
+      "key": "AREA01.BIN:record@0x00018720",
+      "source_file": "AREA01.BIN",
+      "file": "AREA01.BIN",
+      "record_offset": 100128,
+      "offset": 133920,
+      "pointer_offsets": [
+        100132
+      ],
+      "all_shared_pointer_offsets": [
+        100132
+      ],
+      "jp": "すまないけど俺は高所恐怖症なんだ\nがんばってくれよ！\n俺たちの命はお前次第なんだからな！",
+      "jp_raw_hex": "82b782dc82c882a282af82c789b482cd8d828f8a8bb0957c8fc782c882f182be0a82aa82f182ce82c182c482ad82ea82e681490a89b482bd82bf82cc96bd82cd82a8914f8e9f91e682c882f182be82a982e782c88149",
+      "jp_record_hex": "8e00000120e185000000000000000000ffffffff000000000000000000000000",
+      "record_metadata_hex": "8e0000010000000000000000ffffffff000000000000000000000000",
+      "source_en": "I'm afraid of heights! \nOur lives depend on you!",
+      "source_en_record_offset": 98512,
+      "source_en_offset": 132912,
+      "source_en_pointer_offsets": [
+        98516
+      ],
+      "source_en_pair_status": "semantic_match_relocated_US_record_individually_compared",
+      "pairing_basis": "Relocated tail record found by full structural US scan, then independently matched by JP/US topic, role and each statement. Seven metadata words agree. Delta -0x650 describes this verified block only, not a general mapping rule.",
+      "target_en": "Sorry, I'm afraid of heights. Do your best! Our lives are in your hands!",
+      "reason": "Сохранены страх высоты, просьба постараться и зависимость остальных от действий игрока. Дополнительная независимая проверка нашла действительный US-record в перенесённом хвостовом блоке; ранний вывод о неустановленной паре отозван. Цель по-прежнему сверяется с JP, а не слепо копируется из US.",
+      "questions": [
+        "Confirm activation: this appears in a banquet-themed JP appendix, but an actual current-route caller is not proven."
+      ],
+      "meaning_status": "meaning_checked",
+      "scope_status": "story_start_candidate",
+      "kind": "unmarked_dialogue_or_event",
+      "choice_call_offsets": [],
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "rejected_same_position_US_candidate": {
+        "candidate": null,
+        "rejection": "same_position_is_not_a_US_text_record",
+        "reason": "Not a semantically established US source record; do not treat invalid pointer/header bytes as translated text."
+      },
+      "independent_review": "unmarked_banquet_agent_JP_US_meaning_context_bytes_2026-11-27",
+      "source_path": "extracted/jp/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_path": "extracted/undub/archives/ROOT/OVERLAY/DISC/AREA01.BIN",
+      "source_en_raw_hex": "49276d20616672616964206f66206865696768747321200a4f7572206c6976657320646570656e64206f6e20796f7521",
+      "source_en_record_hex": "8e000001300586000000000000000000ffffffff000000000000000000000000",
+      "source_mapping_history": {
+        "previous_status": "no_semantically_valid_US_record_identified",
+        "correction": "The old same-position rejection does not prove absence of a translated source. A relocated US record was found and checked.",
+        "jp_record_offset": 100128,
+        "actual_us_record_offset": 98512
+      }
+    }
+  ],
+  "menus": [
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 9468,
+      "target_va": 1912576,
+      "block_start": 9444,
+      "code_hex": "8500063c8500073c2d2000022d28400010fdc62430fde724c04b070c2d400000",
+      "argument_values": [
+        8715536,
+        8715568,
+        0,
+        null,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 75536,
+          "pointer_offset": 75540,
+          "text_offset": 101824,
+          "jp": "ロッカーがぐらついている",
+          "raw_hex": "838d8362834a815b82aa82ae82e782c282a282c482a282e9",
+          "mes_id": null
+        },
+        {
+          "record_offset": 75568,
+          "pointer_offset": 75572,
+          "text_offset": 101856,
+          "jp": "何も見つからない",
+          "raw_hex": "89bd82e08ca982c282a982e782c882a2",
+          "mes_id": null
+        }
+      ],
+      "option_count": 2,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 28192,
+      "target_va": 1912576,
+      "block_start": 28168,
+      "code_hex": "8500063c8500073c2d2000022d284000a00bc624c00be724c04b070c2d400000",
+      "argument_values": [
+        8719264,
+        8719296,
+        0,
+        null,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 79264,
+          "pointer_offset": 79268,
+          "text_offset": 108368,
+          "jp": "水漏れのことを聞く",
+          "raw_hex": "9085985282ea82cc82b182c682f095b782ad",
+          "mes_id": null
+        },
+        {
+          "record_offset": 79296,
+          "pointer_offset": 79300,
+          "text_offset": 108400,
+          "jp": "やっぱりいいです",
+          "raw_hex": "82e282c182cf82e882a282a282c582b7",
+          "mes_id": null
+        }
+      ],
+      "option_count": 2,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 28496,
+      "target_va": 1912576,
+      "block_start": 28464,
+      "code_hex": "8500063c8500073c8500083c2d2000022d284000800bc624a00be724c00b0825c04b070c2d480000",
+      "argument_values": [
+        8719232,
+        8719264,
+        8719296,
+        0,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 79232,
+          "pointer_offset": 79236,
+          "text_offset": 108336,
+          "jp": "制服のことを聞く",
+          "raw_hex": "90a7959e82cc82b182c682f095b782ad",
+          "mes_id": null
+        },
+        {
+          "record_offset": 79264,
+          "pointer_offset": 79268,
+          "text_offset": 108368,
+          "jp": "水漏れのことを聞く",
+          "raw_hex": "9085985282ea82cc82b182c682f095b782ad",
+          "mes_id": null
+        },
+        {
+          "record_offset": 79296,
+          "pointer_offset": 79300,
+          "text_offset": 108400,
+          "jp": "やっぱりいいです",
+          "raw_hex": "82e282c182cf82e882a282a282c582b7",
+          "mes_id": null
+        }
+      ],
+      "option_count": 3,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 30700,
+      "target_va": 1912576,
+      "block_start": 30668,
+      "code_hex": "8500063c8500073c8500083c2d2000022d284000b010c624d010e724f0100825c04b070c2d480000",
+      "argument_values": [
+        8720560,
+        8720592,
+        8720624,
+        0,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 80560,
+          "pointer_offset": 80564,
+          "text_offset": 111184,
+          "jp": "制服のことを聞く",
+          "raw_hex": "90a7959e82cc82b182c682f095b782ad",
+          "mes_id": null
+        },
+        {
+          "record_offset": 80592,
+          "pointer_offset": 80596,
+          "text_offset": 111216,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 80624,
+          "pointer_offset": 80628,
+          "text_offset": 111240,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 3,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 30784,
+      "target_va": 1912576,
+      "block_start": 30760,
+      "code_hex": "8500063c8500073c2d2000022d284000d010c624f010e724c04b070c2d400000",
+      "argument_values": [
+        8720592,
+        8720624,
+        0,
+        null,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 80592,
+          "pointer_offset": 80596,
+          "text_offset": 111216,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 80624,
+          "pointer_offset": 80628,
+          "text_offset": 111240,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 2,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 31956,
+      "target_va": 1912576,
+      "block_start": 31924,
+      "code_hex": "8500063c8500073c8500083c2d2000022d2840006013c6248013e724a0130825c04b070c2d480000",
+      "argument_values": [
+        8721248,
+        8721280,
+        8721312,
+        0,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 81248,
+          "pointer_offset": 81252,
+          "text_offset": 112512,
+          "jp": "制服のことを聞く",
+          "raw_hex": "90a7959e82cc82b182c682f095b782ad",
+          "mes_id": null
+        },
+        {
+          "record_offset": 81280,
+          "pointer_offset": 81284,
+          "text_offset": 112544,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 81312,
+          "pointer_offset": 81316,
+          "text_offset": 112568,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 3,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 32040,
+      "target_va": 1912576,
+      "block_start": 32016,
+      "code_hex": "8500063c8500073c2d2000022d2840008013c624a013e724c04b070c2d400000",
+      "argument_values": [
+        8721280,
+        8721312,
+        0,
+        null,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 81280,
+          "pointer_offset": 81284,
+          "text_offset": 112544,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 81312,
+          "pointer_offset": 81316,
+          "text_offset": 112568,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 2,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 33496,
+      "target_va": 1912576,
+      "block_start": 33472,
+      "code_hex": "8500063c8500073c2d2000022d2840008013c624a013e724c04b070c2d400000",
+      "argument_values": [
+        8721280,
+        8721312,
+        0,
+        null,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 81280,
+          "pointer_offset": 81284,
+          "text_offset": 112544,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 81312,
+          "pointer_offset": 81316,
+          "text_offset": 112568,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 2,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 33756,
+      "target_va": 1912576,
+      "block_start": 33724,
+      "code_hex": "8500063c8500073c8500083c2d2000022d2840006013c6248013e724a0130825c04b070c2d480000",
+      "argument_values": [
+        8721248,
+        8721280,
+        8721312,
+        0,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 81248,
+          "pointer_offset": 81252,
+          "text_offset": 112512,
+          "jp": "制服のことを聞く",
+          "raw_hex": "90a7959e82cc82b182c682f095b782ad",
+          "mes_id": null
+        },
+        {
+          "record_offset": 81280,
+          "pointer_offset": 81284,
+          "text_offset": 112544,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 81312,
+          "pointer_offset": 81316,
+          "text_offset": 112568,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 3,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 35152,
+      "target_va": 1912576,
+      "block_start": 35120,
+      "code_hex": "8500063c8500073c8500083c2d2000022d2840008016c624a016e724c0160825c04b070c2d480000",
+      "argument_values": [
+        8722048,
+        8722080,
+        8722112,
+        0,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 82048,
+          "pointer_offset": 82052,
+          "text_offset": 114128,
+          "jp": "制服のことを聞く",
+          "raw_hex": "90a7959e82cc82b182c682f095b782ad",
+          "mes_id": null
+        },
+        {
+          "record_offset": 82080,
+          "pointer_offset": 82084,
+          "text_offset": 114160,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 82112,
+          "pointer_offset": 82116,
+          "text_offset": 114184,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 3,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 35236,
+      "target_va": 1912576,
+      "block_start": 35212,
+      "code_hex": "8500063c8500073c2d2000022d284000a016c624c016e724c04b070c2d400000",
+      "argument_values": [
+        8722080,
+        8722112,
+        0,
+        null,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 82080,
+          "pointer_offset": 82084,
+          "text_offset": 114160,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 82112,
+          "pointer_offset": 82116,
+          "text_offset": 114184,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 2,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 36528,
+      "target_va": 1912576,
+      "block_start": 36496,
+      "code_hex": "8500063c8500073c8500083c2d2000022d2840004019c6246019e72480190825c04b070c2d480000",
+      "argument_values": [
+        8722752,
+        8722784,
+        8722816,
+        0,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 82752,
+          "pointer_offset": 82756,
+          "text_offset": 115584,
+          "jp": "制服のことを聞く",
+          "raw_hex": "90a7959e82cc82b182c682f095b782ad",
+          "mes_id": null
+        },
+        {
+          "record_offset": 82784,
+          "pointer_offset": 82788,
+          "text_offset": 115616,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 82816,
+          "pointer_offset": 82820,
+          "text_offset": 115640,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 3,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 36612,
+      "target_va": 1912576,
+      "block_start": 36588,
+      "code_hex": "8500063c8500073c2d2000022d2840006019c6248019e724c04b070c2d400000",
+      "argument_values": [
+        8722784,
+        8722816,
+        0,
+        null,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 82784,
+          "pointer_offset": 82788,
+          "text_offset": 115616,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 82816,
+          "pointer_offset": 82820,
+          "text_offset": 115640,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 2,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 37928,
+      "target_va": 1912576,
+      "block_start": 37896,
+      "code_hex": "8500063c8500073c8500083c2d2000022d2840004019c6246019e72480190825c04b070c2d480000",
+      "argument_values": [
+        8722752,
+        8722784,
+        8722816,
+        0,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 82752,
+          "pointer_offset": 82756,
+          "text_offset": 115584,
+          "jp": "制服のことを聞く",
+          "raw_hex": "90a7959e82cc82b182c682f095b782ad",
+          "mes_id": null
+        },
+        {
+          "record_offset": 82784,
+          "pointer_offset": 82788,
+          "text_offset": 115616,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 82816,
+          "pointer_offset": 82820,
+          "text_offset": 115640,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 3,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 38012,
+      "target_va": 1912576,
+      "block_start": 37988,
+      "code_hex": "8500063c8500073c2d2000022d2840006019c6248019e724c04b070c2d400000",
+      "argument_values": [
+        8722784,
+        8722816,
+        0,
+        null,
+        null,
+        null
+      ],
+      "runtime_verified": false,
+      "options": [
+        {
+          "record_offset": 82784,
+          "pointer_offset": 82788,
+          "text_offset": 115616,
+          "jp": "水漏れのことを話す",
+          "raw_hex": "9085985282ea82cc82b182c682f0986282b7",
+          "mes_id": null
+        },
+        {
+          "record_offset": 82816,
+          "pointer_offset": 82820,
+          "text_offset": 115640,
+          "jp": "やめておこう",
+          "raw_hex": "82e282df82c482a882b182a4",
+          "mes_id": null
+        }
+      ],
+      "option_count": 2,
+      "proof": "Constant record arguments and terminator in straight slice; direct branch entries checked."
+    }
+  ],
+  "scope_notes": [
+    "43 records and43 unique JP source offsets; no tutorial or explicitly deferred later-story content included.",
+    "15 menu call sites statically prove membership; two/three-option state variants share translated records.",
+    "Three NPC104 US option records were reordered; actual US record offsets are stored explicitly.",
+    "Menu membership is separate from branch consequence/activation and runtime layout.",
+    "All43 records have actual US source records. Fifteen JP appendix records were individually matched to the relocated US tail at record delta -0x650; old same-position rejection is retained only as mapping history, not absence evidence."
+  ],
+  "independent_review": {
+    "entries": 43,
+    "jp_and_US_source_bytes_and_actual_references": true,
+    "commands_and_ascii": true,
+    "menu_code_snapshots": 15,
+    "full_runtime_or_story_scope_proven": false,
+    "relocated_US_records_individually_matched": 15,
+    "US_records_with_actual_source": 43
+  }
+}

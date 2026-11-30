@@ -1,0 +1,40 @@
+{
+  "segment": "S19",
+  "mes": 133,
+  "unmarked": 86,
+  "resolved_choice_calls": 19,
+  "unresolved_choice_calls": [
+    {
+      "file": "M4_03_00.BIN",
+      "call_offset": 70840,
+      "target_va": 1912576,
+      "block_start": 70732,
+      "code_hex": "2d3040007900073cb087e7240000a7ff7900083cd08708250800a8ff7900023cf08742241000a2ff1800a0ff2d2020022d28c0007900063cf086c6247900073c1087e7247900023c308742242d4040007900023c508742242d48400079000a3c70874a2579000b3c90876b25c04b070c00000000",
+      "argument_values": [
+        7898864,
+        7898896,
+        7898928,
+        7898960,
+        7898992,
+        7899024
+      ],
+      "runtime_verified": false,
+      "reason": "No zero terminator within six register arguments; stack args not analysed"
+    }
+  ],
+  "items": 3,
+  "documents": 0,
+  "inventory_ui": 0,
+  "global_dependencies": 0,
+  "source_hashes_and_bindings_checked": true,
+  "commands_checked": true,
+  "encoding_blockers": [],
+  "encoding_ready": true,
+  "external_items": 4,
+  "external_documents": 0,
+  "dependency_snapshot_conflicts": [],
+  "meaning_review_is_manual": true,
+  "build_checked": false,
+  "runtime_verified": false,
+  "iso_written": false
+}

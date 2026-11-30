@@ -1,0 +1,34 @@
+{
+  "segment": "G05-D",
+  "reviewer": "independent C",
+  "scope": "Supplemental context review of CHAR064; historical full51 receipt not rewritten.",
+  "target_findings": [
+    {
+      "id": "G05-D-R02",
+      "type": "meaning_context",
+      "status": "accepted_after_second_JP_check",
+      "reason_ru": "Нет независимого подтверждения banquet-контекста именно CHAR064. Guest не следует применять по узкому словарному решению другой группы. Customer оставляет широкое значение 客; сохранить 身勝手 selfish и буквальный 2. Generic Man остаётся без изменений.",
+      "entries": [
+        {
+          "key": "CHAR_064.surname",
+          "jp": "身勝手な男性客",
+          "source_en": "Male Customer",
+          "target_en": "Selfish Male Guest",
+          "proposed_en": "Selfish Male Customer"
+        },
+        {
+          "key": "CHAR_064.given",
+          "jp": "男性客２",
+          "source_en": "Male Customer",
+          "target_en": "Male Guest 2",
+          "proposed_en": "Male Customer 2"
+        }
+      ]
+    }
+  ],
+  "pending_target_findings": 0,
+  "affected_targets": 2,
+  "layout_checked": false,
+  "runtime_verified": false,
+  "recheck": "customer_context_recheck.json"
+}

@@ -1,0 +1,55 @@
+{
+  "segment": "S13",
+  "scope": "Author reread connected JP/English with independent findings; seven corrections, all require C recheck.",
+  "changes": [
+    {
+      "key": "M3_02_01.BIN:MES_03_02_01_104_EVE",
+      "jp": "このままマンションに行くか、それとも\n勤め先の方に行くか、どうしようかなあ…",
+      "before": "So, are you going to keep investigating\nhis apartment or his workplace?",
+      "after": "Should I go on to his apartment,\nor head to his workplace instead...?",
+      "reason_ru": "どうしようかなあ — говорящая раздумывает, куда ей идти: このまま…行くか、それとも…行くか. Текущее are you going to меняет субъект/адресата, keep investigating добавляет продолжение расследования вместо выбора направления. US self-question соответствует JP, office расширено до workplace."
+    },
+    {
+      "key": "M3_02_00.BIN:MES_03_02_00_027_EVE",
+      "jp": "名前は？　[PIL,3][PIF,3]か！",
+      "before": "[PIL,3] [PIF,3]...!\nI'll remember that name!",
+      "after": "Your name? [PIL,3] [PIF,3], is it?!",
+      "reason_ru": "Императивная угроза запомнить имя не выражена в JP 名前は？…か！. Соседняя033 отдельно сообщает будущий звонок в компанию. Сохранить вопрос/сверку имени, грубый тон и JP-порядок PIL→PIF; US-порядок не копировать."
+    },
+    {
+      "key": "M3_02_00.BIN:MES_03_02_00_064_EVE",
+      "jp": "名前は？　[PIL,3][PIF,3]か！",
+      "before": "[PIL,3] [PIF,3]...!\nI'll remember that name!",
+      "after": "Your name? [PIL,3] [PIF,3], is it?!",
+      "reason_ru": "Императивная угроза запомнить имя не выражена в JP 名前は？…か！. Соседняя033 отдельно сообщает будущий звонок в компанию. Сохранить вопрос/сверку имени, грубый тон и JP-порядок PIL→PIF; US-порядок не копировать."
+    },
+    {
+      "key": "ITEM_0429:description",
+      "jp": "伝説のパチプロ「銀玉の狼」の象徴である\n狼のマークが刻印された銀玉のコンパス",
+      "before": "A silver ball with a wolf emblem, used by the legendary pachinko pro known as the Silver Ball Wolf.",
+      "after": "A silver-ball compass engraved with a wolf emblem, the symbol of the legendary pachinko pro known as the Silver Ball Wolf.",
+      "reason_ru": "象徴である относится к wolf emblem — символу легендарного профессионала. Used by добавляет владение/использование самой вещью, а description перестаёт прямо называть compass. Восстановить компас/гравировку/символ, не объявлять проектное прозвище официальным."
+    },
+    {
+      "key": "ITEM_0451:description",
+      "jp": "最大射程３８万キロを誇る長射程タイプの\nコンパス　通称は「シューティングスター」",
+      "before": "A long-range fighter with a maximum firing range of 380,000 km. Nicknamed \"Shooting Star\".",
+      "after": "A long-range compass with a maximum firing range of 380,000 km. Nicknamed \"Shooting Star\".",
+      "reason_ru": "Оригинал нарочно называетコンパス с射程. Fighter подменяет предмет прототипом из US и убирает шутку про дальнобойный компас. Сохранить380000km/射程/прозвище, не дописывать модельную энциклопедию."
+    },
+    {
+      "key": "M3_01_00.BIN:MES_03_01_00_001_EVE",
+      "jp": "ああ、ジオフロンティア計画の…\nでしょう？",
+      "before": "Oh, right...\nThe Geo Frontier Project ceremony.",
+      "after": "Oh, the Geo Frontier Project ceremony... right?",
+      "reason_ru": "でしょう？ — подтверждающий вопрос в ответ000, не просто уверенное называние. Ceremony опирается на предыдущую реплику, название проекта сохраняется."
+    },
+    {
+      "key": "M3_01_00.BIN:MES_03_01_00_002_EVE",
+      "jp": "確か、韮沢ジオセクションでやってるって\nテレビで言ってたよ",
+      "before": "They said on TV it would be held\nat Nirasawa Geo Section.",
+      "after": "If I remember right, they said on TV\nit's being held at Nirasawa Geo Section.",
+      "reason_ru": "確か отмечает вспоминаемую информацию/неуверенность, потерянную в категорическом They said. やってる в этой сцене — идёт/проводится, не обязательно ещё будущая церемония. Не добавлять конкретный выпуск новостей или Grand Opening из US."
+    }
+  ]
+}

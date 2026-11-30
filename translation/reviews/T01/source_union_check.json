@@ -1,0 +1,316 @@
+{
+  "segment": "T01",
+  "full_original_tables": [
+    {
+      "file": "M1_99_00.BIN",
+      "edition": "jp",
+      "MES": 132,
+      "unmarked": 62,
+      "full_unique_coverage": true,
+      "sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a"
+    },
+    {
+      "file": "M1_99_99.BIN",
+      "edition": "jp",
+      "MES": 0,
+      "unmarked": 0,
+      "full_unique_coverage": true,
+      "sha256": "28a99e1a105abedf18ca93e6dccb006b946aa4aa97a692d8edcdba5cbd634e9e"
+    },
+    {
+      "file": "AREA01.BIN",
+      "edition": "jp",
+      "MES": 289,
+      "unmarked": 198,
+      "full_unique_coverage": true,
+      "sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3"
+    },
+    {
+      "file": "M1_99_00.BIN",
+      "edition": "undub",
+      "MES": 132,
+      "unmarked": 62,
+      "full_unique_coverage": true,
+      "sha256": "5bab4ee3b6cbe3295189d93da48f5cda0f26db9f528c99b6bd1f1e60e402d333"
+    },
+    {
+      "file": "M1_99_99.BIN",
+      "edition": "undub",
+      "MES": 0,
+      "unmarked": 0,
+      "full_unique_coverage": true,
+      "sha256": "034206c8ba2f3f80f0eae9ec8ab8703297f686fb9b36dd579d63e0c446926611"
+    },
+    {
+      "file": "AREA01.BIN",
+      "edition": "undub",
+      "MES": 289,
+      "unmarked": 198,
+      "full_unique_coverage": true,
+      "sha256": "c94f85c5ff33ac3b2846f1260b15be66f9d4948b3ed009e6a4e8f3382cd33246"
+    }
+  ],
+  "choice_checks": [
+    {
+      "file": "M1_99_00.BIN",
+      "call_offset": 30956,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "M1_99_00.BIN",
+      "call_offset": 116788,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 4384,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 9468,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 28192,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 28496,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 30700,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 30784,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 31956,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 32040,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 33496,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 33756,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 35152,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 35236,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 36528,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 36612,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 37928,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 38012,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 40260,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 41852,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 42636,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 50308,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 69660,
+      "static_slice_match": true,
+      "category": "resolved_static_options_verified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 6564,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 18300,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 19200,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 41156,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 52880,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 57600,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 57764,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 57904,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 59312,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 59568,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 69176,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 70368,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 73648,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    },
+    {
+      "file": "AREA01.BIN",
+      "call_offset": 73740,
+      "static_slice_match": true,
+      "category": "unresolved_preserved_not_reclassified",
+      "runtime_verified": false
+    }
+  ],
+  "scope": "Original full421MES+260unmarked uniquely covered on JP and US, local356+external325. Resolved23options independently static-byte checked;14unresolved not resolved by this review.",
+  "runtime_verified": false
+}

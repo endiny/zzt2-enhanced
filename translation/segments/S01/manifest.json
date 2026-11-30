@@ -1,0 +1,34 @@
+{
+  "segment": "S01",
+  "scene_sources": [
+    "translation/segments/S01/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/S01/unmarked.json"
+  ],
+  "item_source": "translation/segments/S01/items.json",
+  "status": "source_meaning_checked_integration_pending",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "open_checks": [
+    "Confirm item pickup/use IDs and document read dispatch; model presence alone is insufficient.",
+    "Map unmarked US counterparts if needed for further comparison; current translations use original JP directly.",
+    "Bind actual window dimensions, wrapping and native document page buffers before build.",
+    "Verify branch order and speakers in runtime; thematic groups are not execution proof."
+  ],
+  "active_build_manifest_changed": false,
+  "required_item_keys": [
+    "ITEM_0503",
+    "ITEM_0545",
+    "ITEM_0558",
+    "ITEM_0560",
+    "ITEM_0111",
+    "ITEM_0109",
+    "ITEM_0128",
+    "ITEM_0406"
+  ],
+  "required_document_keys": [
+    "ITEM_0128:read",
+    "ITEM_0109:read"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "all_independent_guard_checks_passed",
+  "checks": [
+    "optin_None_rejected",
+    "optin_False_rejected",
+    "optin_1_rejected",
+    "optin_'true'_rejected",
+    "literal_true_unknown_profile_positive",
+    "commands_rejected_in_experimental_mode",
+    "nonASCII_rejected_in_experimental_mode",
+    "NUL_rejected_in_experimental_mode",
+    "fuzzy_rejected_in_experimental_mode",
+    "selector_mismatch_rejected_in_experimental_mode"
+  ],
+  "scope": "Temporary synthetic single-unit fixture, no canonical inputs changed. Existing32tests separately cover frozen/profile preservation and stale snapshot/parserhash.",
+  "runtime_verified": false
+}

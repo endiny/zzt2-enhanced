@@ -1,0 +1,41 @@
+{
+  "segment": "G04-A",
+  "reviewer": "/root/author_u",
+  "status": "resolved_verified",
+  "findings": [
+    {
+      "id": "G04-A-R01",
+      "severity": "minor",
+      "key": "ITEM_0628.description",
+      "jp": "セレブを演出する\nカカトの高い女性用の靴",
+      "source_en": "A pair of women's shoes designed\nto make a women look sexy.",
+      "target_en": "High-heeled women's shoes that project a celebrity image.",
+      "proposed_en": "High-heeled women's shoes that create an upscale look.",
+      "reason_ru": "JPセレブ здесь образ состоятельности/высокого статуса; celebrity image может читаться как публичная известность. Upscale look естественнее и не добавляет славу или sexy-образUS.",
+      "status": "resolved_verified"
+    },
+    {
+      "id": "G04-A-R02",
+      "severity": "minor",
+      "key": "ITEM_0632.description",
+      "jp": "学生が愛用する女子用の靴",
+      "source_en": "A pair of shoes worn by girl students.",
+      "target_en": "A pair of shoes worn by girl students.",
+      "proposed_en": "Girls' shoes favored by students.",
+      "reason_ru": "JP愛用する передаёт предпочтение/любимое использование студентами. US/current только worn by теряет этот оттенок; female-use назначение сохраняется.",
+      "status": "resolved_verified"
+    }
+  ],
+  "context_questions": [
+    {
+      "id": "G04-A-C01",
+      "status": "global_definitions_not_scene_grants",
+      "reason_ru": "Модели/общийкаталог не доказывают выдачу/получение/использование/разблокировку в сцене."
+    },
+    {
+      "id": "G04-A-C02",
+      "status": "actual_item_profiles_dynamic_composition_pending",
+      "reason_ru": "Item251V0V1 безразделителя сохранены; actualcomposition/width/buffers неизвестны. Полныеимена неявляютсяfitaccepted."
+    }
+  ]
+}

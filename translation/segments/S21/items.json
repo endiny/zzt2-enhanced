@@ -1,0 +1,564 @@
+{
+  "segment": "S21",
+  "status": "draft",
+  "items": [
+    {
+      "key": "ITEM_0555",
+      "item_id": 555,
+      "global_table_index": 124,
+      "category": 1,
+      "model": "item_0555_other_n_pl01_map.imd",
+      "record_offset": 2956152,
+      "jp": {
+        "name": "マスク",
+        "description": "口元をおおい\nウィルスの飛散・吸入を防ぐマスク"
+      },
+      "source_en": {
+        "name": "Cloth Mask",
+        "description": "A mask that covers one's mouth to\nprevent viruses from being inhaled."
+      },
+      "target_en": {
+        "name": "Mask",
+        "description": "A mask covering the mouth to prevent viruses from spreading or being inhaled."
+      },
+      "fields": {
+        "name": {
+          "offset": 3559728,
+          "pointer_offset": 2956168,
+          "jp_raw_hex": "837d8358834e",
+          "source_en_offset": 3564784,
+          "source_en_pointer_offset": 2958088,
+          "source_en_raw_hex": "436c6f7468204d61736b"
+        },
+        "description": {
+          "offset": 3559744,
+          "pointer_offset": 2956172,
+          "jp_raw_hex": "8cfb8cb382f082a882a882a20a83458342838b835882cc94f28e5581458b7a93fc82f0966882ae837d8358834e",
+          "source_en_offset": 3564800,
+          "source_en_pointer_offset": 2958092,
+          "source_en_raw_hex": "41206d61736b207468617420636f76657273206f6e652773206d6f75746820746f0a70726576656e7420766972757365732066726f6d206265696e6720696e68616c65642e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0555",
+        "item_id": 555,
+        "jp": {
+          "index": 124,
+          "item_id": 555,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2956152,
+          "name": {
+            "offset": 3559728,
+            "text": "マスク",
+            "raw_hex": "837d8358834e",
+            "pointer_offset": 2956168
+          },
+          "description": {
+            "offset": 3559744,
+            "text": "口元をおおい\nウィルスの飛散・吸入を防ぐマスク",
+            "raw_hex": "8cfb8cb382f082a882a882a20a83458342838b835882cc94f28e5581458b7a93fc82f0966882ae837d8358834e",
+            "pointer_offset": 2956172
+          },
+          "model": {
+            "offset": 3559792,
+            "text": "item_0555_other_n_pl01_map.imd",
+            "raw_hex": "6974656d5f303535355f6f746865725f6e5f706c30315f6d61702e696d64",
+            "pointer_offset": 2956196
+          }
+        },
+        "source_en": {
+          "index": 124,
+          "item_id": 555,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2958072,
+          "name": {
+            "offset": 3564784,
+            "text": "Cloth Mask",
+            "raw_hex": "436c6f7468204d61736b",
+            "pointer_offset": 2958088
+          },
+          "description": {
+            "offset": 3564800,
+            "text": "A mask that covers one's mouth to\nprevent viruses from being inhaled.",
+            "raw_hex": "41206d61736b207468617420636f76657273206f6e652773206d6f75746820746f0a70726576656e7420766972757365732066726f6d206265696e6720696e68616c65642e",
+            "pointer_offset": 2958092
+          },
+          "model": {
+            "offset": 3564880,
+            "text": "item_0555_other_n_pl01_map.imd",
+            "raw_hex": "6974656d5f303535355f6f746865725f6e5f706c30315f6d61702e696d64",
+            "pointer_offset": 2958116
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_04_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0240",
+      "item_id": 240,
+      "global_table_index": 279,
+      "category": 11,
+      "model": "ITEM_0240_PL05_DIARY.imd",
+      "record_offset": 2967932,
+      "jp": {
+        "name": "[PIL,5]の日記",
+        "description": "[PIL,5][PIF,5]が書いた日記"
+      },
+      "source_en": {
+        "name": "[PIL,5]'s Log",
+        "description": "[PIF,5] [PIL,5]'s journal."
+      },
+      "target_en": {
+        "name": "[PIL,5]'s Diary",
+        "description": "A diary written by [PIL,5] [PIF,5]."
+      },
+      "fields": {
+        "name": {
+          "offset": 3573280,
+          "pointer_offset": 2967948,
+          "jp_raw_hex": "5b50494c2c355d82cc93fa8b4c",
+          "source_en_offset": 3580320,
+          "source_en_pointer_offset": 2969868,
+          "source_en_raw_hex": "5b50494c2c355d2773204c6f67"
+        },
+        "description": {
+          "offset": 3573296,
+          "pointer_offset": 2967952,
+          "jp_raw_hex": "5b50494c2c355d5b5049462c355d82aa8f9182a282bd93fa8b4c",
+          "source_en_offset": 3580336,
+          "source_en_pointer_offset": 2969872,
+          "source_en_raw_hex": "5b5049462c355d205b50494c2c355d2773206a6f75726e616c2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0240",
+        "item_id": 240,
+        "jp": {
+          "index": 279,
+          "item_id": 240,
+          "category": 11,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2967932,
+          "name": {
+            "offset": 3573280,
+            "text": "[PIL,5]の日記",
+            "raw_hex": "5b50494c2c355d82cc93fa8b4c",
+            "pointer_offset": 2967948
+          },
+          "description": {
+            "offset": 3573296,
+            "text": "[PIL,5][PIF,5]が書いた日記",
+            "raw_hex": "5b50494c2c355d5b5049462c355d82aa8f9182a282bd93fa8b4c",
+            "pointer_offset": 2967952
+          },
+          "model": {
+            "offset": 3573328,
+            "text": "ITEM_0240_PL05_DIARY.imd",
+            "raw_hex": "4954454d5f303234305f504c30355f44494152592e696d64",
+            "pointer_offset": 2967976
+          }
+        },
+        "source_en": {
+          "index": 279,
+          "item_id": 240,
+          "category": 11,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2969852,
+          "name": {
+            "offset": 3580320,
+            "text": "[PIL,5]'s Log",
+            "raw_hex": "5b50494c2c355d2773204c6f67",
+            "pointer_offset": 2969868
+          },
+          "description": {
+            "offset": 3580336,
+            "text": "[PIF,5] [PIL,5]'s journal.",
+            "raw_hex": "5b5049462c355d205b50494c2c355d2773206a6f75726e616c2e",
+            "pointer_offset": 2969872
+          },
+          "model": {
+            "offset": 3580368,
+            "text": "ITEM_0240_PL05_DIARY.imd",
+            "raw_hex": "4954454d5f303234305f504c30355f44494152592e696d64",
+            "pointer_offset": 2969896
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_03_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    },
+    {
+      "key": "ITEM_0444",
+      "item_id": 444,
+      "global_table_index": 329,
+      "category": 14,
+      "model": "ITEM_0444_COMPASS.imd",
+      "record_offset": 2971732,
+      "jp": {
+        "name": "二宮金次郎像コンパス",
+        "description": "勤勉の象徴・二宮尊徳のコンパス　農村の\n建て直しや、飢饉への対応などで活躍した"
+      },
+      "source_en": {
+        "name": "Statue Compass",
+        "description": "A compass crafted after a famed stature."
+      },
+      "target_en": {
+        "name": "Ninomiya Kinjiro Statue Cmp.",
+        "description": "A compass featuring Ninomiya Sontoku, a symbol of diligence who helped rebuild rural communities and respond to famines."
+      },
+      "fields": {
+        "name": {
+          "offset": 3579536,
+          "pointer_offset": 2971748,
+          "jp_raw_hex": "93f18b7b8be08e9f9859919c8352839383708358",
+          "source_en_offset": 3586536,
+          "source_en_pointer_offset": 2973668,
+          "source_en_raw_hex": "53746174756520436f6d70617373"
+        },
+        "description": {
+          "offset": 3579568,
+          "pointer_offset": 2971752,
+          "jp_raw_hex": "8bce95d782cc8fdb92a5814593f18b7b91b893bf82cc83528393837083588140945f91ba82cc0a8c9a82c492bc82b582e281418b51e95b82d682cc91ce899e82c882c782c58a8896f482b582bd",
+          "source_en_offset": 3586560,
+          "source_en_pointer_offset": 2973672,
+          "source_en_raw_hex": "4120636f6d70617373206372616674656420616674657220612066616d656420737461747572652e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0444",
+        "item_id": 444,
+        "jp": {
+          "index": 329,
+          "item_id": 444,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971732,
+          "name": {
+            "offset": 3579536,
+            "text": "二宮金次郎像コンパス",
+            "raw_hex": "93f18b7b8be08e9f9859919c8352839383708358",
+            "pointer_offset": 2971748
+          },
+          "description": {
+            "offset": 3579568,
+            "text": "勤勉の象徴・二宮尊徳のコンパス　農村の\n建て直しや、飢饉への対応などで活躍した",
+            "raw_hex": "8bce95d782cc8fdb92a5814593f18b7b91b893bf82cc83528393837083588140945f91ba82cc0a8c9a82c492bc82b582e281418b51e95b82d682cc91ce899e82c882c782c58a8896f482b582bd",
+            "pointer_offset": 2971752
+          },
+          "model": {
+            "offset": 3579648,
+            "text": "ITEM_0444_COMPASS.imd",
+            "raw_hex": "4954454d5f303434345f434f4d504153532e696d64",
+            "pointer_offset": 2971776
+          }
+        },
+        "source_en": {
+          "index": 329,
+          "item_id": 444,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973652,
+          "name": {
+            "offset": 3586536,
+            "text": "Statue Compass",
+            "raw_hex": "53746174756520436f6d70617373",
+            "pointer_offset": 2973668
+          },
+          "description": {
+            "offset": 3586560,
+            "text": "A compass crafted after a famed stature.",
+            "raw_hex": "4120636f6d70617373206372616674656420616674657220612066616d656420737461747572652e",
+            "pointer_offset": 2973672
+          },
+          "model": {
+            "offset": 3586608,
+            "text": "ITEM_0444_COMPASS.imd",
+            "raw_hex": "4954454d5f303434345f434f4d504153532e696d64",
+            "pointer_offset": 2973696
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M5_04_00.BIN"
+      ],
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "JP name/description compared with US. No inferred pickup; full semantic details retained. Project readings, not official English branding.",
+      "runtime_verified": false,
+      "build_status": "not_integrated"
+    }
+  ],
+  "documents": [
+    {
+      "file": "SLPS_256.06",
+      "key": "ITEM_0240:read",
+      "record_offset": 2937840,
+      "offset": 3544592,
+      "pointer_offsets": [
+        2937844
+      ],
+      "jp": "４月２０日\n\n今日からプロジェクトに\n[PIL,2]聡という男が\n加わった。\n「新薬開発用の実験ウイルス」\nを作れと言われて来たらしい。\nアポロンの人を見る目は確かだ。\nかなり役に立ってくれそうだ。\n<p>\n７月２３日\n\n[PIL,2]聡は真面目で面白味の\nない男だが、考え方が論理的で、\n情報を整理して人に伝えるのが\nうまい。私とは正反対の人間だ\nが、それだけに信頼できる。\n<p>\n８月１４日\n\n開発は順調。この分なら年内に\n計画が実行できそうだ。\n今日は早くけりがついたので、\n聡の家に誘われた。\nそこで彼女を紹介されたが…\n正直あまり覚えていない。\n彼女が作った料理を食べている\n間も、エキドナのことばかり考\nえていた。\n８月１５日\n\n緊急事態が発生した。\n保管庫の中のエキドナのサンプ\nルが全滅したのだ。\n原因はまだ分からない。\n<p>\n８月１７日\n\n全滅事故の原因が分かった。\n電気だ。\nエキドナは電気ショックに弱い\n性質だということが判明した。\n現段階では、静電気程度の電気\nショックであっても死滅するお\nそれがある。\nこのままでは役に立たない。\n<p>\n１０月３１日\n\nエキドナの弱点は克服されたと\n見てよいだろう。\n少なくとも、日常生活の範囲内\nでは以前のように知らない間に\n全滅、というようなことは起こ\nらないはずである。\n今回の件では聡の活躍がめざま\nしかった。彼が友人であること\nを誇りに思う。<p>\n１１月１９日\n\nついにエキドナが完成した。\n明日から増産体制に入る。\n富坂市民を全滅させるだけの\nウイルスを培養する必要がある。",
+      "jp_raw_hex": "82538c8e8251824f93fa0a0a8da193fa82a982e78376838d83578346834e836782c90a5b50494c2c325d918f82c682a282a4926a82aa0a89c182ed82c182bd81420a8175905696f28a4a94ad977082cc8ec08cb183458343838b835881760a82f08dec82ea82c68cbe82ed82ea82c4978882bd82e782b582a281420a8341837c838d839382cc906c82f08ca982e996da82cd8a6d82a982be81420a82a982c882e896f082c997a782c182c482ad82ea82bb82a482be81420a3c703e0a82568c8e8251825293fa0a0a5b50494c2c325d918f82cd905e96ca96da82c596ca949296a182cc0a82c882a2926a82be82aa81418d6c82a695fb82aa985f979d934982c581410a8fee95f182f090ae979d82b582c4906c82c9936082a682e982cc82aa0a82a482dc82a281428e8482c682cd90b394bd91ce82cc906c8ad482be0a82aa814182bb82ea82be82af82c9904d978a82c582ab82e981420a3c703e0a82578c8e8250825393fa0a0a8a4a94ad82cd8f8792b2814282b182cc95aa82c882e7944e93e082c90a8c7689e682aa8ec08d7382c582ab82bb82a482be81420a8da193fa82cd918182ad82af82e882aa82c282a282bd82cc82c581410a918f82cc89c682c9975582ed82ea82bd81420a82bb82b182c594de8f9782f08fd089ee82b382ea82bd82aa81630a90b392bc82a082dc82e88a6f82a682c482a282c882a281420a94de8f9782aa8dec82c182bd97bf979d82f0904882d782c482a282e90a8ad482e081418347834c8368836982cc82b182c682ce82a982e88d6c0a82a682c482a282bd81420a82578c8e8250825493fa0a0a8bd98b7d8e9691d482aa94ad90b682b582bd81420a95db8ac78cc982cc928682cc8347834c8368836982cc8354839383760a838b82aa915396c582b582bd82cc82be81420a8cb488f682cd82dc82be95aa82a982e782c882a281420a3c703e0a82578c8e8250825693fa0a0a915396c58e968ccc82cc8cb488f682aa95aa82a982c182bd81420a93648b4382be81420a8347834c8368836982cd93648b43835683878362834e82c98ee382a20a90ab8ebf82be82c682a282a482b182c682aa94bb96be82b582bd81420a8cbb92698a4b82c582cd814190c393648b4392f6937882cc93648b430a835683878362834e82c582a082c182c482e08e8096c582b782e982a80a82bb82ea82aa82a082e981420a82b182cc82dc82dc82c582cd96f082c997a782bd82c882a281420a3c703e0a8250824f8c8e8252825093fa0a0a8347834c8368836982cc8ee3935f82cd8d8e959e82b382ea82bd82c60a8ca982c482e682a282be82eb82a481420a8fad82c882ad82c682e0814193fa8fed90b68a8882cc94cd88cd93e00a82c582cd88c8914f82cc82e682a482c9926d82e782c882a28ad482c90a915396c5814182c682a282a482e682a482c882b182c682cd8b4e82b10a82e782c882a282cd82b882c582a082e981420a8da189f182cc8c8f82c582cd918f82cc8a8896f482aa82df82b482dc0a82b582a982c182bd814294de82aa9746906c82c582a082e982b182c60a82f08cd682e882c98e7682a481423c703e0a825082508c8e8250825893fa0a0a82c282a282c98347834c8368836982aa8aae90ac82b582bd81420a96be93fa82a982e7919d8e5991cc90a782c993fc82e981420a95788de28e7396af82f0915396c582b382b982e982be82af82cc0a83458343838b835882f0947c977b82b782e9954b977682aa82a082e98142",
+      "record_flags": 16842751,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "item_id": 240,
+      "target_en": "April 20\n\nA man named [PIL,2] Satoshi joined the project today.\nApparently, he was sent here to create\nan \"experimental virus for developing new medicines.\"\nApollon is a good judge of character.\nHe looks like he'll be very useful.\n<p>\nJuly 23\n\n[PIL,2] Satoshi is a serious, uninteresting man,\nbut he thinks logically and is good at organizing\ninformation and explaining it to others.\nHe's my complete opposite,\nbut that's precisely why I can trust him.\n<p>\nAugust 14\n\nDevelopment is going well. At this rate,\nwe should be able to carry out the plan this year.\nWe finished early today, so Satoshi invited me over.\nHe introduced me to his girlfriend there,\nbut honestly, I don't remember much about her.\nEven while eating the meal she'd made,\nall I could think about was Echidna.\nAugust 15\n\nAn emergency has arisen.\nAll the Echidna samples in storage died.\nWe still don't know why.\n<p>\nAugust 17\n\nWe've discovered what caused the samples to die.\nElectricity.\nWe've learned that Echidna is vulnerable to electric shocks.\nAt this stage, even a shock on the scale of static electricity\ncould kill it.\nIt's useless as it is.\n<p>\nOctober 31\n\nWe can consider Echidna's weakness overcome.\nAt least within the bounds of everyday life,\nwe shouldn't find it all dead without our noticing,\nas happened before.\nSatoshi's work on this was outstanding.\nI'm proud to call him my friend.<p>\nNovember 19\n\nEchidna is finally complete.\nTomorrow, we'll move to increased production.\nWe need to cultivate enough of the virus\nto kill every resident of Tomisaka.",
+      "source_record_key": "SLPS_256.06:record@0x002CD3F0",
+      "source_en": null,
+      "source_en_pair_status": "no_unique_US_diary_pair_established",
+      "meaning_status": "draft",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "reason": "Complete seven dated entries, original page commands, all uncertainty and named people preserved; electric weakness evolves betweenAugust andOctober. No silent truncation.",
+      "runtime_verified": false,
+      "reader_binding_status": "item_title_content_match_pending_code_dispatch"
+    }
+  ],
+  "inventory_ui": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0004",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0053",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0180",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0181",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0182",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0503",
+      "source": "translation/segments/S01/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0504",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0505",
+      "source": "translation/segments/S10/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0549",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0600",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0607",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0608",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0609",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0619",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0625",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0634",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0635",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0514",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0535",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0134",
+      "source": "translation/segments/S02/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0063",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0132",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0015",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0119",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0249",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0189",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0411",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0438",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0447",
+      "source": "translation/segments/S19/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0448",
+      "source": "translation/segments/S19/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0449",
+      "source": "translation/segments/S18/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0454",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0455",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0456",
+      "source": "translation/segments/S04/items.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0059",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "availability_status": "model_candidate",
+      "binding_status": "grant_use_read_unconfirmed"
+    },
+    {
+      "key": "ITEM_0199",
+      "source": "translation/segments/S20/items.json",
+      "availability_status": "absent_model_textual_context_dependency",
+      "binding_status": "deflated_air_mattress3BA30_not_proof_exact_ID_or_use"
+    }
+  ],
+  "runtime_verified": false
+}

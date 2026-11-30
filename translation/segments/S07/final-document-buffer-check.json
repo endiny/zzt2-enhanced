@@ -1,0 +1,28 @@
+{
+  "segment": "S07",
+  "target_source": "translation/segments/S07/items.json",
+  "target_sha256": "619dfa28b7d02573a8ce99c0ab42082bd5c40a3503ef3f96d6bb145d0883157d",
+  "method": "Original JP MIPS paging code with candidate text injected into isolated runner memory.",
+  "input_stage": "full_unwrapped_author_or_editorial_text",
+  "buffer_capacity": 419,
+  "documents": [
+    {
+      "key": "ITEM_0145:read",
+      "pages": [
+        {
+          "page": 0,
+          "bytes_with_nul": 152,
+          "exceeds_419": false,
+          "logical_lines": 8
+        }
+      ],
+      "raw_buffer_blocker": false,
+      "dynamic_expansion_budget_pending": false,
+      "actual_window_width_and_wrapping_pending": true
+    }
+  ],
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "iso_written": false
+}

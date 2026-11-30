@@ -1,0 +1,2497 @@
+{
+  "schema_version": 1,
+  "segment": "S04",
+  "scope": "22 new model candidates,44fields; three existing candidates are external dependencies.",
+  "items": [
+    {
+      "key": "ITEM_0053",
+      "item_id": 53,
+      "global_table_index": 5,
+      "category": 0,
+      "model": "item_0053_GEO.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947108,
+      "jp": {
+        "name": "ジオ・ヌードル",
+        "description": "しばらくの間ＴＰが回復し続ける\n調理が必要なジオシティ完成記念グッズ"
+      },
+      "source_en": {
+        "name": "Geo Treat",
+        "description": "A gift from the opening of Geo City.\nRecovers BT over time. Requires cooking."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949028,
+      "fields": {
+        "name": {
+          "offset": 3547592,
+          "pointer_offset": 2947124,
+          "source_en_offset": 3552216,
+          "source_en_pointer_offset": 2949044,
+          "jp_raw_hex": "835783498145836b815b8368838b",
+          "source_en_raw_hex": "47656f205472656174"
+        },
+        "description": {
+          "offset": 3547616,
+          "pointer_offset": 2947128,
+          "source_en_offset": 3552240,
+          "source_en_pointer_offset": 2949048,
+          "jp_raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa89f1959c82b591b182af82e90a92b2979d82aa954b977682c8835783498356836583428aae90ac8b4c944f834f83628359",
+          "source_en_raw_hex": "4120676966742066726f6d20746865206f70656e696e67206f662047656f20436974792e0a5265636f76657273204254206f7665722074696d652e20526571756972657320636f6f6b696e672e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0053",
+        "item_id": 53,
+        "jp": {
+          "index": 5,
+          "item_id": 53,
+          "category": 0,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2947108,
+          "name": {
+            "offset": 3547592,
+            "text": "ジオ・ヌードル",
+            "raw_hex": "835783498145836b815b8368838b",
+            "pointer_offset": 2947124
+          },
+          "description": {
+            "offset": 3547616,
+            "text": "しばらくの間ＴＰが回復し続ける\n調理が必要なジオシティ完成記念グッズ",
+            "raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa89f1959c82b591b182af82e90a92b2979d82aa954b977682c8835783498356836583428aae90ac8b4c944f834f83628359",
+            "pointer_offset": 2947128
+          },
+          "model": {
+            "offset": 3547696,
+            "text": "item_0053_GEO.imd",
+            "raw_hex": "6974656d5f303035335f47454f2e696d64",
+            "pointer_offset": 2947152
+          }
+        },
+        "source_en": {
+          "index": 5,
+          "item_id": 53,
+          "category": 0,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2949028,
+          "name": {
+            "offset": 3552216,
+            "text": "Geo Treat",
+            "raw_hex": "47656f205472656174",
+            "pointer_offset": 2949044
+          },
+          "description": {
+            "offset": 3552240,
+            "text": "A gift from the opening of Geo City.\nRecovers BT over time. Requires cooking.",
+            "raw_hex": "4120676966742066726f6d20746865206f70656e696e67206f662047656f20436974792e0a5265636f76657273204254206f7665722074696d652e20526571756972657320636f6f6b696e672e",
+            "pointer_offset": 2949048
+          },
+          "model": {
+            "offset": 3552320,
+            "text": "item_0053_GEO.imd",
+            "raw_hex": "6974656d5f303035335f47454f2e696d64",
+            "pointer_offset": 2949072
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Geo Noodles",
+        "description": "A souvenir celebrating Geo City's completion. Requires cooking.\nRestores BT continuously for a while."
+      },
+      "reason": "US Geo Treat изменяет название; сохранены記念/調理/постепенное восстановление. S04-R07: Geo City completion souvenir — тяжёлая калька цепочки существительных. Celebrating completion передаёт 完成記念, механика непрерывного BT и готовка сохраняются.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ],
+      "post_review_status": "changed_pending_independent_recheck"
+    },
+    {
+      "key": "ITEM_0180",
+      "item_id": 180,
+      "global_table_index": 18,
+      "category": 0,
+      "model": "item_0180_CURRY.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2948096,
+      "jp": {
+        "name": "カレー",
+        "description": "しばらくの間ＴＰが大きく回復し続ける\n調理が必要なスパイシーカレー"
+      },
+      "source_en": {
+        "name": "Curry Beef",
+        "description": "A very spicy dish with a lot of flavor.\nRecovers BT over time. Requires cooking."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2950016,
+      "fields": {
+        "name": {
+          "offset": 3548920,
+          "pointer_offset": 2948112,
+          "source_en_offset": 3553720,
+          "source_en_pointer_offset": 2950032,
+          "jp_raw_hex": "834a838c815b",
+          "source_en_raw_hex": "43757272792042656566"
+        },
+        "description": {
+          "offset": 3548928,
+          "pointer_offset": 2948116,
+          "source_en_offset": 3553744,
+          "source_en_pointer_offset": 2950036,
+          "jp_raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa91e582ab82ad89f1959c82b591b182af82e90a92b2979d82aa954b977682c88358837083438356815b834a838c815b",
+          "source_en_raw_hex": "412076657279207370696379206469736820776974682061206c6f74206f6620666c61766f722e0a5265636f76657273204254206f7665722074696d652e20526571756972657320636f6f6b696e672e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0180",
+        "item_id": 180,
+        "jp": {
+          "index": 18,
+          "item_id": 180,
+          "category": 0,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2948096,
+          "name": {
+            "offset": 3548920,
+            "text": "カレー",
+            "raw_hex": "834a838c815b",
+            "pointer_offset": 2948112
+          },
+          "description": {
+            "offset": 3548928,
+            "text": "しばらくの間ＴＰが大きく回復し続ける\n調理が必要なスパイシーカレー",
+            "raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa91e582ab82ad89f1959c82b591b182af82e90a92b2979d82aa954b977682c88358837083438356815b834a838c815b",
+            "pointer_offset": 2948116
+          },
+          "model": {
+            "offset": 3549008,
+            "text": "item_0180_CURRY.imd",
+            "raw_hex": "6974656d5f303138305f43555252592e696d64",
+            "pointer_offset": 2948140
+          }
+        },
+        "source_en": {
+          "index": 18,
+          "item_id": 180,
+          "category": 0,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2950016,
+          "name": {
+            "offset": 3553720,
+            "text": "Curry Beef",
+            "raw_hex": "43757272792042656566",
+            "pointer_offset": 2950032
+          },
+          "description": {
+            "offset": 3553744,
+            "text": "A very spicy dish with a lot of flavor.\nRecovers BT over time. Requires cooking.",
+            "raw_hex": "412076657279207370696379206469736820776974682061206c6f74206f6620666c61766f722e0a5265636f76657273204254206f7665722074696d652e20526571756972657320636f6f6b696e672e",
+            "pointer_offset": 2950036
+          },
+          "model": {
+            "offset": 3553840,
+            "text": "item_0180_CURRY.imd",
+            "raw_hex": "6974656d5f303138305f43555252592e696d64",
+            "pointer_offset": 2950060
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Curry",
+        "description": "A spicy curry that requires cooking.\nRestores large amounts of BT continuously for a while."
+      },
+      "reason": "US добавляет beef в названии; восстановлена интенсивность回復.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0181",
+      "item_id": 181,
+      "global_table_index": 19,
+      "category": 0,
+      "model": "item_0181_BEEFSTEW.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2948172,
+      "jp": {
+        "name": "ビーフシチュー",
+        "description": "長い間ＴＰの減少を防ぐ\n調理が必要なとろけるうまさのシチュー"
+      },
+      "source_en": {
+        "name": "Beef Stew",
+        "description": "A succulent stew. Stops BT from lowering\nfor a long duration. Requires cooking."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2950092,
+      "fields": {
+        "name": {
+          "offset": 3549032,
+          "pointer_offset": 2948188,
+          "source_en_offset": 3553864,
+          "source_en_pointer_offset": 2950108,
+          "jp_raw_hex": "8372815b8374835683608385815b",
+          "source_en_raw_hex": "426565662053746577"
+        },
+        "description": {
+          "offset": 3549056,
+          "pointer_offset": 2948192,
+          "source_en_offset": 3553888,
+          "source_en_pointer_offset": 2950112,
+          "jp_raw_hex": "92b782a28ad48273826f82cc8cb88fad82f0966882ae0a92b2979d82aa954b977682c882c682eb82af82e982a482dc82b382cc835683608385815b",
+          "source_en_raw_hex": "412073756363756c656e7420737465772e2053746f70732042542066726f6d206c6f776572696e670a666f722061206c6f6e67206475726174696f6e2e20526571756972657320636f6f6b696e672e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0181",
+        "item_id": 181,
+        "jp": {
+          "index": 19,
+          "item_id": 181,
+          "category": 0,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2948172,
+          "name": {
+            "offset": 3549032,
+            "text": "ビーフシチュー",
+            "raw_hex": "8372815b8374835683608385815b",
+            "pointer_offset": 2948188
+          },
+          "description": {
+            "offset": 3549056,
+            "text": "長い間ＴＰの減少を防ぐ\n調理が必要なとろけるうまさのシチュー",
+            "raw_hex": "92b782a28ad48273826f82cc8cb88fad82f0966882ae0a92b2979d82aa954b977682c882c682eb82af82e982a482dc82b382cc835683608385815b",
+            "pointer_offset": 2948192
+          },
+          "model": {
+            "offset": 3549120,
+            "text": "item_0181_BEEFSTEW.imd",
+            "raw_hex": "6974656d5f303138315f42454546535445572e696d64",
+            "pointer_offset": 2948216
+          }
+        },
+        "source_en": {
+          "index": 19,
+          "item_id": 181,
+          "category": 0,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2950092,
+          "name": {
+            "offset": 3553864,
+            "text": "Beef Stew",
+            "raw_hex": "426565662053746577",
+            "pointer_offset": 2950108
+          },
+          "description": {
+            "offset": 3553888,
+            "text": "A succulent stew. Stops BT from lowering\nfor a long duration. Requires cooking.",
+            "raw_hex": "412073756363756c656e7420737465772e2053746f70732042542066726f6d206c6f776572696e670a666f722061206c6f6e67206475726174696f6e2e20526571756972657320636f6f6b696e672e",
+            "pointer_offset": 2950112
+          },
+          "model": {
+            "offset": 3553968,
+            "text": "item_0181_BEEFSTEW.imd",
+            "raw_hex": "6974656d5f303138315f42454546535445572e696d64",
+            "pointer_offset": 2950136
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Beef Stew",
+        "description": "A melt-in-your-mouth stew that requires cooking.\nPrevents BT loss for a long time."
+      },
+      "reason": "Хороший смысл US сохранён; とろけるうまさ передано естественным оборотом.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0182",
+      "item_id": 182,
+      "global_table_index": 20,
+      "category": 0,
+      "model": "item_0182_HAMBURG.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2948248,
+      "jp": {
+        "name": "ハンバーグ",
+        "description": "しばらくの間ＴＰの減少を防ぐ\n調理が必要な肉汁たっぷりのハンバーグ"
+      },
+      "source_en": {
+        "name": "Hamburger",
+        "description": "A juicy hamburger.\nStops BT from lowering. Requires cooking."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2950168,
+      "fields": {
+        "name": {
+          "offset": 3549144,
+          "pointer_offset": 2948264,
+          "source_en_offset": 3553992,
+          "source_en_pointer_offset": 2950184,
+          "jp_raw_hex": "836e8393836f815b834f",
+          "source_en_raw_hex": "48616d627572676572"
+        },
+        "description": {
+          "offset": 3549168,
+          "pointer_offset": 2948268,
+          "source_en_offset": 3554016,
+          "source_en_pointer_offset": 2950188,
+          "jp_raw_hex": "82b582ce82e782ad82cc8ad48273826f82cc8cb88fad82f0966882ae0a92b2979d82aa954b977682c893f78f6082bd82c182d582e882cc836e8393836f815b834f",
+          "source_en_raw_hex": "41206a756963792068616d6275726765722e0a53746f70732042542066726f6d206c6f776572696e672e20526571756972657320636f6f6b696e672e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0182",
+        "item_id": 182,
+        "jp": {
+          "index": 20,
+          "item_id": 182,
+          "category": 0,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2948248,
+          "name": {
+            "offset": 3549144,
+            "text": "ハンバーグ",
+            "raw_hex": "836e8393836f815b834f",
+            "pointer_offset": 2948264
+          },
+          "description": {
+            "offset": 3549168,
+            "text": "しばらくの間ＴＰの減少を防ぐ\n調理が必要な肉汁たっぷりのハンバーグ",
+            "raw_hex": "82b582ce82e782ad82cc8ad48273826f82cc8cb88fad82f0966882ae0a92b2979d82aa954b977682c893f78f6082bd82c182d582e882cc836e8393836f815b834f",
+            "pointer_offset": 2948268
+          },
+          "model": {
+            "offset": 3549248,
+            "text": "item_0182_HAMBURG.imd",
+            "raw_hex": "6974656d5f303138325f48414d425552472e696d64",
+            "pointer_offset": 2948292
+          }
+        },
+        "source_en": {
+          "index": 20,
+          "item_id": 182,
+          "category": 0,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2950168,
+          "name": {
+            "offset": 3553992,
+            "text": "Hamburger",
+            "raw_hex": "48616d627572676572",
+            "pointer_offset": 2950184
+          },
+          "description": {
+            "offset": 3554016,
+            "text": "A juicy hamburger.\nStops BT from lowering. Requires cooking.",
+            "raw_hex": "41206a756963792068616d6275726765722e0a53746f70732042542066726f6d206c6f776572696e672e20526571756972657320636f6f6b696e672e",
+            "pointer_offset": 2950188
+          },
+          "model": {
+            "offset": 3554080,
+            "text": "item_0182_HAMBURG.imd",
+            "raw_hex": "6974656d5f303138325f48414d425552472e696d64",
+            "pointer_offset": 2950212
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Hamburg Steak",
+        "description": "A juicy hamburg steak that requires cooking.\nPrevents BT loss for a while."
+      },
+      "reason": "ハンバーグ — мясная котлета/стейк; не приписан хлеб hamburger US. Рабочий термин, требуется общая сверка.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0504",
+      "item_id": 504,
+      "global_table_index": 30,
+      "category": 1,
+      "model": "item_0504_cap_e_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2949008,
+      "jp": {
+        "name": "ヘルメット",
+        "description": "頭部への衝撃を和らげるヘルメット"
+      },
+      "source_en": {
+        "name": "Helmet",
+        "description": "A sturdy helmet that protects the head."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2950928,
+      "fields": {
+        "name": {
+          "offset": 3550240,
+          "pointer_offset": 2949024,
+          "source_en_offset": 3554976,
+          "source_en_pointer_offset": 2950944,
+          "jp_raw_hex": "8377838b838183628367",
+          "source_en_raw_hex": "48656c6d6574"
+        },
+        "description": {
+          "offset": 3550256,
+          "pointer_offset": 2949028,
+          "source_en_offset": 3554992,
+          "source_en_pointer_offset": 2950948,
+          "jp_raw_hex": "93aa959482d682cc8fd58c8282f0986182e782b082e98377838b838183628367",
+          "source_en_raw_hex": "41207374757264792068656c6d657420746861742070726f74656374732074686520686561642e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0504",
+        "item_id": 504,
+        "jp": {
+          "index": 30,
+          "item_id": 504,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2949008,
+          "name": {
+            "offset": 3550240,
+            "text": "ヘルメット",
+            "raw_hex": "8377838b838183628367",
+            "pointer_offset": 2949024
+          },
+          "description": {
+            "offset": 3550256,
+            "text": "頭部への衝撃を和らげるヘルメット",
+            "raw_hex": "93aa959482d682cc8fd58c8282f0986182e782b082e98377838b838183628367",
+            "pointer_offset": 2949028
+          },
+          "model": {
+            "offset": 3550304,
+            "text": "item_0504_cap_e_pl01_map.imd",
+            "raw_hex": "6974656d5f303530345f6361705f655f706c30315f6d61702e696d64",
+            "pointer_offset": 2949052
+          }
+        },
+        "source_en": {
+          "index": 30,
+          "item_id": 504,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2950928,
+          "name": {
+            "offset": 3554976,
+            "text": "Helmet",
+            "raw_hex": "48656c6d6574",
+            "pointer_offset": 2950944
+          },
+          "description": {
+            "offset": 3554992,
+            "text": "A sturdy helmet that protects the head.",
+            "raw_hex": "41207374757264792068656c6d657420746861742070726f74656374732074686520686561642e",
+            "pointer_offset": 2950948
+          },
+          "model": {
+            "offset": 3555040,
+            "text": "item_0504_cap_e_pl01_map.imd",
+            "raw_hex": "6974656d5f303530345f6361705f655f706c30315f6d61702e696d64",
+            "pointer_offset": 2950972
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Helmet",
+        "description": "A helmet that cushions impacts to the head."
+      },
+      "reason": "Сохранено смягчение удара; US sturdy не добавлено.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0549",
+      "item_id": 549,
+      "global_table_index": 50,
+      "category": 1,
+      "model": "item_0549_coat_k_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2950528,
+      "jp": {
+        "name": "ダウンジャケット",
+        "description": "水鳥の羽がふんだんに使われた\n軽くて暖かい上着"
+      },
+      "source_en": {
+        "name": "Down Jacket ",
+        "description": "A light, warm jacket made with a\ngenerous amount of waterfowl feathers."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2952448,
+      "fields": {
+        "name": {
+          "offset": 3552144,
+          "pointer_offset": 2950544,
+          "source_en_offset": 3557120,
+          "source_en_pointer_offset": 2952464,
+          "jp_raw_hex": "835f8345839383578383835083628367",
+          "source_en_raw_hex": "446f776e204a61636b657420"
+        },
+        "description": {
+          "offset": 3552176,
+          "pointer_offset": 2950548,
+          "source_en_offset": 3557136,
+          "source_en_pointer_offset": 2952468,
+          "jp_raw_hex": "908592b982cc894882aa82d382f182be82f182c98e6782ed82ea82bd0a8c7982ad82c4926782a982a28fe39285",
+          "source_en_raw_hex": "41206c696768742c207761726d206a61636b6574206d616465207769746820610a67656e65726f757320616d6f756e74206f66207761746572666f776c2066656174686572732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0549",
+        "item_id": 549,
+        "jp": {
+          "index": 50,
+          "item_id": 549,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2950528,
+          "name": {
+            "offset": 3552144,
+            "text": "ダウンジャケット",
+            "raw_hex": "835f8345839383578383835083628367",
+            "pointer_offset": 2950544
+          },
+          "description": {
+            "offset": 3552176,
+            "text": "水鳥の羽がふんだんに使われた\n軽くて暖かい上着",
+            "raw_hex": "908592b982cc894882aa82d382f182be82f182c98e6782ed82ea82bd0a8c7982ad82c4926782a982a28fe39285",
+            "pointer_offset": 2950548
+          },
+          "model": {
+            "offset": 3552224,
+            "text": "item_0549_coat_k_pl01_map.imd",
+            "raw_hex": "6974656d5f303534395f636f61745f6b5f706c30315f6d61702e696d64",
+            "pointer_offset": 2950572
+          }
+        },
+        "source_en": {
+          "index": 50,
+          "item_id": 549,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2952448,
+          "name": {
+            "offset": 3557120,
+            "text": "Down Jacket ",
+            "raw_hex": "446f776e204a61636b657420",
+            "pointer_offset": 2952464
+          },
+          "description": {
+            "offset": 3557136,
+            "text": "A light, warm jacket made with a\ngenerous amount of waterfowl feathers.",
+            "raw_hex": "41206c696768742c207761726d206a61636b6574206d616465207769746820610a67656e65726f757320616d6f756e74206f66207761746572666f776c2066656174686572732e",
+            "pointer_offset": 2952468
+          },
+          "model": {
+            "offset": 3557216,
+            "text": "item_0549_coat_k_pl01_map.imd",
+            "raw_hex": "6974656d5f303534395f636f61745f6b5f706c30315f6d61702e696d64",
+            "pointer_offset": 2952492
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Down Jacket",
+        "description": "A light, warm jacket made with a\ngenerous amount of waterfowl feathers."
+      },
+      "reason": "Хороший US сохранён, убран хвостовой пробел имени.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0600",
+      "item_id": 600,
+      "global_table_index": 52,
+      "category": 1,
+      "model": "item_0600_coat_l_pl02_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2950680,
+      "jp": {
+        "name": "赤いコート",
+        "description": "ウール１００％で\n軽くて暖かい女性用の上着"
+      },
+      "source_en": {
+        "name": "Wool Coat",
+        "description": "A light, warm, women's jacket\nmade of 100% wool."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2952600,
+      "fields": {
+        "name": {
+          "offset": 3552368,
+          "pointer_offset": 2950696,
+          "source_en_offset": 3557360,
+          "source_en_pointer_offset": 2952616,
+          "jp_raw_hex": "90d482a28352815b8367",
+          "source_en_raw_hex": "576f6f6c20436f6174"
+        },
+        "description": {
+          "offset": 3552384,
+          "pointer_offset": 2950700,
+          "source_en_offset": 3557376,
+          "source_en_pointer_offset": 2952620,
+          "jp_raw_hex": "8345815b838b8250824f824f819382c50a8c7982ad82c4926782a982a28f9790ab977082cc8fe39285",
+          "source_en_raw_hex": "41206c696768742c207761726d2c20776f6d656e2773206a61636b65740a6d616465206f66203130302520776f6f6c2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0600",
+        "item_id": 600,
+        "jp": {
+          "index": 52,
+          "item_id": 600,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2950680,
+          "name": {
+            "offset": 3552368,
+            "text": "赤いコート",
+            "raw_hex": "90d482a28352815b8367",
+            "pointer_offset": 2950696
+          },
+          "description": {
+            "offset": 3552384,
+            "text": "ウール１００％で\n軽くて暖かい女性用の上着",
+            "raw_hex": "8345815b838b8250824f824f819382c50a8c7982ad82c4926782a982a28f9790ab977082cc8fe39285",
+            "pointer_offset": 2950700
+          },
+          "model": {
+            "offset": 3552432,
+            "text": "item_0600_coat_l_pl02_map.imd",
+            "raw_hex": "6974656d5f303630305f636f61745f6c5f706c30325f6d61702e696d64",
+            "pointer_offset": 2950724
+          }
+        },
+        "source_en": {
+          "index": 52,
+          "item_id": 600,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2952600,
+          "name": {
+            "offset": 3557360,
+            "text": "Wool Coat",
+            "raw_hex": "576f6f6c20436f6174",
+            "pointer_offset": 2952616
+          },
+          "description": {
+            "offset": 3557376,
+            "text": "A light, warm, women's jacket\nmade of 100% wool.",
+            "raw_hex": "41206c696768742c207761726d2c20776f6d656e2773206a61636b65740a6d616465206f66203130302520776f6f6c2e",
+            "pointer_offset": 2952620
+          },
+          "model": {
+            "offset": 3557440,
+            "text": "item_0600_coat_l_pl02_map.imd",
+            "raw_hex": "6974656d5f303630305f636f61745f6c5f706c30325f6d61702e696d64",
+            "pointer_offset": 2952644
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Red Coat",
+        "description": "A light, warm women's coat\nmade of 100% wool."
+      },
+      "reason": "Восстановлен красный цвет имениJP; хороший смысл описания US сохранён.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0607",
+      "item_id": 607,
+      "global_table_index": 59,
+      "category": 1,
+      "model": "item_0607_coat_s_pl02_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2951212,
+      "jp": {
+        "name": "豹柄のコート",
+        "description": "特定の人に好評な\n豹柄を取り入れた野性的な女性用の上着"
+      },
+      "source_en": {
+        "name": "Leopard Jacket",
+        "description": "A wild-looking, women's jacket\nwith an animal print. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2953132,
+      "fields": {
+        "name": {
+          "offset": 3553136,
+          "pointer_offset": 2951228,
+          "source_en_offset": 3558160,
+          "source_en_pointer_offset": 2953148,
+          "jp_raw_hex": "955e95bf82cc8352815b8367",
+          "source_en_raw_hex": "4c656f70617264204a61636b6574"
+        },
+        "description": {
+          "offset": 3553152,
+          "pointer_offset": 2951232,
+          "source_en_offset": 3558176,
+          "source_en_pointer_offset": 2953152,
+          "jp_raw_hex": "93c192e882cc906c82c98d44955d82c80a955e95bf82f08ee682e893fc82ea82bd96ec90ab934982c88f9790ab977082cc8fe39285",
+          "source_en_raw_hex": "412077696c642d6c6f6f6b696e672c20776f6d656e2773206a61636b65740a7769746820616e20616e696d616c207072696e742e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0607",
+        "item_id": 607,
+        "jp": {
+          "index": 59,
+          "item_id": 607,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2951212,
+          "name": {
+            "offset": 3553136,
+            "text": "豹柄のコート",
+            "raw_hex": "955e95bf82cc8352815b8367",
+            "pointer_offset": 2951228
+          },
+          "description": {
+            "offset": 3553152,
+            "text": "特定の人に好評な\n豹柄を取り入れた野性的な女性用の上着",
+            "raw_hex": "93c192e882cc906c82c98d44955d82c80a955e95bf82f08ee682e893fc82ea82bd96ec90ab934982c88f9790ab977082cc8fe39285",
+            "pointer_offset": 2951232
+          },
+          "model": {
+            "offset": 3553216,
+            "text": "item_0607_coat_s_pl02_map.imd",
+            "raw_hex": "6974656d5f303630375f636f61745f735f706c30325f6d61702e696d64",
+            "pointer_offset": 2951256
+          }
+        },
+        "source_en": {
+          "index": 59,
+          "item_id": 607,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2953132,
+          "name": {
+            "offset": 3558160,
+            "text": "Leopard Jacket",
+            "raw_hex": "4c656f70617264204a61636b6574",
+            "pointer_offset": 2953148
+          },
+          "description": {
+            "offset": 3558176,
+            "text": "A wild-looking, women's jacket\nwith an animal print. ",
+            "raw_hex": "412077696c642d6c6f6f6b696e672c20776f6d656e2773206a61636b65740a7769746820616e20616e696d616c207072696e742e20",
+            "pointer_offset": 2953152
+          },
+          "model": {
+            "offset": 3558240,
+            "text": "item_0607_coat_s_pl02_map.imd",
+            "raw_hex": "6974656d5f303630375f636f61745f735f706c30325f6d61702e696d64",
+            "pointer_offset": 2953176
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Leopard-Print Coat",
+        "description": "A wild-looking women's coat with a leopard print.\nPopular with a certain crowd."
+      },
+      "reason": "Восстановлены豹柄 и特定の人に好評; US стирает тип рисунка и популярность.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0608",
+      "item_id": 608,
+      "global_table_index": 60,
+      "category": 1,
+      "model": "item_0608_coat_t_pl02_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2951288,
+      "jp": {
+        "name": "サンタ服",
+        "description": "クリスマスパーティに身につける\nサンタクロースを模した女性用の上着"
+      },
+      "source_en": {
+        "name": "Christmas Coat",
+        "description": "A festive, women's jacket that looks\nperfect for a Christmas party."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2953208,
+      "fields": {
+        "name": {
+          "offset": 3553248,
+          "pointer_offset": 2951304,
+          "source_en_offset": 3558272,
+          "source_en_pointer_offset": 2953224,
+          "jp_raw_hex": "83548393835e959e",
+          "source_en_raw_hex": "4368726973746d617320436f6174"
+        },
+        "description": {
+          "offset": 3553264,
+          "pointer_offset": 2951308,
+          "source_en_offset": 3558288,
+          "source_en_pointer_offset": 2953228,
+          "jp_raw_hex": "834e838a8358837d83588370815b8365834282c9906782c982c282af82e90a83548393835e834e838d815b835882f096cd82b582bd8f9790ab977082cc8fe39285",
+          "source_en_raw_hex": "4120666573746976652c20776f6d656e2773206a61636b65742074686174206c6f6f6b730a7065726665637420666f722061204368726973746d61732070617274792e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0608",
+        "item_id": 608,
+        "jp": {
+          "index": 60,
+          "item_id": 608,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2951288,
+          "name": {
+            "offset": 3553248,
+            "text": "サンタ服",
+            "raw_hex": "83548393835e959e",
+            "pointer_offset": 2951304
+          },
+          "description": {
+            "offset": 3553264,
+            "text": "クリスマスパーティに身につける\nサンタクロースを模した女性用の上着",
+            "raw_hex": "834e838a8358837d83588370815b8365834282c9906782c982c282af82e90a83548393835e834e838d815b835882f096cd82b582bd8f9790ab977082cc8fe39285",
+            "pointer_offset": 2951308
+          },
+          "model": {
+            "offset": 3553344,
+            "text": "item_0608_coat_t_pl02_map.imd",
+            "raw_hex": "6974656d5f303630385f636f61745f745f706c30325f6d61702e696d64",
+            "pointer_offset": 2951332
+          }
+        },
+        "source_en": {
+          "index": 60,
+          "item_id": 608,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2953208,
+          "name": {
+            "offset": 3558272,
+            "text": "Christmas Coat",
+            "raw_hex": "4368726973746d617320436f6174",
+            "pointer_offset": 2953224
+          },
+          "description": {
+            "offset": 3558288,
+            "text": "A festive, women's jacket that looks\nperfect for a Christmas party.",
+            "raw_hex": "4120666573746976652c20776f6d656e2773206a61636b65742074686174206c6f6f6b730a7065726665637420666f722061204368726973746d61732070617274792e",
+            "pointer_offset": 2953228
+          },
+          "model": {
+            "offset": 3558368,
+            "text": "item_0608_coat_t_pl02_map.imd",
+            "raw_hex": "6974656d5f303630385f636f61745f745f706c30325f6d61702e696d64",
+            "pointer_offset": 2953252
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Santa Outfit",
+        "description": "A women's top modeled after Santa Claus,\nworn to Christmas parties."
+      },
+      "reason": "Восстановлен образ Санты и применение; не только festive US.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0609",
+      "item_id": 609,
+      "global_table_index": 68,
+      "category": 1,
+      "model": "item_0609_outer_a_pl02_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2951896,
+      "jp": {
+        "name": "ウエイトレス服",
+        "description": "ウエイトレスが身につける\nフォーマルで動きやすい服"
+      },
+      "source_en": {
+        "name": "Waitress Uniform",
+        "description": "A comfortable, waitress's uniform."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2953816,
+      "fields": {
+        "name": {
+          "offset": 3554128,
+          "pointer_offset": 2951912,
+          "source_en_offset": 3559088,
+          "source_en_pointer_offset": 2953832,
+          "jp_raw_hex": "8345834783438367838c8358959e",
+          "source_en_raw_hex": "576169747265737320556e69666f726d"
+        },
+        "description": {
+          "offset": 3554144,
+          "pointer_offset": 2951916,
+          "source_en_offset": 3559120,
+          "source_en_pointer_offset": 2953836,
+          "jp_raw_hex": "8345834783438367838c835882aa906782c982c282af82e90a83748348815b837d838b82c593ae82ab82e282b782a2959e",
+          "source_en_raw_hex": "4120636f6d666f727461626c652c207761697472657373277320756e69666f726d2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0609",
+        "item_id": 609,
+        "jp": {
+          "index": 68,
+          "item_id": 609,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2951896,
+          "name": {
+            "offset": 3554128,
+            "text": "ウエイトレス服",
+            "raw_hex": "8345834783438367838c8358959e",
+            "pointer_offset": 2951912
+          },
+          "description": {
+            "offset": 3554144,
+            "text": "ウエイトレスが身につける\nフォーマルで動きやすい服",
+            "raw_hex": "8345834783438367838c835882aa906782c982c282af82e90a83748348815b837d838b82c593ae82ab82e282b782a2959e",
+            "pointer_offset": 2951916
+          },
+          "model": {
+            "offset": 3554208,
+            "text": "item_0609_outer_a_pl02_map.imd",
+            "raw_hex": "6974656d5f303630395f6f757465725f615f706c30325f6d61702e696d64",
+            "pointer_offset": 2951940
+          }
+        },
+        "source_en": {
+          "index": 68,
+          "item_id": 609,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2953816,
+          "name": {
+            "offset": 3559088,
+            "text": "Waitress Uniform",
+            "raw_hex": "576169747265737320556e69666f726d",
+            "pointer_offset": 2953832
+          },
+          "description": {
+            "offset": 3559120,
+            "text": "A comfortable, waitress's uniform.",
+            "raw_hex": "4120636f6d666f727461626c652c207761697472657373277320756e69666f726d2e",
+            "pointer_offset": 2953836
+          },
+          "model": {
+            "offset": 3559168,
+            "text": "item_0609_outer_a_pl02_map.imd",
+            "raw_hex": "6974656d5f303630395f6f757465725f615f706c30325f6d61702e696d64",
+            "pointer_offset": 2953860
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Waitress Uniform",
+        "description": "A formal uniform worn by waitresses\nthat is easy to move in."
+      },
+      "reason": "Восстановлено formal и動きやすい вместо одного comfortable.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0619",
+      "item_id": 619,
+      "global_table_index": 85,
+      "category": 1,
+      "model": "item_0619_pants_a_pl02_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2953188,
+      "jp": {
+        "name": "タイトスカート",
+        "description": "ウエイトレスが身につける\n裾が狭まったスカート"
+      },
+      "source_en": {
+        "name": "Tight Skirt",
+        "description": "A narrow bottomed, waitress's skirt. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2955108,
+      "fields": {
+        "name": {
+          "offset": 3555920,
+          "pointer_offset": 2953204,
+          "source_en_offset": 3560672,
+          "source_en_pointer_offset": 2955124,
+          "jp_raw_hex": "835e834383678358834a815b8367",
+          "source_en_raw_hex": "546967687420536b697274"
+        },
+        "description": {
+          "offset": 3555936,
+          "pointer_offset": 2953208,
+          "source_en_offset": 3560688,
+          "source_en_pointer_offset": 2955128,
+          "jp_raw_hex": "8345834783438367838c835882aa906782c982c282af82e90a909e82aa8bb782dc82c182bd8358834a815b8367",
+          "source_en_raw_hex": "41206e6172726f7720626f74746f6d65642c207761697472657373277320736b6972742e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0619",
+        "item_id": 619,
+        "jp": {
+          "index": 85,
+          "item_id": 619,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2953188,
+          "name": {
+            "offset": 3555920,
+            "text": "タイトスカート",
+            "raw_hex": "835e834383678358834a815b8367",
+            "pointer_offset": 2953204
+          },
+          "description": {
+            "offset": 3555936,
+            "text": "ウエイトレスが身につける\n裾が狭まったスカート",
+            "raw_hex": "8345834783438367838c835882aa906782c982c282af82e90a909e82aa8bb782dc82c182bd8358834a815b8367",
+            "pointer_offset": 2953208
+          },
+          "model": {
+            "offset": 3555984,
+            "text": "item_0619_pants_a_pl02_map.imd",
+            "raw_hex": "6974656d5f303631395f70616e74735f615f706c30325f6d61702e696d64",
+            "pointer_offset": 2953232
+          }
+        },
+        "source_en": {
+          "index": 85,
+          "item_id": 619,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2955108,
+          "name": {
+            "offset": 3560672,
+            "text": "Tight Skirt",
+            "raw_hex": "546967687420536b697274",
+            "pointer_offset": 2955124
+          },
+          "description": {
+            "offset": 3560688,
+            "text": "A narrow bottomed, waitress's skirt. ",
+            "raw_hex": "41206e6172726f7720626f74746f6d65642c207761697472657373277320736b6972742e20",
+            "pointer_offset": 2955128
+          },
+          "model": {
+            "offset": 3560736,
+            "text": "item_0619_pants_a_pl02_map.imd",
+            "raw_hex": "6974656d5f303631395f70616e74735f615f706c30325f6d61702e696d64",
+            "pointer_offset": 2955152
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Pencil Skirt",
+        "description": "A skirt worn by waitresses\nthat tapers toward the hem."
+      },
+      "reason": "Tight Skirt US допускает буквальное тесный; JP описывает сужение подола. Рабочая редакция названия.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0625",
+      "item_id": 625,
+      "global_table_index": 91,
+      "category": 1,
+      "model": "item_0625_pants_g_pl02_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2953644,
+      "jp": {
+        "name": "サンタスカート",
+        "description": "クリスマスパーティに身につける\nサンタクロースを模した女性用スカート"
+      },
+      "source_en": {
+        "name": "Christmas Skirt",
+        "description": "A women's skirt with an image\nof Santa Claus on it."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2955564,
+      "fields": {
+        "name": {
+          "offset": 3556496,
+          "pointer_offset": 2953660,
+          "source_en_offset": 3561264,
+          "source_en_pointer_offset": 2955580,
+          "jp_raw_hex": "83548393835e8358834a815b8367",
+          "source_en_raw_hex": "4368726973746d617320536b697274"
+        },
+        "description": {
+          "offset": 3556512,
+          "pointer_offset": 2953664,
+          "source_en_offset": 3561280,
+          "source_en_pointer_offset": 2955584,
+          "jp_raw_hex": "834e838a8358837d83588370815b8365834282c9906782c982c282af82e90a83548393835e834e838d815b835882f096cd82b582bd8f9790ab97708358834a815b8367",
+          "source_en_raw_hex": "4120776f6d656e277320736b697274207769746820616e20696d6167650a6f662053616e746120436c617573206f6e2069742e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0625",
+        "item_id": 625,
+        "jp": {
+          "index": 91,
+          "item_id": 625,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2953644,
+          "name": {
+            "offset": 3556496,
+            "text": "サンタスカート",
+            "raw_hex": "83548393835e8358834a815b8367",
+            "pointer_offset": 2953660
+          },
+          "description": {
+            "offset": 3556512,
+            "text": "クリスマスパーティに身につける\nサンタクロースを模した女性用スカート",
+            "raw_hex": "834e838a8358837d83588370815b8365834282c9906782c982c282af82e90a83548393835e834e838d815b835882f096cd82b582bd8f9790ab97708358834a815b8367",
+            "pointer_offset": 2953664
+          },
+          "model": {
+            "offset": 3556592,
+            "text": "item_0625_pants_g_pl02_map.imd",
+            "raw_hex": "6974656d5f303632355f70616e74735f675f706c30325f6d61702e696d64",
+            "pointer_offset": 2953688
+          }
+        },
+        "source_en": {
+          "index": 91,
+          "item_id": 625,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2955564,
+          "name": {
+            "offset": 3561264,
+            "text": "Christmas Skirt",
+            "raw_hex": "4368726973746d617320536b697274",
+            "pointer_offset": 2955580
+          },
+          "description": {
+            "offset": 3561280,
+            "text": "A women's skirt with an image\nof Santa Claus on it.",
+            "raw_hex": "4120776f6d656e277320736b697274207769746820616e20696d6167650a6f662053616e746120436c617573206f6e2069742e",
+            "pointer_offset": 2955584
+          },
+          "model": {
+            "offset": 3561344,
+            "text": "item_0625_pants_g_pl02_map.imd",
+            "raw_hex": "6974656d5f303632355f70616e74735f675f706c30325f6d61702e696d64",
+            "pointer_offset": 2955608
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Santa Skirt",
+        "description": "A women's skirt modeled after Santa Claus,\nworn to Christmas parties."
+      },
+      "reason": "模した — стилизация под Санту, не изображение на ткани US.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0634",
+      "item_id": 634,
+      "global_table_index": 108,
+      "category": 1,
+      "model": "item_0634_shoes_h_pl02_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2954936,
+      "jp": {
+        "name": "スニーカー",
+        "description": "かわいくまとまったデザインの\nカジュアルな女性用の靴"
+      },
+      "source_en": {
+        "name": "Sneakers",
+        "description": "A cute pair of women's sneakers\nwith a pretty design. "
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2956856,
+      "fields": {
+        "name": {
+          "offset": 3556816,
+          "pointer_offset": 2954952,
+          "source_en_offset": 3563040,
+          "source_en_pointer_offset": 2956872,
+          "jp_raw_hex": "8358836a815b834a815b",
+          "source_en_raw_hex": "536e65616b657273"
+        },
+        "description": {
+          "offset": 3558208,
+          "pointer_offset": 2954956,
+          "source_en_offset": 3563056,
+          "source_en_pointer_offset": 2956876,
+          "jp_raw_hex": "82a982ed82a282ad82dc82c682dc82c182bd836683558343839382cc0a834a835783858341838b82c88f9790ab977082cc8c43",
+          "source_en_raw_hex": "4120637574652070616972206f6620776f6d656e277320736e65616b6572730a776974682061207072657474792064657369676e2e20"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0634",
+        "item_id": 634,
+        "jp": {
+          "index": 108,
+          "item_id": 634,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2954936,
+          "name": {
+            "offset": 3556816,
+            "text": "スニーカー",
+            "raw_hex": "8358836a815b834a815b",
+            "pointer_offset": 2954952
+          },
+          "description": {
+            "offset": 3558208,
+            "text": "かわいくまとまったデザインの\nカジュアルな女性用の靴",
+            "raw_hex": "82a982ed82a282ad82dc82c682dc82c182bd836683558343839382cc0a834a835783858341838b82c88f9790ab977082cc8c43",
+            "pointer_offset": 2954956
+          },
+          "model": {
+            "offset": 3558272,
+            "text": "item_0634_shoes_h_pl02_map.imd",
+            "raw_hex": "6974656d5f303633345f73686f65735f685f706c30325f6d61702e696d64",
+            "pointer_offset": 2954980
+          }
+        },
+        "source_en": {
+          "index": 108,
+          "item_id": 634,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2956856,
+          "name": {
+            "offset": 3563040,
+            "text": "Sneakers",
+            "raw_hex": "536e65616b657273",
+            "pointer_offset": 2956872
+          },
+          "description": {
+            "offset": 3563056,
+            "text": "A cute pair of women's sneakers\nwith a pretty design. ",
+            "raw_hex": "4120637574652070616972206f6620776f6d656e277320736e65616b6572730a776974682061207072657474792064657369676e2e20",
+            "pointer_offset": 2956876
+          },
+          "model": {
+            "offset": 3563120,
+            "text": "item_0634_shoes_h_pl02_map.imd",
+            "raw_hex": "6974656d5f303633345f73686f65735f685f706c30325f6d61702e696d64",
+            "pointer_offset": 2956900
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Sneakers",
+        "description": "Casual women's shoes\nwith a cute, coordinated design."
+      },
+      "reason": "Сохранены casual иまとまった; US повторяет cute/pretty.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0635",
+      "item_id": 635,
+      "global_table_index": 109,
+      "category": 1,
+      "model": "item_0635_shoes_i_pl02_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2955012,
+      "jp": {
+        "name": "サンタブーツ",
+        "description": "サンタクロースが身につける\n幸せそうな女性用ブーツ"
+      },
+      "source_en": {
+        "name": "Christmas Boots ",
+        "description": "A pair of women's boots that look like\nthey belong to Mrs. Clause."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2956932,
+      "fields": {
+        "name": {
+          "offset": 3557328,
+          "pointer_offset": 2955028,
+          "source_en_offset": 3563152,
+          "source_en_pointer_offset": 2956948,
+          "jp_raw_hex": "83548393835e8375815b8363",
+          "source_en_raw_hex": "4368726973746d617320426f6f747320"
+        },
+        "description": {
+          "offset": 3558304,
+          "pointer_offset": 2955032,
+          "source_en_offset": 3563184,
+          "source_en_pointer_offset": 2956952,
+          "jp_raw_hex": "83548393835e834e838d815b835882aa906782c982c282af82e90a8d4b82b982bb82a482c88f9790ab97708375815b8363",
+          "source_en_raw_hex": "412070616972206f6620776f6d656e277320626f6f74732074686174206c6f6f6b206c696b650a746865792062656c6f6e6720746f204d72732e20436c617573652e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0635",
+        "item_id": 635,
+        "jp": {
+          "index": 109,
+          "item_id": 635,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2955012,
+          "name": {
+            "offset": 3557328,
+            "text": "サンタブーツ",
+            "raw_hex": "83548393835e8375815b8363",
+            "pointer_offset": 2955028
+          },
+          "description": {
+            "offset": 3558304,
+            "text": "サンタクロースが身につける\n幸せそうな女性用ブーツ",
+            "raw_hex": "83548393835e834e838d815b835882aa906782c982c282af82e90a8d4b82b982bb82a482c88f9790ab97708375815b8363",
+            "pointer_offset": 2955032
+          },
+          "model": {
+            "offset": 3558368,
+            "text": "item_0635_shoes_i_pl02_map.imd",
+            "raw_hex": "6974656d5f303633355f73686f65735f695f706c30325f6d61702e696d64",
+            "pointer_offset": 2955056
+          }
+        },
+        "source_en": {
+          "index": 109,
+          "item_id": 635,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2956932,
+          "name": {
+            "offset": 3563152,
+            "text": "Christmas Boots ",
+            "raw_hex": "4368726973746d617320426f6f747320",
+            "pointer_offset": 2956948
+          },
+          "description": {
+            "offset": 3563184,
+            "text": "A pair of women's boots that look like\nthey belong to Mrs. Clause.",
+            "raw_hex": "412070616972206f6620776f6d656e277320626f6f74732074686174206c6f6f6b206c696b650a746865792062656c6f6e6720746f204d72732e20436c617573652e",
+            "pointer_offset": 2956952
+          },
+          "model": {
+            "offset": 3563264,
+            "text": "item_0635_shoes_i_pl02_map.imd",
+            "raw_hex": "6974656d5f303633355f73686f65735f695f706c30325f6d61702e696d64",
+            "pointer_offset": 2956976
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Santa Boots",
+        "description": "Jolly-looking women's boots\nlike those worn by Santa Claus."
+      },
+      "reason": "JP указывает Санту и幸せそう; Mrs. Clause US не перенесено.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0535",
+      "item_id": 535,
+      "global_table_index": 118,
+      "category": 1,
+      "model": "item_0535_other_h_pl01_map.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2955696,
+      "jp": {
+        "name": "ネコ耳",
+        "description": "一部に熱狂的ファンを持つ\n萌えるパーティグッズ"
+      },
+      "source_en": {
+        "name": "Kitten Ears ",
+        "description": "A cute, little party accessory."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2957616,
+      "fields": {
+        "name": {
+          "offset": 3559184,
+          "pointer_offset": 2955712,
+          "source_en_offset": 3564144,
+          "source_en_pointer_offset": 2957632,
+          "jp_raw_hex": "836c83528ea8",
+          "source_en_raw_hex": "4b697474656e204561727320"
+        },
+        "description": {
+          "offset": 3559200,
+          "pointer_offset": 2955716,
+          "source_en_offset": 3564160,
+          "source_en_pointer_offset": 2957636,
+          "jp_raw_hex": "88ea959482c9944d8bb6934983748340839382f08e9d82c20a964782a682e98370815b83658342834f83628359",
+          "source_en_raw_hex": "4120637574652c206c6974746c65207061727479206163636573736f72792e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0535",
+        "item_id": 535,
+        "jp": {
+          "index": 118,
+          "item_id": 535,
+          "category": 1,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2955696,
+          "name": {
+            "offset": 3559184,
+            "text": "ネコ耳",
+            "raw_hex": "836c83528ea8",
+            "pointer_offset": 2955712
+          },
+          "description": {
+            "offset": 3559200,
+            "text": "一部に熱狂的ファンを持つ\n萌えるパーティグッズ",
+            "raw_hex": "88ea959482c9944d8bb6934983748340839382f08e9d82c20a964782a682e98370815b83658342834f83628359",
+            "pointer_offset": 2955716
+          },
+          "model": {
+            "offset": 3559248,
+            "text": "item_0535_other_h_pl01_map.imd",
+            "raw_hex": "6974656d5f303533355f6f746865725f685f706c30315f6d61702e696d64",
+            "pointer_offset": 2955740
+          }
+        },
+        "source_en": {
+          "index": 118,
+          "item_id": 535,
+          "category": 1,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2957616,
+          "name": {
+            "offset": 3564144,
+            "text": "Kitten Ears ",
+            "raw_hex": "4b697474656e204561727320",
+            "pointer_offset": 2957632
+          },
+          "description": {
+            "offset": 3564160,
+            "text": "A cute, little party accessory.",
+            "raw_hex": "4120637574652c206c6974746c65207061727479206163636573736f72792e",
+            "pointer_offset": 2957636
+          },
+          "model": {
+            "offset": 3564192,
+            "text": "item_0535_other_h_pl01_map.imd",
+            "raw_hex": "6974656d5f303533355f6f746865725f685f706c30315f6d61702e696d64",
+            "pointer_offset": 2957660
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Cat Ears",
+        "description": "An adorably cute party accessory\nwith a passionate following among certain fans."
+      },
+      "reason": "Восстановлены熱狂的ファン и萌える; good cute US сохранено как смысловая часть, не опущена фанатская характеристика.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0132",
+      "item_id": 132,
+      "global_table_index": 168,
+      "category": 3,
+      "model": "ITEM_0132_JACK.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2959496,
+      "jp": {
+        "name": "ジャッキ",
+        "description": "隙間に挿入し\n押し広げるために使われる道具"
+      },
+      "source_en": {
+        "name": "Jack ",
+        "description": "A portable, mechanical device designed\nto exert pressure to lift heavy objects."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2961416,
+      "fields": {
+        "name": {
+          "offset": 3563984,
+          "pointer_offset": 2959512,
+          "source_en_offset": 3569616,
+          "source_en_pointer_offset": 2961432,
+          "jp_raw_hex": "835783838362834c",
+          "source_en_raw_hex": "4a61636b20"
+        },
+        "description": {
+          "offset": 3564000,
+          "pointer_offset": 2959516,
+          "source_en_offset": 3569632,
+          "source_en_pointer_offset": 2961436,
+          "jp_raw_hex": "8c848ad482c9917d93fc82b50a899f82b58d4c82b082e982bd82df82c98e6782ed82ea82e993b98bef",
+          "source_en_raw_hex": "4120706f727461626c652c206d656368616e6963616c206465766963652064657369676e65640a746f20657865727420707265737375726520746f206c696674206865617679206f626a656374732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0132",
+        "item_id": 132,
+        "jp": {
+          "index": 168,
+          "item_id": 132,
+          "category": 3,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2959496,
+          "name": {
+            "offset": 3563984,
+            "text": "ジャッキ",
+            "raw_hex": "835783838362834c",
+            "pointer_offset": 2959512
+          },
+          "description": {
+            "offset": 3564000,
+            "text": "隙間に挿入し\n押し広げるために使われる道具",
+            "raw_hex": "8c848ad482c9917d93fc82b50a899f82b58d4c82b082e982bd82df82c98e6782ed82ea82e993b98bef",
+            "pointer_offset": 2959516
+          },
+          "model": {
+            "offset": 3564048,
+            "text": "ITEM_0132_JACK.imd",
+            "raw_hex": "4954454d5f303133325f4a41434b2e696d64",
+            "pointer_offset": 2959540
+          }
+        },
+        "source_en": {
+          "index": 168,
+          "item_id": 132,
+          "category": 3,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2961416,
+          "name": {
+            "offset": 3569616,
+            "text": "Jack ",
+            "raw_hex": "4a61636b20",
+            "pointer_offset": 2961432
+          },
+          "description": {
+            "offset": 3569632,
+            "text": "A portable, mechanical device designed\nto exert pressure to lift heavy objects.",
+            "raw_hex": "4120706f727461626c652c206d656368616e6963616c206465766963652064657369676e65640a746f20657865727420707265737375726520746f206c696674206865617679206f626a656374732e",
+            "pointer_offset": 2961436
+          },
+          "model": {
+            "offset": 3569712,
+            "text": "ITEM_0132_JACK.imd",
+            "raw_hex": "4954454d5f303133325f4a41434b2e696d64",
+            "pointer_offset": 2961460
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Jack",
+        "description": "A tool inserted into a gap\nto force it wider."
+      },
+      "reason": "JP описывает раздвигание щели, US даёт общее lifting heavy objects; восстановлено назначение оригинала.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0249",
+      "item_id": 249,
+      "global_table_index": 227,
+      "category": 6,
+      "model": "ITEM_0249_KASETTO_KONRO_EMPTY.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2963980,
+      "jp": {
+        "name": "携帯コンロ（空）",
+        "description": "ガスボンベをセットすれば\n暖まることができる携帯コンロ"
+      },
+      "source_en": {
+        "name": "Portable Stove",
+        "description": "A portable propane stove that\nis missing its propane tank."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2965900,
+      "fields": {
+        "name": {
+          "offset": 3569408,
+          "pointer_offset": 2963996,
+          "source_en_offset": 3575400,
+          "source_en_pointer_offset": 2965916,
+          "jp_raw_hex": "8c6791d183528393838d81698bf3816a",
+          "source_en_raw_hex": "506f727461626c652053746f7665"
+        },
+        "description": {
+          "offset": 3569440,
+          "pointer_offset": 2964000,
+          "source_en_offset": 3575648,
+          "source_en_pointer_offset": 2965920,
+          "jp_raw_hex": "834b8358837b8393837882f0835a8362836782b782ea82ce0a926782dc82e982b182c682aa82c582ab82e98c6791d183528393838d",
+          "source_en_raw_hex": "4120706f727461626c652070726f70616e652073746f766520746861740a6973206d697373696e67206974732070726f70616e652074616e6b2e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0249",
+        "item_id": 249,
+        "jp": {
+          "index": 227,
+          "item_id": 249,
+          "category": 6,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2963980,
+          "name": {
+            "offset": 3569408,
+            "text": "携帯コンロ（空）",
+            "raw_hex": "8c6791d183528393838d81698bf3816a",
+            "pointer_offset": 2963996
+          },
+          "description": {
+            "offset": 3569440,
+            "text": "ガスボンベをセットすれば\n暖まることができる携帯コンロ",
+            "raw_hex": "834b8358837b8393837882f0835a8362836782b782ea82ce0a926782dc82e982b182c682aa82c582ab82e98c6791d183528393838d",
+            "pointer_offset": 2964000
+          },
+          "model": {
+            "offset": 3569504,
+            "text": "ITEM_0249_KASETTO_KONRO_EMPTY.imd",
+            "raw_hex": "4954454d5f303234395f4b41534554544f5f4b4f4e524f5f454d5054592e696d64",
+            "pointer_offset": 2964024
+          }
+        },
+        "source_en": {
+          "index": 227,
+          "item_id": 249,
+          "category": 6,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2965900,
+          "name": {
+            "offset": 3575400,
+            "text": "Portable Stove",
+            "raw_hex": "506f727461626c652053746f7665",
+            "pointer_offset": 2965916
+          },
+          "description": {
+            "offset": 3575648,
+            "text": "A portable propane stove that\nis missing its propane tank.",
+            "raw_hex": "4120706f727461626c652070726f70616e652073746f766520746861740a6973206d697373696e67206974732070726f70616e652074616e6b2e",
+            "pointer_offset": 2965920
+          },
+          "model": {
+            "offset": 3575712,
+            "text": "ITEM_0249_KASETTO_KONRO_EMPTY.imd",
+            "raw_hex": "4954454d5f303234395f4b41534554544f5f4b4f4e524f5f454d5054592e696d64",
+            "pointer_offset": 2965944
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Stove (Empty)",
+        "description": "A portable stove you can warm yourself with\nonce a gas canister is fitted."
+      },
+      "reason": "Восстановлены пустота в имени и暖まる; US добавляет конкретный propane.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0411",
+      "item_id": 411,
+      "global_table_index": 296,
+      "category": 14,
+      "model": "ITEM_0411_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969224,
+      "jp": {
+        "name": "ポタージュスープコンパス",
+        "description": "寒い夜にはたまらない、大切な人の真心が\n伝わるコンパス　さあ召し上がれ"
+      },
+      "source_en": {
+        "name": "Porridge Compass",
+        "description": "A compass inspired after a meal enjoyed\nduring those long-cold winter nights."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2971144,
+      "fields": {
+        "name": {
+          "offset": 3575168,
+          "pointer_offset": 2969240,
+          "source_en_offset": 3582384,
+          "source_en_pointer_offset": 2971160,
+          "jp_raw_hex": "837c835e815b835783858358815b83768352839383708358",
+          "source_en_raw_hex": "506f72726964676520436f6d70617373"
+        },
+        "description": {
+          "offset": 3575200,
+          "pointer_offset": 2969244,
+          "source_en_offset": 3582416,
+          "source_en_pointer_offset": 2971164,
+          "jp_raw_hex": "8aa682a296e982c982cd82bd82dc82e782c882a2814191e590d882c8906c82cc905e905382aa0a936082ed82e98352839383708358814082b382a08fa282b58fe382aa82ea",
+          "source_en_raw_hex": "4120636f6d7061737320696e7370697265642061667465722061206d65616c20656e6a6f7965640a647572696e672074686f7365206c6f6e672d636f6c642077696e746572206e69676874732e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0411",
+        "item_id": 411,
+        "jp": {
+          "index": 296,
+          "item_id": 411,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2969224,
+          "name": {
+            "offset": 3575168,
+            "text": "ポタージュスープコンパス",
+            "raw_hex": "837c835e815b835783858358815b83768352839383708358",
+            "pointer_offset": 2969240
+          },
+          "description": {
+            "offset": 3575200,
+            "text": "寒い夜にはたまらない、大切な人の真心が\n伝わるコンパス　さあ召し上がれ",
+            "raw_hex": "8aa682a296e982c982cd82bd82dc82e782c882a2814191e590d882c8906c82cc905e905382aa0a936082ed82e98352839383708358814082b382a08fa282b58fe382aa82ea",
+            "pointer_offset": 2969244
+          },
+          "model": {
+            "offset": 3575280,
+            "text": "ITEM_0411_COMPASS.imd",
+            "raw_hex": "4954454d5f303431315f434f4d504153532e696d64",
+            "pointer_offset": 2969268
+          }
+        },
+        "source_en": {
+          "index": 296,
+          "item_id": 411,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2971144,
+          "name": {
+            "offset": 3582384,
+            "text": "Porridge Compass",
+            "raw_hex": "506f72726964676520436f6d70617373",
+            "pointer_offset": 2971160
+          },
+          "description": {
+            "offset": 3582416,
+            "text": "A compass inspired after a meal enjoyed\nduring those long-cold winter nights.",
+            "raw_hex": "4120636f6d7061737320696e7370697265642061667465722061206d65616c20656e6a6f7965640a647572696e672074686f7365206c6f6e672d636f6c642077696e746572206e69676874732e",
+            "pointer_offset": 2971164
+          },
+          "model": {
+            "offset": 3582496,
+            "text": "ITEM_0411_COMPASS.imd",
+            "raw_hex": "4954454d5f303431315f434f4d504153532e696d64",
+            "pointer_offset": 2971188
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Potage Soup Cmp.",
+        "description": "A compass that conveys the heartfelt care of someone dear to you.\nIrresistible on a cold night. Help yourself!"
+      },
+      "reason": "JP о тепле/заботе и подаче супа; US porridge неверно передаёт potage и опускает большую часть описания. S04-R08: A dear person's heartfelt care — буквальная неестественная конструкция. Перестановка сохраняет 大切な人の真心 и игривое сравнение компаса с супом; не объявляет предмет реальной едой и не заменяет potage на porridge.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ],
+      "post_review_status": "changed_pending_independent_recheck"
+    },
+    {
+      "key": "ITEM_0438",
+      "item_id": 438,
+      "global_table_index": 323,
+      "category": 14,
+      "model": "ITEM_0438_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2971276,
+      "jp": {
+        "name": "きゅうりコンパス",
+        "description": "きゅうりはイチジクと並んで富坂市の特産品\nであるがあまり知られていない"
+      },
+      "source_en": {
+        "name": "Cucumber Compass",
+        "description": "A compass designed after the edible \nfruit known as the cucumber."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2973196,
+      "fields": {
+        "name": {
+          "offset": 3578752,
+          "pointer_offset": 2971292,
+          "source_en_offset": 3585744,
+          "source_en_pointer_offset": 2973212,
+          "jp_raw_hex": "82ab82e382a482e88352839383708358",
+          "source_en_raw_hex": "437563756d62657220436f6d70617373"
+        },
+        "description": {
+          "offset": 3578784,
+          "pointer_offset": 2971296,
+          "source_en_offset": 3585776,
+          "source_en_pointer_offset": 2973216,
+          "jp_raw_hex": "82ab82e382a482e882cd834383608357834e82c695c082f182c595788de28e7382cc93c18e5995690a82c582a082e982aa82a082dc82e8926d82e782ea82c482a282c882a2",
+          "source_en_raw_hex": "4120636f6d706173732064657369676e65642061667465722074686520656469626c65200a6672756974206b6e6f776e2061732074686520637563756d6265722e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0438",
+        "item_id": 438,
+        "jp": {
+          "index": 323,
+          "item_id": 438,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2971276,
+          "name": {
+            "offset": 3578752,
+            "text": "きゅうりコンパス",
+            "raw_hex": "82ab82e382a482e88352839383708358",
+            "pointer_offset": 2971292
+          },
+          "description": {
+            "offset": 3578784,
+            "text": "きゅうりはイチジクと並んで富坂市の特産品\nであるがあまり知られていない",
+            "raw_hex": "82ab82e382a482e882cd834383608357834e82c695c082f182c595788de28e7382cc93c18e5995690a82c582a082e982aa82a082dc82e8926d82e782ea82c482a282c882a2",
+            "pointer_offset": 2971296
+          },
+          "model": {
+            "offset": 3578864,
+            "text": "ITEM_0438_COMPASS.imd",
+            "raw_hex": "4954454d5f303433385f434f4d504153532e696d64",
+            "pointer_offset": 2971320
+          }
+        },
+        "source_en": {
+          "index": 323,
+          "item_id": 438,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2973196,
+          "name": {
+            "offset": 3585744,
+            "text": "Cucumber Compass",
+            "raw_hex": "437563756d62657220436f6d70617373",
+            "pointer_offset": 2973212
+          },
+          "description": {
+            "offset": 3585776,
+            "text": "A compass designed after the edible \nfruit known as the cucumber.",
+            "raw_hex": "4120636f6d706173732064657369676e65642061667465722074686520656469626c65200a6672756974206b6e6f776e2061732074686520637563756d6265722e",
+            "pointer_offset": 2973216
+          },
+          "model": {
+            "offset": 3585856,
+            "text": "ITEM_0438_COMPASS.imd",
+            "raw_hex": "4954454d5f303433385f434f4d504153532e696d64",
+            "pointer_offset": 2973240
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Cucumber Compass",
+        "description": "Few people know that cucumbers, along with figs,\nare one of Tomisaka's local specialties."
+      },
+      "reason": "Восстановлены инжир, местная продукция Tomisaka и малоизвестность; US общее fruit не соответствует описанию.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0454",
+      "item_id": 454,
+      "global_table_index": 339,
+      "category": 14,
+      "model": "ITEM_0454_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2972492,
+      "jp": {
+        "name": "カレーライスコンパス",
+        "description": "二日目のカレーライス型コンパス"
+      },
+      "source_en": {
+        "name": "Curry Rice Compass",
+        "description": "A compass designed to resemble \ncurry rice."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2974412,
+      "fields": {
+        "name": {
+          "offset": 3580800,
+          "pointer_offset": 2972508,
+          "source_en_offset": 3587712,
+          "source_en_pointer_offset": 2974428,
+          "jp_raw_hex": "834a838c815b8389834383588352839383708358",
+          "source_en_raw_hex": "4375727279205269636520436f6d70617373"
+        },
+        "description": {
+          "offset": 3580832,
+          "pointer_offset": 2972512,
+          "source_en_offset": 3587744,
+          "source_en_pointer_offset": 2974432,
+          "jp_raw_hex": "93f193fa96da82cc834a838c815b8389834383588c5e8352839383708358",
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65200a637572727920726963652e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0454",
+        "item_id": 454,
+        "jp": {
+          "index": 339,
+          "item_id": 454,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972492,
+          "name": {
+            "offset": 3580800,
+            "text": "カレーライスコンパス",
+            "raw_hex": "834a838c815b8389834383588352839383708358",
+            "pointer_offset": 2972508
+          },
+          "description": {
+            "offset": 3580832,
+            "text": "二日目のカレーライス型コンパス",
+            "raw_hex": "93f193fa96da82cc834a838c815b8389834383588c5e8352839383708358",
+            "pointer_offset": 2972512
+          },
+          "model": {
+            "offset": 3580864,
+            "text": "ITEM_0454_COMPASS.imd",
+            "raw_hex": "4954454d5f303435345f434f4d504153532e696d64",
+            "pointer_offset": 2972536
+          }
+        },
+        "source_en": {
+          "index": 339,
+          "item_id": 454,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974412,
+          "name": {
+            "offset": 3587712,
+            "text": "Curry Rice Compass",
+            "raw_hex": "4375727279205269636520436f6d70617373",
+            "pointer_offset": 2974428
+          },
+          "description": {
+            "offset": 3587744,
+            "text": "A compass designed to resemble \ncurry rice.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65200a637572727920726963652e",
+            "pointer_offset": 2974432
+          },
+          "model": {
+            "offset": 3587792,
+            "text": "ITEM_0454_COMPASS.imd",
+            "raw_hex": "4954454d5f303435345f434f4d504153532e696d64",
+            "pointer_offset": 2974456
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Curry Rice Cmp.",
+        "description": "A compass shaped like day-old curry and rice."
+      },
+      "reason": "Восстановлена特性二日目; US теряет второй день.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0455",
+      "item_id": 455,
+      "global_table_index": 340,
+      "category": 14,
+      "model": "ITEM_0455_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2972568,
+      "jp": {
+        "name": "うにコンパス",
+        "description": "北の海にもまれて育った\n新鮮なムラサキウニ型コンパス"
+      },
+      "source_en": {
+        "name": "Sea Urchin Compass",
+        "description": "A compass designed to resemble a sea \nurchin raised in notorious northern sea."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2974488,
+      "fields": {
+        "name": {
+          "offset": 3580888,
+          "pointer_offset": 2972584,
+          "source_en_offset": 3587824,
+          "source_en_pointer_offset": 2974504,
+          "jp_raw_hex": "82a482c98352839383708358",
+          "source_en_raw_hex": "5365612055726368696e20436f6d70617373"
+        },
+        "description": {
+          "offset": 3580912,
+          "pointer_offset": 2972588,
+          "source_en_offset": 3587856,
+          "source_en_pointer_offset": 2974508,
+          "jp_raw_hex": "966b82cc8a4382c982e082dc82ea82c488e782c182bd0a9056914e82c8838083898354834c8345836a8c5e8352839383708358",
+          "source_en_raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65206120736561200a75726368696e2072616973656420696e206e6f746f72696f7573206e6f72746865726e207365612e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0455",
+        "item_id": 455,
+        "jp": {
+          "index": 340,
+          "item_id": 455,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972568,
+          "name": {
+            "offset": 3580888,
+            "text": "うにコンパス",
+            "raw_hex": "82a482c98352839383708358",
+            "pointer_offset": 2972584
+          },
+          "description": {
+            "offset": 3580912,
+            "text": "北の海にもまれて育った\n新鮮なムラサキウニ型コンパス",
+            "raw_hex": "966b82cc8a4382c982e082dc82ea82c488e782c182bd0a9056914e82c8838083898354834c8345836a8c5e8352839383708358",
+            "pointer_offset": 2972588
+          },
+          "model": {
+            "offset": 3580976,
+            "text": "ITEM_0455_COMPASS.imd",
+            "raw_hex": "4954454d5f303435355f434f4d504153532e696d64",
+            "pointer_offset": 2972612
+          }
+        },
+        "source_en": {
+          "index": 340,
+          "item_id": 455,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974488,
+          "name": {
+            "offset": 3587824,
+            "text": "Sea Urchin Compass",
+            "raw_hex": "5365612055726368696e20436f6d70617373",
+            "pointer_offset": 2974504
+          },
+          "description": {
+            "offset": 3587856,
+            "text": "A compass designed to resemble a sea \nurchin raised in notorious northern sea.",
+            "raw_hex": "4120636f6d706173732064657369676e656420746f20726573656d626c65206120736561200a75726368696e2072616973656420696e206e6f746f72696f7573206e6f72746865726e207365612e",
+            "pointer_offset": 2974508
+          },
+          "model": {
+            "offset": 3587936,
+            "text": "ITEM_0455_COMPASS.imd",
+            "raw_hex": "4954454d5f303435355f434f4d504153532e696d64",
+            "pointer_offset": 2974532
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Sea Urchin Cmp.",
+        "description": "A compass shaped like a fresh purple sea urchin\nraised in the rough northern seas."
+      },
+      "reason": "Восстановлены свежесть,ムラサキ и育った; notorious US не является характеристикой JP.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    },
+    {
+      "key": "ITEM_0456",
+      "item_id": 456,
+      "global_table_index": 341,
+      "category": 14,
+      "model": "ITEM_0456_COMPASS.imd",
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2972644,
+      "jp": {
+        "name": "キャンドルコンパス",
+        "description": "クリスマスの夜を演出する、\nロマンチックな光を灯すコンパス"
+      },
+      "source_en": {
+        "name": "Candle Compass",
+        "description": "A compass designed after the romantic \natmosphere that candles provide."
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2974564,
+      "fields": {
+        "name": {
+          "offset": 3581008,
+          "pointer_offset": 2972660,
+          "source_en_offset": 3587960,
+          "source_en_pointer_offset": 2974580,
+          "jp_raw_hex": "834c838383938368838b8352839383708358",
+          "source_en_raw_hex": "43616e646c6520436f6d70617373"
+        },
+        "description": {
+          "offset": 3581040,
+          "pointer_offset": 2972664,
+          "source_en_offset": 3587984,
+          "source_en_pointer_offset": 2974584,
+          "jp_raw_hex": "834e838a8358837d835882cc96e982f089898f6f82b782e981410a838d837d839383608362834e82c88cf582f0939482b78352839383708358",
+          "source_en_raw_hex": "4120636f6d706173732064657369676e65642061667465722074686520726f6d616e746963200a61746d6f73706865726520746861742063616e646c65732070726f766964652e"
+        }
+      },
+      "source_bindings": {
+        "key": "ITEM_0456",
+        "item_id": 456,
+        "jp": {
+          "index": 341,
+          "item_id": 456,
+          "category": 14,
+          "source_file": "SLPS_256.06",
+          "record_offset": 2972644,
+          "name": {
+            "offset": 3581008,
+            "text": "キャンドルコンパス",
+            "raw_hex": "834c838383938368838b8352839383708358",
+            "pointer_offset": 2972660
+          },
+          "description": {
+            "offset": 3581040,
+            "text": "クリスマスの夜を演出する、\nロマンチックな光を灯すコンパス",
+            "raw_hex": "834e838a8358837d835882cc96e982f089898f6f82b782e981410a838d837d839383608362834e82c88cf582f0939482b78352839383708358",
+            "pointer_offset": 2972664
+          },
+          "model": {
+            "offset": 3581104,
+            "text": "ITEM_0456_COMPASS.imd",
+            "raw_hex": "4954454d5f303435365f434f4d504153532e696d64",
+            "pointer_offset": 2972688
+          }
+        },
+        "source_en": {
+          "index": 341,
+          "item_id": 456,
+          "category": 14,
+          "source_file": "SLUS_215.01",
+          "record_offset": 2974564,
+          "name": {
+            "offset": 3587960,
+            "text": "Candle Compass",
+            "raw_hex": "43616e646c6520436f6d70617373",
+            "pointer_offset": 2974580
+          },
+          "description": {
+            "offset": 3587984,
+            "text": "A compass designed after the romantic \natmosphere that candles provide.",
+            "raw_hex": "4120636f6d706173732064657369676e65642061667465722074686520726f6d616e746963200a61746d6f73706865726520746861742063616e646c65732070726f766964652e",
+            "pointer_offset": 2974584
+          },
+          "model": {
+            "offset": 3588064,
+            "text": "ITEM_0456_COMPASS.imd",
+            "raw_hex": "4954454d5f303435365f434f4d504153532e696d64",
+            "pointer_offset": 2974608
+          }
+        },
+        "pairing_basis": "same_unique_item_id_category_and_model_at_same_table_index"
+      },
+      "target_en": {
+        "name": "Candle Compass",
+        "description": "A compass that casts a romantic glow\nto set the mood on Christmas night."
+      },
+      "reason": "Восстановлены Christmas night и実際の光を灯す; US сводит к дизайну.",
+      "availability_status": "model_candidate",
+      "model_files": [
+        "M1_05_01.BIN"
+      ],
+      "meaning_status": "draft",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "author_check_status": "jp_compared_by_author_not_independent",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "open_checks": [
+        "Resource model does not prove spawn/grant/use ID.",
+        "Actual inventory/list/equipment/description window metrics unknown."
+      ]
+    }
+  ],
+  "documents": [],
+  "document_status": "No assigned read-document definitions in S04 queue; runtime exhaustiveness unproven."
+}

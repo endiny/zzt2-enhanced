@@ -1,0 +1,214 @@
+{
+  "segment": "S06",
+  "reviewer": "/root/author_s02",
+  "date": "2026-11-28",
+  "status": "full_manual_review_completed_findings_resolved_context_questions_pending",
+  "findings": [
+    {
+      "id": "S06-R01",
+      "keys": [
+        "MES_01_06_00_329_EVE"
+      ],
+      "jp": "当たり前だよ　君はそれくらいひどいことを\n今までしたんだから！",
+      "current_en": "Of course! What you've done to her\nis that terrible!",
+      "source_en": "I hope so. \nYou've done some terrible things to her.",
+      "suggested_en": "Of course! After all the terrible things\nyou've done to her!",
+      "suggested_by_key": {},
+      "reason_ru": "What you have done is that terrible — буквальная конструкция, неестественная в грубом разговоре. Связка с328сохраняет требование унизительного извинения; 当たり前/今まで/それくらいひどい переданы без смягчения.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S06/recheck.json"
+    },
+    {
+      "id": "S06-R02",
+      "keys": [
+        "MES_01_06_00_351_EVE",
+        "M1_06_00.BIN:record@0x00045E20"
+      ],
+      "jp": "ここまで来て、何言ってるんだ\nさあ行こう",
+      "current_en": "You've come all this way. What are you saying?\nCome on, let's go.",
+      "source_en": "You came here to see her, right?\nC'mon, let's go.",
+      "suggested_en": "You've come all this way. What are you talking about?\nCome on, let's go.",
+      "suggested_by_key": {
+        "MES_01_06_00_351_EVE": "You've come all this way. What are you talking about?\nCome on, let's go.",
+        "M1_06_00.BIN:record@0x00045E20": "You've come all this way. What are you talking about?"
+      },
+      "reason_ru": "What are you saying? здесь калькирует упрёк 何言ってるんだ. What are you talking about? естественно выражает раздражение. Для варианта выбора сохранить только первые два предложения, без дополнительного Come on из MES.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S06/recheck.json"
+    },
+    {
+      "id": "S06-R03",
+      "keys": [
+        "MES_01_06_00_363_EVE"
+      ],
+      "jp": "とにかく、行って顔を見せてあげようよ",
+      "current_en": "Let's just go and let her see your face.",
+      "source_en": "Just go inside and see her. ",
+      "suggested_en": "Let's just go in so she can see you.",
+      "suggested_by_key": {},
+      "reason_ru": "顔を見せてあげよう — посетить и дать ей увидеть дочь; let her see your face слишком буквально звучит по-английски. Предложение сохраняет направленность заботы к матери, не придумывает разговор/прощение.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S06/recheck.json"
+    },
+    {
+      "id": "S06-R04",
+      "keys": [
+        "MES_01_06_00_371_EVE"
+      ],
+      "jp": "その通りですって…",
+      "current_en": "You're right, you say...?",
+      "source_en": "I'm right...?",
+      "suggested_en": "You... agree with me...?",
+      "suggested_by_key": {},
+      "reason_ru": "その通りですって — удивлённое повторение согласия матери после370. You are right, you say? неестественно и плохо передаёт смену говорящего. Предложение передаёт удивление согласованию с обвинением без нового содержания.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S06/recheck.json"
+    },
+    {
+      "id": "S06-R05",
+      "keys": [
+        "MES_01_06_00_394_EVE"
+      ],
+      "jp": "私、いけない娘だった…　自分でも、\n自分でもどうしていいのかわからなくて…",
+      "current_en": "I was a bad daughter... Even I...\nEven I didn't know what to do...",
+      "source_en": "I was a horrible daughter... \nI didn't know what to do...",
+      "suggested_en": "I was a bad daughter... I didn't...\nI didn't even know what to do...",
+      "suggested_by_key": {},
+      "reason_ru": "自分でも、 自分でも относится к собственному замешательству дочери. Even I... Even I звучит как сравнение себя с другими, которые тоже не знали, и даёт лишний контраст. Сохранить сбивчивый повтор, без домысла о сравнении людей.",
+      "category": "meaning_and_editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S06/recheck.json"
+    },
+    {
+      "id": "S06-R06",
+      "keys": [
+        "MES_01_06_00_406_EVE",
+        "M1_06_00.BIN:record@0x00046960"
+      ],
+      "jp": "君の役に立てたならうれしいよ",
+      "current_en": "I'm glad if I could help you.",
+      "source_en": "I'm glad I could help. ",
+      "suggested_en": "If I was any help, I'm glad.",
+      "suggested_by_key": {},
+      "reason_ru": "I am glad if I could help you — буквальный условный оборот, звучащий неестественно в живом ответе. Если переносить условие 君の役に立てたなら, естественно If I was any help, I am glad; допустим другой естественный вариант с тем же осторожным условием.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S06/recheck.json"
+    },
+    {
+      "id": "S06-R07",
+      "keys": [
+        "M1_06_00.BIN:record@0x000479C0",
+        "M1_06_00.BIN:record@0x00047B20"
+      ],
+      "jp": "富坂市民公園へ行くんですよね…？",
+      "current_en": "We're going to Tomisaka Citizens' Park, right...?",
+      "source_en": null,
+      "suggested_en": null,
+      "suggested_by_key": {
+        "M1_06_00.BIN:record@0x000479C0": "We're going to Tomisaka Civic Park, right...?",
+        "M1_06_00.BIN:record@0x00047B20": "A map of Tomisaka Civic Park."
+      },
+      "reason_ru": "富坂市民公園 уже принят координатором как Tomisaka Civic Park в S05. Заменить Citizens' Park на Civic Park в обеих записях, JP неизменён. Это проектное имя, не официальное установление чтения.",
+      "category": "consistency",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S06/recheck.json"
+    },
+    {
+      "id": "S06-R08",
+      "keys": [
+        "M1_06_00.BIN:record@0x00047AC0"
+      ],
+      "jp": "剣差しだ\n…ニセモノみたいだ",
+      "current_en": "A sword for the sword act.\n...It looks fake.",
+      "source_en": null,
+      "suggested_en": "Equipment for the sword act.\n...It looks fake.",
+      "suggested_by_key": {},
+      "reason_ru": "剣差し называет цирковой номер/его реквизит, а не однозначно отдельный меч. Авторская карточка сама признаёт объект визуально неустановленным, но EN A sword утверждает его. Предлагается нейтральный реквизит; конкретный объект оставить открытым до просмотра модели/кадра. Не подставлять sword-swallowing или sword box без подтверждения.",
+      "category": "object_binding_uncertainty",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S06/recheck.json"
+    },
+    {
+      "id": "S06-R09",
+      "keys": [
+        "M1_06_00.BIN:record@0x00047A80"
+      ],
+      "jp": "人間大砲だ…\nとてつもなく大きい",
+      "current_en": "A cannon for shooting people...\nIt's enormous.",
+      "source_en": null,
+      "suggested_en": "A cannon for a human cannonball act...\nIt's enormous.",
+      "suggested_by_key": {},
+      "reason_ru": "人間大砲 — цирковой human cannonball; shooting people по-английски легко читается как стрельба по людям, а не запуск человека из пушки. Название номера устраняет эту двусмысленность без выдуманной конструкции реквизита.",
+      "category": "meaning_and_editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S06/recheck.json"
+    },
+    {
+      "id": "S06-R10",
+      "keys": [
+        "MES_01_06_00_390_EVE"
+      ],
+      "jp": "苦しくて、つらくて、どうしていいのか、\nわからないのよね",
+      "current_en": "You're hurting, and it's so painful,\nand you don't know what to do, do you?",
+      "source_en": "You feel so guilty about everything \nand you're not sure what to do.",
+      "suggested_en": "You're hurting and struggling,\nand you don't know what to do, do you?",
+      "suggested_by_key": {},
+      "reason_ru": "You are hurting, and it is so painful — тяжеловесное буквальное повторение. 苦しくて/つらくて сохраняют эмоциональное страдание; hurting and struggling естественнее. Не добавлять guilt из US и не превращать соседство в новую причинность.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S06/recheck.json"
+    }
+  ],
+  "context_questions": [
+    {
+      "key": "MES_01_06_00_499_EVE",
+      "jp": "じゃあ、これをあげるよ\nうちのピエロの帽子だ",
+      "status": "static_request538confirmed_runtime_result_pending",
+      "reason_ru": "Независимо подтверждены байты вызова/цепьID538; получение и результат очереди в игре ещё не проверены.",
+      "supplement": "translation/reviews/S06/supplemental_review.json"
+    },
+    {
+      "key": "MES_01_06_00_463_EVE",
+      "jp": "テントの裏のトレーラーに\nスープがあるはずです",
+      "status": "soup_transport_ID_unresolved",
+      "reason_ru": "Тёплый суп и проливание требуют отдельной привязки; CupSoup131 не доказан."
+    },
+    {
+      "key": "MES_01_06_00_411_EVE",
+      "jp": "（ん？　妙に熱っぽいぞ？）",
+      "status": "contact_animation_not_runtime_verified",
+      "reason_ru": "She feels feverish соответствует соседним412/501/объятию и US, но точная анимация/момент контакта ещё не проверены."
+    },
+    {
+      "key": "M1_06_00.BIN:record@0x00047AC0",
+      "jp": "剣差しだ\n…ニセモノみたいだ",
+      "status": "sword_act_object_not_visually_bound",
+      "reason_ru": "До установления объекта не уточнять до отдельного меча/шкафа/глотания меча."
+    }
+  ]
+}

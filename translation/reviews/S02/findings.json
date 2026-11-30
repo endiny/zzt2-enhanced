@@ -1,0 +1,209 @@
+{
+  "segment": "S02",
+  "reviewer": "/root/reviewer",
+  "review_date": "2026-11-28",
+  "status": "full_manual_review_completed_findings_resolved_context_questions_pending",
+  "findings": [
+    {
+      "id": "S02-R01",
+      "keys": [
+        "MES_01_03_00_283_EVE"
+      ],
+      "jp": "大丈夫だよ　雷はきらいなの？",
+      "current_en": "It's okay. Do you dislike thunder?",
+      "suggested_en": "It's okay. Does thunder bother you?",
+      "category": "editorial",
+      "priority": "medium",
+      "reason_ru": "Do you dislike thunder? грамматически верно, но звучит как анкетный вопрос после испуга. Bother естественно передаёт 雷はきらい без добавления защиты героя из US.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R02",
+      "keys": [
+        "MES_01_03_00_322_EVE"
+      ],
+      "jp": "お父さんもその人も、\n君の気持ちに無頓着すぎるよ",
+      "current_en": "Your father and that woman\nwere far too indifferent to your feelings.",
+      "suggested_en": "Neither your father nor that woman gave enough thought to your feelings.",
+      "category": "editorial",
+      "priority": "low",
+      "reason_ru": "Оба субъекта исходника восстановлены правильно. Far too indifferent to your feelings звучит формально в личном разговоре; новая редакция передаёт 無頓着すぎる без добавления намеренного злого умысла.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R03",
+      "keys": [
+        "MES_01_03_00_371_EVE",
+        "M1_03_00.BIN:record@0x00026770"
+      ],
+      "jp": "それはひどい！\n大人げないにもほどがあるよ！",
+      "current_en": "That's terrible!\nThere's a limit to how immature you can be!",
+      "suggested_en": "That's terrible! You were being unbelievably childish!",
+      "category": "editorial",
+      "priority": "medium",
+      "reason_ru": "にもほどがある — возмущение чрезмерной незрелостью, а не буквальный предел допустимой незрелости. Сохранить намеренно жёсткий упрёк и синхронный вариант.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R04",
+      "keys": [
+        "MES_01_03_00_410_EVE",
+        "M1_03_00.BIN:record@0x00026D50"
+      ],
+      "jp": "まったく！　いい迷惑だよ！",
+      "current_en": "Honestly! What a pain you've been!",
+      "suggested_en": "Honestly! What a pain!",
+      "category": "editorial",
+      "priority": "medium",
+      "reason_ru": "What a pain you've been может звучать как жалоба на длительное поведение повара; здесь いい迷惑 — раздражение из-за нынешнего происшествия. Убрать лишний длительный аспект, сохранить грубую, неуместную жалобу вместо сочувствия.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R05",
+      "keys": [
+        "M1_03_00.BIN:record@0x00025B30"
+      ],
+      "jp": "ん！　うまい！！！\nこれならいくらでも食べられそうだ！",
+      "current_en": "Mmm! Delicious!!!\nI could eat any amount of this!",
+      "suggested_en": "Mmm! Delicious!!!\nI could eat this all day!",
+      "category": "editorial",
+      "priority": "low",
+      "reason_ru": "I could eat any amount of this — калька. All day — обычная разговорная гипербола безграничного аппетита, а не сообщение о новом событии или времени. Сохранить восторженную оценку еды.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R06",
+      "keys": [
+        "M1_03_00.BIN:record@0x00026FD0"
+      ],
+      "jp": "腹が減ってめまいがするよ\n早く料理できないかな…",
+      "current_en": "I'm so hungry I'm dizzy.\nI wish the food would be ready soon...",
+      "suggested_en": "I'm so hungry I'm dizzy.\nI hope the food's ready soon...",
+      "category": "ambiguous_cooking_context",
+      "priority": "medium",
+      "reason_ru": "料理できないかな допускает возможность готовить и завершение料理ができる с разговорным опущениемが. Соседние cooking-меню/дегустации не доказывают состояние конкретной NPC-реплики. Предложенный ранее Cannot we get cooking soon добавлял we и начало действия; отозван как обязательное исправление. I hope the food's ready soon — естественная редактура существующего completion-чтения, но выбор completion/ability остаётся context_pending до проверки ветки/флага. Координатор правильно оспорил однозначность.",
+      "status": "editorial_resolved_meaning_context_pending",
+      "resolution": "Hope replaces wish naturally, but completion/ability reading is not established",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R07",
+      "keys": [
+        "M1_03_00.BIN:record@0x00027310"
+      ],
+      "jp": "無理して買った家が水浸しだなんて…",
+      "current_en": "To think the house I stretched myself to buy is flooded...",
+      "suggested_en": "To think the house I stretched my budget to buy is flooded...",
+      "category": "editorial",
+      "priority": "medium",
+      "reason_ru": "Stretched myself без финансового уточнения звучит неестественно и неясно. 無理して買った в жалобе на купленный дом означает покупку с финансовым напряжением; budget делает этот смысл понятным без выдуманных долгов или ипотеки.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R08",
+      "keys": [
+        "M1_04_00.BIN:record@0x00030FA0"
+      ],
+      "jp": "あまり見たことのないジュースが\nたくさん並んでいる",
+      "current_en": "There are lots of drinks\nI haven't seen much before.",
+      "suggested_en": "There are lots of drinks here\nthat I don't often see.",
+      "category": "editorial",
+      "priority": "low",
+      "reason_ru": "I haven't seen much before — неестественное сочетание о разновидностях напитков. Don't often see передаёт あまり見たことのない без объявления, что герой никогда их не видел.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R09",
+      "keys": [
+        "ITEM_0176:description"
+      ],
+      "jp": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なミネラル豊富なスープ",
+      "current_en": "A mineral-rich soup that requires cooking. Slowly restores a little BT for a while.",
+      "suggested_en": "A mineral-rich soup that requires cooking. Continuously restores small amounts of BT for a while.",
+      "category": "mechanic_wording",
+      "priority": "medium",
+      "reason_ru": "JP 少し回復し続ける задаёт продолжающееся восстановление малыми порциями. Slowly restores a little может читаться как небольшой суммарный эффект. Явное continuously и small amounts согласуют механику с внешним ITEM0178 (большие порции); BT и необходимость готовить сохранены.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R10",
+      "keys": [
+        "ITEM_0179:description"
+      ],
+      "jp": "長い間ＴＰの減少を防ぐ\n調理が必要なよく味がしみたおでん",
+      "current_en": "Oden with thoroughly absorbed flavor. Requires cooking and prevents BT from dropping for a long time.",
+      "suggested_en": "Oden infused with plenty of flavor. Requires cooking and prevents BT from dropping for a long time.",
+      "category": "editorial",
+      "priority": "medium",
+      "reason_ru": "Thoroughly absorbed flavor — неестественная буквальная конструкция. Infused with plenty of flavor передаёт よく味がしみた без добавления конкретных ингредиентов/способа приготовления. Эффект и длительность не меняются.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R11",
+      "keys": [
+        "MES_01_03_00_359_EVE"
+      ],
+      "jp": "春香…　仕方ないじゃないか\n悪気があってやったことじゃないんだから",
+      "current_en": "Haruka... It can't be helped.\nShe didn't mean any harm.",
+      "suggested_en": "Haruka... What's done is done.\nShe didn't mean any harm.",
+      "category": "editorial",
+      "priority": "low",
+      "reason_ru": "It can't be helped — калька успокаивающего оправдания уже выброшенного платья. What's done is done естественно передаёт здесь 仕方ない; отец по-прежнему оправдывает жену отсутствием злого умысла, не отрицая её действие.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    },
+    {
+      "id": "S02-R12",
+      "keys": [
+        "M1_04_00.BIN:record@0x000310C0"
+      ],
+      "jp": "高速道路情報を表示する端末だ",
+      "current_en": "It's a terminal displaying expressway information.",
+      "suggested_en": "It's a terminal for expressway information.",
+      "category": "editorial",
+      "priority": "low",
+      "reason_ru": "Displaying может создать впечатление текущего вывода информации, тогда как соседний осмотр310E0 говорит, что сейчас ничего не отображается. For описывает назначение, как JP 表示する端末.",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S02/recheck.json"
+    }
+  ],
+  "context_questions": [
+    {
+      "keys": [
+        "M1_03_00.BIN:record@0x00027130",
+        "M1_03_00.BIN:record@0x000271B0"
+      ],
+      "jp": "きゅ、救助しないといけないのは\nわかっているんですが… / シェフの格好をした人が\nこの先で落ちそうに！",
+      "question_ru": "Him/man согласуются с поваром по соседним сценам, но точный runtime-говорящий/объект не установлен одним физическим соседством записей. Сохранить ограничение контекста, не выдавать за доказанный дефект перевода.",
+      "status": "runtime_context_pending"
+    },
+    {
+      "keys": [
+        "ITEM_0407:name"
+      ],
+      "jp": "トロットビークルコンパス",
+      "question_ru": "Trot Vehicle — рабочая передача JP-названия, а не официально подтверждённый английский термин. Не переносить US Steambot автоматически; решение координатора о словаре должно сохранять этот статус.",
+      "status": "proposed_term_not_official"
+    }
+  ]
+}

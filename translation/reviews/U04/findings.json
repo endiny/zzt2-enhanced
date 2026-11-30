@@ -1,0 +1,70 @@
+{
+  "segment": "U04",
+  "reviewer": "independent C",
+  "status": "full_review_completed_no_required_target_edits_renderer_blockers_open",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "U04-C01",
+      "category": "layout_renderer",
+      "status": "blocker",
+      "keys": [
+        "MEMORIES.BIN:record@0x00004040",
+        "MEMORIES.BIN:record@0x00004060"
+      ],
+      "jp": [
+        "成瀬沙耶が",
+        "好き"
+      ],
+      "target_en": [
+        "Saya Naruse",
+        "Likes"
+      ],
+      "source_en": [
+        "In love...",
+        "Sierra Young."
+      ],
+      "reason_ru": "У JP имя/отношение, у US отношение/имя. Все пары таблицы прочитаны независимо; равные адреса не делают эти два отдельных текста семантическими эквивалентами. Соответствие structural slot проверено, но фактическая сборка EN не доказана. Не объявлять Saya Naruse Likes естественным завершённым выводом. До renderer trace совместный порядок и грамматика — blocker; два отдельных черновых slot targets не считать готовыми к показу."
+    },
+    {
+      "id": "U04-C02",
+      "category": "layout_dynamic",
+      "status": "runtime_pending",
+      "keys": [
+        "GAMERESULT.BIN:record@0x00004E50",
+        "GAMERESULT.BIN:record@0x00004E70",
+        "GAMERESULT.BIN:record@0x00004ED0",
+        "GAMERESULT.BIN:record@0x00004EF0"
+      ],
+      "jp": "[V0]回",
+      "target_en": "[V0] times",
+      "reason_ru": "Смысл счётчика сохранён. Форматтер и диапазон значений не исследованы; 1 times может требовать runtime pluralization либо иной нейтральной формы. Не подменять числовую подстановку постоянным числом. У km нет Miles-конверсии, временные V0/V1/V2 сохраняются."
+    },
+    {
+      "id": "U04-C03",
+      "category": "scope_runtime",
+      "status": "runtime_pending",
+      "reason_ru": "0 стандартных structural records в OMOIDE не доказывает отсутствие иного видимого текста. TYPE/ending/debug-looking записи существуют в источнике, но их фактическая активация/условия unlock не доказаны. Все menus и action labels переведены по JP, а не по неподтверждённому US delete."
+    }
+  ],
+  "editorial_decisions": [
+    {
+      "scope": "72 personality matrix cells",
+      "decision_ru": "Все 72 ячейки проверены вручную. Резкие и странные варианты не смягчены. Первый набор: 30 past supposition и последняя строка из 6 present supposition; второй набор — все 36 past supposition. Итого 66 past и 6 present. Irresponsible соответствует いいかげん во всех 13 затронутых полях. US tense, missing traits, spelling и extra dirty не наследуются."
+    },
+    {
+      "scope": "long conclusions4E80/4EA0",
+      "decision_ru": "Оба текста прочитаны целиком и связно с актуальными S21–S23. Разница объёма сохранена; de facto owner/holding companies/preferential treatment/everyday conditions/stronger shock и оговорки seems/could переданы. Не превращать предположение героя в внешнее доказанное событие."
+    },
+    {
+      "scope": "GAMERESULT4BB0–4C90",
+      "decision_ru": "Весь блок прочитан вместе с4menus: results so far/Save completion data/Yes/No/Are you sure/Save/Don’t save передают JP. US delete saved data не соответствуетJP4BD0; Cancel не принимается автоматически вместоотрицаниясохранения."
+    }
+  ],
+  "runtime_questions": [
+    "Unknown profiles/line count/intervals for memory/result renderers.",
+    "No IMENU_READ419 test applied to MEMORIES; different renderer unknown.",
+    "Dynamic names width and numeric formatting/pluralization pending.",
+    "No extra records/displays/pages created, no ISO or integration/playtest."
+  ]
+}

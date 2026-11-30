@@ -1,0 +1,2030 @@
+{
+  "schema_version": 1,
+  "segment": "S02",
+  "scope": "19 remaining model candidates; five model candidates already translated in initial packet are external dependencies. No pickup proof.",
+  "items": [
+    {
+      "key": "ITEM_0041",
+      "item_id": 41,
+      "global_table_index": 3,
+      "category": 0,
+      "model": "ITEM_0041_DRINK_A.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2946956,
+      "jp": {
+        "name": "栄養ドリンク",
+        "description": "短い間ＴＰの減少を防ぐ\n栄養を摂取し英気を養うドリンク剤"
+      },
+      "source_en": {
+        "name": "Energy Drink",
+        "description": "An invigorating drink that prevents BT\nfrom lowering for a short duration."
+      },
+      "jp_record": {
+        "index": 3,
+        "item_id": 41,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2946956,
+        "name": {
+          "offset": 3547368,
+          "text": "栄養ドリンク",
+          "raw_hex": "8968977b8368838a8393834e",
+          "pointer_offset": 2946972
+        },
+        "description": {
+          "offset": 3547392,
+          "text": "短い間ＴＰの減少を防ぐ\n栄養を摂取し英気を養うドリンク剤",
+          "raw_hex": "925a82a28ad48273826f82cc8cb88fad82f0966882ae0a8968977b82f090db8ee682b589708b4382f0977b82a48368838a8393834e8ddc",
+          "pointer_offset": 2946976
+        },
+        "model": {
+          "offset": 3547456,
+          "text": "ITEM_0041_DRINK_A.imd",
+          "raw_hex": "4954454d5f303034315f4452494e4b5f412e696d64",
+          "pointer_offset": 2947000
+        }
+      },
+      "source_en_record": {
+        "index": 3,
+        "item_id": 41,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2948876,
+        "name": {
+          "offset": 3551960,
+          "text": "Energy Drink",
+          "raw_hex": "456e65726779204472696e6b",
+          "pointer_offset": 2948892
+        },
+        "description": {
+          "offset": 3551984,
+          "text": "An invigorating drink that prevents BT\nfrom lowering for a short duration.",
+          "raw_hex": "416e20696e7669676f726174696e67206472696e6b20746861742070726576656e74732042540a66726f6d206c6f776572696e6720666f7220612073686f7274206475726174696f6e2e",
+          "pointer_offset": 2948896
+        },
+        "model": {
+          "offset": 3552064,
+          "text": "ITEM_0041_DRINK_A.imd",
+          "raw_hex": "4954454d5f303034315f4452494e4b5f412e696d64",
+          "pointer_offset": 2948920
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2948876,
+      "fields": {
+        "name": {
+          "offset": 3547368,
+          "pointer_offset": 2946972,
+          "source_en_offset": 3551960,
+          "source_en_pointer_offset": 2948892
+        },
+        "description": {
+          "offset": 3547392,
+          "pointer_offset": 2946976,
+          "source_en_offset": 3551984,
+          "source_en_pointer_offset": 2948896
+        }
+      },
+      "target_en": {
+        "name": "Energy Drink",
+        "description": "An invigorating nutritional drink that prevents BT from dropping for a short time."
+      },
+      "reason": "Сохранён смысл US; явно передано 栄養, BT по решению пользователя.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0054",
+      "item_id": 54,
+      "global_table_index": 6,
+      "category": 0,
+      "model": "ITEM_0041_DRINK_A.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947184,
+      "jp": {
+        "name": "チーズ",
+        "description": "調理した食べ物のトッピングとして使う\nとろけるチーズ"
+      },
+      "source_en": {
+        "name": "Cheese",
+        "description": "Rich, melting cheese that can be used\nas a tasty topping on cooked food."
+      },
+      "jp_record": {
+        "index": 6,
+        "item_id": 54,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2947184,
+        "name": {
+          "offset": 3547720,
+          "text": "チーズ",
+          "raw_hex": "8360815b8359",
+          "pointer_offset": 2947200
+        },
+        "description": {
+          "offset": 3547728,
+          "text": "調理した食べ物のトッピングとして使う\nとろけるチーズ",
+          "raw_hex": "92b2979d82b582bd904882d795a882cc8367836283738393834f82c682b582c48e6782a40a82c682eb82af82e98360815b8359",
+          "pointer_offset": 2947204
+        },
+        "model": {
+          "offset": 3547456,
+          "text": "ITEM_0041_DRINK_A.imd",
+          "raw_hex": "4954454d5f303034315f4452494e4b5f412e696d64",
+          "pointer_offset": 2947228
+        }
+      },
+      "source_en_record": {
+        "index": 6,
+        "item_id": 54,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2949104,
+        "name": {
+          "offset": 3552344,
+          "text": "Cheese",
+          "raw_hex": "436865657365",
+          "pointer_offset": 2949120
+        },
+        "description": {
+          "offset": 3552352,
+          "text": "Rich, melting cheese that can be used\nas a tasty topping on cooked food.",
+          "raw_hex": "526963682c206d656c74696e672063686565736520746861742063616e20626520757365640a6173206120746173747920746f7070696e67206f6e20636f6f6b656420666f6f642e",
+          "pointer_offset": 2949124
+        },
+        "model": {
+          "offset": 3552064,
+          "text": "ITEM_0041_DRINK_A.imd",
+          "raw_hex": "4954454d5f303034315f4452494e4b5f412e696d64",
+          "pointer_offset": 2949148
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949104,
+      "fields": {
+        "name": {
+          "offset": 3547720,
+          "pointer_offset": 2947200,
+          "source_en_offset": 3552344,
+          "source_en_pointer_offset": 2949120
+        },
+        "description": {
+          "offset": 3547728,
+          "pointer_offset": 2947204,
+          "source_en_offset": 3552352,
+          "source_en_pointer_offset": 2949124
+        }
+      },
+      "target_en": {
+        "name": "Cheese",
+        "description": "Melting cheese used as a topping on cooked food."
+      },
+      "reason": "US добавляет rich/tasty; оставлены とろける и назначение.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0055",
+      "item_id": 55,
+      "global_table_index": 7,
+      "category": 0,
+      "model": "ITEM_0041_DRINK_A.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947260,
+      "jp": {
+        "name": "バター",
+        "description": "調理した食べ物のトッピングとして使う\n濃厚な味わいのバター"
+      },
+      "source_en": {
+        "name": "Butter",
+        "description": "Creamy butter that can be used as a\nrich topping on cooked food."
+      },
+      "jp_record": {
+        "index": 7,
+        "item_id": 55,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2947260,
+        "name": {
+          "offset": 3547784,
+          "text": "バター",
+          "raw_hex": "836f835e815b",
+          "pointer_offset": 2947276
+        },
+        "description": {
+          "offset": 3547792,
+          "text": "調理した食べ物のトッピングとして使う\n濃厚な味わいのバター",
+          "raw_hex": "92b2979d82b582bd904882d795a882cc8367836283738393834f82c682b582c48e6782a40a945a8cfa82c896a182ed82a282cc836f835e815b",
+          "pointer_offset": 2947280
+        },
+        "model": {
+          "offset": 3547456,
+          "text": "ITEM_0041_DRINK_A.imd",
+          "raw_hex": "4954454d5f303034315f4452494e4b5f412e696d64",
+          "pointer_offset": 2947304
+        }
+      },
+      "source_en_record": {
+        "index": 7,
+        "item_id": 55,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2949180,
+        "name": {
+          "offset": 3552432,
+          "text": "Butter",
+          "raw_hex": "427574746572",
+          "pointer_offset": 2949196
+        },
+        "description": {
+          "offset": 3552448,
+          "text": "Creamy butter that can be used as a\nrich topping on cooked food.",
+          "raw_hex": "437265616d792062757474657220746861742063616e206265207573656420617320610a7269636820746f7070696e67206f6e20636f6f6b656420666f6f642e",
+          "pointer_offset": 2949200
+        },
+        "model": {
+          "offset": 3552064,
+          "text": "ITEM_0041_DRINK_A.imd",
+          "raw_hex": "4954454d5f303034315f4452494e4b5f412e696d64",
+          "pointer_offset": 2949224
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949180,
+      "fields": {
+        "name": {
+          "offset": 3547784,
+          "pointer_offset": 2947276,
+          "source_en_offset": 3552432,
+          "source_en_pointer_offset": 2949196
+        },
+        "description": {
+          "offset": 3547792,
+          "pointer_offset": 2947280,
+          "source_en_offset": 3552448,
+          "source_en_pointer_offset": 2949200
+        }
+      },
+      "target_en": {
+        "name": "Butter",
+        "description": "Rich butter used as a topping on cooked food."
+      },
+      "reason": "Сохранено 濃厚な味わい и назначение; creamy не добавлено.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0056",
+      "item_id": 56,
+      "global_table_index": 8,
+      "category": 0,
+      "model": "ITEM_0041_DRINK_A.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947336,
+      "jp": {
+        "name": "卵",
+        "description": "調理した食べ物のトッピングとして使う\n栄養価の高い卵"
+      },
+      "source_en": {
+        "name": "Egg",
+        "description": "Highly nutritious egg that can be used\nas a topping on cooked food."
+      },
+      "jp_record": {
+        "index": 8,
+        "item_id": 56,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2947336,
+        "name": {
+          "offset": 3547856,
+          "text": "卵",
+          "raw_hex": "9791",
+          "pointer_offset": 2947352
+        },
+        "description": {
+          "offset": 3547872,
+          "text": "調理した食べ物のトッピングとして使う\n栄養価の高い卵",
+          "raw_hex": "92b2979d82b582bd904882d795a882cc8367836283738393834f82c682b582c48e6782a40a8968977b89bf82cc8d8282a29791",
+          "pointer_offset": 2947356
+        },
+        "model": {
+          "offset": 3547456,
+          "text": "ITEM_0041_DRINK_A.imd",
+          "raw_hex": "4954454d5f303034315f4452494e4b5f412e696d64",
+          "pointer_offset": 2947380
+        }
+      },
+      "source_en_record": {
+        "index": 8,
+        "item_id": 56,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2949256,
+        "name": {
+          "offset": 3552520,
+          "text": "Egg",
+          "raw_hex": "456767",
+          "pointer_offset": 2949272
+        },
+        "description": {
+          "offset": 3552528,
+          "text": "Highly nutritious egg that can be used\nas a topping on cooked food.",
+          "raw_hex": "486967686c79206e7574726974696f75732065676720746861742063616e20626520757365640a6173206120746f7070696e67206f6e20636f6f6b656420666f6f642e",
+          "pointer_offset": 2949276
+        },
+        "model": {
+          "offset": 3552064,
+          "text": "ITEM_0041_DRINK_A.imd",
+          "raw_hex": "4954454d5f303034315f4452494e4b5f412e696d64",
+          "pointer_offset": 2949300
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949256,
+      "fields": {
+        "name": {
+          "offset": 3547856,
+          "pointer_offset": 2947352,
+          "source_en_offset": 3552520,
+          "source_en_pointer_offset": 2949272
+        },
+        "description": {
+          "offset": 3547872,
+          "pointer_offset": 2947356,
+          "source_en_offset": 3552528,
+          "source_en_pointer_offset": 2949276
+        }
+      },
+      "target_en": {
+        "name": "Egg",
+        "description": "A highly nutritious egg used as a topping on cooked food."
+      },
+      "reason": "US соответствует JP; естественно добавлен артикль.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0057",
+      "item_id": 57,
+      "global_table_index": 9,
+      "category": 0,
+      "model": "ITEM_0041_DRINK_A.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947412,
+      "jp": {
+        "name": "ガーリック",
+        "description": "調理した食べ物のトッピングとして使う\n刺激の強いガーリック"
+      },
+      "source_en": {
+        "name": "Garlic",
+        "description": "Strong smelling garlic that works well\nas a topping on cooked food. "
+      },
+      "jp_record": {
+        "index": 9,
+        "item_id": 57,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2947412,
+        "name": {
+          "offset": 3547928,
+          "text": "ガーリック",
+          "raw_hex": "834b815b838a8362834e",
+          "pointer_offset": 2947428
+        },
+        "description": {
+          "offset": 3547952,
+          "text": "調理した食べ物のトッピングとして使う\n刺激の強いガーリック",
+          "raw_hex": "92b2979d82b582bd904882d795a882cc8367836283738393834f82c682b582c48e6782a40a8e688c8382cc8bad82a2834b815b838a8362834e",
+          "pointer_offset": 2947432
+        },
+        "model": {
+          "offset": 3547456,
+          "text": "ITEM_0041_DRINK_A.imd",
+          "raw_hex": "4954454d5f303034315f4452494e4b5f412e696d64",
+          "pointer_offset": 2947456
+        }
+      },
+      "source_en_record": {
+        "index": 9,
+        "item_id": 57,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2949332,
+        "name": {
+          "offset": 3552600,
+          "text": "Garlic",
+          "raw_hex": "4761726c6963",
+          "pointer_offset": 2949348
+        },
+        "description": {
+          "offset": 3552608,
+          "text": "Strong smelling garlic that works well\nas a topping on cooked food. ",
+          "raw_hex": "5374726f6e6720736d656c6c696e67206761726c6963207468617420776f726b732077656c6c0a6173206120746f7070696e67206f6e20636f6f6b656420666f6f642e20",
+          "pointer_offset": 2949352
+        },
+        "model": {
+          "offset": 3552064,
+          "text": "ITEM_0041_DRINK_A.imd",
+          "raw_hex": "4954454d5f303034315f4452494e4b5f412e696d64",
+          "pointer_offset": 2949376
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949332,
+      "fields": {
+        "name": {
+          "offset": 3547928,
+          "pointer_offset": 2947428,
+          "source_en_offset": 3552600,
+          "source_en_pointer_offset": 2949348
+        },
+        "description": {
+          "offset": 3547952,
+          "pointer_offset": 2947432,
+          "source_en_offset": 3552608,
+          "source_en_pointer_offset": 2949352
+        }
+      },
+      "target_en": {
+        "name": "Garlic",
+        "description": "Pungent garlic used as a topping on cooked food."
+      },
+      "reason": "刺激の強い передано pungent без US works well.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0176",
+      "item_id": 176,
+      "global_table_index": 14,
+      "category": 0,
+      "model": "item_0176_WAKAME_SOUP.imd",
+      "model_source_files": [
+        "M1_03_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2947792,
+      "jp": {
+        "name": "ワカメスープ",
+        "description": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なミネラル豊富なスープ"
+      },
+      "source_en": {
+        "name": "Herbal Soup",
+        "description": "A healthy soup that is high in vitamins.\nRecovers BT over time. Requires cooking."
+      },
+      "jp_record": {
+        "index": 14,
+        "item_id": 176,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2947792,
+        "name": {
+          "offset": 3548472,
+          "text": "ワカメスープ",
+          "raw_hex": "838f834a83818358815b8376",
+          "pointer_offset": 2947808
+        },
+        "description": {
+          "offset": 3548496,
+          "text": "しばらくの間ＴＰが少し回復し続ける\n調理が必要なミネラル豊富なスープ",
+          "raw_hex": "82b582ce82e782ad82cc8ad48273826f82aa8fad82b589f1959c82b591b182af82e90a92b2979d82aa954b977682c8837e836c8389838b964c957882c88358815b8376",
+          "pointer_offset": 2947812
+        },
+        "model": {
+          "offset": 3548576,
+          "text": "item_0176_WAKAME_SOUP.imd",
+          "raw_hex": "6974656d5f303137365f57414b414d455f534f55502e696d64",
+          "pointer_offset": 2947836
+        }
+      },
+      "source_en_record": {
+        "index": 14,
+        "item_id": 176,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2949712,
+        "name": {
+          "offset": 3553192,
+          "text": "Herbal Soup",
+          "raw_hex": "48657262616c20536f7570",
+          "pointer_offset": 2949728
+        },
+        "description": {
+          "offset": 3553216,
+          "text": "A healthy soup that is high in vitamins.\nRecovers BT over time. Requires cooking.",
+          "raw_hex": "41206865616c74687920736f75702074686174206973206869676820696e20766974616d696e732e0a5265636f76657273204254206f7665722074696d652e20526571756972657320636f6f6b696e672e",
+          "pointer_offset": 2949732
+        },
+        "model": {
+          "offset": 3553312,
+          "text": "item_0176_WAKAME_SOUP.imd",
+          "raw_hex": "6974656d5f303137365f57414b414d455f534f55502e696d64",
+          "pointer_offset": 2949756
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949712,
+      "fields": {
+        "name": {
+          "offset": 3548472,
+          "pointer_offset": 2947808,
+          "source_en_offset": 3553192,
+          "source_en_pointer_offset": 2949728
+        },
+        "description": {
+          "offset": 3548496,
+          "pointer_offset": 2947812,
+          "source_en_offset": 3553216,
+          "source_en_pointer_offset": 2949732
+        }
+      },
+      "target_en": {
+        "name": "Wakame Soup",
+        "description": "A mineral-rich soup that requires cooking. Continuously restores small amounts of BT for a while."
+      },
+      "reason": "US Herbal Soup/vitamins заменяют ワカメ/minerals; восстановлены малая величина и непрерывное восстановление. S02-R09: JP 少し回復し続ける задаёт продолжающееся восстановление малыми порциями. Slowly restores a little может читаться как небольшой суммарный эффект. Явное continuously и small amounts согласуют механику с внешним ITEM0178 (большие порции); BT и необходимость готовить сохранены.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "post_review_status": "changed_pending_independent_recheck"
+    },
+    {
+      "key": "ITEM_0179",
+      "item_id": 179,
+      "global_table_index": 17,
+      "category": 0,
+      "model": "item_0179_ODEN.imd",
+      "model_source_files": [
+        "M1_03_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2948020,
+      "jp": {
+        "name": "おでん",
+        "description": "長い間ＴＰの減少を防ぐ\n調理が必要なよく味がしみたおでん"
+      },
+      "source_en": {
+        "name": "Vegetable Stew",
+        "description": "A delicious stew. Stops BT from lowering\nfor a long duration. Requires cooking."
+      },
+      "jp_record": {
+        "index": 17,
+        "item_id": 179,
+        "category": 0,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2948020,
+        "name": {
+          "offset": 3548824,
+          "text": "おでん",
+          "raw_hex": "82a882c582f1",
+          "pointer_offset": 2948036
+        },
+        "description": {
+          "offset": 3548832,
+          "text": "長い間ＴＰの減少を防ぐ\n調理が必要なよく味がしみたおでん",
+          "raw_hex": "92b782a28ad48273826f82cc8cb88fad82f0966882ae0a92b2979d82aa954b977682c882e682ad96a182aa82b582dd82bd82a882c582f1",
+          "pointer_offset": 2948040
+        },
+        "model": {
+          "offset": 3548896,
+          "text": "item_0179_ODEN.imd",
+          "raw_hex": "6974656d5f303137395f4f44454e2e696d64",
+          "pointer_offset": 2948064
+        }
+      },
+      "source_en_record": {
+        "index": 17,
+        "item_id": 179,
+        "category": 0,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2949940,
+        "name": {
+          "offset": 3553592,
+          "text": "Vegetable Stew",
+          "raw_hex": "566567657461626c652053746577",
+          "pointer_offset": 2949956
+        },
+        "description": {
+          "offset": 3553616,
+          "text": "A delicious stew. Stops BT from lowering\nfor a long duration. Requires cooking.",
+          "raw_hex": "412064656c6963696f757320737465772e2053746f70732042542066726f6d206c6f776572696e670a666f722061206c6f6e67206475726174696f6e2e20526571756972657320636f6f6b696e672e",
+          "pointer_offset": 2949960
+        },
+        "model": {
+          "offset": 3553696,
+          "text": "item_0179_ODEN.imd",
+          "raw_hex": "6974656d5f303137395f4f44454e2e696d64",
+          "pointer_offset": 2949984
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2949940,
+      "fields": {
+        "name": {
+          "offset": 3548824,
+          "pointer_offset": 2948036,
+          "source_en_offset": 3553592,
+          "source_en_pointer_offset": 2949956
+        },
+        "description": {
+          "offset": 3548832,
+          "pointer_offset": 2948040,
+          "source_en_offset": 3553616,
+          "source_en_pointer_offset": 2949960
+        }
+      },
+      "target_en": {
+        "name": "Oden",
+        "description": "Oden infused with plenty of flavor. Requires cooking and prevents BT from dropping for a long time."
+      },
+      "reason": "US Vegetable Stew не передаёт おでん; восстановлено よく味がしみた. S02-R10: Thoroughly absorbed flavor — неестественная буквальная конструкция. Infused with plenty of flavor передаёт よく味がしみた без добавления конкретных ингредиентов/способа приготовления. Эффект и длительность не меняются.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "post_review_status": "changed_pending_independent_recheck"
+    },
+    {
+      "key": "ITEM_0540",
+      "item_id": 540,
+      "global_table_index": 35,
+      "category": 1,
+      "model": "item_0540_cap_j_pl01_map.imd",
+      "model_source_files": [
+        "M1_03_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2949388,
+      "jp": {
+        "name": "コック帽",
+        "description": "料理人が身につける\n清潔さを強調した白がまぶしい帽子"
+      },
+      "source_en": {
+        "name": "Chef's Hat",
+        "description": "A large, white hat worn by cooks\nfor sanitary purposes. "
+      },
+      "jp_record": {
+        "index": 35,
+        "item_id": 540,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2949388,
+        "name": {
+          "offset": 3550720,
+          "text": "コック帽",
+          "raw_hex": "83528362834e9658",
+          "pointer_offset": 2949404
+        },
+        "description": {
+          "offset": 3550736,
+          "text": "料理人が身につける\n清潔さを強調した白がまぶしい帽子",
+          "raw_hex": "97bf979d906c82aa906782c982c282af82e90a90b48c8982b382f08bad92b282b582bd949282aa82dc82d482b582a296588e71",
+          "pointer_offset": 2949408
+        },
+        "model": {
+          "offset": 3550800,
+          "text": "item_0540_cap_j_pl01_map.imd",
+          "raw_hex": "6974656d5f303534305f6361705f6a5f706c30315f6d61702e696d64",
+          "pointer_offset": 2949432
+        }
+      },
+      "source_en_record": {
+        "index": 35,
+        "item_id": 540,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2951308,
+        "name": {
+          "offset": 3555536,
+          "text": "Chef's Hat",
+          "raw_hex": "43686566277320486174",
+          "pointer_offset": 2951324
+        },
+        "description": {
+          "offset": 3555552,
+          "text": "A large, white hat worn by cooks\nfor sanitary purposes. ",
+          "raw_hex": "41206c617267652c2077686974652068617420776f726e20627920636f6f6b730a666f722073616e697461727920707572706f7365732e20",
+          "pointer_offset": 2951328
+        },
+        "model": {
+          "offset": 3555616,
+          "text": "item_0540_cap_j_pl01_map.imd",
+          "raw_hex": "6974656d5f303534305f6361705f6a5f706c30315f6d61702e696d64",
+          "pointer_offset": 2951352
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2951308,
+      "fields": {
+        "name": {
+          "offset": 3550720,
+          "pointer_offset": 2949404,
+          "source_en_offset": 3555536,
+          "source_en_pointer_offset": 2951324
+        },
+        "description": {
+          "offset": 3550736,
+          "pointer_offset": 2949408,
+          "source_en_offset": 3555552,
+          "source_en_pointer_offset": 2951328
+        }
+      },
+      "target_en": {
+        "name": "Chef's Hat",
+        "description": "A dazzling white hat worn by cooks, emphasizing cleanliness."
+      },
+      "reason": "JP подчёркивает видимую чистоту и ослепительную белизну; US large/sanitary purposes меняет акценты.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0547",
+      "item_id": 547,
+      "global_table_index": 48,
+      "category": 1,
+      "model": "item_0547_coat_i_pl01_map.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2950376,
+      "jp": {
+        "name": "ライダースーツ",
+        "description": "オートバイに乗る人が愛用する\n保温性も抜群の上着"
+      },
+      "source_en": {
+        "name": "Riding Jacket",
+        "description": "A jacket prized by motorcycle riders\nthat offers excellent insulation."
+      },
+      "jp_record": {
+        "index": 48,
+        "item_id": 547,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2950376,
+        "name": {
+          "offset": 3551936,
+          "text": "ライダースーツ",
+          "raw_hex": "83898343835f815b8358815b8363",
+          "pointer_offset": 2950392
+        },
+        "description": {
+          "offset": 3551952,
+          "text": "オートバイに乗る人が愛用する\n保温性も抜群の上着",
+          "raw_hex": "8349815b8367836f834382c98fe682e9906c82aa88a4977082b782e90a95db89b790ab82e094b28c5182cc8fe39285",
+          "pointer_offset": 2950396
+        },
+        "model": {
+          "offset": 3552000,
+          "text": "item_0547_coat_i_pl01_map.imd",
+          "raw_hex": "6974656d5f303534375f636f61745f695f706c30315f6d61702e696d64",
+          "pointer_offset": 2950420
+        }
+      },
+      "source_en_record": {
+        "index": 48,
+        "item_id": 547,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2952296,
+        "name": {
+          "offset": 3556880,
+          "text": "Riding Jacket",
+          "raw_hex": "526964696e67204a61636b6574",
+          "pointer_offset": 2952312
+        },
+        "description": {
+          "offset": 3556896,
+          "text": "A jacket prized by motorcycle riders\nthat offers excellent insulation.",
+          "raw_hex": "41206a61636b6574207072697a6564206279206d6f746f726379636c65207269646572730a74686174206f666665727320657863656c6c656e7420696e73756c6174696f6e2e",
+          "pointer_offset": 2952316
+        },
+        "model": {
+          "offset": 3556976,
+          "text": "item_0547_coat_i_pl01_map.imd",
+          "raw_hex": "6974656d5f303534375f636f61745f695f706c30315f6d61702e696d64",
+          "pointer_offset": 2952340
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2952296,
+      "fields": {
+        "name": {
+          "offset": 3551936,
+          "pointer_offset": 2950392,
+          "source_en_offset": 3556880,
+          "source_en_pointer_offset": 2952312
+        },
+        "description": {
+          "offset": 3551952,
+          "pointer_offset": 2950396,
+          "source_en_offset": 3556896,
+          "source_en_pointer_offset": 2952316
+        }
+      },
+      "target_en": {
+        "name": "Riding Jacket",
+        "description": "A jacket prized by motorcycle riders that offers excellent insulation."
+      },
+      "reason": "Сохранён соответствующий JP английский US, убран только исходный перенос.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0605",
+      "item_id": 605,
+      "global_table_index": 57,
+      "category": 1,
+      "model": "item_0605_coat_q_pl02_map.imd",
+      "model_source_files": [
+        "M1_03_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2951060,
+      "jp": {
+        "name": "ファーケープ",
+        "description": "ファーをふんだんに使った\n見た目もかわいい女性用の上着"
+      },
+      "source_en": {
+        "name": "Fur Shawl",
+        "description": "A pretty piece made with generous\namounts of animal fur. "
+      },
+      "jp_record": {
+        "index": 57,
+        "item_id": 605,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2951060,
+        "name": {
+          "offset": 3552928,
+          "text": "ファーケープ",
+          "raw_hex": "83748340815b8350815b8376",
+          "pointer_offset": 2951076
+        },
+        "description": {
+          "offset": 3552944,
+          "text": "ファーをふんだんに使った\n見た目もかわいい女性用の上着",
+          "raw_hex": "83748340815b82f082d382f182be82f182c98e6782c182bd0a8ca982bd96da82e082a982ed82a282a28f9790ab977082cc8fe39285",
+          "pointer_offset": 2951080
+        },
+        "model": {
+          "offset": 3553008,
+          "text": "item_0605_coat_q_pl02_map.imd",
+          "raw_hex": "6974656d5f303630355f636f61745f715f706c30325f6d61702e696d64",
+          "pointer_offset": 2951104
+        }
+      },
+      "source_en_record": {
+        "index": 57,
+        "item_id": 605,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2952980,
+        "name": {
+          "offset": 3557936,
+          "text": "Fur Shawl",
+          "raw_hex": "46757220536861776c",
+          "pointer_offset": 2952996
+        },
+        "description": {
+          "offset": 3557952,
+          "text": "A pretty piece made with generous\namounts of animal fur. ",
+          "raw_hex": "4120707265747479207069656365206d61646520776974682067656e65726f75730a616d6f756e7473206f6620616e696d616c206675722e20",
+          "pointer_offset": 2953000
+        },
+        "model": {
+          "offset": 3558016,
+          "text": "item_0605_coat_q_pl02_map.imd",
+          "raw_hex": "6974656d5f303630355f636f61745f715f706c30325f6d61702e696d64",
+          "pointer_offset": 2953024
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2952980,
+      "fields": {
+        "name": {
+          "offset": 3552928,
+          "pointer_offset": 2951076,
+          "source_en_offset": 3557936,
+          "source_en_pointer_offset": 2952996
+        },
+        "description": {
+          "offset": 3552944,
+          "pointer_offset": 2951080,
+          "source_en_offset": 3557952,
+          "source_en_pointer_offset": 2953000
+        }
+      },
+      "target_en": {
+        "name": "Fur Cape",
+        "description": "A cute women's cape made with generous amounts of fur."
+      },
+      "reason": "Восстановлены 女性用/上着 и форма ケープ, animal не добавлено.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0518",
+      "item_id": 518,
+      "global_table_index": 62,
+      "category": 1,
+      "model": "item_0518_outer_b_pl01_map.imd",
+      "model_source_files": [
+        "M1_03_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2951440,
+      "jp": {
+        "name": "ジャージ服",
+        "description": "動きやすさが心地よい\n男性用のジャージの服"
+      },
+      "source_en": {
+        "name": "Men's Jersey",
+        "description": "A man's workout jersey."
+      },
+      "jp_record": {
+        "index": 62,
+        "item_id": 518,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2951440,
+        "name": {
+          "offset": 3553472,
+          "text": "ジャージ服",
+          "raw_hex": "83578383815b8357959e",
+          "pointer_offset": 2951456
+        },
+        "description": {
+          "offset": 3553488,
+          "text": "動きやすさが心地よい\n男性用のジャージの服",
+          "raw_hex": "93ae82ab82e282b782b382aa9053926e82e682a20a926a90ab977082cc83578383815b835782cc959e",
+          "pointer_offset": 2951460
+        },
+        "model": {
+          "offset": 3553536,
+          "text": "item_0518_outer_b_pl01_map.imd",
+          "raw_hex": "6974656d5f303531385f6f757465725f625f706c30315f6d61702e696d64",
+          "pointer_offset": 2951484
+        }
+      },
+      "source_en_record": {
+        "index": 62,
+        "item_id": 518,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2953360,
+        "name": {
+          "offset": 3558480,
+          "text": "Men's Jersey",
+          "raw_hex": "4d656e2773204a6572736579",
+          "pointer_offset": 2953376
+        },
+        "description": {
+          "offset": 3558496,
+          "text": "A man's workout jersey.",
+          "raw_hex": "41206d616e277320776f726b6f7574206a65727365792e",
+          "pointer_offset": 2953380
+        },
+        "model": {
+          "offset": 3558528,
+          "text": "item_0518_outer_b_pl01_map.imd",
+          "raw_hex": "6974656d5f303531385f6f757465725f625f706c30315f6d61702e696d64",
+          "pointer_offset": 2953404
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2953360,
+      "fields": {
+        "name": {
+          "offset": 3553472,
+          "pointer_offset": 2951456,
+          "source_en_offset": 3558480,
+          "source_en_pointer_offset": 2953376
+        },
+        "description": {
+          "offset": 3553488,
+          "pointer_offset": 2951460,
+          "source_en_offset": 3558496,
+          "source_en_pointer_offset": 2953380
+        }
+      },
+      "target_en": {
+        "name": "Track Top (M)",
+        "description": "A men's tracksuit top that is comfortable and easy to move in."
+      },
+      "reason": "US опускает удобство и свободу движения.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0525",
+      "item_id": 525,
+      "global_table_index": 81,
+      "category": 1,
+      "model": "ITEM_0525_PANTS_D_PL01_map.imd",
+      "model_source_files": [
+        "M1_03_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2952884,
+      "jp": {
+        "name": "ジャージズボン",
+        "description": "動きやすさが心地よい\n男性用のジャージのズボン"
+      },
+      "source_en": {
+        "name": "Sweat Pants",
+        "description": "A pair of men's workout pants."
+      },
+      "jp_record": {
+        "index": 81,
+        "item_id": 525,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2952884,
+        "name": {
+          "offset": 3555472,
+          "text": "ジャージズボン",
+          "raw_hex": "83578383815b83578359837b8393",
+          "pointer_offset": 2952900
+        },
+        "description": {
+          "offset": 3555488,
+          "text": "動きやすさが心地よい\n男性用のジャージのズボン",
+          "raw_hex": "93ae82ab82e282b782b382aa9053926e82e682a20a926a90ab977082cc83578383815b835782cc8359837b8393",
+          "pointer_offset": 2952904
+        },
+        "model": {
+          "offset": 3555536,
+          "text": "ITEM_0525_PANTS_D_PL01_map.imd",
+          "raw_hex": "4954454d5f303532355f50414e54535f445f504c30315f6d61702e696d64",
+          "pointer_offset": 2952928
+        }
+      },
+      "source_en_record": {
+        "index": 81,
+        "item_id": 525,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2954804,
+        "name": {
+          "offset": 3560304,
+          "text": "Sweat Pants",
+          "raw_hex": "53776561742050616e7473",
+          "pointer_offset": 2954820
+        },
+        "description": {
+          "offset": 3560320,
+          "text": "A pair of men's workout pants.",
+          "raw_hex": "412070616972206f66206d656e277320776f726b6f75742070616e74732e",
+          "pointer_offset": 2954824
+        },
+        "model": {
+          "offset": 3560352,
+          "text": "ITEM_0525_PANTS_D_PL01_map.imd",
+          "raw_hex": "4954454d5f303532355f50414e54535f445f504c30315f6d61702e696d64",
+          "pointer_offset": 2954848
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2954804,
+      "fields": {
+        "name": {
+          "offset": 3555472,
+          "pointer_offset": 2952900,
+          "source_en_offset": 3560304,
+          "source_en_pointer_offset": 2954820
+        },
+        "description": {
+          "offset": 3555488,
+          "pointer_offset": 2952904,
+          "source_en_offset": 3560320,
+          "source_en_pointer_offset": 2954824
+        }
+      },
+      "target_en": {
+        "name": "Workout Pants",
+        "description": "Men's workout pants that are comfortable and easy to move in."
+      },
+      "reason": "Имя US сохранено; восстановлены удобство движения и материал/тип ジャージ.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0514",
+      "item_id": 514,
+      "global_table_index": 115,
+      "category": 1,
+      "model": "item_0514_other_e_pl01_map.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2955468,
+      "jp": {
+        "name": "イヤーウォーマー",
+        "description": "身を切るような寒さから耳を保護する\n"
+      },
+      "source_en": {
+        "name": "Ear Muffs",
+        "description": "Protective coverings for the ears."
+      },
+      "jp_record": {
+        "index": 115,
+        "item_id": 514,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2955468,
+        "name": {
+          "offset": 3558880,
+          "text": "イヤーウォーマー",
+          "raw_hex": "83438384815b83458348815b837d815b",
+          "pointer_offset": 2955484
+        },
+        "description": {
+          "offset": 3558912,
+          "text": "身を切るような寒さから耳を保護する\n",
+          "raw_hex": "906782f090d882e982e682a482c88aa682b382a982e78ea882f095db8cec82b782e90a",
+          "pointer_offset": 2955488
+        },
+        "model": {
+          "offset": 3558960,
+          "text": "item_0514_other_e_pl01_map.imd",
+          "raw_hex": "6974656d5f303531345f6f746865725f655f706c30315f6d61702e696d64",
+          "pointer_offset": 2955512
+        }
+      },
+      "source_en_record": {
+        "index": 115,
+        "item_id": 514,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2957388,
+        "name": {
+          "offset": 3563840,
+          "text": "Ear Muffs",
+          "raw_hex": "456172204d75666673",
+          "pointer_offset": 2957404
+        },
+        "description": {
+          "offset": 3563856,
+          "text": "Protective coverings for the ears.",
+          "raw_hex": "50726f7465637469766520636f766572696e677320666f722074686520656172732e",
+          "pointer_offset": 2957408
+        },
+        "model": {
+          "offset": 3563904,
+          "text": "item_0514_other_e_pl01_map.imd",
+          "raw_hex": "6974656d5f303531345f6f746865725f655f706c30315f6d61702e696d64",
+          "pointer_offset": 2957432
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2957388,
+      "fields": {
+        "name": {
+          "offset": 3558880,
+          "pointer_offset": 2955484,
+          "source_en_offset": 3563840,
+          "source_en_pointer_offset": 2957404
+        },
+        "description": {
+          "offset": 3558912,
+          "pointer_offset": 2955488,
+          "source_en_offset": 3563856,
+          "source_en_pointer_offset": 2957408
+        }
+      },
+      "target_en": {
+        "name": "Ear Muffs",
+        "description": "Protects your ears from the biting cold."
+      },
+      "reason": "US опускает 身を切るような寒さ; восстановлено.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0534",
+      "item_id": 534,
+      "global_table_index": 128,
+      "category": 1,
+      "model": "item_0534_special_c_pl01_map.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2956456,
+      "jp": {
+        "name": "ビニールズボン",
+        "description": "腰から下を防水するビニール製のズボン"
+      },
+      "source_en": {
+        "name": "Wading Pants",
+        "description": "A pair of plastic, waterproof pants."
+      },
+      "jp_record": {
+        "index": 128,
+        "item_id": 534,
+        "category": 1,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2956456,
+        "name": {
+          "offset": 3560152,
+          "text": "ビニールズボン",
+          "raw_hex": "8372836a815b838b8359837b8393",
+          "pointer_offset": 2956472
+        },
+        "description": {
+          "offset": 3560176,
+          "text": "腰から下を防水するビニール製のズボン",
+          "raw_hex": "8d9882a982e789ba82f09668908582b782e98372836a815b838b90bb82cc8359837b8393",
+          "pointer_offset": 2956476
+        },
+        "model": {
+          "offset": 3560224,
+          "text": "item_0534_special_c_pl01_map.imd",
+          "raw_hex": "6974656d5f303533345f7370656369616c5f635f706c30315f6d61702e696d64",
+          "pointer_offset": 2956500
+        }
+      },
+      "source_en_record": {
+        "index": 128,
+        "item_id": 534,
+        "category": 1,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2958376,
+        "name": {
+          "offset": 3565320,
+          "text": "Wading Pants",
+          "raw_hex": "576164696e672050616e7473",
+          "pointer_offset": 2958392
+        },
+        "description": {
+          "offset": 3565344,
+          "text": "A pair of plastic, waterproof pants.",
+          "raw_hex": "412070616972206f6620706c61737469632c20776174657270726f6f662070616e74732e",
+          "pointer_offset": 2958396
+        },
+        "model": {
+          "offset": 3565392,
+          "text": "item_0534_special_c_pl01_map.imd",
+          "raw_hex": "6974656d5f303533345f7370656369616c5f635f706c30315f6d61702e696d64",
+          "pointer_offset": 2958420
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2958376,
+      "fields": {
+        "name": {
+          "offset": 3560152,
+          "pointer_offset": 2956472,
+          "source_en_offset": 3565320,
+          "source_en_pointer_offset": 2958392
+        },
+        "description": {
+          "offset": 3560176,
+          "pointer_offset": 2956476,
+          "source_en_offset": 3565344,
+          "source_en_pointer_offset": 2958396
+        }
+      },
+      "target_en": {
+        "name": "Wading Pants",
+        "description": "Plastic pants that keep you dry from the waist down."
+      },
+      "reason": "Сохранено 腰から下; US описание неполно.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0134",
+      "item_id": 134,
+      "global_table_index": 137,
+      "category": 2,
+      "model": "ITEM_0134_WAISTPORCH.IMD",
+      "model_source_files": [
+        "M1_03_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2957140,
+      "jp": {
+        "name": "ウエストポーチ",
+        "description": "小物を入れておくのに最適な\n腰につけるポーチ"
+      },
+      "source_en": {
+        "name": "Travel Pouch",
+        "description": "A waist bag that is perfect for carrying\nsmall, easy-to-access items. "
+      },
+      "jp_record": {
+        "index": 137,
+        "item_id": 134,
+        "category": 2,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2957140,
+        "name": {
+          "offset": 3560976,
+          "text": "ウエストポーチ",
+          "raw_hex": "8345834783588367837c815b8360",
+          "pointer_offset": 2957156
+        },
+        "description": {
+          "offset": 3560992,
+          "text": "小物を入れておくのに最適な\n腰につけるポーチ",
+          "raw_hex": "8fac95a882f093fc82ea82c482a882ad82cc82c98dc5934b82c80a8d9882c982c282af82e9837c815b8360",
+          "pointer_offset": 2957160
+        },
+        "model": {
+          "offset": 3561040,
+          "text": "ITEM_0134_WAISTPORCH.IMD",
+          "raw_hex": "4954454d5f303133345f5741495354504f5243482e494d44",
+          "pointer_offset": 2957184
+        }
+      },
+      "source_en_record": {
+        "index": 137,
+        "item_id": 134,
+        "category": 2,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2959060,
+        "name": {
+          "offset": 3566304,
+          "text": "Travel Pouch",
+          "raw_hex": "54726176656c20506f756368",
+          "pointer_offset": 2959076
+        },
+        "description": {
+          "offset": 3566320,
+          "text": "A waist bag that is perfect for carrying\nsmall, easy-to-access items. ",
+          "raw_hex": "41207761697374206261672074686174206973207065726665637420666f72206361727279696e670a736d616c6c2c20656173792d746f2d616363657373206974656d732e20",
+          "pointer_offset": 2959080
+        },
+        "model": {
+          "offset": 3566400,
+          "text": "ITEM_0134_WAISTPORCH.IMD",
+          "raw_hex": "4954454d5f303133345f5741495354504f5243482e494d44",
+          "pointer_offset": 2959104
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2959060,
+      "fields": {
+        "name": {
+          "offset": 3560976,
+          "pointer_offset": 2957156,
+          "source_en_offset": 3566304,
+          "source_en_pointer_offset": 2959076
+        },
+        "description": {
+          "offset": 3560992,
+          "pointer_offset": 2957160,
+          "source_en_offset": 3566320,
+          "source_en_pointer_offset": 2959080
+        }
+      },
+      "target_en": {
+        "name": "Waist Pouch",
+        "description": "A pouch worn at the waist, perfect for storing small items."
+      },
+      "reason": "Имя отражает ウエスト; easy-to-access отсутствует в JP.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0035",
+      "item_id": 35,
+      "global_table_index": 151,
+      "category": 3,
+      "model": "item_0035_BAR.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2958204,
+      "jp": {
+        "name": "バール",
+        "description": "テコの原理を利用して\n物をこじ開けたりする道具"
+      },
+      "source_en": {
+        "name": "Crowbar",
+        "description": "A tool used for pulling nails, but can\nalso be used to open broken doors, etc."
+      },
+      "jp_record": {
+        "index": 151,
+        "item_id": 35,
+        "category": 3,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2958204,
+        "name": {
+          "offset": 3562376,
+          "text": "バール",
+          "raw_hex": "836f815b838b",
+          "pointer_offset": 2958220
+        },
+        "description": {
+          "offset": 3562384,
+          "text": "テコの原理を利用して\n物をこじ開けたりする道具",
+          "raw_hex": "8365835282cc8cb4979d82f09798977082b582c40a95a882f082b182b68a4a82af82bd82e882b782e993b98bef",
+          "pointer_offset": 2958224
+        },
+        "model": {
+          "offset": 3562432,
+          "text": "item_0035_BAR.imd",
+          "raw_hex": "6974656d5f303033355f4241522e696d64",
+          "pointer_offset": 2958248
+        }
+      },
+      "source_en_record": {
+        "index": 151,
+        "item_id": 35,
+        "category": 3,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2960124,
+        "name": {
+          "offset": 3567912,
+          "text": "Crowbar",
+          "raw_hex": "43726f77626172",
+          "pointer_offset": 2960140
+        },
+        "description": {
+          "offset": 3567920,
+          "text": "A tool used for pulling nails, but can\nalso be used to open broken doors, etc.",
+          "raw_hex": "4120746f6f6c207573656420666f722070756c6c696e67206e61696c732c206275742063616e0a616c736f206265207573656420746f206f70656e2062726f6b656e20646f6f72732c206574632e",
+          "pointer_offset": 2960144
+        },
+        "model": {
+          "offset": 3568000,
+          "text": "item_0035_BAR.imd",
+          "raw_hex": "6974656d5f303033355f4241522e696d64",
+          "pointer_offset": 2960168
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2960124,
+      "fields": {
+        "name": {
+          "offset": 3562376,
+          "pointer_offset": 2958220,
+          "source_en_offset": 3567912,
+          "source_en_pointer_offset": 2960140
+        },
+        "description": {
+          "offset": 3562384,
+          "pointer_offset": 2958224,
+          "source_en_offset": 3567920,
+          "source_en_pointer_offset": 2960144
+        }
+      },
+      "target_en": {
+        "name": "Crowbar",
+        "description": "A tool that uses leverage to pry things open."
+      },
+      "reason": "US добавляет nails/broken doors, JP объясняет принцип рычага.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0407",
+      "item_id": 407,
+      "global_table_index": 292,
+      "category": 14,
+      "model": "ITEM_0407_COMPASS.imd",
+      "model_source_files": [
+        "M1_03_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2968920,
+      "jp": {
+        "name": "トロットビークルコンパス",
+        "description": "自動車と同じ時代に作られた歩く乗り物の\n形をしたコンパス"
+      },
+      "source_en": {
+        "name": "Steambot Compass",
+        "description": "A compass crafted after the heroic \nvideo game character, Steambot."
+      },
+      "jp_record": {
+        "index": 292,
+        "item_id": 407,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2968920,
+        "name": {
+          "offset": 3574656,
+          "text": "トロットビークルコンパス",
+          "raw_hex": "8367838d836283678372815b834e838b8352839383708358",
+          "pointer_offset": 2968936
+        },
+        "description": {
+          "offset": 3574688,
+          "text": "自動車と同じ時代に作られた歩く乗り物の\n形をしたコンパス",
+          "raw_hex": "8ea993ae8ed482c693af82b68e9e91e382c98dec82e782ea82bd95e082ad8fe682e895a882cc0a8c6082f082b582bd8352839383708358",
+          "pointer_offset": 2968940
+        },
+        "model": {
+          "offset": 3574752,
+          "text": "ITEM_0407_COMPASS.imd",
+          "raw_hex": "4954454d5f303430375f434f4d504153532e696d64",
+          "pointer_offset": 2968964
+        }
+      },
+      "source_en_record": {
+        "index": 292,
+        "item_id": 407,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2970840,
+        "name": {
+          "offset": 3581872,
+          "text": "Steambot Compass",
+          "raw_hex": "537465616d626f7420436f6d70617373",
+          "pointer_offset": 2970856
+        },
+        "description": {
+          "offset": 3581904,
+          "text": "A compass crafted after the heroic \nvideo game character, Steambot.",
+          "raw_hex": "4120636f6d70617373206372616674656420616674657220746865206865726f6963200a766964656f2067616d65206368617261637465722c20537465616d626f742e",
+          "pointer_offset": 2970860
+        },
+        "model": {
+          "offset": 3581984,
+          "text": "ITEM_0407_COMPASS.imd",
+          "raw_hex": "4954454d5f303430375f434f4d504153532e696d64",
+          "pointer_offset": 2970884
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2970840,
+      "fields": {
+        "name": {
+          "offset": 3574656,
+          "pointer_offset": 2968936,
+          "source_en_offset": 3581872,
+          "source_en_pointer_offset": 2970856
+        },
+        "description": {
+          "offset": 3574688,
+          "pointer_offset": 2968940,
+          "source_en_offset": 3581904,
+          "source_en_pointer_offset": 2970860
+        }
+      },
+      "target_en": {
+        "name": "Trot Vehicle Cmp.",
+        "description": "A compass shaped like a walking vehicle created in the same era as the automobile."
+      },
+      "reason": "Восстановлено описание JP вместо US heroic video game character; Trot Vehicle — проектное написание катаканы, не официальное утверждение.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0408",
+      "item_id": 408,
+      "global_table_index": 293,
+      "category": 14,
+      "model": "ITEM_0408_COMPASS.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2968996,
+      "jp": {
+        "name": "釣り人のコンパス",
+        "description": "富坂平野を流れる羽代川の上流で見られる\n釣り人の形をしたコンパス"
+      },
+      "source_en": {
+        "name": "Fisherman Compass",
+        "description": "A compass designed after a beloved\nand cherished pastime."
+      },
+      "jp_record": {
+        "index": 293,
+        "item_id": 408,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2968996,
+        "name": {
+          "offset": 3574784,
+          "text": "釣り人のコンパス",
+          "raw_hex": "92de82e8906c82cc8352839383708358",
+          "pointer_offset": 2969012
+        },
+        "description": {
+          "offset": 3574816,
+          "text": "富坂平野を流れる羽代川の上流で見られる\n釣り人の形をしたコンパス",
+          "raw_hex": "95788de295bd96ec82f097ac82ea82e9894891e390ec82cc8fe397ac82c58ca982e782ea82e90a92de82e8906c82cc8c6082f082b582bd8352839383708358",
+          "pointer_offset": 2969016
+        },
+        "model": {
+          "offset": 3574880,
+          "text": "ITEM_0408_COMPASS.imd",
+          "raw_hex": "4954454d5f303430385f434f4d504153532e696d64",
+          "pointer_offset": 2969040
+        }
+      },
+      "source_en_record": {
+        "index": 293,
+        "item_id": 408,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2970916,
+        "name": {
+          "offset": 3582016,
+          "text": "Fisherman Compass",
+          "raw_hex": "4669736865726d616e20436f6d70617373",
+          "pointer_offset": 2970932
+        },
+        "description": {
+          "offset": 3582048,
+          "text": "A compass designed after a beloved\nand cherished pastime.",
+          "raw_hex": "4120636f6d706173732064657369676e656420616674657220612062656c6f7665640a616e64206368657269736865642070617374696d652e",
+          "pointer_offset": 2970936
+        },
+        "model": {
+          "offset": 3582112,
+          "text": "ITEM_0408_COMPASS.imd",
+          "raw_hex": "4954454d5f303430385f434f4d504153532e696d64",
+          "pointer_offset": 2970960
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2970916,
+      "fields": {
+        "name": {
+          "offset": 3574784,
+          "pointer_offset": 2969012,
+          "source_en_offset": 3582016,
+          "source_en_pointer_offset": 2970932
+        },
+        "description": {
+          "offset": 3574816,
+          "pointer_offset": 2969016,
+          "source_en_offset": 3582048,
+          "source_en_pointer_offset": 2970936
+        }
+      },
+      "target_en": {
+        "name": "Fisherman Compass",
+        "description": "A compass shaped like a fisherman seen upstream on the Haneshiro River, which flows through the Tomisaka Plain."
+      },
+      "reason": "US опускает географию; восстановлены JP места с проектными чтениями словаря.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    },
+    {
+      "key": "ITEM_0409",
+      "item_id": 409,
+      "global_table_index": 294,
+      "category": 14,
+      "model": "ITEM_0409_COMPASS.imd",
+      "model_source_files": [
+        "M1_04_00.BIN"
+      ],
+      "source_path": "extracted/jp/disc/SLPS_256.06",
+      "record_offset": 2969072,
+      "jp": {
+        "name": "ジェットスキーコンパス",
+        "description": "躍動感あふれるジェットスキーヤーのフィ\nギュア　コンパスにもなる優れもの"
+      },
+      "source_en": {
+        "name": "Jet Ski Compass",
+        "description": "A compass designed after a widely \npopular water activity. "
+      },
+      "jp_record": {
+        "index": 294,
+        "item_id": 409,
+        "category": 14,
+        "source_file": "SLPS_256.06",
+        "record_offset": 2969072,
+        "name": {
+          "offset": 3574912,
+          "text": "ジェットスキーコンパス",
+          "raw_hex": "83578346836283678358834c815b8352839383708358",
+          "pointer_offset": 2969088
+        },
+        "description": {
+          "offset": 3574944,
+          "text": "躍動感あふれるジェットスキーヤーのフィ\nギュア　コンパスにもなる優れもの",
+          "raw_hex": "96f493ae8ab482a082d382ea82e983578346836283678358834c815b8384815b82cc837483420a834d838583418140835283938370835882c982e082c882e9974482ea82e082cc",
+          "pointer_offset": 2969092
+        },
+        "model": {
+          "offset": 3575024,
+          "text": "ITEM_0409_COMPASS.imd",
+          "raw_hex": "4954454d5f303430395f434f4d504153532e696d64",
+          "pointer_offset": 2969116
+        }
+      },
+      "source_en_record": {
+        "index": 294,
+        "item_id": 409,
+        "category": 14,
+        "source_file": "SLUS_215.01",
+        "record_offset": 2970992,
+        "name": {
+          "offset": 3582144,
+          "text": "Jet Ski Compass",
+          "raw_hex": "4a657420536b6920436f6d70617373",
+          "pointer_offset": 2971008
+        },
+        "description": {
+          "offset": 3582160,
+          "text": "A compass designed after a widely \npopular water activity. ",
+          "raw_hex": "4120636f6d706173732064657369676e6564206166746572206120776964656c79200a706f70756c61722077617465722061637469766974792e20",
+          "pointer_offset": 2971012
+        },
+        "model": {
+          "offset": 3582224,
+          "text": "ITEM_0409_COMPASS.imd",
+          "raw_hex": "4954454d5f303430395f434f4d504153532e696d64",
+          "pointer_offset": 2971036
+        }
+      },
+      "source_en_path": "extracted/undub/disc/SLUS_215.01",
+      "source_en_record_offset": 2970992,
+      "fields": {
+        "name": {
+          "offset": 3574912,
+          "pointer_offset": 2969088,
+          "source_en_offset": 3582144,
+          "source_en_pointer_offset": 2971008
+        },
+        "description": {
+          "offset": 3574944,
+          "pointer_offset": 2969092,
+          "source_en_offset": 3582160,
+          "source_en_pointer_offset": 2971012
+        }
+      },
+      "target_en": {
+        "name": "Jet Ski Compass",
+        "description": "A dynamic figurine of a jet skier that doubles as a compass."
+      },
+      "reason": "US обобщает до popular water activity; восстановлены фигурка и двойное назначение.",
+      "availability_status": "model_candidate",
+      "meaning_status": "draft",
+      "author_meaning_status": "checked_against_JP",
+      "field_meaning_status": {
+        "name": "draft",
+        "description": "draft"
+      },
+      "build_status": "not_integrated",
+      "runtime_verified": false
+    }
+  ],
+  "documents": [],
+  "external_item_dependencies": [
+    {
+      "key": "ITEM_0051",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Disposable Warmer",
+        "description": "A convenient disposable warmer that prevents BT from decreasing for a while."
+      },
+      "availability_status": "model_candidate_in_S02_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0059",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Saucepan",
+        "description": "A saucepan, an essential cooking utensil."
+      },
+      "availability_status": "model_candidate_in_S02_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0178",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Udon",
+        "description": "Udon with a broth that makes all the difference. Restores large amounts of BT continuously for a while. Requires cooking."
+      },
+      "availability_status": "model_candidate_in_S02_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0189",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Gas Canister",
+        "description": "Supplies fuel for lighting a portable stove when fitted to it."
+      },
+      "availability_status": "model_candidate_in_S02_no_pickup_proof"
+    },
+    {
+      "key": "ITEM_0512",
+      "source": "translation/chapter1/resource_item_candidates.json",
+      "target_en": {
+        "name": "Black Sunglasses",
+        "description": "A pair of expensive-looking sunglasses with UV-protective lenses."
+      },
+      "availability_status": "model_candidate_in_S02_no_pickup_proof"
+    }
+  ],
+  "open_questions": [
+    "Получение, применение и доступность кандидатов требуют привязки к игровым ID.",
+    "Для cooking общих ELF prompts см. common-dependencies.json; предметы с общей drink model не доказаны доступными.",
+    "Среди назначенных19 кандидатов нет читаемого документа; это не доказательство отсутствия других документов в сцене."
+  ],
+  "inventory_ui": [
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344570",
+      "record_offset": 3425648,
+      "offset": 3686640,
+      "pointer_offsets": [
+        3425652
+      ],
+      "jp": "追加する",
+      "jp_raw_hex": "92c789c182b782e9",
+      "record_flags": 16973823,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Add.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped",
+      "meaning_status": "draft",
+      "reason": "Общий выбор cooking, вызывается из S02; JP прямой перевод.",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_path": "extracted/jp/disc/SLPS_256.06"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344590",
+      "record_offset": 3425680,
+      "offset": 3686656,
+      "pointer_offsets": [
+        3425684
+      ],
+      "jp": "やめておく",
+      "jp_raw_hex": "82e282df82c482a882ad",
+      "record_flags": 16973823,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Leave it.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped",
+      "meaning_status": "draft",
+      "reason": "Общий выбор cooking, вызывается из S02; JP прямой перевод. S04-R11: синхронизировано с общим exact ELF-key; не утверждается отмена всей готовки.",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_path": "extracted/jp/disc/SLPS_256.06"
+    },
+    {
+      "file": "SLPS_256.06",
+      "key": "SLPS_256.06:record@0x00344610",
+      "record_offset": 3425808,
+      "offset": 3686776,
+      "pointer_offsets": [
+        3425812
+      ],
+      "jp": "料理する",
+      "jp_raw_hex": "97bf979d82b782e9",
+      "record_flags": 16973823,
+      "classification_status": "candidate_includes_possible_debug_placeholders_or_false_positives",
+      "source_cstring_boundary": true,
+      "target_en": "Cook.",
+      "source_en": null,
+      "source_en_pair_status": "not_mapped",
+      "meaning_status": "draft",
+      "reason": "Общий выбор cooking, вызывается из S02; JP прямой перевод.",
+      "build_status": "not_integrated",
+      "runtime_verified": false,
+      "source_path": "extracted/jp/disc/SLPS_256.06"
+    }
+  ]
+}

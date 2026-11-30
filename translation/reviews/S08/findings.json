@@ -1,0 +1,255 @@
+{
+  "segment": "S08",
+  "reviewer": "/root/reviewer",
+  "date": "2026-11-28",
+  "status": "full_manual_review_completed_findings_resolved_layout_and_context_pending",
+  "findings": [
+    {
+      "id": "S08-R01",
+      "keys": [
+        "MES_02_01_00_115_EVE",
+        "MES_02_01_00_116_EVE",
+        "MES_02_01_00_139_EVE",
+        "MES_02_01_00_104_EVE",
+        "MES_02_01_00_069_EVE",
+        "M2_01_00.BIN:record@0x00024F70"
+      ],
+      "jp": [
+        "お兄ちゃん？",
+        "…お兄ちゃん？　いるんでしょう？",
+        "お兄ちゃん？　どうしたの…？",
+        "お兄ちゃん！！",
+        "お兄ちゃん！？",
+        "お兄ちゃん…\nどうしてこんなことに…"
+      ],
+      "current_en": [
+        "Brother?",
+        "...Brother? You're in here, aren't you?",
+        "Brother? What's wrong...?",
+        "Brother!!",
+        "Brother!?",
+        "Why...?\nHow could this happen to you...?"
+      ],
+      "suggested_en": [
+        "Big bro?",
+        "...Big bro? You're in here, aren't you?",
+        "Big bro? What's wrong...?",
+        "Big bro!!",
+        "Big bro!?",
+        "Big bro...\nHow could this happen to you...?"
+      ],
+      "reason_ru": "Brother как непосредственное обращение звучит формально/неестественно. Big bro сохраняет реальное старшинство и ласковоеお兄ちゃん, не добавляя Satoshi/David доJPподписи. Оттенок детскости — культурный компромисс, но не противоречит воспоминаниям о детстве/подарку и уязвимому тону сцены. Bro разговорнее и может звучать панибратски. Referent my brother в повествовании оставляем; это не глобальная замена неродственныхお兄ちゃん издругих сцен. В24F70 восстанавливается именно оклик вместо добавленного Why.",
+      "category": "address_and_editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    },
+    {
+      "id": "S08-R02",
+      "keys": [
+        "MES_02_01_00_076_EVE"
+      ],
+      "jp": "韮沢署のものです\n通報がありましたが　大丈夫ですか？",
+      "current_en": "Nirasawa Police Station.\nWe received a call. Is everything all right?",
+      "suggested_en": "I'm from Nirasawa Police Station.\nWe received a call. Is everything all right?",
+      "reason_ru": "韮沢署のものです — представление полицейского. Изолированное название Nirasawa Police Station звучит как телефонный ответ учреждения; полное представление естественно и сохраняет его принадлежность станции, без нового звания/имени.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    },
+    {
+      "id": "S08-R03",
+      "keys": [
+        "MES_02_02_00_364_EVE"
+      ],
+      "jp": "お願い！　\nもう一度ちゃんと調べて！",
+      "current_en": "Please!\nInvestigate it properly one more time!",
+      "suggested_en": "Please!\nTake another thorough look at the case!",
+      "reason_ru": "Investigate it properly one more time — заметная калька отчаянной просьбыもう一度ちゃんと調べて. Новая редакция сохраняет повторную тщательную проверку, не добавляет требования найти конкретного убийцу изUS.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    },
+    {
+      "id": "S08-R04",
+      "keys": [
+        "MES_02_02_00_445_EVE"
+      ],
+      "jp": "ふう…　助かった　このままここに\n取り残されていたらと思うと…",
+      "current_en": "Whew... I'm saved. Just thinking what would have\nhappened if I'd been left here...",
+      "suggested_en": "Whew... You saved me. To think what would've\nhappened if I'd been left here...",
+      "reason_ru": "I am saved и Just thinking what would have — буквальные конструкции. You saved me передаёт助かった в ветви уже совершённого спасения; оборванное представление оставления на месте сохраняется, новая судьба/обещание не добавлены.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    },
+    {
+      "id": "S08-R05",
+      "keys": [
+        "MES_02_02_00_449_EVE"
+      ],
+      "jp": "ん？　…カギがない\nそのあたりに、カギ束がないか？",
+      "current_en": "Huh? ...My keys are gone.\nIs there a bunch of keys around here?",
+      "suggested_en": "Huh? ...My keys are gone.\nHave you seen a key ring around here?",
+      "reason_ru": "Is there a bunch of keys around here понятно, но звучит как вопрос о существовании случайной связки. Это поиск потерянной связки; удачныйUS key ring уместно сохранить, согласовав с названиемITEM0337.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    },
+    {
+      "id": "S08-R06",
+      "keys": [
+        "MES_02_02_00_426_EVE"
+      ],
+      "jp": "犯罪者は凶悪なやつほどそういうんだ！",
+      "current_en": "The worse the criminal,\nthe more they say that!",
+      "suggested_en": "That's exactly what the worst criminals say!",
+      "reason_ru": "The worse the criminal, the more they say that — калька обобщающего обвинения. Сохранить резкое презрение и связь с предыдущим отрицанием вины, не добавляя обещания повторного убийства изUS.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    },
+    {
+      "id": "S08-R07",
+      "keys": [
+        "MES_02_02_00_469_EVE"
+      ],
+      "jp": "羽代川が決壊したからって\nこの地区に避難勧告が出るものなのか？",
+      "current_en": "Would the Haneshiro River bursting its banks\nreally mean an evacuation advisory for this area?",
+      "suggested_en": "Did they really issue an evacuation advisory for this area\njust because the Haneshiro River burst its banks?",
+      "reason_ru": "Would the river bursting its banks really mean an advisory — тяжёлая номинализация в устном разговоре. Новая редакция сохраняет сомнение полицейского и именноadvisory, не превращая勧告 вmandatory order и не подменяя разговор жалобойUSнаохрану заключённых.",
+      "category": "editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    },
+    {
+      "id": "S08-R08",
+      "keys": [
+        "M2_02_00.BIN:record@0x000527C0"
+      ],
+      "jp": "厳重にカギがかけられているわ",
+      "current_en": "It's tightly locked.",
+      "suggested_en": "It's securely locked.",
+      "reason_ru": "Tightly locked — неестественная буквальная конструкция; securely передаёт厳重 и не добавляет тип замка или способ открытия.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    },
+    {
+      "id": "S08-R09",
+      "keys": [
+        "MES_02_02_00_474_EVE"
+      ],
+      "jp": "これで、被害者はやられ損だよ　刑期を\n終えたらおまえはまた自由になるんだからな",
+      "current_en": "The victim gets nothing out of this.\nOnce you've served your sentence, you'll be free again.",
+      "suggested_en": "So the victim gets a raw deal.\nOnce you've served your sentence, you'll be free again.",
+      "reason_ru": "The victim gets nothing out of this звучит буквально, как ожидание выгоды. やられ損 — несправедливый исход для жертвы при будущем освобождении преступника. Raw deal сохраняет озлобленное сравнение, без оскорбления самой задержанной изUS.",
+      "category": "editorial",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    },
+    {
+      "id": "S08-R10",
+      "keys": [
+        "ITEM_0338:read"
+      ],
+      "jp": "＜２０１０年下半期　事件簿＞　\n\n【ひったくり犯人を逮捕】\n\n　９月２日午後８時２０分頃\n韮沢区の路上で近くに住む\n飲食店経営者の女性が\n背後から自転車に乗った男に\n持っていた手提げバッグを\nひったくられる事件が\n発生しました。\n  女性がバッグを放さないため\n男は女性を路上に押え込み\nバッグを奪って逃走し\n女性の頭に１週間のけがを\n負わせました。\n男は通りかかった会社員と\n通報で駆けつけた韮沢署の\n警察官に取り押さえられ\n強盗致傷罪で逮捕しました\n\n\n【不法就労者を強制送還】\n\n　１０月１７日\n県入国管理局と韮沢署は\n合同で摘発を行い\n中央区の飲食店で不法に\nホステスとして働いていた\n外国人１０名を検挙し\n強制送還しました。\n\n\n【拳銃発砲犯人を逮捕】\n\n　１１月４日午後９時４０分頃\n梅川区のマンション\nオレンジハイツ梅川入口に\n銃弾３発が撃ち込まれる事件が\n発生しました。\n　韮沢署では犯罪対策第四課の\n応援を得て直に署長指揮による\n捜査をしていたところ\n\n広域暴力団に所属する幹部組員\n（４１歳）が容疑者として\n浮上しました。\n　その暴力団に拳銃発砲犯人を\n出頭させるよう警告したところ\n翌５日幹部組員が\n自動式拳銃１丁と弾４発を\n所持し出頭したことから\n同人を逮捕しました。\n\n\n【架空請求で恐喝４人を逮捕】\n\n　１２月１５日韮沢署は\n債権回収機構を装ってサイトの\n利用料金を架空請求し\n市内在住の会社員から現金を\n脅し取ったとして４名を\n恐喝罪で逮捕しました。\n　容疑者らは主犯格の男により\n新聞の広告欄を通じて集められ\n実行犯役を担当し主犯格から\n渡された携帯電話・預金通帳・\nマニュアルそして個人名簿を\n元に本事件を実行しました。　\n　その際「サイトの利用料金を\n支払わないと家に押しかけ\n会社も辞めさせるぞ」\nと電話で被害者を脅迫し\n現金１６万２千円を\n振り込ませたものです。\n\n",
+      "current_en": "Crime File: Second Half of 2010\n\nPurse-Snatching Suspect Arrested\n\nAt around 8:20 p.m. on September 2, a woman who lived nearby and ran a restaurant was walking along a street in Nirasawa Ward when a man on a bicycle approached from behind and snatched her handbag.\n\nWhen the woman would not let go of the bag, the man held her down on the street, took it and fled, leaving her with head injuries requiring one week to heal. A passing office worker and officers from Nirasawa Police Station who responded to the call subdued the man and arrested him for robbery causing injury.\n\nIllegal Workers Deported\n\nOn October 17, the prefectural immigration bureau and Nirasawa Police Station conducted a joint raid. Ten foreign nationals working illegally as hostesses at a restaurant in Chuo Ward were detained and deported.\n\nGunman Arrested\n\nAt around 9:40 p.m. on November 4, three shots were fired into the entrance of Orange Heights Umekawa, an apartment building in Umekawa Ward.\n\nNirasawa Police Station investigated under the station chief's direct command, with assistance from the Fourth Crime Control Division. A senior member of a wide-area crime syndicate, aged 41, emerged as a suspect.\n\nThe syndicate was warned to have the gunman turn himself in. On November 5, the senior member surrendered with an automatic pistol and four rounds of ammunition, and was arrested.\n\nFour Arrested for Extortion Through False Billing\n\nOn December 15, Nirasawa Police Station arrested four people for extortion. Posing as a debt collection organization, they made false claims for website usage fees and extorted cash from an office worker living in the city.\n\nThe suspects were recruited by the ringleader through a newspaper advertisement to carry out the crime. They used mobile phones, bankbooks, a manual and a list of personal details supplied by the ringleader.\n\nThey threatened the victim by telephone, saying, \"If you don't pay the website fees, we'll come to your house and make you quit your job.\" They forced the victim to transfer 162,000 yen.",
+      "suggested_en": {
+        "heading_before": "Purse-Snatching Suspect Arrested",
+        "heading_after": "Purse Snatcher Arrested",
+        "remove_unstated_walking": "At around 8:20 p.m. on September 2, a woman who lived nearby and ran a restaurant was on a street in Nirasawa Ward when a man on a bicycle approached from behind and snatched her handbag.",
+        "list_before": "a list of personal details",
+        "list_after": "a list of names",
+        "optional_naturalness_before": "a wide-area crime syndicate",
+        "optional_naturalness_after": "a crime syndicate active across a wide area"
+      },
+      "reason_ru": "犯人 в заголовке не содержит добавленногоsuspect (сравнить такоеже犯人/Gunman в другом деле). 路上で задаёт место, но не утверждает, что женщина шла; walking along — лишнее действие. 個人名簿 — список имён, не неопределённый набор личных подробностей. Wide-area — буквальный тяжёлый эпитет: естественная перифраза не должна добавлять designated/nationwide. Все остальные числа/даты/участники и детали прочитаны полностью; сокращать ради419байт нельзя.",
+      "category": "document_meaning_and_editorial",
+      "priority": "medium",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    },
+    {
+      "id": "S08-R11",
+      "keys": [
+        "ITEM_0339:read"
+      ],
+      "jp": "【[PIL,2]聡殺害事件】\n【捜査報告書】\n\n　　２０１０年１２月２４日\n\n　韮沢警察署捜査第二課　\n　　警部補　秋本　茂　作成\n\n　韮沢警察署長\n　　警視　　山本　道則　殿\n\n\n－[PIL,2][PIF,2]取調報告－\n\n　容疑者[PIL,2][PIF,2]は\n精神が安定していないためか\nこちらの質問に全く応じず\n黙秘を繰り返し兄である\n[PIL,2]聡の殺害を認める\n供述は取れておりません\n\n\n\n－[PIL,2]聡宅現場検証報告－\n\n　本日午後１時３分から\n[PIL,2]聡宅の現場検証を開始\n数点の証拠物を確認できました\n特に凶器であるナイフと\n[PIL,2]聡が着用していた衣服\nから指紋が検出されましたので\n鑑識に渡し容疑者の指紋との\n同一性の確認を急いでおります",
+      "current_en": "[PIL,2] Satoshi Murder Case\nInvestigation Report\n\nDecember 24, 2010\n\nPrepared by Assistant Inspector Shigeru Akimoto\nSecond Investigation Division, Nirasawa Police Station\n\nTo Superintendent Michinori Yamamoto\nChief of Nirasawa Police Station\n\nInterrogation Report: [PIL,2] [PIF,2]\n\nThe suspect, [PIL,2] [PIF,2], perhaps due to an unstable mental state, has not answered any of our questions and continues to remain silent. We have not obtained a statement admitting to the murder of her brother, [PIL,2] Satoshi.\n\nScene Examination Report: [PIL,2] Satoshi's Residence\n\nAn examination of [PIL,2] Satoshi's residence began today at 1:03 p.m. Several pieces of evidence were identified. In particular, fingerprints were found on the knife used as the murder weapon and on the clothing worn by [PIL,2] Satoshi. These have been handed over to forensics, and we are working urgently to establish whether they match the suspect's fingerprints.",
+      "suggested_en": {
+        "replace": "Prepared by Assistant Inspector Shigeru Akimoto",
+        "with": "Prepared by Assistant Police Inspector Shigeru Akimoto"
+      },
+      "reason_ru": "Полная проектная передача警部補 уточняет сокращённоеAssistant Inspector. NPAтаблица2024показывает прежнееAssistant Police Inspector и новоеInspector; это не прямое доказательство официальногоENв2010. Не модернизировать дату действия автоматически. 警視/Superintendent подтверждён в обеих колонках; stationchief — отдельная должность. Убийство/допрос/пальцевые отпечатки на одежде воспроизведены точноJP, даже если подробность выглядит необычной.",
+      "category": "rank_terminology_decision",
+      "priority": "low",
+      "status": "resolved_verified",
+      "resolution": "coordinator_change_accepted_after_independent_JP_recheck",
+      "recheck": "translation/reviews/S08/recheck.json"
+    }
+  ],
+  "context_questions": [
+    {
+      "keys": [
+        "M2_02_00.BIN:record@0x000526C0"
+      ],
+      "jp": "このロッカー　カギがついてないわ",
+      "note_ru": "カギがついてない допускает отсутствие замка или прикреплённого ключа. No lock естественно при следующем вариантеOpen it, но точная конструкция шкафчика безсцены не доказана. Это не установленная ошибка; не повышать визуальную привязку.",
+      "status": "object_context_pending"
+    },
+    {
+      "keys": [
+        "ITEM_0339:read"
+      ],
+      "jp": "[PIL,2]聡 / [PIL,2][PIF,2]",
+      "note_ru": "В формальном JPотчёте сохранён порядокфамилия/имя для динамических полей, командыPIL/PIF не переставлены. LiteralSatoshi послеPIL соответствует японскому полному имени, тогдакакS07обычнаяфразаиспользуетSatoshi[PIL]. Прианглийскойредактуре учитывать регистр документа; не менять последовательность команд молча.",
+      "status": "name_order_register_recorded"
+    },
+    {
+      "keys": [
+        "Satoshi",
+        "Umekawa",
+        "Chuo",
+        "Gen-san",
+        "Genzo Tamura",
+        "Michinori Yamamoto",
+        "Fourth Crime Control Division",
+        "Second Investigation Division"
+      ],
+      "jp": "聡 / 梅川 / 中央 / 源さん / 田村源三 / 山本道則 / 犯罪対策第四課 / 捜査第二課",
+      "note_ru": "Проектные чтения и буквальные названия вымышленной структуры, не официальные подтверждения. Shigeru Akimoto/Saya Naruse сверены с текущимnames.csv. ДокументNPAподтверждает иерархию званий, а не эти имена или вымышленные подразделения.",
+      "status": "project_terms_not_official"
+    }
+  ],
+  "rank_primary_source": {
+    "url": "https://www.npa.go.jp/laws/notification/kunrei/kaikyunadonoeiyakunituite.pdf",
+    "title": "警察官及び皇宮護衛官の階級等の英訳について（通達）",
+    "date": "2024-03-29",
+    "table_page_one_based": 3,
+    "first_issue_date_recorded": "2013-03-01",
+    "support": {
+      "警視": "Superintendent in current and previous columns",
+      "警部補": "Inspector current; Assistant Police Inspector previous"
+    },
+    "limitation_ru": "Предыдущая колонка не доказывает, какой английскийофициально использовался именно в2010. Дляигрового документа выбран проектныйэквивалент без заявления об официальности2010; скриншотPDF инструментом недоступен, проверен извлечённый текст таблицы."
+  }
+}

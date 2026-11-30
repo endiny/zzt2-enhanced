@@ -1,0 +1,131 @@
+{
+  "segment": "S13",
+  "reviewer": "/root/reviewer",
+  "status": "all7edited_targets_independently_verified",
+  "date": "2026-11-28",
+  "checks": [
+    {
+      "key": "M3_02_01.BIN:MES_03_02_01_104_EVE",
+      "jp": "このままマンションに行くか、それとも\n勤め先の方に行くか、どうしようかなあ…",
+      "target_en": "Should I go on to his apartment,\nor head to his workplace instead...?",
+      "status": "resolved_verified",
+      "reason_ru": "どうしようかなあ — говорящая раздумывает, куда ей идти: このまま…行くか、それとも…行くか. Текущее are you going to меняет субъект/адресата, keep investigating добавляет продолжение расследования вместо выбора направления. US self-question соответствует JP, office расширено до workplace."
+    },
+    {
+      "key": "M3_02_00.BIN:MES_03_02_00_027_EVE",
+      "jp": "名前は？　[PIL,3][PIF,3]か！",
+      "target_en": "Your name? [PIL,3] [PIF,3], is it?!",
+      "status": "resolved_verified",
+      "reason_ru": "Императивная угроза запомнить имя не выражена в JP 名前は？…か！. Соседняя033 отдельно сообщает будущий звонок в компанию. Сохранить вопрос/сверку имени, грубый тон и JP-порядок PIL→PIF; US-порядок не копировать."
+    },
+    {
+      "key": "M3_02_00.BIN:MES_03_02_00_064_EVE",
+      "jp": "名前は？　[PIL,3][PIF,3]か！",
+      "target_en": "Your name? [PIL,3] [PIF,3], is it?!",
+      "status": "resolved_verified",
+      "reason_ru": "Императивная угроза запомнить имя не выражена в JP 名前は？…か！. Соседняя033 отдельно сообщает будущий звонок в компанию. Сохранить вопрос/сверку имени, грубый тон и JP-порядок PIL→PIF; US-порядок не копировать."
+    },
+    {
+      "key": "ITEM_0429:description",
+      "jp": "伝説のパチプロ「銀玉の狼」の象徴である\n狼のマークが刻印された銀玉のコンパス",
+      "target_en": "A silver-ball compass engraved with a wolf emblem, the symbol of the legendary pachinko pro known as the Silver Ball Wolf.",
+      "status": "resolved_verified",
+      "reason_ru": "象徴である относится к wolf emblem — символу легендарного профессионала. Used by добавляет владение/использование самой вещью, а description перестаёт прямо называть compass. Восстановить компас/гравировку/символ, не объявлять проектное прозвище официальным."
+    },
+    {
+      "key": "ITEM_0451:description",
+      "jp": "最大射程３８万キロを誇る長射程タイプの\nコンパス　通称は「シューティングスター」",
+      "target_en": "A long-range compass with a maximum firing range of 380,000 km. Nicknamed \"Shooting Star\".",
+      "status": "resolved_verified",
+      "reason_ru": "Оригинал нарочно называетコンパス с射程. Fighter подменяет предмет прототипом из US и убирает шутку про дальнобойный компас. Сохранить380000km/射程/прозвище, не дописывать модельную энциклопедию."
+    },
+    {
+      "key": "M3_01_00.BIN:MES_03_01_00_001_EVE",
+      "jp": "ああ、ジオフロンティア計画の…\nでしょう？",
+      "target_en": "Oh, the Geo Frontier Project ceremony... right?",
+      "status": "resolved_verified",
+      "reason_ru": "でしょう？ — подтверждающий вопрос в ответ000, не просто уверенное называние. Ceremony опирается на предыдущую реплику, название проекта сохраняется."
+    },
+    {
+      "key": "M3_01_00.BIN:MES_03_01_00_002_EVE",
+      "jp": "確か、韮沢ジオセクションでやってるって\nテレビで言ってたよ",
+      "target_en": "If I remember right, they said on TV\nit's being held at Nirasawa Geo Section.",
+      "status": "resolved_verified",
+      "reason_ru": "確か отмечает вспоминаемую информацию/неуверенность, потерянную в категорическом They said. やってる в этой сцене — идёт/проводится, не обязательно ещё будущая церемония. Не добавлять конкретный выпуск новостей или Grand Opening из US."
+    }
+  ],
+  "all370_JP_unchanged": true,
+  "only7journaled_target_changes": true,
+  "connected_English_recheck": [
+    "M3_02_01 MES094–109: self-question104 now I;105police reply/109driver observation coherent; no added keep investigating.",
+    "M3_02_00 MES026/027/064/033: asks/recognizes name then threatens company complaint; no added remember; PIL3 beforePIF3 preserved.",
+    "M3_01 MES000–002/042–043 confirmation/recollection and separate uncertainty about governor preserved.",
+    "Item429symbol/engraving and451compass/firingrange380000km/nickname rechecked."
+  ],
+  "source_check": {
+    "segment": "S13",
+    "mes": 114,
+    "unmarked": 150,
+    "resolved_choice_calls": 19,
+    "unresolved_choice_calls": [],
+    "items": 16,
+    "documents": 0,
+    "inventory_ui": 0,
+    "global_dependencies": 0,
+    "source_hashes_and_bindings_checked": true,
+    "commands_checked": true,
+    "encoding_blockers": [],
+    "encoding_ready": true,
+    "external_items": 36,
+    "external_documents": 2,
+    "dependency_snapshot_conflicts": [],
+    "meaning_review_is_manual": true,
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "final_source_sha256": {
+    "translation/segments/S13/author_source_check.json": "9cb824b937a503ce8dfbb5f5dc8375bdbe617c3b080b41f741f09ffe5d836a79",
+    "translation/segments/S13/choice-extension-evidence.json": "92b228b641e27f7f92fe539a464f630d3edd64a70d8306e71189b49b295fafb5",
+    "translation/segments/S13/context.md": "5e58bb8226fddf39f49465407fe963f845a59e843451dcc6512aec020400b767",
+    "translation/segments/S13/coordinator_edits.json": "feb32d481769d6faa06212a911b76efd8451310cf08feda6f6ab53aa5f32bea8",
+    "translation/segments/S13/item-scope-evidence.json": "b79d1ed55d4963bf373649509728be2a99c7efd51954abbdc403ad35b0d071df",
+    "translation/segments/S13/item-targets.tsv": "827133001314153e3aabd4fbe1658877ecc4233b2d553820c704503fa298f9b6",
+    "translation/segments/S13/items.json": "ff1a016a7aa71385142abafd8fad1585329c012b6cc3e5af30cf1370da08217c",
+    "translation/segments/S13/manifest.json": "3059d14cd38879ad4b5defe9abf124fdae2463ed10bb1fb0363a9ea41cb302ae",
+    "translation/segments/S13/mes-targets.tsv": "918826db47d03def878b58857afa300eae0ac3871103c84d8f597d66a0849a83",
+    "translation/segments/S13/prepare_draft.py": "4f4f653aa75e4210960d871e4dcb3fce994a8d0b33a09c464bbc4db12936992b",
+    "translation/segments/S13/scene-card.md": "cf706097cd6113ef94db1778501beb8e67b1f4064ff24bb09682d2df5adbc750",
+    "translation/segments/S13/scene.json": "fa3dc5ae2bcc8b3c764f3c72d0c44dc493ee7c6495ae1771818252e6562e75e5",
+    "translation/segments/S13/source-hashes.json": "b8de3323a13b87b5c95c3288ae1218549bbb180599bb9cabd63edaf7fece865d",
+    "translation/segments/S13/timing_status.json": "6152a0c935cfa1c83a13dd875091739b05ed8fa42f128ca0bb31777b478d8b85",
+    "translation/segments/S13/unmarked-targets.tsv": "d490b1abb70c6961266b9795711415599ee28d27a85cbe5fc967132c373e94ac",
+    "translation/segments/S13/unmarked.json": "2a6f6c0f780cac7cc8578e6ef72b978c13214ea03b4ebf22229853506a48aa9e",
+    "translation/segments/S02/items.json": "a753a522ab8ae2ed798ad2eb4271a312c16be42ad8d7384a7f2afc7fa9017a18",
+    "translation/segments/S01/items.json": "9720ed1bc77923e5aedf9926049daa3b58c69faf959f2efcc3e471e4911b9253",
+    "translation/segments/S08/items.json": "7bb4fb9f3d514ce110294803f94a62fb21ccdc4af037ffc11e6e69d50d2685de",
+    "translation/segments/S05/items.json": "faecf23f924959e9250f1381528dddb96b3300a70b21372b0aec4c9f70cf4c28",
+    "translation/segments/S04/items.json": "2f5576a41d63ec0ce86a6ce4c175934ad2938e7c9121a6a52845bc30b61eb3eb",
+    "translation/segments/S10/items.json": "249c73d11e3fbb2d9d8b026a63b0d3608a0228060eda5d06f4b1967f8dcff892",
+    "translation/segments/S03/items.json": "ce3d93baec6261ccbcaca34c1098250ae34fb61f5996aba1c9f18a2b1989c8ea",
+    "extracted/jp/disc/SLPS_256.06": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+    "extracted/undub/disc/SLUS_215.01": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+    "translation/glossary/chapter1_terms.json": "7983a55d93b1662c49826bab7d26eddedef0a9bc332571ff7b6b3c5cb00882cf",
+    "translation/glossary/names.csv": "555f487704e6fef68ad7b5c246b20be4c5fbd544310b363f0de529d730e9dcba",
+    "translation/glossary/places.csv": "660c5c05083853bbcfab53d3aa59c7def7a630828a97771dcd57bd6385ac3568",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_01_00.BIN": "857daec7d6bf9cc63ac3b575ab40db07b0c13a339f562bfedc90c767104eb77e",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_02_00.BIN": "b0121a3c35cdded56b6b4de74a9cc031d6402c74178cda3bbdf41b56c08a78d5",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_02_01.BIN": "3956b1238f32aff16ab71c988a4c85abf5b461180e5a5246884be60e03df8616",
+    "extracted/jp/archives/ROOT/OVERLAY/DISC/M3_03_00.BIN": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_01_00.BIN": "1d0479eb96aa467f129ab711f3196e4672d657f3a4951e26049598b32e18e199",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_02_00.BIN": "86c95d93ae4f1bfdfdfce7d50e965efe04a7b1caef74459ce9369ad9defc23b6",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_02_01.BIN": "6474095fdd444d5fa724da65b91e2a57ad0a8ba7def7b544a7474d4257b91724",
+    "extracted/undub/archives/ROOT/OVERLAY/DISC/M3_03_00.BIN": "d8a90bed0b41911fab2246e2099b39559c31746df0cabe69cd9d9a773a1d5a78"
+  },
+  "canonical_JP_target_sha256": "a5d668e7723051a3a931ebf8a0643d51127182de427283094b317829dc920515",
+  "context_questions_retained": true,
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false
+}

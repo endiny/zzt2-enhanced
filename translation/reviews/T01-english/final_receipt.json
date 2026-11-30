@@ -1,0 +1,55 @@
+{
+  "segment": "T01",
+  "reviewer": "/root/author_u independent nativeEnglishstage",
+  "author": "author_t01",
+  "status": "356English_read7edits_JP_rechecked_chained_to_C_fullJP_review",
+  "counts": {
+    "English_read": 356,
+    "proposed_and_rechecked_edits": 7,
+    "other_targets_unchanged": 349,
+    "full_JP_baseline_existing_context_keys": 325
+  },
+  "pending_target_findings": 0,
+  "canonical_sha256": {
+    "translation/segments/T01/scene.json": "e1a2139af17f86825412fccefc9f1e2ed73c3d975d62d959aa724f75a5914a0e",
+    "translation/segments/T01/unmarked.json": "eda7b4d0a4a599619b223c04153577f27f6a0ef34db1944624a21c29f272a86c"
+  },
+  "base_full_JP_receipt": "translation/reviews/T01/final_receipt.json",
+  "base_full_JP_receipt_sha256": "ca0b377bebfe1e37f8f30a50462ed38f0af788083e47b80afb8de8408acec913",
+  "base_full_JP_scope": {
+    "new_MES": 236,
+    "new_unmarked": 120,
+    "existing_MES_context": 185,
+    "existing_unmarked_context": 140,
+    "total_text_keys": 681,
+    "additional_external_item_fields_read": 2,
+    "resolved_target_findings": 8,
+    "changed_targets_rechecked": 9,
+    "pending_target_findings": 0,
+    "encoding_blocker_records": 32,
+    "unresolved_choice_calls": 14
+  },
+  "base_canonical_sha256": {
+    "translation/segments/T01/scene.json": "13ba6f85652a625920bf82baae6fd7b04c89756d562908b935e1955f9b3a5b7c",
+    "translation/segments/T01/unmarked.json": "39b29df92aa94f7c95d59f515ce8becfd3f80f0dbf2838b3af089193c5d7752e"
+  },
+  "root_edit_journal": "translation/segments/T01/english_edits.json",
+  "root_edit_journal_sha256": "8e7f4ff82e500e175000bc433cd91eae9bcd77863ca62bb9e45d96c4de261bbf",
+  "unchanged_authority_sha256": {
+    "translation/segments/T01/manifest.json": "07b80eadd4bf2fc891894c679f70314226c6e19bd799b6970853670e9c2c21a4",
+    "translation/segments/T01/choice-evidence.json": "a6388e37724f25d2155bf11049cc30010397bd59cd85a1b33b0b6a5cac00022d",
+    "translation/scenes/area01_banquet.json": "18a392ac5d55f575b3dff6fd4d5b78ea93d8e2f61c7c8148a00c3f21e122d015",
+    "translation/chapter1/area01_unmarked.json": "210807e6c53a7b1b036074d574b73cbf858f7da7dd5a25497cec0ac81e1bb194",
+    "translation/chapter1/area01_unmarked_shared.json": "9ea0b4d64a9b3cdd26484650830e378ffa9b7afa14407e8a7eb1f9a875c9f07b",
+    "translation/chapter1/resource_item_candidates.json": "aae9198ca19dbeff8a92db4e3cc1a0e71531ab7b443a0129b853a9e118218767"
+  },
+  "coverage": "coverage.json",
+  "findings": "findings.json",
+  "recheck": "recheck.json",
+  "source_check": "source-check-after-English.json",
+  "layout_checked": false,
+  "build_checked": false,
+  "runtime_verified": false,
+  "ISO_changed": false,
+  "note": "C receipt remains historical fullJP+9changedkeys proof at its SHA. This receipt supplies later English/7JPdelta acceptance, not a claimed repeat of681JPkeys.32glyphblockers/14unresolvedcalls and actualprofiles/buffers/timing remain open."
+}

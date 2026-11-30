@@ -1,0 +1,645 @@
+{
+  "scope": "11 direct S01 menus /28 unique option records",
+  "source_evidence_sha256": "16820493de3ea9af9c961d2a7718eb79fb92cdf64b575e9e50b106a534fde097",
+  "PO_catalog_sha256": {
+    "segments/S01/scene.po": "e840be4046af7f9468a6bd0601e3501f130207e650ddb14fc9dbd8f2d05d5561",
+    "segments/S01/unmarked.po": "dab4a05d9922f1e1f1e07aeb737b11c7d1417ca64e5f6b4236dfedaa05adbbc8"
+  },
+  "model_evidence": "choice_12918_profile_evidence.json",
+  "menus": [
+    {
+      "call_offset": 39696,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052500",
+          "record_offset": 337152,
+          "jp": "とにかく北口に向かおう",
+          "en_from_current_PO": "Anyway, let's head to the north entrance.",
+          "plain": true,
+          "bytes": 41,
+          "native_measure": 22,
+          "native_last_quad": 504,
+          "scaled_last_quad": 537
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052520",
+          "record_offset": 337184,
+          "jp": "殺人犯か…　物騒だな…",
+          "en_from_current_PO": "A murderer... That's dangerous...",
+          "plain": true,
+          "bytes": 33,
+          "native_measure": 18,
+          "native_last_quad": 408,
+          "scaled_last_quad": 433
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052540",
+          "record_offset": 337216,
+          "jp": "早く藤宮さんを助けよう",
+          "en_from_current_PO": "Let's hurry and help Fujimiya.",
+          "plain": true,
+          "bytes": 30,
+          "native_measure": 15,
+          "native_last_quad": 372,
+          "scaled_last_quad": 391
+        }
+      ],
+      "native_viewport_pixels": 528,
+      "byte_viewport_columns": 44,
+      "max_quad_right_exclusive": 537,
+      "right_margin_pixels": -9,
+      "rows": 3,
+      "rows_per_option": [
+        1,
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": false,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [
+        39696
+      ],
+      "bounded_options_candidate": false,
+      "integration_allowed": false,
+      "status": "hold"
+    },
+    {
+      "call_offset": 47028,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052620",
+          "record_offset": 337440,
+          "jp": "とにかく藤宮さんを助けて逃げる！",
+          "en_from_current_PO": "First, help Fujimiya and get out of here!",
+          "plain": true,
+          "bytes": 41,
+          "native_measure": 22,
+          "native_last_quad": 504,
+          "scaled_last_quad": 526
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052640",
+          "record_offset": 337472,
+          "jp": "優しく揺らしてみようか",
+          "en_from_current_PO": "Maybe I should shake her gently.",
+          "plain": true,
+          "bytes": 32,
+          "native_measure": 16,
+          "native_last_quad": 396,
+          "scaled_last_quad": 417
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052660",
+          "record_offset": 337504,
+          "jp": "ぶんなぐってみるか",
+          "en_from_current_PO": "Maybe I should punch her.",
+          "plain": true,
+          "bytes": 25,
+          "native_measure": 14,
+          "native_last_quad": 312,
+          "scaled_last_quad": 330
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052680",
+          "record_offset": 337536,
+          "jp": "匂いをかいでみようか",
+          "en_from_current_PO": "Maybe I should sniff her.",
+          "plain": true,
+          "bytes": 25,
+          "native_measure": 14,
+          "native_last_quad": 312,
+          "scaled_last_quad": 328
+        }
+      ],
+      "native_viewport_pixels": 528,
+      "byte_viewport_columns": 44,
+      "max_quad_right_exclusive": 526,
+      "right_margin_pixels": 2,
+      "rows": 4,
+      "rows_per_option": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": true,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [
+        48780
+      ],
+      "bounded_options_candidate": false,
+      "integration_allowed": false,
+      "status": "hold"
+    },
+    {
+      "call_offset": 48780,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052640",
+          "record_offset": 337472,
+          "jp": "優しく揺らしてみようか",
+          "en_from_current_PO": "Maybe I should shake her gently.",
+          "plain": true,
+          "bytes": 32,
+          "native_measure": 16,
+          "native_last_quad": 396,
+          "scaled_last_quad": 417
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052660",
+          "record_offset": 337504,
+          "jp": "ぶんなぐってみるか",
+          "en_from_current_PO": "Maybe I should punch her.",
+          "plain": true,
+          "bytes": 25,
+          "native_measure": 14,
+          "native_last_quad": 312,
+          "scaled_last_quad": 330
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052680",
+          "record_offset": 337536,
+          "jp": "匂いをかいでみようか",
+          "en_from_current_PO": "Maybe I should sniff her.",
+          "plain": true,
+          "bytes": 25,
+          "native_measure": 14,
+          "native_last_quad": 312,
+          "scaled_last_quad": 328
+        }
+      ],
+      "native_viewport_pixels": 384,
+      "byte_viewport_columns": 32,
+      "max_quad_right_exclusive": 417,
+      "right_margin_pixels": -33,
+      "rows": 3,
+      "rows_per_option": [
+        1,
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": false,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [
+        48780
+      ],
+      "bounded_options_candidate": false,
+      "integration_allowed": false,
+      "status": "hold"
+    },
+    {
+      "call_offset": 51508,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052860",
+          "record_offset": 338016,
+          "jp": "匂いをかいでいただけだよ",
+          "en_from_current_PO": "I was just sniffing.",
+          "plain": true,
+          "bytes": 20,
+          "native_measure": 10,
+          "native_last_quad": 252,
+          "scaled_last_quad": 265
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052880",
+          "record_offset": 338048,
+          "jp": "き、気のせいだよ",
+          "en_from_current_PO": "Y-you're imagining things.",
+          "plain": true,
+          "bytes": 26,
+          "native_measure": 13,
+          "native_last_quad": 324,
+          "scaled_last_quad": 347
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x000528A0",
+          "record_offset": 338080,
+          "jp": "あんまり可愛いのでつい…",
+          "en_from_current_PO": "You're so cute, I couldn't help myself...",
+          "plain": true,
+          "bytes": 41,
+          "native_measure": 22,
+          "native_last_quad": 504,
+          "scaled_last_quad": 531
+        }
+      ],
+      "native_viewport_pixels": 528,
+      "byte_viewport_columns": 44,
+      "max_quad_right_exclusive": 531,
+      "right_margin_pixels": -3,
+      "rows": 3,
+      "rows_per_option": [
+        1,
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": false,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [
+        51508
+      ],
+      "bounded_options_candidate": false,
+      "integration_allowed": false,
+      "status": "hold"
+    },
+    {
+      "call_offset": 62340,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052040",
+          "record_offset": 335936,
+          "jp": "きっと救助されているよ",
+          "en_from_current_PO": "I'm sure they've been rescued.",
+          "plain": true,
+          "bytes": 30,
+          "native_measure": 15,
+          "native_last_quad": 372,
+          "scaled_last_quad": 395
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052060",
+          "record_offset": 335968,
+          "jp": "じゃあ、逃げ遅れてるかもしれないね",
+          "en_from_current_PO": "Then maybe they haven't managed to get out.",
+          "plain": true,
+          "bytes": 43,
+          "native_measure": 23,
+          "native_last_quad": 528,
+          "scaled_last_quad": 568
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052080",
+          "record_offset": 336000,
+          "jp": "いいからぼくらも逃げようよ",
+          "en_from_current_PO": "Come on, let's get out of here too.",
+          "plain": true,
+          "bytes": 35,
+          "native_measure": 19,
+          "native_last_quad": 432,
+          "scaled_last_quad": 456
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x000520A0",
+          "record_offset": 336032,
+          "jp": "でも、そんなに親しい知り合いなの？",
+          "en_from_current_PO": "But are you really that close to them?",
+          "plain": true,
+          "bytes": 38,
+          "native_measure": 19,
+          "native_last_quad": 468,
+          "scaled_last_quad": 490
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x000520C0",
+          "record_offset": 336064,
+          "jp": "それって、君の大切な人なのかい？",
+          "en_from_current_PO": "Is this someone important to you?",
+          "plain": true,
+          "bytes": 33,
+          "native_measure": 18,
+          "native_last_quad": 408,
+          "scaled_last_quad": 436
+        }
+      ],
+      "native_viewport_pixels": 552,
+      "byte_viewport_columns": 46,
+      "max_quad_right_exclusive": 568,
+      "right_margin_pixels": -16,
+      "rows": 5,
+      "rows_per_option": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": false,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [
+        62340
+      ],
+      "bounded_options_candidate": false,
+      "integration_allowed": false,
+      "status": "hold"
+    },
+    {
+      "call_offset": 74816,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051B20",
+          "record_offset": 334624,
+          "jp": "いや、重傷患者が優先だ",
+          "en_from_current_PO": "No, seriously injured patients come first.",
+          "plain": true,
+          "bytes": 42,
+          "native_measure": 21,
+          "native_last_quad": 516,
+          "scaled_last_quad": 541
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051B40",
+          "record_offset": 334656,
+          "jp": "いや、ぼくが優先だ",
+          "en_from_current_PO": "No, I come first.",
+          "plain": true,
+          "bytes": 17,
+          "native_measure": 10,
+          "native_last_quad": 216,
+          "scaled_last_quad": 231
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051B60",
+          "record_offset": 334688,
+          "jp": "藤宮さんが優先だ",
+          "en_from_current_PO": "Fujimiya comes first.",
+          "plain": true,
+          "bytes": 21,
+          "native_measure": 12,
+          "native_last_quad": 264,
+          "scaled_last_quad": 286
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051B80",
+          "record_offset": 334720,
+          "jp": "この男の人の言う通りだ！",
+          "en_from_current_PO": "This man is right!",
+          "plain": true,
+          "bytes": 18,
+          "native_measure": 9,
+          "native_last_quad": 228,
+          "scaled_last_quad": 241
+        }
+      ],
+      "native_viewport_pixels": 504,
+      "byte_viewport_columns": 42,
+      "max_quad_right_exclusive": 541,
+      "right_margin_pixels": -37,
+      "rows": 4,
+      "rows_per_option": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": false,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [
+        74816
+      ],
+      "bounded_options_candidate": false,
+      "integration_allowed": false,
+      "status": "hold"
+    },
+    {
+      "call_offset": 76056,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+          "record_offset": 335008,
+          "jp": "藤宮さんの言うことはもっともだ",
+          "en_from_current_PO": "Fujimiya is right.",
+          "plain": true,
+          "bytes": 18,
+          "native_measure": 9,
+          "native_last_quad": 228,
+          "scaled_last_quad": 240
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0",
+          "record_offset": 335040,
+          "jp": "余計なことを言いやがって…",
+          "en_from_current_PO": "You just had to run your mouth...",
+          "plain": true,
+          "bytes": 33,
+          "native_measure": 18,
+          "native_last_quad": 408,
+          "scaled_last_quad": 429
+        }
+      ],
+      "native_viewport_pixels": 432,
+      "byte_viewport_columns": 36,
+      "max_quad_right_exclusive": 429,
+      "right_margin_pixels": 3,
+      "rows": 2,
+      "rows_per_option": [
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": true,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [],
+      "bounded_options_candidate": true,
+      "integration_allowed": false,
+      "status": "conditional_geometry_candidate_style_path_hold"
+    },
+    {
+      "call_offset": 99232,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00053380",
+          "record_offset": 340864,
+          "jp": "取り除いて先を急ぐ",
+          "en_from_current_PO": "Remove it and hurry on.",
+          "plain": true,
+          "bytes": 23,
+          "native_measure": 13,
+          "native_last_quad": 288,
+          "scaled_last_quad": 309
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x000533A0",
+          "record_offset": 340896,
+          "jp": "やめて別の道を探す",
+          "en_from_current_PO": "Leave it and find another way.",
+          "plain": true,
+          "bytes": 30,
+          "native_measure": 15,
+          "native_last_quad": 372,
+          "scaled_last_quad": 396
+        }
+      ],
+      "native_viewport_pixels": 360,
+      "byte_viewport_columns": 30,
+      "max_quad_right_exclusive": 396,
+      "right_margin_pixels": -36,
+      "rows": 2,
+      "rows_per_option": [
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": false,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [
+        99232
+      ],
+      "bounded_options_candidate": false,
+      "integration_allowed": false,
+      "status": "hold"
+    },
+    {
+      "call_offset": 99852,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052B60",
+          "record_offset": 338784,
+          "jp": "尋ねてみる",
+          "en_from_current_PO": "Ask.",
+          "plain": true,
+          "bytes": 4,
+          "native_measure": 2,
+          "native_last_quad": 60,
+          "scaled_last_quad": 66
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052B80",
+          "record_offset": 338816,
+          "jp": "聞いても無駄だな",
+          "en_from_current_PO": "There's no point asking.",
+          "plain": true,
+          "bytes": 24,
+          "native_measure": 12,
+          "native_last_quad": 300,
+          "scaled_last_quad": 312
+        }
+      ],
+      "native_viewport_pixels": 288,
+      "byte_viewport_columns": 24,
+      "max_quad_right_exclusive": 312,
+      "right_margin_pixels": -24,
+      "rows": 2,
+      "rows_per_option": [
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": false,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [
+        99852,
+        100476
+      ],
+      "bounded_options_candidate": false,
+      "integration_allowed": false,
+      "status": "hold"
+    },
+    {
+      "call_offset": 100476,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052B60",
+          "record_offset": 338784,
+          "jp": "尋ねてみる",
+          "en_from_current_PO": "Ask.",
+          "plain": true,
+          "bytes": 4,
+          "native_measure": 2,
+          "native_last_quad": 60,
+          "scaled_last_quad": 66
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00052B80",
+          "record_offset": 338816,
+          "jp": "聞いても無駄だな",
+          "en_from_current_PO": "There's no point asking.",
+          "plain": true,
+          "bytes": 24,
+          "native_measure": 12,
+          "native_last_quad": 300,
+          "scaled_last_quad": 312
+        }
+      ],
+      "native_viewport_pixels": 288,
+      "byte_viewport_columns": 24,
+      "max_quad_right_exclusive": 312,
+      "right_margin_pixels": -24,
+      "rows": 2,
+      "rows_per_option": [
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": false,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [
+        99852,
+        100476
+      ],
+      "bounded_options_candidate": false,
+      "integration_allowed": false,
+      "status": "hold"
+    },
+    {
+      "call_offset": 101572,
+      "options": [
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x000531C0",
+          "record_offset": 340416,
+          "jp": "こっそり開ける",
+          "en_from_current_PO": "Open it secretly.",
+          "plain": true,
+          "bytes": 17,
+          "native_measure": 10,
+          "native_last_quad": 216,
+          "scaled_last_quad": 230
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x000531E0",
+          "record_offset": 340448,
+          "jp": "堂々と開ける",
+          "en_from_current_PO": "Open it in plain sight.",
+          "plain": true,
+          "bytes": 23,
+          "native_measure": 13,
+          "native_last_quad": 288,
+          "scaled_last_quad": 301
+        },
+        {
+          "po_id": "segments/S01/unmarked::M1_02_00.BIN:record@0x00053200",
+          "record_offset": 340480,
+          "jp": "気がとがめるので開けない",
+          "en_from_current_PO": "I'd feel guilty, so I won't open it.",
+          "plain": true,
+          "bytes": 36,
+          "native_measure": 18,
+          "native_last_quad": 444,
+          "scaled_last_quad": 467
+        }
+      ],
+      "native_viewport_pixels": 432,
+      "byte_viewport_columns": 36,
+      "max_quad_right_exclusive": 467,
+      "right_margin_pixels": -35,
+      "rows": 3,
+      "rows_per_option": [
+        1,
+        1,
+        1
+      ],
+      "native_branch_and_scaled_branch_fit": false,
+      "style0_path_static_runtime_unverified": true,
+      "shared_key_failed_consumer_calls": [
+        101572
+      ],
+      "bounded_options_candidate": false,
+      "integration_allowed": false,
+      "status": "hold"
+    }
+  ],
+  "summary": {
+    "menus": 11,
+    "raw_geometry_pass": 2,
+    "candidates_after_shared_consumer_closure": 1,
+    "candidate_option_keys": [
+      "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CA0",
+      "segments/S01/unmarked::M1_02_00.BIN:record@0x00051CC0"
+    ],
+    "integration_allowed": false,
+    "style_path_proven": false,
+    "all_prompt_and_message_layouts_approved": false
+  },
+  "limits": [
+    "Static normal scene style0 path, not capture or proof of arbitrary alternate UI state.",
+    "No padding, shortening, reflow, added LF or PO edits.",
+    "Geometry failure is a conservative full-quad failure, not observed visible clipping.",
+    "Prompt/message consumers remain separately pending."
+  ]
+}

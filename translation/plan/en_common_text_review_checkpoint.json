@@ -1,0 +1,1594 @@
+{
+  "date": "2026-11-29",
+  "stage": "manual_source_review_checkpoint_not_build",
+  "segments": [
+    "G05-A",
+    "G03-W",
+    "G05-B"
+  ],
+  "new_local_entries": 120,
+  "reviewed_existing_authorities": 9,
+  "base_checkpoint": "translation/plan/en_candidate_review_checkpoint.json",
+  "base_checkpoint_sha256": "234e81792d88db91b50e0d62cf38ec3a5a23996f4359d71cca81013447133464",
+  "combined_candidate_entries": 5677,
+  "combined_unique_pointer_fields": 5674,
+  "pointer_conflicts": [],
+  "source_file_sha256": {
+    "translation/segments/G05-A/manifest.json": "18963d06786fe5a0798a788930f2a5b99a71f98b01ec82f8dbde12465cd87718",
+    "translation/segments/G05-A/acceptance.json": "5f380a27922bac7adbb894891a6c57b6e3b3ad422968fd8952ef6427377f3f12",
+    "translation/segments/G03-W/manifest.json": "f88d770366609be7375b4bb461eafe3efc4ba728e5254eac76f7b8103eff527c",
+    "translation/segments/G03-W/acceptance.json": "3ee1b2027ca84f4788deb04c0a8cc9b882f77d38996b132b09d60bdc93b35f7a",
+    "translation/segments/G05-A/names.json": "b8e2cb674bcc2bcb74f13ecf97a6e5008cdca4dad655e5281b90d856f31c2f19",
+    "translation/segments/G03-W/messages.json": "900d1d8273dcaa32d84cb36705bc3de6647df6d88c319b60cd19f633be34c3fa",
+    "translation/segments/S04/global_dependencies.json": "cb80f1086dd0de7f4c7d344bb97b66de798ff17238a1292c6961c3700504c9d8",
+    "translation/segments/G05-B/names.json": "5e59e42fde55785a303b2daaa7c77790c4f5d6c6aac53b2e421a34b98e46ad56",
+    "translation/segments/G05-B/manifest.json": "eedfa963d01f9861027f7a82ed312475e44032b715c59ea9af41d90aa740e6d0",
+    "translation/segments/G05-B/acceptance.json": "c624f96ef05a9fd11540e8d65120fc3284ffd5f6675704fdcf2d7a09c38a1866"
+  },
+  "entries": [
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_127.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176284
+      ],
+      "target_en": "Man"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_127.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176288
+      ],
+      "target_en": "Drunk Male Guest"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_127.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176292
+      ],
+      "target_en": "Drunk Male Guest"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_128.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176304
+      ],
+      "target_en": "Woman"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_128.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176308
+      ],
+      "target_en": "Female Guest Who Lost Something"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_128.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176312
+      ],
+      "target_en": "Female Guest Who Lost Something"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_129.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176324
+      ],
+      "target_en": "Man"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_129.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176328
+      ],
+      "target_en": "Male Guest Looking Around the Venue"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_129.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176332
+      ],
+      "target_en": "Male Guest Looking Around the Venue"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_130.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176344
+      ],
+      "target_en": "Woman"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_130.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176348
+      ],
+      "target_en": "Female Guest Looking Around the Venue"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_130.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176352
+      ],
+      "target_en": "Female Guest Looking Around the Venue"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_131.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176364
+      ],
+      "target_en": "Man"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_131.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176368
+      ],
+      "target_en": "Male Guest with His Family"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_131.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176372
+      ],
+      "target_en": "Male Guest with His Family"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_132.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176384
+      ],
+      "target_en": "Woman"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_132.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176388
+      ],
+      "target_en": "Female Guest with Her Family"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_132.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176392
+      ],
+      "target_en": "Female Guest with Her Family"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_133.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176404
+      ],
+      "target_en": "Kid"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_133.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176408
+      ],
+      "target_en": "Child with Their Family"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_133.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176412
+      ],
+      "target_en": "Child with Their Family"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_134.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176424
+      ],
+      "target_en": "Woman"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_134.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176428
+      ],
+      "target_en": "Flustered Female Guest"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_134.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176432
+      ],
+      "target_en": "Flustered Female Guest"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_135.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176444
+      ],
+      "target_en": "Cook"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_135.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176448
+      ],
+      "target_en": "Cook"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_135.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176452
+      ],
+      "target_en": "Cook"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_136.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176464
+      ],
+      "target_en": "Cook"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_136.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176468
+      ],
+      "target_en": "Apprentice Cook"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_136.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176472
+      ],
+      "target_en": "Apprentice Cook"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_137.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176484
+      ],
+      "target_en": "Officer"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_137.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176488
+      ],
+      "target_en": "Anxious Police Officer"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_137.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176492
+      ],
+      "target_en": "Officer"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_138.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176504
+      ],
+      "target_en": "Officer"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_138.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176508
+      ],
+      "target_en": "Rookie Police Officer"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_138.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176512
+      ],
+      "target_en": "Officer"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_139.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176524
+      ],
+      "target_en": "Officer"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_139.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176528
+      ],
+      "target_en": "Calm Police Officer"
+    },
+    {
+      "segment": "G05-A",
+      "source": "translation/segments/G05-A/names.json",
+      "key": "CHAR_139.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3176532
+      ],
+      "target_en": "Officer"
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003064D0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171540
+      ],
+      "target_en": "Phew... My body feels warm."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003064F0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171572
+      ],
+      "target_en": "Phew, that was delicious..."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306510",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171604
+      ],
+      "target_en": "What do you wish to do?"
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306530",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171636
+      ],
+      "target_en": "What do you wish to eat?"
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306550",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171668
+      ],
+      "target_en": "Whom do you wish to eat with?"
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306570",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171700
+      ],
+      "target_en": "This stove seems to be broken and unusable."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306590",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171732
+      ],
+      "target_en": "Please select a topping."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003065B0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171764
+      ],
+      "target_en": "Phew, I'm warm now.\nThank you for the meal."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003065D0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171796
+      ],
+      "target_en": "Oh, I love this.\nThank you for the meal."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003065F0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171828
+      ],
+      "target_en": "Oh, I'm not fond of this...\n...Thank you for the meal."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306610",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171860
+      ],
+      "target_en": "You need fuel to warm up here."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306630",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171892
+      ],
+      "target_en": "Please set \"[WPI]\" in place."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306650",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171924
+      ],
+      "target_en": "You can't warm up because it hasn't been lit."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306670",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171956
+      ],
+      "target_en": "Use an item that can light it\nto start the fire."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306690",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3171988
+      ],
+      "target_en": "\"[WPI]\" has been set as fuel."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003066B0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172020
+      ],
+      "target_en": "It's lit."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003066D0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172052
+      ],
+      "target_en": "It's lit."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003066F0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172084
+      ],
+      "target_en": "You can't light it because\nno fuel has been set in place."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306710",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172116
+      ],
+      "target_en": "You can warm up here\nif you light it with an item."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306730",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172148
+      ],
+      "target_en": "You can't warm up because\nthe taxi is badly damaged."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306750",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172180
+      ],
+      "target_en": "You can't eat because\nyou have no ingredients."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306770",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172212
+      ],
+      "target_en": "You can't eat because\nyou have no cooking utensils."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306790",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172244
+      ],
+      "target_en": "You can't eat because\nyou have no ingredients or cooking utensils."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003067B0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172276
+      ],
+      "target_en": "\"[V0][V1]\" is ready."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003067D0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172308
+      ],
+      "target_en": "\"[V0]\" has been cooked."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003067F0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172340
+      ],
+      "target_en": "Phew... I'm warm now."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306810",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172372
+      ],
+      "target_en": "Ah... That was delicious."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306830",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172404
+      ],
+      "target_en": "Ugh... I'm full, but the taste..."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306850",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172436
+      ],
+      "target_en": "Huh?! That was surprisingly good."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306870",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172468
+      ],
+      "target_en": "Phew, I'm full now."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306890",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172500
+      ],
+      "target_en": "The taste wasn't quite right."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003068B0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172532
+      ],
+      "target_en": "That was surprisingly good."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003068D0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172564
+      ],
+      "target_en": "Ah... I'm warm now."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003068F0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172596
+      ],
+      "target_en": "It was very good."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306910",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172628
+      ],
+      "target_en": "...Thank you."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306930",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172660
+      ],
+      "target_en": "I'll eat by myself."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306950",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172692
+      ],
+      "target_en": "Eat with %s."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306970",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172724
+      ],
+      "target_en": "Give all the food to %s."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x00306990",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172756
+      ],
+      "target_en": "Share with everyone."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003069B0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172788
+      ],
+      "target_en": "Put into \"%s.\""
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003069D0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172820
+      ],
+      "target_en": "\"[V0][V1]\" has been put\ninto \"[V2]\"."
+    },
+    {
+      "segment": "G03-W",
+      "source": "translation/segments/G03-W/messages.json",
+      "key": "SLPS_256.06:record@0x003069F0",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3172852
+      ],
+      "target_en": "This cannot be used in the tutorial."
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_035.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174644
+      ],
+      "target_en": "Construction Manager"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_035.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174648
+      ],
+      "target_en": "Construction Manager"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_035.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174652
+      ],
+      "target_en": "Construction Manager"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_036.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174664
+      ],
+      "target_en": "Construction Worker"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_036.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174668
+      ],
+      "target_en": "Construction Worker"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_036.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174672
+      ],
+      "target_en": "Construction Worker"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_038.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174704
+      ],
+      "target_en": "Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_038.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174708
+      ],
+      "target_en": "Head Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_038.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174712
+      ],
+      "target_en": "Head Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_039.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174724
+      ],
+      "target_en": "Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_039.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174728
+      ],
+      "target_en": "Part-Time Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_039.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174732
+      ],
+      "target_en": "Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_040.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174744
+      ],
+      "target_en": "Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_040.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174748
+      ],
+      "target_en": "Waiter in Charge"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_040.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174752
+      ],
+      "target_en": "Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_041.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174764
+      ],
+      "target_en": "Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_041.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174768
+      ],
+      "target_en": "Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_041.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174772
+      ],
+      "target_en": "Waiter"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_042.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174784
+      ],
+      "target_en": "Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_042.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174788
+      ],
+      "target_en": "Waitress in Charge"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_042.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174792
+      ],
+      "target_en": "Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_043.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174804
+      ],
+      "target_en": "Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_043.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174808
+      ],
+      "target_en": "Part-Time Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_043.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174812
+      ],
+      "target_en": "Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_044.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174824
+      ],
+      "target_en": "Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_044.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174828
+      ],
+      "target_en": "Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_044.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174832
+      ],
+      "target_en": "Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_045.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174844
+      ],
+      "target_en": "Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_045.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174848
+      ],
+      "target_en": "Trainee Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_045.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174852
+      ],
+      "target_en": "Waitress"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_046.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174864
+      ],
+      "target_en": "Security"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_046.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174868
+      ],
+      "target_en": "Security"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_046.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174872
+      ],
+      "target_en": "Security"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_047.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174884
+      ],
+      "target_en": "Security"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_047.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174888
+      ],
+      "target_en": "Security"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_047.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174892
+      ],
+      "target_en": "Security"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_048.display",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174904
+      ],
+      "target_en": "Security"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_048.surname",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174908
+      ],
+      "target_en": "Security"
+    },
+    {
+      "segment": "G05-B",
+      "source": "translation/segments/G05-B/names.json",
+      "key": "CHAR_048.given",
+      "file": "SLPS_256.06",
+      "pointer_offsets": [
+        3174912
+      ],
+      "target_en": "Security"
+    }
+  ],
+  "tests": {
+    "full_suite": 148,
+    "focused_after_final_changes": {
+      "names": 5,
+      "global_records": 6
+    },
+    "G05_B_existing_name_tests": 5,
+    "G05_B_source_checked_after_final_edits": true,
+    "G05_B_shared_code_changed": false
+  },
+  "build_checked": false,
+  "runtime_verified": false,
+  "iso_written": false,
+  "limitations": [
+    "Actual Give field and role consumers, widths and buffers unknown.",
+    "Warming/eating messages do not prove visible Warm/Eat/Save label coverage.",
+    "Original S02 arrows, S08 document capacity, timing/custom-name risks remain separate."
+  ],
+  "continuation": {
+    "next_translation_subset": "G05-C",
+    "character_ids": [
+      49,
+      50,
+      51,
+      52,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "expected_fields": 36,
+    "status": "not_authored_classify_placeholder_roles_first",
+    "scope": [
+      {
+        "id": "CHAR_049.display",
+        "character_id": 49,
+        "field": "display",
+        "jp": "警備員",
+        "offset": 3610136,
+        "pointer_offset": 3174924,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_049.surname",
+        "character_id": 49,
+        "field": "surname",
+        "jp": "警備員",
+        "offset": 3610136,
+        "pointer_offset": 3174928,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_049.given",
+        "character_id": 49,
+        "field": "given",
+        "jp": "警備員",
+        "offset": 3610136,
+        "pointer_offset": 3174932,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_050.display",
+        "character_id": 50,
+        "field": "display",
+        "jp": "おばちゃん",
+        "offset": 3610144,
+        "pointer_offset": 3174944,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_050.surname",
+        "character_id": 50,
+        "field": "surname",
+        "jp": "避難おばちゃん",
+        "offset": 3610160,
+        "pointer_offset": 3174948,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_050.given",
+        "character_id": 50,
+        "field": "given",
+        "jp": "避難おばちゃん",
+        "offset": 3610160,
+        "pointer_offset": 3174952,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_051.display",
+        "character_id": 51,
+        "field": "display",
+        "jp": "NPC116",
+        "offset": 3610176,
+        "pointer_offset": 3174964,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_051.surname",
+        "character_id": 51,
+        "field": "surname",
+        "jp": "NPC116",
+        "offset": 3610176,
+        "pointer_offset": 3174968,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_051.given",
+        "character_id": 51,
+        "field": "given",
+        "jp": "NPC116",
+        "offset": 3610176,
+        "pointer_offset": 3174972,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_052.display",
+        "character_id": 52,
+        "field": "display",
+        "jp": "NPC117",
+        "offset": 3610184,
+        "pointer_offset": 3174984,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_052.surname",
+        "character_id": 52,
+        "field": "surname",
+        "jp": "NPC117",
+        "offset": 3610184,
+        "pointer_offset": 3174988,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_052.given",
+        "character_id": 52,
+        "field": "given",
+        "jp": "NPC117",
+        "offset": 3610184,
+        "pointer_offset": 3174992,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_054.display",
+        "character_id": 54,
+        "field": "display",
+        "jp": "警察官",
+        "offset": 3610216,
+        "pointer_offset": 3175024,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_054.surname",
+        "character_id": 54,
+        "field": "surname",
+        "jp": "避難誘導中の警察官",
+        "offset": 3610224,
+        "pointer_offset": 3175028,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_054.given",
+        "character_id": 54,
+        "field": "given",
+        "jp": "警察官",
+        "offset": 3610216,
+        "pointer_offset": 3175032,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_055.display",
+        "character_id": 55,
+        "field": "display",
+        "jp": "看守",
+        "offset": 3610248,
+        "pointer_offset": 3175044,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_055.surname",
+        "character_id": 55,
+        "field": "surname",
+        "jp": "看守",
+        "offset": 3610248,
+        "pointer_offset": 3175048,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_055.given",
+        "character_id": 55,
+        "field": "given",
+        "jp": "看守",
+        "offset": 3610248,
+        "pointer_offset": 3175052,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_056.display",
+        "character_id": 56,
+        "field": "display",
+        "jp": "警察官",
+        "offset": 3610216,
+        "pointer_offset": 3175064,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_056.surname",
+        "character_id": 56,
+        "field": "surname",
+        "jp": "巡回中の警察官",
+        "offset": 3610256,
+        "pointer_offset": 3175068,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_056.given",
+        "character_id": 56,
+        "field": "given",
+        "jp": "警察官",
+        "offset": 3610216,
+        "pointer_offset": 3175072,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_057.display",
+        "character_id": 57,
+        "field": "display",
+        "jp": "男性",
+        "offset": 3609536,
+        "pointer_offset": 3175084,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_057.surname",
+        "character_id": 57,
+        "field": "surname",
+        "jp": "パーティー男性客",
+        "offset": 3610272,
+        "pointer_offset": 3175088,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_057.given",
+        "character_id": 57,
+        "field": "given",
+        "jp": "男性客",
+        "offset": 3610296,
+        "pointer_offset": 3175092,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_058.display",
+        "character_id": 58,
+        "field": "display",
+        "jp": "女性",
+        "offset": 3609640,
+        "pointer_offset": 3175104,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_058.surname",
+        "character_id": 58,
+        "field": "surname",
+        "jp": "パーティー女性客",
+        "offset": 3610304,
+        "pointer_offset": 3175108,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_058.given",
+        "character_id": 58,
+        "field": "given",
+        "jp": "女性客",
+        "offset": 3610328,
+        "pointer_offset": 3175112,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_059.display",
+        "character_id": 59,
+        "field": "display",
+        "jp": "シェフ",
+        "offset": 3610336,
+        "pointer_offset": 3175124,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_059.surname",
+        "character_id": 59,
+        "field": "surname",
+        "jp": "シェフ",
+        "offset": 3610336,
+        "pointer_offset": 3175128,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_059.given",
+        "character_id": 59,
+        "field": "given",
+        "jp": "シェフ",
+        "offset": 3610336,
+        "pointer_offset": 3175132,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_060.display",
+        "character_id": 60,
+        "field": "display",
+        "jp": "ジオくん",
+        "offset": 3610344,
+        "pointer_offset": 3175144,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_060.surname",
+        "character_id": 60,
+        "field": "surname",
+        "jp": "ジオくん",
+        "offset": 3610344,
+        "pointer_offset": 3175148,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_060.given",
+        "character_id": 60,
+        "field": "given",
+        "jp": "ジオくん",
+        "offset": 3610344,
+        "pointer_offset": 3175152,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_061.display",
+        "character_id": 61,
+        "field": "display",
+        "jp": "清掃員",
+        "offset": 3610360,
+        "pointer_offset": 3175164,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_061.surname",
+        "character_id": 61,
+        "field": "surname",
+        "jp": "掃除のおばちゃん",
+        "offset": 3610368,
+        "pointer_offset": 3175168,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      },
+      {
+        "id": "CHAR_061.given",
+        "character_id": 61,
+        "field": "given",
+        "jp": "掃除のおばちゃん",
+        "offset": 3610368,
+        "pointer_offset": 3175172,
+        "status": "needs_role_or_name_review_preserve_disclosure"
+      }
+    ],
+    "other_next_work": "Keep literal NPC markers explicit; classify visibility, no invented identities. Warm/Eat/Save label resources and actual consumers remain separate."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "segment": "G03-F",
+  "status": "full_manual_review_no_required_target_findings",
+  "findings": [],
+  "context_questions": [
+    {
+      "id": "G03-F-C01",
+      "status": "consumer_width_buffers_timing_pending",
+      "reason_ru": "ПолныеJP/US/ENпрочитаны вручную. Фактическийrenderer/width/пагинация/подстановки/буферы/timing неизвестны, sourcepass этого не закрывает."
+    },
+    {
+      "id": "G03-F-C02",
+      "status": "date_time_fragment_composition_pending",
+      "keys": [
+        "SLPS_256.06:record@0x00336600"
+      ],
+      "reason_ru": "Leading-space Currently соответствует原現在, но итоговая английская сборка с датой/временем требует consumer proof. Ward/place readings proposed, неофициальные."
+    }
+  ]
+}

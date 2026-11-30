@@ -1,0 +1,62 @@
+{
+  "segment": "A02",
+  "status": "draft",
+  "entries": [
+    {
+      "key": "RADIO.BIN:record@0x00001850",
+      "file": "RADIO.BIN",
+      "source_file": "RADIO.BIN",
+      "record_offset": 6224,
+      "offset": 7632,
+      "pointer_offsets": [
+        6228
+      ],
+      "jp": "災害情報局",
+      "jp_raw_hex": "8dd08a518fee95f18bc7",
+      "record_flags": 16842751,
+      "classification_status": "structural_record_candidate_not_runtime_proof",
+      "source_cstring_boundary": true,
+      "source_en": "Emergancy News Station",
+      "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+      "target_en": "Disaster Information Station",
+      "meaning_status": "draft",
+      "reason": "Полный JP/соседний контекст прочитан автором; предметы, выборы и реакции сохранены без сокращения.",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "source_en_offset": 7504,
+      "source_en_pointer_offsets": [
+        6100
+      ],
+      "source_en_raw_hex": "456d657267616e6379204e6577732053746174696f6e"
+    },
+    {
+      "key": "RADIO.BIN:record@0x00001870",
+      "file": "RADIO.BIN",
+      "source_file": "RADIO.BIN",
+      "record_offset": 6256,
+      "offset": 7648,
+      "pointer_offsets": [
+        6260
+      ],
+      "jp": "バラエティ局",
+      "jp_raw_hex": "836f83898347836583428bc7",
+      "record_flags": 16842751,
+      "classification_status": "structural_record_candidate_not_runtime_proof",
+      "source_cstring_boundary": true,
+      "source_en": "Variety Station",
+      "source_en_pair_status": "author_manual_full_JP_US_content_context_comparison_then_original_pointer_binding",
+      "target_en": "Variety Station",
+      "meaning_status": "draft",
+      "reason": "Полный JP/соседний контекст прочитан автором; предметы, выборы и реакции сохранены без сокращения.",
+      "author_check_status": "jp_checked_by_author_not_independent",
+      "runtime_verified": false,
+      "source_en_offset": 7536,
+      "source_en_pointer_offsets": [
+        6132
+      ],
+      "source_en_raw_hex": "566172696574792053746174696f6e"
+    }
+  ],
+  "choice_groups": [],
+  "runtime_verified": false
+}

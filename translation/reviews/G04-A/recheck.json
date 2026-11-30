@@ -1,0 +1,42 @@
+{
+  "segment": "G04-A",
+  "reviewer": "/root/author_u independent",
+  "status": "two_description_edits_JP_US_EN_accepted",
+  "changes": [
+    {
+      "key": "ITEM_0628.description",
+      "jp": "セレブを演出する\nカカトの高い女性用の靴",
+      "source_en": "A pair of women's shoes designed\nto make a women look sexy.",
+      "before": "High-heeled women's shoes that project a celebrity image.",
+      "after": "High-heeled women's shoes that create an upscale look."
+    },
+    {
+      "key": "ITEM_0632.description",
+      "jp": "学生が愛用する女子用の靴",
+      "source_en": "A pair of shoes worn by girl students.",
+      "before": "A pair of shoes worn by girl students.",
+      "after": "Girls' shoes favored by students."
+    }
+  ],
+  "manual_verdict_ru": "セレブ как образ высокого/состоятельного статуса передан upscale look без утверждения известности; 愛用する восстановлено favored by students. Обе новые формулировки естественны и точныJP, гендер/тип обуви сохранены.",
+  "other78_targets_unchanged": true,
+  "all40_JP_US_source_bindings_unchanged": true,
+  "manifest_unchanged": true,
+  "source_check": {
+    "segment": "G04-A",
+    "item_definitions": 40,
+    "fields": 80,
+    "original_JP_US_catalog_records_bytes_pointers_checked": true,
+    "intentionally_empty_source_descriptions": [
+      "ITEM_0020.description"
+    ],
+    "encoding_blockers": [],
+    "meaning_review": "manual_separate",
+    "actual_scene_acquisition_and_use": "pending",
+    "actual_widths_dynamic_buffers": "pending",
+    "build_checked": false,
+    "runtime_verified": false,
+    "iso_written": false
+  },
+  "runtime_verified": false
+}

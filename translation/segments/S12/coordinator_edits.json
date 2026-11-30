@@ -1,0 +1,81 @@
+{
+  "segment": "S12",
+  "manual_scope": "All102MES+56unmarked+6itemfields+2documents and4external fields read JP-first then EN/US; editorial fixes10keys.",
+  "changes": [
+    {
+      "key": "M2_08_00.BIN:MES_02_08_00_091_EVE",
+      "jp": "もし、このディスクを見つけたのが…\n[PIF,2]、お前だったら…",
+      "before": "If the person who found this disc...\nis you, [PIF,2]...",
+      "after": "If you're the one who found this disc, [PIF,2]...",
+      "finding": "S12-E01"
+    },
+    {
+      "key": "M2_08_00.BIN:MES_02_08_00_209_EVE",
+      "jp": "もし、このディスクを見つけたのが…\n[PIF,2]、お前だったら…",
+      "before": "If the person who found this disc...\nis you, [PIF,2]...",
+      "after": "If you're the one who found this disc, [PIF,2]...",
+      "finding": "S12-E01"
+    },
+    {
+      "key": "M2_08_00.BIN:MES_02_08_00_119_EVE",
+      "jp": "お兄ちゃん、いつの間に\nこんな場所にこんな物を…",
+      "before": "When did my brother\nput something like this in a place like this...?",
+      "after": "When could my brother have left this here...?",
+      "finding": "S12-E02"
+    },
+    {
+      "key": "M2_08_00.BIN:MES_02_08_00_094_EVE",
+      "jp": "お兄ちゃん…\nオルゴールの曲、気に入ってるよ…",
+      "before": "Big bro...\nI like the music box's tune...",
+      "after": "Big bro...\nI like the tune the music box plays...",
+      "finding": "S12-E03"
+    },
+    {
+      "key": "M2_08_00.BIN:MES_02_08_00_045_EVE",
+      "jp": "最後までイライラさせる女だ！",
+      "before": "An irritating woman right to the end!",
+      "after": "You're infuriating, right to the very end!",
+      "finding": "S12-E04"
+    },
+    {
+      "key": "M2_08_00.BIN:MES_02_08_00_173_EVE",
+      "jp": "だだだって！\n僕にだって好みと言うものが…！",
+      "before": "B-b-but!\nEven I have my preferences...!",
+      "after": "B-b-but!\nI have my own tastes...!",
+      "finding": "S12-E05"
+    },
+    {
+      "key": "M2_08_00.BIN:record@0x00035EB0",
+      "jp": "いつの間にこんな場所にこんな物を…",
+      "before": "When did he put something like this in a place like this...?",
+      "after": "When could he have left this here...?",
+      "finding": "S12-E02"
+    },
+    {
+      "key": "M2_08_00.BIN:record@0x00035EF0",
+      "jp": "オルゴールの曲、気に入ってるよ…　と悲しむ",
+      "before": "Grieve: \"I like the music box's tune...\"",
+      "after": "Grieve: \"I like the tune the music box plays...\"",
+      "finding": "S12-E03"
+    },
+    {
+      "key": "M2_08_00.BIN:record@0x000369B0",
+      "jp": "だけど、手を差し伸べて助けあげる",
+      "before": "But reach out and save him.",
+      "after": "Reach out and save him anyway.",
+      "finding": "S12-E06"
+    },
+    {
+      "key": "ITEM_0145:read",
+      "jp": "もし、このディスクを見つけたのが…\n[PIF,2]、お前だったら…\n\nこの手紙を見た時には、僕はもう\nこの世にはいないかもしれない\n\nだから…　すまない　お前にどうしても\n頼みたいことがあるんだ\n\n僕は悪魔の研究に\n力を貸してしまったんだ\n\nこのディスクには、その悪魔の力から\n世界を救う方法が記してある\n\nこのディスクを、同僚の根岸という男に\n渡してほしい　頼んだよ\n\n追伸\n\n[PIF,2]、お前に贈ったオルゴール\nその曲は　気に入ってくれたかい？\n\nお前の幸せを祈っているよ\n\n　　　　　　　　　　　　聡より",
+      "before": "If the person who found this disc...\nis you, [PIF,2]...\n\nBy the time you read this letter,\nI may no longer be in this world.\n\nSo... I'm sorry, but there's something\nI really need to ask you to do.\n\nI helped with diabolical research.\n\nThis disc contains a way to save the world\nfrom that evil power.\n\nPlease give this disc to a colleague of mine,\na man named Negishi. I'm counting on you.\n\nP.S.\n\n[PIF,2], the music box I gave you...\nDid you like its tune?\n\nI wish you happiness.\n\nFrom Satoshi",
+      "after": "If you're the one who found this disc, [PIF,2]...\n\nBy the time you read this letter,\nI may no longer be in this world.\n\nSo... I'm sorry, but there's something\nI really need to ask you to do.\n\nI helped with diabolical research.\n\nThis disc contains a way to save the world\nfrom that evil power.\n\nPlease give this disc to a colleague of mine,\na man named Negishi. I'm counting on you.\n\nP.S.\n\n[PIF,2], the music box I gave you...\nDid you like its tune?\n\nI wish you happiness.\n\nFrom Satoshi",
+      "finding": "S12-E01"
+    }
+  ],
+  "independent_review_of_author": "completed_by_root",
+  "post_editorial_second_agent_JP_recheck": "pending",
+  "timing_status": "unknown",
+  "layout_checked": false,
+  "runtime_verified": false
+}

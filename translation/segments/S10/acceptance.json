@@ -1,0 +1,34 @@
+{
+  "segment": "S10",
+  "coordinator": "/root",
+  "manual_stage_ledger": true,
+  "jp_meaning_review": "full_independent_review_and_changed_keys_rechecked_with_documented_context_questions",
+  "english_editorial_review": "coordinator_read_all_current_targets_with_JP_and_related_branches",
+  "source_validation": "passed_separately",
+  "review_sources": [
+    "translation/reviews/S10/coverage.json",
+    "translation/reviews/S10/recheck.json",
+    "translation/reviews/S10/metadata_recheck.json",
+    "translation/reviews/document-binding-correction/final_receipt.json"
+  ],
+  "reviewed_target_file_sha256": {
+    "translation/segments/S10/scene_bridge.json": "e21c06c328b5049996e6215c187f0079629d101f6ca143a6b984637c2f056d67",
+    "translation/segments/S10/scene_apartment.json": "1f80765d7c7b6cc11640357c0e99154dac825aaab420045523753825986e298d",
+    "translation/segments/S10/unmarked.json": "1ba6215a5f341c7338c950aaed0ab1b7cd493ca4e0c2c02f4b8f29c37db073b2",
+    "translation/segments/S10/items.json": "249c73d11e3fbb2d9d8b026a63b0d3608a0228060eda5d06f4b1967f8dcff892"
+  },
+  "layout_status": "pending_actual_profiles_wrapping_dynamic_width_buffers",
+  "timing_status": "unknown_intervals_block_layout_acceptance",
+  "timing_source": "translation/segments/S10/timing_status.json",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "iso_written": false,
+  "note": "Manual stages only; context questions remain in reviews.",
+  "open_checks_source": [
+    "translation/segments/S10/scene-card.md",
+    "translation/reviews/S10/"
+  ],
+  "supplemental_binding_correction_status": "independently_verified_new_fields_literal_IDs_and_refs",
+  "current_manifest_sha256": "3375421fcb104d367fa2176ea767845a4ddcd9cd2e67c689fb97ed8284b008a1",
+  "historical_document_key_aliases_source": "translation/plan/document_binding_correction_journal.json"
+}

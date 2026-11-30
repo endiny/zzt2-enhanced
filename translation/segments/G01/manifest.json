@@ -1,0 +1,29 @@
+{
+  "segment": "G01",
+  "scene_sources": [
+    "translation/segments/G01/scene.json"
+  ],
+  "unmarked_sources": [
+    "translation/segments/G01/unmarked.json"
+  ],
+  "item_source": "translation/segments/G01/items.json",
+  "required_item_keys": [],
+  "required_document_keys": [
+    "ITEM_0096:read",
+    "ITEM_0093:read",
+    "ITEM_0110:read",
+    "ITEM_0129:read",
+    "ITEM_0079:read",
+    "ITEM_0133:read",
+    "ITEM_0233:read",
+    "ITEM_0172:read"
+  ],
+  "required_inventory_ui_keys": [],
+  "external_item_dependencies": [],
+  "external_document_dependencies": [],
+  "expected_queue_item_keys": [],
+  "status": "draft",
+  "build_status": "not_integrated",
+  "runtime_verified": false,
+  "active_build_manifest_changed": false
+}

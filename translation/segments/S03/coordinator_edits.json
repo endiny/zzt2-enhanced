@@ -1,0 +1,49 @@
+{
+  "scope": "All76MES+63unmarked+12item fields read in English with JP/branches. R01-R05 accepted; C01 edited. Electrical leakage remains a shared editorial question.",
+  "changes": [
+    {
+      "key": "MES_01_05_00_291_EVE",
+      "jp": "君と関わると\n命がいくつあっても足りないよ…",
+      "before": "No number of lives would be enough\nif I kept getting mixed up with you...",
+      "after": "With you around, I'd run out of lives no matter how many I had..."
+    },
+    {
+      "key": "MES_01_05_00_297_EVE",
+      "jp": "おねえちゃーん！",
+      "before": "Heeey, miss!",
+      "after": "Miss!"
+    },
+    {
+      "key": "MES_01_05_00_341_EVE",
+      "jp": "お母さんって言っても、\n赤の他人じゃないか",
+      "before": "You call her your mother,\nbut she's a complete stranger.",
+      "after": "You call her your mother, but she's not even your flesh and blood."
+    },
+    {
+      "key": "M1_05_00.BIN:record@0x0002D2D0",
+      "jp": "君と関わると命がいくつあっても足りないよ…",
+      "before": "No number of lives would be enough if I kept getting mixed up with you...",
+      "after": "With you around, I'd run out of lives no matter how many I had..."
+    },
+    {
+      "key": "M1_05_00.BIN:record@0x0002DE70",
+      "jp": "ここからロープを伝って進めそうだ",
+      "before": "It looks like I can follow the rope from here.",
+      "after": "It looks like I can make my way along the rope from here."
+    },
+    {
+      "key": "ITEM_0121:description",
+      "jp": "ベーシックなデザインの雨を防ぐ道具",
+      "before": "A basic-design umbrella\nthat keeps the rain off.",
+      "after": "A simply designed umbrella that keeps the rain off."
+    },
+    {
+      "key": "ITEM_0410:description",
+      "jp": "昔から「雨男」と呼ばれる者が引き連れて\nいる不思議なコンパス",
+      "before": "A mysterious compass that accompanies\nsomeone long known for bringing rain.",
+      "after": "A mysterious compass that accompanies people traditionally known as rain bringers.",
+      "reason_ru": "По повторному JP-комментарию рецензента carried заменено на accompanies: способ переноски не добавлен."
+    }
+  ],
+  "independent_recheck": "pending"
+}

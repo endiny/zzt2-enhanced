@@ -1,0 +1,20 @@
+{
+  "segment": "S16",
+  "scope": "Author connected EN/JP read and two independent findings accepted; other context retained.",
+  "changes": [
+    {
+      "key": "M3_11_00.BIN:MES_03_11_00_120_EVE",
+      "jp": "眼球認証にパスしないと解除されない\nだからあんたは待っているしかないぞ",
+      "before": "It won't deactivate without passing an eye scan.\nSo all you can do is wait.",
+      "after": "It can only be deactivated with a successful eye scan.\nSo all you can do is wait.",
+      "reason_ru": "После119 The security system... фраза It will not deactivate without passing an eye scan грамматически подвешивает passing к системе. Successful eye scan естественно передаёт условие 認証にパス, не назначает нового субъекта I/you и не уточняет retina/iris сверх眼球. Ограничение ожиданием остаётся, US cannot leave without me не добавляется."
+    },
+    {
+      "key": "M3_11_00.BIN:MES_03_11_00_143_EVE",
+      "jp": "ああ、友人の形見を取り戻したよ",
+      "before": "Yes. I got back a keepsake of my friend.",
+      "after": "Yes. I got back a keepsake of my late friend.",
+      "reason_ru": "Современное 形見 обозначает вещь на память об умершем. Просто keepsake of my friend по-английски допускает живого друга; late делает раскрытие ясным там, где оно появляется вJP. Это уточнение оттенка, не заявление, будто слово keepsake неверно. Раннее M3_07/147 остаётся neutral left behind; имя/тип вещи/причина смерти не добавляются."
+    }
+  ]
+}
