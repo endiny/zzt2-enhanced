@@ -15,6 +15,14 @@ OUTPUT = ROOT / 'translation/recipes/en_full_playtest.json'
 BASELINE = ROOT / 'translation/recipes/en_before_full_playtest.json'
 
 
+def preserve_automatic_cues(recipe, current, index, profiles):
+    """Do not regenerate timed cues from the historical four-row baseline."""
+    strict = {entry['unit']: entry for entry in current['entries']
+              if entry.get('layout_mode') == 'profile'
+              and profiles.get(index['units'][entry['unit']].get('profile'), {}).get('automatic_cues')}
+    recipe['entries'] = [copy.deepcopy(strict.get(entry['unit'], entry)) for entry in recipe['entries']]
+
+
 def choice_geometry(targets):
     if any(any(c != '\n' and not 32 <= ord(c) < 127 for c in text)
            or catalog.COMMANDS.search(text) for text in targets):
@@ -156,6 +164,9 @@ def main():
     for key, instruction in instructions.items():
         section = 'executable_entries' if instruction['file'] == 'SLPS_256.06' else 'entries'
         recipe[section].append(instruction)
+    # Preserve the strict timed-report profile when regenerating from the
+    # historical 2275-entry baseline, whose four-row layouts caused issue #2.
+    preserve_automatic_cues(recipe, current, index, profiles)
     recipe.update(name='english_full_prepared_PO_playtest', allow_unverified_layout=True,
                   scope='All structurally compatible prepared PO fields, including native button glyphs; experimental pixel layout, runtime/timing unverified.')
     for patch in ('warm_menu_patch', 'title_card_patch'):

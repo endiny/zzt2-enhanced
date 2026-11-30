@@ -331,5 +331,34 @@
     "rows": null,
     "imenu": false,
     "basis": "fixed native texture370x224; header crop104 and full224; runtime fade pending"
+  },
+  "wall_report_native42_2": {
+    "columns": 42,
+    "rows": 2,
+    "imenu": false,
+    "basis": "M1_01_05 wall report channel2/style5; native21cell viewport,44byte stride; no continuation pages",
+    "automatic_cues": true,
+    "required_units": [
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F470",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F490",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F4B0",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F4D0",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F4F0",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F510",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F530",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F550",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F570",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F590",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F5B0",
+      "chapter1/unmarked_ascent::M1_01_05.BIN:record@0x0003F5D0"
+    ],
+    "native_ascii_grid": {
+      "stride_bytes": 44,
+      "visible_bytes": 42,
+      "rows": 2,
+      "quad_width": 24,
+      "step_x": 25,
+      "viewport_width": 525
+    }
   }
 }
