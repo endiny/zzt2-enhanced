@@ -25,7 +25,7 @@ def require(condition, message):
 
 
 def original(edition, name, group='IMENU'):
-    require(group in ('IMENU', 'WARM'), 'Unapproved menu archive group')
+    require(group in ('IMENU', 'WARM', 'MCMENU'), 'Unapproved menu archive group')
     path = ROOT / f'extracted/{edition}/archives/ROOT' / group / name
     data = path.read_bytes()
     expected = next(r for r in read(f'manifests/{edition}.json')['archives']['ROOT']

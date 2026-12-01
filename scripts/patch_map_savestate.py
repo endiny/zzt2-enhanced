@@ -34,7 +34,7 @@ def values(texture):
                         (texture[64+i//2] >> (4*(i % 2))) & 15 for i in range(w*h)]
 
 
-def patch_texture(ee, gs, old, new):
+def patch_texture(ee, gs, old, new, pages=1):
     w, h, bits, before = values(old)
     _, _, _, after = values(new)
     ib = struct.unpack_from('<I', old, 24)[0]
@@ -43,7 +43,7 @@ def patch_texture(ee, gs, old, new):
     if len(gs) != 4194813 or struct.unpack_from('<I', gs)[0] != 9:
         raise ValueError('Unexpected GS state layout')
     vram_begin, vram_end = 425, 425+4*1024*1024
-    positions = [pixel_address(x, y, bits) for y in range(h) for x in range(w)]
+    positions = [pixel_address(x, y, bits, pages) for y in range(h) for x in range(w)]
     def read(base, position):
         return gs[base+position] if bits == 8 else (gs[base+position//2] >> (4*(position % 2))) & 15
     block_width = 16 if bits == 8 else 32
@@ -81,6 +81,7 @@ def patch_texture(ee, gs, old, new):
     for address in matches_ee:
         ee[address:address+len(new)] = new
     return dict(width=w, height=h, bits=bits, gs_file_base=hex(base),
+                pages_per_row=pages,
                 ee_addresses=list(map(hex, matches_ee)),
                 all_source_and_target_texels_verified=w*h,
                 header_and_palette_unchanged=True)
@@ -112,7 +113,7 @@ def main():
                 begin = int(address, 16)+64
                 allowed_ee.update(range(begin, begin+w*h*bits//8))
             base = int(item['gs_file_base'], 16)
-            allowed_gs.update(base+pixel_address(x, y, bits)//(1 if bits == 8 else 2)
+            allowed_gs.update(base+pixel_address(x, y, bits, item['pages_per_row'])//(1 if bits == 8 else 2)
                               for y in range(h) for x in range(w))
         assert all(i in allowed_ee for i, (a, b) in enumerate(zip(ee_before, ee)) if a != b)
         assert all(i in allowed_gs for i, (a, b) in enumerate(zip(gs_before, gs)) if a != b)

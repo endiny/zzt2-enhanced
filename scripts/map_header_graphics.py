@@ -8,7 +8,9 @@ from prepare_opening_title_probe import raster
 def labels():
     index, _, rows = catalog.load()
     result = {}
-    for name in ('DISASTER_INFO', 'TMN_NEWS'):
+    for name in ('DISASTER_INFO', 'TMN_NEWS', 'NIRASAWA_DISTRICT', 'MINATO_DISTRICT',
+                 'HANESHIRO_DISTRICT', 'CHUO_DISTRICT', 'HASUNO_DISTRICT',
+                 'INAHO_DISTRICT', 'UMEKAWA_DISTRICT', 'FUSHIYAMA_DISTRICT', 'KAKINUMA_DISTRICT'):
         key = 'graphics/map_headers::' + name
         catalog.validate_graphic_binding(index['units'][key])
         row = rows[key]

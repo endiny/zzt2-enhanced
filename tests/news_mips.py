@@ -90,6 +90,8 @@ class Machine:
                     r[rd] = signed(r[rs] - r[rt])
                 elif fn == 0x25:
                     r[rd] = r[rs] | r[rt]
+                elif fn == 0x26:
+                    r[rd] = r[rs] ^ r[rt]
                 elif fn == 0x2a:
                     r[rd] = int(signed(r[rs]) < signed(r[rt]))
                 elif fn == 0x2b:

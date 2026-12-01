@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 7,
+  "revision": 9,
   "language": "en",
   "status": "integrated_runtime_pending",
   "archives": [
@@ -18,14 +18,63 @@
   ],
   "map_title": "US image/CLUT, JP header",
   "district": {
-    "slot": 0,
-    "x": 8,
-    "lines": [
-      "Nirasawa",
-      "District"
+    "slots": [
+      {
+        "slot": 0,
+        "x": 8,
+        "label": "NIRASAWA_DISTRICT",
+        "unit": "graphics/map_headers::NIRASAWA_DISTRICT"
+      },
+      {
+        "slot": 1,
+        "x": 8,
+        "label": "MINATO_DISTRICT",
+        "unit": "graphics/map_headers::MINATO_DISTRICT"
+      },
+      {
+        "slot": 2,
+        "x": 8,
+        "label": "HANESHIRO_DISTRICT",
+        "unit": "graphics/map_headers::HANESHIRO_DISTRICT"
+      },
+      {
+        "slot": 3,
+        "x": 8,
+        "label": "CHUO_DISTRICT",
+        "unit": "graphics/map_headers::CHUO_DISTRICT"
+      },
+      {
+        "slot": 4,
+        "x": 8,
+        "label": "HASUNO_DISTRICT",
+        "unit": "graphics/map_headers::HASUNO_DISTRICT"
+      },
+      {
+        "slot": 5,
+        "x": 8,
+        "label": "INAHO_DISTRICT",
+        "unit": "graphics/map_headers::INAHO_DISTRICT"
+      },
+      {
+        "slot": 6,
+        "x": 8,
+        "label": "UMEKAWA_DISTRICT",
+        "unit": "graphics/map_headers::UMEKAWA_DISTRICT"
+      },
+      {
+        "slot": 7,
+        "x": 8,
+        "label": "FUSHIYAMA_DISTRICT",
+        "unit": "graphics/map_headers::FUSHIYAMA_DISTRICT"
+      },
+      {
+        "slot": 8,
+        "x": 8,
+        "label": "KAKINUMA_DISTRICT",
+        "unit": "graphics/map_headers::KAKINUMA_DISTRICT"
+      }
     ],
-    "reading_status": "proposed_project_reading",
-    "other_slots": "unchanged JP"
+    "reading_status": "project glossary readings; several remain proposed; map UI uses District"
   },
   "font": "FONTALL",
   "card": {

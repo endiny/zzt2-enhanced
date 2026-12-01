@@ -95,12 +95,15 @@ def prepare_map_archives(output=None,preview_directory=None):
                 grid=indices(old)
                 palette=old[64+info['image_bytes']:64+info['image_bytes']+info['palette_bytes']]
                 if n==12523:
-                    # Same50px UV slot; remaining eight district slots untouched.
-                    for y in range(50):grid[y]=[0]*info['width']
-                    # Transparent black index0; palette white index15 verified below.
                     palette=old[64+info['image_bytes']:]
                     white=max(range(16),key=lambda i:sum(palette[i*4:i*4+3])*palette[i*4+3])
-                    for row,line in enumerate(spec['district']['lines']):draw(grid,dict(text=line,x=spec['district']['x'],y=row*24,size=24),[white]*3)
+                    for district in spec['district']['slots']:
+                        y0=district['slot']*50
+                        text=header_text[district['label']]
+                        lines=text.split(' ')
+                        if len(lines)!=2:raise ValueError('District label requires two words')
+                        for y in range(y0,y0+50):grid[y]=[0]*info['width']
+                        for row,line in enumerate(lines):draw(grid,dict(text=line,x=district['x'],y=y0+row*24,size=24),[white]*3)
                 elif n==12578:
                     grid=[[0]*32 for _ in range(48)]
                     draw(grid,dict(text='Flood',x=0,y=spec['value_glyphs']['flood_y'],size=12),None,palette)
@@ -121,7 +124,11 @@ def prepare_map_archives(output=None,preview_directory=None):
                         draw(grid,dict(text='/',x=spec['card']['slash_x'],y=spec['card'][key]['y'],size=16),None,palette)
                 new=pack(donor if n==12535 else old,grid)
                 if n==12535:new=old[:64]+new[64:]
-                if n==12523:assert new[64+144*50//2:]==old[64+144*50//2:]
+                if n==12523:
+                    changed_rows=set()
+                    for district in spec['district']['slots']:changed_rows.update(range(district['slot']*50,(district['slot']+1)*50))
+                    for y in range(info['height']):
+                        if y not in changed_rows:assert new[64+y*72:64+(y+1)*72]==old[64+y*72:64+(y+1)*72]
             assert len(new)==len(old) and new[:64]==old[:64]
             start=a['offset']+64;end=a['offset']+64+info['image_bytes']+info['palette_bytes'];spans.append((start,end))
             candidate[a['offset']:a['offset']+a['size']]=new
@@ -169,7 +176,7 @@ def prepare_map_archives(output=None,preview_directory=None):
                 archives=results,sprite_coordinate_patches=patches,date_renderer_patches=renderer_patches,
                 font_sha256=sha(font),font_table_sha256=sha(tbl),header_font_sha256=sha(header_font),header_font_table_sha256=sha(header_table),header_text=header_text,glyph_layout=glyph_log,
                 iso_written=False,active_spec_changed=False,string_elements_changed=False,runtime_verified=False,
-                limitations=['Only first district slot translated; other eight remain JP.',
+                limitations=['All nine district slots translated; readings retain project glossary status.',
                             'Rain/Flood/Snow and card use native FONTALL; remaining12535 states reuse US.',
                             'Source generator does not write ISO; final integration status belongs to build_report.'])
     if out is not None:(out/'map_graphics_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

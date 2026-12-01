@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "scope": "All native256x32 transition textures in AREA01..AREA06; opening graphics use their separate existing recipe",
+  "unique_original_members": 60,
+  "scene_archives": 39,
+  "copies": [
+    {
+      "archive": "AREA01/M1_01_05_I00.DAT",
+      "member": "TEX/29930.TM2",
+      "member_sha256": "04900b55df281c07584aee89c5c500b0118f1a3fc3ba1b14bd534389319863de",
+      "unit": "graphics/transition_titles::GEO_LOCATION"
+    },
+    {
+      "archive": "AREA01/M1_01_05_I00.DAT",
+      "member": "TEX/29931.TM2",
+      "member_sha256": "46a2a92b38902efa93ca02698b83886393828ba412b5d9f46a8f7f8abfae0042",
+      "unit": "graphics/transition_titles::GEO_DATE"
+    },
+    {
+      "archive": "AREA01/M1_02_00_I00.DAT",
+      "member": "TEX/3040.TM2",
+      "member_sha256": "bb2501cdd9b29d8f945f78cf8bda629ae4fc164de93383c5726292e37297a69f",
+      "unit": "graphics/transition_titles::STATION_DATE"
+    },
+    {
+      "archive": "AREA01/M1_02_00_I00.DAT",
+      "member": "TEX/30017.TM2",
+      "member_sha256": "981a013d9e96102cb6ddc6669247d01d64cbb9ce4cd8d2ef8dc5317557570049",
+      "unit": "graphics/transition_titles::STATION_LOCATION"
+    },
+    {
+      "archive": "AREA01/M1_03_00_I00.DAT",
+      "member": "TEX/4740.TM2",
+      "member_sha256": "a0fbc7b381d46c936e29228b569ca9a67548c5bcfbf564cef9b2f2457444129e",
+      "unit": "graphics/transition_titles::DAY_1_22_58"
+    },
+    {
+      "archive": "AREA01/M1_03_00_I00.DAT",
+      "member": "TEX/4741.TM2",
+      "member_sha256": "65a692982f7fcd362b16b1facc0b00b887fb6a51a7d464a7db4cf52d0c530456",
+      "unit": "graphics/transition_titles::WEST_IC_LOCATION"
+    },
+    {
+      "archive": "AREA01/M1_04_00_I00.DAT",
+      "member": "TEX/4490.TM2",
+      "member_sha256": "3bb199817e36d91df25fa16349b11a27ca21bee8c81e909dd1a3cd34fce64588",
+      "unit": "graphics/transition_titles::SERVICE_AREA_DATE"
+    },
+    {
+      "archive": "AREA01/M1_04_00_I00.DAT",
+      "member": "TEX/29977.TM2",
+      "member_sha256": "4a95f996176ae72410d51d08886eeb316d9d32d6f2c3fbe8ca0df7bf14544d16",
+      "unit": "graphics/transition_titles::SERVICE_AREA_LOCATION"
+    },
+    {
+      "archive": "AREA01/M1_05_00_I00.DAT",
+      "member": "TEX/30000.TM2",
+      "member_sha256": "d158d87311cb237e0059b92d161f844cf4d46a94ea39af3651692189f4dab21a",
+      "unit": "graphics/transition_titles::EAST_IC_LOCATION"
+    },
+    {
+      "archive": "AREA01/M1_05_00_I00.DAT",
+      "member": "TEX/30001.TM2",
+      "member_sha256": "562a74179b975d83ac7d5a98b66d09fecf008e185eea03d0728fb5dea6612ade",
+      "unit": "graphics/transition_titles::DAY_2_17_31"
+    },
+    {
+      "archive": "AREA01/M1_05_01_I00.DAT",
+      "member": "TEX/29950.TM2",
+      "member_sha256": "8805a5db2b46f2d2526a8115c1654eeb5954e7762524c48158c6ee5ef3ec50b1",
+      "unit": "graphics/transition_titles::ANGELINA_LOCATION"
+    },
+    {
+      "archive": "AREA01/M1_05_01_I00.DAT",
+      "member": "TEX/30002.TM2",
+      "member_sha256": "fbdcc1e304cbc31f156257902e16cecbd69008cc0ccbb1f4008b0b726134bc58",
+      "unit": "graphics/transition_titles::DAY_2_18_43"
+    },
+    {
+      "archive": "AREA01/M1_05_02_I00.DAT",
+      "member": "TEX/29934.TM2",
+      "member_sha256": "80ca763683e75e563b14197515a25df49e940f41d7191c4d387e4858361416c0",
+      "unit": "graphics/transition_titles::CARE_CENTER_LOCATION"
+    },
+    {
+      "archive": "AREA01/M1_05_02_I00.DAT",
+      "member": "TEX/29935.TM2",
+      "member_sha256": "e163e849ae54ad17e9293269c7f9aaa120042f07ca3fa1fbf938ef891f5889a4",
+      "unit": "graphics/transition_titles::DAY_3_05_12"
+    },
+    {
+      "archive": "AREA01/M1_06_00_I00.DAT",
+      "member": "TEX/29936.TM2",
+      "member_sha256": "6d588ece65e287f1270cffb924d821360583bcdfad43c6decc50f733c936135c",
+      "unit": "graphics/transition_titles::CIVIC_PARK_LOCATION"
+    },
+    {
+      "archive": "AREA01/M1_06_00_I00.DAT",
+      "member": "TEX/29937.TM2",
+      "member_sha256": "ddb70248c228569129f7e9c0f7102ea1fbe4481279795b5b3f909a58fa2934b2",
+      "unit": "graphics/transition_titles::DAY_3_07_30"
+    },
+    {
+      "archive": "AREA01/M1_07_00_I01.DAT",
+      "member": "TEX/29938.TM2",
+      "member_sha256": "9ce044ffa318fbc2184b0e308cc7a138957cd2966fa566959afa81283d8b8d88",
+      "unit": "graphics/transition_titles::CENTRAL_GEO_LOCATION"
+    },
+    {
+      "archive": "AREA01/M1_07_00_I01.DAT",
+      "member": "TEX/29939.TM2",
+      "member_sha256": "72848727cb1aa834ac95f3c1a70d33b7e9040b4d804fdf622ad267bba95e295c",
+      "unit": "graphics/transition_titles::DAY_3_10_40"
+    },
+    {
+      "archive": "AREA01/M1_09_00_I00.DAT",
+      "member": "TEX/29958.TM2",
+      "member_sha256": "1646698a0eb2a75e916741a0296a8d47f6d3b7adf0cb09eecf7e2ed8b4fc8ee9",
+      "unit": "graphics/transition_titles::TOMISAKA_STATION_LOCATION"
+    },
+    {
+      "archive": "AREA01/M1_09_00_I00.DAT",
+      "member": "TEX/29959.TM2",
+      "member_sha256": "37cbcdd715a70ea8a3d0cda8b7130ab9996a7185c7ad7803655e4f7d14d15e1e",
+      "unit": "graphics/transition_titles::DAY_3_15_13"
+    },
+    {
+      "archive": "AREA02/M2_01_00_I00.DAT",
+      "member": "TEX/29944.TM2",
+      "member_sha256": "956c7282d97f6f1d5b015907b5489752c420fd5046b04c7a4664a854a22b3b02",
+      "unit": "graphics/transition_titles::RESIDENCE_LOCATION"
+    },
+    {
+      "archive": "AREA02/M2_01_00_I00.DAT",
+      "member": "TEX/29945.TM2",
+      "member_sha256": "f8c63619849dd4fc32ffe4992f2f52f677cfc23accdd8edd1633daf9753c4509",
+      "unit": "graphics/transition_titles::DAY_1_12_13"
+    },
+    {
+      "archive": "AREA02/M2_02_00_I00.DAT",
+      "member": "TEX/29940.TM2",
+      "member_sha256": "eaaeac6791dfa10847bd56fa3eb0776c91dd7bc92ff7d6cddd450bd69773e390",
+      "unit": "graphics/transition_titles::POLICE_LOCATION"
+    },
+    {
+      "archive": "AREA02/M2_02_00_I00.DAT",
+      "member": "TEX/29941.TM2",
+      "member_sha256": "5e61c702fbb348b9237f806736eb438c6ec20c5660860ded0f6c4694cfec78ef",
+      "unit": "graphics/transition_titles::DAY_1_14_17"
+    },
+    {
+      "archive": "AREA02/M2_03_00_I00.DAT",
+      "member": "TEX/29942.TM2",
+      "member_sha256": "ab165958eb52bafb41b34500d1016b7edc3b224a7be5d9248f74ef55465e5af5",
+      "unit": "graphics/transition_titles::GEO_LOCATION"
+    },
+    {
+      "archive": "AREA02/M2_03_00_I00.DAT",
+      "member": "TEX/29943.TM2",
+      "member_sha256": "eb60cf7faef7650c941aefe41a6c93349d2a6c185f43ae70d5d79380e2a28416",
+      "unit": "graphics/transition_titles::DAY_1_16_05"
+    },
+    {
+      "archive": "AREA02/M2_04_00_I00.DAT",
+      "member": "TEX/3064.TM2",
+      "member_sha256": "703cec1bd01f4ab06bb3caaa35bd1d22ef0ecaaba2a96c15c23c6985f42ab463",
+      "unit": "graphics/transition_titles::DAY_1_18_30"
+    },
+    {
+      "archive": "AREA02/M2_04_00_I00.DAT",
+      "member": "TEX/30017.TM2",
+      "member_sha256": "981a013d9e96102cb6ddc6669247d01d64cbb9ce4cd8d2ef8dc5317557570049",
+      "unit": "graphics/transition_titles::STATION_LOCATION"
+    },
+    {
+      "archive": "AREA02/M2_05_00_I00.DAT",
+      "member": "TEX/29946.TM2",
+      "member_sha256": "67e992e64a0dd5ae93df008a13ac3c59e36580d5b3b2680719d7db02e9e2a9f7",
+      "unit": "graphics/transition_titles::RIVER_TUNNEL_LOCATION"
+    },
+    {
+      "archive": "AREA02/M2_05_00_I00.DAT",
+      "member": "TEX/29947.TM2",
+      "member_sha256": "31bfc9a918eae4fbad03f255922dd07bddd95691a605a90b14a3c61bf536912a",
+      "unit": "graphics/transition_titles::DAY_1_20_48"
+    },
+    {
+      "archive": "AREA02/M2_06_00_I00.DAT",
+      "member": "TEX/29948.TM2",
+      "member_sha256": "a2488047db2fc9ef937e727270e2f4721f8343e2c5a2ba23b3811131aa502c87",
+      "unit": "graphics/transition_titles::RESIDENCE_LOCATION"
+    },
+    {
+      "archive": "AREA02/M2_06_00_I00.DAT",
+      "member": "TEX/29949.TM2",
+      "member_sha256": "f561246c0a908b04fd442b18cbd5bbe5bebfa82d4a874053fde144e690c6b609",
+      "unit": "graphics/transition_titles::DAY_1_22_18"
+    },
+    {
+      "archive": "AREA02/M2_07_00_I00.DAT",
+      "member": "TEX/29950.TM2",
+      "member_sha256": "8805a5db2b46f2d2526a8115c1654eeb5954e7762524c48158c6ee5ef3ec50b1",
+      "unit": "graphics/transition_titles::ANGELINA_LOCATION"
+    },
+    {
+      "archive": "AREA02/M2_07_00_I00.DAT",
+      "member": "TEX/29951.TM2",
+      "member_sha256": "b5289403298a04155daaa1dfa4dc9c3f9439a052caafd9e5435cf96dc59d26b2",
+      "unit": "graphics/transition_titles::DAY_2_02_14"
+    },
+    {
+      "archive": "AREA02/M2_08_00_I00.DAT",
+      "member": "TEX/29952.TM2",
+      "member_sha256": "bf7f644679b8dc864b3e119c78dce459f1fdbdd9f16893c9cbf8ea1e5aeb9a84",
+      "unit": "graphics/transition_titles::DAM_LOCATION"
+    },
+    {
+      "archive": "AREA02/M2_08_00_I00.DAT",
+      "member": "TEX/29953.TM2",
+      "member_sha256": "bd7277a4c6f18b3e3506740084f502c28ae73e0cc549574675188a574ef757e1",
+      "unit": "graphics/transition_titles::DAY_2_11_40"
+    },
+    {
+      "archive": "AREA03/M3_01_00_I01.DAT",
+      "member": "TEX/3039.TM2",
+      "member_sha256": "231fe63bee0392648187622c6d70fb09ad34c696c69093400f9b29eda9e2e105",
+      "unit": "graphics/transition_titles::STATION_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_01_00_I01.DAT",
+      "member": "TEX/3065.TM2",
+      "member_sha256": "2a4ac7441e5ce5b3d0f9ab1bc2f03c1e5fa341a5d9e194542dbb103969712c5e",
+      "unit": "graphics/transition_titles::DAY_1_19_04"
+    },
+    {
+      "archive": "AREA03/M3_02_00_I00.DAT",
+      "member": "TEX/29930.TM2",
+      "member_sha256": "04900b55df281c07584aee89c5c500b0118f1a3fc3ba1b14bd534389319863de",
+      "unit": "graphics/transition_titles::GEO_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_02_00_I00.DAT",
+      "member": "TEX/29971.TM2",
+      "member_sha256": "07fb3edcbff2490c3a38de46104637e58ffc48dfa508c0f566ceeadde7db0b62",
+      "unit": "graphics/transition_titles::DAY_1_14_20"
+    },
+    {
+      "archive": "AREA03/M3_02_01_I00.DAT",
+      "member": "TEX/29940.TM2",
+      "member_sha256": "eaaeac6791dfa10847bd56fa3eb0776c91dd7bc92ff7d6cddd450bd69773e390",
+      "unit": "graphics/transition_titles::POLICE_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_02_01_I00.DAT",
+      "member": "TEX/29972.TM2",
+      "member_sha256": "8b76db4f35a43fd297423fa6de6113244a6a1cc9a65f5518bd0c7c0ea094e0dd",
+      "unit": "graphics/transition_titles::DAY_1_15_01"
+    },
+    {
+      "archive": "AREA03/M3_03_00_I00.DAT",
+      "member": "TEX/3065.TM2",
+      "member_sha256": "2a4ac7441e5ce5b3d0f9ab1bc2f03c1e5fa341a5d9e194542dbb103969712c5e",
+      "unit": "graphics/transition_titles::DAY_1_19_04"
+    },
+    {
+      "archive": "AREA03/M3_03_00_I00.DAT",
+      "member": "TEX/30017.TM2",
+      "member_sha256": "981a013d9e96102cb6ddc6669247d01d64cbb9ce4cd8d2ef8dc5317557570049",
+      "unit": "graphics/transition_titles::STATION_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_05_00_I00.DAT",
+      "member": "TEX/29948.TM2",
+      "member_sha256": "a2488047db2fc9ef937e727270e2f4721f8343e2c5a2ba23b3811131aa502c87",
+      "unit": "graphics/transition_titles::RESIDENCE_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_05_00_I00.DAT",
+      "member": "TEX/29973.TM2",
+      "member_sha256": "b078b3a6a06dd0e4000be5b2fbd76ba02464573c5b768a107102f9f22dce92c8",
+      "unit": "graphics/transition_titles::DAY_1_16_02"
+    },
+    {
+      "archive": "AREA03/M3_06_00_I00.DAT",
+      "member": "TEX/29963.TM2",
+      "member_sha256": "19d4ee989a77780ad851dc3a20b50648d0a946be74a90088fe17727f48dd3a65",
+      "unit": "graphics/transition_titles::PHARMACEUTICALS_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_06_00_I00.DAT",
+      "member": "TEX/29964.TM2",
+      "member_sha256": "9844934e0f7efdc492ff408b1bb83b5d8cd6348851d42d56ca565b191786b40c",
+      "unit": "graphics/transition_titles::DAY_1_17_34"
+    },
+    {
+      "archive": "AREA03/M3_06_01_I00.DAT",
+      "member": "TEX/29963.TM2",
+      "member_sha256": "19d4ee989a77780ad851dc3a20b50648d0a946be74a90088fe17727f48dd3a65",
+      "unit": "graphics/transition_titles::PHARMACEUTICALS_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_06_01_I00.DAT",
+      "member": "TEX/29965.TM2",
+      "member_sha256": "4fca89272ffee409a3cbd93a635dbf95655167edf04440c86ca8307af4d332c4",
+      "unit": "graphics/transition_titles::DAY_2_18_35"
+    },
+    {
+      "archive": "AREA03/M3_07_00_I00.DAT",
+      "member": "TEX/4740.TM2",
+      "member_sha256": "a0fbc7b381d46c936e29228b569ca9a67548c5bcfbf564cef9b2f2457444129e",
+      "unit": "graphics/transition_titles::DAY_1_22_58"
+    },
+    {
+      "archive": "AREA03/M3_07_00_I00.DAT",
+      "member": "TEX/30003.TM2",
+      "member_sha256": "81ebe916f7bbfca632e9e62e708e5c88610184b062a75bc21a878a62cb4a9415",
+      "unit": "graphics/transition_titles::NEW_TOWN_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_08_00_I00.DAT",
+      "member": "TEX/29954.TM2",
+      "member_sha256": "965cfdb0caff569db28bf2c69a2bd4afd9b65b998f122d513e712cceda6d2ca4",
+      "unit": "graphics/transition_titles::HIGH_SCHOOL_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_08_00_I00.DAT",
+      "member": "TEX/29956.TM2",
+      "member_sha256": "ec9c7f0d5de5d19949d46b39f1941bb037f5464ee0e4bae84c923d0991449967",
+      "unit": "graphics/transition_titles::DAY_2_15_11"
+    },
+    {
+      "archive": "AREA03/M3_09_00_I00.DAT",
+      "member": "TEX/4740.TM2",
+      "member_sha256": "a0fbc7b381d46c936e29228b569ca9a67548c5bcfbf564cef9b2f2457444129e",
+      "unit": "graphics/transition_titles::DAY_1_22_58"
+    },
+    {
+      "archive": "AREA03/M3_09_00_I00.DAT",
+      "member": "TEX/29950.TM2",
+      "member_sha256": "8805a5db2b46f2d2526a8115c1654eeb5954e7762524c48158c6ee5ef3ec50b1",
+      "unit": "graphics/transition_titles::ANGELINA_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_10_00_I00.DAT",
+      "member": "TEX/30004.TM2",
+      "member_sha256": "e665fabd1beedb644a4f09d5efebe5efc25f172ad7d74c4e6c7fc13cf1d16bfc",
+      "unit": "graphics/transition_titles::PASS_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_10_00_I00.DAT",
+      "member": "TEX/30005.TM2",
+      "member_sha256": "9f07103538f461d40115697ea379bc0ebc7d233522cc51fc78d9e78a0d450ed4",
+      "unit": "graphics/transition_titles::DAY_2_09_26"
+    },
+    {
+      "archive": "AREA03/M3_11_00_I00.DAT",
+      "member": "TEX/29952.TM2",
+      "member_sha256": "bf7f644679b8dc864b3e119c78dce459f1fdbdd9f16893c9cbf8ea1e5aeb9a84",
+      "unit": "graphics/transition_titles::DAM_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_11_00_I00.DAT",
+      "member": "TEX/29966.TM2",
+      "member_sha256": "422f1322b1210c3d735eed06534f186830709b969bba23b779dea79696320738",
+      "unit": "graphics/transition_titles::DAY_2_11_03"
+    },
+    {
+      "archive": "AREA03/M3_15_00_I00.DAT",
+      "member": "TEX/29958.TM2",
+      "member_sha256": "1646698a0eb2a75e916741a0296a8d47f6d3b7adf0cb09eecf7e2ed8b4fc8ee9",
+      "unit": "graphics/transition_titles::TOMISAKA_STATION_LOCATION"
+    },
+    {
+      "archive": "AREA03/M3_15_00_I00.DAT",
+      "member": "TEX/29960.TM2",
+      "member_sha256": "0b41e21fc0c4945cdc7837d746d5c8c18e480e2393c7c27a53702be9c8ac5af9",
+      "unit": "graphics/transition_titles::DAY_2_23_53"
+    },
+    {
+      "archive": "AREA04/M4_02_00_I00.DAT",
+      "member": "TEX/29954.TM2",
+      "member_sha256": "965cfdb0caff569db28bf2c69a2bd4afd9b65b998f122d513e712cceda6d2ca4",
+      "unit": "graphics/transition_titles::HIGH_SCHOOL_LOCATION"
+    },
+    {
+      "archive": "AREA04/M4_02_00_I00.DAT",
+      "member": "TEX/29955.TM2",
+      "member_sha256": "fb2f59e6a5659cc8a74b7051b7ca302788aa2114080655c62681316cc8ad86e6",
+      "unit": "graphics/transition_titles::DAY_2_14_09"
+    },
+    {
+      "archive": "AREA05/M5_01_00_I01.DAT",
+      "member": "TEX/29969.TM2",
+      "member_sha256": "984dc1964c0fa01bfce72ed803142815f66cfa3eb821af8917c4f12c64b34edc",
+      "unit": "graphics/transition_titles::WEST_INTERSECTION_LOCATION"
+    },
+    {
+      "archive": "AREA05/M5_01_00_I01.DAT",
+      "member": "TEX/30010.TM2",
+      "member_sha256": "0cf4abf7a9597adfab778c9fede6df356d46a453f40f418d66ec39e5cb574a1d",
+      "unit": "graphics/transition_titles::DAY_2_10_02"
+    },
+    {
+      "archive": "AREA05/M5_02_00_I00.DAT",
+      "member": "TEX/30003.TM2",
+      "member_sha256": "81ebe916f7bbfca632e9e62e708e5c88610184b062a75bc21a878a62cb4a9415",
+      "unit": "graphics/transition_titles::NEW_TOWN_LOCATION"
+    },
+    {
+      "archive": "AREA05/M5_02_00_I00.DAT",
+      "member": "TEX/30011.TM2",
+      "member_sha256": "ff791e13f4970ac0e7fcee2f3808adbb4527b917636a6e8cf82b76fd42edbfa7",
+      "unit": "graphics/transition_titles::DAY_2_12_17"
+    },
+    {
+      "archive": "AREA05/M5_03_00_I00.DAT",
+      "member": "TEX/29950.TM2",
+      "member_sha256": "8805a5db2b46f2d2526a8115c1654eeb5954e7762524c48158c6ee5ef3ec50b1",
+      "unit": "graphics/transition_titles::ANGELINA_LOCATION"
+    },
+    {
+      "archive": "AREA05/M5_03_00_I00.DAT",
+      "member": "TEX/30012.TM2",
+      "member_sha256": "1aa1e5544b660cae306c3d5de28def6fb87cdd9c5b2a4be1bda950a3a474650e",
+      "unit": "graphics/transition_titles::DAY_2_18_21"
+    },
+    {
+      "archive": "AREA05/M5_04_00_I00.DAT",
+      "member": "TEX/29954.TM2",
+      "member_sha256": "965cfdb0caff569db28bf2c69a2bd4afd9b65b998f122d513e712cceda6d2ca4",
+      "unit": "graphics/transition_titles::HIGH_SCHOOL_LOCATION"
+    },
+    {
+      "archive": "AREA05/M5_04_00_I00.DAT",
+      "member": "TEX/29957.TM2",
+      "member_sha256": "73401f02941fa4c714c01cf29d5e25e91dbfc4441356c98094d35e59630e191d",
+      "unit": "graphics/transition_titles::DAY_2_20_15"
+    },
+    {
+      "archive": "AREA05/M5_06_00_I00.DAT",
+      "member": "TEX/29938.TM2",
+      "member_sha256": "9ce044ffa318fbc2184b0e308cc7a138957cd2966fa566959afa81283d8b8d88",
+      "unit": "graphics/transition_titles::CENTRAL_GEO_LOCATION"
+    },
+    {
+      "archive": "AREA05/M5_06_00_I00.DAT",
+      "member": "TEX/30014.TM2",
+      "member_sha256": "ad934eab9cf915984c6d44742aa164a1a409152385f4523a11c34811cee8a50a",
+      "unit": "graphics/transition_titles::DAY_3_10_14"
+    },
+    {
+      "archive": "AREA05/M5_07_00_I00.DAT",
+      "member": "TEX/30015.TM2",
+      "member_sha256": "4fba9d6d3a2a43710c8f4243ca4c61c9613a2df94052365956fb6b4fd3b131e8",
+      "unit": "graphics/transition_titles::SUBSTATION_LOCATION"
+    },
+    {
+      "archive": "AREA05/M5_07_00_I00.DAT",
+      "member": "TEX/30016.TM2",
+      "member_sha256": "a45c025ec090d9e6f949600bf12b13cbd5142d1355687ea4d22c1ddd8f257787",
+      "unit": "graphics/transition_titles::DAY_3_16_21"
+    },
+    {
+      "archive": "AREA06/M6_01_00_I00.DAT",
+      "member": "TEX/29961.TM2",
+      "member_sha256": "1dc60e3c4b83f8a208f9ba13e63a2207bf51d1f56f57016fc48bff4cf848d692",
+      "unit": "graphics/transition_titles::DAY_3_5_23"
+    },
+    {
+      "archive": "AREA06/M6_01_00_I00.DAT",
+      "member": "TEX/29962.TM2",
+      "member_sha256": "198097d671e6fdd9bcb138eb44a6deaf32a727b0a1ba80854491d0c18cce5f68",
+      "unit": "graphics/transition_titles::PUBLISHING_LOCATION"
+    }
+  ]
+}

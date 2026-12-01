@@ -128,7 +128,6 @@ msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335060"
 msgid "住民の方は警戒に勤めてください。"
 msgstr "Residents are asked to remain vigilant."
 
-#
 # TMN probe 2026-11-30: explicit 28-column/two-row layout; rain words
 # unchanged; breach/continued news phrasing follows JP. Runtime acceptance
 # pending.
@@ -149,7 +148,6 @@ msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335080"
 msgid "現在も雨量はとどまる所を知らず、"
 msgstr "The rain is still showing no sign of stopping,"
 
-#
 # TMN probe 2026-11-30: explicit 28-column/two-row layout; rain words
 # unchanged; breach/continued news phrasing follows JP. Runtime acceptance
 # pending.
@@ -187,7 +185,6 @@ msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x003350C0"
 msgid "韮沢駅では事故があった模様です。"
 msgstr "There appears to have been an accident at Nirasawa Station."
 
-#
 # TMN probe 2026-11-30: explicit 28-column/two-row layout; rain words
 # unchanged; breach/continued news phrasing follows JP. Runtime acceptance
 # pending.
@@ -208,6 +205,9 @@ msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x003350E0"
 msgid "続報が入り次第、お伝えします。"
 msgstr "We will bring further news as it becomes available."
 
+# TMN 2026-11-30: two rows, at most28 ASCII each. Flood message wording
+# retained; evacuation removes redundant and are while preserving JP condition
+# and following bus instruction.
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x00335100
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -259,6 +259,9 @@ msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335140"
 msgid "臨時の避難用バスが出ております。"
 msgstr "are running to Tomisaka West Interchange."
 
+# TMN 2026-11-30: two rows, at most28 ASCII each. Flood message wording
+# retained; evacuation removes redundant and are while preserving JP condition
+# and following bus instruction.
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x00335160
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -274,7 +277,7 @@ msgstr "are running to Tomisaka West Interchange."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335160"
 msgid "避難中の方々で韮沢駅近辺の方は、"
-msgstr "If you are evacuating and are near Nirasawa Station,"
+msgstr "If you are evacuating near Nirasawa Station,"
 
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x00335180
 #. game-profile: unknown; integration requires research
@@ -293,6 +296,8 @@ msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335180"
 msgid "こちらのバスを利用してください。"
 msgstr "please use these buses."
 
+# TMN reported overflow: explicit word-boundary LF; <=28 ASCII per row, two
+# rows; wording unchanged.
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x003351A0
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -308,8 +313,13 @@ msgstr "please use these buses."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x003351A0"
 msgid "水害情報の続報です。"
-msgstr "Here is an update on the flooding."
+msgstr ""
+"Here is an update on the\n"
+"flooding."
 
+# TMN state probe 2026-11-30: max28 ASCII x2; east river/caution wording
+# unchanged. Western part compacted to city's west, preserving JP
+# currently/almost completely submerged; duplicate cue synchronized.
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x003351C0
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -325,7 +335,7 @@ msgstr "Here is an update on the flooding."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x003351C0"
 msgid "現在、市西部がほぼ水没状態です。"
-msgstr "The western part of the city is now almost completely submerged."
+msgstr "The city's west is now almost completely submerged."
 
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x003351E0
 #. game-profile: unknown; integration requires research
@@ -361,6 +371,9 @@ msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335200"
 msgid "陥没事故が頻発しております。"
 msgstr "causing frequent incidents of subsidence."
 
+# TMN state probe 2026-11-30: max28 ASCII x2; east river/caution wording
+# unchanged. Western part compacted to city's west, preserving JP
+# currently/almost completely submerged; duplicate cue synchronized.
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x00335220
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -378,6 +391,9 @@ msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335220"
 msgid "羽代川東でも浸水が始まっており"
 msgstr "Flooding has also begun east of the Haneshiro River,"
 
+# TMN state probe 2026-11-30: max28 ASCII x2; east river/caution wording
+# unchanged. Western part compacted to city's west, preserving JP
+# currently/almost completely submerged; duplicate cue synchronized.
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x00335240
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -395,6 +411,8 @@ msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335240"
 msgid "東Ｉ．Ｃ．付近も警戒が必要です。"
 msgstr "so caution is needed near the East Interchange."
 
+# TMN reported overflow: explicit word-boundary LF; <=28 ASCII per row, two
+# rows; wording unchanged.
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x00335260
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -410,8 +428,13 @@ msgstr "so caution is needed near the East Interchange."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335260"
 msgid "水害情報の続報です。"
-msgstr "Here is an update on the flooding."
+msgstr ""
+"Here is an update on the\n"
+"flooding."
 
+# TMN state probe 2026-11-30: max28 ASCII x2; east river/caution wording
+# unchanged. Western part compacted to city's west, preserving JP
+# currently/almost completely submerged; duplicate cue synchronized.
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x00335280
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -427,8 +450,10 @@ msgstr "Here is an update on the flooding."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335280"
 msgid "現在、市西部がほぼ水没状態です。"
-msgstr "The western part of the city is now almost completely submerged."
+msgstr "The city's west is now almost completely submerged."
 
+# TMN reported overflow: explicit word-boundary LF; <=28 ASCII per row, two
+# rows; wording unchanged.
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x003352A0
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -444,7 +469,9 @@ msgstr "The western part of the city is now almost completely submerged."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x003352A0"
 msgid "また雨量による河川の増水で、"
-msgstr "Rainfall has also caused river levels to rise,"
+msgstr ""
+"Rainfall has also caused\n"
+"river levels to rise,"
 
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x003352C0
 #. game-profile: unknown; integration requires research
@@ -480,6 +507,8 @@ msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x003352E0"
 msgid "限界を超えつつあるとのことです。"
 msgstr "is reportedly being exceeded."
 
+# TMN reported overflow: explicit word-boundary LF; <=28 ASCII per row, two
+# rows; wording unchanged.
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x00335300
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -495,7 +524,9 @@ msgstr "is reportedly being exceeded."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-C/messages::SLPS_256.06:record@0x00335300"
 msgid "富坂市では浸水していない地域も、"
-msgstr "In Tomisaka, even areas that have not flooded"
+msgstr ""
+"In Tomisaka, even areas that\n"
+"have not flooded"
 
 #. game-id: segments/G03-C/messages::SLPS_256.06:record@0x00335320
 #. game-profile: unknown; integration requires research

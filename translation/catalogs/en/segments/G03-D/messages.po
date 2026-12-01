@@ -519,6 +519,8 @@ msgctxt "segments/G03-D/messages::SLPS_256.06:record@0x00335A00"
 msgid "ゴーストタウンと化しております。"
 msgstr "leaving it a ghost town."
 
+# TMN reported overflow: explicit word-boundary LF; <=28 ASCII per row, two
+# rows; wording unchanged.
 #. game-id: segments/G03-D/messages::SLPS_256.06:record@0x00335A20
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -534,7 +536,9 @@ msgstr "leaving it a ghost town."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-D/messages::SLPS_256.06:record@0x00335A20"
 msgid "水害情報の続報です。"
-msgstr "Here is an update on the flooding."
+msgstr ""
+"Here is an update on the\n"
+"flooding."
 
 #. game-id: segments/G03-D/messages::SLPS_256.06:record@0x00335A40
 #. game-profile: unknown; integration requires research
@@ -553,6 +557,8 @@ msgctxt "segments/G03-D/messages::SLPS_256.06:record@0x00335A40"
 msgid "現在、市西部がほぼ水没状態です。"
 msgstr "The western part of the city is now almost completely submerged."
 
+# TMN reported overflow: explicit word-boundary LF; <=28 ASCII per row, two
+# rows; wording unchanged.
 #. game-id: segments/G03-D/messages::SLPS_256.06:record@0x00335A60
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -568,7 +574,9 @@ msgstr "The western part of the city is now almost completely submerged."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-D/messages::SLPS_256.06:record@0x00335A60"
 msgid "また雨量による河川の増水で、"
-msgstr "Rainfall has also caused river levels to rise,"
+msgstr ""
+"Rainfall has also caused\n"
+"river levels to rise,"
 
 #. game-id: segments/G03-D/messages::SLPS_256.06:record@0x00335A80
 #. game-profile: unknown; integration requires research

@@ -54,7 +54,10 @@ class MapGraphicsTests(unittest.TestCase):
             for name,e in entries.items():
                 start=e['offset'];self.assertEqual(rebuilt[start:start+64],original_data[start:start+64])
                 if name=='TEX/12523.TM2':
-                    self.assertEqual(rebuilt[start+64+144*50//2:start+e['size']],original_data[start+64+144*50//2:start+e['size']])
+                    for y in range(464):
+                        if y>=450:
+                            pos=start+64+y*72
+                            self.assertEqual(rebuilt[pos:pos+72],original_data[pos:pos+72])
 
     def test_unknown_strategy_rejected(self):
         spec=copy.deepcopy(self.spec);spec['map_graphics_patch']='whole_us_dat'

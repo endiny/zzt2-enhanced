@@ -230,6 +230,8 @@ msgctxt "segments/G03-E/messages::SLPS_256.06:record@0x00335DA0"
 msgid "浸水地域も拡大を続けています。"
 msgstr "while the flooded areas continue to expand."
 
+# TMN reported overflow: explicit word-boundary LF; <=28 ASCII per row, two
+# rows; wording unchanged.
 #. game-id: segments/G03-E/messages::SLPS_256.06:record@0x00335DC0
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -245,7 +247,9 @@ msgstr "while the flooded areas continue to expand."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-E/messages::SLPS_256.06:record@0x00335DC0"
 msgid "水害情報の続報です。"
-msgstr "Here is an update on the flooding."
+msgstr ""
+"Here is an update on the\n"
+"flooding."
 
 #. game-id: segments/G03-E/messages::SLPS_256.06:record@0x00335DE0
 #. game-profile: unknown; integration requires research
@@ -332,6 +336,8 @@ msgctxt "segments/G03-E/messages::SLPS_256.06:record@0x00335E60"
 msgid "すみやかな避難を行ってください。"
 msgstr "and evacuate promptly."
 
+# TMN reported overflow: explicit word-boundary LF; <=28 ASCII per row, two
+# rows; wording unchanged.
 #. game-id: segments/G03-E/messages::SLPS_256.06:record@0x00335E80
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -347,7 +353,9 @@ msgstr "and evacuate promptly."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-E/messages::SLPS_256.06:record@0x00335E80"
 msgid "水害情報の続報です。"
-msgstr "Here is an update on the flooding."
+msgstr ""
+"Here is an update on the\n"
+"flooding."
 
 #. game-id: segments/G03-E/messages::SLPS_256.06:record@0x00335EA0
 #. game-profile: unknown; integration requires research
@@ -366,6 +374,8 @@ msgctxt "segments/G03-E/messages::SLPS_256.06:record@0x00335EA0"
 msgid "現在、市西部がほぼ水没状態です。"
 msgstr "The western part of the city is now almost completely submerged."
 
+# TMN reported overflow: explicit word-boundary LF; <=28 ASCII per row, two
+# rows; wording unchanged.
 #. game-id: segments/G03-E/messages::SLPS_256.06:record@0x00335EC0
 #. game-profile: unknown; integration requires research
 #. game-budget: columns=None; rows=None; basis=unknown
@@ -381,7 +391,9 @@ msgstr "The western part of the city is now almost completely submerged."
 #. news reflows content across rows, so no false row-level semantic equality."
 msgctxt "segments/G03-E/messages::SLPS_256.06:record@0x00335EC0"
 msgid "また雨量による河川の増水で、"
-msgstr "Rainfall has also caused river levels to rise,"
+msgstr ""
+"Rainfall has also caused\n"
+"river levels to rise,"
 
 #. game-id: segments/G03-E/messages::SLPS_256.06:record@0x00335EE0
 #. game-profile: unknown; integration requires research

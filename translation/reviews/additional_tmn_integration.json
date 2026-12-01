@@ -1,0 +1,106 @@
+{
+  "output_iso": "C:\\Users\\Endiny\\workspace\\zzt2\\build\\ZZT2_JP_English_Intro_Probe.iso",
+  "output_sha256": "ee4dce7898f63a9c26ba81c6e97260e419ca7c6a2ecf693e55f476954721f1ff",
+  "iso_bytes": 2315741184,
+  "entries": 9510,
+  "bank_bytes": 352968,
+  "heap_start": "0x8bc180",
+  "map_revision": 9,
+  "all_map_archive_bytes_matched": true,
+  "district_atlas_equals_state": true,
+  "texture_checks": [
+    {
+      "archive": "TTBL/GLOBAL.DAT",
+      "member": "TEX/12521.TM2",
+      "sha256": "9343d888eb2413eeac5267b61e651618bb587b0c179b0cd13d0cbf9854e4fadd"
+    },
+    {
+      "archive": "TTBL/GLOBAL.DAT",
+      "member": "TEX/12522.TM2",
+      "sha256": "83dd1e7bc1baf98b9e20e050addc1528fd69029e85fc23dae9b13bf52238eb0c"
+    },
+    {
+      "archive": "TTBL/GLOBAL.DAT",
+      "member": "TEX/12523.TM2",
+      "sha256": "4c5d85c04ab4c45ba2dc1a71127697df8778a1bdf14344adbf6352fc575461a1"
+    },
+    {
+      "archive": "TTBL/GLOBAL.DAT",
+      "member": "TEX/12524.TM2",
+      "sha256": "29a52e1283db50ef8d52d76b5633c2a7755807cdeecdbf3bcee69874be0f3dcb"
+    },
+    {
+      "archive": "TTBL/GLOBAL.DAT",
+      "member": "TEX/12535.TM2",
+      "sha256": "8d9b406cfafdeea8f031d4f7aeca7d408ab3541ee0d7b3d705c0fd764e5ac62d"
+    },
+    {
+      "archive": "TTBL/GLOBAL.DAT",
+      "member": "TEX/12554.TM2",
+      "sha256": "91ed9939a542bd4d921a01b3c98180a7c9cb2f7c115438d2535acf40ff570184"
+    },
+    {
+      "archive": "TTBL/GLOBAL.DAT",
+      "member": "TEX/12578.TM2",
+      "sha256": "a66d306ea9d614793d50dd8b8b471ce850605148b03201d2671874467ef72e9e"
+    },
+    {
+      "archive": "TTBL/INFO.DAT",
+      "member": "TEX/12521.TM2",
+      "sha256": "9343d888eb2413eeac5267b61e651618bb587b0c179b0cd13d0cbf9854e4fadd"
+    },
+    {
+      "archive": "TTBL/INFO.DAT",
+      "member": "TEX/12522.TM2",
+      "sha256": "83dd1e7bc1baf98b9e20e050addc1528fd69029e85fc23dae9b13bf52238eb0c"
+    },
+    {
+      "archive": "TTBL/INFO.DAT",
+      "member": "TEX/12523.TM2",
+      "sha256": "4c5d85c04ab4c45ba2dc1a71127697df8778a1bdf14344adbf6352fc575461a1"
+    },
+    {
+      "archive": "TTBL/INFO.DAT",
+      "member": "TEX/12524.TM2",
+      "sha256": "29a52e1283db50ef8d52d76b5633c2a7755807cdeecdbf3bcee69874be0f3dcb"
+    },
+    {
+      "archive": "TTBL/INFO.DAT",
+      "member": "TEX/12535.TM2",
+      "sha256": "8d9b406cfafdeea8f031d4f7aeca7d408ab3541ee0d7b3d705c0fd764e5ac62d"
+    },
+    {
+      "archive": "TTBL/INFO.DAT",
+      "member": "TEX/12554.TM2",
+      "sha256": "91ed9939a542bd4d921a01b3c98180a7c9cb2f7c115438d2535acf40ff570184"
+    },
+    {
+      "archive": "TTBL/INFO.DAT",
+      "member": "TEX/12578.TM2",
+      "sha256": "a66d306ea9d614793d50dd8b8b471ce850605148b03201d2671874467ef72e9e"
+    }
+  ],
+  "expected_targets": {
+    "M1_02_00.BIN:record@0x00051B20": "No, the seriously injured come first.",
+    "SLPS_256.06:record@0x00335100": "Damage from flooding in the\ncity continues to spread.",
+    "SLPS_256.06:record@0x00335160": "If you are evacuating near\nNirasawa Station,",
+    "SLPS_256.06:record@0x003351C0": "The city's west is now\nalmost completely submerged.",
+    "SLPS_256.06:record@0x00335280": "The city's west is now\nalmost completely submerged.",
+    "SLPS_256.06:record@0x00335220": "Flooding has also begun east\nof the Haneshiro River,",
+    "SLPS_256.06:record@0x00335240": "so caution is needed near\nthe East Interchange."
+  },
+  "check_and_preflight_passed": true,
+  "prior_final_full_tests": 250,
+  "fresh_ISO_runtime_verified": false,
+  "text_readback": {
+    "status": "all_ISO_text_pointers_and_targets_passed",
+    "entries": 9510,
+    "pointers": 9510,
+    "unique_pointer_fields": 9510,
+    "unique_target_strings": 7778,
+    "output_iso": "C:\\Users\\Endiny\\workspace\\zzt2\\build\\ZZT2_JP_English_Intro_Probe.iso",
+    "output_sha256": "ee4dce7898f63a9c26ba81c6e97260e419ca7c6a2ecf693e55f476954721f1ff",
+    "iso_bytes": 2315741184,
+    "runtime_verified": false
+  }
+}

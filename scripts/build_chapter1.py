@@ -20,6 +20,9 @@ from prepare_inventory_menu_buttons import prepare_archives as prepare_menu_arch
 from prepare_map_graphics_probe import prepare_map_archives
 from prepare_opening_title_probe import prepare_opening_titles
 from prepare_title_card import prepare_title_card
+from memory_card_patch import MODE as MEMORY_CARD_MODE, apply as apply_memory_card
+from prepare_transition_titles import prepare as prepare_transition_titles
+from save_list_layout import MODE as SAVE_LIST_MODE, helper_code as save_list_code, apply as apply_save_list, validate_locations
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -75,6 +78,12 @@ def root_elf_record(stream):
 
 
 def prepare(spec):
+    if spec.get('save_list_layout_patch') not in (None, SAVE_LIST_MODE):
+        raise ValueError('Unknown save-list layout patch')
+    if spec.get('transition_titles_patch') not in (None, 'fontall_v1'):
+        raise ValueError('Unknown transition-titles patch')
+    if spec.get('memory_card_patch') not in (None, MEMORY_CARD_MODE):
+        raise ValueError('Unknown memory-card patch')
     if spec.get('title_card_patch') not in (None, 'fontall_v1'):
         raise ValueError('Unknown title-card patch')
     if spec.get('warm_menu_patch') not in (None, 'us_payloads_v1'):
@@ -93,11 +102,15 @@ def prepare(spec):
         raise ValueError('Unknown inventory spacing patch')
     manifest=read('manifests/jp.json')
     all_entries=[*spec['entries'],*spec['executable_entries']]
+    if spec.get('save_list_layout_patch')==SAVE_LIST_MODE:
+        validate_locations(all_entries)
     bank,addresses=build_bank(all_entries)
     archive={Path(r['path']).name:r for r in manifest['archives']['ROOT']}
     disc={r['path']:r for r in manifest['disc']}
     grouped=defaultdict(list)
     for entry in all_entries:grouped[entry['file']].append(entry)
+    if spec.get('memory_card_patch')==MEMORY_CARD_MODE:
+        grouped.setdefault('MCMENU.BIN', [])
     overlays,patches,reports={},[],[]
     original_elf=(ROOT/'extracted/jp/disc/SLPS_256.06').read_bytes()
     if hashlib.sha256(original_elf).hexdigest()!=disc['SLPS_256.06']['sha256']:raise ValueError('Original ELF hash differs')
@@ -152,13 +165,24 @@ def prepare(spec):
             result[offset:offset+2]=new
             warm_uv.append(dict(id=row['id'],offset=offset,capacity=2,old_hex=old.hex(),new_hex=new.hex()))
         changed_elf=bytes(result)
-    changed_elf,bank_report=extend_elf(changed_elf,bank,executable=helper_address is not None or scroll_address is not None or name_address is not None)
+    save_list_address=None
+    if spec.get('save_list_layout_patch')==SAVE_LIST_MODE:
+        bank+=b'\0'*((-(BANK_VA+len(bank)))%16)
+        save_list_address=BANK_VA+len(bank)
+        bank+=save_list_code(save_list_address)
+        grouped.setdefault('MCMENU.BIN', [])
+    changed_elf,bank_report=extend_elf(changed_elf,bank,executable=helper_address is not None or scroll_address is not None or name_address is not None or save_list_address is not None)
     for file,entries in grouped.items():
         member=archive[file]
         original=(ROOT/'extracted/jp/archives/ROOT'/member['path']).read_bytes()
         if hashlib.sha256(original).hexdigest()!=member['sha256']:raise ValueError(f'Original overlay hash differs: {file}')
         modified,refs=pointer_patch(original,entries,addresses)
         overlay_engine=[]
+        if file=='MCMENU.BIN' and spec.get('memory_card_patch')==MEMORY_CARD_MODE:
+            modified, overlay_engine=apply_memory_card(modified)
+        if file=='MCMENU.BIN' and save_list_address is not None:
+            modified, save_list_patches=apply_save_list(modified,save_list_address)
+            overlay_engine+=save_list_patches
         if file=='TITLE.BIN' and spec.get('player_name_patch')==DEFAULT_NAMES_MODE:
             modified,overlay_engine=apply_name_title(modified,name_labels)
         overlays[file]=modified
@@ -221,6 +245,27 @@ def prepare(spec):
                 if hashlib.sha256(new).hexdigest()!=payload['replacement_payload_sha256']:
                     raise ValueError('Warm menu payload differs')
                 patches.append((disc['ROOT.DAT']['offset']+member['offset']+start,old,new))
+    memory_card_assets=None
+    if spec.get('memory_card_patch')==MEMORY_CARD_MODE:
+        menu_files,memory_card_assets=prepare_menu_archives(spec_path='translation/ui/memory_card_buttons.json')
+        members_by_path={r['path']:r for r in manifest['archives']['ROOT']}
+        for asset in memory_card_assets['archives']:
+            file=asset['file'];member=members_by_path[file]
+            original=(ROOT/'extracted/jp/archives/ROOT'/file).read_bytes()
+            for payload in asset['approved_payloads']:
+                start=payload['offset']+payload['start'];end=payload['offset']+payload['end']
+                patches.append((disc['ROOT.DAT']['offset']+member['offset']+start,
+                                original[start:end],menu_files[file][start:end]))
+    transition_assets=None
+    if spec.get('transition_titles_patch')=='fontall_v1':
+        transition_files,transition_assets=prepare_transition_titles()
+        members_by_path={r['path']:r for r in manifest['archives']['ROOT']}
+        for payload in transition_assets['payloads']:
+            file=payload['file'];member=members_by_path[file]
+            original=(ROOT/'extracted/jp/archives/ROOT'/file).read_bytes()
+            start,end=payload['start'],payload['end']
+            patches.append((disc['ROOT.DAT']['offset']+member['offset']+start,
+                            original[start:end],transition_files[file][start:end]))
     title_card_assets=None
     if spec.get('title_card_patch')=='fontall_v1':
         title_files,title_card_assets=prepare_title_card()
@@ -250,6 +295,9 @@ def prepare(spec):
                 opening_titles_patch=spec.get('opening_titles_patch'),opening_title_assets=opening_assets,
                 warm_menu_patch=spec.get('warm_menu_patch'),warm_menu_assets=warm_assets,
                 title_card_patch=spec.get('title_card_patch'),title_card_assets=title_card_assets,
+                memory_card_patch=spec.get('memory_card_patch'),memory_card_assets=memory_card_assets,
+                transition_titles_patch=spec.get('transition_titles_patch'),transition_title_assets=transition_assets,
+                save_list_layout_patch=spec.get('save_list_layout_patch'),save_list_helper_va=save_list_address,
                 engine_patches=[*news,*choices,*spacing,*color_scroll,*names,*map_engine,*warm_uv],runtime_verified=False)
     return manifest,bank,changed_elf,overlays,patches,report
 

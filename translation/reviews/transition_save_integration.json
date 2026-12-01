@@ -1,0 +1,141 @@
+{
+  "iso_sha256": "c8cfc3f294985e1c81e122d4337fd42c5262da6e1bba99771a57d315222f1d82",
+  "iso_bytes": 2315741184,
+  "transition_titles": {
+    "payloads": [
+      {
+        "file": "AREA01/M1_01_05_I00.DAT",
+        "member": "TEX/29931.TM2",
+        "unit": "graphics/transition_titles::GEO_DATE",
+        "start": 4608,
+        "end": 8704,
+        "text": "Disaster Day 1  16:16",
+        "width": 234,
+        "height": 22,
+        "original_sha256": "2a8a3dda35bb1af028619a89ab6ff315b354281198bce6b4e01944fa93fa6c16",
+        "replacement_sha256": "a57dfc64700d0830a71a264d1a5849c75b20e5c360f1f546c23a3b62ff5b7a51"
+      },
+      {
+        "file": "AREA01/M1_01_05_I00.DAT",
+        "member": "TEX/29930.TM2",
+        "unit": "graphics/transition_titles::GEO_LOCATION",
+        "start": 384,
+        "end": 4480,
+        "text": "Nirasawa Geo Section",
+        "width": 225,
+        "height": 22,
+        "original_sha256": "2a8a3dda35bb1af028619a89ab6ff315b354281198bce6b4e01944fa93fa6c16",
+        "replacement_sha256": "bd6fe83a23d7a9cfd22efd46f4870073f38ba6154f80c6a3d5fc1222db1e2049"
+      },
+      {
+        "file": "AREA01/M1_02_00_I00.DAT",
+        "member": "TEX/3040.TM2",
+        "unit": "graphics/transition_titles::STATION_DATE",
+        "start": 384,
+        "end": 8576,
+        "text": "Disaster Day 1  18:23",
+        "width": 234,
+        "height": 22,
+        "original_sha256": "19c6b52580b978e5e85b9677ad3b9219fd50e08d55d93f0dfb242c176334c1bc",
+        "replacement_sha256": "6c7b884aa4f070cc8b5d9435c9142eb4e36b3cf7a09618b4cd2136fde01c135c"
+      },
+      {
+        "file": "AREA01/M1_02_00_I00.DAT",
+        "member": "TEX/30017.TM2",
+        "unit": "graphics/transition_titles::STATION_LOCATION",
+        "start": 9664,
+        "end": 13760,
+        "text": "Nirasawa Station Area",
+        "width": 236,
+        "height": 22,
+        "original_sha256": "19c6b52580b978e5e85b9677ad3b9219fd50e08d55d93f0dfb242c176334c1bc",
+        "replacement_sha256": "1e5e9be037ebdc0dea375adb9b03a131991032ec11025a645d5ee4a8c9275229"
+      },
+      {
+        "file": "AREA01/M1_04_00_I00.DAT",
+        "member": "TEX/4490.TM2",
+        "unit": "graphics/transition_titles::SERVICE_AREA_DATE",
+        "start": 384,
+        "end": 8576,
+        "text": "Disaster Day 2  11:07",
+        "width": 234,
+        "height": 22,
+        "original_sha256": "5c9ee21006a63c68dec4e62e7a480145030886f150f54bf6d85ee206ab2f5f23",
+        "replacement_sha256": "c0bbf97525ff1d7e9ca785ddc599f92635f738439bcbad3b724a323adb87bfc9"
+      },
+      {
+        "file": "AREA01/M1_04_00_I00.DAT",
+        "member": "TEX/29977.TM2",
+        "unit": "graphics/transition_titles::SERVICE_AREA_LOCATION",
+        "start": 9664,
+        "end": 13760,
+        "text": "Near Kakinuma S.A.",
+        "width": 206,
+        "height": 22,
+        "original_sha256": "5c9ee21006a63c68dec4e62e7a480145030886f150f54bf6d85ee206ab2f5f23",
+        "replacement_sha256": "990bf10a0bfd2255cfd9d80552ec12ad12d8cb8abebfe79127f90fb0180d2c38"
+      }
+    ],
+    "headers_FAT_palette_preserved": true,
+    "runtime_verified": false
+  },
+  "memory_card": {
+    "scope": "Save/load confirmation Yes/No; retain native JP geometry and actions",
+    "archives": [
+      {
+        "file": "MCMENU/MCMENU.DAT",
+        "original_sha256": "21b5dc419e61ed25012629e945c843c2497197e15e4389a9f6cf9acbf6074573",
+        "candidate_sha256": "44c761e1885d17421e64d93caed7b4652f3bfcf4867d29c1dd51ffe13af9e4af",
+        "original_bytes": 506960,
+        "candidate_bytes": 506960,
+        "approved_payloads": [
+          {
+            "member": "TEX/17305.TM2",
+            "role": "Yes / No confirmation",
+            "width": 128,
+            "height": 96,
+            "image_type": 4,
+            "start": 64,
+            "image_bytes": 6144,
+            "palette_bytes": 64,
+            "end": 6272,
+            "colors": 16,
+            "palette_type": 3,
+            "offset": 486160,
+            "bytes": 6208,
+            "original_payload_sha256": "97d4e4c52ec94811fa3d358a2ef1bb5a0c5c6559ded379ac721c50dded231a85",
+            "donor_payload_sha256": "1b8a166493c7bebf277be985caa880e762aab1de1273d380551f0a8ab10015a1",
+            "replacement_payload_sha256": "1b8a166493c7bebf277be985caa880e762aab1de1273d380551f0a8ab10015a1",
+            "palette_conversion": null,
+            "preserved_header_differences": [
+              41
+            ]
+          }
+        ],
+        "outside_payloads_unchanged": true,
+        "candidate_written": false,
+        "candidate_path": null
+      }
+    ],
+    "iso_written": false,
+    "active_builder_changed": false,
+    "runtime_verified": false
+  },
+  "default_yes_descriptors": 18,
+  "whole_archives_read_back": [
+    "AREA01/M1_01_05_I00.DAT",
+    "AREA01/M1_02_00_I00.DAT",
+    "AREA01/M1_04_00_I00.DAT",
+    "MCMENU/MCMENU.DAT"
+  ],
+  "overlay_read_back": true,
+  "source_iso_and_extracted_unchanged": true,
+  "focused_tests": 5,
+  "full_suite": {
+    "total": 267,
+    "passed": 265,
+    "failures": 2,
+    "note": "Existing optional60FPS recipe targets older ELF6c27bd5e; current ELFc61d39c9. No 60FPS changes in this work."
+  },
+  "runtime_verified": false
+}

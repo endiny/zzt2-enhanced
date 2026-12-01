@@ -1,0 +1,84 @@
+{
+  "source": "build\\map.p2s",
+  "source_sha256": "0de604ada762cad1bb5e1058d4b78e89053e4b55ff54ba00eee48cacd5d7a83d",
+  "output": "build\\map-fixed.p2s",
+  "output_sha256": "bcbe10e75c548274ec75966eca5217c0a95a49a5463d9f7ec7feb642bf7d9c38",
+  "texts": [
+    {
+      "old": "If you are evacuating and are near\nNirasawa Station,",
+      "new": "If you are evacuating near\nNirasawa Station,",
+      "addresses": [
+        "0x8b09cc"
+      ],
+      "already_patched": false,
+      "line_lengths": [
+        26,
+        17
+      ]
+    },
+    {
+      "old": "Damage from flooding in the city\ncontinues to spread.",
+      "new": "Damage from flooding in the\ncity continues to spread.",
+      "addresses": [
+        "0x8b0938"
+      ],
+      "already_patched": false,
+      "line_lengths": [
+        27,
+        25
+      ]
+    },
+    {
+      "old": "Flooding has also begun east of the\nHaneshiro River,",
+      "new": "Flooding has also begun east\nof the Haneshiro River,",
+      "addresses": [
+        "0x8b0ad0"
+      ],
+      "already_patched": false,
+      "line_lengths": [
+        28,
+        23
+      ]
+    },
+    {
+      "old": "so caution is needed near the East\nInterchange.",
+      "new": "so caution is needed near\nthe East Interchange.",
+      "addresses": [
+        "0x8b0b08"
+      ],
+      "already_patched": false,
+      "line_lengths": [
+        25,
+        21
+      ]
+    },
+    {
+      "old": "The western part of the city is now\nalmost completely submerged.",
+      "new": "The city's west is now\nalmost completely submerged.",
+      "addresses": [
+        "0x8b0a40"
+      ],
+      "already_patched": false,
+      "line_lengths": [
+        22,
+        28
+      ]
+    }
+  ],
+  "texture": {
+    "width": 144,
+    "height": 464,
+    "bits": 4,
+    "gs_file_base": "0x372ca9",
+    "pages_per_row": 2,
+    "ee_addresses": [
+      "0x10a5d40"
+    ],
+    "all_source_and_target_texels_verified": 66816,
+    "header_and_palette_unchanged": true
+  },
+  "changed_ee_bytes": 17483,
+  "changed_gs_bytes": 20002,
+  "other_members_and_CRC_verified": true,
+  "runtime_verified": false
+}
