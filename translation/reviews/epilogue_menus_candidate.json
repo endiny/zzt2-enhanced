@@ -1,0 +1,341 @@
+{
+  "archives": [
+    {
+      "file": "EPIREAD/EPIREAD.DAT",
+      "approved_payloads": [
+        {
+          "member": "TEX/17305.TM2",
+          "offset": 153264,
+          "start": 64,
+          "end": 6208,
+          "replacement_payload_sha256": "ed1691144c90b4848c63661acb781c0e184da485d8b52ce5ff8de369d352cca6"
+        },
+        {
+          "member": "TEX/17600.TM2",
+          "offset": 167856,
+          "start": 64,
+          "end": 286784,
+          "replacement_payload_sha256": "093eb010334cf0bc7d76df521318a7c2ae0287feababd5f035fdc44e6590fd08"
+        },
+        {
+          "member": "TEX/17609.TM2",
+          "offset": 710960,
+          "start": 64,
+          "end": 15424,
+          "replacement_payload_sha256": "c0e3539d3683bb78799cd4bd2930c86f32f821d6b75fba103050dc09568488c4"
+        }
+      ],
+      "original_sha256": "c82f071ead5099f894c5d9d3a5036357f6811703b7e2b444322b4ab1c6740a20",
+      "candidate_sha256": "5087c1a8306f6de8efa6fc9ee9f42a33c93f2262447c09c458b6a15c526f4423"
+    },
+    {
+      "file": "GAMERESULT/GAMERESULT.DAT",
+      "approved_payloads": [
+        {
+          "member": "TEX/29850.TM2",
+          "offset": 464,
+          "start": 64,
+          "end": 286784,
+          "replacement_payload_sha256": "37b87955d0de215c50402f2de0e6a6b39ca34adc9a5586058cd4ae9127d0e4a5"
+        },
+        {
+          "member": "TEX/29852.TM2",
+          "offset": 305680,
+          "start": 64,
+          "end": 286784,
+          "replacement_payload_sha256": "693ef57d1d6ce0b49f04a42718cefeceec7ad64210b567944af7c5d66f920ac6"
+        }
+      ],
+      "original_sha256": "f10799c92194ad6d63a56a9abca51f3f963dd9292ac05e2c52bc0b506a417a66",
+      "candidate_sha256": "6ab7b15daab896535c37110dfe9030bed02647fd9073e7ff314e085358ea7488"
+    }
+  ],
+  "placements": [
+    {
+      "unit": "graphics/epilogue_menus::FROZEN_MEMORIES",
+      "text": "Frozen Memories",
+      "box": [
+        18,
+        14,
+        298,
+        42
+      ],
+      "x": 18,
+      "y": 17,
+      "width": 169,
+      "height": 22,
+      "member": "TEX/17600.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::CITY",
+      "text": "Tomisaka City Hall",
+      "box": [
+        50,
+        34,
+        195,
+        49
+      ],
+      "x": 50,
+      "y": 35,
+      "width": 111,
+      "height": 12,
+      "member": "TEX/29850.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::CERTIFICATE",
+      "text": "Survivor Certificate",
+      "box": [
+        230,
+        55,
+        427,
+        79
+      ],
+      "x": 231,
+      "y": 57,
+      "width": 194,
+      "height": 19,
+      "member": "TEX/29850.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::NAME",
+      "text": "Name",
+      "box": [
+        89,
+        114,
+        250,
+        133
+      ],
+      "x": 89,
+      "y": 115,
+      "width": 36,
+      "height": 17,
+      "member": "TEX/29850.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::ENDING",
+      "text": "Ending Pattern",
+      "box": [
+        89,
+        154,
+        250,
+        173
+      ],
+      "x": 89,
+      "y": 155,
+      "width": 124,
+      "height": 17,
+      "member": "TEX/29850.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::PLAY_TIME",
+      "text": "Play Time",
+      "box": [
+        89,
+        194,
+        250,
+        213
+      ],
+      "x": 89,
+      "y": 195,
+      "width": 80,
+      "height": 17,
+      "member": "TEX/29850.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::COLLAPSES",
+      "text": "Times Collapsed",
+      "box": [
+        89,
+        234,
+        250,
+        253
+      ],
+      "x": 89,
+      "y": 235,
+      "width": 132,
+      "height": 17,
+      "member": "TEX/29850.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::WARMUPS",
+      "text": "Times Warmed Up",
+      "box": [
+        89,
+        274,
+        250,
+        293
+      ],
+      "x": 89,
+      "y": 275,
+      "width": 133,
+      "height": 17,
+      "member": "TEX/29850.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::DISTANCE",
+      "text": "Distance Traveled",
+      "box": [
+        89,
+        314,
+        250,
+        333
+      ],
+      "x": 89,
+      "y": 315,
+      "width": 149,
+      "height": 17,
+      "member": "TEX/29850.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::JEWELS",
+      "text": "Jewels",
+      "box": [
+        89,
+        354,
+        250,
+        373
+      ],
+      "x": 89,
+      "y": 355,
+      "width": 52,
+      "height": 17,
+      "member": "TEX/29850.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::CITY",
+      "text": "Tomisaka City Hall",
+      "box": [
+        50,
+        34,
+        195,
+        49
+      ],
+      "x": 50,
+      "y": 35,
+      "width": 111,
+      "height": 12,
+      "member": "TEX/29852.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::CERTIFICATE",
+      "text": "Survivor Certificate",
+      "box": [
+        230,
+        46,
+        427,
+        70
+      ],
+      "x": 231,
+      "y": 48,
+      "width": 194,
+      "height": 19,
+      "member": "TEX/29852.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::NAME",
+      "text": "Name",
+      "box": [
+        74,
+        90,
+        250,
+        109
+      ],
+      "x": 74,
+      "y": 91,
+      "width": 36,
+      "height": 17,
+      "member": "TEX/29852.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::TOTAL_ENDING",
+      "text": "Ending Pattern",
+      "box": [
+        74,
+        130,
+        250,
+        149
+      ],
+      "x": 74,
+      "y": 131,
+      "width": 124,
+      "height": 17,
+      "member": "TEX/29852.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::ALL_ENDINGS",
+      "text": "All Ending Patterns",
+      "box": [
+        74,
+        166,
+        250,
+        185
+      ],
+      "x": 74,
+      "y": 167,
+      "width": 168,
+      "height": 17,
+      "member": "TEX/29852.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::TOTAL_PLAY_TIME",
+      "text": "Total Play Time",
+      "box": [
+        74,
+        250,
+        250,
+        269
+      ],
+      "x": 74,
+      "y": 251,
+      "width": 132,
+      "height": 17,
+      "member": "TEX/29852.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::TOTAL_COLLAPSES",
+      "text": "Times Collapsed",
+      "box": [
+        74,
+        290,
+        250,
+        309
+      ],
+      "x": 74,
+      "y": 291,
+      "width": 132,
+      "height": 17,
+      "member": "TEX/29852.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::TOTAL_WARMUPS",
+      "text": "Times Warmed Up",
+      "box": [
+        74,
+        330,
+        250,
+        349
+      ],
+      "x": 74,
+      "y": 331,
+      "width": 133,
+      "height": 17,
+      "member": "TEX/29852.TM2"
+    },
+    {
+      "unit": "graphics/epilogue_menus::TOTAL_DISTANCE",
+      "text": "Distance Traveled",
+      "box": [
+        74,
+        370,
+        250,
+        389
+      ],
+      "x": 74,
+      "y": 371,
+      "width": 149,
+      "height": 17,
+      "member": "TEX/29852.TM2"
+    }
+  ],
+  "runtime_verified": false
+}

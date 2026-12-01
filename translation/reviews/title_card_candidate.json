@@ -23,6 +23,54 @@
       "bytes": 41504,
       "replacement_payload_sha256": "618b4cb59a457834b406f7fa7d35bbaa5e587e031711049aa30607639e18483c",
       "native_header_and_FAT_preserved": true
+    },
+    {
+      "file": "AREA02/M2_02_00_I00.DAT",
+      "original_sha256": "16b45f0cd2727c9264571b8fb9fa93f8ef1f92188a34e387fe9864269a9c8eb7",
+      "candidate_sha256": "583847fa0c8a2c66976329572b10e3c7bb7f256ce3a1e5200cc33d05629de410",
+      "member": "TEX/12685.TM2",
+      "offset": 336,
+      "start": 64,
+      "end": 83968,
+      "bytes": 83904,
+      "replacement_payload_sha256": "fee271106636e260aa137ba47dec797dbe2b348416dbf9fed7d70679af1eb924",
+      "native_header_and_FAT_preserved": true
+    },
+    {
+      "file": "AREA03/M3_01_00_I00.DAT",
+      "original_sha256": "17a5a2deecd4db02724daf77546e25a997abcdb3789b1185d6cafc2cf51d5bd5",
+      "candidate_sha256": "4a52a896d35d0d2009cf6bf435932703be827980efb0f7897a97b34d411a15e6",
+      "member": "TEX/29910.TM2",
+      "offset": 288,
+      "start": 64,
+      "end": 83968,
+      "bytes": 83904,
+      "replacement_payload_sha256": "df5b09d89de7effab03145f07c50aef79e8b7aafb28362f13a555caa37936b9d",
+      "native_header_and_FAT_preserved": true
+    },
+    {
+      "file": "AREA04/M4_02_00_I00.DAT",
+      "original_sha256": "4b9e475c6bbfe20bce33082cee40355083c8d23a06f5e853e47caf7906ce92c1",
+      "candidate_sha256": "bcc45c9fd9c102a2d5f5660c0fd0e2c822a348e1a65725148519635377ec3420",
+      "member": "TEX/29911.TM2",
+      "offset": 336,
+      "start": 64,
+      "end": 41568,
+      "bytes": 41504,
+      "replacement_payload_sha256": "8ca947771de077f4064fa8e1bcf086bf745ef7b8b2bdb5551a74deaf7d2171d6",
+      "native_header_and_FAT_preserved": true
+    },
+    {
+      "file": "AREA05/M5_01_00_I00.DAT",
+      "original_sha256": "856d032d9c633fe7aa4e526ecde95dd25ee49e501b760098eaf8d4f7b83bdfc8",
+      "candidate_sha256": "c9cb93eac9e7fe5a61cbdf981a50ea31a60ddc8a66b8f7422615e5cad897052b",
+      "member": "TEX/29912.TM2",
+      "offset": 288,
+      "start": 64,
+      "end": 83968,
+      "bytes": 83904,
+      "replacement_payload_sha256": "e6554f723b9d81080e8e4448d072c19b84244424ff08f5b7a46c3a16d4ec4292",
+      "native_header_and_FAT_preserved": true
     }
   ],
   "placements": [
@@ -33,7 +81,8 @@
       "y": 18,
       "width": 353,
       "height": 30,
-      "target_sha256": "48cba60c39e58530610455bd6ccabc53ac3ab3f6ae4e73d87a21cf00a5ef9111"
+      "target_sha256": "48cba60c39e58530610455bd6ccabc53ac3ab3f6ae4e73d87a21cf00a5ef9111",
+      "member": "TEX/12651.TM2"
     },
     {
       "unit": "graphics/title_card::SUBTITLE",
@@ -42,7 +91,8 @@
       "y": 73,
       "width": 215,
       "height": 22,
-      "target_sha256": "fb7df27bdb0373059606cc1537008f1c2b0cf49eeb72aa470426dcd7427cea15"
+      "target_sha256": "fb7df27bdb0373059606cc1537008f1c2b0cf49eeb72aa470426dcd7427cea15",
+      "member": "TEX/12651.TM2"
     },
     {
       "unit": "graphics/title_card::PROFILE",
@@ -51,11 +101,130 @@
       "y": 194,
       "width": 280,
       "height": 14,
-      "target_sha256": "c837256999604909a313be99f8ffa1db2a3442df39d15286cc6ca265de8258a4"
+      "target_sha256": "c837256999604909a313be99f8ffa1db2a3442df39d15286cc6ca265de8258a4",
+      "member": "TEX/12651.TM2"
+    },
+    {
+      "unit": "graphics/title_card::TITLE",
+      "text": "Zettai Zetsumei Toshi 2",
+      "x": 8,
+      "y": 18,
+      "width": 353,
+      "height": 30,
+      "target_sha256": "48cba60c39e58530610455bd6ccabc53ac3ab3f6ae4e73d87a21cf00a5ef9111",
+      "member": "TEX/12685.TM2"
+    },
+    {
+      "unit": "graphics/title_card::SUBTITLE",
+      "text": "- Frozen Memories -",
+      "x": 147,
+      "y": 73,
+      "width": 215,
+      "height": 22,
+      "target_sha256": "fb7df27bdb0373059606cc1537008f1c2b0cf49eeb72aa470426dcd7427cea15",
+      "member": "TEX/12685.TM2"
+    },
+    {
+      "unit": "graphics/title_card::PROFILE_02",
+      "text": "College Student (Female, 20)",
+      "x": 147,
+      "y": 194,
+      "width": 201,
+      "height": 14,
+      "target_sha256": "7925c5f37f1665e795b3522b913694df7157567594850f98733d81fb01130c11",
+      "member": "TEX/12685.TM2"
+    },
+    {
+      "unit": "graphics/title_card::TITLE",
+      "text": "Zettai Zetsumei Toshi 2",
+      "x": 8,
+      "y": 18,
+      "width": 353,
+      "height": 30,
+      "target_sha256": "48cba60c39e58530610455bd6ccabc53ac3ab3f6ae4e73d87a21cf00a5ef9111",
+      "member": "TEX/29910.TM2"
+    },
+    {
+      "unit": "graphics/title_card::SUBTITLE",
+      "text": "- Frozen Memories -",
+      "x": 147,
+      "y": 73,
+      "width": 215,
+      "height": 22,
+      "target_sha256": "fb7df27bdb0373059606cc1537008f1c2b0cf49eeb72aa470426dcd7427cea15",
+      "member": "TEX/29910.TM2"
+    },
+    {
+      "unit": "graphics/title_card::PROFILE_03",
+      "text": "Taxi Driver (Male, 36)",
+      "x": 191,
+      "y": 194,
+      "width": 157,
+      "height": 14,
+      "target_sha256": "37c62b7356287434437524af2620fdd25f9fbfbbc82d7f1542c48f070e4fca83",
+      "member": "TEX/29910.TM2"
+    },
+    {
+      "unit": "graphics/title_card::TITLE",
+      "text": "Zettai Zetsumei Toshi 2",
+      "x": 8,
+      "y": 18,
+      "width": 353,
+      "height": 30,
+      "target_sha256": "48cba60c39e58530610455bd6ccabc53ac3ab3f6ae4e73d87a21cf00a5ef9111",
+      "member": "TEX/29911.TM2"
+    },
+    {
+      "unit": "graphics/title_card::SUBTITLE",
+      "text": "- Frozen Memories -",
+      "x": 147,
+      "y": 73,
+      "width": 215,
+      "height": 22,
+      "target_sha256": "fb7df27bdb0373059606cc1537008f1c2b0cf49eeb72aa470426dcd7427cea15",
+      "member": "TEX/29911.TM2"
+    },
+    {
+      "unit": "graphics/title_card::PROFILE_04",
+      "text": "High School Student (Female, 15)",
+      "x": 117,
+      "y": 194,
+      "width": 231,
+      "height": 14,
+      "target_sha256": "242f1a12f357ace6ccff2bb3d52f490fa37b0df2b27809c0fbb53c6806b3caae",
+      "member": "TEX/29911.TM2"
+    },
+    {
+      "unit": "graphics/title_card::TITLE",
+      "text": "Zettai Zetsumei Toshi 2",
+      "x": 8,
+      "y": 18,
+      "width": 353,
+      "height": 30,
+      "target_sha256": "48cba60c39e58530610455bd6ccabc53ac3ab3f6ae4e73d87a21cf00a5ef9111",
+      "member": "TEX/29912.TM2"
+    },
+    {
+      "unit": "graphics/title_card::SUBTITLE",
+      "text": "- Frozen Memories -",
+      "x": 147,
+      "y": 73,
+      "width": 215,
+      "height": 22,
+      "target_sha256": "fb7df27bdb0373059606cc1537008f1c2b0cf49eeb72aa470426dcd7427cea15",
+      "member": "TEX/29912.TM2"
+    },
+    {
+      "unit": "graphics/title_card::PROFILE_05",
+      "text": "??? (Male, 26)",
+      "x": 247,
+      "y": 194,
+      "width": 101,
+      "height": 14,
+      "target_sha256": "88106108a52bf0f6c0afeabeb3a5fa41260aeb69bb208aa90d3cc80a2ce32bfb",
+      "member": "TEX/29912.TM2"
     }
   ],
-  "transparent_background": true,
   "outside_payloads_unchanged": true,
-  "font_sha256": "133363ddda33aca917f74c9d4f0fa081459e8ca9b5a0874c718f143070d52d0a",
   "runtime_verified": false
 }

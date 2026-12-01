@@ -517,8 +517,12 @@ def compile_current(catalogs=CATALOGS, recipe_path=None):
             else:
                 if not profile['rows'] or not profile['columns']:
                     raise ValueError('Active unit has unknown window profile: ' + key)
-                laid = wrap_imenu(text, rows=profile['rows']) if profile['imenu'] else wrap_bank(
-                    text, profile['columns'], profile['rows'], paragraphs=instruction.get('kind') == 'documents')
+                if profile.get('epilogue_fragments'):
+                    from epilogue_text import wrap as wrap_epilogue
+                    laid = wrap_epilogue(text, profile['columns'], profile['rows'])
+                else:
+                    laid = wrap_imenu(text, rows=profile['rows']) if profile['imenu'] else wrap_bank(
+                        text, profile['columns'], profile['rows'], paragraphs=instruction.get('kind') == 'documents')
                 if mode == 'profile':
                     profiled.append(key)
                 else:

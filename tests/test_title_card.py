@@ -25,7 +25,7 @@ class TitleCardTests(unittest.TestCase):
             self.assertEqual(old[:start], new[:start])
             self.assertEqual(old[end:], new[end:])
             payloads.append(new[start:end])
-        self.assertEqual(len(payloads), 2)
+        self.assertEqual(len(payloads), 6)
         self.assertEqual(payloads[0], payloads[1])
 
     def test_header_crop_transparency_and_occupation_band(self):
@@ -33,11 +33,12 @@ class TitleCardTests(unittest.TestCase):
             data = self.files[item['file']]
             at = item['offset']
             self.assertEqual(struct.unpack_from('<HH', data, at+36), (370, 224))
-            pixels = data[at+64:at+64+370*224//2]
+            stride = 370//2 if data[at+35]==4 else 370
+            pixels = data[at+64:at+64+stride*224]
             palette = data[at+64+len(pixels):at+64+len(pixels)+64]
             self.assertEqual(palette[3], 0)
-            self.assertEqual(set(pixels[104*185:194*185]), {0})
-            self.assertTrue(any(pixels[194*185:212*185]))
+            self.assertEqual(set(pixels[104*stride:194*stride]), {0})
+            self.assertTrue(any(pixels[194*stride:212*stride]))
         for item in self.report['placements']:
             if item['unit'].endswith(('TITLE', 'SUBTITLE')):
                 self.assertLessEqual(item['y']+item['height']+1, 104)

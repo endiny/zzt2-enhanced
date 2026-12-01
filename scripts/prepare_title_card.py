@@ -9,8 +9,24 @@ from prepare_opening_title_probe import raster, write_rgba
 ROOT = catalog.ROOT
 
 
-def prepare_title_card(asset_directory=None):
-    spec = catalog.read(ROOT / 'translation/graphics/title-card.json')
+def prepare_title_card(asset_directory=None, _spec=None):
+    spec = _spec or catalog.read(ROOT / 'translation/graphics/title-card.json')
+    if 'variants' in spec:
+        files, reports, placements = {}, [], []
+        for variant in spec['variants']:
+            current = {k: v for k, v in spec.items() if k != 'variants'}
+            current.update(variant)
+            current['lines'] = [dict(line, unit=variant['profile_unit'])
+                                if line['unit'].endswith('PROFILE') else line
+                                for line in spec['lines']]
+            folder = Path(asset_directory)/Path(variant['member']).stem if asset_directory else None
+            part, report = prepare_title_card(folder, current)
+            if files.keys() & part.keys():
+                raise ValueError('Duplicate title-card archive')
+            files.update(part); reports.extend(report['archives'])
+            placements.extend(dict(row, member=variant['member']) for row in report['placements'])
+        return files, dict(archives=reports, placements=placements,
+                           outside_payloads_unchanged=True, runtime_verified=False)
     index, _, rows = catalog.load()
     manifest = catalog.read(ROOT / 'manifests/jp.json')
     locked = {row['path']: row for row in manifest['archives']['ROOT']}
@@ -58,12 +74,23 @@ def prepare_title_card(asset_directory=None):
         member = next(row for row in members if row['path'] == spec['member'])
         offset, size = member['offset'], member['size']
         old = original[offset:offset+size]
-        if (old[:8] != b'TIM2\x04\x00\x01\x00' or old[34:36] != bytes([3, 4])
+        kind = old[35]
+        image_bytes = w*h//2 if kind == 4 else w*h
+        palette_bytes = 64 if kind == 4 else 1024
+        if (old[:8] != b'TIM2\x04\x00\x01\x00' or old[34] != 3 or kind not in (4, 5)
             or struct.unpack_from('<HH', old, 36) != (w, h)
             or struct.unpack_from('<H', old, 28)[0] != 48
-            or struct.unpack_from('<II', old, 20) != (64, w*h//2)
-            or size != 64+len(payload)):
+            or struct.unpack_from('<II', old, 20) != (palette_bytes, image_bytes)
+            or size != 64+image_bytes+palette_bytes):
             raise ValueError('Title-card native TIM2 profile differs')
+        if kind == 5:
+            pixels = bytes(value for row in grid for value in row)
+            # PSMT8 CLUT uses the native CSM1 permutation.
+            colors = palette+[(0,0,0,0)]*240
+            permuted = [colors[(i & ~24) | ((i & 8)<<1) | ((i & 16)>>1)] for i in range(256)]
+            payload = pixels+b''.join(bytes(color) for color in permuted)
+        else:
+            payload = bytes(grid[y][x] | grid[y][x+1] << 4 for y in range(h) for x in range(0,w,2))+b''.join(bytes(color) for color in palette)
         begin, end = offset+64, offset+size
         changed = original[:begin]+payload+original[end:]
         if len(changed) != len(original) or changed[:begin] != original[:begin] or changed[end:] != original[end:]:

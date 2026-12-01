@@ -1,0 +1,151 @@
+{
+  "status": "integrated_runtime_pending",
+  "new_narrative_units": 298,
+  "reused_header_units": 13,
+  "scope_source_ids_complete": true,
+  "source_jp_sha256": "e2d83e6dbb649d18f2d0bfb94eee8631f3c85d54796b4a3d9198259bd9ac7964",
+  "source_us_elf_sha256": "3dcde655f6a0a519b308b41d2d6fbf9113364862158b2432fa59dbefee944b12",
+  "meaning_review": "JP/US compared, authored against JP, connected-English second pass; no independent reviewer",
+  "independent_review": false,
+  "tests_passed": 276,
+  "focused_tests_passed": 5,
+  "catalog_check": true,
+  "preflight_passed": true,
+  "all_translated_pointer_targets_read_back": 9808,
+  "ending_fields_read_back": 311,
+  "page_bounds": {
+    "units": 311,
+    "routes": [
+      {
+        "route": 0,
+        "page_row_upper_bounds": [
+          8,
+          10,
+          12,
+          11
+        ]
+      },
+      {
+        "route": 1,
+        "page_row_upper_bounds": [
+          8,
+          12,
+          10,
+          12
+        ]
+      },
+      {
+        "route": 2,
+        "page_row_upper_bounds": [
+          7,
+          9,
+          10,
+          3
+        ]
+      },
+      {
+        "route": 3,
+        "page_row_upper_bounds": [
+          8,
+          10,
+          14,
+          13
+        ]
+      },
+      {
+        "route": 4,
+        "page_row_upper_bounds": [
+          6,
+          10,
+          13,
+          14
+        ]
+      },
+      {
+        "route": 5,
+        "page_row_upper_bounds": [
+          6,
+          11,
+          10,
+          3
+        ]
+      },
+      {
+        "route": 6,
+        "page_row_upper_bounds": [
+          5,
+          9,
+          8,
+          11
+        ]
+      },
+      {
+        "route": 7,
+        "page_row_upper_bounds": [
+          5,
+          9,
+          8,
+          11
+        ]
+      },
+      {
+        "route": 8,
+        "page_row_upper_bounds": [
+          5,
+          15,
+          11,
+          12,
+          5
+        ]
+      },
+      {
+        "route": 9,
+        "page_row_upper_bounds": [
+          5,
+          15,
+          11,
+          4
+        ]
+      },
+      {
+        "route": 10,
+        "page_row_upper_bounds": [
+          5,
+          8
+        ]
+      },
+      {
+        "route": 11,
+        "page_row_upper_bounds": [
+          6,
+          9,
+          6,
+          6
+        ]
+      },
+      {
+        "route": 12,
+        "page_row_upper_bounds": [
+          6,
+          9,
+          6
+        ]
+      }
+    ],
+    "maximum_rows": 15,
+    "name_reservation_bytes": 16,
+    "buffer_bytes": 512,
+    "runtime_verified": false
+  },
+  "iso_sha256": "2c66bfa8c83ff77d7294699b08195593d27c40baa5a326ca3111354734b4b8ab",
+  "iso_bytes": 2315753472,
+  "elf_sha256": "253179a672e4d855d1807b0c2f9350b2fc4212ed10593e519a45e472702212d3",
+  "elf_crc": "DFEC812F",
+  "bank_bytes": 364828,
+  "heap_start": 9170944,
+  "iso_includes_pending_transition_save_TMN_fixes": true,
+  "runtime_verified": false,
+  "optional_60fps_revalidated_records": 1544,
+  "optional_60fps_tests_after_new_iso": 12,
+  "optional_60fps_installed": false
+}

@@ -1,0 +1,442 @@
+{
+  "language": "en",
+  "archives": {
+    "EPIREAD/EPIREAD.DAT": [
+      {
+        "member": "TEX/17305.TM2",
+        "lines": [],
+        "donor_rects": [
+          [
+            0,
+            0,
+            128,
+            96
+          ]
+        ]
+      },
+      {
+        "member": "TEX/17600.TM2",
+        "lines": [
+          {
+            "unit": "graphics/epilogue_menus::FROZEN_MEMORIES",
+            "box": [
+              18,
+              14,
+              298,
+              42
+            ],
+            "size": 22,
+            "align": "left",
+            "clear_sample_y": 48
+          }
+        ],
+        "donor_rects": [
+          [
+            300,
+            408,
+            640,
+            448
+          ]
+        ],
+        "native_icons": [
+          [
+            410,
+            416,
+            392,
+            416,
+            18,
+            18
+          ],
+          [
+            570,
+            416,
+            552,
+            416,
+            18,
+            18
+          ]
+        ]
+      },
+      {
+        "member": "TEX/17609.TM2",
+        "lines": [],
+        "donor_rects": [
+          [
+            300,
+            0,
+            640,
+            48
+          ]
+        ],
+        "native_icons": [
+          [
+            488,
+            8,
+            455,
+            8,
+            20,
+            20
+          ],
+          [
+            568,
+            8,
+            546,
+            8,
+            20,
+            20
+          ]
+        ]
+      }
+    ],
+    "GAMERESULT/GAMERESULT.DAT": [
+      {
+        "member": "TEX/29850.TM2",
+        "donor_rects": [
+          [
+            0,
+            0,
+            640,
+            448
+          ]
+        ],
+        "lines": [
+          {
+            "unit": "graphics/epilogue_menus::CITY",
+            "box": [
+              50,
+              34,
+              195,
+              49
+            ],
+            "size": 12,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ],
+            "clear_sample_y": 49
+          },
+          {
+            "unit": "graphics/epilogue_menus::CERTIFICATE",
+            "box": [
+              230,
+              55,
+              427,
+              79
+            ],
+            "size": 19,
+            "color": [
+              0,
+              0,
+              0
+            ],
+            "clear_sample_y": 77
+          },
+          {
+            "unit": "graphics/epilogue_menus::NAME",
+            "box": [
+              89,
+              114,
+              250,
+              133
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::ENDING",
+            "box": [
+              89,
+              154,
+              250,
+              173
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::PLAY_TIME",
+            "box": [
+              89,
+              194,
+              250,
+              213
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::COLLAPSES",
+            "box": [
+              89,
+              234,
+              250,
+              253
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::WARMUPS",
+            "box": [
+              89,
+              274,
+              250,
+              293
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::DISTANCE",
+            "box": [
+              89,
+              314,
+              250,
+              333
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::JEWELS",
+            "box": [
+              89,
+              354,
+              250,
+              373
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "label_background": {
+          "x": [
+            89,
+            262
+          ],
+          "rows": [
+            112,
+            152,
+            192,
+            232,
+            272,
+            312,
+            352
+          ],
+          "height": 23
+        }
+      },
+      {
+        "member": "TEX/29852.TM2",
+        "donor_rects": [
+          [
+            0,
+            0,
+            640,
+            448
+          ]
+        ],
+        "lines": [
+          {
+            "unit": "graphics/epilogue_menus::CITY",
+            "box": [
+              50,
+              34,
+              195,
+              49
+            ],
+            "size": 12,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ],
+            "clear_sample_y": 49
+          },
+          {
+            "unit": "graphics/epilogue_menus::CERTIFICATE",
+            "box": [
+              230,
+              46,
+              427,
+              70
+            ],
+            "size": 19,
+            "color": [
+              0,
+              0,
+              0
+            ],
+            "clear_sample_y": 69
+          },
+          {
+            "unit": "graphics/epilogue_menus::NAME",
+            "box": [
+              74,
+              90,
+              250,
+              109
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::TOTAL_ENDING",
+            "box": [
+              74,
+              130,
+              250,
+              149
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::ALL_ENDINGS",
+            "box": [
+              74,
+              166,
+              250,
+              185
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::TOTAL_PLAY_TIME",
+            "box": [
+              74,
+              250,
+              250,
+              269
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::TOTAL_COLLAPSES",
+            "box": [
+              74,
+              290,
+              250,
+              309
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::TOTAL_WARMUPS",
+            "box": [
+              74,
+              330,
+              250,
+              349
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "unit": "graphics/epilogue_menus::TOTAL_DISTANCE",
+            "box": [
+              74,
+              370,
+              250,
+              389
+            ],
+            "size": 17,
+            "align": "left",
+            "color": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "label_background": {
+          "x": [
+            70,
+            260
+          ],
+          "rows": [
+            88,
+            128,
+            164,
+            248,
+            288,
+            328,
+            368
+          ],
+          "height": 23
+        }
+      }
+    ]
+  }
+}

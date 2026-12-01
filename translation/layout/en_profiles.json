@@ -384,5 +384,33 @@
     "rows": null,
     "imenu": false,
     "basis": "native256x32; FONTALL15..22 chosen by measured width; 4px margins; fail on overflow; runtime pending"
+  },
+  "epilogue_native_46_3": {
+    "columns": 46,
+    "rows": 3,
+    "imenu": false,
+    "basis": "native600x320, glyph20, step24x20,16reserved bytes per name, full-page bound16rows",
+    "epilogue_fragments": true,
+    "required_recipe_settings": {
+      "epilogue_patch": "ascii_v1"
+    }
+  },
+  "tmn_native_28_2": {
+    "columns": 28,
+    "rows": 2,
+    "imenu": false,
+    "basis": "TMN300x42; glyph21 half-width step21; explicit word wrap <=28ASCII x2; native renderer model verified"
+  },
+  "cooked_dish_name_31_1": {
+    "columns": 31,
+    "rows": 1,
+    "imenu": false,
+    "basis": "cooked-name pointer table; <=31ASCII+NUL32; notification quote row <=33ASCII; getter verified66recipes"
+  },
+  "graphic_epilogue_native_boxes": {
+    "columns": null,
+    "rows": null,
+    "imenu": false,
+    "basis": "Native texture rectangles; renderer measures each FONTALL raster; runtime pending"
   }
 }

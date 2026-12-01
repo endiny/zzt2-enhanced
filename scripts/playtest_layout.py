@@ -50,11 +50,13 @@ def glyph_steps(text, quad=24, step=24):
     return result
 
 
-def line_width(text, quad=24, step=24):
+def line_width(text, quad=24, step=24, dynamic=None):
     # Exact command bytes remain intact. Dynamic expansions are reservations,
     # explicitly reported as estimates rather than measured live values.
     def reserve(match):
         command = match.group()
+        if dynamic and command in dynamic:
+            return dynamic[command]
         if command.startswith('[C,') or command == '<p>':
             return ''
         if command == '%%':
@@ -95,7 +97,7 @@ def format_text(text, settings):
     approved = settings.get('parser_approved_target_sha256')
     if approved and fingerprint(laid) != approved:
         raise ValueError('Document parser approval does not match laid target')
-    widths = [line_width(line, quad, step) for line in laid.split('\n')]
+    widths = [line_width(line, quad, step, settings.get('known_dynamic_expansions')) for line in laid.split('\n')]
     return laid, dict(runtime_verified=False, window_fit='unverified',
                      width_basis=settings.get('basis', 'estimated authoring budget'),
                      width_pixels=width, estimated_line_pixels=widths,

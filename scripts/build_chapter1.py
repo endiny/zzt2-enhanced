@@ -20,9 +20,12 @@ from prepare_inventory_menu_buttons import prepare_archives as prepare_menu_arch
 from prepare_map_graphics_probe import prepare_map_archives
 from prepare_opening_title_probe import prepare_opening_titles
 from prepare_title_card import prepare_title_card
+from prepare_epilogue_menus import prepare as prepare_epilogue_menus, apply_format as apply_epilogue_menu_format, MODE as EPILOGUE_MENU_MODE
 from memory_card_patch import MODE as MEMORY_CARD_MODE, apply as apply_memory_card
 from prepare_transition_titles import prepare as prepare_transition_titles
 from save_list_layout import MODE as SAVE_LIST_MODE, helper_code as save_list_code, apply as apply_save_list, validate_locations
+from epilogue_text import MODE as EPILOGUE_MODE, helper_code as epilogue_code, apply as apply_epilogue, audit_pages
+from transition_sprite_layout import MODE as TRANSITION_SPRITE_MODE, files as transition_sprite_files, apply as apply_transition_sprites
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -78,6 +81,10 @@ def root_elf_record(stream):
 
 
 def prepare(spec):
+    if spec.get('transition_sprite_patch') not in (None,TRANSITION_SPRITE_MODE):
+        raise ValueError('Unknown transition sprite patch')
+    if spec.get('epilogue_patch') not in (None,EPILOGUE_MODE):
+        raise ValueError('Unknown epilogue renderer patch')
     if spec.get('save_list_layout_patch') not in (None, SAVE_LIST_MODE):
         raise ValueError('Unknown save-list layout patch')
     if spec.get('transition_titles_patch') not in (None, 'fontall_v1'):
@@ -109,6 +116,8 @@ def prepare(spec):
     disc={r['path']:r for r in manifest['disc']}
     grouped=defaultdict(list)
     for entry in all_entries:grouped[entry['file']].append(entry)
+    if spec.get('transition_sprite_patch')==TRANSITION_SPRITE_MODE:
+        for file in transition_sprite_files():grouped.setdefault(file, [])
     if spec.get('memory_card_patch')==MEMORY_CARD_MODE:
         grouped.setdefault('MCMENU.BIN', [])
     overlays,patches,reports={},[],[]
@@ -171,7 +180,13 @@ def prepare(spec):
         save_list_address=BANK_VA+len(bank)
         bank+=save_list_code(save_list_address)
         grouped.setdefault('MCMENU.BIN', [])
-    changed_elf,bank_report=extend_elf(changed_elf,bank,executable=helper_address is not None or scroll_address is not None or name_address is not None or save_list_address is not None)
+    epilogue_address=None;epilogue_patches=[];epilogue_pages=None
+    if spec.get('epilogue_patch')==EPILOGUE_MODE:
+        epilogue_pages=audit_pages(original_elf,all_entries)
+        bank+=b'\0'*((-(BANK_VA+len(bank)))%16)
+        epilogue_address=BANK_VA+len(bank);bank+=epilogue_code(epilogue_address)
+        changed_elf,epilogue_patches=apply_epilogue(changed_elf,epilogue_address)
+    changed_elf,bank_report=extend_elf(changed_elf,bank,executable=helper_address is not None or scroll_address is not None or name_address is not None or save_list_address is not None or epilogue_address is not None)
     for file,entries in grouped.items():
         member=archive[file]
         original=(ROOT/'extracted/jp/archives/ROOT'/member['path']).read_bytes()
@@ -183,6 +198,9 @@ def prepare(spec):
         if file=='MCMENU.BIN' and save_list_address is not None:
             modified, save_list_patches=apply_save_list(modified,save_list_address)
             overlay_engine+=save_list_patches
+        if spec.get('transition_sprite_patch')==TRANSITION_SPRITE_MODE:
+            modified,sprite_patches=apply_transition_sprites(modified,file)
+            overlay_engine+=sprite_patches
         if file=='TITLE.BIN' and spec.get('player_name_patch')==DEFAULT_NAMES_MODE:
             modified,overlay_engine=apply_name_title(modified,name_labels)
         overlays[file]=modified
@@ -280,6 +298,21 @@ def prepare(spec):
             if hashlib.sha256(new).hexdigest()!=asset['replacement_payload_sha256']:
                 raise ValueError('Title-card payload differs')
             patches.append((disc['ROOT.DAT']['offset']+member['offset']+start,old,new))
+    epilogue_menu_assets = None
+    epilogue_menu_patches = []
+    if spec.get('epilogue_menu_patch') is not None:
+        if spec['epilogue_menu_patch'] != EPILOGUE_MENU_MODE:
+            raise ValueError('Unknown epilogue menu patch')
+        menu_files, epilogue_menu_assets = prepare_epilogue_menus()
+        changed_elf, epilogue_menu_patches = apply_epilogue_menu_format(changed_elf)
+        root_members = {r['path']: r for r in manifest['archives']['ROOT']}
+        for asset in epilogue_menu_assets['archives']:
+            file = asset['file']; member = root_members[file]
+            original = (ROOT/'extracted/jp/archives/ROOT'/file).read_bytes()
+            for payload in asset['approved_payloads']:
+                start = payload['offset']+payload['start']; end = payload['offset']+payload['end']
+                old, new = original[start:end], menu_files[file][start:end]
+                patches.append((disc['ROOT.DAT']['offset']+member['offset']+start,old,new))
     for entry in all_entries:
         raw=encode_text(entry['target_en'])
         at=addresses[raw]-BANK_VA
@@ -298,7 +331,10 @@ def prepare(spec):
                 memory_card_patch=spec.get('memory_card_patch'),memory_card_assets=memory_card_assets,
                 transition_titles_patch=spec.get('transition_titles_patch'),transition_title_assets=transition_assets,
                 save_list_layout_patch=spec.get('save_list_layout_patch'),save_list_helper_va=save_list_address,
-                engine_patches=[*news,*choices,*spacing,*color_scroll,*names,*map_engine,*warm_uv],runtime_verified=False)
+                epilogue_patch=spec.get('epilogue_patch'),epilogue_helper_va=epilogue_address,epilogue_pages=epilogue_pages,
+                transition_sprite_patch=spec.get('transition_sprite_patch'),
+                epilogue_menu_patch=spec.get('epilogue_menu_patch'),epilogue_menu_assets=epilogue_menu_assets,
+                engine_patches=[*news,*choices,*spacing,*color_scroll,*names,*map_engine,*warm_uv,*epilogue_patches,*epilogue_menu_patches],runtime_verified=False)
     return manifest,bank,changed_elf,overlays,patches,report
 
 

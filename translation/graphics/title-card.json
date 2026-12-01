@@ -30,5 +30,43 @@
       "right": 348
     }
   ],
-  "status": "integrated_runtime_pending"
+  "status": "integrated_runtime_pending",
+  "variants": [
+    {
+      "member": "TEX/12651.TM2",
+      "archives": [
+        "AREA01/M1_00_00_I00.DAT",
+        "AREA01/M1_01_00_I00.DAT"
+      ],
+      "profile_unit": "graphics/title_card::PROFILE"
+    },
+    {
+      "member": "TEX/12685.TM2",
+      "archives": [
+        "AREA02/M2_02_00_I00.DAT"
+      ],
+      "profile_unit": "graphics/title_card::PROFILE_02"
+    },
+    {
+      "member": "TEX/29910.TM2",
+      "archives": [
+        "AREA03/M3_01_00_I00.DAT"
+      ],
+      "profile_unit": "graphics/title_card::PROFILE_03"
+    },
+    {
+      "member": "TEX/29911.TM2",
+      "archives": [
+        "AREA04/M4_02_00_I00.DAT"
+      ],
+      "profile_unit": "graphics/title_card::PROFILE_04"
+    },
+    {
+      "member": "TEX/29912.TM2",
+      "archives": [
+        "AREA05/M5_01_00_I00.DAT"
+      ],
+      "profile_unit": "graphics/title_card::PROFILE_05"
+    }
+  ]
 }

@@ -1,0 +1,37 @@
+{
+  "old_elf_sha256": "c61d39c906e9e9732db748e08ac25fc494adea774f08b359b7bee633adcc580f",
+  "new_elf_sha256": "253179a672e4d855d1807b0c2f9350b2fc4212ed10593e519a45e472702212d3",
+  "old_overlay_hashes": {
+    "IMENU.BIN": "52f65e56ef369d602cfe2d4d66b8488e751398c4fb4fb7eb9be12f6e25f6d4f2",
+    "M1_01_00.BIN": "a0e95d92910aac752d3d7ac014ceea92e2b70e044a85b1d6e3fc5b96f8a46865",
+    "M2_02_00.BIN": "68f7b5a69f5ff44831f7dc6c8ba06fb2ac30b446eb8493c7b7e7b11c53b68381",
+    "M3_02_01.BIN": "da4701a4668e75dc0e61a8b89ebb62bb1b1b00ad6ab562132c1c20294f7aa3a5",
+    "M5_06_00.BIN": "9f6f90c9e4c2e43d0384ad6e4864b3ca158447717ef228afcb64f9a575078fa4",
+    "MCMENU.BIN": "a0e38aa5510b3ec08b3803a78df4b908113f21a730a26252d50e16d3654b31e1",
+    "RELATE.BIN": "b9f4bb19412f6ccbad7b40d9cf5e8d16b2743b274106f58dfe882b1cd0878876"
+  },
+  "new_overlay_hashes": {
+    "IMENU.BIN": "52f65e56ef369d602cfe2d4d66b8488e751398c4fb4fb7eb9be12f6e25f6d4f2",
+    "M1_01_00.BIN": "a0e95d92910aac752d3d7ac014ceea92e2b70e044a85b1d6e3fc5b96f8a46865",
+    "M2_02_00.BIN": "68f7b5a69f5ff44831f7dc6c8ba06fb2ac30b446eb8493c7b7e7b11c53b68381",
+    "M3_02_01.BIN": "da4701a4668e75dc0e61a8b89ebb62bb1b1b00ad6ab562132c1c20294f7aa3a5",
+    "M5_06_00.BIN": "9f6f90c9e4c2e43d0384ad6e4864b3ca158447717ef228afcb64f9a575078fa4",
+    "MCMENU.BIN": "4c2d28896955df80100b93f5c8a85c944b6dc9d3b801fe8daa019706afcdb056",
+    "RELATE.BIN": "b9f4bb19412f6ccbad7b40d9cf5e8d16b2743b274106f58dfe882b1cd0878876"
+  },
+  "elf_crc": "DFEC812F",
+  "guarded_records": 1544,
+  "pnach": "build/patches/SLPS-25606_DFEC812F.pnach",
+  "pnach_sha256": "4ec5db26090fcd00df59c77ca099ad3b31a86ddce44eaedbc247176e27d675c6",
+  "scratch": {
+    "base": 9170944,
+    "end": 9171224,
+    "heap_start": 9175040,
+    "bytes_reserved": 4096,
+    "dialogue_gate": 9171152,
+    "dialogue_timer": 9171148
+  },
+  "installed": false,
+  "runtime_verified": false,
+  "status": "incomplete_core_probe_revalidated"
+}

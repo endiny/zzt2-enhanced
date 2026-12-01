@@ -96,6 +96,33 @@ class DefaultNamesTests(unittest.TestCase):
                 expected=m.read(0x405eac+ident*20+selector*4,4)
                 self.assertEqual(m.r[2],expected)
 
+    def test_character_row_uses_its_id_with_stale_editor_selection(self):
+        m=self.machine();self.initialize(m)
+        m.write(0x7558a0,0)
+        original_sp=m.r[29]
+        for ident in range(6):
+            m.r[4]=ident
+            m.run(0x74de60-DELTA,0x74de68-DELTA)
+            self.assertEqual(m.r[29],original_sp-0x80)
+            for selector in (0,1):
+                m.r[4]=selector
+                m.run(self.labels['title_row_name']-DELTA)
+                self.assertEqual(m.r[2],m.read(0x405eac+ident*20+selector*4,4))
+            m.r[29]=original_sp
+
+    def test_epilogue_slot_translates_only_surname_argument(self):
+        m=self.machine();self.initialize(m)
+        observed=[]
+        m.hooks[0x2e47b0]=lambda m:observed.append(tuple(m.r[4:12]))
+        for ident in range(6):
+            raw=bytes(m.read(self.labels['prefix']+ident*9+i,1) for i in range(9))
+            for i,b in enumerate(raw):m.write(0x810000+i,b,1)
+            m.r[4:12]=[0x820000,0x820100,0x810000,26,12,1,15,19]
+            m.run(self.labels['epilogue_slot_name']-DELTA)
+            self.assertEqual(observed[-1][2],m.read(0x405ea8+ident*20,4))
+            self.assertEqual(observed[-1][:2],(0x820000,0x820100))
+            self.assertEqual(observed[-1][3:],(26,12,1,15,19))
+
     def test_predicates_fall_back_outside_six_and_preserve_native_prologue(self):
         m=self.machine()
         for entry in (0x1eb140,0x1eb240):
@@ -124,7 +151,7 @@ class DefaultNamesTests(unittest.TestCase):
             bad=bytearray(self.title);bad[va-0x743b80]^=1
             with self.assertRaises(ValueError):apply_title(bytes(bad),self.labels)
         title_report=next(r for r in self.report['overlays'] if r['file']=='TITLE.BIN')
-        self.assertEqual(len(title_report['engine_patches']),5)
+        self.assertEqual(len(title_report['engine_patches']),10)
         for p in title_report['engine_patches']:
             self.assertTrue(any(new.hex()==p['new_hex'] for _,_,new in self.iso_patches))
         profile=next(e for e in self.spec['entries'] if e['id']=='TITLE_PLAYER_SHINOHARA_PROFILE')
@@ -173,46 +200,25 @@ class DefaultNamesTests(unittest.TestCase):
             self.assertEqual(m.read(selection+0x1c,4),0x76543210)
 
     def test_profile_text_in_native_one_row_title_window(self):
-        # Record 0x7509c0 appears in the triples rooted at 0x750ca0.
-        # The selected role is printed at 0x74eb30/0x74ec68 through profile
-        # 0x751910: window 3, 16x1 cells, draw/step 16, half ASCII.
-        raw=self.title[0x751910-0x743b80:0x751920-0x743b80]
-        self.assertEqual(raw,bytes.fromhex('03005200930110011010101000000070'))
-        m=self.machine();window=0x800000
-        m.write(m.r[28]-0x3a78,window);m.write(0x70cde0,0)
-        for off,value in {8:0,0x10:raw[6]*raw[10],0x14:raw[7]*raw[11],
-                          0x18:raw[8],0x1c:raw[9],0x20:raw[10],
-                          0x24:raw[11],0x4c:1}.items():m.write(window+off,value)
-        text=next(e['target_en'] for e in self.spec['entries']
-                  if e['id']=='TITLE_PLAYER_SHINOHARA_PROFILE')
-        # Execute the actual byte-count centering before the print call.
-        def strncpy(m):
-            raw=m.string(m.r[5])[:m.r[6]].ljust(m.r[6],b'\0')
-            for i,c in enumerate(raw):m.write(m.r[4]+i,c,1)
-            m.r[2]=m.r[4]
-        m.hooks[0x2e53e8]=strncpy
-        m.r[16]=0x751910;m.r[20]=0x7509c0
-        m.run(0x74eae4-DELTA,0x74eb30-DELTA)
-        self.assertEqual(m.read(window+0x28,4),0)
-        positions=[]
-        for c in text.encode():
-            m.r[6]=window
-            result=m.run(0x2329cc,(0x232a18,0x232c68))
-            self.assertEqual(result,0x232a18)
-            positions.append((m.read(window+0x28,4),m.read(window+0x2c,4)))
-            m.r[4]=c;m.run(0x230460)
-        self.assertEqual(len(positions),32)
-        self.assertEqual({y for _,y in positions},{0})
-        # Native advance checks the next cell after updating X. At the
-        # exact right edge it wraps the cursor AFTER the final visible glyph.
-        # NUL ends the string before anything can be drawn on that next row.
-        self.assertEqual((m.read(window+0x28,4),m.read(window+0x2c,4)),(0,16))
-        from audit_imenu_spacing import glyphs
-        import math
-        glyph_map,_=glyphs('FONTALL')
-        right=max(x+math.ceil((max(px for px,_ in glyph_map[c])+1)*raw[8]/24)
-                  for c,(x,_) in zip(text,positions) if c!=' ')
-        self.assertLessEqual(right,raw[6]*raw[10])
+        m=self.machine()
+        font=[16,16];step=[16,16];position=[0,0];draws=[]
+        m.hooks[0x32f2e0]=lambda m:font.__setitem__(slice(None),m.r[4:6])
+        m.hooks[0x32f2a0]=lambda m:step.__setitem__(slice(None),m.r[4:6])
+        m.hooks[0x32f620]=lambda m:position.__setitem__(slice(None),m.r[4:6])
+        m.hooks[0x32f100]=lambda m:draws.append((m.string(m.r[4]),font[:],step[:],position[:]))
+        texts=[b'College Sophomore (Murder Suspect)',b'Taxi Driver, Three Job Changes',
+               b'First-Year Student, Tomisaka Commercial High School',b'Amnesiac  ???',
+               b'A Man Who Survived a Disaster',b'Student with a Part-Time Job (Male, 22)']
+        for text in texts:
+            m.put_string(0x810000,text);m.r[4]=0x810000
+            sp=m.r[29];m.run(self.labels['title_profile_fit']-DELTA)
+            actual,quad,advance,pos=draws[-1]
+            self.assertEqual(actual,text)
+            self.assertEqual(quad[1],16);self.assertEqual(advance[1],16)
+            self.assertEqual(pos[1],0)
+            self.assertGreaterEqual(pos[0],0)
+            self.assertLessEqual(pos[0]+(len(text)-1)*(advance[0]//2)+quad[0],256)
+            self.assertEqual(font,[16,16]);self.assertEqual(step,[16,16]);self.assertEqual(m.r[29],sp)
 
 
 if __name__=='__main__':unittest.main()
