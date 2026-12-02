@@ -3,7 +3,7 @@
   "strategy": "screen_safe_v1",
   "screen_width": 640,
   "screen_height": 448,
-  "location_right_limit": 632,
+  "location_right_limit": 616,
   "sprites": [
     {
       "file": "AREA04.BIN",
@@ -1206,5 +1206,223 @@
       "kind": "location"
     }
   ],
-  "runtime_verified": false
+  "runtime_verified": false,
+  "animations": [
+    {
+      "file": "M1_01_05.BIN",
+      "record_offset": 248608,
+      "instruction_offset": 57028,
+      "original_hex": "02000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 2,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::GEO_LOCATION"
+    },
+    {
+      "file": "M1_03_00.BIN",
+      "record_offset": 142160,
+      "instruction_offset": 39348,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::WEST_IC_LOCATION"
+    },
+    {
+      "file": "M1_04_00.BIN",
+      "record_offset": 198144,
+      "instruction_offset": 41788,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::SERVICE_AREA_LOCATION"
+    },
+    {
+      "file": "M1_05_00.BIN",
+      "record_offset": 176064,
+      "instruction_offset": 26004,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::EAST_IC_LOCATION"
+    },
+    {
+      "file": "M1_05_01.BIN",
+      "record_offset": 232672,
+      "instruction_offset": 76372,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::ANGELINA_LOCATION"
+    },
+    {
+      "file": "M1_05_02.BIN",
+      "record_offset": 219984,
+      "instruction_offset": 32132,
+      "original_hex": "01000424ae010524460106247c010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 380,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::CARE_CENTER_LOCATION"
+    },
+    {
+      "file": "M2_01_00.BIN",
+      "record_offset": 145680,
+      "instruction_offset": 40292,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::RESIDENCE_LOCATION"
+    },
+    {
+      "file": "M2_03_00.BIN",
+      "record_offset": 185040,
+      "instruction_offset": 32788,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::GEO_LOCATION"
+    },
+    {
+      "file": "M2_04_00.BIN",
+      "record_offset": 370160,
+      "instruction_offset": 39428,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::STATION_LOCATION"
+    },
+    {
+      "file": "M2_07_00.BIN",
+      "record_offset": 188240,
+      "instruction_offset": 41476,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::ANGELINA_LOCATION"
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "record_offset": 145456,
+      "instruction_offset": 23956,
+      "original_hex": "02000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 2,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::STATION_LOCATION"
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "record_offset": 68544,
+      "instruction_offset": 10788,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::GEO_LOCATION"
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "record_offset": 141952,
+      "instruction_offset": 23684,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::STATION_LOCATION"
+    },
+    {
+      "file": "M3_07_00.BIN",
+      "record_offset": 97344,
+      "instruction_offset": 16200,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::NEW_TOWN_LOCATION"
+    },
+    {
+      "file": "M3_09_00.BIN",
+      "record_offset": 156160,
+      "instruction_offset": 11620,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::ANGELINA_LOCATION"
+    },
+    {
+      "file": "M5_01_00.BIN",
+      "record_offset": 167360,
+      "instruction_offset": 54420,
+      "original_hex": "02000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 2,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::WEST_INTERSECTION_LOCATION"
+    },
+    {
+      "file": "M5_02_00.BIN",
+      "record_offset": 170176,
+      "instruction_offset": 27380,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::NEW_TOWN_LOCATION"
+    },
+    {
+      "file": "M5_03_00.BIN",
+      "record_offset": 257152,
+      "instruction_offset": 65044,
+      "original_hex": "01000424ae0105244601062490010724460108241e000924bc28070c00000000",
+      "slot": 1,
+      "start_x": 430,
+      "end_x": 400,
+      "y": 326,
+      "frames": 30,
+      "unit": "graphics/transition_titles::ANGELINA_LOCATION"
+    }
+  ]
 }

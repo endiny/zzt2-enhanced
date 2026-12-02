@@ -8,6 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 import en_catalog as catalog
 from transition_sprite_layout import specification,apply
+from news_mips import Machine, DELTA
 
 
 class TransitionSpriteTests(unittest.TestCase):
@@ -37,9 +38,49 @@ class TransitionSpriteTests(unittest.TestCase):
                 at=row['record_offset'];x=struct.unpack_from('<h',new,at+6)[0]
                 self.assertGreaterEqual(x,0);self.assertLessEqual(x+256,640)
                 if row['kind']=='date':self.assertEqual(x,row['x'])
-                else:self.assertLessEqual(x+256,632)
+                else:self.assertLessEqual(x+256,616)
                 if row['unit'].endswith('ANGELINA_LOCATION'):angelina.append(x)
-        self.assertEqual(count,28);self.assertEqual(angelina,[376]*4)
+        self.assertEqual(count,38+2*18);self.assertEqual(angelina,[360]*4)
+
+    def test_inventory_includes_every_location_movement_call(self):
+        spec=specification();found=set()
+        for file in {r['file'] for r in spec['sprites']}:
+            data=(ROOT/'extracted/jp/archives/ROOT/OVERLAY/DISC'/file).read_bytes()
+            for at in range(24,len(data)-4,4):
+                if struct.unpack_from('<I',data,at)[0]!=0x0c0728bc:continue
+                words=struct.unpack_from('<8I',data,at-24)
+                if any(words[i]>>16!=0x2404+i for i in range(6)) or words[7]:continue
+                args=[struct.unpack('<h',struct.pack('<H',w&65535))[0] for w in words[:6]]
+                for row in spec['sprites']:
+                    if row['file']==file and row['kind']=='location' and row['slot']==args[0] and row['y']==args[2]==args[4]:
+                        found.add((file,at-24))
+        self.assertEqual(found,{(r['file'],r['instruction_offset']) for r in spec['animations']})
+        self.assertEqual(len(found),18)
+
+    def test_native_movement_uses_safe_destination_and_preserves_distance_and_time(self):
+        stock=(ROOT/'extracted/jp/disc/SLPS_256.06').read_bytes()
+        for animation in specification()['animations']:
+            file=animation['file'];original=(ROOT/'extracted/jp/archives/ROOT/OVERLAY/DISC'/file).read_bytes()
+            data,_=apply(original,file);at=animation['instruction_offset']
+            words=struct.unpack_from('<8I',data,at)
+            args=[struct.unpack('<h',struct.pack('<H',w&65535))[0] for w in words[:6]]
+            self.assertEqual(args[1]-args[3],animation['start_x']-animation['end_x'])
+            self.assertEqual(args[2:6:2],[animation['y']]*2)
+            self.assertEqual(args[5],animation['frames'])
+            row=next(r for r in specification()['sprites'] if r['file']==file and r['record_offset']==animation['record_offset'])
+            self.assertEqual(args[3],struct.unpack_from('<h',data,row['record_offset']+6)[0])
+            self.assertLessEqual(args[3]+row['width'],616)
+            m=Machine(stock);ctx=0x900100;descriptor=0x900200
+            m.write(ctx,descriptor);m.write(descriptor+4,0,1)
+            m.r[4]=ctx;m.r[5:10]=args[1:]
+            m.run(0x223470-DELTA)
+            self.assertEqual([m.read(ctx+off,4,True) for off in (0x18,0x1c,0x28,0x2c,0x30)],args[1:])
+
+    def test_changed_movement_code_fails_closed(self):
+        animation=specification()['animations'][0]
+        data=bytearray((ROOT/'extracted/jp/archives/ROOT/OVERLAY/DISC'/animation['file']).read_bytes())
+        data[animation['instruction_offset']+24]^=1
+        with self.assertRaises(ValueError):apply(data,animation['file'])
 
     def test_changed_native_record_fails_closed(self):
         row=specification()['sprites'][0]

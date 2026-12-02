@@ -1,0 +1,42 @@
+{
+  "status": "iso_byte_verified_and_all_text_read_back_runtime_pending",
+  "entries": 9874,
+  "targets_sha256": "97f9b51dd7c8418060536de6739503a68e0704bb33fbcb835cf75debb35a7349",
+  "old_targets_sha256": "97f9b51dd7c8418060536de6739503a68e0704bb33fbcb835cf75debb35a7349",
+  "old_bank_bytes": 366028,
+  "new_bank_bytes": 320428,
+  "old_heap": "0x8bf480",
+  "new_heap": "0x8b4280",
+  "heap_recovered": 45568,
+  "native_slots": 1138,
+  "native_units": 1245,
+  "native_files": 43,
+  "overlay_headers_sizes_and_slot_tails_preserved": true,
+  "frame_bytes": 32768,
+  "dma_packet_bytes": 896,
+  "captured_arena_available": 18544,
+  "conservative_resource_alignment": 2048,
+  "conservative_savings": 45056,
+  "model_remaining_after_frame_and_packet": 29936,
+  "elf_sha256": "8f904c7c90287510bf1bd7fdd38a37bed53e229fb676e914d3af14a1ec581ad1",
+  "runtime_verified": false,
+  "output_iso": "C:\\Users\\Endiny\\workspace\\zzt2\\build\\ZZT2_JP_English_Intro_Probe.iso",
+  "output_sha256": "907578588cc682eb32c14b5c3fb202c265aad2d2a8164d806d2fde3af45bf284",
+  "iso_bytes": 2315710464,
+  "full_tests": {
+    "total": 319,
+    "passed": 316,
+    "known_unrelated_failures": [
+      "two_stale_60fps_bindings",
+      "Windows_623_xdelta3"
+    ]
+  },
+  "source_guard_includes_all_integer_fpu_vu_load_store_immediates": true,
+  "readback_pointers": 9874,
+  "readback_native_pointers": 1245,
+  "readback_resident_pointers": 8629,
+  "readback_negative_controls": {
+    "wrong_native_address": "Invalid native MES storage record",
+    "missing_native_permission": "Target lies outside the bank: MES_NPC01_A01_122_VTALK"
+  }
+}

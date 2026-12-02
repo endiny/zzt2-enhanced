@@ -113,8 +113,24 @@ Input offsets are reconstructed from original MES structures or explicit
 source-version-locked pointer selectors. Translated-bank addresses are computed
 on every build.
 
-Distributable patch packaging is not implemented yet. Current commands produce
-an ISO for local testing; do not publish that image as a project release.
+## Build an xdelta patch
+
+Install `xdelta3` in `tools/bin/xdelta3.exe` or put it on `PATH` (or pass
+`--xdelta PATH`). See [tool download, checks and application](docs/iso-patch.md).
+
+```powershell
+# Rebuild the current EN ISO, then generate and verify the patch
+python -X utf8 scripts/build.py --lang en --target patch
+
+# Package the existing ISO without rebuilding it
+python -X utf8 scripts/build.py --lang en --target patch --reuse-iso
+```
+
+Outputs: `build/ZZT2_JP_English.xdelta` and `build/en_patch_report.json`.
+The patch applies to the matching original JP image. Both ISO hashes are
+validated, then decoded output is compared byte-for-byte with the translated
+ISO without storing another image. Add `--preflight` to validate inputs without
+writing an ISO or patch. Reusing an ISO does not incorporate later PO changes.
 
 ## Tests
 

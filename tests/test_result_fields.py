@@ -7,6 +7,8 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 import en_catalog as catalog
 import test_imenu_spacing_patch as native_renderer
+import result_value_layout as result_layout
+from news_mips import Machine,DELTA
 
 class ResultFieldsTests(unittest.TestCase):
     @classmethod
@@ -37,5 +39,28 @@ class ResultFieldsTests(unittest.TestCase):
             self.assertEqual(len(positions),len(text),text)
             self.assertEqual({y for _,x,y in positions},{0},text)
             self.assertTrue(all(x+20<=320 for _,x,y in positions),text)
+
+    def test_result_numeric_copy_omits_added_spaces_at_all_nine_sites(self):
+        original=(ROOT/'extracted/jp/archives/ROOT/OVERLAY/DISC/GAMERESULT.BIN').read_bytes()
+        patched,changes=result_layout.apply(original)
+        for va in result_layout.LOOPS:
+            m=Machine(self.renderer.original)
+            m.mem.update({result_layout.BASE+i:v for i,v in enumerate(patched)})
+            m.put_string(0x810000,b' 16');m.r[4]=0x810000;m.r[5]=0x820000;m.r[3]=32;m.r[2]=32
+            m.run(va+4-DELTA,end=va+32-DELTA)
+            self.assertEqual(bytes(m.read(0x820000+i,1) for i in range(3)),b' 16')
+            self.assertEqual(m.r[5],0x820003)
+        allowed={i for c in changes for i in range(c['offset'],c['offset']+4)}
+        self.assertTrue(all(a==b or i in allowed for i,(a,b) in enumerate(zip(original,patched))))
+
+    def test_draw_trims_only_leading_padding(self):
+        address=0x900000;code=result_layout.helper_code(address)
+        for raw,expected in [(b'    16 km',b'16 km'),(b'  37 times',b'37 times'),
+                             (b'Shinohara Kazuya',b'Shinohara Kazuya'),(b'   ',b'')]:
+            m=Machine(self.renderer.original);m.mem.update({address+i:v for i,v in enumerate(code)})
+            m.put_string(0x810000,raw);m.r[4]=0x810000;draw=[]
+            m.hooks[0x32f100]=lambda m:draw.append(m.string(m.r[4]))
+            m.run(address-DELTA)
+            self.assertEqual(draw,[expected])
 
 if __name__=='__main__':unittest.main()

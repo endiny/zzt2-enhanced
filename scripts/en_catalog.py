@@ -552,7 +552,18 @@ def compile_current(catalogs=CATALOGS, recipe_path=None):
                 raise ValueError('Automatic cue profile requires its exact cue set: ' + profile_id)
             geometry = profile['native_ascii_grid']
             for key in required:
-                lines = compiled_targets[key].split('\n')
+                visible = compiled_targets[key]
+                reservations = geometry.get('dynamic_name_reservations', {})
+                if reservations:
+                    def expand_name(match):
+                        token = match.group()
+                        if token not in reservations or not re.fullmatch(r'\[PI[LF],[1-5]\]', token):
+                            raise ValueError('Unapproved automatic-cue dynamic token: ' + key)
+                        if reservations[token] != 20:
+                            raise ValueError('Automatic-cue name reservation must match wrap_bank')
+                        return 'X' * reservations[token]
+                    visible = COMMANDS.sub(expand_name, visible)
+                lines = visible.split('\n')
                 if len(lines) > geometry['rows'] or any(
                     not line or any(not 32 <= ord(c) < 127 for c in line)
                     or COMMANDS.search(line) or len(line) > geometry['visible_bytes']

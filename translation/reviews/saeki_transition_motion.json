@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "status": "prepared_file_and_native_setter_tests_passed_runtime_acceptance_open",
+  "screenshot": "codex-clipboard-d3dd8b36-33f8-4e18-a22f-56d0601a6dd3.png",
+  "unit": "graphics/transition_titles::GEO_LOCATION",
+  "observed_ram": {
+    "path": "build/runtime/saeki-caption-title/ee-memory.bin",
+    "sha256": "25715ab131a1520606dd5f407fb8e87124cf767fbd2147654c8d4ee7da13b576",
+    "descriptor_address": "0x770e50",
+    "descriptor_hex": "0100f674000068014601000120000000000000000000803f0000803f80808080",
+    "descriptor_x": 360,
+    "full_texture_address": "0x1074ec0",
+    "texture_sha256": "bd6fe83a23d7a9cfd22efd46f4870073f38ba6154f80c6a3d5fc1222db1e2049",
+    "animation_call": "0x74bbac",
+    "start_x": 430,
+    "end_x": 400
+  },
+  "cause": "Native move call 0x1ca2f0 -> 0x2220b0 -> 0x223470 replaces the position from the descriptor; final X400 + right-aligned ink252 exceeds screen640.",
+  "fix": "Guarded translation of both movement endpoints by the same delta as the safe destination; original movement distance, Y and duration retained.",
+  "animation_records": 18,
+  "tests": "6 transition sprite tests, including actual JP native movement setter execution for all18 records",
+  "runtime_verified": false,
+  "iso_integration": {
+    "sha256": "14eb0d2a5efe4db308750fa1ec0394d9e90a290a30cb6dc755ea1366353c8fc2",
+    "iso_bytes": 2315708416,
+    "receipt": "translation/reviews/saeki_cutscene_iso_integration.json",
+    "runtime_verified": false
+  }
+}

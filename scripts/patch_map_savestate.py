@@ -47,20 +47,26 @@ def patch_texture(ee, gs, old, new, pages=1):
     def read(base, position):
         return gs[base+position] if bits == 8 else (gs[base+position//2] >> (4*(position % 2))) & 15
     block_width = 16 if bits == 8 else 32
-    block = bytearray(256)
-    for y in range(16):
-        for x in range(block_width):
-            address = pixel_address(x, y, bits)
-            value = before[y*w+x]
-            if bits == 8:
-                block[address] = value
-            else:
-                block[address//2] |= value << (4*(address % 2))
+    # A transparent first tile occurs at many VRAM offsets. Search using the
+    # most distinctive complete tile, then validate the entire image as before.
+    anchors=[]
+    for y0 in range(0,h-15,16):
+        for x0 in range(0,w-block_width+1,block_width):
+            block=bytearray(256)
+            for y in range(16):
+                for x in range(block_width):
+                    address=pixel_address(x,y,bits);value=before[(y+y0)*w+x+x0]
+                    if bits==8:block[address]=value
+                    else:block[address//2]|=value<<(4*(address%2))
+            anchors.append((len(set(block)),bytes(block),pixel_address(x0,y0,bits,pages)//(1 if bits==8 else 2)))
+    if not anchors:raise ValueError('Texture has no complete GS block')
+    _,block,anchor_offset=max(anchors,key=lambda a:a[0])
     matches, start = [], vram_begin
     while (start := gs.find(block, start)) >= 0:
-        end = start+max(positions)//(1 if bits == 8 else 2)+1
-        if start >= vram_begin and end <= vram_end and all(read(start, p) == value for p, value in zip(positions, before)):
-            matches.append(start)
+        base=start-anchor_offset
+        end = base+max(positions)//(1 if bits == 8 else 2)+1
+        if base >= vram_begin and end <= vram_end and all(read(base, p) == value for p, value in zip(positions, before)):
+            matches.append(base)
         start += 1
     if len(matches) != 1:
         raise ValueError(f'Expected one exact GS texture, found {matches}')

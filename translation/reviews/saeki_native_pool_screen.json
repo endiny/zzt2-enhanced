@@ -1,0 +1,571 @@
+{
+  "status": "read_only_screen_not_authorization_or_runtime_validation",
+  "counts": {
+    "slots": 3359,
+    "too_long": 1946,
+    "screened_slots": 1138,
+    "possible_code_address": 271,
+    "context_conflict": 4
+  },
+  "target_bytes_before_cross_file_dedup": 32356,
+  "files": [
+    {
+      "file": "AREA01.BIN",
+      "sha256": "6a8c3353b5dd621b573b494ca6d8e57da5c75733e60f64761aaf849a9847c1d3",
+      "counts": {
+        "slots": 287,
+        "too_long": 177,
+        "screened_slots": 79,
+        "possible_code_address": 31
+      },
+      "target_bytes_before_dedup": 2548
+    },
+    {
+      "file": "IMENU.BIN",
+      "sha256": "7327769a0ae6d14edbd3f90ba267ecc0e6f8b2383e634984684322e2e93cdaf4",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "M1_00_00.BIN",
+      "sha256": "7dde8002854c4932329d2da64d595727d3cab8698757f362fd2b9eca090ef20a",
+      "counts": {
+        "slots": 14,
+        "too_long": 10,
+        "screened_slots": 4
+      },
+      "target_bytes_before_dedup": 182
+    },
+    {
+      "file": "M1_01_00.BIN",
+      "sha256": "d02e23d6eedd99421bf8b5204ed1e9c7ce11b744130ebcaddc85b2a9db4084de",
+      "counts": {
+        "slots": 453,
+        "possible_code_address": 117,
+        "too_long": 282,
+        "screened_slots": 53,
+        "context_conflict": 1
+      },
+      "target_bytes_before_dedup": 1298
+    },
+    {
+      "file": "M1_01_01.BIN",
+      "sha256": "b0cd178bbd2d9e0c1223ed3f03c4e8b36013f1ec2e36e39cb5047d4a25225a9e",
+      "counts": {
+        "slots": 150,
+        "too_long": 85,
+        "possible_code_address": 5,
+        "screened_slots": 60
+      },
+      "target_bytes_before_dedup": 1112
+    },
+    {
+      "file": "M1_01_05.BIN",
+      "sha256": "34ab17ff801f43f7ea987c9f0b98829853b49edf9c7d8965336680af6ed01e30",
+      "counts": {
+        "slots": 112,
+        "too_long": 54,
+        "screened_slots": 56,
+        "context_conflict": 1,
+        "possible_code_address": 1
+      },
+      "target_bytes_before_dedup": 1398
+    },
+    {
+      "file": "MCMENU.BIN",
+      "sha256": "204a23d89de79064fb7bed133023c565831b288742a7bf20e7732daa51ceb214",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "TITLE.BIN",
+      "sha256": "1271044e6b10386f2a8b4714913932421438c3da2877492bc5df8bc93894ba97",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "AREA02.BIN",
+      "sha256": "7caf8fc61a502234d129f5bd043b5f9c71f16c1e1d96180225e2ae689ba67bb4",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "AREA03.BIN",
+      "sha256": "684668fc2c725e8463ea7b424444cf89c21609974b077468a41792777b5d38f1",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "AREA05.BIN",
+      "sha256": "575e904cce82fb6957aaf9291b8c9c1eb2b58e2403a4007afc3815dab83e8efe",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "RADIO.BIN",
+      "sha256": "29c658c1bb447fc663e802bd2bc414aa66030d972c18cf70cf555543283053b8",
+      "counts": {
+        "slots": 6,
+        "too_long": 3,
+        "screened_slots": 3
+      },
+      "target_bytes_before_dedup": 42
+    },
+    {
+      "file": "IMENU_READ.BIN",
+      "sha256": "ce5f0bbd8b5abb88158b8e30c2bd58ebbf0c87738d99d00153dc67576688b093",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "M1_02_00.BIN",
+      "sha256": "52fdffef8bf3a8769d727fc2f1731a8b459d09862ef35c8caf67aa3877749215",
+      "counts": {
+        "slots": 90,
+        "possible_code_address": 18,
+        "too_long": 45,
+        "screened_slots": 26,
+        "context_conflict": 1
+      },
+      "target_bytes_before_dedup": 618
+    },
+    {
+      "file": "M1_03_00.BIN",
+      "sha256": "81ee583c1e281c5885e0eb0a1e784ca3157146e92101d4537f85297b8585d6f2",
+      "counts": {
+        "slots": 107,
+        "too_long": 55,
+        "screened_slots": 50,
+        "possible_code_address": 2
+      },
+      "target_bytes_before_dedup": 1565
+    },
+    {
+      "file": "M1_04_00.BIN",
+      "sha256": "b21f7bec7aeeac8ebcaef49046b5cec28658bda0c493b2c600d0f8c5c783c29c",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "M1_05_00.BIN",
+      "sha256": "d62d9c91f2123d3ad2faabf7b3f9442ac36f3ba8bd86dcfad69b46db366e9c68",
+      "counts": {
+        "slots": 56,
+        "screened_slots": 26,
+        "too_long": 28,
+        "possible_code_address": 2
+      },
+      "target_bytes_before_dedup": 617
+    },
+    {
+      "file": "M1_05_01.BIN",
+      "sha256": "de07da31a70ccc9a8e32b9c137434211f8411e4aed065c42936b88d8f20ae595",
+      "counts": {
+        "slots": 114,
+        "screened_slots": 28,
+        "too_long": 53,
+        "possible_code_address": 33
+      },
+      "target_bytes_before_dedup": 791
+    },
+    {
+      "file": "M1_05_02.BIN",
+      "sha256": "45a8a7d51d94354e05b66075938fdb69d35f01b2f04a9170d80d271cdebb8bd0",
+      "counts": {
+        "slots": 32,
+        "screened_slots": 15,
+        "too_long": 12,
+        "possible_code_address": 5
+      },
+      "target_bytes_before_dedup": 431
+    },
+    {
+      "file": "M1_06_00.BIN",
+      "sha256": "0f44748a2c5e9fcbf1c51864e940ff54dcd27b49ef78911c6e1c9baa4987d527",
+      "counts": {
+        "slots": 176,
+        "screened_slots": 75,
+        "too_long": 95,
+        "possible_code_address": 6
+      },
+      "target_bytes_before_dedup": 2059
+    },
+    {
+      "file": "M1_07_00.BIN",
+      "sha256": "ddf169b8895cda359589d29042de24719158fe6c2e0e7dea391489b6920189a9",
+      "counts": {
+        "slots": 5,
+        "screened_slots": 3,
+        "too_long": 2
+      },
+      "target_bytes_before_dedup": 28
+    },
+    {
+      "file": "M1_09_00.BIN",
+      "sha256": "c151502463a252204bf0ea7b1e7d707f496c52bb6e34061046ac0e06b9f0ac5c",
+      "counts": {
+        "slots": 50,
+        "screened_slots": 21,
+        "too_long": 27,
+        "possible_code_address": 2
+      },
+      "target_bytes_before_dedup": 402
+    },
+    {
+      "file": "M2_01_00.BIN",
+      "sha256": "070efc3803531aa98d6db66d64a4139773906ebc64ff00a53de4ce536beec400",
+      "counts": {
+        "slots": 25,
+        "screened_slots": 13,
+        "too_long": 12
+      },
+      "target_bytes_before_dedup": 315
+    },
+    {
+      "file": "M2_02_00.BIN",
+      "sha256": "4bcb484c94f43e7b23bcea15c3833282a03d36608d0b6a73ff181de9d145448d",
+      "counts": {
+        "slots": 72,
+        "too_long": 48,
+        "possible_code_address": 1,
+        "screened_slots": 23
+      },
+      "target_bytes_before_dedup": 626
+    },
+    {
+      "file": "M2_03_00.BIN",
+      "sha256": "4444f767b21274c3716afcb5436a6b5dbc2b201194687749a1a5c8c8085f1149",
+      "counts": {
+        "slots": 45,
+        "too_long": 31,
+        "screened_slots": 14
+      },
+      "target_bytes_before_dedup": 312
+    },
+    {
+      "file": "M2_04_00.BIN",
+      "sha256": "94699d6c01beade709e99e3b71408a8da5df6f42a6fd39bb560b7d73d75b48b1",
+      "counts": {
+        "slots": 114,
+        "too_long": 74,
+        "screened_slots": 32,
+        "context_conflict": 1,
+        "possible_code_address": 7
+      },
+      "target_bytes_before_dedup": 839
+    },
+    {
+      "file": "M2_06_00.BIN",
+      "sha256": "7f2868f75eb36af49eeb7af25be0950d622fddc3ac74fd3aaf3b6c8625e53a1e",
+      "counts": {
+        "slots": 81,
+        "too_long": 63,
+        "screened_slots": 18
+      },
+      "target_bytes_before_dedup": 491
+    },
+    {
+      "file": "M2_05_00.BIN",
+      "sha256": "084df93d5ffe822708e74c4de2ee1a58a4007dc8032bdecfde4cf2e5a5b2a6e9",
+      "counts": {
+        "slots": 52,
+        "too_long": 32,
+        "screened_slots": 20
+      },
+      "target_bytes_before_dedup": 503
+    },
+    {
+      "file": "M2_07_00.BIN",
+      "sha256": "0b3ba3fbaa9b2cb9d7a038a45566e6205d48e795ed4fcbf584295943c2601551",
+      "counts": {
+        "slots": 99,
+        "screened_slots": 49,
+        "too_long": 48,
+        "possible_code_address": 2
+      },
+      "target_bytes_before_dedup": 1570
+    },
+    {
+      "file": "M2_08_00.BIN",
+      "sha256": "ea12bc467fa55f2e3ee9ff597e0e2b5468e84a33a4dcd8f0b83429393736defb",
+      "counts": {
+        "slots": 85,
+        "screened_slots": 44,
+        "too_long": 39,
+        "possible_code_address": 2
+      },
+      "target_bytes_before_dedup": 1236
+    },
+    {
+      "file": "M3_01_00.BIN",
+      "sha256": "857daec7d6bf9cc63ac3b575ab40db07b0c13a339f562bfedc90c767104eb77e",
+      "counts": {
+        "slots": 19,
+        "too_long": 10,
+        "possible_code_address": 1,
+        "screened_slots": 8
+      },
+      "target_bytes_before_dedup": 215
+    },
+    {
+      "file": "M3_02_00.BIN",
+      "sha256": "b0121a3c35cdded56b6b4de74a9cc031d6402c74178cda3bbdf41b56c08a78d5",
+      "counts": {
+        "slots": 33,
+        "too_long": 18,
+        "screened_slots": 15
+      },
+      "target_bytes_before_dedup": 405
+    },
+    {
+      "file": "M3_02_01.BIN",
+      "sha256": "3956b1238f32aff16ab71c988a4c85abf5b461180e5a5246884be60e03df8616",
+      "counts": {
+        "slots": 45,
+        "too_long": 19,
+        "screened_slots": 20,
+        "possible_code_address": 6
+      },
+      "target_bytes_before_dedup": 559
+    },
+    {
+      "file": "M3_03_00.BIN",
+      "sha256": "c83e86de9f8a66e841ef607d2fdffb90720874657a1f1b8a12e41d6e78777536",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "M3_05_00.BIN",
+      "sha256": "1c8a8eedc7b0c1957e2d9352e352c7df6897a342207f396308868e36f001ddfe",
+      "counts": {
+        "slots": 73,
+        "too_long": 55,
+        "screened_slots": 18
+      },
+      "target_bytes_before_dedup": 612
+    },
+    {
+      "file": "M3_06_00.BIN",
+      "sha256": "7b9f3212413c7e993ec8fa7ad3d0a150a4d95df6309f3c56e816703ef14da535",
+      "counts": {
+        "slots": 37,
+        "too_long": 30,
+        "screened_slots": 7
+      },
+      "target_bytes_before_dedup": 147
+    },
+    {
+      "file": "M3_06_01.BIN",
+      "sha256": "bbd7c89140a38851a2a8dfc214faa7beb4c5f9a206015194414d0e0fda309e63",
+      "counts": {
+        "slots": 12,
+        "screened_slots": 2,
+        "too_long": 10
+      },
+      "target_bytes_before_dedup": 88
+    },
+    {
+      "file": "M3_07_00.BIN",
+      "sha256": "2ea977befe4718006521666c1c8ec08d1046b09ad7a2a76f98e66a7ad2bf1296",
+      "counts": {
+        "slots": 32,
+        "screened_slots": 8,
+        "too_long": 24
+      },
+      "target_bytes_before_dedup": 207
+    },
+    {
+      "file": "M3_09_00.BIN",
+      "sha256": "479930aee64c4a388d540b64dda30b2bd288aac46b7196115986220b657b7aec",
+      "counts": {
+        "slots": 13,
+        "too_long": 10,
+        "screened_slots": 3
+      },
+      "target_bytes_before_dedup": 74
+    },
+    {
+      "file": "M3_11_00.BIN",
+      "sha256": "a803a4b1431132e5efe72930ff038024145e1dda037a16586a2742a3eb70debe",
+      "counts": {
+        "slots": 14,
+        "screened_slots": 5,
+        "too_long": 8,
+        "possible_code_address": 1
+      },
+      "target_bytes_before_dedup": 172
+    },
+    {
+      "file": "M3_10_00.BIN",
+      "sha256": "95f9046efc0fb6f1ffeebe8abdd9aaed6f32fc92add4e87eb01b7ea839f35c9e",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "M3_15_00.BIN",
+      "sha256": "98b72f5ef77d2b486e1fa5ebabb3576f5c5ecd787b6a3d683e09f4ed16dc3fda",
+      "counts": {
+        "slots": 52,
+        "too_long": 31,
+        "possible_code_address": 3,
+        "screened_slots": 18
+      },
+      "target_bytes_before_dedup": 620
+    },
+    {
+      "file": "AREA04.BIN",
+      "sha256": "6ef9eb19b56762e8c6112c5006718424cbec34645e7bf0544549dda39b9b68d3",
+      "counts": {
+        "slots": 60,
+        "too_long": 31,
+        "screened_slots": 28,
+        "possible_code_address": 1
+      },
+      "target_bytes_before_dedup": 873
+    },
+    {
+      "file": "M4_02_00.BIN",
+      "sha256": "1299eb72243e46f2f3825f21eb1ea395b295633c94a6d624032c1a9d227f4c26",
+      "counts": {
+        "slots": 98,
+        "screened_slots": 28,
+        "too_long": 68,
+        "possible_code_address": 2
+      },
+      "target_bytes_before_dedup": 779
+    },
+    {
+      "file": "M4_03_00.BIN",
+      "sha256": "662ffab4c596633514e53d448f4f4ce87630becf8c308f5af1c4c1ffe79adb04",
+      "counts": {
+        "slots": 99,
+        "too_long": 48,
+        "screened_slots": 38,
+        "possible_code_address": 13
+      },
+      "target_bytes_before_dedup": 1098
+    },
+    {
+      "file": "M5_01_00.BIN",
+      "sha256": "9d4607a6cd662aa121ad07086ef18892f00afaa7a2074493ccbc1c001c27d2d2",
+      "counts": {
+        "slots": 85,
+        "screened_slots": 39,
+        "too_long": 45,
+        "possible_code_address": 1
+      },
+      "target_bytes_before_dedup": 1312
+    },
+    {
+      "file": "M5_02_00.BIN",
+      "sha256": "69926dc580cae259878008895f04edb91d8988d3c5778cefc1bafc72f5849e1d",
+      "counts": {
+        "slots": 68,
+        "too_long": 41,
+        "screened_slots": 25,
+        "possible_code_address": 2
+      },
+      "target_bytes_before_dedup": 807
+    },
+    {
+      "file": "M5_03_00.BIN",
+      "sha256": "579e1588e93f72529375688902bf4f80ac820cfc92fe1fe0393086e936df98c3",
+      "counts": {
+        "slots": 64,
+        "too_long": 41,
+        "screened_slots": 22,
+        "possible_code_address": 1
+      },
+      "target_bytes_before_dedup": 753
+    },
+    {
+      "file": "M5_04_00.BIN",
+      "sha256": "6296b3a120f4ae50f478f2a9c89a963a9746eeaf8db149d34b3140ad10f9be37",
+      "counts": {
+        "slots": 58,
+        "too_long": 31,
+        "screened_slots": 26,
+        "possible_code_address": 1
+      },
+      "target_bytes_before_dedup": 755
+    },
+    {
+      "file": "M5_06_00.BIN",
+      "sha256": "6db360a9f0450e6cb7242a8a663a134240e3e6b590219f42f9f300631b8ab2c2",
+      "counts": {
+        "slots": 7,
+        "too_long": 4,
+        "screened_slots": 3
+      },
+      "target_bytes_before_dedup": 15
+    },
+    {
+      "file": "M5_07_00.BIN",
+      "sha256": "092316af2d1d340a82e7a58bb41092667cba1d9f3a19239983f6c7fcf6a4247f",
+      "counts": {
+        "slots": 94,
+        "screened_slots": 30,
+        "too_long": 62,
+        "possible_code_address": 2
+      },
+      "target_bytes_before_dedup": 618
+    },
+    {
+      "file": "M6_01_00.BIN",
+      "sha256": "a8f5135c0522be0d911cba59f06bd2cc0ce0b13846c4d1b3989463f626a58d16",
+      "counts": {
+        "slots": 40,
+        "screened_slots": 14,
+        "too_long": 26
+      },
+      "target_bytes_before_dedup": 312
+    },
+    {
+      "file": "M1_99_00.BIN",
+      "sha256": "c7c88f7abc7cb06fc384c845c0e6d4d56c96338c847b68c5bcb2179c18b0fb6a",
+      "counts": {
+        "slots": 131,
+        "screened_slots": 69,
+        "too_long": 59,
+        "possible_code_address": 3
+      },
+      "target_bytes_before_dedup": 2952
+    },
+    {
+      "file": "OPTION.BIN",
+      "sha256": "3af8e981fd7e1b1a34bccc882a4bc7d6b71ef11c780899da547c89920a57139a",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "ATLAS.BIN",
+      "sha256": "f40029917ed8a1a7bf75aa29b8dd63b0bf5590a1534cb515c2f8b3d3124fd769",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "CMPSMENU.BIN",
+      "sha256": "1e27fdb407799eb1d656e61a3f06fa6c0c1f3cad53f8192065e2074a607f9570",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "RELATE.BIN",
+      "sha256": "be27859332e510d331a5f51abdb4caaffdacab30469223a0728c299089da5624",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "GAMERESULT.BIN",
+      "sha256": "d39996ee13db8a67cc0f6cbc7c569ead9d4521cca529c5cda30b10be3d63c651",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    },
+    {
+      "file": "MEMORIES.BIN",
+      "sha256": "4ba650e807f5f40c17e59ed007942d20b99320b54e6201dd6e114da62c842d17",
+      "counts": {},
+      "target_bytes_before_dedup": 0
+    }
+  ]
+}

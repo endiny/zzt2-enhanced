@@ -6,7 +6,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Game-Metadata-SHA256: 42a64262df7349f1d44cf7e8117076d1ae4d1eb9797b74888c58ab0b4a17f6e7\n"
+"X-Game-Metadata-SHA256: 03cd535d0795329bc0ff31617ec5abd153bbed829c49ee7262361bb88ccf6915\n"
 "X-Source-Language: ja\n"
 
 #. game-id: segments/S08/scene_detention::MES_02_02_00_403_EVE
@@ -1190,8 +1190,10 @@ msgid "おう　今　開けるよ"
 msgstr "Sure. I'll open it now."
 
 #. game-id: segments/S08/scene_detention::MES_02_02_00_472_EVE
-#. game-profile: unknown; integration requires research
-#. game-budget: columns=None; rows=None; basis=unknown
+#. game-profile: saeki_chase_native42_2
+#. game-budget: columns=42; rows=2; basis=M2_02_00 chase calls
+#. at0x74689C/68DC/6D40 and0x7473CC/741C/7934: channel2/style5; native two
+#. rows; 20ASCII reservation per name component
 #. Original source status: draft; consult independent review/checkpoint
 #. separately.
 #. Catalog order is not proven execution order. Runtime not inferred from
@@ -1199,6 +1201,7 @@ msgstr "Sure. I'll open it now."
 #. source_en: "Hey! [PIF,2] [PIL,2]! \nDon't move!"
 #. reason: "Сохранён порядок PIL → PIF из JP и приказ остановиться. US
 #. переставляет имена."
+#, max-lines:2
 msgctxt "segments/S08/scene_detention::MES_02_02_00_472_EVE"
 msgid ""
 "あ！　きさま！\n"
@@ -1208,14 +1211,17 @@ msgstr ""
 "[PIL,2] [PIF,2]! Stop!"
 
 #. game-id: segments/S08/scene_detention::MES_02_02_00_477_EVE
-#. game-profile: unknown; integration requires research
-#. game-budget: columns=None; rows=None; basis=unknown
+#. game-profile: saeki_chase_native42_2
+#. game-budget: columns=42; rows=2; basis=M2_02_00 chase calls
+#. at0x74689C/68DC/6D40 and0x7473CC/741C/7934: channel2/style5; native two
+#. rows; 20ASCII reservation per name component
 #. Original source status: draft; consult independent review/checkpoint
 #. separately.
 #. Catalog order is not proven execution order. Runtime not inferred from
 #. source review.
 #. source_en: "Hey! [PIF,2] [PIL,2]! \nDon't move!"
 #. reason: "Дубль 472 с точным JP-порядком имён."
+#, max-lines:2
 msgctxt "segments/S08/scene_detention::MES_02_02_00_477_EVE"
 msgid ""
 "あ！　きさま！\n"
@@ -1225,8 +1231,10 @@ msgstr ""
 "[PIL,2] [PIF,2]! Stop!"
 
 #. game-id: segments/S08/scene_detention::MES_02_02_00_473_EVE
-#. game-profile: unknown; integration requires research
-#. game-budget: columns=None; rows=None; basis=unknown
+#. game-profile: saeki_chase_native42_2
+#. game-budget: columns=42; rows=2; basis=M2_02_00 chase calls
+#. at0x74689C/68DC/6D40 and0x7473CC/741C/7934: channel2/style5; native two
+#. rows; 20ASCII reservation per name component
 #. Original source status: draft; consult independent review/checkpoint
 #. separately.
 #. Catalog order is not proven execution order. Runtime not inferred from
@@ -1235,6 +1243,7 @@ msgstr ""
 #. reason: "Восстановлены emergency, dangerous criminal и срочная просьба о
 #. подкреплении. US теряет
 #. последнюю."
+#, max-lines:2
 msgctxt "segments/S08/scene_detention::MES_02_02_00_473_EVE"
 msgid ""
 "緊急事態発生！　凶悪犯が脱走した！\n"

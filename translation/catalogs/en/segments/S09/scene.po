@@ -6,7 +6,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Game-Metadata-SHA256: 65dad1d04ef1dabffd01124ec070ff3dde710946477275631b2198f7147a45a5\n"
+"X-Game-Metadata-SHA256: 9f5bb1f41342b5d6666e176fcae83bb29759104609602e249fe4b872d218dac4\n"
 "X-Source-Language: ja\n"
 
 #. game-id: segments/S09/scene::MES_02_03_00_101_EVE
@@ -328,8 +328,10 @@ msgid "おい！"
 msgstr "Hey!"
 
 #. game-id: segments/S09/scene::MES_02_03_00_011_EVE
-#. game-profile: unknown; integration requires research
-#. game-budget: columns=None; rows=None; basis=unknown
+#. game-profile: saeki_police_dialogue42_2
+#. game-budget: columns=42; rows=2; basis=M2_03_00 police dialogue;
+#. native42ASCII x2 rows per page; wrap_bank20-byte name reservations; user-
+#. requested1/2pages; native controller test
 #. Original source status: draft; consult independent review/checkpoint
 #. separately.
 #. Catalog order is not proven execution order. Runtime not inferred from
@@ -338,13 +340,16 @@ msgstr "Hey!"
 #. reason: "Сохранены JP смысл/тон, полные обращения и порядок команд;
 #. естественная редактура без
 #. нового события/мотива."
+#, max-lines:2
 msgctxt "segments/S09/scene::MES_02_03_00_011_EVE"
 msgid "[PIL,2][PIF,2]はいたか？"
 msgstr "Have you found [PIL,2] [PIF,2]?"
 
 #. game-id: segments/S09/scene::MES_02_03_00_183_EVE
-#. game-profile: unknown; integration requires research
-#. game-budget: columns=None; rows=None; basis=unknown
+#. game-profile: saeki_police_dialogue42_2
+#. game-budget: columns=42; rows=2; basis=M2_03_00 police dialogue;
+#. native42ASCII x2 rows per page; wrap_bank20-byte name reservations; user-
+#. requested1/2pages; native controller test
 #. Original source status: draft; consult independent review/checkpoint
 #. separately.
 #. Catalog order is not proven execution order. Runtime not inferred from
@@ -353,6 +358,7 @@ msgstr "Have you found [PIL,2] [PIF,2]?"
 #. reason: "Сохранены JP смысл/тон, полные обращения и порядок команд;
 #. естественная редактура без
 #. нового события/мотива."
+#, max-lines:2
 msgctxt "segments/S09/scene::MES_02_03_00_183_EVE"
 msgid "[PIL,2][PIF,2]はいたか？"
 msgstr "Have you found [PIL,2] [PIF,2]?"
@@ -377,8 +383,10 @@ msgstr ""
 "We've also been directing residents to safety..."
 
 #. game-id: segments/S09/scene::MES_02_03_00_014_EVE
-#. game-profile: unknown; integration requires research
-#. game-budget: columns=None; rows=None; basis=unknown
+#. game-profile: saeki_police_dialogue42_4
+#. game-budget: columns=42; rows=4; basis=M2_03_00 police dialogue;
+#. native42ASCII x2 rows per page; wrap_bank20-byte name reservations; user-
+#. requested1/2pages; native controller test
 #. Original source status: draft; consult independent review/checkpoint
 #. separately.
 #. Catalog order is not proven execution order. Runtime not inferred from
@@ -387,6 +395,7 @@ msgstr ""
 #. her own brother!"
 #. reason: "JP упрекает в беспечности и называет凶悪犯; US sick woman — лишний
 #. диагноз/оценка."
+#, max-lines:4
 msgctxt "segments/S09/scene::MES_02_03_00_014_EVE"
 msgid ""
 "なに　のんきなことを言ってるんだ！\n"
@@ -396,8 +405,10 @@ msgstr ""
 "[PIL,2] [PIF,2] is a dangerous criminal who killed her brother!"
 
 #. game-id: segments/S09/scene::MES_02_03_00_184_EVE
-#. game-profile: unknown; integration requires research
-#. game-budget: columns=None; rows=None; basis=unknown
+#. game-profile: saeki_police_dialogue42_4
+#. game-budget: columns=42; rows=4; basis=M2_03_00 police dialogue;
+#. native42ASCII x2 rows per page; wrap_bank20-byte name reservations; user-
+#. requested1/2pages; native controller test
 #. Original source status: draft; consult independent review/checkpoint
 #. separately.
 #. Catalog order is not proven execution order. Runtime not inferred from
@@ -405,6 +416,7 @@ msgstr ""
 #. source_en: "What? [PIF,2] [PIL,2] is a murderer!\nA sick woman who killed
 #. her own brother!"
 #. reason: "Повтор014: те же JP-смысл и порядок PIL/PIF."
+#, max-lines:4
 msgctxt "segments/S09/scene::MES_02_03_00_184_EVE"
 msgid ""
 "なに　のんきなことを言ってるんだ！\n"

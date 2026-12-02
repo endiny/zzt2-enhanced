@@ -1,0 +1,662 @@
+{
+  "archives": [
+    {
+      "file": "TITLE/TITLE.DAT",
+      "approved_payloads": [
+        {
+          "member": "TEX/12665.TM2",
+          "offset": 2269504,
+          "start": 64,
+          "end": 32832,
+          "replacement_payload_sha256": "4483553b6675f6e50a06da15886b5748a3cfeb35040abcae38dc9db857bf3648"
+        }
+      ],
+      "original_sha256": "dd44b73fa1bd54e6d7bc0f63ed621dc2fc72d46dedeca59e1dbf5a21738aa4b0",
+      "candidate_sha256": "cdfcfa7ea57b0a402d91a396ed2d4e30523ae656cbe95d9925d701aa95853bea"
+    },
+    {
+      "file": "OPTION/OPTION.DAT",
+      "approved_payloads": [
+        {
+          "member": "TEX/29801.TM2",
+          "offset": 1137616,
+          "start": 64,
+          "end": 137152,
+          "replacement_payload_sha256": "e5b3f9a6557d6da44399a0501816ddab17afe94c0e4fc552086acca0e2089d71"
+        },
+        {
+          "member": "TEX/29800.TM2",
+          "offset": 849808,
+          "start": 64,
+          "end": 286784,
+          "replacement_payload_sha256": "068acaf34a2066930cb7be22d1b1f0682723492cff1832af1c81ccc27de8ac68"
+        },
+        {
+          "member": "TEX/29804.TM2",
+          "offset": 1275792,
+          "start": 64,
+          "end": 13120,
+          "replacement_payload_sha256": "92cc14054eb75507a73da9125a810066b13757be7a41a187894f40b4e28eafa7"
+        },
+        {
+          "member": "TEX/29084.TM2",
+          "offset": 791856,
+          "start": 64,
+          "end": 24832,
+          "replacement_payload_sha256": "3f4ff51f16e326a33195c69357c7b3b62984751392ba70576a31d1512ea86f12"
+        }
+      ],
+      "original_sha256": "17242a97061850502d2d308912be78ed977c3e805d8932db2648eb55db034096",
+      "candidate_sha256": "8359468402941138130758e33bc3b83674b801f906c2fb7b33fa75dbc1ba6a55"
+    },
+    {
+      "file": "OPTION/OPTION0.DAT",
+      "approved_payloads": [
+        {
+          "member": "TEX/29801.TM2",
+          "offset": 410832,
+          "start": 64,
+          "end": 137152,
+          "replacement_payload_sha256": "e5b3f9a6557d6da44399a0501816ddab17afe94c0e4fc552086acca0e2089d71"
+        }
+      ],
+      "original_sha256": "0580875694378c17f952d55b76f1503702a4f68ed1d4efba2a55d2653f55778e",
+      "candidate_sha256": "9667f242c65b35f61f4168a8ccd3509c6af7bf30f9163722ef45a715b5e56884"
+    },
+    {
+      "file": "OPTION/OPTION2.DAT",
+      "approved_payloads": [
+        {
+          "member": "TEX/29800.TM2",
+          "offset": 391472,
+          "start": 64,
+          "end": 286784,
+          "replacement_payload_sha256": "068acaf34a2066930cb7be22d1b1f0682723492cff1832af1c81ccc27de8ac68"
+        }
+      ],
+      "original_sha256": "a6118c7780c1fb7a763c9df7fafdf7433c4dd451e0f4986267bfed962c4fba4d",
+      "candidate_sha256": "86d9350fe3368663db07028143fbdd0c7497ea156f9804f18aaa79e4ac637ba3"
+    },
+    {
+      "file": "OPTION/OPTION3.DAT",
+      "approved_payloads": [
+        {
+          "member": "TEX/29804.TM2",
+          "offset": 736848,
+          "start": 64,
+          "end": 13120,
+          "replacement_payload_sha256": "92cc14054eb75507a73da9125a810066b13757be7a41a187894f40b4e28eafa7"
+        }
+      ],
+      "original_sha256": "f8393a48506e5e65edbcf287fae30dc2ca0ed0907b0ebb05cbfc6635c8630513",
+      "candidate_sha256": "214d31188951af7d84a912af5bd931bc93461de3d5b7228da8a1a8e2d51926d8"
+    },
+    {
+      "file": "OPTION/OPTION1.DAT",
+      "approved_payloads": [
+        {
+          "member": "TEX/29084.TM2",
+          "offset": 465728,
+          "start": 64,
+          "end": 24832,
+          "replacement_payload_sha256": "3f4ff51f16e326a33195c69357c7b3b62984751392ba70576a31d1512ea86f12"
+        }
+      ],
+      "original_sha256": "1070e1e015b8a45716c643d0f3f17b6a966048d0a2932bd96342209343862a24",
+      "candidate_sha256": "2b6666999d2ede5d58f59a19c9c974916d1b851ef478a684e5f378fe416fcbaf"
+    }
+  ],
+  "placements": [
+    {
+      "unit": "graphics/frontend_menus::FROZEN_MEMORIES",
+      "text": "ENDINGS",
+      "box": [
+        25,
+        201,
+        158,
+        215
+      ],
+      "member": "TEX/12665.TM2",
+      "x": 25,
+      "y": 202,
+      "width": 61,
+      "height": 11,
+      "native_glyphs": true
+    },
+    {
+      "unit": "graphics/frontend_menus::VIBRATION",
+      "text": "Vibration",
+      "box": [
+        6,
+        80,
+        103,
+        100
+      ],
+      "x": 6,
+      "y": 82,
+      "width": 73,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::SOUND",
+      "text": "Sound",
+      "box": [
+        6,
+        112,
+        103,
+        132
+      ],
+      "x": 6,
+      "y": 114,
+      "width": 41,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::MONO",
+      "text": "Mono",
+      "box": [
+        133,
+        112,
+        231,
+        132
+      ],
+      "x": 133,
+      "y": 114,
+      "width": 37,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::STEREO",
+      "text": "Stereo",
+      "box": [
+        264,
+        112,
+        348,
+        132
+      ],
+      "x": 264,
+      "y": 114,
+      "width": 49,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::POSITION",
+      "text": "Screen Position",
+      "box": [
+        6,
+        144,
+        153,
+        166
+      ],
+      "x": 6,
+      "y": 147,
+      "width": 120,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::COLOR",
+      "text": "Screen Color/Brightness",
+      "box": [
+        312,
+        144,
+        504,
+        166
+      ],
+      "x": 312,
+      "y": 147,
+      "width": 184,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::CONTROLS",
+      "text": "Button Configuration",
+      "box": [
+        6,
+        176,
+        176,
+        198
+      ],
+      "x": 6,
+      "y": 179,
+      "width": 158,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::DEFAULTS",
+      "text": "Restore Default Settings",
+      "box": [
+        6,
+        208,
+        198,
+        230
+      ],
+      "x": 6,
+      "y": 211,
+      "width": 190,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::MONO",
+      "text": "Mono",
+      "box": [
+        202,
+        176,
+        293,
+        196
+      ],
+      "x": 202,
+      "y": 178,
+      "width": 37,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::STEREO",
+      "text": "Stereo",
+      "box": [
+        335,
+        176,
+        419,
+        196
+      ],
+      "x": 335,
+      "y": 178,
+      "width": 49,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::BRIGHTNESS_TITLE",
+      "text": "Brightness check",
+      "box": [
+        400,
+        18,
+        630,
+        48
+      ],
+      "x": 400,
+      "y": 22,
+      "width": 184,
+      "height": 22,
+      "member": "TEX/29800.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::BRIGHTNESS_1",
+      "text": "Adjust your TV brightness so the color bars below",
+      "box": [
+        100,
+        324,
+        550,
+        344
+      ],
+      "x": 100,
+      "y": 326,
+      "width": 420,
+      "height": 16,
+      "member": "TEX/29800.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::BRIGHTNESS_2",
+      "text": "the red line are no longer visible. This will let you",
+      "box": [
+        100,
+        345,
+        550,
+        365
+      ],
+      "x": 100,
+      "y": 347,
+      "width": 446,
+      "height": 16,
+      "member": "TEX/29800.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::BRIGHTNESS_3",
+      "text": "enjoy the game with the best picture quality.",
+      "box": [
+        100,
+        366,
+        550,
+        386
+      ],
+      "x": 100,
+      "y": 368,
+      "width": 384,
+      "height": 16,
+      "member": "TEX/29800.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::CONTROLS",
+      "text": "Button Configuration",
+      "box": [
+        0,
+        60,
+        266,
+        93
+      ],
+      "x": 0,
+      "y": 64,
+      "width": 252,
+      "height": 24,
+      "member": "TEX/29804.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::POSITION_TITLE",
+      "text": "Screen Position",
+      "box": [
+        174,
+        56,
+        335,
+        79
+      ],
+      "member": "TEX/29084.TM2",
+      "donor": true
+    },
+    {
+      "unit": "graphics/frontend_menus::BRIGHTNESS_TITLE",
+      "text": "Brightness check",
+      "box": [
+        70,
+        26,
+        202,
+        49
+      ],
+      "x": 70,
+      "y": 30,
+      "width": 125,
+      "height": 15,
+      "member": "TEX/29084.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::CONTROLS",
+      "text": "Button Configuration",
+      "box": [
+        74,
+        84,
+        202,
+        109
+      ],
+      "x": 74,
+      "y": 90,
+      "width": 126,
+      "height": 12,
+      "member": "TEX/29084.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::VIBRATION",
+      "text": "Vibration",
+      "box": [
+        6,
+        80,
+        103,
+        100
+      ],
+      "x": 6,
+      "y": 82,
+      "width": 73,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::SOUND",
+      "text": "Sound",
+      "box": [
+        6,
+        112,
+        103,
+        132
+      ],
+      "x": 6,
+      "y": 114,
+      "width": 41,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::MONO",
+      "text": "Mono",
+      "box": [
+        133,
+        112,
+        231,
+        132
+      ],
+      "x": 133,
+      "y": 114,
+      "width": 37,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::STEREO",
+      "text": "Stereo",
+      "box": [
+        264,
+        112,
+        348,
+        132
+      ],
+      "x": 264,
+      "y": 114,
+      "width": 49,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::POSITION",
+      "text": "Screen Position",
+      "box": [
+        6,
+        144,
+        153,
+        166
+      ],
+      "x": 6,
+      "y": 147,
+      "width": 120,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::COLOR",
+      "text": "Screen Color/Brightness",
+      "box": [
+        312,
+        144,
+        504,
+        166
+      ],
+      "x": 312,
+      "y": 147,
+      "width": 184,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::CONTROLS",
+      "text": "Button Configuration",
+      "box": [
+        6,
+        176,
+        176,
+        198
+      ],
+      "x": 6,
+      "y": 179,
+      "width": 158,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::DEFAULTS",
+      "text": "Restore Default Settings",
+      "box": [
+        6,
+        208,
+        198,
+        230
+      ],
+      "x": 6,
+      "y": 211,
+      "width": 190,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::MONO",
+      "text": "Mono",
+      "box": [
+        202,
+        176,
+        293,
+        196
+      ],
+      "x": 202,
+      "y": 178,
+      "width": 37,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::STEREO",
+      "text": "Stereo",
+      "box": [
+        335,
+        176,
+        419,
+        196
+      ],
+      "x": 335,
+      "y": 178,
+      "width": 49,
+      "height": 15,
+      "member": "TEX/29801.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::BRIGHTNESS_TITLE",
+      "text": "Brightness check",
+      "box": [
+        400,
+        18,
+        630,
+        48
+      ],
+      "x": 400,
+      "y": 22,
+      "width": 184,
+      "height": 22,
+      "member": "TEX/29800.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::BRIGHTNESS_1",
+      "text": "Adjust your TV brightness so the color bars below",
+      "box": [
+        100,
+        324,
+        550,
+        344
+      ],
+      "x": 100,
+      "y": 326,
+      "width": 420,
+      "height": 16,
+      "member": "TEX/29800.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::BRIGHTNESS_2",
+      "text": "the red line are no longer visible. This will let you",
+      "box": [
+        100,
+        345,
+        550,
+        365
+      ],
+      "x": 100,
+      "y": 347,
+      "width": 446,
+      "height": 16,
+      "member": "TEX/29800.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::BRIGHTNESS_3",
+      "text": "enjoy the game with the best picture quality.",
+      "box": [
+        100,
+        366,
+        550,
+        386
+      ],
+      "x": 100,
+      "y": 368,
+      "width": 384,
+      "height": 16,
+      "member": "TEX/29800.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::CONTROLS",
+      "text": "Button Configuration",
+      "box": [
+        0,
+        60,
+        266,
+        93
+      ],
+      "x": 0,
+      "y": 64,
+      "width": 252,
+      "height": 24,
+      "member": "TEX/29804.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::POSITION_TITLE",
+      "text": "Screen Position",
+      "box": [
+        174,
+        56,
+        335,
+        79
+      ],
+      "member": "TEX/29084.TM2",
+      "donor": true
+    },
+    {
+      "unit": "graphics/frontend_menus::BRIGHTNESS_TITLE",
+      "text": "Brightness check",
+      "box": [
+        70,
+        26,
+        202,
+        49
+      ],
+      "x": 70,
+      "y": 30,
+      "width": 125,
+      "height": 15,
+      "member": "TEX/29084.TM2"
+    },
+    {
+      "unit": "graphics/frontend_menus::CONTROLS",
+      "text": "Button Configuration",
+      "box": [
+        74,
+        84,
+        202,
+        109
+      ],
+      "x": 74,
+      "y": 90,
+      "width": 126,
+      "height": 12,
+      "member": "TEX/29084.TM2"
+    }
+  ],
+  "runtime_verified": false
+}

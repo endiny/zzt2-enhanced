@@ -2,6 +2,7 @@
   "name": "english_full_playtest_native_button_glyphs",
   "language": "en",
   "strategy": "resident_english_bank_v1",
+  "text_storage": "native_mes_slots_v1",
   "choice_color_patch": "option_rows_v1",
   "imenu_spacing_patch": "scaled_v2",
   "news_layout_patch": "dynamic_news_v2",
@@ -79943,18 +79944,12 @@
         "id": "MES_02_02_00_472_EVE"
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S08/scene_detention.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S08/scene_detention::MES_02_02_00_473_EVE",
@@ -79965,18 +79960,12 @@
         "id": "MES_02_02_00_473_EVE"
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S08/scene_detention.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S08/scene_detention::MES_02_02_00_474_EVE",
@@ -80031,18 +80020,12 @@
         "id": "MES_02_02_00_477_EVE"
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S08/scene_detention.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S08/unmarked::M2_01_00.BIN:record@0x00024730",
@@ -82483,7 +82466,7 @@
         "id": "MES_02_03_00_011_EVE"
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
+      "layout_mode": "profile",
       "playtest_layout": {
         "method": "pixel_words",
         "width_pixels": 480,
@@ -82494,7 +82477,9 @@
       },
       "translation_sources": [
         "translation/catalogs/en/segments/S09/scene.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/scene::MES_02_03_00_013_EVE",
@@ -82527,7 +82512,7 @@
         "id": "MES_02_03_00_014_EVE"
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
+      "layout_mode": "profile",
       "playtest_layout": {
         "method": "pixel_words",
         "width_pixels": 480,
@@ -82538,7 +82523,9 @@
       },
       "translation_sources": [
         "translation/catalogs/en/segments/S09/scene.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 4
     },
     {
       "unit": "segments/S09/scene::MES_02_03_00_015_EVE",
@@ -83605,7 +83592,7 @@
         "id": "MES_02_03_00_183_EVE"
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
+      "layout_mode": "profile",
       "playtest_layout": {
         "method": "pixel_words",
         "width_pixels": 480,
@@ -83616,7 +83603,9 @@
       },
       "translation_sources": [
         "translation/catalogs/en/segments/S09/scene.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/scene::MES_02_03_00_184_EVE",
@@ -83627,7 +83616,7 @@
         "id": "MES_02_03_00_184_EVE"
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
+      "layout_mode": "profile",
       "playtest_layout": {
         "method": "pixel_words",
         "width_pixels": 480,
@@ -83638,7 +83627,9 @@
       },
       "translation_sources": [
         "translation/catalogs/en/segments/S09/scene.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 4
     },
     {
       "unit": "segments/S09/scene::MES_02_03_00_185_EVE",
@@ -86625,18 +86616,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ED00",
@@ -86650,18 +86635,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ED20",
@@ -86675,18 +86654,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ED40",
@@ -86700,18 +86673,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ED60",
@@ -86725,18 +86692,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ED80",
@@ -86750,18 +86711,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EDA0",
@@ -86775,18 +86730,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EDC0",
@@ -86800,18 +86749,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EDE0",
@@ -86825,18 +86768,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EE00",
@@ -86850,18 +86787,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EE20",
@@ -86875,18 +86806,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EE40",
@@ -86900,18 +86825,12 @@
         "source_version_locked": true
       },
       "kind": "message",
-      "layout_mode": "playtest_unverified",
-      "playtest_layout": {
-        "method": "pixel_words",
-        "width_pixels": 480,
-        "quad_width": 24,
-        "step_x": 24,
-        "row_limit_estimate": 4,
-        "basis": "conservative pixel estimate; actual window/timing unverified"
-      },
+      "layout_mode": "profile",
       "translation_sources": [
         "translation/catalogs/en/segments/S09/unmarked.po"
-      ]
+      ],
+      "max_line_length": 42,
+      "max_lines": 2
     },
     {
       "unit": "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EE60",
@@ -240651,5 +240570,6 @@
   "save_list_layout_patch": "inline_fit_v1",
   "epilogue_patch": "ascii_v1",
   "transition_sprite_patch": "screen_safe_v1",
-  "epilogue_menu_patch": "native_ui_v1"
+  "epilogue_menu_patch": "native_ui_v1",
+  "frontend_menu_patch": "native_ui_v1"
 }

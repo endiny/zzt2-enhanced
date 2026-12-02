@@ -412,5 +412,98 @@
     "rows": null,
     "imenu": false,
     "basis": "Native texture rectangles; renderer measures each FONTALL raster; runtime pending"
+  },
+  "item_description_toy_light_native_2_rows": {
+    "columns": 32,
+    "rows": 2,
+    "imenu": false,
+    "basis": "IMENU VA71B0F4 loads item description; VA71F4C8 profile6 through VA71B470; native18 cells x2 rows, font20 step20x26; exact target measured <=352px within360px; runtime pending",
+    "required_units": [
+      "chapter1/resource_item_candidates::ITEM_0202.description"
+    ],
+    "native_ascii_grid": {
+      "stride_bytes": 36,
+      "visible_bytes": 34,
+      "rows": 2,
+      "quad_width": 20,
+      "step_x": 20,
+      "viewport_width": 360
+    },
+    "approved_targets_sha256": {
+      "chapter1/resource_item_candidates::ITEM_0202.description": "c9e145aceb0d08b3cb0ac773b002cea73195d8d7d8df3d4bd0034489c1da17a5"
+    }
+  },
+  "saeki_wall_report_native42_2": {
+    "columns": 42,
+    "rows": 2,
+    "imenu": false,
+    "basis": "M2_03_00 report channel2/style5, queue block0x74AB38..0x74AE6C; same native grid and durations as M1_01_05; no continuation pages",
+    "automatic_cues": true,
+    "required_units": [
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ECE0",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ED00",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ED20",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ED40",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ED60",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002ED80",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EDA0",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EDC0",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EDE0",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EE00",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EE20",
+      "segments/S09/unmarked::M2_03_00.BIN:record@0x0002EE40"
+    ],
+    "native_ascii_grid": {
+      "stride_bytes": 44,
+      "visible_bytes": 42,
+      "rows": 2,
+      "quad_width": 24,
+      "step_x": 25,
+      "viewport_width": 525
+    }
+  },
+  "saeki_chase_native42_2": {
+    "columns": 42,
+    "rows": 2,
+    "imenu": false,
+    "basis": "M2_02_00 chase calls at0x74689C/68DC/6D40 and0x7473CC/741C/7934: channel2/style5; native two rows; 20ASCII reservation per name component",
+    "automatic_cues": true,
+    "required_units": [
+      "segments/S08/scene_detention::MES_02_02_00_472_EVE",
+      "segments/S08/scene_detention::MES_02_02_00_477_EVE",
+      "segments/S08/scene_detention::MES_02_02_00_473_EVE"
+    ],
+    "native_ascii_grid": {
+      "stride_bytes": 44,
+      "visible_bytes": 42,
+      "rows": 2,
+      "quad_width": 24,
+      "step_x": 25,
+      "viewport_width": 525,
+      "dynamic_name_reservations": {
+        "[PIL,2]": 20,
+        "[PIF,2]": 20
+      }
+    }
+  },
+  "saeki_police_dialogue42_2": {
+    "columns": 42,
+    "rows": 2,
+    "imenu": false,
+    "basis": "M2_03_00 police dialogue; native42ASCII x2 rows per page; wrap_bank20-byte name reservations; user-requested1/2pages; native controller test",
+    "approved_targets_sha256": {
+      "segments/S09/scene::MES_02_03_00_183_EVE": "b6a73b63b84b53659bbf191e8a85ee5d4155a03a3d26a5641ec2f599dc82fcfd",
+      "segments/S09/scene::MES_02_03_00_011_EVE": "b6a73b63b84b53659bbf191e8a85ee5d4155a03a3d26a5641ec2f599dc82fcfd"
+    }
+  },
+  "saeki_police_dialogue42_4": {
+    "columns": 42,
+    "rows": 4,
+    "imenu": false,
+    "basis": "M2_03_00 police dialogue; native42ASCII x2 rows per page; wrap_bank20-byte name reservations; user-requested1/2pages; native controller test",
+    "approved_targets_sha256": {
+      "segments/S09/scene::MES_02_03_00_184_EVE": "a0aee52ab0eef70cdee893248b0f929f02f70fc2fba1e630ea65ff6a9bb754e5",
+      "segments/S09/scene::MES_02_03_00_014_EVE": "a0aee52ab0eef70cdee893248b0f929f02f70fc2fba1e630ea65ff6a9bb754e5"
+    }
   }
 }

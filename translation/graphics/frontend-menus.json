@@ -1,0 +1,706 @@
+{
+  "language": "en",
+  "archives": {
+    "TITLE/TITLE.DAT": [
+      {
+        "member": "TEX/12665.TM2",
+        "lines": [
+          {
+            "unit": "graphics/frontend_menus::FROZEN_MEMORIES",
+            "box": [
+              25,
+              201,
+              158,
+              215
+            ],
+            "size": 14,
+            "align": "left",
+            "clear_sample_x": 240,
+            "color": [
+              0,
+              160,
+              220
+            ],
+            "font": "FONT_IMENU",
+            "native_glyphs": {
+              "E": [
+                110,
+                10,
+                117,
+                21
+              ],
+              "N": [
+                106,
+                74,
+                114,
+                85
+              ],
+              "D": [
+                55,
+                42,
+                63,
+                53
+              ],
+              "I": [
+                92,
+                74,
+                94,
+                85
+              ],
+              "G": [
+                79,
+                10,
+                87,
+                21
+              ],
+              "S": [
+                25,
+                10,
+                33,
+                21
+              ]
+            },
+            "glyph_gap": 2
+          }
+        ],
+        "alpha_aware": true
+      }
+    ],
+    "OPTION/OPTION.DAT": [
+      {
+        "member": "TEX/29801.TM2",
+        "lines": [
+          {
+            "unit": "graphics/frontend_menus::VIBRATION",
+            "box": [
+              6,
+              80,
+              103,
+              100
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::SOUND",
+            "box": [
+              6,
+              112,
+              103,
+              132
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::MONO",
+            "box": [
+              133,
+              112,
+              231,
+              132
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::STEREO",
+            "box": [
+              264,
+              112,
+              348,
+              132
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::POSITION",
+            "box": [
+              6,
+              144,
+              153,
+              166
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::COLOR",
+            "box": [
+              312,
+              144,
+              504,
+              166
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::CONTROLS",
+            "box": [
+              6,
+              176,
+              176,
+              198
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::DEFAULTS",
+            "box": [
+              6,
+              208,
+              198,
+              230
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::MONO",
+            "box": [
+              202,
+              176,
+              293,
+              196
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "color": [
+              0,
+              35,
+              55
+            ],
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::STEREO",
+            "box": [
+              335,
+              176,
+              419,
+              196
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "color": [
+              0,
+              35,
+              55
+            ],
+            "font": "FONT_IMENU"
+          }
+        ],
+        "alpha_aware": true,
+        "clear_rects": [
+          {
+            "box": [
+              0,
+              175,
+              442,
+              199
+            ],
+            "sample_y": 170
+          }
+        ],
+        "native_icons": [
+          [
+            111,
+            175,
+            180,
+            175,
+            113,
+            24
+          ],
+          [
+            239,
+            175,
+            310,
+            175,
+            131,
+            24
+          ],
+          [
+            167,
+            207,
+            198,
+            207,
+            305,
+            57
+          ]
+        ]
+      },
+      {
+        "member": "TEX/29800.TM2",
+        "lines": [
+          {
+            "unit": "graphics/frontend_menus::BRIGHTNESS_TITLE",
+            "box": [
+              400,
+              18,
+              630,
+              48
+            ],
+            "size": 22,
+            "align": "left",
+            "clear_sample_y": 10,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::BRIGHTNESS_1",
+            "box": [
+              100,
+              324,
+              550,
+              344
+            ],
+            "size": 16,
+            "align": "left",
+            "clear_sample_y": 310,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::BRIGHTNESS_2",
+            "box": [
+              100,
+              345,
+              550,
+              365
+            ],
+            "size": 16,
+            "align": "left",
+            "clear_sample_y": 310,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::BRIGHTNESS_3",
+            "box": [
+              100,
+              366,
+              550,
+              386
+            ],
+            "size": 16,
+            "align": "left",
+            "clear_sample_y": 310,
+            "font": "FONT_IMENU"
+          }
+        ],
+        "clear_rects": [
+          {
+            "box": [
+              100,
+              320,
+              550,
+              394
+            ],
+            "sample_y": 310
+          }
+        ],
+        "alpha_aware": true
+      },
+      {
+        "member": "TEX/29804.TM2",
+        "lines": [
+          {
+            "unit": "graphics/frontend_menus::CONTROLS",
+            "box": [
+              0,
+              60,
+              266,
+              93
+            ],
+            "size": 24,
+            "align": "left",
+            "clear_sample_x": 200,
+            "font": "FONT_IMENU"
+          }
+        ],
+        "alpha_aware": true
+      },
+      {
+        "member": "TEX/29084.TM2",
+        "lines": [
+          {
+            "unit": "graphics/frontend_menus::POSITION_TITLE",
+            "box": [
+              174,
+              56,
+              335,
+              79
+            ],
+            "donor_text": "Screen Position"
+          },
+          {
+            "unit": "graphics/frontend_menus::BRIGHTNESS_TITLE",
+            "box": [
+              70,
+              26,
+              202,
+              49
+            ],
+            "size": 15,
+            "font": "FONT_IMENU",
+            "align": "left",
+            "clear_sample_x": 340
+          },
+          {
+            "unit": "graphics/frontend_menus::CONTROLS",
+            "box": [
+              74,
+              84,
+              202,
+              109
+            ],
+            "size": 12,
+            "font": "FONT_IMENU",
+            "align": "left",
+            "clear_sample_x": 340
+          }
+        ],
+        "alpha_aware": true
+      }
+    ],
+    "OPTION/OPTION0.DAT": [
+      {
+        "member": "TEX/29801.TM2",
+        "lines": [
+          {
+            "unit": "graphics/frontend_menus::VIBRATION",
+            "box": [
+              6,
+              80,
+              103,
+              100
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::SOUND",
+            "box": [
+              6,
+              112,
+              103,
+              132
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::MONO",
+            "box": [
+              133,
+              112,
+              231,
+              132
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::STEREO",
+            "box": [
+              264,
+              112,
+              348,
+              132
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::POSITION",
+            "box": [
+              6,
+              144,
+              153,
+              166
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::COLOR",
+            "box": [
+              312,
+              144,
+              504,
+              166
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::CONTROLS",
+            "box": [
+              6,
+              176,
+              176,
+              198
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::DEFAULTS",
+            "box": [
+              6,
+              208,
+              198,
+              230
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::MONO",
+            "box": [
+              202,
+              176,
+              293,
+              196
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "color": [
+              0,
+              35,
+              55
+            ],
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::STEREO",
+            "box": [
+              335,
+              176,
+              419,
+              196
+            ],
+            "size": 15,
+            "align": "left",
+            "clear_sample_x": 500,
+            "color": [
+              0,
+              35,
+              55
+            ],
+            "font": "FONT_IMENU"
+          }
+        ],
+        "alpha_aware": true,
+        "clear_rects": [
+          {
+            "box": [
+              0,
+              175,
+              442,
+              199
+            ],
+            "sample_y": 170
+          }
+        ],
+        "native_icons": [
+          [
+            111,
+            175,
+            180,
+            175,
+            113,
+            24
+          ],
+          [
+            239,
+            175,
+            310,
+            175,
+            131,
+            24
+          ],
+          [
+            167,
+            207,
+            198,
+            207,
+            305,
+            57
+          ]
+        ]
+      }
+    ],
+    "OPTION/OPTION2.DAT": [
+      {
+        "member": "TEX/29800.TM2",
+        "lines": [
+          {
+            "unit": "graphics/frontend_menus::BRIGHTNESS_TITLE",
+            "box": [
+              400,
+              18,
+              630,
+              48
+            ],
+            "size": 22,
+            "align": "left",
+            "clear_sample_y": 10,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::BRIGHTNESS_1",
+            "box": [
+              100,
+              324,
+              550,
+              344
+            ],
+            "size": 16,
+            "align": "left",
+            "clear_sample_y": 310,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::BRIGHTNESS_2",
+            "box": [
+              100,
+              345,
+              550,
+              365
+            ],
+            "size": 16,
+            "align": "left",
+            "clear_sample_y": 310,
+            "font": "FONT_IMENU"
+          },
+          {
+            "unit": "graphics/frontend_menus::BRIGHTNESS_3",
+            "box": [
+              100,
+              366,
+              550,
+              386
+            ],
+            "size": 16,
+            "align": "left",
+            "clear_sample_y": 310,
+            "font": "FONT_IMENU"
+          }
+        ],
+        "clear_rects": [
+          {
+            "box": [
+              100,
+              320,
+              550,
+              394
+            ],
+            "sample_y": 310
+          }
+        ],
+        "alpha_aware": true
+      }
+    ],
+    "OPTION/OPTION3.DAT": [
+      {
+        "member": "TEX/29804.TM2",
+        "lines": [
+          {
+            "unit": "graphics/frontend_menus::CONTROLS",
+            "box": [
+              0,
+              60,
+              266,
+              93
+            ],
+            "size": 24,
+            "align": "left",
+            "clear_sample_x": 200,
+            "font": "FONT_IMENU"
+          }
+        ],
+        "alpha_aware": true
+      }
+    ],
+    "OPTION/OPTION1.DAT": [
+      {
+        "member": "TEX/29084.TM2",
+        "lines": [
+          {
+            "unit": "graphics/frontend_menus::POSITION_TITLE",
+            "box": [
+              174,
+              56,
+              335,
+              79
+            ],
+            "donor_text": "Screen Position"
+          },
+          {
+            "unit": "graphics/frontend_menus::BRIGHTNESS_TITLE",
+            "box": [
+              70,
+              26,
+              202,
+              49
+            ],
+            "size": 15,
+            "font": "FONT_IMENU",
+            "align": "left",
+            "clear_sample_x": 340
+          },
+          {
+            "unit": "graphics/frontend_menus::CONTROLS",
+            "box": [
+              74,
+              84,
+              202,
+              109
+            ],
+            "size": 12,
+            "font": "FONT_IMENU",
+            "align": "left",
+            "clear_sample_x": 340
+          }
+        ],
+        "alpha_aware": true
+      }
+    ]
+  }
+}

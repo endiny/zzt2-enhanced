@@ -1,0 +1,49 @@
+{
+  "status": "draft_pending_user_review",
+  "catalog": "graphics/button_configuration_review.po",
+  "units": 35,
+  "source_sha256": "3af8e981fd7e1b1a34bccc882a4bc7d6b71ef11c780899da547c89920a57139a",
+  "static_rows": [
+    19056,
+    19340,
+    19624
+  ],
+  "row_stride": 284,
+  "sprite_descriptors": 15456,
+  "draw_helper_va": "0x736d80",
+  "selection_renderer_va": "0x7378d0",
+  "diagram_page_selector_va": "0x737d74",
+  "diagram_page_records": [
+    20400,
+    20412,
+    20424
+  ],
+  "type_mappings": [
+    {
+      "type": "A",
+      "R1": "BRACE",
+      "triangle": "FIRST_PERSON",
+      "square": "MENU"
+    },
+    {
+      "type": "B",
+      "R1": "BRACE",
+      "triangle": "MENU",
+      "square": "FIRST_PERSON"
+    },
+    {
+      "type": "C",
+      "R1": "MENU",
+      "triangle": "FIRST_PERSON",
+      "square": "BRACE"
+    }
+  ],
+  "active_iso_unchanged": true,
+  "translations_integrated": false,
+  "runtime_verified": false,
+  "runtime_context_from_user": {
+    "R1_action": "Also used for crawling on all fours",
+    "proposed_en": "Brace / Cling / Crawl",
+    "note": "User observation, not extra text in JP raster; no agent runtime verification"
+  }
+}

@@ -16,16 +16,31 @@ def align(value, size=128):
 
 
 def build_bank(entries):
-    data, addresses = bytearray(), {}
+    # Native text consumers accept byte pointers (the original pools already
+    # contain unaligned strings). Keep NUL-terminated bytes intact, but avoid
+    # per-string padding and reuse suffixes at CP932 character boundaries.
+    # Longest-first ordering makes packing independent of recipe entry order.
+    strings = set()
     for entry in entries:
         raw = encode_text(entry['target_en'])
         if b'\0' in raw or any(c < 32 and c != 10 for c in raw):
             raise ValueError('Unsupported text bank bytes')
-        if raw not in addresses:
-            while len(data) % 4:
-                data.append(0)
-            addresses[raw] = BANK_VA + len(data)
-            data.extend(raw + b'\0')
+        strings.add(raw)
+    data, addresses, boundaries = bytearray(), {}, set()
+    for raw in sorted(strings, key=lambda value: (-len(value), value)):
+        target = raw + b'\0'
+        offset = data.find(target)
+        while offset >= 0 and offset not in boundaries:
+            offset = data.find(target, offset + 1)
+        if offset < 0:
+            offset = len(data)
+            pos = 0
+            while pos < len(raw):
+                boundaries.add(offset + pos)
+                pos += 2 if raw[pos] >= 0x80 else 1
+            boundaries.add(offset + len(raw))
+            data.extend(target)
+        addresses[raw] = BANK_VA + offset
     return bytes(data), addresses
 
 

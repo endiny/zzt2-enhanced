@@ -1,0 +1,1791 @@
+{
+  "scope": "All active MES entries in current PO recipe, excluding four already-fixed police entries from candidate list",
+  "counts": {
+    "active_mes": 3882,
+    "unknown_actual_window": 3875,
+    "already_fixed_four_excluded": 4,
+    "candidates": 1036,
+    "dynamic_names_excess_reserve_in_default_only_case": 47,
+    "fewer_LF_even_at_39_authoring_columns": 745,
+    "fewer_pages_at_39_if_two_rows": 397,
+    "fewer_pages_at_39_preserving_PO_LF_if_two_rows": 208,
+    "fewer_pages_at_42_if_two_rows": 473,
+    "fewer_pages_at_42_preserving_PO_LF_if_two_rows": 323,
+    "single_line_with_full_dynamic_reservations_at_42": 502,
+    "candidate_known_geometry": 2,
+    "candidate_unknown_geometry": 1034,
+    "candidate_S08_S09": 95,
+    "candidate_automatic": 2,
+    "candidate_unknown_timing": 1034,
+    "unique_candidate_JP_EN_pairs": 886,
+    "page_candidates_even_at_39_in_S08_S09": 37
+  },
+  "segments": {
+    "S08": 36,
+    "S09": 59,
+    "S20": 62,
+    "dialogue/intro_probe": 4,
+    "scenes/area01_banquet": 15,
+    "scenes/banquet_escape": 8,
+    "scenes/banquet_evacuation": 7,
+    "scenes/banquet_look": 8,
+    "scenes/banquet_remaining_eve": 10,
+    "scenes/underground_ascent": 10,
+    "S01": 24,
+    "S02": 41,
+    "S03": 30,
+    "S04": 69,
+    "S05": 21,
+    "S06": 76,
+    "S07": 11,
+    "S10": 47,
+    "S11": 38,
+    "S12": 34,
+    "S13": 31,
+    "S14": 31,
+    "S15": 17,
+    "S16": 25,
+    "S17": 22,
+    "S18": 73,
+    "S19": 52,
+    "S21": 45,
+    "S22": 40,
+    "S23": 11,
+    "T01": 77,
+    "scenes/banquet_tasks": 1,
+    "scenes/reporter_uniform": 1
+  },
+  "limitations": [
+    "Static candidates are not confirmed game defects",
+    "39 is an authoring hypothesis, not a universal physical limit",
+    "42x2 page estimates apply to other windows only after consumer investigation",
+    "Removing original paragraph boundaries requires contextual review",
+    "Default-name expansion does not bound custom names",
+    "No automatic timing inferred from MES storage order"
+  ],
+  "recipe_sha256": "7d04cc16e5b8972c916970c8ca797cffea1c0334d83798a24b24badd1b13bba9",
+  "profiles_sha256": "e707a6496de632113afadd1b4b9055cdb0c26e16994b20f9b4f63ef529bc0048",
+  "catalogs_sha256": "b4a1d1db672434c9de3ab75026fb93f4b3ebb0e3f1a31e9a8d1a5f597d034fea",
+  "bindings_sha256": "a6775016b1f330243693bcea1f8ee1f7cfe1715256e3a90c705c34a7b63fa3ff",
+  "non_MES_entries_not_claimed_as_dialogue": {
+    "choice": 775,
+    "unmarked": 468,
+    "inventory_ui": 30,
+    "memory_card_message": 140,
+    "player_profile": 1,
+    "message": 2259
+  },
+  "status": "read_only_audit_requires_consumer_review",
+  "native_samples": {
+    "method": "Real stock style5 controller; never-confirm until a page ends, one confirm between pages; 20ASCII name components",
+    "limitation": "Confirms parser behavior only. The sampled MES actual dispatch style/geometry and timing remain unverified.",
+    "input_recipe_sha256": "7d04cc16e5b8972c916970c8ca797cffea1c0334d83798a24b24badd1b13bba9",
+    "samples": [
+      {
+        "unit": "segments/S08/scene_apartment::MES_02_01_00_090_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S08/scene_apartment::MES_02_01_00_140_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S08/scene_apartment::MES_02_01_00_143_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S08/scene_apartment::MES_02_01_00_153_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S08/scene_apartment::MES_02_01_00_154_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S08/scene_detention::MES_02_02_00_364_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S08/scene_detention::MES_02_02_00_406_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S08/scene_detention::MES_02_02_00_437_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S08/scene_detention::MES_02_02_00_446_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S08/scene_detention::MES_02_02_00_453_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S09/scene::MES_02_03_00_145_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S09/scene::MES_02_03_00_153_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S09/scene::MES_02_03_00_155_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S09/scene::MES_02_03_00_166_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S09/scene::MES_02_03_00_175_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      },
+      {
+        "unit": "segments/S09/scene::MES_02_03_00_181_EVE",
+        "before": 2,
+        "after": 1,
+        "text_bytes_preserved": true,
+        "PO_paragraphs_preserved": true,
+        "actual_consumer_geometry_verified": false
+      }
+    ],
+    "sample_count": 16,
+    "runtime_verified": false,
+    "translations_changed": false,
+    "iso_written": false
+  },
+  "priority_S08_S09": [
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_076_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "music_box_card_and_police",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_090_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows",
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "music_box_card_and_police",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_140_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "music_box_card_and_police",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_143_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "music_box_card_and_police",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_144_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "music_box_card_and_police",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_153_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "music_box_card_and_police",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_154_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows",
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "music_box_card_and_police",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_364_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_406_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_414_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "accusations_and_escape",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_437_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_438_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_445_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_446_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_453_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_455_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_460_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_465_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_013_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_police_search",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_145_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_152_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_153_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows",
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_155_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_163_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_166_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_175_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows",
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_181_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows",
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_182_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows",
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_022_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_police_and_introductions",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_240_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_hide_and_cross",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_244_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_if_two_rows",
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_hide_and_cross",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_248_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_hide_and_cross",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_253_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_hide_and_cross",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_361_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_meeting_and_water_escape",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_363_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_meeting_and_water_escape",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_366_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_meeting_and_water_escape",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_370_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_meeting_and_water_escape",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_388_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_brother_story_and_investigation",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_402_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_brother_story_and_investigation",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_407_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_brother_story_and_investigation",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_411_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_brother_story_and_investigation",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_413_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_brother_story_and_investigation",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_453_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_if_two_rows",
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_hide_and_cross",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_454_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_hide_and_cross",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_456_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_39_preserving_PO_LF_if_two_rows",
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows",
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_police_and_introductions",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_458_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_pages_at_42_preserving_PO_LF_if_two_rows",
+        "fewer_LF_even_at_39_authoring_columns",
+        "fewer_pages_at_39_if_two_rows",
+        "fewer_pages_at_42_if_two_rows"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_hide_and_cross",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_000_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "arrival_man_and_identity_choices",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_116_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "arrival_man_and_identity_choices",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_142_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "music_box_card_and_police",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_apartment::MES_02_01_00_149_EVE",
+      "file": "M2_01_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "music_box_card_and_police",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_341_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "police_conversation_and_gate",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_346_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "police_conversation_and_gate",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_410_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "accusations_and_escape",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_420_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "accusations_and_escape",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_450_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_456_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_461_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_464_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "detention_and_guard_rescue",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_468_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "police_conversation_and_gate",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_469_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "police_conversation_and_gate",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_470_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "police_conversation_and_gate",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_471_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "police_conversation_and_gate",
+        "source": "translation/segments/S08/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_472_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": "saeki_chase_native42_2",
+      "flags": [
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": true,
+      "timing": {
+        "classification": "automatic",
+        "source": "explicit active automatic_cues profile"
+      }
+    },
+    {
+      "unit": "segments/S08/scene_detention::MES_02_02_00_477_EVE",
+      "file": "M2_02_00.BIN",
+      "source_profile": "saeki_chase_native42_2",
+      "flags": [
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": true,
+      "timing": {
+        "classification": "automatic",
+        "source": "explicit active automatic_cues profile"
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_073_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_pursuit",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_130_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_passersby_recognize_fugitive",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_142_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_143_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_144_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_154_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_164_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_165_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_167_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_170_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_176_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_177_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_interrogation_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_03_00_185_EVE",
+      "file": "M2_03_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_03_pursuit",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_283_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_rescue_or_surrender_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_289_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_rescue_or_surrender_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_319_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_meeting_and_water_escape",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_351_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_police_and_introductions",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_375_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_meeting_and_water_escape",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_376_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_meeting_and_water_escape",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_377_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_police_and_introductions",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_379_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_police_and_introductions",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_381_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_police_and_introductions",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_387_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_brother_story_and_investigation",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_400_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_brother_story_and_investigation",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_403_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_brother_story_and_investigation",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_406_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_brother_story_and_investigation",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_429_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_brother_story_and_investigation",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_435_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "fewer_LF_even_at_39_authoring_columns",
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_rescue_or_surrender_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_436_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_rescue_or_surrender_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_438_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "single_line_with_full_dynamic_reservations_at_42"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_rescue_or_surrender_branches",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    },
+    {
+      "unit": "segments/S09/scene::MES_02_04_00_457_EVE",
+      "file": "M2_04_00.BIN",
+      "source_profile": null,
+      "flags": [
+        "dynamic_names_excess_reserve_in_default_only_case"
+      ],
+      "geometry_verified": false,
+      "timing": {
+        "classification": "unknown",
+        "group": "M2_04_police_and_introductions",
+        "source": "translation/segments/S09/timing_status.json",
+        "original_interval": null
+      }
+    }
+  ],
+  "translations_changed": false,
+  "iso_written": false
+}

@@ -1,4 +1,4 @@
-"""PO-backed epilogue and result rasters; retain JP TIM2 headers and CLUT."""
+"""PO-backed menu rasters; retain JP TIM2 headers, control icons and CLUT."""
 import struct
 from pathlib import Path
 import en_catalog as catalog
@@ -35,14 +35,17 @@ def unpack(data):
     return info, grid, colors
 
 
-def prepare(previews=None):
-    spec = catalog.read(ROOT/'translation/graphics/epilogue-menus.json')
+def prepare(previews=None, spec_path='translation/graphics/epilogue-menus.json'):
+    spec = catalog.read(ROOT/spec_path)
     index, _, rows = catalog.load()
     lock = {r['path']: r for r in catalog.read(ROOT/'manifests/jp.json')['archives']['ROOT']}
     fontpath = ROOT/'extracted/jp/archives/ROOT/FONT'
     font, table = (fontpath/'FONTALL.DAT').read_bytes(), (fontpath/'FONTALL.TBL').read_bytes()
     for n, data in [('FONTALL.DAT',font),('FONTALL.TBL',table)]:
         if catalog.sha(data) != lock['FONT/'+n]['sha256']:raise ValueError('Font differs')
+    menu_font, menu_table = (fontpath/'FONT_IMENU.DAT').read_bytes(), (fontpath/'FONT_IMENU.TBL').read_bytes()
+    for n, data in [('FONT_IMENU.DAT',menu_font),('FONT_IMENU.TBL',menu_table)]:
+        if catalog.sha(data) != lock['FONT/'+n]['sha256']:raise ValueError('Menu font differs')
     candidates, reports, placements = {}, [], []
     for archive, selections in spec['archives'].items():
         path = ROOT/'extracted/jp/archives/ROOT'/archive
@@ -63,9 +66,17 @@ def prepare(previews=None):
             _, donorgrid, donorcolors = unpack(us)
             w,h = info['width'],info['height']
             def nearest(color):
+                if selected.get('alpha_aware'):
+                    def distance(other):
+                        return sum(((other[k]*other[3]-color[k]*color[3])/128)**2 for k in range(3))+(other[3]-color[3])**2
+                    return min(range(len(colors)), key=lambda i:distance(colors[i]))
                 return min(range(len(colors)), key=lambda i:sum((colors[i][k]-color[k])**2 for k in range(4)))
             mapping = [nearest(c) for c in donorcolors]
             grid = [row[:] for row in native]
+            for clear in selected.get('clear_rects', []):
+                x0,y0,x1,y1 = clear['box']
+                samples = native[clear['sample_y']]
+                for y in range(y0,y1):grid[y][x0:x1]=samples[x0:x1]
             for rect in selected.get('donor_rects',[]):
                 x0,y0,x1,y1 = rect
                 for y in range(y0,y1):
@@ -88,14 +99,47 @@ def prepare(previews=None):
                 catalog.validate_graphic_binding(unit)
                 if 'fuzzy' in row.flags:raise ValueError('Unreviewed graphic')
                 x0,y0,x1,y1 = line['box']
+                if 'native_glyphs' in line:
+                    glyphs=line['native_glyphs'];gap=line.get('glyph_gap',1)
+                    if any(ch not in glyphs for ch in row.msgstr):
+                        raise ValueError('Missing native menu glyph')
+                    width=sum(glyphs[ch][2]-glyphs[ch][0] for ch in row.msgstr)+gap*(len(row.msgstr)-1)
+                    height=max(glyphs[ch][3]-glyphs[ch][1] for ch in row.msgstr)
+                    if width>x1-x0 or height>y1-y0:raise ValueError('Menu label exceeds native box: '+line['unit'])
+                    for y in range(y0,y1):
+                        grid[y][x0:x1]=[native[y][line['clear_sample_x']]]*(x1-x0)
+                    x=x0;y=y0+(y1-y0-height)//2
+                    for ch in row.msgstr:
+                        sx,sy,ex,ey=glyphs[ch]
+                        for iy in range(ey-sy):grid[y+iy][x:x+ex-sx]=native[sy+iy][sx:ex]
+                        x+=ex-sx+gap
+                    placements.append(dict(unit=line['unit'],text=row.msgstr,box=line['box'],member=member,
+                                           x=x0,y=y,width=width,height=height,native_glyphs=True))
+                    continue
+                if 'donor_text' in line:
+                    if row.msgstr != line['donor_text']:
+                        raise ValueError('Donor label differs from PO: '+line['unit'])
+                    for y in range(y0,y1):
+                        for x in range(x0,x1):grid[y][x]=mapping[donorgrid[y][x]]
+                    placements.append(dict(unit=line['unit'],text=row.msgstr,box=line['box'],member=member,donor=True))
+                    continue
                 if 'clear_sample_x' in line:
                     for y in range(y0,y1):
-                        value = grid[y][line['clear_sample_x']]
+                        samples = native if selected.get('alpha_aware') else grid
+                        value = samples[y][line['clear_sample_x']]
                         for x in range(x0,x1):grid[y][x]=value
                 elif 'clear_sample_y' in line:
                     samples=grid[line['clear_sample_y']][:]
                     for y in range(y0,y1):grid[y][x0:x1]=samples[x0:x1]
-                ink = raster(row.msgstr,line['size'],font,table)
+                if line.get('font') not in (None, 'FONT_IMENU'):
+                    raise ValueError('Unsupported menu font')
+                ink = (raster(row.msgstr,line['size'],menu_font,menu_table) if line.get('font')=='FONT_IMENU'
+                       else raster(row.msgstr,line['size'],font,table))
+                if line.get('center_visible_ink'):
+                    points=[(x,y) for y,values in enumerate(ink) for x,a in enumerate(values) if a>0]
+                    left=min(x for x,y in points);right=max(x for x,y in points)+1
+                    top=min(y for x,y in points);bottom=max(y for x,y in points)+1
+                    ink=[values[left:right] for values in ink[top:bottom]]
                 iw,ih = len(ink[0]),len(ink)
                 x = x0 if line.get('align')=='left' else (x0+x1-iw)//2
                 y = y0+(y1-y0-ih)//2
@@ -105,7 +149,13 @@ def prepare(previews=None):
                     for ix,a in enumerate(values):
                         if a<=0:continue
                         before=colors[grid[y+iy][x+ix]]
-                        color=tuple(round(before[k]*(1-a)+rgb[k]*a) for k in range(3))+(max(before[3],round(128*a)),)
+                        if selected.get('alpha_aware'):
+                            background_alpha=before[3]/128
+                            alpha=a+background_alpha*(1-a)
+                            color=tuple(round((rgb[k]*a+before[k]*background_alpha*(1-a))/alpha)
+                                        for k in range(3))+(round(128*alpha),)
+                        else:
+                            color=tuple(round(before[k]*(1-a)+rgb[k]*a) for k in range(3))+(max(before[3],round(128*a)),)
                         grid[y+iy][x+ix]=nearest(color)
                 placements.append(dict(unit=line['unit'],text=row.msgstr,box=line['box'],x=x,y=y,width=iw,height=ih,member=member))
             pixels = (bytes(grid[y][x] | grid[y][x+1]<<4 for y in range(h) for x in range(0,w,2))

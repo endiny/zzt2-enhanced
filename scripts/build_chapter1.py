@@ -20,12 +20,15 @@ from prepare_inventory_menu_buttons import prepare_archives as prepare_menu_arch
 from prepare_map_graphics_probe import prepare_map_archives
 from prepare_opening_title_probe import prepare_opening_titles
 from prepare_title_card import prepare_title_card
+from frontend_sprite_layout import apply as apply_frontend_sprites
+from result_value_layout import LOCAL_HELPER as RESULT_VALUE_HELPER, apply as apply_result_values
 from prepare_epilogue_menus import prepare as prepare_epilogue_menus, apply_format as apply_epilogue_menu_format, MODE as EPILOGUE_MENU_MODE
 from memory_card_patch import MODE as MEMORY_CARD_MODE, apply as apply_memory_card
 from prepare_transition_titles import prepare as prepare_transition_titles
 from save_list_layout import MODE as SAVE_LIST_MODE, helper_code as save_list_code, apply as apply_save_list, validate_locations
 from epilogue_text import MODE as EPILOGUE_MODE, helper_code as epilogue_code, apply as apply_epilogue, audit_pages
 from transition_sprite_layout import MODE as TRANSITION_SPRITE_MODE, files as transition_sprite_files, apply as apply_transition_sprites
+import native_mes_storage
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -34,7 +37,7 @@ def read(path):
     return json.loads((ROOT/path).read_text(encoding='utf-8'))
 
 
-def pointer_patch(original, entries, addresses, elf=False):
+def pointer_patch(original, entries, addresses, elf=False, local_addresses=None):
     modified, changed = bytearray(original), {}
     base = DELTA if elf else struct.unpack_from('<I',original,8)[0]
     minimum = 0x2c0000 if elf else 0x40+struct.unpack_from('<I',original,12)[0]
@@ -45,7 +48,9 @@ def pointer_patch(original, entries, addresses, elf=False):
             raise ValueError(f'Original text differs: {entry["id"]}')
         if re.findall(r'\[[^\]]+\]|<(?:mc|mn)>',entry['expected_jp']) != re.findall(r'\[[^\]]+\]|<(?:mc|mn)>',entry['target_en']):
             raise ValueError(f'Commands differ: {entry["id"]}')
-        target = addresses[encode_text(entry['target_en'])]
+        target = (local_addresses or {}).get(entry['id'])
+        if target is None:
+            target = addresses[encode_text(entry['target_en'])]
         if not entry['pointer_offsets']:
             raise ValueError('Missing source reference')
         for ref in entry['pointer_offsets']:
@@ -111,11 +116,27 @@ def prepare(spec):
     all_entries=[*spec['entries'],*spec['executable_entries']]
     if spec.get('save_list_layout_patch')==SAVE_LIST_MODE:
         validate_locations(all_entries)
-    bank,addresses=build_bank(all_entries)
     archive={Path(r['path']).name:r for r in manifest['archives']['ROOT']}
     disc={r['path']:r for r in manifest['disc']}
     grouped=defaultdict(list)
     for entry in all_entries:grouped[entry['file']].append(entry)
+    storage_mode = spec.get('text_storage')
+    if storage_mode not in (None, native_mes_storage.MODE):
+        raise ValueError('Unknown text storage mode')
+    local_slots, local_addresses = {}, {}
+    if storage_mode:
+        for file, entries in grouped.items():
+            if file == 'SLPS_256.06':
+                continue
+            member = archive[file]
+            original = (ROOT/'extracted/jp/archives/ROOT'/member['path']).read_bytes()
+            if hashlib.sha256(original).hexdigest() != member['sha256']:
+                raise ValueError('Native MES source hash differs: ' + file)
+            slots = native_mes_storage.plan(original, entries)
+            local_slots[file] = slots
+            local_addresses[file] = {key: row['address'] for row in slots for key in row['ids']}
+    bank,addresses=build_bank([entry for entry in all_entries
+                              if entry['id'] not in local_addresses.get(entry['file'], {})])
     if spec.get('transition_sprite_patch')==TRANSITION_SPRITE_MODE:
         for file in transition_sprite_files():grouped.setdefault(file, [])
     if spec.get('memory_card_patch')==MEMORY_CARD_MODE:
@@ -186,12 +207,22 @@ def prepare(spec):
         bank+=b'\0'*((-(BANK_VA+len(bank)))%16)
         epilogue_address=BANK_VA+len(bank);bank+=epilogue_code(epilogue_address)
         changed_elf,epilogue_patches=apply_epilogue(changed_elf,epilogue_address)
-    changed_elf,bank_report=extend_elf(changed_elf,bank,executable=helper_address is not None or scroll_address is not None or name_address is not None or save_list_address is not None or epilogue_address is not None)
+    result_value_address=None
+    if spec.get('epilogue_menu_patch')==EPILOGUE_MENU_MODE:
+        result_value_address=RESULT_VALUE_HELPER
+    changed_elf,bank_report=extend_elf(changed_elf,bank,executable=helper_address is not None or scroll_address is not None or name_address is not None or save_list_address is not None or epilogue_address is not None or result_value_address is not None)
     for file,entries in grouped.items():
         member=archive[file]
         original=(ROOT/'extracted/jp/archives/ROOT'/member['path']).read_bytes()
         if hashlib.sha256(original).hexdigest()!=member['sha256']:raise ValueError(f'Original overlay hash differs: {file}')
-        modified,refs=pointer_patch(original,entries,addresses)
+        modified,refs=pointer_patch(original,entries,addresses,
+                                    local_addresses=local_addresses.get(file))
+        slots = local_slots.get(file, [])
+        modified = native_mes_storage.apply(modified, original, slots)
+        for row in slots:
+            offset = row['offset']; size = len(bytes.fromhex(row['new_hex']))
+            at = disc['ROOT.DAT']['offset'] + member['offset'] + offset
+            patches.append((at, original[offset:offset+size], modified[offset:offset+size]))
         overlay_engine=[]
         if file=='MCMENU.BIN' and spec.get('memory_card_patch')==MEMORY_CARD_MODE:
             modified, overlay_engine=apply_memory_card(modified)
@@ -203,6 +234,12 @@ def prepare(spec):
             overlay_engine+=sprite_patches
         if file=='TITLE.BIN' and spec.get('player_name_patch')==DEFAULT_NAMES_MODE:
             modified,overlay_engine=apply_name_title(modified,name_labels)
+        if file=='OPTION.BIN' and spec.get('frontend_menu_patch')==EPILOGUE_MENU_MODE:
+            modified,frontend_patches=apply_frontend_sprites(modified)
+            overlay_engine+=frontend_patches
+        if file=='GAMERESULT.BIN' and result_value_address is not None:
+            modified,value_patches=apply_result_values(modified,result_value_address)
+            overlay_engine+=value_patches
         overlays[file]=modified
         for ref in refs:
             at=disc['ROOT.DAT']['offset']+member['offset']+ref
@@ -313,11 +350,32 @@ def prepare(spec):
                 start = payload['offset']+payload['start']; end = payload['offset']+payload['end']
                 old, new = original[start:end], menu_files[file][start:end]
                 patches.append((disc['ROOT.DAT']['offset']+member['offset']+start,old,new))
+    frontend_assets = None
+    if spec.get('frontend_menu_patch') is not None:
+        if spec['frontend_menu_patch'] != EPILOGUE_MENU_MODE:
+            raise ValueError('Unknown frontend menu patch')
+        frontend_files, frontend_assets = prepare_epilogue_menus(
+            spec_path='translation/graphics/frontend-menus.json')
+        root_members = {r['path']: r for r in manifest['archives']['ROOT']}
+        for asset in frontend_assets['archives']:
+            file = asset['file']; member = root_members[file]
+            original = (ROOT/'extracted/jp/archives/ROOT'/file).read_bytes()
+            for payload in asset['approved_payloads']:
+                start = payload['offset']+payload['start']; end = payload['offset']+payload['end']
+                patches.append((disc['ROOT.DAT']['offset']+member['offset']+start,
+                                original[start:end],frontend_files[file][start:end]))
     for entry in all_entries:
         raw=encode_text(entry['target_en'])
+        local = local_addresses.get(entry['file'], {}).get(entry['id'])
+        if local is not None:
+            at = entry['offset']
+            if overlays[entry['file']][at:at+len(raw)+1] != raw+b'\0':
+                raise ValueError('Native MES round trip failed')
+            continue
         at=addresses[raw]-BANK_VA
         if bank[at:at+len(raw)+1]!=raw+b'\0':raise ValueError('Bank round trip failed')
     report=dict(name=spec['name'],entries=len(all_entries),bank=bank_report,overlays=reports,
+                text_storage=storage_mode, native_mes_slots=local_slots,
                 executable_references=len(elf_refs),news_layout_patch='dynamic_news_v2',choice_color_patch='option_rows_v1',
                 imenu_spacing_patch=spec.get('imenu_spacing_patch'),
                 imenu_helper_va=helper_address,
@@ -334,6 +392,8 @@ def prepare(spec):
                 epilogue_patch=spec.get('epilogue_patch'),epilogue_helper_va=epilogue_address,epilogue_pages=epilogue_pages,
                 transition_sprite_patch=spec.get('transition_sprite_patch'),
                 epilogue_menu_patch=spec.get('epilogue_menu_patch'),epilogue_menu_assets=epilogue_menu_assets,
+                result_value_helper_va=result_value_address,
+                frontend_menu_patch=spec.get('frontend_menu_patch'),frontend_menu_assets=frontend_assets,
                 engine_patches=[*news,*choices,*spacing,*color_scroll,*names,*map_engine,*warm_uv,*epilogue_patches,*epilogue_menu_patches],runtime_verified=False)
     return manifest,bank,changed_elf,overlays,patches,report
 

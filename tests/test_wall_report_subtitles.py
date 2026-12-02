@@ -27,7 +27,7 @@ class WallReportTests(unittest.TestCase):
         cls.index, cls.profiles, cls.rows = catalog.load()
         cls.targets = {key: wrap_bank(cls.rows[key].msgstr, 42, 2) for key in KEYS}
 
-    def controller(self, text):
+    def controller(self, text, text_address=0x810000):
         m = Machine(self.stock)
         font, ctx, codec = 0x850000, 0x860000, 0x870000
         m.write(m.r[28]-0x4884, codec)
@@ -41,13 +41,13 @@ class WallReportTests(unittest.TestCase):
         for i in range(88):
             m.write(font+i, 32, 1)
         for off, value in {0:2, 4:font, 8:1, 0x194:1, 0x184:1, 0xc0:-1,
-                           0xc8:0x810000, 0x198:3, 0x19c:1}.items():
+                           0xc8:text_address, 0x198:3, 0x19c:1}.items():
             m.write(ctx+off, value)
         # Actual style5 tuples, copied from ELF table by 1D21F4..1D2250.
         cfg = 0x3e1440-DELTA+5*46
         for i in range(24):
             m.write(ctx+0x1a4+i, self.stock[cfg+0x16+i], 1)
-        m.put_string(0x810000, text.encode('ascii'))
+        m.put_string(text_address, text.encode('ascii'))
         m.write(ctx+0x1c4, 0x880100)
         m.write(ctx+0x1c8, 0x880110)
         m.hooks[0x880100] = lambda c: None
@@ -90,6 +90,14 @@ class WallReportTests(unittest.TestCase):
         self.assertEqual(m.read(ctx, 1), 1)
         self.assertEqual(lines, [b'A'*42, b'B'*42])
         self.assertLessEqual(41*12+24, 21*25)
+
+    def test_native_controller_reads_compact_bank_at_every_byte_alignment(self):
+        text = 'We interrupt this program\nfor an emergency broadcast.'
+        for alignment in range(4):
+            with self.subTest(alignment=alignment):
+                m, ctx, lines = self.controller(text, 0x810000 + alignment)
+                self.assertEqual(m.read(ctx, 1), 1)
+                self.assertEqual(lines, [line.encode('ascii') for line in text.split('\n')])
 
     def test_original_report_queues_twelve_fixed_intervals_in_order(self):
         overlay = next((ROOT/'extracted/jp').rglob('M1_01_05.BIN')).read_bytes()

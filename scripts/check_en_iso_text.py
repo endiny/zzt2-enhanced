@@ -31,6 +31,8 @@ def verify(spec, report, manifest):
         disc = {row['path']: row for row in iso_entries(stream)}
         elf = disc['SLPS_256.06']
         bank = report['bank']
+        native_slots = {(file, key): row for file, rows in report.get('native_mes_slots', {}).items()
+                        for row in rows for key in row['ids']}
         if bank['bank_file_offset'] + bank['bank_bytes'] > elf['size']:
             raise ValueError('Bank lies outside the ISO executable')
         for entry in entries:
@@ -52,6 +54,24 @@ def verify(spec, report, manifest):
                     raise ValueError('Pointer lies outside its member')
                 stream.seek(origin + pointer)
                 address = struct.unpack('<I', stream.read(4))[0]
+                native = native_slots.get((entry['file'], entry['id']))
+                if native is not None:
+                    if (report.get('text_storage') != 'native_mes_slots_v1' or
+                        entry['kind'] != 'message' or not entry['id'].startswith('MES_') or
+                        entry['file'] == 'SLPS_256.06' or native['offset'] != entry['offset'] or
+                        pointer not in native['refs'] or address != native['address'] or
+                        len(target) > len(entry['expected_jp'].encode('cp932')) + 1):
+                        raise ValueError('Invalid native MES storage record')
+                    source = Path(__file__).resolve().parents[1]/'extracted/jp/archives/ROOT'/member['path']
+                    base = struct.unpack_from('<I', source.read_bytes(), 8)[0]
+                    if address != base + entry['offset']:
+                        raise ValueError('Native MES address differs from original slot')
+                    stream.seek(origin + entry['offset'])
+                    if stream.read(len(target)) != target:
+                        raise ValueError('ISO native MES target differs: ' + entry['id'])
+                    checks.append(dict(file=entry['file'], id=entry['id'], pointer_offset=pointer,
+                                       native_slot_va=address, target_with_NUL_sha256=hashlib.sha256(target).hexdigest()))
+                    continue
                 relative = address - bank['bank_va']
                 if not 0 <= relative <= bank['bank_bytes'] - len(target):
                     raise ValueError('Target lies outside the bank: ' + entry['id'])
